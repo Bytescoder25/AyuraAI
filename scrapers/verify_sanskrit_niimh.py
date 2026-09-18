@@ -122,7 +122,9 @@ def load_our_chapters() -> list[dict]:
 def describe_differences(ours: str, theirs: str, limit: int = 6) -> list[str]:
     """Human-readable list of where the two readings diverge."""
     notes = []
-    matcher = difflib.SequenceMatcher(None, ours, theirs)
+    # autojunk would discard any character occurring in >1% of a sequence over
+    # 200 chars — which is most of an alphabet — so it must be off here.
+    matcher = difflib.SequenceMatcher(None, ours, theirs, autojunk=False)
     for tag, i1, i2, j1, j2 in matcher.get_opcodes():
         if tag == "equal":
             continue
@@ -197,7 +199,7 @@ def main() -> int:
 
         # Our shloka is usually a subset of NIIMH's wider passage, so score how
         # much of ours is found in theirs rather than comparing lengths.
-        matcher = difflib.SequenceMatcher(None, our_text, their_text)
+        matcher = difflib.SequenceMatcher(None, our_text, their_text, autojunk=False)
         covered = sum(block.size for block in matcher.get_matching_blocks())
         score = covered / len(our_text) if our_text else 0.0
         checked += 1
