@@ -17,7 +17,7 @@
 8. Phase 6 — Authentication & User Features
 9. Phase 7 — Frontend (Next.js + React)
 10. Phase 8 — Testing & Quality Assurance
-11. Phase 9 — Deployment on Hetzner VPS
+11. Phase 9 — Deployment on Hostinger VPS
 12. Phase 10 — Future Enhancements & Content Updates
 13. Cost Estimation
 14. Risk & Mitigation
