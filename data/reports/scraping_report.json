@@ -1,0 +1,184 @@
+{
+  "sources": [
+    {
+      "source": "wisdomlib",
+      "chapters_scraped": 142,
+      "distinct_chapters": 120,
+      "verses": 8000,
+      "word_count": 375486,
+      "checks": [
+        {
+          "check": "All 8 Sthanas scraped",
+          "passed": true,
+          "detail": "found 8"
+        },
+        {
+          "check": "All 120 chapters present",
+          "passed": true,
+          "detail": "found 120"
+        },
+        {
+          "check": "  Sutrasthana: 30 chapters",
+          "passed": true,
+          "detail": "found 30"
+        },
+        {
+          "check": "  Nidanasthana: 8 chapters",
+          "passed": true,
+          "detail": "found 8"
+        },
+        {
+          "check": "  Vimanasthana: 8 chapters",
+          "passed": true,
+          "detail": "found 8"
+        },
+        {
+          "check": "  Sharirasthana: 8 chapters",
+          "passed": true,
+          "detail": "found 8"
+        },
+        {
+          "check": "  Indriyasthana: 12 chapters",
+          "passed": true,
+          "detail": "found 12"
+        },
+        {
+          "check": "  Chikitsasthana: 30 chapters",
+          "passed": true,
+          "detail": "found 30"
+        },
+        {
+          "check": "  Kalpasthana: 12 chapters",
+          "passed": true,
+          "detail": "found 12"
+        },
+        {
+          "check": "  Siddhisthana: 12 chapters",
+          "passed": true,
+          "detail": "found 12"
+        },
+        {
+          "check": "No empty chapters",
+          "passed": true,
+          "detail": "0 empty: []"
+        },
+        {
+          "check": "Text present for every verse",
+          "passed": true,
+          "detail": "0 of 8000 verses have no text"
+        },
+        {
+          "check": "No HTML artifacts in text",
+          "passed": true,
+          "detail": "0 blocks: []"
+        },
+        {
+          "check": "Every verse carries a number",
+          "passed": true,
+          "detail": "0 of 8000 unnumbered"
+        },
+        {
+          "check": "Word count in 300,000-600,000",
+          "passed": true,
+          "detail": "375,486 words"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "source": "carakaonline",
+      "chapters_scraped": 120,
+      "distinct_chapters": 120,
+      "verses": 4550,
+      "word_count": 318959,
+      "checks": [
+        {
+          "check": "All 8 Sthanas scraped",
+          "passed": true,
+          "detail": "found 8"
+        },
+        {
+          "check": "All 120 chapters present",
+          "passed": true,
+          "detail": "found 120"
+        },
+        {
+          "check": "  Sutrasthana: 30 chapters",
+          "passed": true,
+          "detail": "found 30"
+        },
+        {
+          "check": "  Nidanasthana: 8 chapters",
+          "passed": true,
+          "detail": "found 8"
+        },
+        {
+          "check": "  Vimanasthana: 8 chapters",
+          "passed": true,
+          "detail": "found 8"
+        },
+        {
+          "check": "  Sharirasthana: 8 chapters",
+          "passed": true,
+          "detail": "found 8"
+        },
+        {
+          "check": "  Indriyasthana: 12 chapters",
+          "passed": true,
+          "detail": "found 12"
+        },
+        {
+          "check": "  Chikitsasthana: 30 chapters",
+          "passed": true,
+          "detail": "found 30"
+        },
+        {
+          "check": "  Kalpasthana: 12 chapters",
+          "passed": true,
+          "detail": "found 12"
+        },
+        {
+          "check": "  Siddhisthana: 12 chapters",
+          "passed": true,
+          "detail": "found 12"
+        },
+        {
+          "check": "No empty chapters",
+          "passed": true,
+          "detail": "0 empty: []"
+        },
+        {
+          "check": "Text present for every verse",
+          "passed": true,
+          "detail": "0 of 4550 verses have no text"
+        },
+        {
+          "check": "Sanskrit present for >=90% of shlokas",
+          "passed": true,
+          "detail": "4467/4550 = 98.2%"
+        },
+        {
+          "check": "Devanagari is NFC normalized",
+          "passed": true,
+          "detail": "0 not normalized"
+        },
+        {
+          "check": "No HTML artifacts in text",
+          "passed": true,
+          "detail": "0 blocks: []"
+        },
+        {
+          "check": "Every verse carries a number",
+          "passed": true,
+          "detail": "0 of 4550 unnumbered"
+        },
+        {
+          "check": "Word count in 300,000-600,000",
+          "passed": true,
+          "detail": "318,959 words"
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

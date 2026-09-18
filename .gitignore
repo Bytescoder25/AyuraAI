@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Charaka project
+.venv/
+# scrapers/httpcache/
+# data/raw/
+# data/processed/

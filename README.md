@@ -1,2 +1,69 @@
 # AyuraAI
-it's charak sanhita AI.
+
+A Charaka Samhita RAG agent — answers questions about Ayurveda grounded in the
+text itself, with citations down to Sthana, chapter and verse.
+
+See [project-plan.md](project-plan.md) for the full ten-phase plan and
+[decisions.md](decisions.md) for the locked-in stack.
+
+## Status
+
+| Phase | Scope | State |
+|-------|-------------------------------|-------------|
+| 1 | Data collection (scraping) | complete |
+| 2 | Processing & chunking | not started |
+| 3 | Embedding & database | not started |
+| 4 | RAG backend (FastAPI) | not started |
+| 5 | Multilingual support | not started |
+| 6 | Auth & user features | not started |
+| 7 | Frontend (Next.js) | not started |
+| 8 | Testing & QA | not started |
+| 9 | Deployment | not started |
+
+## Phase 1 — Scraping
+
+Two sources, one Scrapy project:
+
+| Spider | Source | Yields |
+|-----------------|-------------------------------|---------------------------------------|
+| `wisdomlib` | wisdomlib.org (static HTML) | English translation, all 120 chapters |
+| `carakaonline` | carakasamhitaonline.com (MediaWiki API) | Devanagari + IAST + English |
+
+### Setup
+
+```bash
+uv venv --python 3.12 .venv
+uv pip install --python .venv/bin/python -r scrapers/requirements.txt
+```
+
+### Run
+
+```bash
+cd scrapers
+../.venv/bin/scrapy crawl wisdomlib      # ~150 pages, 3s delay, ~10 min
+../.venv/bin/scrapy crawl carakaonline   # 120 chapters via api.php
+
+../.venv/bin/python verify_scrape.py            # Phase 1 checklist -> data/reports/
+../.venv/bin/python verify_sanskrit_niimh.py   # Sanskrit cross-check (section 3.3)
+```
+
+`verify_scrape.py` runs the plan's section 3.5 checklist over `data/raw/` and
+exits non-zero if anything fails.
+
+`verify_sanskrit_niimh.py` samples shlokas and compares them against
+[NIIMH e-Caraka](https://niimh.nic.in/ebooks/ecaraka/), an independent edition
+published by the National Institute of Indian Medical Heritage, so a typo in our
+only Sanskrit source cannot pass unnoticed. NIIMH serves its text as ITRANS in
+hidden elements (in a dialect of its own) and renders the Devanagari in the
+browser, so the script transliterates server-side instead. It reports coverage
+per shloka and flags anything under 98% — **it does not decide who is correct**.
+Sanskrit recensions legitimately differ, so a flagged line needs a human to say
+whether it is a scraping bug or a variant reading.
+
+Both crawls obey `robots.txt`, send a descriptive User-Agent and rate-limit to
+one request every three seconds. Output lands in `data/raw/<source>/`, one JSON
+file per chapter (`sutrasthana_ch01.json`). WisdomLib splits two Sutrasthana
+chapters over several pages (27a-27l, 30a-30b), so its filenames carry that
+part letter; both sources still cover the same 120 logical chapters.
+
+While developing a parser, add `-s HTTPCACHE_ENABLED=1` to avoid re-fetching.

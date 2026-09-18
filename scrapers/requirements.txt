@@ -1,0 +1,8 @@
+# Phase 1 — Data Collection
+Scrapy>=2.11
+lxml>=5.0
+w3lib>=2.1
+itemadapter>=0.8
+
+# Sanskrit cross-check against NIIMH e-Caraka (verify_sanskrit_niimh.py)
+indic-transliteration>=2.3

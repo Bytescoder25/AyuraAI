@@ -1,0 +1,158 @@
+#!/usr/bin/env python3
+"""Phase 1 verification — run the scraping checklist over data/raw/.
+
+    python scrapers/verify_scrape.py
+
+Writes data/reports/scraping_report.json and prints a pass/fail checklist.
+Exit code 1 if any check fails.
+"""
+
+import json
+import re
+import sys
+import unicodedata
+from collections import defaultdict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from charaka_scraper.constants import STHANA_CHAPTERS, TOTAL_CHAPTERS  # noqa: E402
+from charaka_scraper.textutils import has_devanagari  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
+RAW = ROOT / "data" / "raw"
+REPORTS = ROOT / "data" / "reports"
+
+HTML_ARTIFACT_RE = re.compile(r"<[a-z/][^>]*>|&[a-z]{2,6};|&#\d+;", re.I)
+WORD_COUNT_RANGE = (300_000, 600_000)
+
+
+def load(source: str) -> list[dict]:
+    directory = RAW / source
+    if not directory.exists():
+        return []
+    return [json.loads(path.read_text(encoding="utf-8")) for path in sorted(directory.glob("*.json"))]
+
+
+def entries_of(chapter: dict) -> list[dict]:
+    return chapter.get("content") or chapter.get("shlokas") or []
+
+
+def text_of(entry: dict) -> str:
+    return entry.get("text") or entry.get("english") or ""
+
+
+def check_source(source: str, chapters: list[dict]) -> dict:
+    """Run every checklist item for one source and return its results."""
+    checks: list[tuple[str, bool, str]] = []
+
+    by_sthana: dict[str, set[int]] = defaultdict(set)
+    for chapter in chapters:
+        by_sthana[chapter["sthana"]].add(chapter["chapter_number"])
+
+    checks.append(("All 8 Sthanas scraped", len(by_sthana) == 8, f"found {len(by_sthana)}"))
+
+    total = sum(len(numbers) for numbers in by_sthana.values())
+    checks.append((f"All {TOTAL_CHAPTERS} chapters present", total == TOTAL_CHAPTERS, f"found {total}"))
+
+    for sthana, expected in STHANA_CHAPTERS.items():
+        got = len(by_sthana.get(sthana, ()))
+        missing = sorted(set(range(1, expected + 1)) - by_sthana.get(sthana, set()))
+        checks.append((
+            f"  {sthana}: {expected} chapters",
+            got == expected,
+            f"found {got}" + (f", missing {missing}" if missing else ""),
+        ))
+
+    empty = [
+        f"{c['sthana']} ch{c['chapter_number']}{c.get('chapter_part') or ''}"
+        for c in chapters
+        if not entries_of(c)
+    ]
+    checks.append(("No empty chapters", not empty, f"{len(empty)} empty: {empty[:5]}"))
+
+    entries = [entry for chapter in chapters for entry in entries_of(chapter)]
+
+    missing_english = sum(1 for entry in entries if not text_of(entry).strip())
+    checks.append((
+        "Text present for every verse",
+        missing_english == 0,
+        f"{missing_english} of {len(entries)} verses have no text",
+    ))
+
+    if any("shlokas" in chapter for chapter in chapters):
+        with_sanskrit = sum(1 for entry in entries if has_devanagari(entry.get("sanskrit", "")))
+        ratio = with_sanskrit / len(entries) if entries else 0
+        checks.append((
+            "Sanskrit present for >=90% of shlokas",
+            ratio >= 0.9,
+            f"{with_sanskrit}/{len(entries)} = {ratio:.1%}",
+        ))
+
+        unnormalised = sum(
+            1 for entry in entries
+            if entry.get("sanskrit") and unicodedata.normalize("NFC", entry["sanskrit"]) != entry["sanskrit"]
+        )
+        checks.append(("Devanagari is NFC normalized", unnormalised == 0, f"{unnormalised} not normalized"))
+
+    artifacts = [
+        f"{chapter['sthana']} ch{chapter['chapter_number']}"
+        for chapter in chapters
+        for entry in entries_of(chapter)
+        if HTML_ARTIFACT_RE.search(text_of(entry) or entry.get("sanskrit", ""))
+    ]
+    checks.append(("No HTML artifacts in text", not artifacts, f"{len(artifacts)} blocks: {artifacts[:5]}"))
+
+    unnumbered = sum(1 for entry in entries if not (entry.get("verse_number") or entry.get("shloka_number")))
+    checks.append((
+        "Every verse carries a number",
+        unnumbered == 0,
+        f"{unnumbered} of {len(entries)} unnumbered",
+    ))
+
+    words = sum(chapter.get("word_count", 0) for chapter in chapters)
+    low, high = WORD_COUNT_RANGE
+    checks.append((f"Word count in {low:,}-{high:,}", low <= words <= high, f"{words:,} words"))
+
+    return {
+        "source": source,
+        "chapters_scraped": len(chapters),
+        "distinct_chapters": total,
+        "verses": len(entries),
+        "word_count": words,
+        "checks": [{"check": name, "passed": ok, "detail": detail} for name, ok, detail in checks],
+        "passed": all(ok for _, ok, _ in checks),
+    }
+
+
+def main() -> int:
+    report = {"sources": []}
+    all_passed = True
+
+    for source in ("wisdomlib", "carakaonline"):
+        chapters = load(source)
+        print(f"\n=== {source} — {len(chapters)} files ===")
+        if not chapters:
+            print("  no data scraped yet")
+            all_passed = False
+            report["sources"].append({"source": source, "passed": False, "checks": []})
+            continue
+
+        result = check_source(source, chapters)
+        for check in result["checks"]:
+            mark = "PASS" if check["passed"] else "FAIL"
+            print(f"  [{mark}] {check['check']:<42} {check['detail']}")
+        all_passed &= result["passed"]
+        report["sources"].append(result)
+
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    (REPORTS / "scraping_report.json").write_text(
+        json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    print(f"\nReport written to {REPORTS / 'scraping_report.json'}")
+    print("RESULT:", "all checks passed" if all_passed else "some checks failed")
+    return 0 if all_passed else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
