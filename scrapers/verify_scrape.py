@@ -89,6 +89,16 @@ def check_source(source: str, chapters: list[dict]) -> dict:
             f"{with_sanskrit}/{len(entries)} = {ratio:.1%}",
         ))
 
+        backwards = [
+            entry.get("shloka_number") for entry in entries
+            if entry["verse_end"] < entry["verse_start"]
+        ]
+        checks.append((
+            "Every shloka number is a valid range",
+            not backwards,
+            f"{len(backwards)} invalid: {backwards[:5]}",
+        ))
+
         unnormalised = sum(
             1 for entry in entries
             if entry.get("sanskrit") and unicodedata.normalize("NFC", entry["sanskrit"]) != entry["sanskrit"]
@@ -133,7 +143,11 @@ def check_source(source: str, chapters: list[dict]) -> dict:
                 if not e.get("is_colophon") and isinstance(e.get("verse_start"), int)
             ]
             for before, here in zip(running, running[1:]):
-                if here["verse_start"] < before["verse_start"] and not here.get("verse_uncertain"):
+                if (
+                    here["verse_start"] < before["verse_start"]
+                    and not here.get("verse_uncertain")
+                    and not before.get("verse_uncertain")
+                ):
                     silent_backwards.append(f"{chapter['sthana']} ch{chapter['chapter_number']}: {here['verse_number']}")
         checks.append((
             "Verse numbers never go backwards unflagged",

@@ -43,6 +43,7 @@ cd scrapers
 ../.venv/bin/scrapy crawl wisdomlib      # ~150 pages, 3s delay, ~10 min
 ../.venv/bin/scrapy crawl carakaonline   # 120 chapters via api.php
 
+../.venv/bin/python resolve_uncertain_verses.py # settle doubtful English verse numbers
 ../.venv/bin/python verify_scrape.py            # Phase 1 checklist -> data/reports/
 ../.venv/bin/python verify_sanskrit_niimh.py   # Sanskrit cross-check (section 3.3)
 ```

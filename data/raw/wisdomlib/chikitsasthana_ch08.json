@@ -631,16 +631,17 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "103-110",
+      "verse_number": "106-110",
       "text": "Decoct 4 tolas each of Cretan prickly clover, small caltrops, the tetrad of drags called Parnis, sida and trailing rungia, in ten times the quantity of water. When it is reduced to one tenth of its quantity, the solution should be filtered and a medicated ghee prepared by adding to this solution the paste of one tola each of zedoary, orris root, long pepper, zalil, feather foil, chiretta, kurchi seeds, and Indian sarsaparilla, and 64 tolas of ghee and double this quantity of milk. This ghee is curative of fever, burning, giddiness, cough, pain in the head, sides of the chest, and shoulder region, thirst, vomiting and diarrhea.",
       "section": "Tested Recipes",
-      "verse_start": 103,
+      "verse_start": 106,
       "verse_end": 110,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "103-110",
-      "label_note": "number goes backwards on the website and could not be repaired from this source"
+      "label_note": "number out of sequence on the website; matched to CarakaSamhitaOnline verse 106-110",
+      "verse_confirmed": true
     },
     {
       "verse_number": "111-113",

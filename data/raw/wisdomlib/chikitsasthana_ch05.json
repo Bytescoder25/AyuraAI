@@ -993,16 +993,17 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "123-129",
+      "verse_number": "128-129",
       "text": "Decoct eight tolas of zalil in 128 tolas of water and when it is reduced to one eighth its quantity, filter it. One should take this with equal amount of warm milk and after taking the draught, one should drink as much warm milk as one can digest. The morbid matter being eliminated by this draught of milk, the Pitta Gulma. gets ah dated.",
       "section": "Barley-meal and other Recipes",
-      "verse_start": 123,
+      "verse_start": 128,
       "verse_end": 129,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "123-129",
-      "label_note": "number goes backwards on the website and could not be repaired from this source"
+      "label_note": "number out of sequence on the website; matched to CarakaSamhitaOnline verse 128-129",
+      "verse_confirmed": true
     },
     {
       "verse_number": "130",

@@ -195,11 +195,27 @@ def _display(verse: dict) -> str:
     return f"{label}-{part}" if part else label
 
 
+def parse_labels(verses: list[dict]) -> None:
+    """Pass 1 only: read each label into verse_start / verse_end / verse_part.
+
+    Safe for CarakaOnline, whose chapters legitimately restart their numbering
+    (Chikitsasthana 1 and 2 hold four quarters, each starting again at 1), so
+    the ordering passes of ``normalise_labels`` must not run there.
+    """
+    _read_labels(verses)
+    for verse in verses:
+        if "label_note" in verse:
+            verse["verse_number"] = _display(verse)
+
+
 def normalise_labels(verses: list[dict]) -> None:
     """Add verse_start / verse_end / verse_part / is_colophon, in place."""
-    labels = [v.get("verse_number") or "" for v in verses]
+    _read_labels(verses)
+    _mark_and_repair(verses)
 
-    # Pass 1
+
+def _read_labels(verses: list[dict]) -> None:
+    labels = [v.get("verse_number") or "" for v in verses]
     previous_end = 0
     for index, verse in enumerate(verses):
         prev_numbers = _numbers(labels[index - 1]) if index else []
@@ -218,6 +234,8 @@ def normalise_labels(verses: list[dict]) -> None:
         if verse["verse_end"]:
             previous_end = max(previous_end, verse["verse_end"])
 
+
+def _mark_and_repair(verses: list[dict]) -> None:
     # Pass 2
     for verse in verses:
         verse["is_colophon"] = _is_colophon(verse.get("text"))

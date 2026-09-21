@@ -259,16 +259,17 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "1",
+      "verse_number": "25-26",
       "text": "Mutraukasada [mūtraukasāda] (Dense urine); 2. Mutrajathara [mūtrajaṭhara] (uro-celioncus); 3 Kricchra [kṛcchra] (dysuria); 4. Mutrotsanga [mūtrotsaṅga] (Residual urination); 5. Samkshaya [saṃkṣaya] (Suppression of urine); 6 Mutratita [mūtrātīta] (Delayed Micturition); 7. Vatashthila [vātāṣṭhīlā] (Stone hard tumor); 8. Vatabasti [vātabasti] (Vāta affection of the bladder); 9. Ushnamaruta [uṣṇamāruta] (Vāta-cum-Pitta condition); 10. Vatakundalika [vātakuṇḍalikā] (Circumgyratory Vāta in the bladder); 11. Raktagranthi (Blood tumor); 12. Vidghata [viḍghāta] (Fecal fistula); 13. Bastikundala [bastikuṇḍala] (circular distension of the bladder).\nHear now the symptoms of each of them.",
       "section": "Pathology and Treatment of Vital Affections",
-      "verse_start": 1,
-      "verse_end": 1,
+      "verse_start": 25,
+      "verse_end": 26,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "1",
-      "label_note": "number goes backwards on the website and could not be repaired from this source"
+      "label_note": "number out of sequence on the website; matched to CarakaSamhitaOnline verse 25-26",
+      "verse_confirmed": true
     },
     {
       "verse_number": "27-28",

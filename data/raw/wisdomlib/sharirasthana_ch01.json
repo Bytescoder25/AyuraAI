@@ -429,16 +429,17 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "53",
+      "verse_number": "56-57",
       "text": "The instruments are the mind, the understanding, the five cognitive and the five conative organs. When these associate with the doer or the self, then action, sensation and understanding result.",
       "section": "The origin of individual",
-      "verse_start": 53,
-      "verse_end": 53,
+      "verse_start": 56,
+      "verse_end": 57,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "53",
-      "label_note": "number goes backwards on the website and could not be repaired from this source"
+      "label_note": "number out of sequence on the website; matched to CarakaSamhitaOnline verse 56-57",
+      "verse_confirmed": true
     },
     {
       "verse_number": "57",

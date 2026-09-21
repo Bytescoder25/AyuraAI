@@ -90,7 +90,7 @@
         {
           "check": "Website label typos repaired or flagged",
           "passed": true,
-          "detail": "47 repaired, 14 flagged uncertain (see label_note)"
+          "detail": "54 repaired, 10 flagged uncertain (see label_note)"
         },
         {
           "check": "Word count in 300,000-600,000",
@@ -170,7 +170,12 @@
         {
           "check": "Sanskrit present for >=90% of shlokas",
           "passed": true,
-          "detail": "4467/4550 = 98.2%"
+          "detail": "4471/4550 = 98.3%"
+        },
+        {
+          "check": "Every shloka number is a valid range",
+          "passed": true,
+          "detail": "0 invalid: []"
         },
         {
           "check": "Devanagari is NFC normalized",

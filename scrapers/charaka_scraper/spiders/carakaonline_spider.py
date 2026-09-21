@@ -25,6 +25,7 @@ from parsel import Selector
 from charaka_scraper.constants import normalize_sthana, STHANA_NUMBER
 from charaka_scraper.items import CarakaOnlineChapterItem
 from charaka_scraper.textutils import clean_text, has_devanagari, strip_tags, word_count
+from charaka_scraper.verse_numbers import parse_labels
 
 API = "https://www.carakasamhitaonline.com/api.php"
 PAGE_URL = "https://www.carakasamhitaonline.com/index.php?title="
@@ -253,8 +254,7 @@ class CarakaOnlineSpider(scrapy.Spider):
                     pending_tables = []
                 entries.append(
                     {
-                        "verse_start": verse_range[0],
-                        "verse_end": verse_range[1],
+                        "verse_number": marker.group(1),
                         "english": body,
                         "section": section,
                     }
@@ -263,7 +263,21 @@ class CarakaOnlineSpider(scrapy.Spider):
         if pending_tables and entries:  # a trailing table belongs to the last verse
             entries[-1]["english"] += "\n" + "\n".join(pending_tables)
 
-        return [self._assemble(entry, sanskrit_by_verse) for entry in entries]
+        # "135-36" is 135-136 and "7-1" is verse 7, part 1; read naively both run
+        # backwards and match no Sanskrit. Only the label-reading pass is used:
+        # these chapters legitimately restart their numbering.
+        parse_labels(entries)
+
+        shlokas, sanskrit_given = [], set()
+        for entry in entries:
+            shloka = self._assemble(entry, sanskrit_by_verse)
+            if entry["verse_part"]:
+                # Parts of one verse share its Sanskrit; attach it to the first.
+                if entry["verse_start"] in sanskrit_given:
+                    shloka["sanskrit"] = shloka["transliteration"] = ""
+                sanskrit_given.add(entry["verse_start"])
+            shlokas.append(shloka)
+        return shlokas
 
     def _assemble(self, entry, sanskrit_by_verse):
         """Attach every Sanskrit shloka covering this translation's verse range."""
@@ -276,11 +290,13 @@ class CarakaOnlineSpider(scrapy.Spider):
             sanskrit_parts.append(found["sanskrit"])
             translit_parts.append(found["transliteration"])
 
-        start, end = entry["verse_start"], entry["verse_end"]
+        start, end, part = entry["verse_start"], entry["verse_end"], entry["verse_part"]
+        label = str(start) if start == end else f"{start}-{end}"
         return {
-            "shloka_number": str(start) if start == end else f"{start}-{end}",
+            "shloka_number": f"{label}-{part}" if part else label,
             "verse_start": start,
             "verse_end": end,
+            "verse_part": part,
             "sanskrit": "\n".join(p for p in sanskrit_parts if p),
             "transliteration": "\n".join(p for p in translit_parts if p),
             "english": entry["english"],

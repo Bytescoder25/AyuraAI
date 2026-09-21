@@ -459,16 +459,17 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "23",
+      "verse_number": "26",
       "text": "Similarly, the fetus of a woman who is riven to observances of fasts and austerities, to mal-nutrition, to avoidance of unctuous articles and to indulge [???] that have been mentioned as provocative of Vata, will not develop, being [d??ed] nourishment. Such a fetus [will][?] tarry overlong and will not quicken. To this is given the name 'Nagodara [nāgodara]' (elephantine gestation).",
       "section": "The Nature of elephantine gestation",
-      "verse_start": 23,
-      "verse_end": 23,
+      "verse_start": 26,
+      "verse_end": 26,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "23",
-      "label_note": "number goes backwards on the website and could not be repaired from this source"
+      "label_note": "number out of sequence on the website; matched to CarakaSamhitaOnline verse 26",
+      "verse_confirmed": true
     },
     {
       "verse_number": "24-27",
@@ -478,7 +479,9 @@
       "verse_end": 27,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": true,
+      "source_label": "24-27",
+      "label_note": "number out of sequence on the website; its neighbour is confirmed by CarakaSamhitaOnline, so this one is the typo"
     },
     {
       "verse_number": "28",

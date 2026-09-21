@@ -236,7 +236,9 @@
       "verse_end": 29,
       "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": true,
+      "source_label": "29-1",
+      "label_note": "number out of sequence on the website; its neighbour is confirmed by CarakaSamhitaOnline, so this one is the typo"
     },
     {
       "verse_number": "20-2",
@@ -246,9 +248,10 @@
       "verse_end": 20,
       "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "20-2",
-      "label_note": "number goes backwards on the website and could not be repaired from this source"
+      "label_note": "number confirmed by CarakaSamhitaOnline verse 19-20",
+      "verse_confirmed": true
     },
     {
       "verse_number": "29",
@@ -258,7 +261,9 @@
       "verse_end": 29,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": true,
+      "source_label": "29",
+      "label_note": "number out of sequence on the website; its neighbour is confirmed by CarakaSamhitaOnline, so this one is the typo"
     },
     {
       "verse_number": "21",
@@ -268,9 +273,10 @@
       "verse_end": 21,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "21",
-      "label_note": "number goes backwards on the website and could not be repaired from this source"
+      "label_note": "number confirmed by CarakaSamhitaOnline verse 21",
+      "verse_confirmed": true
     },
     {
       "verse_number": "22",
