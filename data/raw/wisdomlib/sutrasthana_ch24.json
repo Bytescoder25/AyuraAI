@@ -5,7 +5,7 @@
   "chapter_number": 24,
   "chapter_title": "The Blood derived through Systematic Regimen (Vidhi-shonita)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627534.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -359,10 +359,20 @@
     },
     {
       "verse_number": "57",
-      "text": "Or a course of long pepper, or a course of white flowered lead-wort with milk, or a course of vitalizing drugs, or a course of the potted ghee of ten years' standing is recommended\n58 The diseases of intoxication and fainting get alleviated by the letting of blood as also by devotion to scriptures and to good and righteous men.\nHere are the two recapitulatory verses.",
+      "text": "Or a course of long pepper, or a course of white flowered lead-wort with milk, or a course of vitalizing drugs, or a course of the potted ghee of ten years' standing is recommended",
       "section": "Treatment of intoxication and Fainting",
       "verse_start": 57,
       "verse_end": 57,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "58",
+      "text": "The diseases of intoxication and fainting get alleviated by the letting of blood as also by devotion to scriptures and to good and righteous men.\nHere are the two recapitulatory verses.",
+      "section": "Treatment of intoxication and Fainting",
+      "verse_start": 58,
+      "verse_end": 58,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -408,14 +418,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 40,
-  "word_count": 1679,
+  "total_verses": 41,
+  "word_count": 1678,
   "pages": [
     {
       "page": "-",
       "title": "The Blood derived through Systematic Regimen (Vidhi-shonita)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627534.html",
-      "verses": 40
+      "verses": 41
     }
   ]
 }

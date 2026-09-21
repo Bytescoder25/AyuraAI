@@ -1,0 +1,359 @@
+{
+  "sthana": "Kalpasthana",
+  "sthana_number": 7,
+  "chapter_number": 2,
+  "chapter_slug": "kalpasthana_ch02",
+  "chapter_title_english": "Pharmaceutical preparations of Jimutaka",
+  "chapter_title_english_alt": "The Pharmaceutics of Bristly luffa (jimutaka-kalpa)",
+  "chapter_title_sanskrit": "Jimutaka Kalpa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Jimutaka_Kalpa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083063.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Pharmaceutics of Bristly luffa (jimutaka-kalpa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083063.html",
+        "verses": 13
+      }
+    ],
+    "niimh": "https://niimh.nic.in/ebooks/ecaraka/",
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "kalpasthana_ch02_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो जीमूतककल्पं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātōjīmūtakakalpaṁvyākhyāsyāmaḥ॥1॥\niti ha smāhabhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Jeemutaka Kalpa\" (The pharmaceutics of Jimutaka).Thus said Lord Atreya [1-2]\nNote: Jeemutaka is Bristly luffa.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Pharmaceutics of Bristly luffa [jīmūtaka-jimutaka]\",\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.64,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "kalpasthana_ch02_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Synonyms and qualities",
+      "sanskrit": "कल्पं जीमूतकस्येमं फलपुष्पाश्रयं शुणु।\nगरागरी च वेणी च तथा स्याद्देवताडकः॥३॥",
+      "transliteration": "kalpaṁjīmūtakasyēmaṁphalapuṣpāśrayaṁśuṇu।\ngarāgarīcavēṇīcatathāsyāddēvatāḍakaḥ॥3॥",
+      "transliteration_generated": false,
+      "english": "Listen about of pharmaceutics of Jimutaka relating to its phala (fruit) and pushpa (flower).Garagari,Veni and Devatadaka are its synonyms.",
+      "english_source": "carakaonline",
+      "english_alt": "Listen to the exposition of the pharmaceutics of bristly luffa [jīmūtaka], making use of its fruit and blossom. Garagari [garāgarī], Veni [veṇī] and Devatadaka [devatāḍaka] are its synonyms.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.54,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "kalpasthana_ch02_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Synonyms and qualities",
+      "sanskrit": "जीमूतकं त्रिदोषघ्नं यथास्वौषधकल्पितम्।\nप्रयोक्तव्यं ज्वरश्वासहिक्काद्येष्वामयेषु च॥४॥",
+      "transliteration": "jīmūtakaṁtridōṣaghnaṁyathāsvauṣadhakalpitam।\nprayōktavyaṁjvaraśvāsahikkādyēṣvāmayēṣuca॥4॥",
+      "transliteration_generated": false,
+      "english": "Jimutaka when administered with appropriate drugs cures diseases caused by all the three dosha. It is useful in fever, dyspnea, hiccup and similar other disorders.",
+      "english_source": "carakaonline",
+      "english_alt": "Bristly luffa is curative of each of the three morbid humors when combined with appropriate adjuvants. It should be administered in fever, dyspnea, hiccup and similar other disorders",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "kalpasthana_ch02_v005-007",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 7,
+      "verse_label": "5-7",
+      "section": "Various Preparations",
+      "sanskrit": "यथोक्तगुणयुक्तानां देशजानां यथाविधि।\nपयः पुष्पेऽस्य, निर्वृत्ते फले पेया पयस्कृता॥५॥\nलोमशे क्षीरसन्तानं, दध्युत्तरमलोमशे।\nशृते पयसि दध्यम्लं जातं हरितपाण्डुके॥६॥\nजीर्णानां च सुशुष्काणां न्यस्तानां भाजने शुचौ।\nचूर्णस्य पयसा शुक्तिं वातपित्तार्दितः पिबेत्॥७॥",
+      "transliteration": "yathōktaguṇayuktānāṁdēśajānāṁyathāvidhi।\npayaḥpuṣpē'sya, nirvr̥ttēphalēpēyāpayaskr̥tā॥5॥\nlōmaśēkṣīrasantānaṁ, dadhyuttaramalōmaśē।\nśr̥tēpayasidadhyamlaṁjātaṁharitapāṇḍukē॥6॥\njīrṇānāṁcasuśuṣkāṇāṁnyastānāṁbhājanēśucau।\ncūrṇasyapayasāśuktiṁvātapittārditaḥpibēt॥7॥",
+      "transliteration_generated": false,
+      "english": "Jimutaka endowed with all attributes, growing in appropriate land should be collected according to the prescribed procedures as described in earlier chapter(Madanaphala kalpa 1:9,10,14).\nMilk should be prepared with its flowers, milky gruel with freshly appeared fruits, milk cream with hairy fruits, curd with non hairy one and sour curd from milk boiled with the pale green fruit. Fully matured fruit is dried, powdered well and kept in a clean container. One suffering from ailments caused by vata and pitta should take one shukti (20 gm) of this preparation.",
+      "english_source": "carakaonline",
+      "english_alt": "Select the bristly luffa [jimutaka] growing in the most favourable land and endowed with the best quality, as already described. Milk should be prepared from its flowers. Milk-gruel from its fresh fruits, the cream of milk from its hairy fruits, the cream of curds from its fruits whose hair have fallen, sour curds from the milk prepared with greenish yellow fruits, the powder of old and well dried fruits kept in a clear vessel should be taken with milk, in the dose of two tolas by a person afflicted with Vata and Pitta.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5-7"
+        ],
+        "wisdomlib": [
+          "5-7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 89
+    },
+    {
+      "passage_id": "kalpasthana_ch02_v008-009",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 9,
+      "verse_label": "8-9",
+      "section": "Various Preparations",
+      "sanskrit": "आसुत्य च सुरामण्डे मृदित्वा प्रस्रुतं पिबेत्।\nकफजेऽरोचके कासे पाण्डुरोगे सयक्ष्मणि॥८॥\nद्वे चापोथ्याथवा त्रीणि गुडूच्या मधुकस्य वा।\nकोविदारादिकानां वा निम्बस्य कुटजस्य वा॥९॥\nएकैकस्य कषायेण पित्तश्लेष्मज्वरार्दितः।११।",
+      "transliteration": "āsutyacasurāmaṇḍēmr̥ditvāprasrutaṁpibēt।\nkaphajē'rōcakēkāsēpāṇḍurōgēsayakṣmaṇi॥8॥\ndvēcāpōthyāthavātrīṇiguḍūcyāmadhukasyavā।\nkōvidārādikānāṁvānimbasyakuṭajasyavā॥9॥\nēkaikasyakaṣāyēṇa pittaślēṣmajvarārditaḥ।11।",
+      "transliteration_generated": false,
+      "english": "The fruits of Jimutaka should be macerated in sura -manda (the supernatant part of alcohol) overnight. Thereafter it is stirred and the juice is strained. It can be taken in anorexia due to kapha, cough, anemia and wasting diseases.\nTwo or three fruits of bristly luffa should be squeezed and put into the decoction of either Guduchi, Yashti, Kovidara, Karbudara, Nipa, Vidula, Bimbi, Shanpushpi,Sadapushpi, Apamarga,Nimba or Kutaja and should be kept overnight. It should then be strained and taken as potion in the manner already described in madanaphala kalpa.",
+      "english_source": "carakaonline",
+      "english_alt": "The fruits should be crushed and macerated with the supernatant part of Sura wine (and the juice strained). It should be taken as potion in Kapha-disorders, anorexia, cough, anemia and consumption.\n\nTwo or three fruits of bristly luffa should be crushed and put into the decoction of either guduch, liquorice, variegated mountain ebony and other drugs of its group, neem or kurchi and well macerated. It should then be strained and taken as potion in the manner already described in the case of the emetic nut.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8-9"
+        ],
+        "wisdomlib": [
+          "8",
+          "9-9½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.51,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "8-9",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 89
+    },
+    {
+      "passage_id": "kalpasthana_ch02_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Various Preparations",
+      "sanskrit": "कषायेष्वासुतं पूत्वा तेनैव विधिना पिबेत्।\nअथवाऽऽरग्वधादीनां सप्तानां पूर्ववत् पिबेत्॥१०॥",
+      "transliteration": "kaṣāyēṣvāsutaṁpūtvātēnaivavidhināpibēt।\nathavāragvadhādīnāṁsaptānāṁpūrvavatpibēt॥10॥",
+      "transliteration_generated": false,
+      "english": "Or the powder of Jimutaka may be taken with any one of the decoction of the Aragvadhadi seven drugs mentioned in Madanaphala kalpa i.e Aragwadha, Vrukshaka, Swadukantaka (Babbul or Gokshura), Patha, Patala, Gunja and Murva according to the procedure described in the previous chapter, by a person suffering from fever of Pitta and Kapha origin.",
+      "english_source": "carakaonline",
+      "english_alt": "Or, it may be taken with any one of the decoctions of the heptad of purging cassia and other drugs of its group, in the manner described in the previous chapter, by a person afflicted with fever of the Pitta and Kapha type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 55
+    },
+    {
+      "passage_id": "kalpasthana_ch02_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Various Preparations",
+      "sanskrit": "एकैकस्य कषायेण पित्तश्लेष्मज्वरार्दितः।११। मात्राः स्युः फलवच्चाष्टौ कोलमात्रास्तु ता मताः॥११॥",
+      "transliteration": "ēkaikasya kaṣāyēṇa pittaślēṣmajvarārditaḥ।11। mātrāḥ syuḥ phalavaccāṣṭau kōlamātrāstu tā matāḥ॥11॥",
+      "transliteration_generated": true,
+      "english": "The preparation of pills are the same as in the case of the emetic nut i.e., eight in number; only the size of the pill is to be that of the jujube.",
+      "english_source": "wisdomlib",
+      "english_alt": null,
+      "english_alt_source": null,
+      "sanskrit_source": "niimh",
+      "source_labels": {
+        "wisdomlib": [
+          "11"
+        ],
+        "niimh": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "single_translation",
+      "alignment_score": null,
+      "notes": [
+        {
+          "source": "niimh",
+          "label": "11",
+          "note": "Sanskrit from niimh, checked against [10, 12]"
+        }
+      ],
+      "word_count": 32
+    },
+    {
+      "passage_id": "kalpasthana_ch02_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Various Preparations",
+      "sanskrit": "जीवकर्षभकेक्षूणां शतावर्या रसेन वा।\nपित्तश्लेष्मज्वरे दद्याद्वातपित्तज्वरेऽथवा॥१२॥",
+      "transliteration": "jīvakarṣabhakēkṣūṇāṁśatāvaryārasēnavā।\npittaślēṣmajvarēdadyādvātapittajvarē'thavā॥12॥",
+      "transliteration_generated": false,
+      "english": "In fever due to Pitta -and-kapha or Vata-and-Pitta, the powder of Jimutaka should be administered with the juice of one of the four drugs viz. Jivaka, Rushabhaka, Ikshu or Shatavari.",
+      "english_source": "carakaonline",
+      "english_alt": "In fever due to Pitta-cum-Kapha or Vata-cum-Pitta, it should be administered, in the juices of Jivaka, Rishabhaka, sugar-cane or climbing asparagus.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "kalpasthana_ch02_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Various Preparations",
+      "sanskrit": "तथा जीमूतकक्षीरात् समुत्पन्नं पचेद्घृतम्।\nफलादीनां कषायेण श्रेष्ठं तद्वमनं मतम्॥१३॥",
+      "transliteration": "tathājīmūtakakṣīrātsamutpannaṁpacēdghr̥tam।\nphalādīnāṁkaṣāyēṇaśrēṣṭhaṁtadvamanaṁmatam॥13॥",
+      "transliteration_generated": false,
+      "english": "The ghee prepared (extracted directly or processed according to the procedure of snehakalpana) from the milk boiled with Jimutaka should be cooked with decoction of madanaphala etc. It is regarded as an excellent recipe for emesis.",
+      "english_source": "carakaonline",
+      "english_alt": "Similarly, the ghee obtained from the milk prepared with bristly luffa and cooked with the decoction of the emetic nut and other drugs of its group is regarded as an excellent emetic.\nHere are the two recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "kalpasthana_ch02_v014-015",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 15,
+      "verse_label": "14-15",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकौ-\nषट् क्षीरे मदिरामण्डे एको द्वादश चापरे।\nसप्त चारग्वधादीनां कषायेऽष्टौ च वर्तिषु॥१४॥\nजीवकादिषु चत्वारो घृतं चैकं प्रकीर्तितम्।\nकल्पे जीमूतकानां च योगास्त्रिंशन्नवाधिकाः॥१५॥",
+      "transliteration": "tatraślōkau-\nṣaṭkṣīrēmadirāmaṇḍēēkōdvādaśacāparē।\nsaptacāragvadhādīnāṁkaṣāyē'ṣṭaucavartiṣu॥14॥\njīvakādiṣucatvārōghr̥taṁcaikaṁprakīrtitam।\nkalpējīmūtakānāṁcayōgāstriṁśannavādhikāḥ॥15॥",
+      "transliteration_generated": false,
+      "english": "In summary,\nThere are the thirty nine preparations described in the Jimutaka Kalpa.\nSix preparation in milk, one in the suramanda (supernatant part of wine), twelve recipes prepared by boiling with decoctions of Guduchi etc., seven in the decoction of the Aragvadha etc., eight recipes in the form of pills, four preparation in the juice of Jivaka etc. and one recipe of ghee -\nThus ends the second chapter of kalpa sthana dealing with the \"pharmaceutics of Jimutaka\" compiled by Agnivesa, redacted by Charaka, and reconstructed by Dridhabala, as it was unavailable.",
+      "english_source": "carakaonline",
+      "english_alt": "Six preparations in milk, one in the supernatant part of wine, twelve other preparations, seven in the decoction of the purging cassia and other drugs of its group, eight of pills, four preparations in the juice of Jivaka and other drugs of its group and one preparation of ghee-these are the thirty-nine preparations described in the pharmaceutics of bristly luffa [jimutaka].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14-15"
+        ],
+        "wisdomlib": [
+          "14-15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.6,
+      "notes": [],
+      "word_count": 92
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "2",
+      "sanskrit": null,
+      "english": "Thus in the Section on Pharmaceutics in the treatise compiled by Agnivesha and revised by Caraka, the second chapter entitled 'The Pharmaceutics of Bristly Luffa [jīmūtaka-jimutaka]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 10,
+    "verses": 15,
+    "both_english": 9,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 1,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 1,
+    "alignment_checked": 9,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 488,
+    "words_english_alt": 416
+  }
+}

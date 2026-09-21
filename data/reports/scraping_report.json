@@ -4,8 +4,8 @@
       "source": "wisdomlib",
       "chapters_scraped": 120,
       "distinct_chapters": 120,
-      "verses": 7997,
-      "word_count": 375489,
+      "verses": 8292,
+      "word_count": 375101,
       "checks": [
         {
           "check": "All 8 Sthanas scraped",
@@ -70,7 +70,7 @@
         {
           "check": "Text present for every verse",
           "passed": true,
-          "detail": "0 of 7997 verses have no text"
+          "detail": "0 of 8292 verses have no text"
         },
         {
           "check": "No HTML artifacts in text",
@@ -80,7 +80,7 @@
         {
           "check": "Every verse carries a number",
           "passed": true,
-          "detail": "0 of 7997 unnumbered"
+          "detail": "0 of 8292 unnumbered"
         },
         {
           "check": "Every verse number is a valid range",
@@ -95,12 +95,12 @@
         {
           "check": "Website label typos repaired or flagged",
           "passed": true,
-          "detail": "69 repaired, 0 flagged uncertain (see label_note)"
+          "detail": "85 repaired, 0 flagged uncertain (see label_note)"
         },
         {
           "check": "Word count in 300,000-600,000",
           "passed": true,
-          "detail": "375,489 words"
+          "detail": "375,101 words"
         }
       ],
       "passed": true
@@ -231,7 +231,7 @@
         {
           "check": "NIIMH only fills gaps",
           "passed": true,
-          "detail": "57 verses; 0 also on carakaonline: []"
+          "detail": "61 verses; 0 also on carakaonline: []"
         },
         {
           "check": "NIIMH fills checked against neighbours",

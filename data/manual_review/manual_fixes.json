@@ -77,6 +77,60 @@
       "id": "003",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/indriyasthana_ch01.json",
+      "chapter": "Indriyasthana 1",
+      "website_label": "27",
+      "current": {
+        "verse_start": 27,
+        "verse_end": 27
+      },
+      "why": "numbered past the end of the chapter: NIIMH's last verse is 26",
+      "verse_before": "26: Whatever other pathological conditions of complexion and voice [varna-svara] are seen in a patient, wasted of strength a",
+      "text": "Thus have been declared the signs and symptoms of fatal prognosis in the subject of complexion and voice [varna-svara]. He, who knows these thoroughly, well will not be confused in the art of prognosis",
+      "verse_after": "1: Thus, in the Section on Sensorial Prognosis in the treatise compiled by Agnivesha and revised by Caraka, the first chapt",
+      "hint": null,
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083011.html",
+      "match": {
+        "label": "27",
+        "text_starts": "Thus have been declared the signs and symptoms of fatal prognosis in the subject"
+      },
+      "your_fix": {
+        "verse_start": 26,
+        "verse_end": 26
+      },
+      "decided_by": "user: the summary verse is 26 in the Sanskrit (CarakaOnline 26, NIIMH ends at 26)"
+    },
+    {
+      "id": "004",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/kalpasthana_ch12.json",
+      "chapter": "Kalpasthana 12",
+      "website_label": "108-107",
+      "current": {
+        "verse_start": 108,
+        "verse_end": 108
+      },
+      "why": "numbered past the end of the chapter: NIIMH's last verse is 107",
+      "verse_before": "105: The standard of measurement [mana] is said to be of two kinds, viz,, Kalinga and Magadha. Mensural experts regard the Ma",
+      "text": "The purpose of Pharmaceutics; the definition of the purificatory procedures; different aims in the use of each procedure; the qualities of clime etc., the qualities of emetic nut etc., and six hundred preparations; the purpose and the names of preparations and the characteristics of the strong, moderate and the mild types of preparations; the procedure with reference to the stage of disease, the t",
+      "verse_after": "12: Thus, in the Section on Pharmaceutics, in the treatise compiled by Agnivesha and revised by Caraka, the twelfth chapter ",
+      "hint": null,
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083073.html",
+      "match": {
+        "label": "108-107",
+        "text_starts": "The purpose of Pharmaceutics; the definition of the purificatory procedures; dif"
+      },
+      "your_fix": {
+        "verse_start": 106,
+        "verse_end": 107
+      },
+      "decided_by": "user: matches the Sanskrit (NIIMH ends at 107; previous verse is 105)"
+    },
+    {
+      "id": "005",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
       "file": "data/raw/wisdomlib/sharirasthana_ch02.json",
       "chapter": "Sharirasthana 2",
       "website_label": "27",
@@ -102,7 +156,7 @@
       "evidence": "Second half of CarakaOnline 26-27 (\"Out of these factors … past deeds\"); the website number is right"
     },
     {
-      "id": "004",
+      "id": "006",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/sharirasthana_ch08.json",
@@ -130,7 +184,7 @@
       "evidence": "Same as CarakaOnline 27: \"Now we shall expound the specific therapeutic courses…\""
     },
     {
-      "id": "005",
+      "id": "007",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/sutrasthana_ch19.json",
@@ -158,7 +212,7 @@
       "evidence": "The chapter summary = CarakaOnline 8-9 (\"Summing up the contents…\")"
     },
     {
-      "id": "006",
+      "id": "008",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/sutrasthana_ch28.json",
@@ -186,7 +240,7 @@
       "evidence": "Last line of the summary after 45, 46, 47 (CarakaOnline 45-48); NIIMH ends at 48"
     },
     {
-      "id": "007",
+      "id": "009",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/vimanasthana_ch03.json",
@@ -215,7 +269,7 @@
       "evidence": "A 9 typed for a 0: sits between 19 and 20-2 (confirmed by CarakaOnline 19-20)"
     },
     {
-      "id": "008",
+      "id": "010",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/vimanasthana_ch03.json",
@@ -243,7 +297,7 @@
       "evidence": "A 9 typed for a 0: after 20-2 and before 21, WisdomLib writes a verse's parts, then the verse"
     },
     {
-      "id": "009",
+      "id": "011",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
@@ -271,7 +325,7 @@
       "evidence": "\"…मत्स्यशकलोपमम्… तदेककुष्ठ\" is in NIIMH verse 21; first half of 21 (charmakhya is the second)"
     },
     {
-      "id": "010",
+      "id": "012",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
@@ -299,7 +353,7 @@
       "evidence": "\"श्यावं किणखरस्पर्शं…\" is in NIIMH verse 22; first half of 22 (vaipadika is the second)"
     },
     {
-      "id": "011",
+      "id": "013",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
@@ -327,7 +381,7 @@
       "evidence": "First of the eight types of insanity in prose verse 20 (the other seven are 20-1 … 20-7)"
     },
     {
-      "id": "012",
+      "id": "014",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/sutrasthana_ch29.json",
@@ -354,60 +408,6 @@
       },
       "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
       "evidence": "\"दशप्राणायतनीयाध्यायोपक्रमः\" = \"the chapter on the ten seats of life begins\": a heading, not a verse"
-    },
-    {
-      "id": "013",
-      "type": "uncertain_verse_number",
-      "source": "wisdomlib",
-      "file": "data/raw/wisdomlib/indriyasthana_ch01.json",
-      "chapter": "Indriyasthana 1",
-      "website_label": "27",
-      "current": {
-        "verse_start": 27,
-        "verse_end": 27
-      },
-      "why": "numbered past the end of the chapter: NIIMH's last verse is 26",
-      "verse_before": "25: The sinking man in whom one or more of the pathological conditions of speech have suddenly appeared is sure to die.\n26 W",
-      "text": "Thus have been declared the signs and symptoms of fatal prognosis in the subject of complexion and voice [varna-svara]. He, who knows these thoroughly, well will not be confused in the art of prognosis",
-      "verse_after": "1: Thus, in the Section on Sensorial Prognosis in the treatise compiled by Agnivesha and revised by Caraka, the first chapt",
-      "hint": null,
-      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083011.html",
-      "match": {
-        "label": "27",
-        "text_starts": "Thus have been declared the signs and symptoms of fatal prognosis in the subject"
-      },
-      "your_fix": {
-        "verse_start": 26,
-        "verse_end": 26
-      },
-      "decided_by": "user: the summary verse is 26 in the Sanskrit (CarakaOnline 26, NIIMH ends at 26)"
-    },
-    {
-      "id": "014",
-      "type": "uncertain_verse_number",
-      "source": "wisdomlib",
-      "file": "data/raw/wisdomlib/kalpasthana_ch12.json",
-      "chapter": "Kalpasthana 12",
-      "website_label": "108-107",
-      "current": {
-        "verse_start": 108,
-        "verse_end": 108
-      },
-      "why": "numbered past the end of the chapter: NIIMH's last verse is 107",
-      "verse_before": "105: The standard of measurement [mana] is said to be of two kinds, viz,, Kalinga and Magadha. Mensural experts regard the Ma",
-      "text": "The purpose of Pharmaceutics; the definition of the purificatory procedures; different aims in the use of each procedure; the qualities of clime etc., the qualities of emetic nut etc., and six hundred preparations; the purpose and the names of preparations and the characteristics of the strong, moderate and the mild types of preparations; the procedure with reference to the stage of disease, the t",
-      "verse_after": "12: Thus, in the Section on Pharmaceutics, in the treatise compiled by Agnivesha and revised by Caraka, the twelfth chapter ",
-      "hint": null,
-      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083073.html",
-      "match": {
-        "label": "108-107",
-        "text_starts": "The purpose of Pharmaceutics; the definition of the purificatory procedures; dif"
-      },
-      "your_fix": {
-        "verse_start": 106,
-        "verse_end": 107
-      },
-      "decided_by": "user: matches the Sanskrit (NIIMH ends at 107; previous verse is 105)"
     },
     {
       "id": "015",

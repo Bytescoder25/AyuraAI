@@ -1,0 +1,1441 @@
+{
+  "sthana": "Chikitsasthana",
+  "sthana_number": 6,
+  "chapter_number": 10,
+  "chapter_slug": "chikitsasthana_ch10",
+  "chapter_title_english": "Management of Apasmara (Seizure disorders)",
+  "chapter_title_english_alt": "The therapeutics of Epilepsy (apasmara-cikitsa)",
+  "chapter_title_sanskrit": "Apasmara Chikitsa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Apasmara_Chikitsa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083039.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The therapeutics of Epilepsy (apasmara-cikitsa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083039.html",
+        "verses": 51
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "chikitsasthana_ch10_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अपस्मारचिकित्सितोपक्रमः\nअथातोऽपस्मारचिकित्सितं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō'pasmāracikitsitaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Apasmara Chikitsa\"(Management of Epilepsy and other disorders). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter on 'The Therapeutics of Epilepsy [apasmara-cikitsa]'.\n\nThus declared the worshipful Atreya,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.56,
+      "notes": [],
+      "word_count": 17
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Definition of apasmara",
+      "sanskrit": "स्मृतेरपगमं प्राहुरपस्मारं भिषग्विदः।\nतमःप्रवेशं बीभत्सचेष्टं धीसत्त्वसम्प्लवात्॥३॥",
+      "transliteration": "smr̥tērapagamaṁ prāhurapasmāraṁ bhiṣagvidaḥ।\ntamaḥpravēśaṁ bībhatsacēṣṭaṁ dhīsattvasamplavāt॥3॥",
+      "transliteration_generated": false,
+      "english": "The expert physicians call apasmara as 'going away of memory' characterized by black-outs (feeling of entering into darkness) and revolting movements caused by conglomeration of the intellect and the mind.",
+      "english_source": "carakaonline",
+      "english_alt": "The knowers of the medical science define epilepsy [apasmara] as a disease due to the derangement of the intellect and the mind, characterised by loss of memory, loss of consciousness and convulsive movements of the body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v004-005",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 5,
+      "verse_label": "4-5",
+      "section": "Etiopathology",
+      "sanskrit": "विभ्रान्तबहुदोषाणामहिताशुचिभोजनात् ।\nरजस्तमोभ्यां विहते सत्त्वे दोषावृते हृदि॥४॥\nचिन्ताकामभयक्रोधशोकोद्वेगादिभिस्तथा।\nमनस्यभिहते नॄणामपस्मारः प्रवर्तते॥५॥",
+      "transliteration": "vibhrāntabahudōṣāṇāmahitāśucibhōjanāt ।\nrajastamōbhyāṁ vihatē sattvē dōṣāvr̥tē hr̥di॥4॥\ncintākāmabhayakrōdhaśōkōdvēgādibhistathā।\nmanasyabhihatē nr̥̄ṇāmapasmāraḥ pravartatē॥5॥",
+      "transliteration_generated": false,
+      "english": "Apasmara occurs in those persons, in whom:\nThe doshas are excessively aggravated and have spread to other sites (vibhranta) due to (habitual) intake of improper/harmful and impure/contaminated food.\nIn whom, the sattva (one of the attributes of mind representing purity and consciousness) is suppressed by rajas (attribute of the mind representing energy and dynamism) and tamas (attribute of the mind representing passivity and ignorance);\nThe heart (site of consciousness) is obscured by aggravated doshas; and\nMind is distressed or annihilated by (affliction of negative emotions like) worry, passion, fright, anger, grief, anxiety etc.",
+      "english_source": "carakaonline",
+      "english_alt": "In those persons in whom the humors have become excessive and deranged by addiction to unwholesome and unclean food, and the Sattva quality has become obscured by passion and ignorance, the brain has become occluded with morbid humors and the mind oppressed with worry, passion, fright, anger, grief, anxiety etc., epilepsy makes its manifestation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4-5"
+        ],
+        "wisdomlib": [
+          "4-5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 93
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v006-007",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 7,
+      "verse_label": "6-7",
+      "section": "Pathogenesis and features of pre-ictal phase",
+      "sanskrit": "धमनीभिः श्रिता दोषा हृदयं पीडयन्ति हि।\nसम्पीड्यमानो व्यथते मूढो भ्रान्तेन चेतसा॥६॥\nपश्यत्यसन्ति रूपाणि पतति प्रस्फुरत्यपि।\nजिह्वाक्षिभ्रूः स्रवल्लालो हस्तौ पादौ च विक्षिपन्॥७॥",
+      "transliteration": "dhamanībhiḥ śritā dōṣā hr̥dayaṁ pīḍayanti hi।\nsampīḍyamānō vyathatē mūḍhō bhrāntēna cētasā॥6॥\npaśyatyasanti rūpāṇi patati prasphuratyapi।\njihvākṣibhrūḥ sravallālō hastau pādau ca vikṣipan॥7॥",
+      "transliteration_generated": false,
+      "english": "(By the above mentioned factors) doshas located in the vessels (or dhamani, channels that carry nutrients) afflict the heart. Thus person suffers due to bewildered mind.\n\nHe visualizes non-existent forms (visual hallucinations), falls down, his tongue, eyes and eyebrows become tremulous, saliva discharges from his mouth, his hands and legs are extended / bent.",
+      "english_source": "carakaonline",
+      "english_alt": "The morbid humors lodged in the vessels affecting the brain, cause disturbance in its function; aud the person thus affected is overpowered with stupor and derangement of mind. He sees imaginary things, i.e., has visual aura, and drops down suddenly and is afflicted with tremors; his eyes and eye-brows become distorted; foam issues from the mouth, and the hands and feet become convulsed. When the paroxysm is over, he regains consciousness as though he were waking from sleep.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6",
+          "7"
+        ],
+        "wisdomlib": [
+          "6-7½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 54
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Post-ictal phase of apasmara",
+      "sanskrit": "दोषवेगे च विगते सुप्तवत् प्रतिबुद्ध्यते।\nपृथग्दोषैः समस्तैश्च वक्ष्यते स चतुर्विधः॥८॥",
+      "transliteration": "dōṣavēgē ca vigatē suptavat pratibuddhyatē।\npr̥thagdōṣaiḥ samastaiśca vakṣyatē sa caturvidhaḥ॥8॥",
+      "transliteration_generated": false,
+      "english": "When the surge of doshas is over, he wakes up as if he is getting up from sleep (regains consciousness).\n\nApasmara is of four types including those due to separate doshas (vata, pitta and kapha) and due to combination of all (sannipatika).",
+      "english_source": "carakaonline",
+      "english_alt": "Epilepsy [apasmara] is considered to be of four kinds: three of them being due to each of the humors separately and the fourth to the discordance of all three combined..",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8-1",
+          "8-2"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 42
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Apasmara with vata dominance",
+      "sanskrit": "कम्पते प्रदशेद्दन्तान् फेनोद्वामी श्वसित्यपि।\nपरुषारुणकृष्णानि पश्येद्रूपाणि चानिलात्॥९॥",
+      "transliteration": "kampatē pradaśēddantān phēnōdvāmī śvasityapi।\nparuṣāruṇakr̥ṣṇāni paśyēdrūpāṇi cānilāt॥9॥",
+      "transliteration_generated": false,
+      "english": "Vatika apasmara is characterized by trembling, grinding of teeth, frothing from the mouth, and gasping. The patient gets visual hallucinations of objects which are rough, reddish brown or black in color.",
+      "english_source": "carakaonline",
+      "english_alt": "In an epileptic fit due to Vata there is visual aura of forms which are hard and of dusky-red or black color; the patient trembles, gnashes his teeth, throws out foams from the mouth and pants.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Apasmara with pitta dominance",
+      "sanskrit": "पीतफेनाङ्गवक्त्राक्षः पीतासृग्रूपदर्शनः।\nसतृष्णोष्णानलव्याप्तलोकदर्शी च पैत्तिकः॥१०॥",
+      "transliteration": "pītaphēnāṅgavaktrākṣaḥ pītāsr̥grūpadarśanaḥ।\nsatr̥ṣṇōṣṇānalavyāptalōkadarśī ca paittikaḥ॥10॥",
+      "transliteration_generated": false,
+      "english": "Paittika apasmara is characterized by yellowish froth, body, face and eyes. He gets visual hallucinations of yellow or blood-red objects. He has thirst, hot sensation (sensation of heat), and sees fire all over his surroundings.",
+      "english_source": "carakaonline",
+      "english_alt": "In a fit of epilepsy due to Pitta, the patient's saliva, limbs, mouth and eyes have an icteric tinge; he sees the visual aura of yellow or red color and is affected with thirst and heat and visualizes the whole world as being in flames.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Apasmara with kapha dominance",
+      "sanskrit": "शुक्लफेनाङ्गवक्त्राक्षः शीतो हृष्टाङ्गजो गुरुः।\nपश्यञ्छुक्लानि रूपाणि श्लैष्मिको मुच्यते चिरात्॥११॥",
+      "transliteration": "śuklaphēnāṅgavaktrākṣaḥ śītō hr̥ṣṭāṅgajō guruḥ।\npaśyañchuklāni rūpāṇi ślaiṣmikō mucyatē cirāt॥11॥",
+      "transliteration_generated": false,
+      "english": "The shlaishmika apasmara is characterized by whitish froth (from the mouth), body, face and eyes, (feeling of) cold, heaviness due to stiff body. The patient gets hallucinations of white objects and recovers late.",
+      "english_source": "carakaonline",
+      "english_alt": "In a fit of epilepsy due to Kapha, the saliva, limbs, mouth and eyes are white, the body is cold, horripilated and heavy; the patient sees visual aura of white shapes and takes a long time to recover from the fit.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Apasmara with mixed features of all dosha dominance and prognosis",
+      "sanskrit": "सर्वैरेतैः समस्तैस्तु लिङ्गैर्ज्ञेयस्त्रिदोषजः।\nअपस्मारः स चासाध्यो यः क्षीणस्यानवश्च यः॥१२॥",
+      "transliteration": "sarvairētaiḥ samastaistu liṅgairjñēyastridōṣajaḥ।\napasmāraḥ sa cāsādhyō yaḥ kṣīṇasyānavaśca yaḥ॥12॥",
+      "transliteration_generated": false,
+      "english": "Tridoshaja apasmara is characterized by manifestation of all of above features at the same time. This type of apasmara is incurable. The apasmara, which occurs in emaciated person and in chronic stage, is also incurable.",
+      "english_source": "carakaonline",
+      "english_alt": "If accompanied with all the symptoms in all their intensity, the epilepsy [apasmara] should be known as being produced by the tridiscordance of all the three humors. This type is incurable; so also is the epilepsy which occurs in debilitated persons or which is of. long standing.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Diagnosis as per frequency of seizures",
+      "sanskrit": "पक्षाद्वा द्वादशाहाद्वा मासाद्वा कुपिता मलाः।\nअपस्माराय कुर्वन्ति वेगं किञ्चिदथान्तरम्॥१३॥",
+      "transliteration": "pakṣādvā dvādaśāhādvā māsādvā kupitā malāḥ।\napasmārāya kurvanti vēgaṁ kiñcidathāntaram॥13॥",
+      "transliteration_generated": false,
+      "english": "The vitiated doshas lead to paroxysms of apasmara once in fifteen days, twelve days or a month. The paroxysm may occur even after a shorter period.",
+      "english_source": "carakaonline",
+      "english_alt": "The provoked morbid humors precipitate an attack of epilepsy once every fortnight, every twelve days or every month, the paroxysm lasting for a brief period.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Management of apasmara",
+      "sanskrit": "तैरावृतानां हृत्स्रोतोमनसां सम्प्रबोधनम्।\nतीक्ष्णैरादौ भिषक् कुर्यात् कर्मभिर्वमनादिभिः॥१४॥",
+      "transliteration": "tairāvr̥tānāṁ hr̥tsrōtōmanasāṁ samprabōdhanam।\ntīkṣṇairādau bhiṣak kuryāt karmabhirvamanādibhiḥ॥14॥",
+      "transliteration_generated": false,
+      "english": "The heart, channels and mind which are obstructed by doshas shall rouse up or cleared first by strong remedial measures like vamana (emetic therapy) etc.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician should bring about the restoration of the activity of the brain, nerves and mind, which have been occluded by the above factors, by first administering the drastic purificatory measures.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Purification based on dosha dominance",
+      "sanskrit": "वातिकं बस्तिभूयिष्ठैः पैत्तं प्रायो विरेचनैः।\nश्लैष्मिकं वमनप्रायैरपस्मारमुपाचरेत्॥१५॥",
+      "transliteration": "vātikaṁ bastibhūyiṣṭhaiḥ paittaṁ prāyō virēcanaiḥ।\nślaiṣmikaṁ vamanaprāyairapasmāramupācarēt॥15॥",
+      "transliteration_generated": false,
+      "english": "Vatika apasmara shall be treated mainly with basti (medicated enema) therapy; Paittika apasmara shall mainly be treated with virechana (purgation) therapy and shlaishmika apasmara shall mainly be treated with vamana (emesis) therapy.",
+      "english_source": "carakaonline",
+      "english_alt": "the physician should treat the Vata-type of epilepsy mainly by means of enemata, the Pitta-type mainly by purgation, and the Kapha-type mainly by emesis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Assurance and counselling therapy",
+      "sanskrit": "सर्वतः सुविशुद्धस्य सम्यगाश्वासितस्य च।\nअपस्मारविमोक्षार्थं योगान् संशमनाञ्छृणु॥१६॥",
+      "transliteration": "sarvataḥ suviśuddhasya samyagāśvāsitasya ca।\napasmāravimōkṣārthaṁ yōgān saṁśamanāñchr̥ṇu॥16॥",
+      "transliteration_generated": false,
+      "english": "After proper purification is done by all above therapies and well assurance is given, the pacification formulations for relief from apasmara are described henceforth.",
+      "english_source": "carakaonline",
+      "english_alt": "Now listen to a description of the sedative recipes given for the cure of epilepsy, after the patient has been fully purified and well comforted.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Indications",
+      "sanskrit": "गोशकृद्रसदध्यम्लक्षीरमूत्रैः समैर्घृतम्।\nसिद्धं पिबेदपस्मारकामलाज्वरनाशनम्॥१७॥\nइति पञ्चगव्यं घृतम्",
+      "transliteration": "gōśakr̥drasadadhyamlakṣīramūtraiḥ samairghr̥tam।\nsiddhaṁ pibēdapasmārakāmalājvaranāśanam॥17॥\niti pañcagavyaṁ ghr̥tam",
+      "transliteration_generated": false,
+      "english": "Juice of cow dung, sour curd prepared out of cow's milk, cow's urine in equal quantity and cow's ghee.\nThe medicated ghee shall be taken for treating apasmara, kamala (jaundice) and jwara.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient may take the ghee prepared with equal parts of cowdung-juice, sour curds, milk and cow's urine. This ghee is curative of epilepsy [apasmara], jaundice and fever. Thus has been described 'The Pancagavya Ghee'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v018-022",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 22,
+      "verse_label": "18-22",
+      "section": "Ingredients of mahapanchagavya ghee",
+      "sanskrit": "द्वे पञ्चमूल्यौ त्रिफला रजन्यौ कुटजत्वचम्।\nसप्तपर्णमपामार्गं नीलिनीं कटुरोहिणीम्॥१८॥\nशम्पाकं फल्गुमूलं च पौष्करं सदुरालभम्।\nद्विपलानि जलद्रोणे पक्त्वा पादावशेषिते॥१९॥\nभार्गीं पाठां त्रिकटुकं त्रिवृतां निचुलानि च।\nश्रेयसीमाढकीं मूर्वां दन्तीं भूनिम्बचित्रकौ॥२०॥\nद्वे सारिवे रोहिषं च भूतीकं मदयन्तिकाम्।\nक्षिपेत्पिष्ट्वाऽक्षमात्राणि तेन प्रस्थं घृतात् पचेत्॥२१॥\nगोशकृद्रसदध्यम्लक्षीरमूत्रैश्च तत्समैः।\nपञ्चगव्यमिति ख्यातं महत्तदमृतोपमम्॥२२॥\nइति महापञ्चगव्यं घृतम्",
+      "transliteration": "dvē pañcamūlyau triphalā rajanyau kuṭajatvacam।\nsaptaparṇamapāmārgaṁ nīlinīṁ kaṭurōhiṇīm॥18॥\nśampākaṁ phalgumūlaṁ ca pauṣkaraṁ sadurālabham।\ndvipalāni jaladrōṇē paktvā pādāvaśēṣitē॥19॥\nbhārgīṁ pāṭhāṁ trikaṭukaṁ trivr̥tāṁ niculāni ca।\nśrēyasīmāḍhakīṁ mūrvāṁ dantīṁ bhūnimbacitrakau॥20॥\ndvē sārivē rōhiṣaṁ ca bhūtīkaṁ madayantikām।\nkṣipētpiṣṭvā'kṣamātrāṇi tēna prasthaṁ ghr̥tāt pacēt॥21॥\ngōśakr̥drasadadhyamlakṣīramūtraiśca tatsamaiḥ।\npañcagavyamiti khyātaṁ mahattadamr̥tōpamam॥22॥\niti mahāpañcagavyaṁ ghr̥tam",
+      "transliteration_generated": false,
+      "english": "Two palas (80 gms) of each of:\nBilva, shyonaka, gambhari, patali, ganikarika, shalaparni, prishniparni, brihati, kantakari, gokshura, haritaki, bibhitaki, amalaki, haridra, daruharidra, Bark of kutaja, saptaparna, apamarga, nilini, katurohini,\nShampaka (aragvadha), root of phalgu (kasthodu-mbarika), pushkaramula and duralabha should be added with two dronas (in the recipe actually one drona is described; it has to be taken double in quantity according to definition) of water, boiled and reduced to one fourth. One aksha [12 gm each of]: The paste of bharangi, patha, shunthi, maricha, pippali, trivrita, nichula (hijjala), shreyasi (hastipippali), adhaki, murva, danti, bhunimba; chitraka, shveta sariva, krishna sariva, rohisha, bhutika and madayantika along with prior said decoction, two prasthas [640 ml] of cow's ghee should be cooked by adding two prasthas of each of the juice of cow-dung, sour curd prepared of cow's milk, cow's milk and cow's urine, This medicated ghee, known as mahapancagavya is like ambrosia in the treatment (of following)",
+      "english_source": "carakaonline",
+      "english_alt": "Decoct in 1024 tolas of water 8 tolas of each of the two varieties of pentaradices, three myrobalans, turmeric, Indian berberry, kurchi bark, dita bark, rough chaff, indigo, kurroa, purging cassia, root of common fig, orris root and cretan prickly clover, and when it is reduced to one-fourth its quantity, add the paste of one tola each of beetle-killer, Patha, the three spices, turpeth, hijjal, elephant pepper, pigeon pea, trilobed virgin's bower, wild croton, wild chiretta, white flowered lead wort, the two varieties of Indian sarsaparilla, ginger grass, bishops weed and henna; cook with this 64 tolas of ghee, adding equal quantities of cow-dung-juice, sour curds, milk and urine. This ghee is called the major Pancagavya Ghee. It is equal to ambrosia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18-22"
+        ],
+        "wisdomlib": [
+          "18-22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 154
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v023-024",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 24,
+      "verse_label": "23-24",
+      "section": "Indications",
+      "sanskrit": "अपस्मारे तथोन्मादे श्वयथावुदरेषु च।\nगुल्मार्शःपाण्डुरोगेषु कामलायां हलीमके॥२३॥\nशस्यते घृतमेतत्तु प्रयोक्तव्यं दिने दिने।\nअलक्ष्मीग्रहरोगघ्नं चातुर्थकविनाशनम्॥२४॥",
+      "transliteration": "apasmārē tathōnmādē śvayathāvudarēṣu ca।\ngulmārśaḥpāṇḍurōgēṣu kāmalāyāṁ halīmakē॥23॥\nśasyatē ghr̥tamētattu prayōktavyaṁ dinē dinē।\nalakṣmīgraharōgaghnaṁ cāturthakavināśanam॥24॥",
+      "transliteration_generated": false,
+      "english": "Apasmara (epilepsy), unmada (insanity), shvayathu (edema), udara (obstinate abdominal diseases including ascitis), gulma (abdominal lumps), arshas (piles), pandu (anemia), kamala (jaundice) and halimaka (a serious type of jaundice).\nThis medicated ghee should be used regularly every day to dispel inauspiciousness and evil effects of bad planets. It also cures chaturthaka (quartan) type of vishama jwara (irregular fever).",
+      "english_source": "carakaonline",
+      "english_alt": "it is recommended for use in epilepsy, insanity, edema, abdominal diseases, Gulma, piles, anemia, jaundice and Halimaka. It should be taken every day. It dispels ill luck, spirit possession and quartan fever. Thus has been described The major Pancagavya Ghee'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23-24"
+        ],
+        "wisdomlib": [
+          "23-24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 57
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Brahmi ghee",
+      "sanskrit": "ब्राह्मीरसवचाकुष्ठशङ्खपुष्पीभिरेव च।\nपुराणं घृतमुन्मादालक्ष्म्यपस्मारपापनुत्॥२५॥",
+      "transliteration": "brāhmīrasavacākuṣṭhaśaṅkhapuṣpībhirēva ca।\npurāṇaṁ ghr̥tamunmādālakṣmyapasmārapāpanut॥25॥",
+      "transliteration_generated": false,
+      "english": "Cow's ghee processed with the juice of brahmi,vacha, kushtha and shankhapushpi cures unmada, alaksmi (inauspiciousness), apasmara and papa (effects of sins, or evil deeds).",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated ghee prepared of ancient ghee in Brahmi juice with sweet flag, costus and kidney-leaved ipomea, is curative of insanity, ill-luck, epilepsy [apasmara] and effects of evil deeds.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Saindhava hingu ghee",
+      "sanskrit": "घृतं सैन्धवहिङ्गुभ्यां वार्षे बास्ते चतुर्गुणे।\nमूत्रे सिद्धमपस्मारहृद्ग्रहामयनाशनम्॥२६॥",
+      "transliteration": "ghr̥taṁ saindhavahiṅgubhyāṁ vārṣē bāstē caturguṇē।\nmūtrē siddhamapasmārahr̥dgrahāmayanāśanam॥26॥",
+      "transliteration_generated": false,
+      "english": "Cow's ghee (one part) should be cooked by adding (in total) four parts of the urine of bull and goat and the paste of rock salt and asafoetida (l/4th part in total). This medicated ghee cures apasmara (epilepsy), heart diseases and diseases caused by the evil effects of planetary misalignment.",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated ghee, prepared with four times its quantity of the urine of the bull, or the he-goat, together with rock salt and asafoetida, is curative of the diseases of epilepsy and cardiac seizure.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.52,
+      "notes": [],
+      "word_count": 50
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Vacha-shampakadi ghee",
+      "sanskrit": "वचाशम्पाककैटर्यवयःस्थाहिङ्गुचोरकैः।\nसिद्धं पलङ्कषायुक्तैर्वातश्लेष्मात्मके घृतम्॥२७॥",
+      "transliteration": "vacāśampākakaiṭaryavayaḥsthāhiṅgucōrakaiḥ।\nsiddhaṁ palaṅkaṣāyuktairvātaślēṣmātmakē ghr̥tam॥27॥",
+      "transliteration_generated": false,
+      "english": "Ghee (one part) should be cooked with the paste of vacha, shampaka, kaitarya (parvata nimba), vayastha (guduchi), hingu, choraka and palankasha or guggulu (1/4th part in total). (Four parts of water should be added according to the general rule, because in present recipe, there is no liquid). This medicated ghee is useful in the treatment of vatika and shlaishmika types of epilepsy.",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated ghee prepared with the paste of sweet-flag, purging cassia, curry neem, guduch, asafoetida, angelica and gum guggul is beneficial in epilepsy due to Vata-cum-Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 62
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v028-028",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_label": "28",
+      "section": "Jivaniya Yamaka Sneha",
+      "sanskrit": "तैलप्रस्थं घृतप्रस्थं जीवनीयैः पलोन्मितैः।\nक्षीरद्रोणे पचेत् सिद्धमपस्मारविनाशनम्॥२८॥",
+      "transliteration": "tailaprasthaṁ ghr̥taprasthaṁ jīvanīyaiḥ palōnmitaiḥ।\nkṣīradrōṇē pacēt siddhamapasmāravināśanam॥28॥",
+      "transliteration_generated": false,
+      "english": "Two prasthas (in the text actually one prastha is mentioned; double the quantity is taken according to the general rules of definition) of each of oil and cow's ghee should be added with the paste of one pala of each of the ten drugs belonging to jivaniya gana (vide Sutra 4: 9) and two dronas (in the text one drona is prescribed; double the quantity is taken according to general rules of definition) of milk, and cooked. This medicated ghee is an effective recipe for the cure of apasmara (epilepsy).",
+      "english_source": "carakaonline",
+      "english_alt": "The mixed unction, prepared of 64 tolas of oil and 64 tolas of ghee in 1024 tolas of milk, with the paste of four tolas of each of the drugs of the life-promoter group, is curative of epilepsy.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28"
+        ],
+        "wisdomlib": [
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 90
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v029-030",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 30,
+      "verse_label": "29-30",
+      "section": "Jivaniya Yamaka Sneha",
+      "sanskrit": "कंसे क्षीरेक्षुरसयोः काश्मर्येऽष्टगुणे रसे।\nकार्षिकैर्जीवनीयैश्च घृतप्रस्थं विपाचयेत्॥२९॥\nवातपित्तोद्भवं क्षिप्रमपस्मारं नियच्छति।\nतद्वत् काशविदारीक्षुकुशक्वाथशृतं घृतम्॥३०॥",
+      "transliteration": "kaṁsē kṣīrēkṣurasayōḥ kāśmaryē'ṣṭaguṇē rasē।\nkārṣikairjīvanīyaiśca ghr̥taprasthaṁ vipācayēt॥29॥\nvātapittōdbhavaṁ kṣipramapasmāraṁ niyacchati।\ntadvat kāśavidārīkṣukuśakvāthaśr̥taṁ ghr̥tam॥30॥",
+      "transliteration_generated": false,
+      "english": "Two prasthas of ghee should be added with one kamsa of each of milk and sugarcane juice; sixteen prasthas of the decoction of kasmarya and one karsa of each of the ten drugs belonging to jivaniya group (vide Sutra 4: 9) and cooked. This medicated ghee instantaneously cures epilepsy caused by vata and pitta.\n\nSimilarly, ghee cooked by adding the decoction of kasha and kusha and the juice of vidari and sugarcane is useful in the treatment of this ailment.",
+      "english_source": "carakaonline",
+      "english_alt": "A medicated ghee may be prepared of 64 tolas of ghee in 256 tolas of milk and sugarcane-juice and eight times the quantity of decoction of white teak, with the paste of one tola each of the drugs of the life promoter group. By the use of this ghee, the epilepsy born of Vata-cum-Pitta is soon subdued. Similar is the action of the medicated ghee prepared in the decoction of thatch-grass, white yam, sugarcane and small sacrificial grass.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29",
+          "30"
+        ],
+        "wisdomlib": [
+          "29-30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 80
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v031-031",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_label": "31",
+      "section": "Jivaniya Yamaka Sneha",
+      "sanskrit": "मधुकद्विपले कल्के द्रोणे चामलकीरसात्।\nतद्वत् सिद्धो घृतप्रस्थः पित्तापस्मारभेषजम्॥३१॥",
+      "transliteration": "madhukadvipalē kalkē drōṇē cāmalakīrasāt।\ntadvat siddhō ghr̥taprasthaḥ pittāpasmārabhēṣajam॥31॥",
+      "transliteration_generated": false,
+      "english": "Two prasthas of ghee should be cooked by adding two dronas of juice of amalaki and two palas of the paste of madhuka. This medicated ghee instantaneously cures the paittika type of apasmara (epilepsy).",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated ghee prepared of 64 tolas of ghee in 1024 tolas of juice of emblic myrobalans, with the paste of 8 tolas of liquorice, is similarly curative of epilepsy [apasmara] due to Pitta.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31"
+        ],
+        "wisdomlib": [
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v032-032",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 32,
+      "verse_label": "32",
+      "section": "Drugs for external application",
+      "sanskrit": "अभ्यङ्गः सार्षपं तैलं बस्तमूत्रे चतुर्गुणे।\nसिद्धं स्याद्गोशकृन्मूत्रैः स्नानोत्सादनमेव च॥३२॥",
+      "transliteration": "abhyaṅgaḥ sārṣapaṁ tailaṁ bastamūtrē caturguṇē।\nsiddhaṁ syādgōśakr̥nmūtraiḥ snānōtsādanamēva ca॥32॥",
+      "transliteration_generated": false,
+      "english": "Mustard oil cooked with four times of goat-urine is useful for massage for a patient suffering from epilepsy. Such a patient should use cow-dung for the purpose of unction and cow's urine for the purpose of snana (bath).",
+      "english_source": "carakaonline",
+      "english_alt": "Inunction should be given with the rape-seed oil prepared in four times its quantity of goat's urine; massage should be done with cow's dung and bath with cow's urine.,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32"
+        ],
+        "wisdomlib": [
+          "32"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v033-033",
+      "pada": null,
+      "verse_start": 33,
+      "verse_end": 33,
+      "verse_label": "33",
+      "section": "Drugs for external application",
+      "sanskrit": "कटभीनिम्बकट्वङ्गमधुशिग्रुत्वचां रसे।\nसिद्धं मूत्रसमं तैलमभ्यङ्गार्थे प्रशस्यते॥३३॥",
+      "transliteration": "kaṭabhīnimbakaṭvaṅgamadhuśigrutvacāṁ rasē।\nsiddhaṁ mūtrasamaṁ tailamabhyaṅgārthē praśasyatē॥33॥",
+      "transliteration_generated": false,
+      "english": "(Sesame) oil (one part) should be cooked with (goat's) urine (one part) and the decoction of the barks of katabhi, nimba, katvanga and madhushigru (three parts). This medicated oil is very effective for massage.",
+      "english_source": "carakaonline",
+      "english_alt": "The oil, prepared in the decoction of the bark of white siris, neem, tree of heaven and drumstick with equal amount of cow's urine, is recommended for inunction.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "33"
+        ],
+        "wisdomlib": [
+          "33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v034-036",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 36,
+      "verse_label": "34-36",
+      "section": "Drugs for external application",
+      "sanskrit": "पलङ्कषावचापथ्यावृश्चिकाल्यर्कसर्षपैः।\nजटिलापूतनाकेशीनाकुलीहिङ्गुचोरकैः॥३४॥\nलशुनातिरसाचित्राकुष्ठैर्विड्भिश्च पक्षिणाम्।\nमांसाशिनां यथालाभं बस्तमूत्रे चतुर्गुणे॥३५॥\nसिद्धमभ्यञ्जनं तैलमपस्मारविनाशनम्।\nएतैश्चैवौषधैः कार्यं धूपनं सप्रलेपनम्॥३६॥",
+      "transliteration": "palaṅkaṣāvacāpathyāvr̥ścikālyarkasarṣapaiḥ।\njaṭilāpūtanākēśīnākulīhiṅgucōrakaiḥ॥34॥\nlaśunātirasācitrākuṣṭhairviḍbhiśca pakṣiṇām।\nmāṁsāśināṁ yathālābhaṁ bastamūtrē caturguṇē॥35॥\nsiddhamabhyañjanaṁ tailamapasmāravināśanam।\nētaiścaivauṣadhaiḥ kāryaṁ dhūpanaṁ sapralēpanam॥36॥",
+      "transliteration_generated": false,
+      "english": "Prepare siddha taila with the pastes of palankasha (guggulu), vacha, pathya, vrischikali, arka, sarshapa, jatila, putanakesi (golomi), nakuli, hingu, and choraka.\n\nLasuna, atirasa (jalaja yastimadhu), chitra, kustha and the stool of meat-eating birds according to their availability.\n\nSesame oil should be cooked by adding four times of goat's urine and the paste (1/4th of the oil) of the drugs. This medicated oil is very effective in curing apasmara (epilepsy). The above mentioned drugs (ingredients prescribed to be used as paste) should also be used for dhupana (fumigation) and pralepana (external application in paste form) (for curing patients suffering from epilepsy).",
+      "english_source": "carakaonline",
+      "english_alt": "Inunction with the medicated oil prepared in four times its quantity of goat's urine with the paste of gum guggul, sweet flag, chebulic myrobalan, climbing nettle mercury, mudar, rape-seed, nardus, Putana-keshi, Indian birth wort, asafoetida, angelica, garlic, aquatic liquorice, red physic-nut, costus and such droppings of birds, of prey as may be available, is curative of epilepsy. Fumigation and applications may also be done with these drugs.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34",
+          "35",
+          "36"
+        ],
+        "wisdomlib": [
+          "34-36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 100
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v037-038",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 38,
+      "verse_label": "37-38",
+      "section": "Drugs for external application",
+      "sanskrit": "पिप्पलीं लवणं चित्रां हिङ्गु हिङ्गुशिवाटिकाम्।\nकाकोलीं सर्षपान् काकनासां कैटर्यचन्दने॥३७॥\nशुनःस्कन्धास्थिनखरान् पर्शुकां चेति पेषयेत्।\nबस्तमूत्रेण पुष्यर्क्षे प्रदेहः स्यात् सधूपनः॥३८॥",
+      "transliteration": "pippalīṁ lavaṇaṁ citrāṁ hiṅgu hiṅguśivāṭikām।\nkākōlīṁ sarṣapān kākanāsāṁ kaiṭaryacandanē॥37॥\nśunaḥskandhāsthinakharān parśukāṁ cēti pēṣayēt।\nbastamūtrēṇa puṣyarkṣē pradēhaḥ syāt sadhūpanaḥ॥38॥",
+      "transliteration_generated": false,
+      "english": "Pippali, rock-salt, chitra (danti), hingu, hingushivatika (vamsa-patrika), kakoli, sarshapa, kakanasa, kaitarya, chandana and shoulder bones, nails and ribs of the dog should be made to a paste by triturating with goat's urine in the constellation of pusya (8th nakshatra, or constellation, per Vedic astrology). Use of this for pradeha (external application in the form of thick paste) and dhupana (fumigation) cures epilepsy.",
+      "english_source": "carakaonline",
+      "english_alt": "Long pepper, rock-salt, physic-nut, asafoetida, white emetic nut, Kakoli, rape-seed, small stinking swallow wort, curry neem and sandal and bones of the shouldergirdle, nails and ribs of dog-all these should be pounded together in goat's urine under the constellation of Pushya. This will make a good application and fumigation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37-38"
+        ],
+        "wisdomlib": [
+          "37-38"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 62
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v039-039",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 39,
+      "verse_label": "39",
+      "section": "Drugs for external application",
+      "sanskrit": "अपेतराक्षसीकुष्ठपूतनाकेशिचोरकैः।\nउत्सादनं मूत्रपिष्टैर्मूत्रैरेवावसेचनम्॥३९॥",
+      "transliteration": "apētarākṣasīkuṣṭhapūtanākēśicōrakaiḥ।\nutsādanaṁ mūtrapiṣṭairmūtrairēvāvasēcanam॥39॥",
+      "transliteration_generated": false,
+      "english": "Juice of apetarakshasi (tulasi), kushtha, putanakeshi (jatamansi) and choraka should be triturated by adding (cow's or goat's) urine and made to a paste. This should be used as unction (for the treatment of epilepsy). The body of the patient should be sprinkled with the urine (of cow or goat).",
+      "english_source": "carakaonline",
+      "english_alt": "The massage should be given with the paste of holy basil, costus, chebulic myrobalan Putana-keshi and angelica, ground in cow's urine; and urines may also be used by themselves as affusion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39"
+        ],
+        "wisdomlib": [
+          "39"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v040-040",
+      "pada": null,
+      "verse_start": 40,
+      "verse_end": 40,
+      "verse_label": "40",
+      "section": "Different unction formulations",
+      "sanskrit": "जलौकःशकृता तद्वद्दग्धैर्वा बस्तरोमभिः।\nखरास्थिभिर्हस्तिनखैस्तथा गोपुच्छलोमभिः॥४०॥",
+      "transliteration": "jalaukaḥśakr̥tā tadvaddagdhairvā bastarōmabhiḥ।\nkharāsthibhirhastinakhaistathā gōpucchalōmabhiḥ॥40॥",
+      "transliteration_generated": false,
+      "english": "Similarly, unction should be done with the help of the following:\nstool of leeches;\nashes of the small hair of the goat.\nashes of the bone of ass;\nashes of the nails of elephant; and\nashes of the hair in the tail of the cow.",
+      "english_source": "carakaonline",
+      "english_alt": "Similarly massage should be given with the excrement of leeches or burnt hair of goat or burnt bones of the ass, or burnt nails of the elephant or the burnt hair of the cow's tail.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "40"
+        ],
+        "wisdomlib": [
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.54,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v041-041",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 41,
+      "verse_label": "41",
+      "section": "Drugs for nasya (nasal errhines)",
+      "sanskrit": "कपिलानां गवां मूत्रं नावनं परमं हितम्।\nश्वशृगालबिडालानां सिंहादीनां च शस्यते॥४१॥",
+      "transliteration": "kapilānāṁ gavāṁ mūtraṁ nāvanaṁ paramaṁ hitam।\nśvaśr̥gālabiḍālānāṁ siṁhādīnāṁ ca śasyatē॥41॥",
+      "transliteration_generated": false,
+      "english": "Inhalation of the urine of cow having reddish brown (kapila) color is extremely useful for the cure of epilepsy. Similarly, inhalation of the urine of the dog, jackal, cat, lion etc., is useful in this condition.",
+      "english_source": "carakaonline",
+      "english_alt": "The urine of a tawny cow is very beneficial as a nasal medication, also the urine of dog, jackal, cat, lion and other creatures of that group is also recommended for nasal medication.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41"
+        ],
+        "wisdomlib": [
+          "41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v042-044",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 44,
+      "verse_label": "42-44",
+      "section": "Drugs for nasya (nasal errhines)",
+      "sanskrit": "भार्गी वचा नागदन्ती श्वेता श्वेता विषाणिका।\nज्योतिष्मती नागदन्ती पादोक्ता मूत्रपेषिताः॥४२॥\nयोगास्त्रयोऽतः षड् बिन्दून् पञ्च वा नावयेद्भिषक्।\nत्रिफलाव्योषपीतद्रुयवक्षारफणिज्झकैः॥४३॥\nश्यामापामार्गकारञ्जफलैर्मूत्रेऽथ बस्तजे।\nसाधितं नावनं तैलमपस्मारविनाशनम्॥४४॥",
+      "transliteration": "bhārgī vacā nāgadantī śvētā śvētā viṣāṇikā।\njyōtiṣmatī nāgadantī pādōktā mūtrapēṣitāḥ॥42॥\nyōgāstrayō'taḥ ṣaḍ bindūn pañca vā nāvayēdbhiṣak।\ntriphalāvyōṣapītadruyavakṣāraphaṇijjhakaiḥ॥43॥\nśyāmāpāmārgakārañjaphalairmūtrē'tha bastajē।\nsādhitaṁ nāvanaṁ tailamapasmāravināśanam॥44॥",
+      "transliteration_generated": false,
+      "english": "Bhargi, vacha and nagadanti (kasthapatala) triturated with cow's urine;\nshveta (shveta aparajita) and shveta vishanika (shatavari) triturated with cow's urine;\njyotishmati and nagadanti triturated with cow's urine. Inhalation of five or six drops of the foregoing three recipes is useful (in the treatment of epilepsy);\n\nOil (one part) should be cooked with goat's urine (four parts) and the paste of haritaki, bibhitaki, amalaki, shunthi, pippali, maricha, pitadru (devadaru), yavakshara, phaninjhaka, shyama, apamarga and fruits of karanja. (One fourth part in total). Inhalation of this medicated oil cures apasmara (epilepsy).",
+      "english_source": "carakaonline",
+      "english_alt": "(1) Beetle-killer, sweet flag, oblong-leaved croton; (2) white flowered mussel-shell creeper and climbing asparagus; (3) staff plant and oblongs leaved croton-these three sets of drugs, one mentioned in each hemistich, should be pounded with cow's urine; the physician may use five or six drops of these as nasal drops.\n\nThe medicated oil prepared in goat's urine with the paste of the three myrobalans, the three spices, deodar, barley alkali, sweet marjoram, black turpeth, rough chaff and the fruit of Indian beech, when used as nasal drops, is curative of epilepsy.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42-43",
+          "43-44"
+        ],
+        "wisdomlib": [
+          "42-42½",
+          "43-44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 89
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v045-045",
+      "pada": null,
+      "verse_start": 45,
+      "verse_end": 45,
+      "verse_label": "45",
+      "section": "Pradhamana nasya formulation",
+      "sanskrit": "पिप्पली वृश्चिकाली च कुष्ठं च लवणानि च।\nभार्गी च चूर्णितं नस्तः कार्यं प्रधमनं परम्॥४५॥",
+      "transliteration": "pippalī vr̥ścikālī ca kuṣṭhaṁ ca lavaṇāni ca।\nbhārgī ca cūrṇitaṁ nastaḥ kāryaṁ pradhamanaṁ param॥45॥",
+      "transliteration_generated": false,
+      "english": "The powder of pippali, vrishchikali, kushtha, saindhava, lavana, sauvarchala lavana, samudra lavana, vida lavana, audbhida lavana (vide sutra 1:88-89) and bhargi should be administered in the form of pradhamana nasya (in which powders of drugs are blown into the nostrils of the patient.) This is an excellent recipe (for curing epilepsy).",
+      "english_source": "carakaonline",
+      "english_alt": "Long pepper, climbing nettle mercury, costus, salts and [b???] killer, powdered and mixed together, is an excellent nasal insufflation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "45"
+        ],
+        "wisdomlib": [
+          "45"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.05,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v046-046",
+      "pada": null,
+      "verse_start": 46,
+      "verse_end": 46,
+      "verse_label": "46",
+      "section": "Medicated wicks",
+      "sanskrit": "कायस्थां शारदान्मुद्गान्मुस्तोशीरयवांस्तथा।\nसव्योषान् बस्तमूत्रेण पिष्ट्वा वर्तीः प्रकल्पयेत्॥४६॥",
+      "transliteration": "kāyasthāṁ śāradānmudgānmustōśīrayavāṁstathā।\nsavyōṣān bastamūtrēṇa piṣṭvā vartīḥ prakalpayēt॥46॥",
+      "transliteration_generated": false,
+      "english": "Kayastha, sharada mudga (harita mudga), musta, ushira, yava, sunthi, pippali and maricha should be made to a paste by triturating with goat's urine. From out of this paste, vartis (elongated pills/wicks) should be prepared.",
+      "english_source": "carakaonline",
+      "english_alt": "A medicated collyrium-stick may be prepared by pounding cardamom, autumnal green gram, nut-grass, cuscus grass, barley and the three spices with goat's urine.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "46"
+        ],
+        "wisdomlib": [
+          "46"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v047-047",
+      "pada": null,
+      "verse_start": 47,
+      "verse_end": 47,
+      "verse_label": "47",
+      "section": "Medicated wicks",
+      "sanskrit": "अपस्मारे तथोन्मादे सर्पदष्टे गरार्दिते।\nविषपीते जलमृते चैताः स्युरमृतोपमाः॥४७॥",
+      "transliteration": "apasmārē tathōnmādē sarpadaṣṭē garārditē।\nviṣapītē jalamr̥tē caitāḥ syuramr̥tōpamāḥ॥47॥",
+      "transliteration_generated": false,
+      "english": "Application of this thin paste (prepared by rubbing with water) in the eyes (as collyrium) works like ambrosia in (curing) apasmara (epilepsy), unmada (insanity), snake-bite, Afflictions by poisonous beverages, internal poisonings and to regain consciousness after drowning",
+      "english_source": "carakaonline",
+      "english_alt": "This medicated collyrium-stick when applied to the eyes in cases of epilepsy [apasmara], insanity, snake-bite, chronic poisoning, acute poisoning and drowning, acts like ambrosia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "47"
+        ],
+        "wisdomlib": [
+          "47"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v048-049",
+      "pada": null,
+      "verse_start": 48,
+      "verse_end": 49,
+      "verse_label": "48-49",
+      "section": "Medicated wicks",
+      "sanskrit": "मुस्तं वयःस्थां त्रिफलां कायस्थां हिङ्गु शाद्वलम्।\nव्योषं माषान् यवान्मूत्रैर्बास्तमैषार्षभैस्त्रिभिः॥४८॥\nपिष्ट्वा कृत्वा च तां वर्तिमपस्मारे प्रयोजयेत्।\nकिलासे च तथोन्मादे ज्वरेषु विषमेषु च॥४९॥",
+      "transliteration": "mustaṁ vayaḥsthāṁ triphalāṁ kāyasthāṁ hiṅgu śādvalam।\nvyōṣaṁ māṣān yavānmūtrairbāstamaiṣārṣabhaistribhiḥ॥48॥\npiṣṭvā kr̥tvā ca tāṁ vartimapasmārē prayōjayēt।\nkilāsē ca tathōnmādē jvarēṣu viṣamēṣu ca॥49॥",
+      "transliteration_generated": false,
+      "english": "Musta, vayastha, triphala, kayastha, hingu, shadwal, vyosha, masha, yava should be made to a paste by triturating in urines of goat, sheep and bull.\nFrom this paste, vartis (elongated pills) should be prepared. (These vartis should be rubbed over a stone by adding water, and the thin paste, thus obtained, should be used as collyrium). This is used in treatment of apasmara (epilepsy), kilasa (a type of leucoderma), unmada (insanity) and vishama jwara (irregular fever).",
+      "english_source": "carakaonline",
+      "english_alt": "A medicated collyrium-stick prepared by pounding nut-grass, guduch, the three myrobalans, cardamom, asafoetida, scutch grass, the three spices, black-gram, and barley in urines of a he-goat, ram and bull may be used in epilepsy, leprosy, insanity and irregular fevers.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "48-49"
+        ],
+        "wisdomlib": [
+          "48-49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 75
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v050-050",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 50,
+      "verse_label": "50",
+      "section": "Medicated wicks",
+      "sanskrit": "पुष्योद्धृतं शुनः पित्तमपस्मारघ्नमञ्जनम्।\nतदेव सर्पिषा युक्तं धूपनं परमं मतम्॥५०॥",
+      "transliteration": "puṣyōddhr̥taṁ śunaḥ pittamapasmāraghnamañjanam।\ntadēva sarpiṣā yuktaṁ dhūpanaṁ paramaṁ matam॥50॥",
+      "transliteration_generated": false,
+      "english": "Dog-bile, collected during pushya constellation, should be used as collyrium for the cure of apasmara (epilepsy). This (bile) mixed with ghee should be used for fumigation which is excellent (for curing epilepsy).",
+      "english_source": "carakaonline",
+      "english_alt": "The bile of the dog collected during the constellation of Pushya makes an eye-application curative of epilepsy. When mixed with ghee, if is stated to make an excellent fumigation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50"
+        ],
+        "wisdomlib": [
+          "50"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.69,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v051-051",
+      "pada": null,
+      "verse_start": 51,
+      "verse_end": 51,
+      "verse_label": "51",
+      "section": "Medicated wicks",
+      "sanskrit": "नकुलोलूकमार्जारगृध्रकीटाहिकाकजैः।\nतुण्डैः पक्षैः पुरीषैश्च धूपनं कारयेद्भिषक्॥५१॥",
+      "transliteration": "nakulōlūkamārjāragr̥dhrakīṭāhikākajaiḥ।\ntuṇḍaiḥ pakṣaiḥ purīṣaiśca dhūpanaṁ kārayēdbhiṣak॥51॥",
+      "transliteration_generated": false,
+      "english": "(For the treatment of epilepsy), the physician should give fumigation therapy with the help of the beaks, feather and stool of mongoose, owl, cat, vulture, kita (scorpion etc), snake and crow.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician may perform fumigation with the beak or snout, wings and dung of mongoose, owl, cat, vulture, scorpion, snake and crow.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "51"
+        ],
+        "wisdomlib": [
+          "51"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.51,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v052-052",
+      "pada": null,
+      "verse_start": 52,
+      "verse_end": 52,
+      "verse_label": "52",
+      "section": "Effects of therapy",
+      "sanskrit": "आभिः क्रियाभिः सिद्धाभिर्हृदयं सम्प्रबुध्यते।\nस्रोतांसि चापि शुध्यन्ति ततः सञ्ज्ञां स विन्दति॥५२॥",
+      "transliteration": "ābhiḥ kriyābhiḥ siddhābhirhr̥dayaṁ samprabudhyatē।\nsrōtāṁsi cāpi śudhyanti tataḥ sañjñāṁ sa vindati॥52॥",
+      "transliteration_generated": false,
+      "english": "With the help of these therapies, the heart of the patient gets stimulated and the channels get cleansed as a result of which the patient regains consciousness.",
+      "english_source": "carakaonline",
+      "english_alt": "With the application of these tried procedures, the centre of consciousness is re-activated and the body channels become purified and the person is restored to consciousness.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "52"
+        ],
+        "wisdomlib": [
+          "52"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v053-053",
+      "pada": null,
+      "verse_start": 53,
+      "verse_end": 53,
+      "verse_label": "53",
+      "section": "Treatment of Aagantu apasmara",
+      "sanskrit": "यस्यानुबन्धस्त्वागन्तुर्दोषलिङ्गाधिकाकृतिः।\nदृश्येत तस्य कार्यं स्यादागन्तून्मादभेषजम्॥५३॥",
+      "transliteration": "yasyānubandhastvāganturdōṣaliṅgādhikākr̥tiḥ।\ndr̥śyēta tasya kāryaṁ syādāgantūnmādabhēṣajam॥53॥",
+      "transliteration_generated": false,
+      "english": "In some patients of epilepsy, exogenous factors are secondarily involved and in such cases signs and symptoms are manifested over and above those of the doshas (endogenous factors). Such patients should be treated on the lines suggested for exogenous types of unmada (insanity) (refer to Chapter 9 of this section, i.e., Unmada Chikitsa).",
+      "english_source": "carakaonline",
+      "english_alt": "If the condition of the endogenous epilepsy [apasmara] is attended with a sequela of the exogenous type characterised by excessive morbidity and symptoms, the treatment consists of measures indicated in insanity due to exogenous origin.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "53"
+        ],
+        "wisdomlib": [
+          "53"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 53
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v054-055",
+      "pada": null,
+      "verse_start": 54,
+      "verse_end": 55,
+      "verse_label": "54-55",
+      "section": "Mahagada chikitsa (management of atattvabhinivesha)",
+      "sanskrit": "अनन्तरमुवाचेदमग्निवेशः कृताञ्जलिः।\nभगवन्! प्राक् समुद्दिष्टः श्लोकस्थाने महागदः॥५४॥\nअतत्त्वाभिनिवेशो यस्तद्धेत्वाकृतिभेषजम्।\nतत्र नोक्तमतः श्रोतुमिच्छामि तदिहोच्यताम्॥५५॥",
+      "transliteration": "anantaramuvācēdamagnivēśaḥ kr̥tāñjaliḥ।\nbhagavan! prāk samuddiṣṭaḥ ślōkasthānē mahāgadaḥ॥54॥\natattvābhinivēśō yastaddhētvākr̥tibhēṣajam।\ntatra nōktamataḥ śrōtumicchāmi tadihōcyatām॥55॥",
+      "transliteration_generated": false,
+      "english": "Thereafter, Agnivesha with folded hands [in salutation] said, \"O Lord! In Sutra Sthana (Sutra 19: 3) you have mentioned in brief as a mahagada (grave disease), that is atattvabhinivesha (pervaded by false principles). But its etiology, signs and symptoms and treatment are not described there. I want to hear these descriptions. Kindly narrate them in the present context\".",
+      "english_source": "carakaonline",
+      "english_alt": "On the conclusion of the above, Agnivesha with folded hands, made the following submission: 'Your Holiness, in the Section on General Principles, mention was made of psychic perversion or delusion and it was called the Great Disease. As, however, its causes, manifestation and treatment were not indicated there, I am left with the desire to know them. Will Your Holiness describe them now?'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "54-55"
+        ],
+        "wisdomlib": [
+          "54-55"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 58
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v056-056",
+      "pada": null,
+      "verse_start": 56,
+      "verse_end": 56,
+      "verse_label": "56",
+      "section": "Mahagada chikitsa (management of atattvabhinivesha)",
+      "sanskrit": "शुश्रूषवे वचः श्रुत्वा शिष्यायाह पुनर्वसुः।\nमहागदं सौम्य! शृणु सहेत्वाकृतिभेषजम्॥५६॥",
+      "transliteration": "śuśrūṣavē vacaḥ śrutvā śiṣyāyāha punarvasuḥ।\nmahāgadaṁ saumya! śr̥ṇu sahētvākr̥tibhēṣajam॥56॥",
+      "transliteration_generated": false,
+      "english": "Having heard this, Lord Punarvasu addressed his disciple who was desirous of hearing and said, \"My child, hear about this mahagada (grave disease) along with its etiology, signs and symptoms and treatment\".",
+      "english_source": "carakaonline",
+      "english_alt": "Hearing these words of the disciple, eager for knowledge, Punarvasu said to him, 'O! gentle one, listen to me as I describe this Great Disease, together with its causes, manifestation and treatment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "56"
+        ],
+        "wisdomlib": [
+          "56"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v057-060",
+      "pada": null,
+      "verse_start": 57,
+      "verse_end": 60,
+      "verse_label": "57-60",
+      "section": "Etiopathology and clinical features of atattvabhinivesha",
+      "sanskrit": "मलिनाहारशीलस्य वेगान् प्राप्तान्निगृह्णतः।\nशीतोष्णस्निग्धरूक्षाद्यैर्हेतुभिश्चातिसेवितैः॥५७॥\nहृदयं समुपाश्रित्य मनोबुद्धिवहाः सिराः।\nदोषाः सन्दूष्य तिष्ठन्ति रजोमोहावृतात्मनः॥५८॥\nरजस्तमोभ्यां वृद्धाभ्यां बुद्धौ मनसि चावृते।\nहृदये व्याकुले दोषैरथ मूढोऽल्पचेतनः ॥५९॥\nविषमां कुरुते बुद्धिं नित्यानित्ये हिताहिते।\nअतत्त्वाभिनिवेशं तमाहुराप्ता महागदम्॥६०॥",
+      "transliteration": "malināhāraśīlasya vēgān prāptānnigr̥hṇataḥ।\nśītōṣṇasnigdharūkṣādyairhētubhiścātisēvitaiḥ॥57॥\nhr̥dayaṁ samupāśritya manōbuddhivahāḥ sirāḥ।\ndōṣāḥ sandūṣya tiṣṭhanti rajōmōhāvr̥tātmanaḥ॥58॥\nrajastamōbhyāṁ vr̥ddhābhyāṁ buddhau manasi cāvr̥tē।\nhr̥dayē vyākulē dōṣairatha mūḍhō'lpacētanaḥ ॥59॥\nviṣamāṁ kurutē buddhiṁ nityānityē hitāhitē।\natattvābhinivēśaṁ tamāhurāptā mahāgadam॥60॥",
+      "transliteration_generated": false,
+      "english": "If a person is indulged in habitual intake of impure food, due to suppression of manifested natural urges, excessive intake of cold, hot, unctuous, un-unctuous food (incompatible food with contradictory properties) etc, the (vitiated) doshas afflict channels of mind and intellect and abide into heart. The rajas (one of the attributes of the mind) and moha or tamas (another attribute of mind), occlude the person's self. Excessively aggravated rajas and tamas cover mind and intellect, disturbing the functions of heart, making the person stupid and mentally weak. This leads to improper judgment regarding eternal and ephemeral events and wholesome and unwholesome objects. The expert physicians call this mahagada (grave disease) as atattvabhinivesha.",
+      "english_source": "carakaonline",
+      "english_alt": "In the body of the man whose spirit is clouded with passion and delusion and who is given to impure diet and conduct and to the suppression of natural urges, the humors, getting irritated by the excessive and promiscuous indulgence in things cold and hot, unctuous and dry etc., get localised in the brain and vitiate the pathway of the mind and understanding. Under such conditions, with the mind and understanding clouded by the increase of passion and delusion, and the brain disturbed by the rampant humors, the man, grown stupid and weakened in intelligence, tends to formulate erroneous judgments concerning the true and the false,the wholesome and the unwholesome. Such a state of mind is referred to by the experts as 'Delusion' and 'Great Disease'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "57-60"
+        ],
+        "wisdomlib": [
+          "57-60"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 112
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v061-062",
+      "pada": null,
+      "verse_start": 61,
+      "verse_end": 62,
+      "verse_label": "61-62",
+      "section": "Management of atattvabhinivesha",
+      "sanskrit": "स्नेहस्वेदोपपन्नं तं संशोध्य वमनादिभिः।\nकृतसंसर्जनं मेध्यैरन्नपानैरुपाचरेत्॥६१॥\nब्राह्मीस्वरसयुक्तं यत् पञ्चगव्यमुदाहृतम्।\nतत् सेव्यं शङ्खपुष्पी च यच्च मेध्यं रसायनम्॥६२॥",
+      "transliteration": "snēhasvēdōpapannaṁ taṁ saṁśōdhya vamanādibhiḥ।\nkr̥tasaṁsarjanaṁ mēdhyairannapānairupācarēt॥61॥\nbrāhmīsvarasayuktaṁ yat pañcagavyamudāhr̥tam।\ntat sēvyaṁ śaṅkhapuṣpī ca yacca mēdhyaṁ rasāyanam॥62॥",
+      "transliteration_generated": false,
+      "english": "This (disease) shall be treated with oleation and fomentation therapies followed by purification therapies like therapeutic emesis etc. Then after doing samsarjana krama (observing specific dietary regimen after purification), diet and drinks which are promoters of intellect should be administered. Juice of brahmi mixed with panchagavya ghrita described above (refer to verses 16-17) should be administered. Similarly, other medhya rasayanas (promoters of intellect) like shankhapushpi should be given.",
+      "english_source": "carakaonline",
+      "english_alt": "The victim of this disorder should first be subjected to oleation and sudation and then purified by means of emesis and purgation When his strength has been rehabilitated, he should be nourished with foods and drinks that serve as brain-tonics.\n\nHe should take the Pancagavya ghee already described mixed with the expressed juice of Brahmi or small-leaved convolvulus or other vitalizing preparations that are pro-motive of intelligence.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "61-62"
+        ],
+        "wisdomlib": [
+          "61",
+          "62"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 68
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v063-063",
+      "pada": null,
+      "verse_start": 63,
+      "verse_end": 63,
+      "verse_label": "63",
+      "section": "Management of atattvabhinivesha",
+      "sanskrit": "सुहृदश्चानुकूलास्तं स्वाप्ता धर्मार्थवादिनः।\nसंयोजयेयुर्विज्ञानधैर्यस्मृतिसमाधिभिः ॥६३॥",
+      "transliteration": "suhr̥daścānukūlāstaṁ svāptā dharmārthavādinaḥ।\nsaṁyōjayēyurvijñānadhairyasmr̥tisamādhibhiḥ ॥63॥",
+      "transliteration_generated": false,
+      "english": "Friends, sympathizers, preceptors preaching religious sermons, philosophers should inculcate into him knowledge, understanding, patience, memory and the power of meditation.",
+      "english_source": "carakaonline",
+      "english_alt": "In addition, his friends, sympathizers and trusted mentors who can expound to him both his moral and material good, should instill into him understanding, resolution, memory and concentration.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "63"
+        ],
+        "wisdomlib": [
+          "63"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v064-064",
+      "pada": null,
+      "verse_start": 64,
+      "verse_end": 64,
+      "verse_label": "64",
+      "section": "Management of atattvabhinivesha",
+      "sanskrit": "प्रयुञ्ज्यात्तैललशुनं पयसा वा शतावरीम्।\nब्राह्मीरसं कुष्ठरसं वचां वा मधुसंयुताम्॥६४॥",
+      "transliteration": "prayuñjyāttailalaśunaṁ payasā vā śatāvarīm।\nbrāhmīrasaṁ kuṣṭharasaṁ vacāṁ vā madhusaṁyutām॥64॥",
+      "transliteration_generated": false,
+      "english": "Following medicines shall be administered:\ngarlic with oil;\nshatavari with milk;\njuice of brahmi with honey;\njuice or decoction of kushtha with honey; and\npowder of vacha with honey.",
+      "english_source": "carakaonline",
+      "english_alt": "He may also use garlic in conjunction with til oil, climbing asparagus with milk and the juice of Brahmi or costas, or sweet flag with honey.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "64"
+        ],
+        "wisdomlib": [
+          "64"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v065-065",
+      "pada": null,
+      "verse_start": 65,
+      "verse_end": 65,
+      "verse_label": "65",
+      "section": "Prognosis",
+      "sanskrit": "दुश्चिकित्स्यो ह्यपस्मारश्चिरकारी कृतास्पदः ।\nतस्माद्रसायनैरेनं प्रायशः समुपाचरेत्॥६५॥",
+      "transliteration": "duścikitsyō hyapasmāraścirakārī kr̥tāspadaḥ ।\ntasmādrasāyanairēnaṁ prāyaśaḥ samupācarēt॥65॥",
+      "transliteration_generated": false,
+      "english": "If the disease apasmara is resistant to conventional modes of treatment, if it is chronic and if it has acquired a firm footing, then it should be generally treated with the foregoing recipes of rejuvenating drugs.",
+      "english_source": "carakaonline",
+      "english_alt": "The disease of epilepsy [apasmara] if it has become chronic and has obtained a firm footing is indeed very intractable. It should be treated for the most part by means of vitalization therapy.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "65"
+        ],
+        "wisdomlib": [
+          "65"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v066-066",
+      "pada": null,
+      "verse_start": 66,
+      "verse_end": 66,
+      "verse_label": "66",
+      "section": "Protection of patients and precautionary measures",
+      "sanskrit": "जलाग्निद्रुमशैलेभ्यो विषमेभ्यश्च तं सदा।\nरक्षेदुन्मादिनं चैव सद्यः प्राणहरा हि ते॥६६॥",
+      "transliteration": "jalāgnidrumaśailēbhyō viṣamēbhyaśca taṁ sadā।\nrakṣēdunmādinaṁ caiva sadyaḥ prāṇaharā hi tē॥66॥",
+      "transliteration_generated": false,
+      "english": "The patient suffering from apasmara and unmada, should be specially protected from water, fire, trees, mountains and uneven places. These may cause instantaneous death of the patient.",
+      "english_source": "carakaonline",
+      "english_alt": "The epileptic as well as the insane should be specially protected from water, fire and trees, mountains and irregular surfaces, since these may become the cause of immediate death to such persons.\nHere are the two recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "66"
+        ],
+        "wisdomlib": [
+          "66"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "chikitsasthana_ch10_v067-068",
+      "pada": null,
+      "verse_start": 67,
+      "verse_end": 68,
+      "verse_label": "67-68",
+      "section": "Protection of patients and precautionary measures",
+      "sanskrit": "तत्र श्लोकौ-\nहेतुं कुर्वन्त्यपस्मारं दोषाः प्रकुपिता यथा।\nसामान्यतः पृथक्त्वाच्च लिङ्गं तेषां च भेषजम्॥६७॥\nमहागदसमुत्थानं लिङ्गं चोवाच सौषधम्।\nमुनिर्व्याससमासाभ्यामपस्मारचिकित्सिते ॥६८॥",
+      "transliteration": "tatra ślōkau-\nhētuṁ kurvantyapasmāraṁ dōṣāḥ prakupitā yathā।\nsāmānyataḥ pr̥thaktvācca liṅgaṁ tēṣāṁ ca bhēṣajam॥67॥\nmahāgadasamutthānaṁ liṅgaṁ cōvāca sauṣadham।\nmunirvyāsasamāsābhyāmapasmāracikitsitē ॥68॥",
+      "transliteration_generated": false,
+      "english": "Etiological factors of epilepsy;\nthe mode of vitiation of doshas;\nsigns and symptoms in general and of different varieties of epilepsy;\ntreatment of different types of epilepsy; and\netiology, signs and symptoms of mahagada (grave disease). Thus, in this chapter, the sage has described treatment of apasmara, in brief as well as in detail as above said.",
+      "english_source": "carakaonline",
+      "english_alt": "The etiological factors, how the morbid humors being provoked produce the causative factors of epilepsy [apasmara], the general and special symptoms of these morbid humors together with their treatment, the pathogenesis of the Morbid us Magnus, its manifestation and-treatment-all this, the sage (Punarvasu) has set forth both in outline and in detail, in this chapter on the Therapeutics of Epilepsy.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "67-68"
+        ],
+        "wisdomlib": [
+          "67-68"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "67-68",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 57
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "69",
+      "sanskrit": null,
+      "english": "Thus, ends the tenth Chapter dealing with the treatment of apasmara in the section on therapeutics of Agnivesha's work as redacted by Charak, and not being available, restored by Dridhabala."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "10",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Therapeutics in the treatise compiled Agnivesha and revised by Caraka, the tenth chapter entitled 'The Therapeutics of Epilepsy [apasmara-cikitsa]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 47,
+    "verses": 68,
+    "both_english": 47,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 47,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 2292,
+    "words_english_alt": 1977
+  }
+}

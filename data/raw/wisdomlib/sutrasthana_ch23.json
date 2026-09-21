@@ -5,7 +5,7 @@
   "chapter_number": 23,
   "chapter_title": "Impletion therapy (Santarpana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627533.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -139,10 +139,20 @@
     },
     {
       "verse_number": "25-25½",
-      "text": "One given to daily exercise or eating only after the previous meal has been digested, or one who eats barley and wheat, is freed from excessive corpulence and gets cured of the diseases arising from excessive impletion. The disease arising from excessive impletion and the depletive remedies for them have thus been described.\n26 30. Hereafter we shall describe the diseases arising from depletion along with their remedies. The diminution of the body-heat, strength, complexion, vital essence, semen and flesh; fever attended with cough, pleurodynia, anorexia, weakness of hearing, insanity, delirium, cardiac pain, suppression of urine and feces, aches in the calf, thigh and waist, breaking pains in knuckles, bones and joints and other diseases born of Vata and diseases, due to disorders of upward movement of Vata:-all these ailments are born of the excess of depletion. Impletion is stated to be the treatment of this condition, by specialists. It may act immediately or act after a long course of treatment.",
+      "text": "One given to daily exercise or eating only after the previous meal has been digested, or one who eats barley and wheat, is freed from excessive corpulence and gets cured of the diseases arising from excessive impletion. The disease arising from excessive impletion and the depletive remedies for them have thus been described.",
       "section": "The Disorders Due to Depletion",
       "verse_start": 25,
       "verse_end": 25,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "26-30",
+      "text": "Hereafter we shall describe the diseases arising from depletion along with their remedies. The diminution of the body-heat, strength, complexion, vital essence, semen and flesh; fever attended with cough, pleurodynia, anorexia, weakness of hearing, insanity, delirium, cardiac pain, suppression of urine and feces, aches in the calf, thigh and waist, breaking pains in knuckles, bones and joints and other diseases born of Vata and diseases, due to disorders of upward movement of Vata:-all these ailments are born of the excess of depletion. Impletion is stated to be the treatment of this condition, by specialists. It may act immediately or act after a long course of treatment.",
+      "section": "Their Treatment",
+      "verse_start": 26,
+      "verse_end": 30,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -189,10 +199,30 @@
     },
     {
       "verse_number": "35",
-      "text": "Roasted corn flour of double the measure of the total quantity of sugar, long pepper, oil, ghee and honey, taken in equal parts, is virilific. A demulcent beverage made of these is highly recommended.\n36 Roasted coin flour, wine, honey and sugar make a nourishing beverage. This should be taken for inducing and regulating the downward course of flatus, urine, Kapha and Pitta.\n37 Treacle, roasted corn flour, ghee, whey and sour conjee combined to form a nourishing drink, should be taken for the alleviation of dysuria and the disorders of misperistalsis.",
+      "text": "Roasted corn flour of double the measure of the total quantity of sugar, long pepper, oil, ghee and honey, taken in equal parts, is virilific. A demulcent beverage made of these is highly recommended.",
       "section": "Treatment in Sadden Emaciation and in Chronic Debility",
       "verse_start": 35,
       "verse_end": 35,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "36",
+      "text": "Roasted coin flour, wine, honey and sugar make a nourishing beverage. This should be taken for inducing and regulating the downward course of flatus, urine, Kapha and Pitta.",
+      "section": "Treatment in Sadden Emaciation and in Chronic Debility",
+      "verse_start": 36,
+      "verse_end": 36,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "37",
+      "text": "Treacle, roasted corn flour, ghee, whey and sour conjee combined to form a nourishing drink, should be taken for the alleviation of dysuria and the disorders of misperistalsis.",
+      "section": "Treatment in Sadden Emaciation and in Chronic Debility",
+      "verse_start": 37,
+      "verse_end": 37,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -238,14 +268,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 23,
-  "word_count": 1032,
+  "total_verses": 26,
+  "word_count": 1028,
   "pages": [
     {
       "page": "-",
       "title": "Impletion therapy (Santarpana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627533.html",
-      "verses": 23
+      "verses": 26
     }
   ]
 }

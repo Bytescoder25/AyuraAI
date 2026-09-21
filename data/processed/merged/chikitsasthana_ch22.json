@@ -1,0 +1,796 @@
+{
+  "sthana": "Chikitsasthana",
+  "sthana_number": 6,
+  "chapter_number": 22,
+  "chapter_slug": "chikitsasthana_ch22",
+  "chapter_title_english": "Management of Trishna (Morbid thirst)",
+  "chapter_title_english_alt": "The therapeutics of Dipsosis (morbid thirst) (trishna-cikitsa)",
+  "chapter_title_sanskrit": "Trishna Chikitsa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Trishna_Chikitsa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083051.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The therapeutics of Dipsosis (morbid thirst) (trishna-cikitsa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083051.html",
+        "verses": 56
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "chikitsasthana_ch22_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातस्तृष्णाचिकित्सितं व्याख्यास्यामः ॥१॥\nइति ह स्माह भगवानात्रेयः ॥२॥",
+      "transliteration": "athātastrishnacikitsitaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Trishna Chikitsa\" (Management of morbid thirst).Thus said the Lord atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Therapeutics of Dipsosis (morbid thirst) [trishna-cikitsa]'.\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.58,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": null,
+      "sanskrit": "ज्ञानप्रशमतपोभिः ख्यातोऽत्रिसुतो जगद्धितेऽभिरतः ।\nतृष्णानां प्रशमार्थं चिकित्सितं प्राह पञ्चानाम् ॥३॥",
+      "transliteration": "jñānapraśamatapōbhiḥ khyātō'trisutō jagaddhitē'bhirataḥ।\ntrishnanāṁ praśamārthaṁ cikitsitaṁ prāha pañcānām॥3॥",
+      "transliteration_generated": false,
+      "english": "The son of Atri, famed for his sagaciousness, tranquility, austerity and devoted to the wellness of the world, expounded the chapter therapeutics of morbid thirst.",
+      "english_source": "carakaonline",
+      "english_alt": "The son of Atri famed for his wisdom, tranquility and austerity and devoted to the well-being of the world expounded the therapeutics of the five kinds of Dipsosis [trishna].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.59,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v004-007",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 7,
+      "verse_label": "4-7",
+      "section": "Etio-pathogenesis",
+      "sanskrit": "क्षोभाद्भयाच्छ्रमादपि शोकात्क्रोधाद्विलङ्घनान्मद्यात् ।\nक्षाराम्ललवणकटुकोष्णरूक्षशुष्कान्नसेवाभिः ॥४॥\nधातुक्षयगदकर्षणवमनाद्यतियोगसूर्यसन्तापैः ।\nपित्तानिलौ प्रवृद्धौ सौम्यान्धातूंश्च शोषयतः ॥५॥\nरसवाहिनीश्च नालीर्जिह्वामूलगलतालुकक्लोम्नः ।\nसंशोष्य नृणां देहे कुरुतस्तृष्णां महाबलावेतौ ॥६॥\nपीतं पीतं हि जलं शोषयतस्तावतो न याति शमम् ।\nघोरव्याधिकृशानां प्रभवत्युपसर्गभूता सा ॥७॥",
+      "transliteration": "kṣōbhādbhayācchramādapi śōkātkrōdhādvilaṅghanānmadyāt।\nkṣārāmlalavaṇakaṭukōṣṇarūkṣaśuṣkānnasēvābhiḥ॥4॥\ndhātukṣayagadakarṣaṇavamanādyatiyōgasūryasantāpaiḥ।\npittānilau pravr̥ddhau saumyāndhātūṁśca śōṣayataḥ॥5॥\nrasavāhinīśca nālīrjihvāmūlagalatālukaklōmnaḥ ।\nsaṁśōṣya nr̥ṇāṁ dēhē kurutastrishnaṁ mahābalāvētau॥6॥\npītaṁ pītaṁ hi jalaṁ śōṣayatastāvatō na yāti śamam।\nghōravyādhikr̥śānāṁ prabhavatyupasargabhūtā sā॥7॥",
+      "transliteration_generated": false,
+      "english": "As a result of shock/excess distress, fear, fatigue, grief, anger, extreme starvation, alcoholism, regular use of alkaline and sour substances, use of excessive salt, pungent, salty, dry and dehydrated food, emaciation due to excessive loss of basic body forming elements and emaciation due to disease, excessive use of purifactory procedures, excessive exposure to sunlight, pitta and vata get severely vitiated and dry up the watery contents of the body. These two dosha vigorously dehydrate the fluid carrying ducts and channels situated at the base of the tongue, throat, palate and kloma which causes morbid thirst in a man. Though the patient perpetually drinks water yet his thirst is not quenched. Such morbid thirst arises as a complication in the persons suffering from emaciation due to grave diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "As a result of shock fear, fatigue, grief, anger, extreme inanition, alcoholism, constant use of alkaline, acid, salt) pungent, hot, dry and dehydrated food or emaciation due to loss of body-element or to disease, or of over agitation by purificatory procedures and excessive insolation, the Pitta and Vata get greatly increased and dry up the watery contents of the body-elements These two humors, becoming very strong, dehydrate the fluid carrying ducts and channels situated at the base of the tongue, throat, palate and Kloman and cause dipsosis [trishna] in a man,\n\nThough he repeatedly drinks water, yet his thirst is not quenched. Such dipsosis arises as a complication due to severe diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4-7"
+        ],
+        "wisdomlib": [
+          "4-6",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.67,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "4-7",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 127
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Premonitory and cardinal symptoms and signs",
+      "sanskrit": "प्राग्रूपं मुखशोषः, स्वलक्षणं सर्वदाऽम्बुकामित्वम् ।\nतृष्णानां सर्वासां लिङ्गानां लाघवमपायः ॥८॥",
+      "transliteration": "prāgrūpaṁ mukhaśōṣaḥ, svalakṣaṇaṁ sarvadā'mbukāmitvam।\ntrishnanāṁ sarvāsāṁ liṅgānāṁ lāghavamapāyaḥ॥8॥",
+      "transliteration_generated": false,
+      "english": "The premonitory symptoms of morbid thirst are dryness of mouth along with constant craving for water as a cardinal symptom. All the clinical features of morbid thirst may occur in mild form or some of the features may be seen in premonitory stage of morbid thirst.",
+      "english_source": "carakaonline",
+      "english_alt": "The premonitory symptoms are dryness of the mouth and the pathognomic symptom is constant craving for water. The reduction to a state of mildness of all the characteristic symptoms of the disease is the sign of its cure.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v009-010",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 10,
+      "verse_label": "9-10",
+      "section": "General clinical signs and symptoms",
+      "sanskrit": "मुखशोषस्वरभेदभ्रमसन्तापप्रलापसंस्तम्भान् ।\nताल्वोष्ठकण्ठजिह्वाकर्कशतां चित्तनाशं च ॥९॥\nजिह्वानिर्गममरुचिं बाधिर्यं मर्मदूयनं सादम् ।\nतृष्णोद्भूता कुरुते, पञ्चविधां लिङ्गतः शृणु ताम् ॥१०॥",
+      "transliteration": "mukhaśōṣasvarabhēdabhramasantāpapralāpasaṁstambhān।\ntālvōṣṭhakaṇṭhajihvākarkaśatāṁ cittanāśaṁ ca॥9॥\njihvānirgamamaruciṁ bādhiryaṁ marmadūyanaṁ sādam।\ntr̥ṣṇōdbhūtā kurutē, pañcavidhāṁ liṅgataḥ śr̥ṇu tām॥10॥",
+      "transliteration_generated": false,
+      "english": "Dryness of mouth, hoarseness of voice, giddiness, burning sensation all over body, delirium, rigidity, dryness and roughness of palate, lip, throat and tongue, stupefaction, loss of concentration, protrusion of the tongue, anorexia, auditory impairment, burning sensation in vital organs and exhaustion are the symptoms of morbid thirst. Now listen carefully the symptoms of each of the five varieties of morbid thirst separately.",
+      "english_source": "carakaonline",
+      "english_alt": "Dryness of the mouth, change of voice, giddiness, burning, delirium, rigidity, roughness of the palate, lip, throat and tongue, stupefaction, protrusion of the tongue, anorexia, deafness, sense of burning in internal organs and asthenia are the symptoms of dipsosis [trishna]. Now listen to the symptoms of each of the five varieties of dipsosis individually.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9-10"
+        ],
+        "wisdomlib": [
+          "9-10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.65,
+      "notes": [],
+      "word_count": 62
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Vata dominant trishna",
+      "sanskrit": "अब्धातुं देहस्थं कुपितः पवनो यदा विशोषयति ।\nतस्मिञ्शुष्के शुष्यत्यबलस्तृष्यत्यथ विशुष्यन् ॥११॥",
+      "transliteration": "abdhātuṁ dēhasthaṁ kupitaḥ pavanō yadā viśōṣayati।\ntasmiñśuṣkē śuṣyatyabalastr̥ṣyatyatha viśuṣyan॥11॥",
+      "transliteration_generated": false,
+      "english": "Vitiated vata absorbs the watery elements in the body. As a result of absorption of these fluids, the weak person gets dehydrated and consequently suffers from morbid thirst.",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Vata absorbs the watery element in the body, the weak person gets dehydrated by the absorption of this fluid and consequently suffers from dipsosis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.69,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Vata dominant trishna",
+      "sanskrit": "निद्रानाशः शिरसो भ्रमस्तथा शुष्कविरसमुखता च स्रोतोऽवरोध इति च स्याल्लिङ्गं वाततृष्णायाः ॥१२॥",
+      "transliteration": "nidrānāśaḥ śirasō bhramastathā śuṣkavirasamukhatā ca\nsrōtō'varōdha iti ca syālliṅgaṁ vātatrishnayāḥ॥12॥\nnidrAnAshaH shiraso bhramastathA shuShkavirasamukhatA ca sroto~avarodha iti ca syAlli~ggaM VātatRuṣṇayAH ॥12॥",
+      "transliteration_generated": false,
+      "english": "Lack of sleep, giddiness, dry mouth, distaste, and occlusion of the channels are the symptoms of the vataja morbid thirst.",
+      "english_source": "carakaonline",
+      "english_alt": "Loss of sleep, whirling of the head, dryness and loss of taste in the mouth and occlusion of the channels are the symptoms of dipsosis of the Vata type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v013-014",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 14,
+      "verse_label": "13-14",
+      "section": "Pitta dominant trishna",
+      "sanskrit": "पित्तं मतमाग्नेयं कुपितं चेत्तापयत्यपां धातुम् ।\nसन्तप्तः स हि जनयेत्तृष्णां दाहोल्बणां नॄणाम् ॥१३॥\nतिक्तास्यत्वं शिरसो दाहः शीताभिनन्दता मूर्च्छा ।\nपीताक्षिमूत्रवर्चस्त्वमाकृतिः पित्ततृष्णायाः ॥१४॥",
+      "transliteration": "pittaṁ matamāgnēyaṁ kupitaṁ cēttāpayatyapāṁ dhātum।\nsantaptaḥ sa hi janayēttrishnaṁ dāhōlbaṇāṁ nr̥̄ṇām॥13॥\ntiktāsyatvaṁ śirasō dāhaḥ śītābhinandatā mūrcchā।\npītākṣimūtravarcastvamākr̥tiḥ pittatrishnayāḥ॥14॥",
+      "transliteration_generated": false,
+      "english": "The pitta is regarded as the thermal elements in the body which on vitiation, heats the watery elements to cause morbid thirst and person suffers from excessive burning sensation.\nBitter taste in the mouth, burning sensation in the head, cravings for cold things, fainting and yellowish discoloration of eyes, urine and feces, are the clinical features of pittaja morbid thirst.",
+      "english_source": "carakaonline",
+      "english_alt": "The Pitta is regarded as the thermal element in the body. If it is provoked, it heats the watery element and the watery element being heated, there occurs thirst and excessive burning sensation in the man.\n\nBitter taste in the mouth, burning sensation in the head, desire for cold things, fainting and icteric tinge of the eyes, urine and the feces, are the signs of dipsosis [trishna] of the Pitta type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13-14"
+        ],
+        "wisdomlib": [
+          "13",
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.64,
+      "notes": [],
+      "word_count": 60
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Trishna due to ama vitiation",
+      "sanskrit": "तृष्णा याऽऽमप्रभवा साऽप्याग्नेयाऽऽमपित्तजनितत्वात् ।\nलिङ्गं तस्याश्चारुचिराध्मानकफप्रसेकौ च ॥१५॥",
+      "transliteration": "trishna yāmaprabhavā sā'pyāgnēyāmapittajanitatvāt ।\nliṅgaṁ tasyāścārucirādhmānakaphaprasēkau ca॥15॥",
+      "transliteration_generated": false,
+      "english": "Morbid thirst, which originates from incomplete transformation or metabolism of food, is also a pittaja type as it originates from ama and pitta (pitta obstructed due to vitiated ama). Its clinical features are anorexia, flatulence and excessive salivation.",
+      "english_source": "carakaonline",
+      "english_alt": "Dipsosis [trishna] which originates from chyme morbidity is also of the thermal type as it originates from chyme and the Pitta. Its symptoms are anorexia, flatulence and ptyalism.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Trishna due to depletion of body elements",
+      "sanskrit": "देहो रसजोऽम्बुभवो रसश्च तस्य क्षयाच्च तृष्येद्धि ।\nदीनस्वरः प्रताम्यन् संशुष्कहृदयगलतालुः ॥१६॥",
+      "transliteration": "dēhō rasajō'mbubhavō rasaśca tasya kṣayācca tr̥ṣyēddhi।\ndīnasvaraḥ pratāmyan saṁśuṣkahr̥dayagalatāluḥ ॥16॥",
+      "transliteration_generated": false,
+      "english": "The body is composed of watery elements and the colloidal fluids of the body are in turn composed of the aqueous elements. The loss of these watery elements induces thirst, low voice (altered voice), fainting, dryness of throat and palate.",
+      "english_source": "carakaonline",
+      "english_alt": "The body is made of colloidal fluid and the colloidal fluid of the body is in turn made of the aqueous element. The loss of this watery element induces thirst, the voice becomes low, the man becoms [becomes?] faint and his stomach, throat and palate get parched.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.63,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Trishna due to complications of other diseases",
+      "sanskrit": "भवति खलु योपसर्गात्तृष्णा सा शोषिणी कष्टा ।\nज्वरमेहक्षयशोषश्वासाद्युपसृष्टदेहानाम् ॥१७॥",
+      "transliteration": "bhavati khalu yōpasargāttrishna sā śōṣiṇī kaṣṭā।\njvaramēhakṣayaśōṣaśvāsādyupasr̥ṣṭadēhānām ॥17॥",
+      "transliteration_generated": false,
+      "english": "Morbid thirst which occurs in a person as a complication of fever, urinary disorders in which abnormal and increased quantity of urine is passed, emaciation, consumption, dyspnea and similar other disorders, cause severe dehydration and such type of trishna is very difficult to treat.",
+      "english_source": "carakaonline",
+      "english_alt": "The dipsosis [trishna] which occurs as a complication in persons affected with fever, urinary disorders, wasting, consumption, dyspnea and similar other diseases, causes great dehydration of the body and is of the formidable type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Serious consequence of trishna",
+      "sanskrit": "सर्वास्त्वतिप्रसक्ता रोगकृशानां वमिप्रसक्तानाम् ।\nघोरोपद्रवयुक्तास्तृणा मरणाय विज्ञेयाः ॥१८॥",
+      "transliteration": "sarvāstvatiprasaktā rōgakr̥śānāṁ vamiprasaktānām।\nghōrōpadravayuktāstr̥ṇā maraṇāya vijñēyāḥ॥18॥",
+      "transliteration_generated": false,
+      "english": "All varieties of diseases which are chronic in nature, which occur in the patients emaciated by diseases and afflicted with perpetual vomiting which occurs along with grave complications to be known as being indicative of approaching death.",
+      "english_source": "carakaonline",
+      "english_alt": "All varieties of dipsosis which are incessant, which occur in patients emaciated by disease and afflicted with continuous vomiting and which are attended with severe complications should be known as being indicative of approaching death.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.63,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v019-022",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 22,
+      "verse_label": "19-22",
+      "section": "Role of vata and pitta in trishna",
+      "sanskrit": "नाग्निं विना हि तर्षः पवनाद्वा तौ हि शोषणे हेतू ।\nअब्धातोरतिवृद्धावपां क्षये तृष्यते नरो हि ॥१९॥\nगुर्वन्नपयःस्नेहैः सम्मूर्च्छद्भिर्विदाहकाले च ।\nयस्तृष्येद्वृतमार्गे तत्राप्यनिलानलौ हेतू ॥२०॥\nतीक्ष्णोष्णरूक्षभावान्मद्यं पित्तानिलौ प्रकोपयति ।\nशोषयतोऽपां धातुं तावेव हि मद्यशीलानाम् ॥२१॥\nतप्तास्विव सिकतासु हि तोयमाशु शुष्यति क्षिप्तम् ।\nतेषां सन्तप्तानां हिमजलपानाद्भवति शर्म ॥२२॥",
+      "transliteration": "nāgniṁ vinā hi tarṣaḥ pavanādvā tau hi śōṣaṇē hētū।\nabdhātōrativr̥ddhāvapāṁ kṣayē tr̥ṣyatē narō hi॥19॥\ngurvannapayaḥsnēhaiḥ sammūrcchadbhirvidāhakālē ca।\nyastr̥ṣyēdvr̥tamārgē tatrāpyanilānalau hētū॥20॥\ntīkṣṇōṣṇarūkṣabhāvānmadyaṁ pittānilau prakōpayati।\nśōṣayatō'pāṁ dhātuṁ tāvēva hi madyaśīlānām॥21॥\ntaptāsviva sikatāsu hi tōyamāśu śuṣyati kṣiptam।\ntēṣāṁ santaptānāṁ himajalapānādbhavati śarma॥22॥",
+      "transliteration_generated": false,
+      "english": "Thirst can't occur without pitta (heat) and vata; the excessive increase in these two elements results in absorption of the watery element, and loss of water in body leads to thirst.\nIn a condition where person after indulging in heavy food, milk and unctuous articles, which during the digestive process cause thirst by obstructing the channels, in such condition vata and the thermal elements act as the causative factors.\nAlcohol by its quality being tikshna (the property which causes sharp action and quick penetration), salty, sultry and dry, provokes pitta and vata. These two factors (pitta and vata) dry up the watery elements of the body in alcohol addicts. Just as hot sand absorbs and dries up the water poured on it, similarly relief is obtained by pouring of the cold water.",
+      "english_source": "carakaonline",
+      "english_alt": "Thirst cannot occur without heat or without the Vata; the excessive increase of these two elements is the cause indeed of the absorption of the watery element, on loss of which, man is afflicted with thirst.\n\nEven in a condition, where a person having taken heavy food, milk and unctuous articles, feels thirsty owing to the channels being occluded by the food-mixture during the digestive process, the Vata and the thermal element act as the causative factors.\n\nAlcohol by its quality of being acute, hot and dry, provokes the Pitta and Vata. It is therefore that in alcoholic addicts these two factors dry up the watery element of the body.\n\nJust as hot sand absorbs and dries up the water poured on it, so such heated persons find relief by the potion of ice-cold water",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19-22"
+        ],
+        "wisdomlib": [
+          "19",
+          "20",
+          "21",
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.72,
+      "notes": [],
+      "word_count": 132
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Role of vata and pitta in trishna",
+      "sanskrit": "शिशिरस्नातस्योष्मा रुद्धः कोष्ठं प्रपद्य तर्षयति ।\nतस्मान्नोष्णक्लान्तो भजेत सहसा जलं शीतम् ॥२३॥",
+      "transliteration": "śiśirasnātasyōṣmā ruddhaḥ kōṣṭhaṁ prapadya tarṣayati।\ntasmānnōṣṇaklāntō bhajēta sahasā jalaṁ śītam ॥23॥",
+      "transliteration_generated": false,
+      "english": "The body heat of the person is obstructed in the peripheral region by a cold bath and it passes to the internal organs and produces thirst. Therefore, the person who is fatigued by excessive heat should not take cold water immediately.",
+      "english_source": "carakaonline",
+      "english_alt": "The body-heat of the person who has taken a cold-bath, being obstructed in the pheripheral region passes to the internal organs and creates thirst. Therefore, the person who is fatigued by insolation should not use cold water immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.78,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Management of trishna",
+      "sanskrit": "लिङ्गं सर्वास्वेतास्वनिलक्षयपित्तजं भवत्यथ तु ।\nपृथगागमाच्चिकित्सितमतः प्रवक्ष्यामि तृष्णानाम् ॥२४॥",
+      "transliteration": "liṅgaṁ sarvāsvētāsvanilakṣayapittajaṁ bhavatyatha tu।\npr̥thagāgamāccikitsitamataḥ pravakṣyāmi trishnanām॥24॥",
+      "transliteration_generated": false,
+      "english": "In all these types of the morbid thirst, symptoms arising from the vitiation of vata, pitta and loss of watery elements of the body are manifested. Now, I shall describe the treatment of morbid thirst of various types one by one according to the authoritative tradition.",
+      "english_source": "carakaonline",
+      "english_alt": "In all these varieties of dipsosis [trishna], symptoms arising from the provocation of the Vata and the Pitta and loss of watery element of the body, are manifest. Hereafter I shall describe the treatment of dipsosis of the various types, one by one, according to the authoritative tradition.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.7,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v025-026",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 26,
+      "verse_label": "25-26",
+      "section": "Properties of pure rain water and its benefits",
+      "sanskrit": "अपां क्षयाद्धि तृष्णा संशोष्य नरं प्रणाशयेदाशु ।\nतस्मादैन्द्रं तोयं समधु पिबेत्तद्गुणं वाऽन्यत् ॥२५॥\nकिञ्चित्तुवरानुरसं तनु लघु शीतलं सुगन्धि सुरसं च ।\nअनभिष्यन्दि च यत्तत्क्षितिगतमप्यैन्द्रवज्ज्ञेयम् ॥२६॥",
+      "transliteration": "apāṁ kṣayāddhi trishna saṁśōṣya naraṁ praṇāśayēdāśu।\ntasmādaindraṁ tōyaṁ samadhu pibēttadguṇaṁ vā'nyat॥25॥\nkiñcittuvarānurasaṁ tanu laghu śītalaṁ sugandhi surasaṁ ca।\nanabhiṣyandi ca yattatkṣitigatamapyaindravajjñēyam॥26॥",
+      "transliteration_generated": false,
+      "english": "Due to the loss of watery elements, man becomes dehydrated and dies soon due to thirst; the patients should therefore drink pure rain water mixed with honey, or any other water having similar properties that of rain water.\nThe water, that has slight astringent, secondary taste, which is light to digest, cool, possess good smell and taste and devoid of channel blocking quality, should be considered equal to rain water in effect though it may be terrestrial.",
+      "english_source": "carakaonline",
+      "english_alt": "Owing to the loss of the watery element, thirst dehydrates the man and soon kills him; the patient should therefore drink pure rain-water with honey, or any other water having similar qualities.\n\nThe water that has got a slightly astringent secondary taste, which is light, cool, possessed of good smell and devoid of deliquescent quality, should be considered similar to celestial water in effect, though it be terrestrial.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25-26"
+        ],
+        "wisdomlib": [
+          "25",
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.68,
+      "notes": [],
+      "word_count": 77
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v027-033",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 33,
+      "verse_label": "27-33",
+      "section": "Various diet recipes in management of trishna",
+      "sanskrit": "शृतशीतं ससितोपलमथवा शरपूर्वपञ्चमूलेन ।\nलाजासक्तुसिताह्वामधुयुतमैन्द्रेण वा मन्थम् ॥२७॥\nवाट्यं वाऽऽमयवानां शीतं मधुशर्करायुतं दद्यात् ।\nपेयां वा शालीनां दद्याद्वा कोरदूषाणाम् ॥२८॥\nपयसा शृतेन भोजनमथवा मधुशर्करायुतं योज्यम् ।\nपारावतादिकरसैर्घृतभृष्टैर्वाऽप्यलवणाम्लैः ॥२९॥\nतृणपञ्चमूलमुञ्जातकैः प्रियालैश्च जाङ्गलाः सुकृताः ।\nशस्ता रसाः पयो वा तैः सिद्धं शर्करामधुमत् ॥३०॥\nशतधौतघृतेनाक्तः पयः पिबेच्छीततोयमवगाह्य ।\nमुद्गमसूरचणकजा रसास्तु भृष्टा घृते देयाः ॥३१॥\nमधुरैः सजीवनीयैः शीतैश्च सतिक्तकैः शृतं क्षीरम् ।\nपानाभ्यञ्जनसेकेष्विष्टं मधुशर्करायुक्तम् ॥३२॥\nतज्जं वा घृतमिष्टं पानाभ्यङ्गेषु नस्यमपि च स्यात् ।\nनारीपयः सशर्करमुष्ट्र्या अपि नस्यमिक्षुरसः ॥३३॥",
+      "transliteration": "śr̥taśītaṁ sasitōpalamathavā śarapūrvapañcamūlēna।\nlājāsaktusitāhvāmadhuyutamaindrēṇa vā mantham॥27॥\nvāṭyaṁ vāmayavānāṁ śītaṁ madhuśarkarāyutaṁ dadyāt।\npēyāṁ vā śālīnāṁ dadyādvā kōradūṣāṇām॥28॥\npayasā śr̥tēna bhōjanamathavā madhuśarkarāyutaṁ yōjyam।\npārāvatādikarasairghr̥tabhr̥ṣṭairvā'pyalavaṇāmlaiḥ॥29॥\ntr̥ṇapañcamūlamuñjātakaiḥ priyālaiśca jāṅgalāḥ sukr̥tāḥ।\nśastā rasāḥ payō vā taiḥ siddhaṁ śarkarāmadhumat॥30॥\nśatadhautaghr̥tēnāktaḥ payaḥ pibēcchītatōyamavagāhya।\nmudgamasūracaṇakajā rasāstu bhr̥ṣṭā ghr̥tē dēyāḥ॥31॥\nmadhuraiḥ sajīvanīyaiḥ śītaiśca satiktakaiḥ śr̥taṁ kṣīram।\npānābhyañjanasēkēṣviṣṭaṁ madhuśarkarāyuktam॥32॥\ntajjaṁ vā ghr̥tamiṣṭaṁ pānābhyaṅgēṣu nasyamapi ca syāt।\nnārīpayaḥ saśarkaramuṣṭryā api nasyamikṣurasaḥ॥33॥",
+      "transliteration_generated": false,
+      "english": "The physician may give the decoction of roots of the shara panchamula after cooling and mixing with sugar or the demulcent drink prepared of roasted paddy powder, sugar, honey and rain water; or he may give the top part of half cooked barley gruels cooled and mixed with sugar or he may give the thin gruel of shali rice or of common millets.\nFood mixed with boiled milk or with honey and sugar, or with meat juice of the pigeon and other similar birds of its group may be given after seasoning it with ghee. Sour or salty substances should not be added as mentioned in classical procedure.\nThe meat of jangala animals well prepared with the roots of the trina panchamula, munjataka and priyala must be recommended; or the milk prepared with the above drugs mixed with sugar and honey should be given.\nThe patients anointing himself with the shatadhauta ghee (ghee processed for hundred times) and taking cold bath, should drink milk or soups of green gram, lentils and chicken peas, seasoned with ghee.\nThe milk boiled with drugs of sweet groups of medicine, or life promoter group of medicine, cool and bitter group of medicine mixed with honey and sugar may be utilized as potion for inunction and affusion.\nOr, the ghee prepared out of this medicated milk is propitious as potion and inunction as well as nasal medication. Breast milk or camel's milk with sugar or sugarcane juice is good as nasal medication.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician may give the water decocted with the roots of the pentaradices of the reed grass group cooled and mixed with candied sugar or the demulcent drink prepared of roasted paddy powder, sugar, honey and rain water; or he may give the top art of half cooked barlev gruel, cooled amd mixed with sugar; or he may give the thin gruel of Shali rice or of common millet.\n\nOr, food may be given mixed with boiled milk or with honey and sugar, or mixed with the meat-juice of the pigeon and other birds of its group, seasoned with ghee without adding either acid or salt.\n\nThe meat-juices of Jangala animals well prepared with the roots of the pentad of grasses, salep and buchanan's mango is recommended; or the milk prepared with the above drugs, mixed with sugar and honey.\n\nOr, the patient, anointing himself with the Hundred times washed Ghee and taking a cold tub-bath, should drink milk or soups of green-gram, lentils and chick peas, seasoned with ghee.\n\nThe milk boiled with drugs of the sweet group, or life-promoter group, refrigerant and bitter group, mixed with honey and sugar, may be used as potion, inunction and affusion.\n\nOr, the ghee prepared out of this medicated milk is beneficial as potion and inunction, as well as nasal medication. Breast milk or camel's milk with sugar or sugar-cane juice is good as nasal medication.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27-33"
+        ],
+        "wisdomlib": [
+          "27-28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.69,
+      "notes": [],
+      "word_count": 247
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v034-039",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 39,
+      "verse_label": "34-39",
+      "section": "Various therapeutics modalities",
+      "sanskrit": "क्षीरेक्षुरसगुडोदकसितोपलाक्षौद्रसीधुमार्द्वीकैः ।\nवृक्षाम्लमातुलुङ्गैर्गण्डूषास्तालुशोषघ्नाः ॥३४॥\nजम्ब्वाम्रातकबदरीवेतसपञ्चवल्कपञ्चाम्लैः ।\nहृन्मुखशिरःप्रदेहाःसघृता मूर्च्छाभ्रमतृष्णाघ्नाः स्युः ॥३५॥\nदाडिमदधित्थलोध्रैः सविदारीबीजपूरकैः शिरसः ।\nलेपो गौरामलकैर्घृतारनालायुतैश्च हितः ॥३६॥\nशैवलपङ्काम्बुरुहैः साम्लैः सघृतैश्च शक्तुभिर्लेपः ।\nमस्त्वारनालार्द्रवसनकमलमणिहारसंस्पर्शाः ॥३७॥\nशिशिराम्बुचन्दनार्द्रस्तनतटपाणितलगात्रसंस्पर्शाः ।\nक्षौमार्द्रनिवसनानां वराङ्गनानां प्रियाणां च ॥३८॥\nहिमवद्दरीवनसरित्सरोऽम्बुजपवनेन्दुपादशिशिराणाम् ।\nरम्यशिशिरोदकानां स्मरणं कथाश्च तृष्णाघ्नाः ॥३९॥",
+      "transliteration": "kShIrekShurasaguDodakasitopalAkShaudrasIdhumArdvIkaiH ।\nvRūkṣamlamAtulu~ggairgaNDUShAstAlushoShaghnAH ॥34॥\njambvAmrAtakabadarIvetasapa~jcavalkapa~jcAmlaiH ।\nhRunmukhashiraHpradehAHsaghRutA mUrcchAbhramatRuṣṇaghnAH syuH ॥35॥\ndADimadadhitthalodhraiH savidArIbIjapUrakaiH shirasaH ।\nlepo gaurAmalakairghRutAranAlAyutaishca hitaH ॥36॥\nshaivalapa~gkAmburuhaiH sAmlaiH saghRutaishca shaktubhirlepaH ।\nmastvAranAlArdravasanakamalamaNihArasaMsparshAH ॥37॥\nshishirAmbucandanArdrastanataTapANitalagAtrasaMsparshAH ।\nkShaumArdranivasanAnAM varA~gganAnAM priyANAM ca ॥38॥\nhimavaddarIvanasaritsaro~ambujapavanendupAdashishirANAm ।\nramyashishirodakAnAM smaraNaM kathAshca tRuṣṇaghnAH ॥39॥",
+      "transliteration_generated": false,
+      "english": "The gargles of milk, sugarcane juice, jaggery water, sugar, honey, and wine prepared from sugarcane, grape wine, kokam (Garcinia cambogia) and citron fruit are beneficial in curing dryness of the palate.\nThe application of jambu (Syzgium cumini), Indian hog plum jujube, country willow, barks of five herbs (panchavalkal) and the herbs of panchamla group mixed with ghee over pericardial region, face are curative of fainting, giddiness and thirst.\nWhen external application of paste prepared from pomegranate, wood apple, lodhra (Symplocos racemosa), white yam and citron or of whitish emblica myrobalans mixed with ghee and sour wheat porridge is done over head area it proves useful.\nPaste prepared from moss, mud, and lotuses or with roasted paddy powder mixed with sour articles and ghee or application of wet cloth soaked in whey or sour wheat conjee or application of lotuses or of garlands of precious stones should be done. The contact of the breast and hands of resplendent and beloved women clad in wet silken garments and besmeared with cool and fragrant waters or sandal paste, proves beneficial.\nThe thinking of or listening to the description of Himalayan caves, woods, streams, lakes, lotuses, breezes, moonlight, and other cool things as well as of lovely cool waters- these have an allaying effect on morbid thirst.",
+      "english_source": "carakaonline",
+      "english_alt": "The gargles of milk, sugar cane juice, gur-water, candied sugar, honey, Sidhu wine, grape wine, citron and pomelo are curative of dryness of the palate.\n\nThe applications of jambul, Indian hog plum, jujube, country willow, the pentad of barks and the pentad of acids mixed with ghee, when applied over the peri-cardial region, face and head, are curative of fainting, giddiness and thirst.\n\nThe unguent prepared of pomegranate, wood apple, lodh, white yam and citron or of whitish emblic myrobalans mixed with ghee and sour wheat conjee proves beneficial.\n\nOr, the applications prepared of moss, mud and lotuses or with roasted paddy powder mixed with acid articles and ghee, or the application of wet cloth soaked in whey or sour wheat conjee or application of lotuses or of garlands of precious stones should be done. The cool contact of the breasts and hands of beautiful and beloved women clad in wet silken garments and besmeared with cool and fragrant waters or sandal paste, proves beneficial.\n\nThe recollection of or listening to the description of the Himalayan caves, woods, streams, lakes, lotuses, breezes, moonlight and other cool things as well as of lovely and cool waters- these have an allaying effect on dipsosis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34-39"
+        ],
+        "wisdomlib": [
+          "34",
+          "35",
+          "36",
+          "37-38",
+          "39"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.77,
+      "notes": [],
+      "word_count": 213
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v040-040",
+      "pada": null,
+      "verse_start": 40,
+      "verse_end": 40,
+      "verse_label": "40",
+      "section": "Guidelines for management of vata dominant trishna",
+      "sanskrit": "वातघ्नमन्नपानं मृदु लघु शीतं च वाततृष्णायाम् ।\nक्षयकासनुच्छृतं क्षीरघृतमूर्ध्ववाततृष्णाघ्नम् ॥४०॥",
+      "transliteration": "vātaghnamannapānaṁ mr̥du laghu śītaṁ ca vātatrishnayām।\nkṣayakāsanucchr̥taṁ kṣīraghr̥tamūrdhvavātatrishnaghnam ॥40॥",
+      "transliteration_generated": false,
+      "english": "If the morbid thirst is due tovata dominance, then soft, light to digest food and drink with cooling property, curative of vata are recommended. Also ghee which is churned directly from milk is indicated which has been mentioned for the treatment of kshayaja kasa (cough due to wasting) and is curative of thirst and dyspnea.",
+      "english_source": "carakaonline",
+      "english_alt": "In dipsosis of the Vata type, soft, light and cooling food and d rink curative of Vata are recommended as also boiled ghee, which is churned directly from milk and which is indicated in the treatment of cough due to wasting and is curative of dipsosis [trishna] and dyspnea. In dipsosis due to Vata-cum-Pitta, the ghee taken out of milk prepared with the drugs of the life-promoter group of drugs, is recommended.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "40"
+        ],
+        "wisdomlib": [
+          "40-40½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.59,
+      "notes": [],
+      "word_count": 55
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v041-046",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 46,
+      "verse_label": "41-46",
+      "section": "Guidelines for management of pitta dominant trishna",
+      "sanskrit": "स्याज्जीवनीयसिद्धं क्षीरघृतं वातपित्तजे तर्ष ।४१।\nपैत्ते द्राक्षाचन्दनखर्जूरोशीरमधुयुतं तोयम् ॥४१॥\nलोहितशालितण्डुलखर्जूरपरूषकोत्पलद्राक्षाः ।\nमधु पक्वलोष्टमेव च जले स्थितं शीतलं पेयम् ॥४२॥\nलोहितशालिप्रस्थः सलोध्रमधुकाञ्जनोत्पलः क्षुण्णः ।\nपक्वामलोष्टजलमधुसमायुतो मृन्मये पेयः ॥४३॥\nवटमातुलुङ्गवेतसपल्लवकुशकाशमूलयष्ट्याह्वैः ।\nसिद्धेऽम्भस्यग्निनिभां कृष्णमृदं कृष्णसिकतां वा ॥४४॥\nतत्पानि नवकपालान्यथवा निर्वाप्य पाययेताच्छम् ।\nआपाकशर्करं वाऽमृतवल्ल्युदकं तृषां हन्ति ॥४५॥\nक्षीरवतां मधुराणां शीतानां शर्करामधुविमिश्राः ।\nशीतकषाया मृद्भृष्टसंयुताः पित्ततृष्णाघ्नाः ॥४६॥",
+      "transliteration": "syājjīvanīyasiddhaṁ kṣīraghr̥taṁ vātapittajē tarṣa।41।\npaittē drākṣācandanakharjūrōśīramadhuyutaṁ tōyam॥41॥\nlōhitaśālitaṇḍulakharjūraparūṣakōtpaladrākṣāḥ।\nmadhu pakvalōṣṭamēva ca jalē sthitaṁ śītalaṁ pēyam॥42॥\nlōhitaśāliprasthaḥ salōdhramadhukāñjanōtpalaḥ kṣuṇṇaḥ।\npakvāmalōṣṭajalamadhusamāyutō mr̥nmayē pēyaḥ॥43॥\nvaṭamātuluṅgavētasapallavakuśakāśamūlayaṣṭyāhvaiḥ।\nsiddhē'mbhasyagninibhāṁ kr̥ṣṇamr̥daṁ kr̥ṣṇasikatāṁ vā॥44॥\ntaptāni navakapālānyathavā nirvāpya pāyayētāccham।\nāpākaśarkaraṁ vā'mr̥tavallyudakaṁ tr̥ṣāṁ hanti॥45॥\nkṣīravatāṁ madhurāṇāṁ śītānāṁ śarkarāmadhuvimiśrāḥ।\nśītakaṣāyā mr̥dbhr̥ṣṭasaṁyutāḥ pittatrishnaghnāḥ॥46॥",
+      "transliteration_generated": false,
+      "english": "In morbid thirst due to vata and pitta, the ghee taken out of milk prepared with drugs of life promoter group, is recommended.\nIn pittaja morbid thirst, water mixed with grapes, sandalwood, dates, vetiveria zizanioidis, honey and cold water in which red shali rice, dates, parushaka, blue water lily, grapes, honey and a baked lump of earth have been kept, may be given or water kept in earthen pot in which 64 tola of red shali rice, pounded with lodhra, liquorice, antimony and blue water lily are put and in which a baked clod of clay, water and honey have been integrated. This is a curative drink in morbid thirst.\nIn the water prepared with sprouts of banyan, citrus medica, country willow, roots of sacrificial and thatch grass and liquorice and quench black earthen or black sand or pieces of new earthen vessel which have been heated up to red hot. Use supernatant part of this mixture and give it to the patient.\nQuench red hot stones in decoction of guduchi and use it after cooling it.\nThe cold infusions prepared from kshiri and madhur, shita group of plants should be given after adding sugar and honey quenching of baked clay should be done as described earlier. It is useful in pittaja trishna.",
+      "english_source": "carakaonline",
+      "english_alt": "In dipsosis [trishna] of the Pitta type, the water mixed with grapes, sandal-wood, date, cuscus and honey, as also the cold water in which red Shali rice, Tandula rice, dates, falsah, blue water lily, grapes, honey and a baked lump of earth have been kept, may be given as potion.\n\nOr, the water kept in an earthen pot in which 64 tolas of red Shali rice, pounded with lodh, liquorice, antimony and blue water lily are put and in which a baked clod of clay, water, and honey have been added, should be drunk. This is a curative drink in dipsosis [trishna].\n\nIn the water prepared with sprouts of banyan, pomelo, country willow, roots of sacrificial and thatch grass and liquorice, put a lump of black earth or black sand or pieces of new earthen vessel which have been heated red, and allow it to cool; then decant the clear water and give it to the patient; or give the water prepared with guduch heated with red-hot pebbles and cooled. It is curative of dipsosis.\n\nThe cold infusions prepared of the drugs of the lactiferous plants and drugs of the sweet group and of cold potency, mixed with sugar and honey and with baked clay put into them, are curative of dipsosis of the Pitta type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41-46"
+        ],
+        "wisdomlib": [
+          "41-42",
+          "43",
+          "44-45",
+          "46"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.61,
+      "notes": [],
+      "word_count": 213
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v047-049",
+      "pada": null,
+      "verse_start": 47,
+      "verse_end": 49,
+      "verse_label": "47-49",
+      "section": "Guidelines for management of amaja trishna",
+      "sanskrit": "व्योषवचाभल्लातकतिक्तकषायास्तथाऽऽमतृष्णाघ्नाः ।\nयच्चोक्तं कफजायां वम्यां तच्चैव कार्यं स्यात् ॥४७॥\nस्तम्भारुच्यविपाकालस्यच्छर्दिषु कफानुगां तृष्णाम् ।\nज्ञात्वा दधिमधुतर्पणलवणोष्णजलैर्वमनमिष्टम् ॥४८॥\nदाडिममम्लफलं वाऽप्यन्यत् सकषायमथ लेहम् ।\nपेयमथवा प्रदद्याद्रजनीशर्करायुक्तम् ॥४९॥",
+      "transliteration": "vyōṣavacābhallātakatiktakaṣāyāstathāmatrishnaghnāḥ।\nyaccōktaṁ kaphajāyāṁ vamyāṁ taccaiva kāryaṁ syāt॥47॥\nstambhārucyavipākālasyacchardiṣu kaphānugāṁ trishnam।\njñātvā dadhimadhutarpaṇalavaṇōṣṇajalairvamanamiṣṭam॥48॥\ndāḍimamamlaphalaṁ vā'pyanyat sakaṣāyamatha lēham।\npēyamathavā pradadyādrajanīśarkarāyuktam ॥49॥",
+      "transliteration_generated": false,
+      "english": "In amaja trishna, decoctions prepared form trikatu, sweet flag, marking nut and drugs of bitter groups are useful; or treatment principles of kaphaja chhardi can be used.\nRigidity, anorexia, indigestion, lethargy and regurgitation are suggestive of kaphaja type of thirst. In such condition, a dose of prepared curds, honey demulcent drink, salt and warm water should be used to induce vomiting.\nThe physician may also give pomegranate or other sour fruits or the linctus mixed with astringent substances or he may give a potion containing turmeric and sugar.",
+      "english_source": "carakaonline",
+      "english_alt": "In dipsosis [trishna] due to chyme morbidity, the defections of the three spices, sweet flag, marking nut and drugs of the bitter group prove beneficial; or the line of treatment, indicated in vomiting of the Kapha type, may be given.\n\nKnowing that rigidity, anorexia, indigestion, lethargy and vomiting are the sequela of the Kapha-type of dipsosis, it is desirable to induce vomiting by a dose prepared of curds, honey, demulcent drink, salt and warm water.\n\nThe physician may give pomegranate or other sour fruit or the linctus mixed with astringent substances or he may give a potion containing turmeric and sugar.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "47-49"
+        ],
+        "wisdomlib": [
+          "47",
+          "48",
+          "49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.69,
+      "notes": [],
+      "word_count": 88
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v050-056",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 56,
+      "verse_label": "50-56",
+      "section": "Guidelines for management of kshayaja trishna",
+      "sanskrit": "क्षयकासेन तु तुल्या क्षयतृष्णा सा गरीयसी नॄणाम् ।\nक्षीणक्षतशोषहितैस्तस्मात्तां भेषजैः शमयेत् ॥५०॥\nपानतृषार्तः पानं त्वर्धोदकमम्ललवणगन्धाढ्यम् ।\nशिशिरस्नातः पानं मद्याम्बु गुडाम्बु वा तृषितः ॥५१॥\nभक्तोपरोधतृषितः स्नेहतृषार्तोऽथवा तनुयवागूम् ।\nप्रपिबेद्गुरुणा तृषितो भुक्तेन तदुद्धरेद्भुक्तम् ॥५२॥\nमद्याम्बु वाऽम्बु कोष्णं बलवांस्तृषितः समुल्लिखेत् पीत्वा ।\nमागधिकाविशदमुखः सशर्करं वा पिबेन्मन्थम् ॥५३॥\nबलवांस्तु तालुशोषे पिबेद्धृतं तृष्यमद्याच्च ।\nसर्पिर्भृष्टं क्षीरं मांसरसांश्चाबलः स्निग्धान् ॥५४॥\nअतिरूक्षदुर्बलानां तर्षं शमयेन्नृणामिहाशु पयः ।\nछागो वा घृतभृष्टः शीतो मधुरो रसो हृद्यः ॥५५॥\nस्निग्धेऽन्ने भुक्ते या तृष्णा स्यात्तां गुडाम्बुना शमयेत् ।\nतर्षं मूर्च्छाभिहतस्य रक्तपित्तापहैर्हन्यात् ॥५६॥",
+      "transliteration": "kṣayakāsēna tu tulyā kṣayatrishna sā garīyasī nr̥̄ṇām।\nkṣīṇakṣataśōṣahitaistasmāttāṁ bhēṣajaiḥ śamayēt॥50॥\npānatr̥ṣārtaḥ pānaṁ tvardhōdakamamlalavaṇagandhāḍhyam।\nśiśirasnātaḥ pānaṁ madyāmbu guḍāmbu vā tr̥ṣitaḥ॥51॥\nbhaktōparōdhatr̥ṣitaḥ snēhatr̥ṣārtō'thavā tanuyavāgūm।\nprapibēdguruṇā tr̥ṣitō bhuktēna taduddharēdbhuktam॥52॥\nmadyāmbu vā'mbu kōṣṇaṁ balavāṁstr̥ṣitaḥ samullikhēt pītvā।\nmāgadhikāviśadamukhaḥ saśarkaraṁ vā pibēnmantham॥53॥\nbalavāṁstu tāluśōṣē pibēddhr̥taṁ tr̥ṣyamadyācca।\nsarpirbhr̥ṣṭaṁ kṣīraṁ māṁsarasāṁścābalaḥ snigdhān॥54॥\natirūkṣadurbalānāṁ tarṣaṁ śamayēnnr̥ṇāmihāśu payaḥ।\nchāgō vā ghr̥tabhr̥ṣṭaḥ śītō madhurō rasō hr̥dyaḥ॥55॥\nsnigdhē'nnē bhuktē yā trishna syāttāṁ guḍāmbunā śamayēt।\ntarṣaṁ mūrcchābhihatasya raktapittāpahairhanyāt॥56॥",
+      "transliteration_generated": false,
+      "english": "Kshayaja trishna is serious in nature as like kshayaja kasa (cough due to wasting), therefore this type of thirst should be treated with medications mentioned in cough due to wasting. Medications mentioned in kshatakshina and shosha are helpful.\nIn polydipsia due to alcoholism, a potion of wine diluted with equal amount of water mixed with sour, salt and liberal quantity of fragrant substances are advised. In thirst immediately after a cold bath, a drink of diluted wine or jaggery water is recommended. If thirst is due to abstinence from food or due to indigestion of unctuous diet, the patient may take thin medicated gruel; if the thirst is due to ingestion of heavy meal, the patient should vomit out the food.\nIf patient is strong enough, he may drink a dose of wine and water or warm water before vomiting and after cleaning mouth with long pepper, he may take a demulcent drink with sugar.\nIf the thirsty patient has good strength and he suffers from dry palate, he may drink ghee or use it in his food; if the patient is weak, he may take milk seasoned with ghee or unctuous meat juice.\nThe people who are extremely dehydrated and are weak can pacify their thirst immediately by milk or the cool and sweet meat juice of goat seasoned with ghee.\nThe thirst resulting from eating unctuous food should be quenched with jaggery water; and the thirst in a person who has fainted should be remedied by medication mentioned in murchha (fainting).",
+      "english_source": "carakaonline",
+      "english_alt": "Dipsosis [trishna] in men, born of wasting is equally serious like the cough due to wasting; therefore this variety of thirst should be quieted with medications indicated in the condition of cachexia due to pectoral lesions and consumption.\n\nIn dipsosis due to alcoholism, a potion of wine diluted with equal amount of water mixed with acid, salt and a liberal quantity of fragrant substances is recommended. In thirst immediately after a cold bath, a drink of diluted wine or gur-water is recommended. If thirst is due to abstinence from food or to ingestion of unctuous diet, the patient may take thin medicated gruel; if the thirst is due to a heavy meal, the patient may vomit out the food ingested.\n\nAnd if the vitality of the patient be strong he may drink a dose of wine and water or warm water before vomiting or having cleansed the mouth with long pepper, he may take a demulcent drink with sugar.\n\nIf the thirsty patient is strong and suffers from parching of the palate, he may drink adipsous ghee, or use it in his food; if the patient is weak, he may take milk seasoned with ghee or unctuous meat-juice.\n\nThe thirst in persons who are extremely dehydrated and weak gets immediately quenched by taking milk or the cool and sweet meat-juice of the goat seasoned with ghee is a cordial drink.\n\nThe thirst resulting from eating unctuous food should be quenched with gur-water; and the thirst in a person who has fainted should be cured by medications curative of hemothermia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50-56"
+        ],
+        "wisdomlib": [
+          "50",
+          "51-52",
+          "53",
+          "54",
+          "55",
+          "56"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.73,
+      "notes": [],
+      "word_count": 253
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v057-062",
+      "pada": null,
+      "verse_start": 57,
+      "verse_end": 62,
+      "verse_label": "57-62",
+      "section": "Indications of cold and hot water",
+      "sanskrit": "तृट्दाहमूर्च्छाभ्रमक्लममदात्ययास्रविषपित्ते ।\nशस्तं स्वभावशीतं, शृतशीतं सन्निपातेऽम्भः ॥५७॥\nहिक्काश्वासनवज्वरपीनसघृतपीतपार्श्वगलरोगे ।\nकफवातकृते स्त्याने सद्यःशुद्धे च हितमुष्णम् ॥५८॥\nपाण्डूदरपीनसमेहगुल्ममन्दानलातिसारेषु ।\nप्लीह्नि च तोयं न हितं काममसह्ये पिबेदल्पम् ॥५९॥\nपूर्वामयातुरः सन् दीनस्तृष्णार्दितो जलं काङ्क्षन् ।\nन लभेत स चेन्मरणमाश्वेवाप्नुयाद्दीर्घरोगं वा ॥६०॥\nतस्माद्धान्याम्बु पिबेत्तृष्यन् रोगी सशर्कराक्षौद्रम् ।\nयद्वा तस्यान्यत्स्यात् सात्म्यं रोगस्य तच्चेष्टम् ॥६१॥\nतस्यां विनिवृत्तायां तज्जन्य उपद्रवः सुखं जेतुम् ।\nतस्मात्तृष्णां पूर्वं जयेद्बहुभ्योऽपि रोगेभ्यः ॥६२॥",
+      "transliteration": "tr̥ṭdāhamūrcchābhramaklamamadātyayāsraviṣapittē ।\nśastaṁ svabhāvaśītaṁ, śr̥taśītaṁ sannipātē'mbhaḥ॥57॥\nhikkāśvāsanavajvarapīnasaghr̥tapītapārśvagalarōgē।\nkaphavātakr̥tē styānē sadyaḥśuddhē ca hitamuṣṇam॥58॥\npāṇḍūdarapīnasamēhagulmamandānalātisārēṣu।\nplīhni ca tōyaṁ na hitaṁ kāmamasahyē pibēdalpam॥59॥\npūrvāmayāturaḥ san dīnastrishnarditō jalaṁ kāṅkṣan।\nna labhēta sa cēnmaraṇamāśvēvāpnuyāddīrgharōgaṁ vā॥60॥\ntasmāddhānyāmbu pibēttr̥ṣyan rōgī saśarkarākṣaudram।\nyadvā tasyānyatsyāt sātmyaṁ rōgasya taccēṣṭam॥61॥\ntasyāṁ vinivr̥ttāyāṁ tajjanya upadravaḥ sukhaṁ jētum।\ntasmāttrishnaṁ pūrvaṁ jayēdbahubhyō'pi rōgēbhyaḥ॥62॥",
+      "transliteration_generated": false,
+      "english": "Fresh cold water is beneficial in thirst associated with fainting, giddiness, exhaustion, alcoholism, poisoning and disorder of rakta and pitta.\nIn thirst caused by sannipata (vitiation of all dosha) tridoshaja, water cooled after boiling is beneficial.\nWarm water is useful in condition like hiccough, dyspnea, acute fever, coryza, after consumption of ghee, disorders of flanks and throat, diseases caused by kapha and vata, or when the dosha are still not moving properly in the body and just after the purificatory treatment.\nIn anemia, abdominal disease, gulma, meha, depleted digestive power, diarrhea and splenic disorders water intake is not beneficial; but if the thirst is unbearable, the patient may drink water in less quantity.\nIf the patient is suffering from the above mentioned diseases and has become miserably afflicted with thirst and craving for water and if he does not get water, he may soon die or be afflicted with chronic illness then such thirsty patient may drink coriander water mixed with honey and sugar, or other medicated water which is wholesome in this condition.\nIf the thirst is remedied, it is facile to subdue the complication arising from it; therefore thirst should be treated first in all diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "In dipsosis [trishna], burning, fainting, giddiness, exhaustion, alcoholism, vitiation of blood and toxicosis, and disorders of Pitta, fresh cold water is beneficial, while in the condition of tridiscordance, water boiled and cooled is good.\n\nIn conditions of hiccup, dyspnea, recent fever, coryza, excessive ingestion of ghee, pleurodynia and disorders of the throat caused by Kapha and Vata, or when the humors are still congested in the body and just after the purificatory treatment, a drink of warm water is beneficial.\n\nTn anemia, abdominal diseases, coryza, urinary diseases, Gulma, weak gastric fire, diarrhea and splenic disorders the drinking of water is not beneficial; but if the thirst be unbearable, the patient may drink a small quantity of water.\n\nFor, if the patient who is suffering from the above-mentioned diseases has become miserably afflicted with thirst and craving for water, does not get it, he may soon die or be afflicted with chronic illness.\n\nTherefore, the thirsty patient may drink coriander-water mixed with honey and sugar, or whatever other medicated water is wholesome in his condition.\n\nIf dipsosis [trishna] is cured, it is easy to subdue the complications arising from it; therefore dipsosis, of all diseases, should be first treated.\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "57-62"
+        ],
+        "wisdomlib": [
+          "57",
+          "58",
+          "59",
+          "60",
+          "61",
+          "62"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.69,
+      "notes": [],
+      "word_count": 198
+    },
+    {
+      "passage_id": "chikitsasthana_ch22_v063-063",
+      "pada": null,
+      "verse_start": 63,
+      "verse_end": 63,
+      "verse_label": "63",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nहेतू यथाऽग्निपवनौ कुरुतः सोपद्रवां च पञ्चानाम् ।\nतृष्णानां पृथगाकृतिरसाध्यता साधनं चोक्तम् ॥६३॥",
+      "transliteration": "tatra ślōkaḥ-\nhētū yathā'gnipavanau kurutaḥ sōpadravāṁ ca pañcānām।\ntrishnanāṁ pr̥thagākr̥tirasādhyatā sādhanaṁ cōktam॥63॥",
+      "transliteration_generated": false,
+      "english": "Here is the recapitulatory verse-\nHow the thermal factors and vata are the two causative factors for five kinds of trishna, their separate characteristics, the incurable condition and the method of remedy have all been described.",
+      "english_source": "carakaonline",
+      "english_alt": "How the thermal factors and the Vata are the two causative factors for the five kinds of dipsosis [trishna], their separate characteristics, the incurable condition and the method of cure have all been described.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "63"
+        ],
+        "wisdomlib": [
+          "63"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.81,
+      "notes": [],
+      "word_count": 36
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "22",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृतेऽप्राप्ते दृढबलसम्पूरिते चिकित्सास्थाने तृष्णारोगचिकित्सितं नाम द्वाविंशोऽध्यायः ॥२२॥",
+      "english": "Thus, in the section of therapeutics in the treatise complied by Agnivesha and revised by Charak, the twenty second chapter entitled Trishna Chikitsa not being available, annotated by Charak and redacted by Dridhabala, is completed."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "22",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Therapeutics in the treatise compiled by Agnivesha and revised by Caraka. the twenty-second chapter entitled 'The Therapeutics of Dipsosis [trishna-cikitsa]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 24,
+    "verses": 63,
+    "both_english": 24,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 24,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 2142,
+    "words_english_alt": 2133
+  }
+}

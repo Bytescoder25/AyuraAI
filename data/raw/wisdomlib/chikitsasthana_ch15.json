@@ -5,7 +5,7 @@
   "chapter_number": 15,
   "chapter_title": "The therapeutics of Assimilation disorders (grahani-dosha-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083044.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -199,10 +199,20 @@
     },
     {
       "verse_number": "22",
-      "text": "When the teacher had spoken thus, the disciple asked, 'How is blood produced in the body from the nutrient fluid which has no resemblance to the blood?\n23 The nutrient fluid has no redness. How then does it obtain the redness of the blood? How again is the solid flesh in men produced from the fluid blood?",
+      "text": "When the teacher had spoken thus, the disciple asked, 'How is blood produced in the body from the nutrient fluid which has no resemblance to the blood?",
       "section": "The Respective Excretory matter",
       "verse_start": 22,
       "verse_end": 22,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "23",
+      "text": "The nutrient fluid has no redness. How then does it obtain the redness of the blood? How again is the solid flesh in men produced from the fluid blood?",
+      "section": "The Respective Excretory matter",
+      "verse_start": 23,
+      "verse_end": 23,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -869,10 +879,20 @@
     },
     {
       "verse_number": "125-128",
-      "text": "Take 8 tolas each of sandal-wood, Himalayan cherry, cuscus, cuscus-grass, Patha, trilobed virgin's bower, Indian valerian, sweet flag, both varieties of Indian sarsaparilla, dita-bark, vasaka, snake-gourd, gular fig, holy fig, banyan, yellow-barked fig tree, flowering peepul, kurroa, rohan, nut-grass and neem, and decoct them in 1024 tolas of water. When reduced to ¼ of the quantity, prepare 64 tolas of medicated ghee in this decoction with the paste of 1 tola each of chiretta, kurchi seeds, climbing asparagus, long pepper and blue waterlily. This should be taken in assimilation disorders of the Pitta type. The 'Bitter ghee' described in the chapter entitled 'The Therapeutics of Dermatosis' may also be used. Thus has been described 'The compound Sandal-wood Ghee'.\n129-129¾. Take dry ginger, Indian, atees, nut-grass, fulsee flower, extract of Indian berberry, bark and seeds of kurchi, bael, Patha and kurroa in equal, parts and reduce to powder; this is to be taken with honey and rice-water. This compound Dry Ginger powder cures assimilation disorder [grahani] of the Pitta type.",
+      "text": "Take 8 tolas each of sandal-wood, Himalayan cherry, cuscus, cuscus-grass, Patha, trilobed virgin's bower, Indian valerian, sweet flag, both varieties of Indian sarsaparilla, dita-bark, vasaka, snake-gourd, gular fig, holy fig, banyan, yellow-barked fig tree, flowering peepul, kurroa, rohan, nut-grass and neem, and decoct them in 1024 tolas of water. When reduced to ¼ of the quantity, prepare 64 tolas of medicated ghee in this decoction with the paste of 1 tola each of chiretta, kurchi seeds, climbing asparagus, long pepper and blue waterlily. This should be taken in assimilation disorders of the Pitta type. The 'Bitter ghee' described in the chapter entitled 'The Therapeutics of Dermatosis' may also be used. Thus has been described 'The compound Sandal-wood Ghee'.",
       "section": "Treatment in Pitta-type",
       "verse_start": 125,
       "verse_end": 128,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "129-129¾",
+      "text": "Take dry ginger, Indian, atees, nut-grass, fulsee flower, extract of Indian berberry, bark and seeds of kurchi, bael, Patha and kurroa in equal, parts and reduce to powder; this is to be taken with honey and rice-water. This compound Dry Ginger powder cures assimilation disorder [grahani] of the Pitta type.",
+      "section": "Treatment in Pitta-type",
+      "verse_start": 129,
+      "verse_end": 129,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1239,10 +1259,20 @@
     },
     {
       "verse_number": "201-201½",
-      "text": "Treatment with unctuous articles should be known to be the best stimulant of a weak gastric fire. There is no food, however heavy, that can quench the gastric fire activated by the fuel of unctuous substances.\n202 202½. The patient, whose gastric fire is weak and who passes frequent stools of undigested fecal matter, should take in proper dose, the ghee medicated with digestive-stimulants.",
+      "text": "Treatment with unctuous articles should be known to be the best stimulant of a weak gastric fire. There is no food, however heavy, that can quench the gastric fire activated by the fuel of unctuous substances.",
       "section": "Treatment at each stage",
       "verse_start": 201,
       "verse_end": 201,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "202-202½",
+      "text": "The patient, whose gastric fire is weak and who passes frequent stools of undigested fecal matter, should take in proper dose, the ghee medicated with digestive-stimulants.",
+      "section": "Treatment at each stage",
+      "verse_start": 202,
+      "verse_end": 202,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1578,14 +1608,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 157,
-  "word_count": 7731,
+  "total_verses": 160,
+  "word_count": 7727,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Assimilation disorders (grahani-dosha-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083044.html",
-      "verses": 157
+      "verses": 160
     }
   ]
 }

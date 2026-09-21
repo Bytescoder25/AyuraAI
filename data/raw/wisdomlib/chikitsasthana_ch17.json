@@ -5,7 +5,7 @@
   "chapter_number": 17,
   "chapter_title": "The therapeutics of Hiccup and Dyspnea (hikka-shvasa-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083046.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -379,10 +379,20 @@
     },
     {
       "verse_number": "76",
-      "text": "When the vitiated and stagnant Kapha has thus been expelled from the system, the patient attains ease and the body-channels being purified, the Vata moves through the channels unimpeded.\n77-78 If at the end of the above treatment there is found a residue of morbidity still lodged in the body, the wise physician should endeavour to remove it by means of the inhalation therapy. Thus cigars should be made of the paste of turmeric, cassia, cinnamon, the roots of the castor plant, lac, red arsenic, deodar, yellow orpiment and nardus; these cigars should be smeared with ghee and smoked; also the patient may inhale the fumes of barley-paste mixed with ghee.",
+      "text": "When the vitiated and stagnant Kapha has thus been expelled from the system, the patient attains ease and the body-channels being purified, the Vata moves through the channels unimpeded.",
       "section": "Line of Treatment",
       "verse_start": 76,
       "verse_end": 76,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "77-78",
+      "text": "If at the end of the above treatment there is found a residue of morbidity still lodged in the body, the wise physician should endeavour to remove it by means of the inhalation therapy. Thus cigars should be made of the paste of turmeric, cassia, cinnamon, the roots of the castor plant, lac, red arsenic, deodar, yellow orpiment and nardus; these cigars should be smeared with ghee and smoked; also the patient may inhale the fumes of barley-paste mixed with ghee.",
+      "section": "Line of Treatment",
+      "verse_start": 77,
+      "verse_end": 78,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -909,10 +919,20 @@
     },
     {
       "verse_number": "140-140½",
-      "text": "The medicated ghee prepared with the decoction of decaradices, ghee and the supernatant fluid of curds and with the paste of long pepper, sanchal salt, alkali, emblic myrobalans, asafoetida, angelica and chebulic myrobalans, is curative of hiccup and dyspnea.\n141-143 A. Medicated ghee should be prepared of 64 tolas of ghee, with the paste of 1 tola of each of Indian tooth-ache tree, chebulic myrobalan, costus, long pepper, kurroa, ginger grass, orris root, palas, white-flowered leadwort, long zedoary, sanchal salt, feather foil, rock salt, pulp of bael, bark of the Himalayan fir tree, cork swallow-wort and sweet flag, and l/4th its quantity of asafoetida, in four times its quantity of water.",
+      "text": "The medicated ghee prepared with the decoction of decaradices, ghee and the supernatant fluid of curds and with the paste of long pepper, sanchal salt, alkali, emblic myrobalans, asafoetida, angelica and chebulic myrobalans, is curative of hiccup and dyspnea.",
       "section": "Medicated Ghees",
       "verse_start": 140,
       "verse_end": 140,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "141-143",
+      "text": "A. Medicated ghee should be prepared of 64 tolas of ghee, with the paste of 1 tola of each of Indian tooth-ache tree, chebulic myrobalan, costus, long pepper, kurroa, ginger grass, orris root, palas, white-flowered leadwort, long zedoary, sanchal salt, feather foil, rock salt, pulp of bael, bark of the Himalayan fir tree, cork swallow-wort and sweet flag, and l/4th its quantity of asafoetida, in four times its quantity of water.",
+      "section": "Medicated Ghees",
+      "verse_start": 141,
+      "verse_end": 143,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1008,14 +1028,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 100,
-  "word_count": 4866,
+  "total_verses": 102,
+  "word_count": 4864,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Hiccup and Dyspnea (hikka-shvasa-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083046.html",
-      "verses": 100
+      "verses": 102
     }
   ]
 }

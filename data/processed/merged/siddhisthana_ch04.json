@@ -1,0 +1,721 @@
+{
+  "sthana": "Siddhisthana",
+  "sthana_number": 8,
+  "chapter_number": 4,
+  "chapter_slug": "siddhisthana_ch04",
+  "chapter_title_english": "Complications of unctuous enema and their successful management",
+  "chapter_title_english_alt": "Complications of Unctuous Enema (sneha-vyapad-siddhi)",
+  "chapter_title_sanskrit": "Snehavyapat Siddhi Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Snehavyapat_Siddhi_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083080.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "Complications of Unctuous Enema (sneha-vyapad-siddhi)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083080.html",
+        "verses": 37
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "siddhisthana_ch04_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः स्नेहव्यापत्सिद्धिं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ snēhavyāpatsiddhiṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Snehavyapat Siddhi\" (Complications of Unctuous enema and their successful management).\nThus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Success in Treatment of the Complications arising from the Unctuous Enema [sneha-vyapad-siddhi]'.\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.54,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Various formulations",
+      "sanskrit": "स्नेहबस्तीन्निबोधेमान् वातपित्तकफापहान्।\nमिथ्याप्रणिहितानां च व्यापदः सचिकित्सिताः॥३॥",
+      "transliteration": "snēhabastīnnibōdhēmān vātapittakaphāpahān।\nmithyāpraṇihitānāṁ ca vyāpadaḥ sacikitsitāḥ॥3॥",
+      "transliteration_generated": false,
+      "english": "Unctuous enema formulations for attenuation of vata, pitta and kapha, possible complications arising from improper administration and their treatments will be discussed.",
+      "english_source": "carakaonline",
+      "english_alt": "Listen now to the exposition of the unctuous enemata [sneha-basti] which are curative of Vata, Pitta and Kapha, and of the complications arising from wrongful administration of these and the treatment of such complications.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v004-007",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 7,
+      "verse_label": "4-7",
+      "section": "Unctuous enema for vata disorders",
+      "sanskrit": "दशमूलं बलां रास्नामश्वगन्धां पुनर्नवाम्।\nगुडूच्येरण्डभूतीकभार्गीवृषकरोहिषम्॥४॥\nशतावरीं सहचरं काकनासां पलांशिकम् ।\nयवमाषातसीकोलकुलत्थान् प्रसृतोन्मितान्॥५॥\nचतुर्द्रोणेऽम्भसः पक्त्वा द्रोणशेषेण तेन च।\nतैलाढकं समक्षीरं जीवनीयैः पलोन्मितैः॥६॥\nअनुवासनमेतद्धि सर्ववातविकारनुत्।\nआनूपानां वसा तद्वज्जीवनीयोपसाधिता॥७॥",
+      "transliteration": "daśamūlaṁ balāṁ rāsnāmaśvagandhāṁ punarnavām।\nguḍūcyēraṇḍabhūtīkabhārgīvr̥ṣakarōhiṣam॥4॥\nśatāvarīṁ sahacaraṁ kākanāsāṁ palāṁśikam ।\nyavamāṣātasīkōlakulatthān prasr̥tōnmitān॥5॥\ncaturdrōṇē'mbhasaḥ paktvā drōṇaśēṣēṇa tēna ca।\ntailāḍhakaṁ samakṣīraṁ jīvanīyaiḥ palōnmitaiḥ॥6॥\nanuvāsanamētaddhi sarvavātavikāranut।\nānūpānāṁ vasā tadvajjīvanīyōpasādhitā॥7॥",
+      "transliteration_generated": false,
+      "english": "| Content | Quantity\nDrugs for Decoction | Bilva, Shyonaka, Gambhari,Patala,Ganikarika,\nShaliparni,Prishniparni,Brihati,Kantakarika,Gokshura,\nBala,Ashwagandha,Punarnava,Guduchi,Rasna,\nEranda,Bhutika,Bharangi,Vasa,Rohisha,Shatavari,Kakanasa | 1 Pala each\nYava,Masha,Atasi,Kola,Kulattha | 2 Pala each\nWater | 4 Drona\nSesame Oil | 1 Adhaka\nMilk | 1 Adhaka\nKalka of Jivaka,Rishabhaka,Meda,Mahameda,Kakoli,\nKshirakakoli,Mudgaparni,Mashaparni,Jivanti,Madhuka | 1 Pala each\nThe decoction of above mentioned drugs should be prepared using four drona (approx. 49 liters) of water, boiling till 1 drona ( approx. 12.2 liters) of liquid remains. To this decoction paste of above mentioned herbs, 1 adhaka (approx. 3.07 liters) sesame oil and milk should be added. The oil prepared with this method can be used successfully in all vata disorders in anuvasana form.\n\nAnuvasana basti prepared from vasa i.e. muscle fat of animals inhabiting marshy land, boiled with drugs of jivaniya gana i.e. jivaka, rishabhaka, meda, mahameda, kakoli, kshirakakoli, mudgaparni, mashaparni, jivanti, madhuka cures vata disorders.",
+      "english_source": "carakaonline",
+      "english_alt": "Take four tolas each of decaradices, heart-leaved sida, Indian groundsel, winter cherry, hog's weed, guduch, castor, bishop's weed, beetle killer, vasaka, ginger grass, climbing asparagus, crested purple nail dye, small stinking swallow wort and eight tolas each of barley, black gram, linseed, jujube, and horsegram, and decoct in 4096 tolas of water till reduced to 1024 tolas; this should be mixed and cooked with 256 tolas of oil and an equal quantity of milk along with the paste of 4 tolas of each of life-promoter group of drugs. This preparation of oil, used as unctuous enema, cures all disorders of Vata. Similarly the fat of wet-land creatures prepared with the paste of lifepromoter group of drugs may be used.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4-7",
+          "7"
+        ],
+        "wisdomlib": [
+          "4-7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "47",
+          "note": "number out of sequence on the website; fitted between its neighbours"
+        }
+      ],
+      "word_count": 142
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Unctuous enema for vata disorders",
+      "sanskrit": "शताह्वायवबिल्वाम्लैः सिद्धं तैलं समीरणे।\nसैन्धवेनाग्नितप्तेन तप्तं चानिलनुद्धृतम्॥८॥",
+      "transliteration": "śatāhvāyavabilvāmlaiḥ siddhaṁ tailaṁ samīraṇē।\nsaindhavēnāgnitaptēna taptaṁ cānilanuddhr̥tam॥8॥",
+      "transliteration_generated": false,
+      "english": "Oil cooked with shatahva, yava, bilva and sour liquids is also useful for anuvasana in vata disorders. Anuvasana of warm ghee prepared by immersing hot rock salt relieves diseases caused by vata.",
+      "english_source": "carakaonline",
+      "english_alt": "The oil, prepared with dill seeds, barley, bael and sour articles, is beneficial in Vata, and the ghee heated by the warmth of roasted rocksalt is also curative of Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v009-012",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 12,
+      "verse_label": "9-12",
+      "section": "Unctuous enema for pitta disorders",
+      "sanskrit": "जीवन्तीं मदनं मेदां श्रावणीं मधुकं बलाम्।\nशताह्वर्षभकौ कृष्णां काकनासां शतावरीम्॥९॥\nस्वगुप्तां क्षीरकाकोलीं कर्कटाख्यां शटीं वचाम्।\nपिष्ट्वा तैलं घृतं क्षीरे साधयेत्तच्चतुर्गुणे॥१०॥\nबृंहणं वातपित्तघ्नं बलशुक्राग्निवर्धनम्।\nमूत्ररेतोरजोदोषान् हरेत्तदनुवासनम्॥११॥\nलाभतश्चन्दनाद्यैश्च पिष्टैः क्षीरचतुर्गुणम्।\nतैलपादं घृतं सिद्धं पित्तघ्नमनुवासनम्॥१२॥",
+      "transliteration": "jīvantīṁ madanaṁ mēdāṁ śrāvaṇīṁ madhukaṁ balām।\nśatāhvarṣabhakau kr̥ṣṇāṁ kākanāsāṁ śatāvarīm॥9॥\nsvaguptāṁ kṣīrakākōlīṁ karkaṭākhyāṁ śaṭīṁ vacām।\npiṣṭvā tailaṁ ghr̥taṁ kṣīrē sādhayēttaccaturguṇē॥10॥\nbr̥ṁhaṇaṁ vātapittaghnaṁ balaśukrāgnivardhanam।\nmūtrarētōrajōdōṣān harēttadanuvāsanam॥11॥\nlābhataścandanādyaiśca piṣṭaiḥ kṣīracaturguṇam।\ntailapādaṁ ghr̥taṁ siddhaṁ pittaghnamanuvāsanam॥12॥",
+      "transliteration_generated": false,
+      "english": "Content\n| Cow ghee\n| Sesame oil\n| Milk\nKalka | Jeevanti | Krishna | Kshirakakoli\nMadanaphala | kakanasa | Krishna\nMeda | Shatavari | Shati\nShravani | Swagupta | Vacha\nMadhuka | Shatahva |\nBala | Rishabhaka |\nCow ghee and oil should be taken one part and cooked with milk four times along with above mentioned pastes of herbs (all together one fourth of sneha). This formulation of anuvasana basti is nourishing, alleviates vata and pitta, increases strength, semen and agni (digestive power). Also it cures diseases of urinary, seminal and menstrual origin.\nCow ghee should be taken one part, sesame oil one fourth of ghee and contents of chandanadi taila mentioned in Jwara Chikitsa (Chikitsa Sthana, chapter 3) should be taken in one fourth quantity of total sneha and cooked with milk four times of sneha.",
+      "english_source": "carakaonline",
+      "english_alt": "The dyad of oil-cum-ghee may be prepared by cooking it with four times the quantity of milk along with the paste of cork swallow wort, emetic nut, Meda, east Indian globe thistle, liquorice, heart-leaved sida, dill seeds, Rishabhaka, long pepper, stinking swallow wort, climbing asparagus, Swagupta, Kshirakakoli, cucumber, zedoary and sweet flag. This is roborant, curative of Vata-cum-Pitta, and is curative of urinary, seminal and menstrual disorders.\n\nThe dyad of ghee and oil, containing til oil of one fourth quantity should be prepared in four times the quantity of milk with the paste of the drugs of the sandal group in whatever quantity available. This preparation, given as an unctuous enema is curative of Pitta.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9-12"
+        ],
+        "wisdomlib": [
+          "9-11",
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 139
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v013-017",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 17,
+      "verse_label": "13-17",
+      "section": "Unctuous enema for kapha disorders",
+      "sanskrit": "सैन्धवं मदनं कुष्ठं शताह्वां निचुलं वचाम् ।\nह्रीवेरं मधुकं भार्गीं देवदारु सकट्फलम्॥१३॥\nनागरं पुष्करं मेदां चविकां चित्रकं शटीम्।\nविडङ्गातिविषे श्यामां हरेणुं नीलिनीं स्थिराम्॥१४॥\nबिल्वाजमोदे कृष्णां च दन्तीं रास्नां च पेषयेत्।\nसाध्यमेरण्डजं तैलं तैलं वा कफरोगनुत्॥१५॥\nव्रध्नोदावर्तगुल्मार्शःप्लीहमेहाढ्यमारुतान्।\nआनाहमश्मरीं चैव हन्यात्तदनुवासनात्॥१६॥\nमदनैर्वाऽम्लसंयुक्तैर्बिल्वाद्येन गणेन वा।\nतैलं कफहरैर्वाऽपि कफघ्नं कल्पयेद्भिषक्॥१७॥",
+      "transliteration": "saindhavaṁ madanaṁ kuṣṭhaṁ śatāhvāṁ niculaṁ vacām ।\nhrīvēraṁ madhukaṁ bhārgīṁ dēvadāru sakaṭphalam॥13॥\nnāgaraṁ puṣkaraṁ mēdāṁ cavikāṁ citrakaṁ śaṭīm।\nviḍaṅgātiviṣē śyāmāṁ harēṇuṁ nīlinīṁ sthirām॥14॥\nbilvājamōdē kr̥ṣṇāṁ ca dantīṁ rāsnāṁ ca pēṣayēt।\nsādhyamēraṇḍajaṁ tailaṁ tailaṁ vā kapharōganut॥15॥\nvradhnōdāvartagulmārśaḥplīhamēhāḍhyamārutān।\nānāhamaśmarīṁ caiva hanyāttadanuvāsanāt॥16॥\nmadanairvā'mlasaṁyuktairbilvādyēna gaṇēna vā।\ntailaṁ kaphaharairvā'pi kaphaghnaṁ kalpayēdbhiṣak॥17॥",
+      "transliteration_generated": false,
+      "english": "Content\nCastor oil/Sesame oil |\nKalka | Saindhava | Hlibera | Pushkara | Ativisha | Ajamoda\nMadanaphala | Madhuka | Meda | Shyama | Krishna\nKushtha | Barangi | Chavika | Harenu | Danti\nShatahva | Devadaru | Chitraka | Nilini | Rasna\nNichula | Katphala | Shati | Sthira |\nVacha | Nagara | Vidanga | Bilva |\nAnuvasana basti prepared with above mentioned ingredients cures kaphaja disorders, bradhna (inguinal enlargements), udavarta(reverse movement of vata), gulma(abdominal lumps), arsha (haemorrhoids), pliha (spenic disorders), meha (urinary disorders), adhyavata (disease due to vata occluded by excess meda), anaha(distension of abdomen), ashmari (calculus).",
+      "english_source": "carakaonline",
+      "english_alt": "Make into paste rock salt, emetic nut, costus, dill seeds, hijjal tree, sweet flag, fragrant sticky mallow, liquorice, beetle killer, deodar, box myrtle, ginger, orris root, Meda, long pepper, white flowered leadwort, zedoary, embelia, Indian atees, black turpeth, pea, indigo, ticktrefoil, bael, celery, long pepper, red physic nut and Indian groundsel. Either castor oil or til oil prepared with this paste, is curative of disorders of Kapha. Given as unctuous enema, it cures inguinal swelling, misperistalsis, Gulma, piles, splenic disorders, rheumatic conditions, constipation and calculus.\n\nThe physician should prepare an oil curative of Kapha by cooking it with the paste of emetic nut and sour articles or with the paste of the bael group of drugs or with the paste of the drugs curative of Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13-17"
+        ],
+        "wisdomlib": [
+          "13-16",
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.12,
+      "notes": [],
+      "word_count": 100
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v018-022",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 22,
+      "verse_label": "18-22",
+      "section": "Unctuous enema for kapha disorders",
+      "sanskrit": "विडङ्गैरण्डरजनीपटोलत्रिफलामृताः।\nजातीप्रवालनिर्गुण्डीदशमूलाखुपर्णिकाः॥१८॥\nनिम्बपाठासहचरशम्पाककरवीरकाः।\nएषां क्वाथेन विपचेत्तैलमेभिश्च कल्कितैः॥१९॥\nफलबिल्वत्रिवृत्कृष्णारास्नाभूनिम्बदारुभिः।\nसप्तपर्णवचोशीरदार्वीकुष्ठकलिङ्गकैः॥२०॥\nलतागौरीशताह्वाग्निशटीचोरकपौष्करैः ।\nतत् कुष्ठानि क्रिमीन् मेहानर्शांसि ग्रहणीगदम्॥२१॥\nक्लीबतां विषमाग्नित्वं मलं दोषत्रयं तथा।\nप्रयुक्तं प्रणुदत्याशु पानाभ्यङ्गानुवासनैः॥२२॥",
+      "transliteration": "viḍaṅgairaṇḍarajanīpaṭōlatriphalāmr̥tāḥ।\njātīpravālanirguṇḍīdaśamūlākhuparṇikāḥ॥18॥\nnimbapāṭhāsahacaraśampākakaravīrakāḥ।\nēṣāṁ kvāthēna vipacēttailamēbhiśca kalkitaiḥ॥19॥\nphalabilvatrivr̥tkr̥ṣṇārāsnābhūnimbadārubhiḥ।\nsaptaparṇavacōśīradārvīkuṣṭhakaliṅgakaiḥ॥20॥\nlatāgaurīśatāhvāgniśaṭīcōrakapauṣkaraiḥ ।\ntat kuṣṭhāni krimīn mēhānarśāṁsi grahaṇīgadam॥21॥\nklībatāṁ viṣamāgnitvaṁ malaṁ dōṣatrayaṁ tathā।\nprayuktaṁ praṇudatyāśu pānābhyaṅgānuvāsanaiḥ॥22॥",
+      "transliteration_generated": false,
+      "english": "Content\nCastor oil/Sesame oil |\nKashaya | Vidanga | Jati | Patala | Sahachara\nEranda | Nirgundi | Brihati | Shampaka\nRajani | Ganikarika | Kantakari | Karavira\nPatola | Shaliparni | Gokshura | Gambhari\nHaritaki | Prishniparni | Akhuparni | Amrita\nBibhitaki | Bilva | Nimba |\nAmalaki | Shyonaka | Patha |\nKalka | Madanaphala | Patha\nBilva | Ushira\nTrivrit | Darvi\nKrishna | Kushtha\nRasna | Kalinga\nBhunimba | Saptaparna\nDevadaru |\nUsing this oil in snehapana, massage and basti cures kushtha (skin diseases), krimi (parasite infestations), meha (urinary disorders), arsha (haemorrhoids), grahani (gastrointestinal diseases), klibata (impotency), irregular appetite, mala (morbid matters) and diseases caused by all the three dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "An oil may be prepared in the decoction of embelia, castor, turmeric, wild snake gourd, the three myrobalans, guduch, sprouts of Spanish jasmine, chaste tree, deca-radices, ipomea, neem, Patha, crested purple nail dye, purging cassia aud Indian oleander along with the paste of emetic nut, bael, turpeth, long pepper, Indian groundsel, chiretta, deodar, dita bark, sweet flag, cuscus grass, Indian berberry, costus, kurchi seeds, Indian madder, turmeric, dill seeds, white flowered leadwort, zedoary, angelica and orris root. This, adininistered as potion, inunction and unctuous enema, is a speedy cure for dermatosis, helminthiasis, urinary disorders, piles, assimilation disorders, impotency, irregular condition of the gastric fire, excess of morbid matter, as well as the morbidity of the three humors.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18-22"
+        ],
+        "wisdomlib": [
+          "18-22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 114
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v023-024",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 24,
+      "verse_label": "23-24",
+      "section": "Effects of sneha basti",
+      "sanskrit": "व्याधिव्यायामकर्माध्वक्षीणाबलनिरोजसाम्।\nक्षीणशुक्रस्य चातीव स्नेहवस्तिर्बलप्रदः॥२३॥\nपादजङ्घोरुपृष्ठांसकटीनां स्थिरतां पराम्।\nजनयेदप्रजानां च प्रजां स्त्रीणां तथा नृणाम्॥२४॥",
+      "transliteration": "vyādhivyāyāmakarmādhvakṣīṇābalanirōjasām।\nkṣīṇaśukrasya cātīva snēhavastirbalapradaḥ॥23॥\npādajaṅghōrupr̥ṣṭhāṁsakaṭīnāṁ sthiratāṁ parām।\njanayēdaprajānāṁ ca prajāṁ strīṇāṁ tathā nr̥ṇām॥24॥",
+      "transliteration_generated": false,
+      "english": "Sneha basti gives strength to those who are emaciated due to disease, excessive exercise, labor, excess walking, loss of ojas (vital essence) and semen. It gives great strength to feet, calves, thighs, back, shoulders and lumbar region. It is useful to procreate off springs for sterile men and women.",
+      "english_source": "carakaonline",
+      "english_alt": "This unctuous enema [sneha-basti] is an excellent promoter of strength in those whose strength and vitality have sunk low, as a result of disease, over-exertion, over-work, exercise and loadcarrying, and in those of diminished semen. It imparts great firmness to the feet, legs, thighs, back, shoulders and waist, and imparts fertility to sterile women and men.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23-24"
+        ],
+        "wisdomlib": [
+          "23-24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Six complications of sneha basti (unctuous enema)",
+      "sanskrit": "वातपित्तकफात्यन्नपुरीषैरावृतस्य च।\nअभुक्ते च प्रणीतस्य स्नेहबस्तेः षडापदः॥२५॥",
+      "transliteration": "vātapittakaphātyannapurīṣairāvr̥tasya ca।\nabhuktē ca praṇītasya snēhabastēḥ ṣaḍāpadaḥ॥25॥",
+      "transliteration_generated": false,
+      "english": "Sneha Basti causes following six complications:\nOcclusion of enema fluid by vata\nOcclusion of enema fluid by pitta\nOcclusion of enema fluid by kapha\nOcclusion of enema fluid by food\nOcclusion of enema fluid by feces\nAdministration of enema in empty stomach.",
+      "english_source": "carakaonline",
+      "english_alt": "There are six conditions of complication likely to arise in the administration of the unctuous enemata [sneha-basti]; the unctuous fluid may be obstructed by Vata, Pitta or Kapha or by excess of food or fecal matter, and sixthly when given to a person on an empty stomach.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.52,
+      "notes": [],
+      "word_count": 42
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v026-030",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 30,
+      "verse_label": "26-30",
+      "section": "Factors responsible for complication of sneha basti",
+      "sanskrit": "शीतोऽल्पो वाऽधिके वाते पित्तेऽत्युष्णः कफे मृदुः।\nअतिभुक्ते गुरुर्वर्चःसञ्चयेऽल्पबलस्तथा॥२६॥\nदत्तस्तैरावृतः स्नेहो न यात्यभिभवादपि ।\nअभुक्तेऽनावृतत्वाच्च यात्यूर्ध्वं तस्य लक्षणम्॥२७॥\nअङ्गमर्दज्वराध्मानशीतस्तम्भोरुपीडनैः ।\nपार्श्वरुग्वेष्टनैर्विद्यात् स्नेहं वातावृतं भिषक्॥२८॥\nस्निग्धाम्ललवणोष्णैस्तं रास्नापीतद्रुतैलिकैः ।\nसौवीरकसुराकोलकुलत्थयवसाधितैः॥२९॥\nनिरूहैर्निर्हरेत् सम्यक् समूत्रैः पाञ्चमूलिकैः।\nताभ्यामेव च तैलाभ्यां सायं भुक्तेऽनुवासयेत्॥३०॥",
+      "transliteration": "śītō'lpō vā'dhikē vātē pittē'tyuṣṇaḥ kaphē mr̥duḥ।\natibhuktē gururvarcaḥsañcayē'lpabalastathā॥26॥\ndattastairāvr̥taḥ snēhō na yātyabhibhavādapi ।\nabhuktē'nāvr̥tatvācca yātyūrdhvaṁ tasya lakṣaṇam॥27॥\naṅgamardajvarādhmānaśītastambhōrupīḍanaiḥ ।\npārśvarugvēṣṭanairvidyāt snēhaṁ vātāvr̥taṁ bhiṣak॥28॥\nsnigdhāmlalavaṇōṣṇaistaṁ rāsnāpītadrutailikaiḥ ।\nsauvīrakasurākōlakulatthayavasādhitaiḥ॥29॥\nnirūhairnirharēt samyak samūtraiḥ pāñcamūlikaiḥ।\ntābhyāmēva ca tailābhyāṁ sāyaṁ bhuktē'nuvāsayēt॥30॥",
+      "transliteration_generated": false,
+      "english": "If basti preparation is too cold or less than therapeutic dose and given in vata dominant patient,\nIf hot basti is given in pitta dominant patient,\nIf mild basti is given in kapha dominant patient,\nIf basti prepared with guru (those digests relatively late) drugs is given in patient who has overeaten.\nIf basti of mild nature is given in patient having stool accumulation,\nThen basti becomes occluded and does not reach its destination as it gets covered with dosha. Similarly, if basti is given in patient with empty stomach then it goes upwards as all the channels are uncovered.\nHereafter, the signs of different complications will be discussed.\n\nMalaise, fever, adhmana (flatulence), sheeta (feeling of cold), stambha (stiffness), uru-pidana (pain in the thighs) and parshva-veshtana (cramps in the sides of chest) are symptoms from which a physician should come to know that basti is occluded due to vata.\nWhen anuvasana is occluded due to vata patient should be given niruha prepared with kalka (paste) of unctuous, sour, saline and hot ingredients; cow urine, decoction of brihatpanchamula, sauviraka (vinegar), sura (alcohol), kola, kulattha, yava along with rasna taila and pitadru taila. In evening anuvasana of same oils (i.e. rasna and pitadru oil) should be given.",
+      "english_source": "carakaonline",
+      "english_alt": "If the enema fluid is given in a cold condition or in meagre quantity, in a condition of excess of Vata, if it is given in a hot condition in Pitta, or a mild enema is given in Kapha or if the enema prepared with heavy articles is given after a heavy meal, or a weak i.e., forceless enema is given in accumulation of feces, the enema fluid thus given will not be able to reach its destination as its course is obstructed by these conditions; while in a patient with an empty stomach it reaches upwards owing to the absence of any such obstruction.\n\nThese are then the symptoms produced-body-aches, fever, distension of abdomen, chill, stifness, pain in the thighs, and pain and cramps in the sides. The physician should know from these symptoms that the unctuous fluid is occluded by Vata.\n\nThe physician should eliminate it well by evacuative enema of unctuous, acid, salt and hot substances mixed with the oil of Indian groundsel and Indian berberry, prepared with Sauviraka and Sura wines, jujube, horsegram and barley, cow's urine and the decoction of penta-radices. After the evening meals, the physician should administer unctuous enema of the above-said oils.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26-27",
+          "28-30"
+        ],
+        "wisdomlib": [
+          "26-26¾",
+          "27-28",
+          "29-30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "26-27",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 205
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v031-031",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_label": "31",
+      "section": "Symptoms of impediment by pitta and its management",
+      "sanskrit": "दाहरागतृषामोहतमकज्वरदूषणैः।\nविद्यात् पित्तावृतं स्वादुतिक्तैस्तं बस्तिभिर्हरेत्॥३१॥",
+      "transliteration": "dāharāgatr̥ṣāmōhatamakajvaradūṣaṇaiḥ।\nvidyāt pittāvr̥taṁ svādutiktaistaṁ bastibhirharēt॥31॥",
+      "transliteration_generated": false,
+      "english": "Burning sensation, redness, excess thirst, unconsciousness, tamaka (entering into darkness) and fever are symptoms from which a physician should come to know that basti is occluded due to pitta. This occlusion can be removed by administration of enema containing sweet and bitter ingredients.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician should know the enema to be occluded by Pitta, if there occur burning, redness, thirst, stupor, faintness and fever. These conditions should be cured with the enema prepared with sweet and bitter groups of drugs",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31"
+        ],
+        "wisdomlib": [
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v032-033",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 33,
+      "verse_label": "32-33",
+      "section": "Symptoms of impediment by kapha and its management",
+      "sanskrit": "तन्द्राशीतज्वरालस्यप्रसेकारुचिगौरवैः।\nसम्मूर्च्छाग्लानिभिर्विद्याच्छ्लेष्मणा स्नेहमावृतम्॥३२॥\nकषायकटुतीक्ष्णोष्णैः सुरामूत्रोपसाधितैः।\nफलतैलयुतैः साम्लैर्बस्तिभिस्तं विनिर्हरेत्॥३३॥",
+      "transliteration": "tandrāśītajvarālasyaprasēkārucigauravaiḥ।\nsammūrcchāglānibhirvidyācchlēṣmaṇā snēhamāvr̥tam॥32॥\nkaṣāyakaṭutīkṣṇōṣṇaiḥ surāmūtrōpasādhitaiḥ।\nphalatailayutaiḥ sāmlairbastibhistaṁ vinirharēt॥33॥",
+      "transliteration_generated": false,
+      "english": "Drowsiness, cold, fever, lethargy, salivation, anorexia, heaviness, fainting and depression are symptoms from which a physician should come to know that basti is occluded due to kapha. This occlusion can be removed by administration of enema prepared from alcohol and cows urine by adding madanaphala taila along with astringent, pungent, tikshna, hot and sour ingredients.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician should know it to be occluded by Kapha if there occur torpor, algid fever, lethargy, ptyalism, anorexia, heaviness, fainting and epression.\n\nThis should be treated with enema prepared with astringent, pungent, acute and hot substances, and with Sura wine and cow's urine, and mixed with the emetic nut oil and sour articles.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32-33"
+        ],
+        "wisdomlib": [
+          "32",
+          "33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 55
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v034-035",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 35,
+      "verse_label": "34-35",
+      "section": "Symptoms and treatment of impediment due to excess intake of food",
+      "sanskrit": "छर्दिमूर्च्छारुचिग्लानिशूलनिद्राङ्गमर्दनैः ।\nआमलिङ्गैः सदाहैस्तं विद्यादत्यशनावृतम्॥३४॥\nकटूनां लवणानां च क्वाथैश्चूर्णैश्च पाचनम्।\nविरेको मृदुरत्रामविहिता च क्रिया हिता॥३५॥",
+      "transliteration": "chardimūrcchāruciglāniśūlanidrāṅgamardanaiḥ ।\nāmaliṅgaiḥ sadāhaistaṁ vidyādatyaśanāvr̥tam॥34॥\nkaṭūnāṁ lavaṇānāṁ ca kvāthaiścūrṇaiśca pācanam।\nvirēkō mr̥duratrāmavihitā ca kriyā hitā॥35॥",
+      "transliteration_generated": false,
+      "english": "Vomiting, fainting, anorexia, depression, colic pain, excess sleep, malaise, signs of ama and burning sensation are symptoms from which a physician should come to know that basti is occluded due to intake of food in excess. This occlusion can be removed by pachana (therapy to improve digestion) with pungent and saline decoctions or powders, mild purgation and therapies prescribed for correction of ama.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician should know it to be occluded by excess of intake of food, if there occur vomiting, fainting, anorexia, depression, colic, somnolence, body-aches, symptoms of chyme disorders and burning.\n\nThe treatment in such conditions is to stimulate digestion by means of decoctions and powders of pungent aud salt drugs, and mild purgation, and the line of treatment indicated in chyme-disorders is also beneficial.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34-35"
+        ],
+        "wisdomlib": [
+          "34",
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.55,
+      "notes": [],
+      "word_count": 63
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v036-037",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 37,
+      "verse_label": "36-37",
+      "section": "Symptoms and treatment of impediment by stool",
+      "sanskrit": "विण्मूत्रानिलसङ्गार्तिगुरुत्वाध्मानहृद्ग्रहैः।\nस्नेहं विडावृतं ज्ञात्वा स्नेहस्वेदैः सवर्तिभिः॥३६॥\nश्यामाबिल्वादिसिद्धैश्च निरूहैः सानुवासनैः।\nनिर्हरेद्विधिना सम्यगुदावर्तहरेण च॥३७॥",
+      "transliteration": "viṇmūtrānilasaṅgārtigurutvādhmānahr̥dgrahaiḥ।\nsnēhaṁ viḍāvr̥taṁ jñātvā snēhasvēdaiḥ savartibhiḥ॥36॥\nśyāmābilvādisiddhaiśca nirūhaiḥ sānuvāsanaiḥ।\nnirharēdvidhinā samyagudāvartaharēṇa ca॥37॥",
+      "transliteration_generated": false,
+      "english": "Obstruction to the passage of stool, urine and flatus, pain, heaviness, flatulence and cardiac spasm are symptoms from which a physician should come to know that basti is occluded due to stool. This occlusion can be removed by oleation, fomentation and phala-varti (medicated suppository) therapies. niruha basti prepared with shyama, bilva etc. followed by anuvasana should be given appropriately. udavarta (reverse movement of vata) treatment principles should be followed.",
+      "english_source": "carakaonline",
+      "english_alt": "Knowing that the unctuous fluid is occluded by fecal matter by observing retention of feces, urine and flatus, pain, heaviness and distension of abdomen and cardiac spasm, the physician should treat the patient with oleation and sudation procedures, suppositories and evacuative enema prepared with black turpeth, bael and other drugs of that group, with unctuous enema [sneha-basti] and with the line of treatment indicated in misperistalsis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36-37"
+        ],
+        "wisdomlib": [
+          "36-37"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 69
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v038-040",
+      "pada": null,
+      "verse_start": 38,
+      "verse_end": 40,
+      "verse_label": "38-40",
+      "section": "Ailments caused by administration of basti on empty stomach and their treatments",
+      "sanskrit": "अभुक्ते शून्यपायौ वा वेगात् स्नेहोऽतिपीडितः।\nधावत्यूर्ध्वं ततः कण्ठादूर्ध्वेभ्यः खेभ्य एत्यपि॥३८॥\nमूत्रश्यामात्रिवृत्सिद्धो यवकोलकुलत्थवान्।\nतत्सिद्धतैल इष्टोऽत्र निरूहः सानुवासनः॥३९॥\nकण्ठादागच्छतः स्तम्भकण्ठग्रहविरेचनैः।\nछर्दिघ्नीभिः क्रियाभिश्च तस्य कार्यं निवर्तनम्॥४०॥",
+      "transliteration": "abhuktē śūnyapāyau vā vēgāt snēhō'tipīḍitaḥ।\ndhāvatyūrdhvaṁ tataḥ kaṇṭhādūrdhvēbhyaḥ khēbhya ētyapi॥38॥\nmūtraśyāmātrivr̥tsiddhō yavakōlakulatthavān।\ntatsiddhataila iṣṭō'tra nirūhaḥ sānuvāsanaḥ॥39॥\nkaṇṭhādāgacchataḥ stambhakaṇṭhagrahavirēcanaiḥ।\nchardighnībhiḥ kriyābhiśca tasya kāryaṁ nivartanam॥40॥",
+      "transliteration_generated": false,
+      "english": "When anuvasana is given on empty stomach or on emptied bowel or if the enema fluid is injected with great force then it goes up speedily and comes out from the throat or through the orifices in the upper part of the body.\nIn this condition oil cooked with cow's urine, shyama-trivrita, yava, kola and kulattha should be used for giving niruha and anuvasana. If the enema fluid starts coming out of throat, then the patient should be given stambhana therapies, pressure should be applied over his throat and should be given purgatives and antiemetic therapies.",
+      "english_source": "carakaonline",
+      "english_alt": "In an enema given to a person on an empty stomach or emptied bowels, if the unctuous fluid is given with great force, it goes up very high and from there may reach the throat and may came out from the upper orifices of the body.\n\nIn these conditions, the evacuative and unctuous enemata of oil prepared with cows urine, black turpeth, barley, jujube and horse gram should be given.\n\nand the conditions where it is coming out of the throat, it should be remedied by astringent medications, pressure on the throat and by purgatives and anti-emetic remedies.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "38-40"
+        ],
+        "wisdomlib": [
+          "38",
+          "39",
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 96
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v041-041",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 41,
+      "verse_label": "41",
+      "section": "Ailments caused by administration of basti on empty stomach and their treatments",
+      "sanskrit": "यस्य नोपद्रवं कुर्यात् स्नेहबस्तिरनिःसृतः।\nसर्वेऽल्पो वाऽऽवृतो रौक्ष्यादुपेक्ष्यः स विजानता॥४१॥",
+      "transliteration": "yasya nōpadravaṁ kuryāt snēhabastiraniḥsr̥taḥ।\nsarvē'lpō vāvr̥tō raukṣyādupēkṣyaḥ sa vijānatā॥41॥",
+      "transliteration_generated": false,
+      "english": "If due to impediments sneha basti is not removed completely or partially, but if no complications are observed then an expert physician can ignore the condition.",
+      "english_source": "carakaonline",
+      "english_alt": "In conditions where though the unctuous fluid has not returned or returned only partially owing to obstruction but has not caused any complication owing to the unctuous condition of the body, the patient should be let alone by the experienced physician",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41"
+        ],
+        "wisdomlib": [
+          "41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v042-045",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 45,
+      "verse_label": "42-45",
+      "section": "Diet after anuvasana basti",
+      "sanskrit": "युक्तस्नेहं द्रवोष्णं च लघुपथ्योपसेवनम्।\nभुक्तवान् मात्रया भोज्यमनुवास्यस्त्र्यहात्त्र्यहात्॥४२॥\nधान्यनागरसिद्धं हि तोयं दद्याद्विचक्षणः।\nव्युषिताय निशां कल्यमुष्णं वा केवलं जलम्॥४३॥\nस्नेहाजीर्णं जरयति श्लेष्माणं तद्भिनत्ति च।\nमारुतस्यानुलोम्यं च कुर्यादुष्णोदकं नृणाम्॥४४॥\nवमने च विरेके च निरूहे सानुवासने।\nतस्मादुष्णोदकं देयं वातश्लेष्मोपशान्तये॥४५॥",
+      "transliteration": "yuktasnēhaṁ dravōṣṇaṁ ca laghupathyōpasēvanam।\nbhuktavān mātrayā bhōjyamanuvāsyastryahāttryahāt॥42॥\ndhānyanāgarasiddhaṁ hi tōyaṁ dadyādvicakṣaṇaḥ।\nvyuṣitāya niśāṁ kalyamuṣṇaṁ vā kēvalaṁ jalam॥43॥\nsnēhājīrṇaṁ jarayati ślēṣmāṇaṁ tadbhinatti ca।\nmārutasyānulōmyaṁ ca kuryāduṣṇōdakaṁ nr̥ṇām॥44॥\nvamanē ca virēkē ca nirūhē sānuvāsanē।\ntasmāduṣṇōdakaṁ dēyaṁ vātaślēṣmōpaśāntayē॥45॥",
+      "transliteration_generated": false,
+      "english": "After proper anuvasana basti, patient should be given liquid, hot, light, wholesome food. After intake of this food in appropriate quantity the patient may given anuvasana basti on every third day.\nIn the next morning after the night the expert physician should give water boiled with dhanyaka and nagara (shunthi) or simple warm water. This warm water helps the patient in the digestion of undigested fat and disintegrates kapha. Therefore, after emesis, purgation, niruha and anuvasana therapies warm water is to be given to the patients for alleviation of vata and kapha.",
+      "english_source": "carakaonline",
+      "english_alt": "The person, who has taken the unctuous enema, should be given warm water to drink, and light or wholesome diet; the p tient after taking the diet in right proportion should take unctuous enema every third day.\n\nIn the next morning the wise physician should administer the patient who has well spent the night, the potion of water prepared with coriander and ginger or simple warm water.\n\nThis warm water digests the unctuous substance which has remained undigested, breaks, down the mucus and regulates the peristaltic movement of Vata in the patient. Therefore, after emesis or purgation or administration of evacuative or unctuous enemata, warm water should be given for the alleviation of Vata and Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42-45"
+        ],
+        "wisdomlib": [
+          "42",
+          "43",
+          "44-45"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 92
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v046-047",
+      "pada": null,
+      "verse_start": 46,
+      "verse_end": 47,
+      "verse_label": "46-47",
+      "section": "Frequency of anuvasana basti",
+      "sanskrit": "रूक्षनित्यस्तु दीप्ताग्निर्व्यायामी मारुतामयी।\nवङ्क्षणश्रोण्युदावृत्तवाताश्चार्हा दिने दिने॥४६॥\nएषां चाशु जरां स्नेहो यात्यम्बु सिकतास्विव।\nअतोऽन्येषां त्र्यहात्प्रायः स्नेहं पचति पावकः॥४७॥",
+      "transliteration": "rūkṣanityastu dīptāgnirvyāyāmī mārutāmayī।\nvaṅkṣaṇaśrōṇyudāvr̥ttavātāścārhā dinē dinē॥46॥\nēṣāṁ cāśu jarāṁ snēhō yātyambu sikatāsviva।\natō'nyēṣāṁ tryahātprāyaḥ snēhaṁ pacati pāvakaḥ॥47॥",
+      "transliteration_generated": false,
+      "english": "Persons who are habituated to take dry food, having strong digestive capacity, those indulged in physical exertion, sufferers of vata disorders, whose pelvic and hip regions are afflicted with vata and who are suffering from udavarta should be given anuvasana every day. As the water falling on sand gets absorbed immediately, similarly the fat given to these patients gets immediately digested. In case of others the agni generally digests sneha in three days.",
+      "english_source": "carakaonline",
+      "english_alt": "The persons who are habituated to dry things, whose digestive fire is very active, who are habituated to physical exertion, who are suffering from Vata disorders, who are afflicted with disorders of Vata in the groin or pelvic region or disorders of misperistalsis, should be given unctuous enema every day.\n\nIn such perons, the unctuous substance is immediately digested, just as water falling over sand is quickly absorbed; and in persons other than these, the gastric fire generally takes three days to digest the unctuous substance",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "46-47"
+        ],
+        "wisdomlib": [
+          "46",
+          "47"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.56,
+      "notes": [],
+      "word_count": 73
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v048-049",
+      "pada": null,
+      "verse_start": 48,
+      "verse_end": 49,
+      "verse_label": "48-49",
+      "section": "Instructions before basti administration",
+      "sanskrit": "न त्वामं प्रणयेत् स्नेहं स ह्यभिष्यन्दयेद्गुदम्।\nसावशेषं च कुर्वीत वायुः शेषे हि तिष्ठति॥४८॥\nन चैव गुदकण्ठाभ्यां दद्यात् स्नेहमनन्तरम्।\nउभयस्मात् समं गच्छन् वातमग्निं च दूषयेत्॥४९॥",
+      "transliteration": "na tvāmaṁ praṇayēt snēhaṁ sa hyabhiṣyandayēdgudam।\nsāvaśēṣaṁ ca kurvīta vāyuḥ śēṣē hi tiṣṭhati॥48॥\nna caiva gudakaṇṭhābhyāṁ dadyāt snēhamanantaram।\nubhayasmāt samaṁ gacchan vātamagniṁ ca dūṣayēt॥49॥",
+      "transliteration_generated": false,
+      "english": "Advice regarding basti administration:\nPlain/ unprocessed fat should not be used for anuvasana basti as it produces abhishyanda (stuffiness) in the rectum.\nSome portion of fat should be allowed to remain in basti because in attempt to give complete basti, some portion of vata also goes inside.\nUse of fats orally and through basti simultaneously should be avoided as it vitiates vata and agni.",
+      "english_source": "carakaonline",
+      "english_alt": "The unctuous substance should never be given unboiled as it would cause increase of mucus secretion in the rectum, and some portion should be allowed to remain in the enema vessel, because, along with the last parts, air would enter into the rectum.\n\nOleation should never be done simultaneously by the mouth as well as by the rectum. The oleation taken by both the channels meeting together will vitiate Vata and the gastric fire.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "48-49"
+        ],
+        "wisdomlib": [
+          "48",
+          "49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 64
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v050-051",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 51,
+      "verse_label": "50-51",
+      "section": "Importance of alternate administration of sneha and niruha basti",
+      "sanskrit": "स्नेहबस्तिं निरूहं वा नैकमेवातिशीलयेत्।\nउत्क्लेशाग्निवधौ स्नेहान्निरूहात् पवनाद्भयम्॥५०॥\nतस्मान्निरूढः संस्नेह्यो निरूह्यश्चानुवासितः।\nस्नेहशोधनयुक्त्यैवं बस्तिकर्म त्रिदोषनुत्॥५१॥",
+      "transliteration": "snēhabastiṁ nirūhaṁ vā naikamēvātiśīlayēt।\nutklēśāgnivadhau snēhānnirūhāt pavanādbhayam॥50॥\ntasmānnirūḍhaḥ saṁsnēhyō nirūhyaścānuvāsitaḥ।\nsnēhaśōdhanayuktyaivaṁ bastikarma tridōṣanut॥51॥",
+      "transliteration_generated": false,
+      "english": "Either niruha or anuvasana should not be given continuously in excess as, continuous anuvasana causes utklesha (excitement of dosha) and suppression of digestive power. Continuous excess niruha causes vata aggravation. Thus, after niruha basti the patient should be given anuvasana and after anuvasana basti, niruha should be administered. Thus, by giving anuvasana and niruha appropriately, basti therapy cures diseases caused by all the three doshas.",
+      "english_source": "carakaonline",
+      "english_alt": "One should not develop excessively the habit of either the unctuous or the evacuative enema. By habituation to the unctuous enema [sneha-basti] there will be rousing of the Kapha and Pitta and impairment of the gastric fire, and by habituation to the evacuative enema, there is the risk of the provocation of Vata. Therefore the person who has taken evacuative enema should be given unctuous enema and the person who has been given unctuous enema should be given evacuative enema. By this procedure of alternating the unctuous with the evacuative enema, the enema therapy becomes curative of the morbidity of all three humors.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50-51"
+        ],
+        "wisdomlib": [
+          "50-51"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 65
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v052-054",
+      "pada": null,
+      "verse_start": 52,
+      "verse_end": 54,
+      "verse_label": "52-54",
+      "section": "Matra basti",
+      "sanskrit": "कर्मव्यायामभाराध्वया(पा)नस्त्रीकर्षितेषु च।\nदुर्बले वातभग्ने च मात्राबस्तिः सदा मतः॥५२॥\nयथेष्टाहारचेष्टस्य सर्वकालं निरत्ययः।\nह्रस्वायाः स्नेहमात्राया मात्राबस्तिः समो भवेत्॥५३॥\nबल्यं सुखोपचर्यं च सुखं सृष्टपुरीषकृत्।\nस्नेहमात्राविधानं हि बृंहणं वातरोगनुत्॥५४॥",
+      "transliteration": "karmavyāyāmabhārādhvayā(pā)nastrīkarṣitēṣu ca।\ndurbalē vātabhagnē ca mātrābastiḥ sadā mataḥ॥52॥\nyathēṣṭāhāracēṣṭasya sarvakālaṁ niratyayaḥ।\nhrasvāyāḥ snēhamātrāyā mātrābastiḥ samō bhavēt॥53॥\nbalyaṁ sukhōpacaryaṁ ca sukhaṁ sr̥ṣṭapurīṣakr̥t।\nsnēhamātrāvidhānaṁ hi br̥ṁhaṇaṁ vātarōganut॥54॥",
+      "transliteration_generated": false,
+      "english": "Matra basti is always useful for persons emaciated by excess activities, exercise, weight lifting, long way faring, riding vehicles or indulging in sexual intercourse and for person who are weak and afflicted with vatika disorders. While taking matra basti, the person can take food and do the activities as per his liking and can be administered in any season. The dose of matra basti is equal to the minimum dose of oleation therapy. Matra basti promotes strength and can be administered easily. It helps in easy voiding of stool. It causes nourishment and cures diseases caused by aggravated vata.",
+      "english_source": "carakaonline",
+      "english_alt": "The 'Matra' [mātrā] enema is recommended for daily use in persons emaciated by over-work, over-exertion, load lifting, way-faring, riding or indulgence in women, in debilitated persons as well as in those afflicted with Vata disorders.\n\nThe Matra enema does not demand any regimen of diet or behaviour. It can be administered at all times and in all seasons and is harmless Its dose is equivalent to the minimum dose of oleation. Matra enema is promotive of strength, demands no strict regimen of diet, causes easy elimination of feces and urine, and is roborant and curative of Vata disorders.\nHere are the two recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "52-54"
+        ],
+        "wisdomlib": [
+          "52",
+          "53-54"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 99
+    },
+    {
+      "passage_id": "siddhisthana_ch04_v055-056",
+      "pada": null,
+      "verse_start": 55,
+      "verse_end": 56,
+      "verse_label": "55-56",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकौ-\nवातादीनां शमायोक्ताः प्रवराः स्नेहबस्तयः।\nतेषां चाज्ञप्रयुक्तानां व्यापदः सचिकित्सिताः॥५५॥\nप्राग्भोज्यं स्नेहबस्तेर्यद् ध्रुवं येऽर्हास्त्र्यहाच्च ये\nस्नेहबस्तिविधिश्चोक्तो मात्राबस्तिविधिस्तथा॥५६॥",
+      "transliteration": "tatra ślōkau-\nvātādīnāṁ śamāyōktāḥ pravarāḥ snēhabastayaḥ।\ntēṣāṁ cājñaprayuktānāṁ vyāpadaḥ sacikitsitāḥ॥55॥\nprāgbhōjyaṁ snēhabastēryad dhruvaṁ yē'rhāstryahācca yē\nsnēhabastividhiścōktō mātrābastividhistathā॥56॥",
+      "transliteration_generated": false,
+      "english": "To sum up here-\nForemost basti preparations for vata and other dosha vitiation, complications arising from improper administration with their treatments, diet before administration, whom to give basti every day and for whom it is indicated on every third day, method of administration of anuvasana and matra basti are the topics dealt with.",
+      "english_source": "carakaonline",
+      "english_alt": "The foremost of unctuous enemata [sneha-basti] beneficial in the alleviation of Vata and other humors are described herein, as well as the complications arising from their use by ignorant persons, along with the treatment of those complications. What should be taken before taking the unctuous enema, who are those in whom administration of the enema is indicated every day or every third day, the method of administering the unctuous enema and also that of Matra enema, are all described in this chapter.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "55-56"
+        ],
+        "wisdomlib": [
+          "55"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 53
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "4",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Success in Treatment, in the treatise compiled by Agnivesha and revised by Caraka, the fourth chapter entitled 'The Success in Treatment of the Complications arising from the Unctuous Enema [sneha-vyapad-siddhi]', not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 22,
+    "verses": 56,
+    "both_english": 22,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 22,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 1663,
+    "words_english_alt": 1794
+  }
+}

@@ -5,7 +5,7 @@
   "chapter_number": 2,
   "chapter_title": "The Exogamous Union (atulya-gotra)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083003.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -29,10 +29,20 @@
     },
     {
       "verse_number": "3",
-      "text": "What is the thing belonging to man, which brings about conception when deposited in the womb of a woman of an alien clan, during sexual union at the end of her menstrual period, and which is the product of the four proto-elements and the six categories of taste?\n4 The wise call that \"The sperm\" or plasma; which is the product of the four elements of air, fire, earth and water and the six categories of taste and which causes the fertilization of the germ and formation of the embryo.",
+      "text": "What is the thing belonging to man, which brings about conception when deposited in the womb of a woman of an alien clan, during sexual union at the end of her menstrual period, and which is the product of the four proto-elements and the six categories of taste?",
       "section": "The Cause of impregnation",
       "verse_start": 3,
       "verse_end": 3,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "4",
+      "text": "The wise call that \"The sperm\" or plasma; which is the product of the four elements of air, fire, earth and water and the six categories of taste and which causes the fertilization of the germ and formation of the embryo.",
+      "section": "The Cause of impregnation",
+      "verse_start": 4,
+      "verse_end": 4,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -119,10 +129,20 @@
     },
     {
       "verse_number": "14",
-      "text": "There will be as many children born at a time as the divisions into which the sperm-germ gets divided, consequent upon severe provocation of Vata and the inevitable result of past actions.\n15 When the fetus does not receive sufficient nourishment or there is discharge from the womb, it gets emaciated. A woman will deliver it after prolonged gestation which may take even several years to happen.",
+      "text": "There will be as many children born at a time as the divisions into which the sperm-germ gets divided, consequent upon severe provocation of Vata and the inevitable result of past actions.",
       "section": "Causes for abortion; How, female, male twin or multiple Children are born",
       "verse_start": 14,
       "verse_end": 14,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "15",
+      "text": "When the fetus does not receive sufficient nourishment or there is discharge from the womb, it gets emaciated. A woman will deliver it after prolonged gestation which may take even several years to happen.",
+      "section": "Long gestation",
+      "verse_start": 15,
+      "verse_end": 15,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -179,10 +199,20 @@
     },
     {
       "verse_number": "21",
-      "text": "Those whose testes have been destroyed in the fetal life by the effects of provoked Vata and Pitta, become victims to eviration (eunuchs). Thus, these are the characteristics of the eight kinds of sexual abnormalities which are the results of the actions in the previous lives of the persons concerned,\n2 2 What are the indications of conception winch has just taken place and what are the signs that denote whether the fetus in the womb is a girl or a boy or a eunuch? What are the reasons that determine the resemblance of the child to either of the parents?",
+      "text": "Those whose testes have been destroyed in the fetal life by the effects of provoked Vata and Pitta, become victims to eviration (eunuchs). Thus, these are the characteristics of the eight kinds of sexual abnormalities which are the results of the actions in the previous lives of the persons concerned,",
       "section": "Eunuchoid conditions",
       "verse_start": 21,
       "verse_end": 21,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "22",
+      "text": "What are the indications of conception winch has just taken place and what are the signs that denote whether the fetus in the womb is a girl or a boy or a eunuch? What are the reasons that determine the resemblance of the child to either of the parents?",
+      "section": "Signs of recent conception",
+      "verse_start": 22,
+      "verse_end": 22,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -241,7 +271,7 @@
       "is_colophon": false,
       "verse_uncertain": false,
       "source_label": "27",
-      "label_note": "fixed by hand (manual_fixes.json item 003)",
+      "label_note": "fixed by hand (manual_fixes.json item 005)",
       "verse_inferred": false,
       "number_source": "manual"
     },
@@ -417,10 +447,20 @@
     },
     {
       "verse_number": "45",
-      "text": "He who purges away thoroughly the morbid humors accumulated in the body during winter at the beginning of the spring, and of the summer before the rains begin, and of the rainy season at the beginning of the autumn every year, is never afflicted with seasonal disorders\n46 He who is given to wholesome food and conduct, who has discernment and detachment from sensepleasures, who is charitable, impartial, truthful and forgiving and who follows the precepts of the seers, lives free from disease.",
+      "text": "He who purges away thoroughly the morbid humors accumulated in the body during winter at the beginning of the spring, and of the summer before the rains begin, and of the rainy season at the beginning of the autumn every year, is never afflicted with seasonal disorders",
       "section": "Means of preventing the recurrence of Disease",
       "verse_start": 45,
       "verse_end": 45,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "46",
+      "text": "He who is given to wholesome food and conduct, who has discernment and detachment from sensepleasures, who is charitable, impartial, truthful and forgiving and who follows the precepts of the seers, lives free from disease.",
+      "section": "The Path to freedom from Disease",
+      "verse_start": 46,
+      "verse_end": 46,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -456,14 +496,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 44,
-  "word_count": 2002,
+  "total_verses": 48,
+  "word_count": 1997,
   "pages": [
     {
       "page": "-",
       "title": "The Exogamous Union (atulya-gotra)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083003.html",
-      "verses": 44
+      "verses": 48
     }
   ]
 }

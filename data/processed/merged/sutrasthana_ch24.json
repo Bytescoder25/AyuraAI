@@ -1,0 +1,580 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 24,
+  "chapter_slug": "sutrasthana_ch24",
+  "chapter_title_english": "Characteristics of Shonita (Blood), its vitiation and disorders",
+  "chapter_title_english_alt": "The Blood derived through Systematic Regimen (Vidhi-shonita)",
+  "chapter_title_sanskrit": "Vidhishonitiya Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Vidhishonitiya_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627534.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Blood derived through Systematic Regimen (Vidhi-shonita)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627534.html",
+        "verses": 41
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch24_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो विधिशोणितीयमध्यायं व्याख्यास्यामः ॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō vidhiśōṇitīyamadhyāyaṁ vyākhyāsyāmaḥ ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Vidhishonitiya\" (Characteristics of Shonita (Blood), its vitiation and disorders). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Blood derived through Systematic Regimen (Vidhi-shonita-vidhiśoṇita).\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Formation of pure blood",
+      "sanskrit": "विधिना शोणितं जातं शुद्धं भवति देहिनाम्।\nदेशकालौकसात्म्यानां विधिर्यः सम्प्रकाशितः॥३॥",
+      "transliteration": "vidhinā śōṇitaṁ jātaṁ śuddhaṁ bhavati dēhinām।\ndēśakālaukasātmyānāṁ vidhiryaḥ samprakāśitaḥ॥3॥",
+      "transliteration_generated": false,
+      "english": "Pure blood is formed in harmony with place, time, and adaptation, as said earlier. (C.Su.6)",
+      "english_source": "carakaonline",
+      "english_alt": "That blood (shonita) in the body is pure, which is derived from the observance of the systematic regimen that has been already described with reference to homologation, elime, season and habituation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 15
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Effects of pure blood on body",
+      "sanskrit": "तद्विशुद्धं हि रुधिरं बलवर्णसुखायुषा।\nयुनक्ति प्राणिनं प्राणः शोणितं ह्यनुवर्तते॥४॥",
+      "transliteration": "tadviśuddhaṁ hi rudhiraṁ balavarṇasukhāyuṣā।\nyunakti prāṇinaṁ prāṇaḥ śōṇitaṁ hyanuvartatē॥4॥",
+      "transliteration_generated": false,
+      "english": "That pure blood provides the individual with strength, complexion, happiness, and life. Because vitality of life depends on blood.",
+      "english_source": "carakaonline",
+      "english_alt": "The pure blood (Vishuddha-viśuddha) so derived invests the person with strength, complexion, happiness and long life. Verily, life is upheld by blood (Shonita-śoṇita).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v005-010",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 10,
+      "verse_label": "5-10",
+      "section": "Causes of blood vitiation",
+      "sanskrit": "प्रदुष्टबहुतीक्ष्णोष्णैर्मद्यैरन्यैश्च तद्विधैः।\nतथाऽतिलवणक्षारैरम्लैः कटुभिरेव च॥५॥\nकुलत्थमाषनिष्पावतिलतैलनिषेवणैः।\nपिण्डालुमूलकादीनां हरितानां च सर्वशः॥६॥\nजलजानूपबैलानां प्रसहानां च सेवनात्।\nदध्यम्लमस्तुसुक्तानां सुरासौवीरकस्य च॥७॥\nविरुद्धानामुपक्लिन्नपूतीनां भक्षणेन च।\nभुक्त्वा दिवा प्रस्वपतां द्रवस्निग्धगुरूणि च॥८॥\nअत्यादानं तथा क्रोधं भजतां चातपानलौ।\nछर्दिवेगप्रतीघातात् काले चानवसेचनात्॥९॥\nश्रमाभिघातसन्तापैरजीर्णाध्यशनैस्तथा।\nशरत्कालस्वभावाच्च शोणितं सम्प्रदुष्यति॥१०॥",
+      "transliteration": "praduṣṭabahutīkṣṇōṣṇairmadyairanyaiśca tadvidhaiḥ।\ntathā'tilavaṇakṣārairamlaiḥ kaṭubhirēva ca॥5॥\nkulatthamāṣaniṣpāvatilatailaniṣēvaṇaiḥ।\npiṇḍālumūlakādīnāṁ haritānāṁ ca sarvaśaḥ॥6॥\njalajānūpabailānāṁ prasahānāṁ ca sēvanāt।\ndadhyamlamastusuktānāṁ surāsauvīrakasya ca॥7॥\nviruddhānāmupaklinnapūtīnāṁ bhakṣaṇēna ca।\nbhuktvā divā prasvapatāṁ dravasnigdhagurūṇi ca॥8॥\natyādānaṁ tathā krōdhaṁ bhajatāṁ cātapānalau।\nchardivēgapratīghātāt kālē cānavasēcanāt॥9॥\nśramābhighātasantāpairajīrṇādhyaśanaistathā।\nśaratkālasvabhāvācca śōṇitaṁ sampraduṣyati॥10॥",
+      "transliteration_generated": false,
+      "english": "The blood is vitiated due to the following causes:\nBy habitual intake of spoiled or unsuitable food and/or liquids, overeating, acidic or pungent liquor and other similar drinks, too much salty, alkaline substances, sour and pungent food, kulatha (Dolichos biflorus Linn.), masha (Phaseolus mungo Linn.), nishpava (Dolichos lablab Linn.), tila taila (Sesamum indicum Linn. oils), pindalu (Randia uliginosa DC.), radish and all green (leafy) vegetables, meat of aquatic and marshy animals, burrowing animals and those that snatch birds, excessive intake of curd, sour whey (curd-water), vinegars and other sour fermented liquids, consuming decomposed, putrid food with opposite properties excessive sleeping during the day especially after taking liquids, unctuous and heavy food, excessive anger, excessive exposure to the sun and the wind, suppression of the natural urges like vomiting, avoidance of blood-letting in prescribed time (autumn), too much exertion, injury, heat, indigestion, taking meal during indigestion and due to natural pattern in autumn season.",
+      "english_source": "carakaonline",
+      "english_alt": "The blood (shonita) gets vitiated by the following factors-The use of vitiated, very acute and hot wines or similar intoxicants, ths excessive use of salts and alkalis, acid and pungent articles, the use of horse-gram, black gram, lablab, til and til oil; or common yam, garden radish etc., and all varieties of greens; the use of the flesh of aquatic, wetland, terricolous and \"tearer group\" of animals, the use of curds, sour conjee, whey, vinegar and Sura and Sauviraka wines, the use of such articles as are incompatible or have gone soft or are foul smelling; sleeping in the day having eaten liquid, unctuous and heavy foods; indulgence in over-eating and anger, exposure to heat of the sun and the fire, suppressing the urge for vomiting, and not practising depletion of blood at the proper season; fatigue, injury, grief, predigestion-meal, eating on loaded stomach and the natural tendency of the autumnal season.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5-10"
+        ],
+        "wisdomlib": [
+          "5-10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 153
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v011-017",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 17,
+      "verse_label": "11-17",
+      "section": "Diseases due to vitiation of blood",
+      "sanskrit": "ततः शोणितजा रोगाः प्रजायन्ते पृथग्विधाः।\nमुखपाकोऽक्षिरागश्च पूतिघ्राणास्यगन्धिता॥११॥\nगुल्मोपकुशवीसर्परक्तपित्तप्रमीलकाः।\nविद्रधी रक्तमेहश्च प्रदरो वातशोणितम्॥१२॥\nवैवर्ण्यमग्निसादश्च पिपासा गुरुगात्रता।\nसन्तापश्चातिदौर्बल्यमरुचिः शिरसश्च रुक्॥१३॥\nविदाहश्चान्नपानस्य तिक्ताम्लोद्गिरणं क्लमः।\nक्रोधप्रचुरता बुद्धेः सम्मोहो लवणास्यता॥१४॥\nस्वेदः शरीरदौर्गन्ध्यं मदः कम्पः स्वरक्षयः।\nतन्द्रानिद्रातियोगश्च तमसश्चातिदर्शनम्॥१५॥\nकण्ड्वरुःकोठपिडकाकुष्ठचर्मदलादयः।\nविकाराः सर्व एवैते विज्ञेयाः शोणिताश्रयाः॥१६॥\nशीतोष्णस्निग्धरूक्षाद्यैरुपक्रान्ताश्च ये गदाः।\nसम्यक् साध्या न सिध्यन्ति रक्तजांस्तान् विभावयेत्॥१७॥",
+      "transliteration": "tataḥ śōṇitajā rōgāḥ prajāyantē pr̥thagvidhāḥ।\nmukhapākō'kṣirāgaśca pūtighrāṇāsyagandhitā॥11॥\ngulmōpakuśavīsarparaktapittapramīlakāḥ।\nvidradhī raktamēhaśca pradarō vātaśōṇitam॥12॥\nvaivarṇyamagnisādaśca pipāsā gurugātratā।\nsantāpaścātidaurbalyamaruciḥ śirasaśca ruk॥13॥\nvidāhaścānnapānasya tiktāmlōdgiraṇaṁ klamaḥ।\nkrōdhapracuratā buddhēḥ sammōhō lavaṇāsyatā॥14॥\nsvēdaḥ śarīradaurgandhyaṁ madaḥ kampaḥ svarakṣayaḥ।\ntandrānidrātiyōgaśca tamasaścātidarśanam॥15॥\nkaṇḍvaruḥkōṭhapiḍakākuṣṭhacarmadalādayaḥ।\nvikārāḥ sarva ēvaitē vijñēyāḥ śōṇitāśrayāḥ॥16॥\nśītōṣṇasnigdharūkṣādyairupakrāntāśca yē gadāḥ।\nsamyak sādhyā na sidhyanti raktajāṁstān vibhāvayēt॥17 ॥",
+      "transliteration_generated": false,
+      "english": "The above mentioned dietary habits or lifestyle choices cause various diseases that should be considered blood disorders, such as stomatitis, redness in eyes, foul smell in nose and mouth, gulma (lump abdomen), upakusha (inflammation of gum leads to falling of teeth), erysipelas, bleeding disorder, sleepiness, abscess, hematuria, menorrhagia, vatarakta, discoloration of skin, loss of digestive power, thirst, heaviness in body, pyrexia, extreme debility, anorexia, headache, burning sensation after meals, bitter and sour eructation, physical and mental exhaustion, excessive anger, state of confusion, saline taste in mouth, sweating, fetid odor in body, narcosis, tremors, decreased voice, drowsiness, excessive sleep and feeling of darkness, itching, pustules, patches, boils, leprosy, thick skin, etc. The diseases, which, in spite of being curable, are not alleviated after treatment with any of six therapies like cold-hot, unctuous-rough etc. should be considered as caused by (impure) blood.",
+      "english_source": "carakaonline",
+      "english_alt": "As a result, various kinds of blood-born diseases occur:-sores in the mouth, injected condition of the eyes, stink-nose, halitosis, Gulma, mouth disease, acute spreading affections, hemothermia, sleepiness, abscess, hematuria, menorrhagia, rheumatic condition, discoloration, asthenia of the digestive fire, excessive thirst, heaviness of limbs, burning, prostration, anorexia, headache, misdigestion of food and drink, bitter and acid eructations, exhaustion, excessive irritability, delusion of understanding, saline taste in the mouth, excessive perspiration, fetor of the body, intoxication, tremors, aphonia, torpor, hypersomnia, frequent attacks of faintness, pruritus, boils, wheals, pimples, dermatosis, rashes and similar disorders: all theses diseases are to be known as dependent on the condition of the blood.\n\nFurther, all such curable diseases as do not get cured, though treated by appropriate measures of refrigeration, heating, inunction, desiccation etc. are to be regarded as blood-born diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11-17"
+        ],
+        "wisdomlib": [
+          "11-16",
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 140
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Management of blood vitiation disorders",
+      "sanskrit": "कुर्याच्छोणितरोगेषु रक्तपित्तहरीं क्रियाम्।\nविरेकमुपवासं च स्रावणं शोणितस्य च॥१८॥",
+      "transliteration": "kuryācchōṇitarōgēṣu raktapittaharīṁ kriyām।\nvirēkamupavāsaṁ ca srāvaṇaṁ śōṇitasya ca॥18॥",
+      "transliteration_generated": false,
+      "english": "Treatment for blood disorder is as per raktapitta with therapeutic purgation, fasting and bloodletting.",
+      "english_source": "carakaonline",
+      "english_alt": "In such diseases born of vitiated blood, the treatment should consist of measures used for the alleviation of hemothermia, as also purgation, fasting and blood letting.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 14
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Extent of bloodletting",
+      "sanskrit": "बलदोषप्रमाणाद्वा विशुद्ध्या रुधिरस्य वा।\nरुधिरं स्रावयेज्जन्तोराशयं प्रसमीक्ष्य वा॥१९॥",
+      "transliteration": "baladōṣapramāṇādvā viśuddhyā rudhirasya vā।\nrudhiraṁ srāvayējjantōrāśayaṁ prasamīkṣya vā॥19॥",
+      "transliteration_generated": false,
+      "english": "Bloodletting should be done considering the strength of the person, dosha, location of the disease, and until pure blood starts to flow out.",
+      "english_source": "carakaonline",
+      "english_alt": "A patient must be bled according to his strength and the degree of the morbidity of his humors, the required degree of purity of the blood and the seat of affection.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v020-021",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 21,
+      "verse_label": "20-21",
+      "section": "Dosha-specific features of vitiated blood",
+      "sanskrit": "अरुणाभं भवेद्वाताद्विशदं फेनिलं तनु।\nपित्तात् पीतासितं रक्तं स्त्यायत्यौष्ण्याच्चिरेण च॥२०॥\nईषत्पाण्डु कफाद्दुष्टं पिच्छिलं तन्तुमद्घनम्।\nसंसृष्टलिङ्गं संसर्गात्त्रिलिङ्गं ॥२१॥",
+      "transliteration": "aruṇābhaṁ bhavēdvātādviśadaṁ phēnilaṁ tanu।\npittāt pītāsitaṁ raktaṁ styāyatyauṣṇyāccirēṇa ca॥20॥\nīṣatpāṇḍu kaphādduṣṭaṁ picchilaṁ tantumadghanam।\nsaṁsr̥ṣṭaliṅgaṁ saṁsargāttriliṅgaṁ sānnipātikam॥21॥",
+      "transliteration_generated": false,
+      "english": "Due to vitiated vata, blood becomes arunabham (reddish), non-slimy, frothy and thin. Due to vitiated pitta, it becomes yellow or blackish, with delayed coagulation because of heat. Due to vitiated kapha it is slightly pale, slimy, fibrous and more viscous. In the case of combination of vitiated doshas, it acquires mixed characters and in sannipata, has symptoms of all the three doshas.",
+      "english_source": "carakaonline",
+      "english_alt": "When the blood is vitiated by Vata, it becomes dusky-red, clear, frothy and thin. If vitiated by Pitta, it becomes dark-yellow, and on account of the increased heat, it takes a long time to coagulate. If the blood is vitiated by Kapha, it becomes slightly pale, slimy, fibrillated and solid If affected by two of the humors, the blood evinces a syndrome characteristic of those two humors. When all the three humors combine to vitiate, there is a total concurrence of all the symptoms.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20-21"
+        ],
+        "wisdomlib": [
+          "20-21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.47,
+      "notes": [],
+      "word_count": 62
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Characteristics of pure blood",
+      "sanskrit": "तपनीयेन्द्रगोपाभं पद्मालक्तकसन्निभम्।\nगुञ्जाफलसवर्णं च विशुद्धं विद्धि शोणितम्॥२२॥",
+      "transliteration": "tapanīyēndragōpābhaṁ padmālaktakasannibham।\nguñjāphalasavarṇaṁ ca viśuddhaṁ viddhi śōṇitam॥22॥",
+      "transliteration_generated": false,
+      "english": "Blood should be regarded as pure when its color resembles red-gold, firefly, red lotus, laksha (lac-resinous material) and gunja fruit (Abrus precatorius Linn.).",
+      "english_source": "carakaonline",
+      "english_alt": "When the blood is of the color of heated gold or that of the insect called \"Indragopa\" (Trombidum), or like the red lotus or like the Alaktaka juice (lac dye) or like jequirity seed, then that blood is to be regarded as pure (visuddha viddhi shonita).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Diet after bloodletting",
+      "sanskrit": "नात्युष्णशीतं लघु दीपनीयं रक्तेऽपनीते हितमन्नपानम्।\nतदा शरीरं ह्यनवस्थितासृगग्निर्विशेषेण च रक्षितव्यः॥२३॥",
+      "transliteration": "nātyuṣṇaśītaṁ laghu dīpanīyaṁ raktē'panītē hitamannapānam।\ntadā śarīraṁ hyanavasthitāsr̥gagnirviśēṣēṇa ca rakṣitavyaḥ॥23॥",
+      "transliteration_generated": false,
+      "english": "After bloodletting, it is beneficial to take diet that is neither too hot nor cold, is light (to digest), and is appetizing. During this period, the body is vulnerable to relapse of various other forms of blood-related diseases, so the agni(digestive power) should be protected with care.",
+      "english_source": "carakaonline",
+      "english_alt": "When the blood has been depleted, food that is neither very hot nor very cold but is light and stimulative of digestion is indicated, Since, during this time, the blood in the body is in a restless condition the gastric fire must be very carefully protected.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 47
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Characteristics of a person with pure blood",
+      "sanskrit": "प्रसन्नवर्णेन्द्रियमिन्द्रियार्थानिच्छन्तमव्याहतपक्तृवेगम्।\nसुखान्वितं तु(पु)ष्टिबलोपपन्नं विशुद्धरक्तं पुरुषं वदन्ति॥२४॥",
+      "transliteration": "prasannavarṇēndriyamindriyārthānicchantamavyāhatapaktr̥vēgam।\nsukhānvitaṁ tu(pu)ṣṭibalōpapannaṁ viśuddharaktaṁ puruṣaṁ vadanti॥24॥",
+      "transliteration_generated": false,
+      "english": "A person should be considered as having pure blood if he has glowing complexion, well-functioning sense organs, and is cheerful. A person with unvitiated blood has normal digestion and unobstructed natural urges, is happy and is endowed with saturation and strength.",
+      "english_source": "carakaonline",
+      "english_alt": "He, who has clear complexion and senses, who desires sense pleasures, who has the strength of the digestive fire unimpaired, and is happy, well built and strong, is said to be pure of blood (Vishuddha-rakta-viśuddharakta).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v025-029",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 29,
+      "verse_label": "25-29",
+      "section": "Causative factors and pathogenesis of mada (intoxication), murchcha (syncope) and sanyasa(coma)",
+      "sanskrit": "यदा तु रक्तवाहीनि रससञ्ज्ञावहानि च।\nपृथक् पृथक् समस्ता वा स्रोतांसि कुपिता मलाः॥२५॥\nमलिनाहारशीलस्य रजोमोहावृतात्मनः।\nप्रतिहत्यावतिष्ठन्ते जायन्ते व्याधयस्तदा॥२६॥\nमदमूर्च्छायसन्न्यासास्तेषां विद्याद्विचक्षणः।\nयथोत्तरं बलाधिक्यं हेतुलिङ्गोपशान्तिषु॥२७॥\nदुर्बलं चेतसः स्थानं यदा वायुः प्रपद्यते।\nमनो विक्षोभयञ्जन्तोः सञ्ज्ञां सम्मोहयेत्तदा॥२८॥\nपित्तमेवं कफश्चैवं मनो विक्षोभयन्नृणाम्।\nसञ्ज्ञां नयत्याकुलतां विशेषश्चात्र वक्ष्यते॥२९॥",
+      "transliteration": "yadā tu raktavāhīni rasasañjñāvahāni ca।\npr̥thak pr̥thak samastā vā srōtāṁsi kupitā malāḥ॥25॥\nmalināhāraśīlasya rajōmōhāvr̥tātmanaḥ।\npratihatyāvatiṣṭhantē jāyantē vyādhayastadā॥26॥\nmadamūrcchāyasannyāsāstēṣāṁ vidyādvicakṣaṇaḥ।\nyathōttaraṁ balādhikyaṁ hētuliṅgōpaśāntiṣu॥27॥\ndurbalaṁ cētasaḥ sthānaṁ yadā vāyuḥ prapadyatē।\nmanō vikṣōbhayañjantōḥ sañjñāṁ sammōhayēttadā॥28॥\npittamēvaṁ kaphaścaivaṁ manō vikṣōbhayannr̥ṇām।\nsañjñāṁ nayatyākulatāṁ viśēṣaścātra vakṣyatē॥29॥",
+      "transliteration_generated": false,
+      "english": "When a person indulges in spoiled food and unhealthy habits, he develops a clouded sensorium with rajas and tamas qualities. The vitiated dosha, singly or in combination, reside and obstruct the channels that carry rakta, rasa (plasma), and consciousness. This leads to various diseases such as mada (intoxication), murchcha (syncope), and sanyasa (coma) which are etiologically, symptomatically and therapeutically progressive. Vitiated dosha distress the mind and alter the sensorium leading to further impairment of consciousness.",
+      "english_source": "carakaonline",
+      "english_alt": "When, in a person given to unclean diet and enveloped by passion and ignorance, the provoked humors either individually or jointly moving in the channels of the blood [raktavāhin] or of the nutrient fluid or of sensation get obstructed and localised, as a consequence thereof, various diseases are produced. They are: intoxication, fainting and syncope. The wise physician must know that the gravity of these diseases, with respect to causes, symptoms and treatment, is greater in the order of their enumeration.\n\nWhen the Vata finds entrance into the weakened centre of consciousness,then distracting the mind of the man, it confounds his wits.\n\nSimilarly the Pitta or the Kapha, having thus distracted man's mind, induces agitation of his wits. Their shpecial characteristics will now be explained.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25-29"
+        ],
+        "wisdomlib": [
+          "25-27",
+          "28",
+          "29"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 75
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v030-034",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 34,
+      "verse_label": "30-34",
+      "section": "Dosha specific features of mada (intoxication)",
+      "sanskrit": "सक्तानल्पद्रुताभाषं चलस्खलितचेष्टितम्।\nविद्याद्वातमदाविष्टं रूक्षश्यावारुणाकृतिम्॥३०॥\nसक्रोधपरुषाभाषं सम्प्रहारकलिप्रियम्।\nविद्यात् पित्तमदाविष्टं रक्तपीतासिताकृतिम्॥३१॥\nस्वल्पासम्बद्धवचनं तन्द्रालस्यसमन्वितम्।\nविद्यात् कफमदाविष्टं पाण्डुं प्रध्यानतत्परम्॥३२॥\nसर्वाण्येतानि रूपाणि सन्निपातकृते मदे।३३।\nजायते शाम्यति क्षिप्रं मदो मद्यमदाकृतिः॥३३॥\nयश्च मद्यकृतः प्रोक्तो विषजो रौधिरश्च यः।\nसर्व एते मदा नर्ते वातपित्तकफत्रयात्॥३४॥",
+      "transliteration": "saktānalpadrutābhāṣaṁ calaskhalitacēṣṭitam ।\nvidyādvātamadāviṣṭaṁ rūkṣaśyāvāruṇākr̥tim॥30॥\nsakrōdhaparuṣābhāṣaṁ samprahārakalipriyam।\nvidyāt pittamadāviṣṭaṁ raktapītāsitākr̥tim॥31॥\nsvalpāsambaddhavacanaṁ tandrālasyasamanvitam।\nvidyāt kaphamadāviṣṭaṁ pāṇḍuṁ pradhyānatatparam॥32॥\nsarvāṇyētāni rūpāṇi sannipātakr̥tē madē।33।\njāyatē śāmyati kṣipraṁ madō madyamadākr̥tiḥ॥33॥\nyaśca madyakr̥taḥ prōktō viṣajō raudhiraśca yaḥ।\nsarva ētē madā nartē vātapittakaphatrayāt॥34॥",
+      "transliteration_generated": false,
+      "english": "The person should be diagnosed as suffering from vatika mada, if his speech is excessive and fast, movement is unstable, and face is rough, reddish or blackish. A person with angry and harsh tongue, quarrelsome, tends to be physical with a red, yellow and black face should be known to be suffering from paittika mada. The one affected with kaphaja mada speaks less with incoherence, seems drowsy and lethargic, is pale and is continuously in a state of anxiety. In sannipataja mada, all these features are found in combination.\n\nThe mada state arises and subsides quickly like alcoholic narcosis.\n\nAll types of narcosis are caused by alcoholic drinks, poisons or by vitiation of blood. It can be concluded that all types of narcosis are caused by nothing but the vitiation of the three dosha viz. vata, pitta and kapha.",
+      "english_source": "carakaonline",
+      "english_alt": "The person whose speech is indistinct, copious and fast, who makes unstable and incoordinated movements and whose appearance is dry, dusky or red should be known as suffering from intoxication of the Vata type.\n\nThe person whose speech is wrathful and harsh, who likes fighting and picking up quarrels and who is of red, yellow or of dark complexion is to be regarded as affected by intoxication of the Pitta type.\n\nThe person whose speech is scanty, incoherent or irrelevant, who is lethargic and indolent and who is pale of complexion and is preoccupied must be known to suffer from intoxication of the Kapha type. All these symptoms appear together in the condition of intoxication caused by tri-discordance.\n\nThe characteristic of all intoxication is that it rises and abates quickly aud resembles the intoxication due to alcohol. The condition of intoxication which is said to proceed from alcohol as well as that resulting from poison and toxic state of the blood, do not occur except through the discordance of Vata, Pitta and Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30-33",
+          "33",
+          "34"
+        ],
+        "wisdomlib": [
+          "30",
+          "31",
+          "32-32½",
+          "33-34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 139
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v035-041",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 41,
+      "verse_label": "35-41",
+      "section": "Specific features of dosha dominant murchcha (syncope)",
+      "sanskrit": "नीलं वा यदि वा कृष्णमाकाशमथवाऽरुणम्।\nपश्यंस्तमः प्रविशति शीघ्रं च प्रतिबुध्यते ॥३५॥\nवेपथुश्चाङ्गमर्दश्च प्रपीडा हृदयस्य च।\nकार्श्यं श्यावारुणा च्छायामूर्च्छाये वातसम्भवे॥३६॥\nरक्तं हरितवर्णं वा वियत् पीतमथापि वा।\nपश्यंस्तमः प्रविशति सस्वेदः प्रतिबुध्यते॥३७॥\nसपिपासः ससन्तापो रक्तपीताकुलेक्षणः।\nसम्भिन्नवर्चाः पीताभो मूर्च्छाये पित्तसम्भवे॥३८॥\nमेघसङ्काशमाकाशमावृतं वा तमोघनैः।\nपश्यंस्तमः प्रविशति चिराच्च प्रतिबुध्यते॥३९॥\nगुरुभिः प्रावृतैरङ्गैर्यथैवार्द्रेण चर्मणा।\nसप्रसेकः सहृल्लासो मूर्च्छाये कफसम्भवे॥४०॥\nसर्वाकृतिः सन्निपातादपस्मार इवागतः।\nस जन्तुं पातयत्याशु विना बीभत्सचेष्टितैः॥४१॥",
+      "transliteration": "nīlaṁ vā yadi vā kr̥ṣṇamākāśamathavā'ruṇam।\npaśyaṁstamaḥ praviśati śīghraṁ ca pratibudhyatē ॥35॥\nvēpathuścāṅgamardaśca prapīḍā hr̥dayasya ca।\nkārśyaṁ śyāvāruṇā cchāyāmūrcchāyē vātasambhavē॥36॥\nraktaṁ haritavarṇaṁ vā viyat pītamathāpi vā।\npaśyaṁstamaḥ praviśati sasvēdaḥ pratibudhyatē॥37॥\nsapipāsaḥ sasantāpō raktapītākulēkṣaṇaḥ।\nsambhinnavarcāḥ pītābhō mūrcchāyē pittasambhavē॥38॥\nmēghasaṅkāśamākāśamāvr̥taṁ vā tamōghanaiḥ।\npaśyaṁstamaḥ praviśati cirācca pratibudhyatē॥39॥\ngurubhiḥ prāvr̥tairaṅgairyathaivārdrēṇa carmaṇā।\nsaprasēkaḥ sahr̥llāsō mūrcchāyē kaphasambhavē॥40॥\nsarvākr̥tiḥ sannipātādapasmāra ivāgataḥ।\nsa jantuṁ pātayatyāśu vinā bībhatsacēṣṭitaiḥ॥41॥",
+      "transliteration_generated": false,
+      "english": "In vatika murchcha, the patient becomes unconscious after seeing the sky as blue, black or reddish and regains consciousness quickly. Other symptoms include trembling, body-ache, excessive pain in the cardiac region, emaciation, and blackish and reddish luster.\nIn paittika murchcha, unconciousness comes after seeing the sky as red, green or yellow, and recovery is accompanied by sweating. There are also symptoms like thirst, pyrexia, red or yellow distressed eyes, loose motion, and yellowish pallor.\nThe patient of kaphaja murchcha gets unconscious after seeing the sky covered in clouds or covered with deep darkness and recovers after a long time. He generally finds his body parts feel heavy and wrapped in wet hide. He also suffers from excessive salivation and nausea.\nSannipataja murchcha has characters of all the above types and the patient suffers from (epilepsy-like) bouts of paroxysm, with the difference that in this murchcha the patient falls unconscious without violent or revolting movements.",
+      "english_source": "carakaonline",
+      "english_alt": "He whose fainting is brought about by Vata, perceives space as being blue or black or red before fainting and awakens from it quickly. He suffers from bodily tremors, pain in the limbs and severe pain in the cardiac region, and is emaciated and of a dusky or red complexion.\n\nHe whose fainting is born of Pitta, falls into it perceiving space as red, green or yellow and awakens from his fit bathed in sweat; he gets very thirsty and has burning sensation; his eyes are red, yellow or bewildered and he has loose motions, and is yellow in complexion.\n\nHe whose fainting is born of Kapha falls into it, perceiving space as a cloud or as covered with clouds of darkness, and awakens from it after a long time and with heavy limbs as if they were wrapped in wet leather, and with excessive salivation and nausea.\n\nThe fainting fit, when it is due to tri-discordance, is marked with all the symptoms mentioned above manifesting in an epileptic fit; it fells its victim suddenly, without however, presenting the symptoms of fearful convulsions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35-41"
+        ],
+        "wisdomlib": [
+          "35-36",
+          "37-38",
+          "39-40",
+          "41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 154
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v042-053",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 53,
+      "verse_label": "42-53",
+      "section": "Sanyasa (coma)",
+      "sanskrit": "दोषेषु मदमूर्च्छायाः कृतवेगेषु देहिनाम्।\nस्वयमेवोपशाम्यन्ति सन्न्यासो नौषधैर्विना॥४२॥\nवाग्देहमनसां चेष्टामाक्षिप्यातिबला मलाः।\nसन्न्यस्यन्त्यबलं जन्तुं प्राणायतनसंश्रिताः॥४३॥\nस ना सन्न्याससन्न्यस्तः काष्ठीभूतो मृतोपमः।\nप्राणैर्वियुज्यते शीघ्रं मुक्त्वा सद्यःफलाः क्रियाः॥४४॥\nदुर्गेऽम्भसि यथा मज्जद्भाजनं त्वरया बुधः।\nगृह्णीयात्तलमप्राप्तं तथा सन्न्यासपीडितम्॥४५॥\nअञ्जनान्यवपीडाश्च धूमाः प्रधमनानि च।\nसूचीभिस्तोदनं शस्तं दाहः पीडा नखान्तरे॥४६॥\nलुञ्चनं केशलोम्नां च दन्तैर्दशनमेव च।\nआत्मगुप्तावघर्षश्च हितं तस्यावबोधने॥४७॥\nसम्मूर्च्छितानि तीक्ष्णानि मद्यानि विविधानि च।\nप्रभूतकटुयुक्तानि तस्यास्ये गालयेन्मुहुः॥४८॥\nमातुलुङ्गरसं तद्वन्महौषधसमायुतम्।\nतद्वत्सौवर्चलं दद्याद्युक्तं मद्याम्लकाञ्जिकैः॥४९॥\nहिङ्गूषणसमायुक्तं यावत् सञ्ज्ञाप्रबोधनम्।\nप्रबुद्धसञ्ज्ञमन्नैश्च लघुभिस्तमुपाचरेत्॥५०॥\nविस्मापनैः स्मारणैश्च प्रियश्रुतिभिरेव च।\nपटुभिर्गीतवादित्रशब्दैश्चित्रैश्च दर्शनैः॥५१॥\nस्रंसनोल्लेखनैर्धूमैरञ्जनैः कवलग्रहैः।\nशोणितस्यावसेकैश्च व्यायामोद्घर्षणैस्तथा॥५२॥\nप्रबुद्धसञ्ज्ञं मतिमाननुबन्धमुपक्रमेत्।\nतस्य संरक्षितव्यं हि मनः प्रलयहेतुतः॥५३॥",
+      "transliteration": "dōṣēṣu madamūrcchāyāḥ kr̥tavēgēṣu dēhinām।\nsvayamēvōpaśāmyanti sannyāsō nauṣadhairvinā॥42॥\nvāgdēhamanasāṁ cēṣṭāmākṣipyātibalā malāḥ।\nsannyasyantyabalaṁ jantuṁ prāṇāyatanasaṁśritāḥ॥43॥\nsa nā sannyāsasannyastaḥ kāṣṭhībhūtō mr̥tōpamaḥ।\nprāṇairviyujyatē śīghraṁ muktvā sadyaḥphalāḥ kriyāḥ॥44॥\ndurgē'mbhasi yathā majjadbhājanaṁ tvarayā budhaḥ।\ngr̥hṇīyāttalamaprāptaṁ tathā sannyāsapīḍitam॥45॥\nañjanānyavapīḍāśca dhūmāḥ pradhamanāni ca।\nsūcībhistōdanaṁ śastaṁ dāhaḥ pīḍā nakhāntarē॥46॥\nluñcanaṁ kēśalōmnāṁ ca dantairdaśanamēva ca।\nātmaguptāvagharṣaśca hitaṁ tasyāvabōdhanē॥47॥\nsammūrcchitāni tīkṣṇāni madyāni vividhāni ca।\nprabhūtakaṭuyuktāni tasyāsyē gālayēnmuhuḥ॥48॥\nmātuluṅgarasaṁ tadvanmahauṣadhasamāyutam।\ntadvatsauvarcalaṁ dadyādyuktaṁ madyāmlakāñjikaiḥ॥49॥\nhiṅgūṣaṇasamāyuktaṁ yāvat sañjñāprabōdhanam।\nprabuddhasañjñamannaiśca laghubhistamupācarēt॥50॥\nvismāpanaiḥ smāraṇaiśca priyaśrutibhirēva ca।\npaṭubhirgītavāditraśabdaiścitraiśca darśanaiḥ॥51॥\nsraṁsanōllēkhanairdhūmairañjanaiḥ kavalagrahaiḥ।\nśōṇitasyāvasēkaiśca vyāyāmōdgharṣaṇaistathā॥52॥\nprabuddhasañjñaṁ matimānanubandhamupakramēt।\ntasya aṁrakṣitavyaṁ hi manaḥ pralayahētutaḥ॥53॥",
+      "transliteration_generated": false,
+      "english": "Mada and murchcha subside on their own when the vitiated doshas subside. However, sanyasa (coma) does not subside without medical treatment. In weak patients, when vitiated doshas move into a vital organ (i.e. brain and heart) and start affecting speech, physical movement, and the mind, coma ensues. A person affected with coma appears to be in a vegetative state or seems dead. Death can occur if prompt and effective treatment is not given. The physician should manage a comatose patient just as a wise person recovers a utensil sinking in deep water quickly before it settles down in the bottom.\nTo make someone recover from coma, the use of collyriums, drops, smokes, blowing, needling, burning, causing pain by making the patient lie on a nail-bed, plucking the hair on the head and body of the patient, biting the patient, rubbing with hairy fruits of atmagupta (Mucuna prurita Hook.) is recommended and considered effective. Besides, various types of strong alcoholic drinks mixed with plenty of pungent substances should be poured into the mouth of the patient suffering from murchcha (syncope). Similarly, the juice of matulunga rasa (citrus medica) mixed with dry ginger, sauvarchala (black salt), hingu (ie. resinous of material Ferula foetida Regel), wine, and sour juice or vinegar should be administered for helping someone regain consciousness.\nWhen the patient regains consciousness, he should be given a light diet and should be entertained with interesting stories or anecdotes, memoirs, pleasing talks, enchanting songs, and live music, and colorful scenery. Moreover, he should be treated with purgation, emesis, smoking, collyriums, gargles, bloodletting, exercise and rubbing over the body. His mind should be protected well from the causes of distress or confusion.",
+      "english_source": "carakaonline",
+      "english_alt": "The disorders of intoxication and fainting subside of their own accord when the morbidity of the causative humors has spent itself out in the attack. The condition of syncope, however, does not subside without treatment.\n\nThe highly provoked humors lodged in the vital parts of man, by paralysing the functions of speech, body, and mind, overthrow the debilitated victim.\n\nSuch a man, who, being overcome by syncope, is turned as it were into a log of wood and appears as if dead, will soon be deprived of his life unless he receives emergency treatment.\n\nAs, in the case of a pitcher sinking rapidly down a deep well the prudent man hastens to retrieve it before it has reached the bottom, so it should be in the case of the man overcome with syncope.\n\nThe following are the measures prescribed for the resuscitation of the man overcome with syncope:-eye salves, nasal applications, inhalations snuffs, pricking with needles or branding or piercing beneath the nails; plucking the hair of the head or the body, biting with the teeth, or rubbing the body with the seed of cowage are helpful in awakening him.\n\nVarious kinds of strong wines mixed copiously with pungent articles must be frequently poured into his mouth.\n\nSimilarly, the juice of pomelo mixed with ginger, or sanchal salt mixed with wine and sour gruel with asafoetida and black pepper added must be poured into the throat until consciousness returns. When consciousness has been restored, the patient must be given light foods.\n\nThe wise physician, in order to protect the mind of the awakened patient from the evil consequences of syncope and from relapsing again into insensibility, should treat him with measures that excite wonder and awaken the memory with delightful discourses, with pleasant vocal and instrumental music, with wonderful sights, with laxatives and emetics, with various inhalations, eyepaints, gargles and blood-letting, and with exercise and friction massage of the body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42-53"
+        ],
+        "wisdomlib": [
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "48",
+          "49-50",
+          "51-53"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 279
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v054-058",
+      "pada": null,
+      "verse_start": 54,
+      "verse_end": 58,
+      "verse_label": "54-58",
+      "section": "Various treatments of mada and murchcha",
+      "sanskrit": "स्नेहस्वेदोपपन्नानां यथादोषं यथाबलम्।\nपञ्च कर्माणि कुर्वीत मूर्च्छायेषु मदेषु च॥५४॥\nअष्टाविंशत्यौषधस्य तथा तिक्तस्य सर्पिषः।\nप्रयोगः शस्यते तद्वन्महतः षट्पलस्य वा॥५५॥\nत्रिफलायाः प्रयोगो वा सघृतक्षौद्रशर्करः।\nशिलाजतुप्रयोगो वा प्रयोगः पयसोऽपि वा॥५६॥\nपिप्पलीनां प्रयोगो वा पयसा चित्रकस्य वा।\nरसायनानां कौम्भस्य सर्पिषो वा प्रशस्यते॥५७॥\nरक्तावसेकाच्छास्त्राणां सतां सत्त्ववतामपि।\nसेवनान्मदमूर्च्छायाः प्रशाम्यन्ति शरीरिणाम्॥५८॥",
+      "transliteration": "snēhasvēdōpapannānāṁ yathādōṣaṁ yathābalam।\npañca karmāṇi kurvīta mūrcchāyēṣu madēṣu ca॥54॥\naṣṭāviṁśatyauṣadhasya tathā tiktasya sarpiṣaḥ।\nprayōgaḥ śasyatē tadvanmahataḥ ṣaṭpalasya vā॥55॥\ntriphalāyāḥ prayōgō vā saghr̥takṣaudraśarkaraḥ।\nśilājatuprayōgō vā prayōgaḥ payasō'pi vā॥56॥\npippalīnāṁ prayōgō vā payasā citrakasya vā।\nrasāyanānāṁ kaumbhasya sarpiṣō vā praśasyatē॥57॥\nraktāvasēkācchāstrāṇāṁ satāṁ sattvavatāmapi।\nsēvanānmadamūrcchāyāḥ praśāmyanti śarīriṇām॥58॥",
+      "transliteration_generated": false,
+      "english": "In the cases of mada and murchcha, patients should be subjected to five (evacuative) measures, after proper oleation and fomentation, according to the dosha and strength of the person and the disease. Likewise, the administration of paniya-kalyana ghrita, tiktashatpala ghrita or mahatikta ghrita is recommended. The use of triphala with ghrita, honey and sugar, shilajatu, milk, pippali (Piper longum) or chitraka (Plumbago zeylanica Linn.) with milk, rasayana, and kaumbha (ten year old) ghrita are also beneficial.\nMada and murchcha are alleviated by bloodletting and constantly keeping the patient regaled with anecdotes from the scriptures, and in the company of noble and intelligent persons.",
+      "english_source": "carakaonline",
+      "english_alt": "In all conditions of fainting and intoxication, the patients who have been prepared with the oleation and sudation procedures should, according to the measure both of their vitality and of morbidity be administered the quinary purificatory procedures.\n\nFurther, in these conditions a course of the medicated ghee prepared with the group of the twenty eight drugs known as Kalyana ghee or of the medicated ghee called \"the Bitter Shatpala [ṣaṭpala] ghee\" is recommended.\n\nSimilarly, a course of the three myrobalans with ghee, honey and sugar, or a course of mineral pitch, or a course of milk.\n\nOr a course of long pepper, or a course of white flowered lead-wort with milk, or a course of vitalizing drugs, or a course of the potted ghee of ten years' standing is recommended\n\nThe diseases of intoxication and fainting get alleviated by the letting of blood as also by devotion to scriptures and to good and righteous men.\nHere are the two recapitulatory verses.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "54-58"
+        ],
+        "wisdomlib": [
+          "54",
+          "55",
+          "56",
+          "57",
+          "58"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 103
+    },
+    {
+      "passage_id": "sutrasthana_ch24_v059-060",
+      "pada": null,
+      "verse_start": 59,
+      "verse_end": 60,
+      "verse_label": "59-60",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकौ-\nविशुद्धं चाविशुद्धं च शोणितं तस्य हेतवः।\nरक्तप्रदोषजा रोगास्तेषु रोगेषु चौषधम्॥५९॥\nमदमूर्च्छायसन्न्यासहेतुलक्षणभेषजम्।\nविधिशोणितकेऽध्याये सर्वमेतत् प्रकाशितम्॥६०॥",
+      "transliteration": "tatra ślōkau-\nviśuddhaṁ cāviśuddhaṁ ca śōṇitaṁ tasya hētavaḥ।\nraktapradōṣajā rōgāstēṣu rōgēṣu cauṣadham॥59॥\nmadamūrcchāyasannyāsahētulakṣaṇabhēṣajam।\nvidhiśōṇitakē'dhyāyē sarvamētat prakāśitam॥60॥",
+      "transliteration_generated": false,
+      "english": "Now the (summing up) verses-\nCharacteristics of pure and impure blood, its causes, disorders of blood and their treatment, causes, symptoms and treatment of mada, murchcha and sanyasa - all this has been described in the chapter on properly formed blood etc.\nDiseases with variable state of consciousness, from confusion to coma have been described in this chapter.",
+      "english_source": "carakaonline",
+      "english_alt": "The nature of the pure and of the impure blood, the causative factors in each case, the blood born diseases and their remedies.\n\nThe etiology, symptoms and treatment of intoxication, fainting and syncope: all these have been described in this chapter entitled \"The Blood derived through Systematic Regimen.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "59-60"
+        ],
+        "wisdomlib": [
+          "59",
+          "60"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 58
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "24",
+      "sanskrit": null,
+      "english": "Thus, in the section on General Principles in the treatise complied by Agnivesha and revised by Caraka, the twenty fourth chapter entitled \"The Blood derived through Systematic Regimen (Vidhi-shonita-vidhiśoṇita)\" is completed,"
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "6",
+      "sanskrit": null,
+      "english": "Thus ends the tetrad of chapters deeling with therapeutic procedures."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 17,
+    "verses": 60,
+    "both_english": 17,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 17,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 1364,
+    "words_english_alt": 1637
+  }
+}

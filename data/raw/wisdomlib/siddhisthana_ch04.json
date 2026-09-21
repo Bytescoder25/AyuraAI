@@ -5,7 +5,7 @@
   "chapter_number": 4,
   "chapter_title": "Complications of Unctuous Enema (sneha-vyapad-siddhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083080.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -121,10 +121,20 @@
     },
     {
       "verse_number": "25",
-      "text": "There are six conditions of complication likely to arise in the administration of the unctuous enemata [sneha-basti]; the unctuous fluid may be obstructed by Vata, Pitta or Kapha or by excess of food or fecal matter, and sixthly when given to a person on an empty stomach.\n26-26¾. If the enema fluid is given in a cold condition or in meagre quantity, in a condition of excess of Vata, if it is given in a hot condition in Pitta, or a mild enema is given in Kapha or if the enema prepared with heavy articles is given after a heavy meal, or a weak i.e., forceless enema is given in accumulation of feces, the enema fluid thus given will not be able to reach its destination as its course is obstructed by these conditions; while in a patient with an empty stomach it reaches upwards owing to the absence of any such obstruction.",
+      "text": "There are six conditions of complication likely to arise in the administration of the unctuous enemata [sneha-basti]; the unctuous fluid may be obstructed by Vata, Pitta or Kapha or by excess of food or fecal matter, and sixthly when given to a person on an empty stomach.",
       "section": "Recipes, Symptoms and Treatment",
       "verse_start": 25,
       "verse_end": 25,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "26-26¾",
+      "text": "If the enema fluid is given in a cold condition or in meagre quantity, in a condition of excess of Vata, if it is given in a hot condition in Pitta, or a mild enema is given in Kapha or if the enema prepared with heavy articles is given after a heavy meal, or a weak i.e., forceless enema is given in accumulation of feces, the enema fluid thus given will not be able to reach its destination as its course is obstructed by these conditions; while in a patient with an empty stomach it reaches upwards owing to the absence of any such obstruction.",
+      "section": "Recipes, Symptoms and Treatment",
+      "verse_start": 26,
+      "verse_end": 26,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -331,10 +341,20 @@
     },
     {
       "verse_number": "52",
-      "text": "The 'Matra' [mātrā] enema is recommended for daily use in persons emaciated by over-work, over-exertion, load lifting, way-faring, riding or indulgence in women, in debilitated persons as well as in those afflicted with Vata disorders.\n53 54. The Matra enema does not demand any regimen of diet or behaviour. It can be administered at all times and in all seasons and is harmless Its dose is equivalent to the minimum dose of oleation. Matra enema is promotive of strength, demands no strict regimen of diet, causes easy elimination of feces and urine, and is roborant and curative of Vata disorders.\nHere are the two recapitulatory verses-",
+      "text": "The 'Matra' [mātrā] enema is recommended for daily use in persons emaciated by over-work, over-exertion, load lifting, way-faring, riding or indulgence in women, in debilitated persons as well as in those afflicted with Vata disorders.",
       "section": "Matra enema",
       "verse_start": 52,
       "verse_end": 52,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "53-54",
+      "text": "The Matra enema does not demand any regimen of diet or behaviour. It can be administered at all times and in all seasons and is harmless Its dose is equivalent to the minimum dose of oleation. Matra enema is promotive of strength, demands no strict regimen of diet, causes easy elimination of feces and urine, and is roborant and curative of Vata disorders.\nHere are the two recapitulatory verses-",
+      "section": "Matra enema",
+      "verse_start": 53,
+      "verse_end": 54,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -360,14 +380,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 35,
-  "word_count": 1843,
+  "total_verses": 37,
+  "word_count": 1840,
   "pages": [
     {
       "page": "-",
       "title": "Complications of Unctuous Enema (sneha-vyapad-siddhi)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083080.html",
-      "verses": 35
+      "verses": 37
     }
   ]
 }

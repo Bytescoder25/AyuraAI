@@ -1,0 +1,1020 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 25,
+  "chapter_slug": "sutrasthana_ch25",
+  "chapter_title_english": "Origin of Human Beings and the best things for life",
+  "chapter_title_english_alt": "The Origin of Man and Disease (Purusha-samjnaka)",
+  "chapter_title_sanskrit": "Yajjah Purushiya Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Yajjah_Purushiya_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627535.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Origin of Man and Disease (Purusha-samjnaka)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627535.html",
+        "verses": 73
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch25_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो यज्जःपुरुषीयमध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō yajjaḥpuruṣīyamadhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Yajjah Purushiya\" (Origin of Human Beings and the best things for life). Thus said Lord Atreya",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Origin of Man and Disease (Purusha-samjnaka-puruṣa-saṃjñaka).\"\n\nThus declared the worshipfull Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v003-004",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 4,
+      "verse_label": "3-4",
+      "section": "The objective of Symposium",
+      "sanskrit": "पुरा प्रत्यक्षधर्माणं भगवन्तं पुनर्वसुम्।\nसमेतानां महर्षीणां प्रादुरासीदियं कथा ॥३॥\nआत्मेन्द्रियमनोर्थानां योऽयं पुरुषसञ्ज्ञकः।\nराशिरस्यामयानां च प्रागुत्पत्तिविनिश्चये॥४॥",
+      "transliteration": "purā pratyakṣadharmāṇaṁ bhagavantaṁ punarvasum।\nsamētānāṁ maharṣīṇāṁ prādurāsīdiyaṁ kathā ॥3॥\nātmēndriyamanōrthānāṁ yō'yaṁ puruṣasañjñakaḥ।\nrāśirasyāmayānāṁ ca prāgutpattiviniścayē॥4॥",
+      "transliteration_generated": false,
+      "english": "Long ago, the great sages (thinkers) assembled before Lord Punarvasu (Atreya), who had directly perceived and realized all knowledge. A discussion arose about the determination of the truth of the primal origin of Purusha (an aggregate of soul, senses, psyche and sense objects) and the origin of the diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "Long ago among the great sages gathered about the worshipful Atreya to whom all knowledge was a matter of direct perception, there arose first the following discussion as to determining the truth concerning the primal origin of man (purusha-samjnaka) who is the aggregate of the spirit, senses, mind and sense-objects, as also concerning the diseases affecting him.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-4"
+        ],
+        "wisdomlib": [
+          "3-4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.57,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v005-007",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 7,
+      "verse_label": "5-7",
+      "section": "Query by Kashipati Vamaka",
+      "sanskrit": "तदन्तरं काशिपतिर्वामको वाक्यमर्थवित् ।\nव्याजहारर्षिसमितिमुपसृत्याभिवाद्य च॥५॥\nकिन्नु भोः पुरुषो यज्जस्तज्जास्तस्यामयाः स्मृताः।\nन वेत्युक्ते नरेन्द्रेण प्रोवाचर्षीन् पुनर्वसुः॥६॥\nसर्व एवामितज्ञानविज्ञानच्छिन्नसंशयाः।\nभवन्तश्छेत्तुमर्हन्ति काशिराजस्य संशयम्॥७॥",
+      "transliteration": "tadantaraṁ kāśipatirvāmakō vākyamarthavit ।\nvyājahārarṣisamitimupasr̥tyābhivādya ca॥5॥\nkinnu bhōḥ puruṣō yajjastajjāstasyāmayāḥ smr̥tāḥ।\nna vētyuktē narēndrēṇa prōvācarṣīn punarvasuḥ॥6॥\nsarva ēvāmitajñānavijñānacchinnasaṁśayāḥ।\nbhavantaśchēttumarhanti kāśirājasya saṁśayam॥7॥",
+      "transliteration_generated": false,
+      "english": "After that, Vamaka, the king of Kashi, who was learned in the science of the subject (medicine), approached the assembly of the sages (learned persons/exponents in various subject matters) and put the following questions. \"Oh sirs! What is the truth? Do diseases originate from the same source, which is also the origin of humans? Is it truth or otherwise?\"\nIn this reference, Lord Punarvasu addressing the sages said as follows- \"You all sages are enlightened and have broad knowledge. Your doubts have been cleared by your unlimited knowledge of science. You are capable of resolving the doubts raised by the king of Kashi.\"",
+      "english_source": "carakaonline",
+      "english_alt": "On this occasion, king Vamaka of Kashi, who was learned in the sciences, having approached the assembly of the sages and having duly saluted them, made this observation.\n\n\"What, O, sirs! is the truth? Do the diseases afflicting man arise from the same source as he himself is derived from or is it otherwise?\" When the king had thus spoken Punarvasu, addressing the sages said-\n\n\"You who have had all your doubts dispelled by your immeasurable in sight into knowledge and science, it behoves you, now, to resolve the doubt raised by the king of Kasi.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5-7"
+        ],
+        "wisdomlib": [
+          "5",
+          "6",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 103
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v008-009",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 9,
+      "verse_label": "8-9",
+      "section": "The opinion of Maudgalya Parikshi on Atmaja Purusha (spirit theory)",
+      "sanskrit": "पारीक्षिस्तत्परीक्ष्याग्रे मौद्गल्यो वाक्यमब्रवीत्।\nआत्मजः पुरुषो रोगाश्चात्मजाः कारणं हि सः॥८॥\nस चिनोत्युपभुङ्क्ते च कर्म कर्मफलानि च।\nनह्यृते चेतनाधातोः प्रवृत्तिः सुखदुःखयोः॥९॥",
+      "transliteration": "pārīkṣistatparīkṣyāgrē maudgalyō vākyamabravīt।\nātmajaḥ puruṣō rōgāścātmajāḥ kāraṇaṁ hi saḥ॥8॥\nsa cinōtyupabhuṅktē ca karma karmaphalāni ca।\nnahyr̥tē cētanādhātōḥ pravr̥ttiḥ sukhaduḥkhayōḥ॥9॥",
+      "transliteration_generated": false,
+      "english": "Considering the query of Kashipati Vamaka, Maudgalya Parikshit formulated his answer first. He said \"Human being is born of Atma (spirit) and like that all the diseases are born of atma. The spirit is the source of all things. The atma acquires the actions and enjoys the merits of action as the fruit of actions. In the absence of this atma, there is no activity either pleasurable or painful.",
+      "english_source": "carakaonline",
+      "english_alt": "Parikshi Maudgalya, having considered the question, was the first to formulate the answer. He said: \"Man is born of the spirit likewise all the diseases are born of the spirit. For the spirit is the source of every thing.\n\nIt is the spirit that acquires and enjoys the merits of action and their fruits respectively; for in the absence of the element of consciousness there is no activity either pleasurable or painful\".",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8-9"
+        ],
+        "wisdomlib": [
+          "8",
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.58,
+      "notes": [],
+      "word_count": 69
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v010-011",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 11,
+      "verse_label": "10-11",
+      "section": "The opinion of Sharaloma as Sattvaja Purusha (mind theory)",
+      "sanskrit": "शरलोमा तु नेत्याह न ह्यात्माऽऽत्मानमात्मना।\nयोजयेद्व्याधिभिर्दुःखैर्दुःखद्वेषी कदाचन॥१०॥\nरजस्तमोभ्यां तु मनः परीतं सत्त्वसञ्ज्ञकम्।\nशरीरस्य समुत्पत्तौ विकाराणां च कारणम्॥११॥",
+      "transliteration": "śaralōmā tu nētyāha na hyātmātmānamātmanā।\nyōjayēdvyādhibhirduḥkhairduḥkhadvēṣī kadācana॥10॥\nrajastamōbhyāṁ tu manaḥ parītaṁ sattvasañjñakam।\nśarīrasya samutpattau vikārāṇāṁ ca kāraṇam॥11॥",
+      "transliteration_generated": false,
+      "english": "Intervening the opinion of Maudgalya, Sharaloma said, \"No. This is not correct, because atma dislikes pain naturally and, therefore, would never repress itself with disease and other types of pain. The manas(mind), influenced by rajas and tamas, which is also called sattva, is the real cause of the origin of the body and its afflictions, both.\"",
+      "english_source": "carakaonline",
+      "english_alt": "But the sage Saraloma, said \"No, this is not so; for surely the spirit, seeing that it dislikes pain, would never yoke itself of its own accord to diseases which cause pain.\"\n\nThe real cause of the origin, both of the body and its afflictions, is the mind, known as 'sattva', when it is enveloped by passion and ignorance.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10-11"
+        ],
+        "wisdomlib": [
+          "10",
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.47,
+      "notes": [],
+      "word_count": 56
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v012-013",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 13,
+      "verse_label": "12-13",
+      "section": "The opinion of Varyovida as Rasaja Purusha (fluid theory)",
+      "sanskrit": "वार्योविदस्तु नेत्याह न ह्येकं कारणं मनः ।\nनर्ते शरीराच्छारीररोगा न मनसः स्थितिः॥१२॥\nरसजानि तु भूतानि व्याधयश्च पृथग्विधाः।\nआपो हि रसवत्यस्ताः स्मृता निर्वृत्तिहेतवः॥१३॥",
+      "transliteration": "vāryōvidastu nētyāha na hyēkaṁ kāraṇaṁ manaḥ ।\nnartē śarīrācchārīrarōgā na manasaḥ sthitiḥ॥12॥\nrasajāni tu bhūtāni vyādhayaśca pr̥thagvidhāḥ।\nāpō hi rasavatyastāḥ smr̥tā nirvr̥ttihētavaḥ॥13॥",
+      "transliteration_generated": false,
+      "english": "Varyovida objected to the views of Sharaloma. He said,\"No! Manas (mind) alone is not the cause of the origin of both (human and disease) because, without the body, there can neither be any somatic disease nor mind will get existence. All creatures (animates) originate from rasa (fluid), and so are the various types of diseases. Rasas originate from water and, therefore, water is ascribed as the source of their manifestations.\"",
+      "english_source": "carakaonline",
+      "english_alt": "But now Varyovida said-\"No. this, too, is not right. For the mind by itself cannot be the cause of anything. Thus, without the body there cannot be any disease of the body, nor, for that matter, the mind's very existence.\n\nAll creatures are born out of the fluid; so also the various kinds of diseases. The proto-element water, indeed is the basis of all fluids and it is described to be the cause of their manifestation.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12-13"
+        ],
+        "wisdomlib": [
+          "12",
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 70
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v014-015",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 15,
+      "verse_label": "14-15",
+      "section": "The opinion of Hiranyaksha as Shad-dhatuja Purusha (six element theory)",
+      "sanskrit": "हिरण्याक्षस्तु नेत्याह न ह्यात्मा रसजः स्मृतः।\nनातीन्द्रियं मनः सन्ति रोगाः शब्दादिजास्तथा॥१४॥\nषड्धातुजस्तु पुरुषो रोगाः षड्धातुजास्तथा।\nराशिः षड्धातुजो ह्येष साङ्ख्यैराद्यैः प्रकीर्तितः ॥१५॥",
+      "transliteration": "hiraṇyākṣastu nētyāha na hyātmā rasajaḥ smr̥taḥ।\nnātīndriyaṁ manaḥ santi rōgāḥ śabdādijāstathā॥14॥\nṣaḍdhātujastu puruṣō rōgāḥ ṣaḍdhātujāstathā।\nrāśiḥ ṣaḍdhātujō hyēṣa sāṅkhyairādyaiḥ prakīrtitaḥ ॥15॥",
+      "transliteration_generated": false,
+      "english": "After hearing the views of Varyovida, Hiranyaksha said, \"No! It is not right. Human beings are born neither from the atman, nor rasa (fluids) nor even the super-sensual mind because there are some diseases caused due to sense objects (such as sound) as well.\nHuman is the result of shad-dhatu (six elements, including panchamahabuta or the five elements, and atman). Diseases also arise from those six elements. This is the principle of Samkhya philosophy. This type of constitution is also referred to as Rashi Purusha.",
+      "english_source": "carakaonline",
+      "english_alt": "Then, Hiranyaksha said-\"No For the spirit is not said to be born of the fluid nor even the wind which is supersensnal [super-sensal?]. Besides, there are diseases which spring from sound etc.\n\nMan, therefore, is the result of the six elements. The diseases, too, arise from six elements. Thus, the individual was declared by the numerical philosophers to be the aggregate resulting from the union of the six elements, i. e. the five proto-elements and consciousness\".",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14-15"
+        ],
+        "wisdomlib": [
+          "14",
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "11",
+          "note": "number out of sequence on the website; fitted between its neighbours"
+        }
+      ],
+      "word_count": 85
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v016-017",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 17,
+      "verse_label": "16-17",
+      "section": "The opinion of Kaushika as Matrija-pitrija Purusha(parent theory)",
+      "sanskrit": "तथा ब्रुवाणं कुशिकमाह तन्नेति कौशिकः।\nकस्मान्मातापितृभ्यां हि विना षड्धातुजो भवेत्॥१६॥\nपुरुषः पुरुषाद्गौर्गोरश्वादश्वः प्रजायते।\nपित्र्या मेहादयश्चोक्ता रोगास्तावत्र कारणम्॥१७॥",
+      "transliteration": "tathā bruvāṇaṁ kuśikamāha tannēti kauśikaḥ।\nkasmānmātāpitr̥bhyāṁ hi vinā ṣaḍdhātujō bhavēt॥16॥\npuruṣaḥ puruṣādgaurgōraśvādaśvaḥ prajāyatē।\npitryā mēhādayaścōktā rōgāstāvatra kāraṇam॥17॥",
+      "transliteration_generated": false,
+      "english": "To Kushika (Hiranyaksha) who was presenting his views, sage Kaushika said, \"No, This is not true. How can the six elements create an individual without any role of the father and the mother? A human is born of a human (parents), the cow is born of cows, and the horse is born of horses. Diseases such as prameha (obstinate urinary diseases), and various other diseases, are considered to be hereditary. Therefore, the father and the mother (parents) are the origin of the humans and also the diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "To Kusika who was thus propounding his thesis, the sage Saunaka said:-\"No. That is not so. How can the individual spring from the six elements without the agency of the father and mother?\n\nThus, man is born of man, bull of bull, horse of horse and so forth. Thus disease such as the urinary one and others have been said to be hereditary. Therefore, the parents are the origin both of the individual and this disease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16-17"
+        ],
+        "wisdomlib": [
+          "16",
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 87
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v018-019",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 19,
+      "verse_label": "18-19",
+      "section": "The opinion of Bhadrakapya as Karmaja Purusha (deeds in past life theory)",
+      "sanskrit": "भद्रकाप्यस्तु नेत्याह नह्यन्धोऽन्धात् प्रजायते।\nमातापित्रोरपि च ते प्रागुत्पत्तिर्न युज्यते॥१८॥\nकर्मजस्तु मतो जन्तुः कर्मजास्तस्य चामयाः।\nनह्यृते कर्मणो जन्म रोगाणां पुरुषस्य वा॥१९॥",
+      "transliteration": "bhadrakāpyastu nētyāha nahyandhō'ndhāt prajāyatē।\nmātāpitrōrapi ca tē prāgutpattirna yujyatē॥18॥\nkarmajastu matō jantuḥ karmajāstasya cāmayāḥ।\nnahyr̥tē karmaṇō janma rōgāṇāṁ puruṣasya vā॥19॥",
+      "transliteration_generated": false,
+      "english": "Bhadrakapya disagreed with the above views and said, \"No. This is not true because blind children are not born to blind parents. Parents themselves also are not born before the creation. Therefore, human beings, as well as the diseases, originate from the deeds performed in past life. Without karma (past action or deeds) neither human beings nor their diseases could have been created.",
+      "english_source": "carakaonline",
+      "english_alt": "But Bhadrakapya said:-\"No. For the blind are not born of the blind. Nor can you account on your thesis for the origin of the first parents.\n\nTherefore, a creature is said to be born of the merits of action and from merits of action also arise the diseases afflicting him. Tn the absence of action, there is no rise either of man or of disease\".",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18-19"
+        ],
+        "wisdomlib": [
+          "18",
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 63
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v020-021",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 21,
+      "verse_label": "20-21",
+      "section": "The opinion of Bharadwaja as Svabhavaja Purusha (nature theory)",
+      "sanskrit": "भरद्वाजस्तु नेत्याह कर्ता पूर्वं हि कर्मणः।\nदृष्टं न चाकृतं कर्म यस्य स्यात् पुरुषः फलम्॥२०॥\nभावहेतुः स्वभावस्तु व्याधीनां पुरुषस्य च।\nखरद्रवचलोष्णत्वं तेजोन्तानां यथैव हि॥२१॥",
+      "transliteration": "bharadvājastu nētyāha kartā pūrvaṁ hi karmaṇaḥ।\ndr̥ṣṭaṁ na cākr̥taṁ karma yasya syāt puruṣaḥ phalam॥20॥\nbhāvahētuḥ svabhāvastu vyādhīnāṁ puruṣasya ca।\nkharadravacalōṣṇatvaṁ tējōntānāṁ yathaiva hi॥21॥",
+      "transliteration_generated": false,
+      "english": "Listening to this theory, sage Bharadwaja said, \"No, this is not true. For the doer always precedes the deeds. There is no deed performed without the presence of the doer. Nor any human being is born as a result only of deeds. The intrinsic nature alone (svabhava) is the cause of the existence of living beings and their diseases just as roughness (khara), fluidity (drava), mobility (chalatva) and heat (ushnatva) are respectively the intrinsic nature (or svabhava) of prithvi, apa, vayu and tejas.\"",
+      "english_source": "carakaonline",
+      "english_alt": "To this the sage Bharadvaja said:-\"No. For the doer always precedes the deed. Nor do we know of action un-performed, whereof it may be said that an individual is the result.\n\nNature alone is the cause then of both man and diseases just as roughness, fluidity, mobility and heat are respectively the nature of eather [ether?], water, air and fire\".",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20-21"
+        ],
+        "wisdomlib": [
+          "20",
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 83
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v022-023",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 23,
+      "verse_label": "22-23",
+      "section": "The opinion of Kankayana as Prajapatija Purusha (creator theory)",
+      "sanskrit": "काङ्कायनस्तु नेत्याह न ह्यारम्भफलं भवेत्।\nभवेत् स्वभावाद्भावानामसिद्धिः सिद्धिरेव वा॥२२॥\nस्रष्टा त्वमितसङ्कल्पो ब्रह्मापत्यं प्रजापतिः।\nचेतनाचेतनस्यास्य जगतः सुखदुःखयोः॥२३॥",
+      "transliteration": "kāṅkāyanastu nētyāha na hyārambhaphalaṁ bhavēt।\nbhavēt svabhāvādbhāvānāmasiddhiḥ siddhirēva vā॥22॥\nsraṣṭā tvamitasaṅkalpō brahmāpatyaṁ prajāpatiḥ।\ncētanācētanasyāsya jagataḥ sukhaduḥkhayōḥ॥23॥",
+      "transliteration_generated": false,
+      "english": "Refuting the arguments of Bharadwaja, sage Kankayana said, \"No, such an effort would be fruitless. Things would either get accomplished or not get accomplished by the course of nature. The son of Brahma, Prajapati, who possesses infinite creative powers, is the origin of living beings as well as non-living things, happiness as well as misery\".",
+      "english_source": "carakaonline",
+      "english_alt": "To this Kankayana said:-\"No, For then, effort would either be accomplished or not accomplished simply by the course of nature.\n\nSo it is the lord of creatures the son of Brahma, possessed of infinite imagination, that is rhe creator of the universe, both animate and inn animate, and of both pleasure and pain.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22-23"
+        ],
+        "wisdomlib": [
+          "22",
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 55
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v024-025",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 25,
+      "verse_label": "24-25",
+      "section": "The opinion of Bhikshu Atreya as Kalaja Purusha (time theory)",
+      "sanskrit": "तन्नेति भिक्षुरात्रेयो न ह्यपत्यं प्रजापतिः।\nप्रजाहितैषी सततं दुःखैर्युञ्ज्यादसाधुवत्॥२४॥\nकालजस्त्वेव पुरुषः कालजास्तस्य चामयाः।\nजगत् कालवशं सर्वं कालः सर्वत्र कारणम्॥२५॥",
+      "transliteration": "tannēti bhikṣurātrēyō na hyapatyaṁ prajāpatiḥ।\nprajāhitaiṣī satataṁ duḥkhairyuñjyādasādhuvat॥24॥\nkālajastvēva puruṣaḥ kālajāstasya cāmayāḥ।\njagat kālavaśaṁ sarvaṁ kālaḥ sarvatra kāraṇam॥25॥",
+      "transliteration_generated": false,
+      "english": "Bhikshu Atreya said, \"No. This is not true. Prajapati (the Lord of Creation) always seeks the well-being of all of the creation. So he would never bring misery to his creations, like some cruel friend??. Human beings and their diseases are caused by time (kala) because the whole universe is under control of kala. Kala is the origin of all.",
+      "english_source": "carakaonline",
+      "english_alt": "To this the mendicant Atreya, objecting, said:-\"No. That is not so. For surely the lord of creatures would never consign his children, whose welfare he always seeks, to suffering like a malevolent person.\n\nTherefore man is an evolute of time, and man's ailments likewise arc born of time. The whole world is under the suzerainty of time and time is the evolvent everywhere.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24-25"
+        ],
+        "wisdomlib": [
+          "24",
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "24-25",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 60
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v026-029",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 29,
+      "verse_label": "26-29",
+      "section": "Explanation and Decision by Punarvasu Atreya",
+      "sanskrit": "तथर्षीणां विवदतामुवाचेदं पुनर्वसुः।\nमैवं वोचत तत्त्वं हि दुष्प्रापं पक्षसंश्रयात्॥२६॥\nवादान् सप्रतिवादान् हि वदन्तो निश्चितानिव।\nपक्षान्तं नैव गच्छन्ति तिलपीडकवद्गतौ॥२७॥\nमुक्त्वैवं वादसङ्घट्टमध्यात्ममनुचिन्त्यताम्।\nनाविधूते तमःस्कन्धे ज्ञेये ज्ञानं प्रवर्तते॥२८॥\nयेषामेव हि भावानां सम्पत् सञ्जनयेन्नरम्।\nतेषामेव विपद्व्याधीन्विविधान्समुदीरयेत्॥२९॥",
+      "transliteration": "tatharṣīṇāṁ vivadatāmuvācēdaṁ punarvasuḥ।\nmaivaṁ vōcata tattvaṁ hi duṣprāpaṁ pakṣasaṁśrayāt॥26॥\nvādān saprativādān hi vadantō niścitāniva।\npakṣāntaṁ naiva gacchanti tilapīḍakavadgatau॥27॥\nmuktvaivaṁ vādasaṅghaṭṭamadhyātmamanucintyatām।\nnāvidhūtē tamaḥskandhē jñēyē jñānaṁ pravartatē॥28॥\nyēṣāmēva hi bhāvānāṁ sampat sañjanayēnnaram।\ntēṣāmēva vipadvyādhīnvividhānsamudīrayēt॥29॥",
+      "transliteration_generated": false,
+      "english": "Observing the course of such a controversial and sensitive discussion involving such eminent sages, Lord Punarvasu stated, \" Please do not dispute over this matter, O Sages! It is difficult to arrive at the whole truth in this debate considering only partial aspects. Those who argue and counter argue over points go on circumventing without reaching any conclusion, like a person who operates an oil press. Therefore, let us avoid this war of words and put our collective minds to arrive at the truth. One cannot attain any true knowledge without clearing the obscuring cloud or the darkness of ignorance. The fact is that the same elements, whose wholesome combination gives rise to the well-being of human beings, bring about various kinds of diseases when combined in an unwholesome manner.",
+      "english_source": "carakaonline",
+      "english_alt": "Addressing the sages who were thus disputing, the worshipful Punarvasu gave utterance thus:-\"Do not dispute in this wise. Truth is hard to find by taking sides in a debate.\n\nThose who advance arguments and counter-arguments as if they were finalities, never in fact arrive at any conclusion, going round and round like the man seated on the oil press.\n\nTherefore letting go this wordy warfare, apply your minds to the essential truth; but without dispersing the obscuring cloud of passion there can be no proper appreciation of the object that is to be known.\n\nThe fact is that it is the very elements whose wholesome combination gives rise, to the well-being of man that bring about, in their unwholesome combination, various kinds of diseases\".",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26-29"
+        ],
+        "wisdomlib": [
+          "26",
+          "27",
+          "28",
+          "29"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 130
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v030-030",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 30,
+      "verse_label": "30",
+      "section": "Second query by Kashipati Vamaka",
+      "sanskrit": "अथात्रेयस्य भगवतो वचनमनुनिशम्य पुनरेव वामकः काशिपतिरुवाच भगवन्तमात्रेयं-\nभगवन्! सम्पन्निमित्तजस्य पुरुषस्यविपन्निमित्तजानां च रोगाणां किमभिवृद्धिकारणमिति॥३०॥",
+      "transliteration": "athātrēyasya bhagavatō vacanamanuniśamya punarēva vāmakaḥ kāśipatiruvāca bhagavantamātrēyaṁ-\nBhagavan! sampannimittajasya puruṣasya vipannimittajānāṁ ca rōgāṇāṁ kimabhivr̥ddhikāraṇamiti॥30॥",
+      "transliteration_generated": false,
+      "english": "On hearing this statement by Lord Atreya, Kashipati Vamaka again asked, \"Sir, what is the cause of the growth of human beings who are born with wholesome combination and diseases which are born of unwholesome combinations?",
+      "english_source": "carakaonline",
+      "english_alt": "On hearing this deliverance of the worshipful Atreya, Vamaka, the king of Kasi, once again inquired \"Sir, what is the factor that promotes the growth both of man who is born of wholesome combination and of diseases that are born of unwholesome combination?\".",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30"
+        ],
+        "wisdomlib": [
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.54,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v031-031",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_label": "31",
+      "section": "Reply by Atreya- Cause of growth of human being and diseases",
+      "sanskrit": "तमुवाच भगवानात्रेयः-\nहिताहारोपयोग एक एव पुरुषवृद्धिकरो भवति, अहिताहारोपयोगः पुनर्व्याधिनिमित्तमिति ॥३१॥",
+      "transliteration": "tamuvāca bhagavānātrēyaḥ-\nhitāhārōpayōga ēka ēva puruṣavr̥ddhikarō bhavati, ahitāhārōpayōgaḥpunarvyādhinimittamiti ॥31॥",
+      "transliteration_generated": false,
+      "english": "Lord Atreya replied to him, \"Ingesting wholesome food is the only cause of the nourishment of Purusha, and unwholesome diet is the cause of diseases.\"",
+      "english_source": "carakaonline",
+      "english_alt": "To him replied the worshipful Atreya:-\"The use of a wholesome diet is the only factor that promotes the healthy growth of man; and the factor that makes for disease is the indulgence in unwholesome diet.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31"
+        ],
+        "wisdomlib": [
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v032-032",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 32,
+      "verse_label": "32",
+      "section": "Query by Agnivesha",
+      "sanskrit": "एवंवादिनं भगवन्तमात्रेयमग्निवेश उवाच- कथमिह भगवन्!\nहिताहितानामाहारजातानां लक्षणमनपवादमभिजानीमहे;हितसमाख्यातानामाहारजातानामहितसमाख्यातानां च मात्राकालक्रियाभूमिदेहदोषपुरुषावस्थान्तरेषुविपरीतकारित्वमुपलभामह इति॥३२॥",
+      "transliteration": "ēvaṁvādinaṁ bhagavantamātrēyamagnivēśa uvāca- kathamiha Bhagavan!\nhitāhitānāmāhārajātānāṁlakṣaṇamanapavādamabhijānīmahē; hitasamākhyātānāmāhārajātānāmahitasamākhyātānāṁ camātrākālakriyābhūmidēhadōṣapuruṣāvasthāntarēṣu viparītakāritvamupalabhāmaha iti॥32॥",
+      "transliteration_generated": false,
+      "english": "After listening to Lord Atreya, Agnivesha asked, \"Sir, How shall we distinguish correctly between wholesome and unwholesome diets? Because, in practice, we find that the articles of diet that are described to be wholesome and unwholesome produce opposite results by variation of dose (quantity), time (meal time, season), a method of preparation, location, constitution of the body, the predominant dosha and the age of an individual.",
+      "english_source": "carakaonline",
+      "english_alt": "Unto the worshipful Atreya who was thus declaring, Aguivesha put the question-\"How, sir shall we know unerringly the characteristics of both, the wholesome and the unwholesome varieties of diet?\n\nWe ask because we find that the articles of diet that are described as wholesome, as also those that are described as unwholesome tend to produce opposite results by variation in regard to quantity, season, mode of preparation, habitat, constitution, the predominant humor and person.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32"
+        ],
+        "wisdomlib": [
+          "32-1",
+          "32"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 66
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v033-033",
+      "pada": null,
+      "verse_start": 33,
+      "verse_end": 33,
+      "verse_label": "33",
+      "section": "Explanation by Atreya",
+      "sanskrit": "तमुवाच भगवानात्रेयः- यदाहारजातमग्निवेश! समांश्चैव शरीरधातून् प्रकृतौ स्थापयति विषमांश्च समीकरोतीत्येतद्धितंविद्धि, विपरीतं त्वहितमिति; इत्येतद्धिताहितलक्षणमनपवादं भवति॥३३॥",
+      "transliteration": "tamuvāca bhagavānātrēyaḥ- yadāhārajātamagnivēśa! samāṁścaiva śarīradhātūn prakr̥tau sthāpayativiṣamāṁśca samīkarōtītyētaddhitaṁ viddhi, viparītaṁ tvahitamiti; ityētaddhitāhitalakṣaṇamanapavādaṁbhavati॥33॥",
+      "transliteration_generated": false,
+      "english": "Lord Punarvasu Atreya replied, \"Oh Agnivesha! Those food articles that maintain an equilibrium state in body elements (dhatu) and help in eliminating abnormalities or disturbances in the path to equilibrium can be considered as wholesome food articles, while those that act in the opposite manner are considered unwholesome. This would be the most accurate description of wholesome and unwholesome food articles.",
+      "english_source": "carakaonline",
+      "english_alt": "Unto him the worshipful Atreya said-\"O, Agnivesha! Know that, class of foods which helps the harmonized body-elements to retain their state of equilibrium and the discordant body-elements to gain equilibrium, as the wholesome one, and the unwholesome one to be that which acts in the opposite manner. This definition of the wholesome and the unwholesome will be found to be infallible.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "33"
+        ],
+        "wisdomlib": [
+          "33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 61
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v034-034",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 34,
+      "verse_label": "34",
+      "section": "Query of Agnivesha",
+      "sanskrit": "एवंवादिनं च भगवन्तमात्रेयमग्निवेश उवाच-\nभगवन्! न त्वेतदेवमुपदिष्टं भूयिष्ठकल्पाः सर्वभिषजो विज्ञास्यन्ति॥३४॥",
+      "transliteration": "ēvaṁvādinaṁ ca bhagavantamātrēyamagnivēśa uvāca-\nBhagavan! na tvētadēvamupadiṣṭaṁbhūyiṣṭhakalpāḥ sarvabhiṣajō vijñāsyanti॥34॥",
+      "transliteration_generated": false,
+      "english": "After Lord Atreya had stated this, Agnivesha said, \"Sir, the definition which is thus propounded will not be comprehended by all kinds of physicians.\"",
+      "english_source": "carakaonline",
+      "english_alt": "Once again to the worshipful Atreya who was thus propounding, Agnivesha said-\"Sir, instruction which is given thus, so laconically, is not capable of being understood by the generality of physicians.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34"
+        ],
+        "wisdomlib": [
+          "34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v035-035",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 35,
+      "verse_label": "35",
+      "section": "Explanation by Lord Atreya",
+      "sanskrit": "तमुवाच भगवानात्रेयः-\nयेषां हि विदितमाहारतत्त्वमग्निवेश! गुणतो द्रव्यतः कर्मतः सर्वावयवशश्च मात्रादयो भावाः, तएतदेवमुपदिष्टं विज्ञातुमुत्सहन्ते।\nयथा तु खल्वेतदुपदिष्टं भूयिष्ठकल्पाः सर्वभिषजो विज्ञास्यन्ति, तथैतदुपदेक्ष्यामो मात्रादीन् भावाननुदाहरन्तः; तेषां हिबहुविधविकल्पा भवन्ति।\nआहारविधिविशेषांस्तु खलु लक्षणतश्चावयवतश्चानुव्याख्यास्यामः॥३५॥",
+      "transliteration": "tamuvāca bhagavānātrēyaḥ-\nyēṣāṁ hi viditamāhāratattvamagnivēśa! guṇatō dravyataḥ karmataḥsarvāvayavaśaśca mātrādayō bhāvāḥ, ta ētadēvamupadiṣṭaṁ vijñātumutsahantē।\nyathā tu khalvētadupadiṣṭaṁ bhūyiṣṭhakalpāḥ sarvabhiṣajō vijñāsyanti, tathaitadupadēkṣyāmō mātrādīn bhāvānanudāharantaḥ; tēṣāṁ hi bahuvidhavikalpā bhavanti।\nāhāravidhiviśēṣāṁstu khalu lakṣaṇataścāvayavataścānuvyākhyāsyāmaḥ॥35॥",
+      "transliteration_generated": false,
+      "english": "Lord Atreya explained to him (to Agnivesha), \"Oh Agnivesha! Those physicians only, who have the knowledge of the science of dietetics (or the knowledge of dravya) including the knowledge of properties, actions, contents of food articles, dosage, etc. would prefer to learn from instructions imparted in this (comprehensive) manner. We shall now explain the various specifications of food articles for the understanding of such physicians. It is not possible to explain the dosages of the food articles as their variations (preparations in various forms etc.) are too many according to specification. Variations in the specific rules related to diet and dietary articles utilized in them will be explained with relevant examples in detail and brief (as per the need).",
+      "english_source": "carakaonline",
+      "english_alt": "To him the worshipful Atreya replied-\"O, Agnivesha! those to whom the science of dietetics is known in respect of components and action and in respect of every detail, as well as the proper measure etc., would prefer to learn from instruction imparted in this manner.\n\nBut in order that the generality of physicians may understand this teaching, we shall give our instruction, without illustration, of the measure etc. These, to be sure, are of various gradations.\n\nAs regards the variations in the rule concerning diet, we shall explain them with reference both to the 'General' and to the 'Particular.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35"
+        ],
+        "wisdomlib": [
+          "35-1",
+          "35-2",
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 119
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v036-036",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 36,
+      "verse_label": "36",
+      "section": "The classification of food",
+      "sanskrit": "तद्यथा-\nआहारत्वमाहारस्यैकविधमर्थाभेदात्; स पुनर्द्वियोनिः, स्थावरजङ्गमात्मकत्वात्; द्विविधप्रभावः,हिताहितोदर्कविशेषात्; चतुर्विधोपयोगः, पानाशनभक्ष्यलेह्योपयोगात्; षडास्वादः, रसभेदतः षड्विधत्वात्; विंशतिगुणः,गुरुलघुशीतोष्णस्निग्धरूक्षमन्दतीक्ष्णस्थिरसरमृदुकठिन- विशदपिच्छिलश्लक्ष्णखरसूक्ष्मस्थूलसान्द्रद्रवानुगमात्;अपरिसङ्ख्येयविकल्पः, द्रव्यसंयोगकरणबाहुल्यात्॥३६॥",
+      "transliteration": "tadyathā-\nāhāratvamāhārasyaikavidhamarthābhēdāt; sa punardviyōniḥ, sthāvarajaṅgamātmakatvāt;dvividhaprabhāvaḥ, hitāhitōdarkaviśēṣāt; caturvidhōpayōgaḥ, pānāśanabhakṣyalēhyōpayōgāt;ṣaḍāsvādaḥ, rasabhēdataḥ ṣaḍvidhatvāt; viṁśatiguṇaḥ,gurulaghuśītōṣṇasnigdharūkṣamandatīkṣṇasthirasaramr̥dukaṭhina-viśadapicchilaślakṣṇakharasūkṣmasthūlasāndradravānugamāt; aparisaṅkhyēyavikalpaḥ,dravyasaṁyōgakaraṇabāhulyāt॥36॥",
+      "transliteration_generated": false,
+      "english": "The dietetic classification of food is as follows:\nFood is all of one kind in the view of eatability as a common feature. According to the source, food articles are of two types - those based on vegetable sources and those that are based on animal products. It is also of two types based on specific action: actions that have a positive effect and actions that have an unhealthy, unwholesome, or negative effect. Food can also be classified into four groups by the way it is ingested: drinkables, eatables, chewables, and linctuses. Another method of classification categorizes food by taste - and these are six categories. Similarly, from the point of view of their texture or properties, food articles are twenty types: heavy, light, cold, hot, unctuous, dry, slow (dull), sharp, stable, fluidity, soft, hard, clear, viscid, refined, smooth, rough, subtle, gross, dense (or solid) and liquid.\nThus, classifications of food can be countless due to the sheer diversity of ingredients, combinations and their preparations.",
+      "english_source": "carakaonline",
+      "english_alt": "The dietic rules are as follows:-Food is all of one kind, eatability being the common feature. But it is of two kinds as regards its sources, one is inanimate and the other animate; it is also twofold in respect of its action, consequent on its being either wholesome or unwholesome in its effect. It is fourfold in respect of its mode of taking, viz., being used as potion, eatable, masticable and lickable. It is sixfold in respect of taste, because there are six categories of taste.\n\nIt is twenty-fold in respect of properties, viz., heavy, light, cold, hot, unctuous, dry, slow, acute, stable, fluid, soft, hard clear, viscid, refined,, smooth, rough, subtle, gross, dense and liquid. It is of countless variety by reason of the diversity of its ingredients, their combinations and methods of preparation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36"
+        ],
+        "wisdomlib": [
+          "36-1",
+          "36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.52,
+      "notes": [],
+      "word_count": 165
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v037-037",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 37,
+      "verse_label": "37",
+      "section": "Two main classes of diet",
+      "sanskrit": "तस्य खलु ये ये विकारावयवा भूयिष्ठमुपयुज्यन्ते, भूयिष्ठकल्पानां च मनुष्याणां प्रकृत्यैव हिततमाश्चाहिततमाश्च, तांस्तान्यथावदुपदेक्ष्यामः॥३७॥",
+      "transliteration": "tasya khalu yē yē vikārāvayavā bhūyiṣṭhamupayujyantē, bhūyiṣṭhakalpānāṁ ca manuṣyāṇāṁ prakr̥tyaivahitatamāścāhitatamāśca, tāṁstān yathāvadupadēkṣyāmaḥ॥37॥",
+      "transliteration_generated": false,
+      "english": "Nevertheless, we shall now delve upon certain classes of food articles that are mostly commonly used and are naturally the most wholesome and unwholesome to the majority of human beings.",
+      "english_source": "carakaonline",
+      "english_alt": "Nevertheless, we shall enumerate, in due order, such particular classes of articles as are most commonly used and tend by nature to be the most beneficial or the most baneful to the majority of human beings.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37"
+        ],
+        "wisdomlib": [
+          "37"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v038-038",
+      "pada": null,
+      "verse_start": 38,
+      "verse_end": 38,
+      "verse_label": "38",
+      "section": "Wholesome(beneficial) food articles",
+      "sanskrit": "तद्यथा- लोहितशालयः शूकधान्यानां पथ्यतमत्वे श्रेष्ठतमा भवन्ति, मुद्गाः शमीधान्यानाम्, आन्तरिक्षमुदकानां, सैन्धवंलवणानां, जीवन्तीशाकं शाकानाम्, ऐणेयं मृगमांसानां, लावः पक्षिणां, गोधा बिलेशयानां, रोहितो मत्स्यानां, गव्यं सर्पिःसर्पिषां, गोक्षीरं क्षीराणां, तिलतैलं स्थावरजातानां स्नेहानां, वराहवसा आनूपमृगवसानां, चुलुकीवसा मत्स्यवसानां,पाकहंसवसा जलचरविहङ्गवसानां, कुक्कुटवसा विष्किरशकुनिवसानां, अजमेदः शाखादमेदसां, शृङ्गवेरं कन्दानां, मृद्वीकाफलानां, शर्करेक्षुविकाराणाम्, इति प्रकृत्यैव हिततमानामाहारविकाराणां प्राधान्यतो द्रव्याणि व्याख्यातानि भवन्ति॥३८॥",
+      "transliteration": "tadyathā- lōhitaśālayaḥ śūkadhānyānāṁ pathyatamatvē śrēṣṭhatamā bhavanti, mudgāḥ śamīdhānyānām,āntarikṣamudakānāṁ, saindhavaṁ lavaṇānāṁ, jīvantīśākaṁ śākānām, aiṇēyaṁ mr̥gamāṁsānāṁ, lāvaḥpakṣiṇāṁ, gōdhā bilēśayānāṁ, rōhitō matsyānāṁ, gavyaṁ sarpiḥ sarpiṣāṁ, gōkṣīraṁ kṣīrāṇāṁ, tilatailaṁsthāvarajātānāṁ snēhānāṁ, varāhavasā ānūpamr̥gavasānāṁ, culukīvasā matsyavasānāṁ,pākahaṁsavasā jalacaravihaṅgavasānāṁ, kukkuṭavasā viṣkiraśakunivasānāṁ, ajamēdaḥśākhādamēdasāṁ, śr̥ṅgavēraṁ kandānāṁ, mr̥dvīkā phalānāṁ, śarkarēkṣuvikārāṇām, iti prakr̥tyaivahitatamānāmāhāravikārāṇāṁ prādhānyatō dravyāṇi vyākhyātāni bhavanti॥38॥",
+      "transliteration_generated": false,
+      "english": "The most beneficial among food articles are thus:\nRed rice (Oryza Sativa Linn.) is the best among all cereal crops having bristles, green gram (phascolus mungalim) among pulses, rain water (collected directly before falling on ground) among various types of drinking water, rock salt among salts, jiwanti (Leptadenia reticulate W.S.A.) among pot herbs, antelope (ena) among meat of animals, common quail (lava) among meat of birds, the iguana (godha) among meat of burrowing animals, rohita among fishes, cow ghee among ghee, cow milk among milk, the tila (sesame) oil among fats of vegetable sources, lard (hog's fat) among the fats of marshy animals, fat of chuluki (gangetic dolphin) among fish fat, the fat of pakahamsa (white swan) among fats of aquatic birds, the fat of hen among fats of gallinaceous types of birds, the fat of goat among fats of branch-eating animals, ginger among rhizomes and roots, grapes among fruits, and sugar among the products of sugarcane.\nIn this manner, various natural food articles have been identified to be the most wholesome in their class.",
+      "english_source": "carakaonline",
+      "english_alt": "Thus, the most wholesome as diet are-red Shali rice among grains that are furnished with awns (monocotyledons) green gram among pulses (dicotyledons); rain water collected directly among waters; rocksalt among salts; cork-swallow wort among pot-herbs; venison (flesh of Indian antelope) among animal fleshes; the common quail among birds; the iguana among terricolous creatures; the Rohita fish among fishes; cow's ghee among ghees; cow's milk among milks; the til oil among vegetable oils; the lard (hog's fat) among the fats of wetland animals; the fat of the susu (gangetic dolphin) among fish fats; the fat of the white swan among the aquatic birds; the fat of the hen among gallinaceous birds; the fat of goat among the fats of herbivorous animals; ginger among bulbs; the grape among fruits; sugar among the pro ducts of the sugar cane. In this manner, those varieties of foods which are by nature the most wholesome of their class have, in the main, been enumerated.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "38"
+        ],
+        "wisdomlib": [
+          "38"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 175
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v039-039",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 39,
+      "verse_label": "39",
+      "section": "Unwholesome (harmful) food articles",
+      "sanskrit": "अहिततमानप्युपदेक्ष्यामः-\nयवकाः शूकधान्यानामपथ्यतमत्वेन प्रकृष्टतमा भवन्ति, माषाः शमीधान्यानां,वर्षानादेयमुदकानाम्, ऊषरं लवणानां, सर्षपशाकं शाकानां, गोमांसं मृगमांसानां, काणकपोतः पक्षिणां, भेको बिलेशयानां,चिलिचिमो मत्स्यानाम्, आविकं सर्पिः सर्पिषाम्, अविक्षीरं क्षीराणां, कुसुम्भस्नेहः स्थावरस्नेहानां, महिषवसाआनूपमृगवसानां, कुम्भीरवसा मत्स्यवसानां, काकमद्गुवसा जलचरविहङ्गवसानां, चटकवसा विष्किरशुकनिवसानां,हस्तिमेदः शाखादमेदसां, निकुचं फलानाम्, आलुकं कन्दानां, फाणितमिक्षुविकाराणाम्, इतिप्रकृत्यैवाहिततमानामाहारविकाराणां प्रकृष्टतमानि द्रव्याणि व्याख्यातानि भवन्ति; (इति) हिताहितावयवो व्याख्यातआहारविकाराणाम्॥३९॥",
+      "transliteration": "ahitatamānapyupadēkṣyāmaḥ-\nyavakāḥ śūkadhānyānāmapathyatamatvēna prakr̥ṣṭatamā bhavanti,māṣāḥ śamīdhānyānāṁ, varṣānādēyamudakānām, ūṣaraṁ lavaṇānāṁ, sarṣapaśākaṁ śākānāṁ,gōmāṁsaṁ mr̥gamāṁsānāṁ, kāṇakapōtaḥ pakṣiṇāṁ, bhēkō bilēśayānāṁ, cilicimō matsyānām, āvikaṁsarpiḥ sarpiṣām, avikṣīraṁ kṣīrāṇāṁ, kusumbhasnēhaḥ sthāvarasnēhānāṁ, mahiṣavasāānūpamr̥gavasānāṁ, kumbhīravasā matsyavasānāṁ, kākamadguvasā jalacaravihaṅgavasānāṁ,caṭakavasā viṣkiraśukanivasānāṁ, hastimēdaḥ śākhādamēdasāṁ, nikucaṁ phalānām, ālukaṁ kandānāṁ,phāṇitamikṣuvikārāṇām, iti prakr̥tyaivāhitatamānāmāhāravikārāṇāṁ prakr̥ṣṭatamāni dravyāṇi vyākhyātānibhavanti; (iti) hitāhitāvayavō vyākhyāta āhāravikārāṇām॥39॥",
+      "transliteration_generated": false,
+      "english": "Now here are the most unwholesome of food articles:\nYavak (wild barley) is the most unwholesome among cereal crops with bristles, masha (phaseolus radiations linn) among pulses, river water in the rainy season among types of drinking water, ushara (saline soil salt) among salts, mustard leaf among pot herbs, beef among meat of animals, young dove (kapota) among meat of birds, frog meat among meat of burrowing animals, chilichima meat among meat of fishes, ghee made of sheep's milk among ghee, sheep milk among milk, oil of kusumbha (Carthamus tinctorius Linn) among vegetable fats, fat of the water buffalo among fats of marshy animals, fat of gangetic gharial (kumbhira) among the fats of fishes, the fat of water foul among fats of aquatic animal, fat of the sparrow (chatak) among fats of gallinaceous types of bird, fat of elephant among fats of branch-eating animals, the nikucha (Atrocarpus nikucha Roxb.) among fruits, the aluka among the bulbs, phanita (treacle) among derivatives of sugarcane, etc. These above (mentioned food articles) have been enumerated, each of which is the most unwholesome of its class naturally. The wholesome food articles and unwholesome food articles have been explained in such context.",
+      "english_source": "carakaonline",
+      "english_alt": "Now, we shall enumerate those articles of diet too, that are the most unwholesome. Thus, the most unwholesome as diet are:-wild barley among awned grains, blackgram among pulses; river-water in the rainy season among waters; the salinesoil salt among salts; the rape-seed plant among pot-herbs, beef among animal fleshes; the young dove among the hires; the frog among terricolous creatures; the Cilicima fish among the fishes; the ghee of sheep's milk among ghees; sheep's milk among milks; the safflower-oil among vegetable-oils; the fat of the buffalo among the fats of wetland animals; the Gangetic garial among the fats of fishes; the fat of the water-foul among the fats of aquatic birds; the fat of the sparrow among fats of gallinaceous birds; the fat of the elephant among the fats of herbivorous animals; the wild jack-fruit among fruits; the Aluka [āluka] among the bulbs, treacle among all the products of the sugar cane;",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39"
+        ],
+        "wisdomlib": [
+          "39-1"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 196
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v040-040",
+      "pada": null,
+      "verse_start": 40,
+      "verse_end": 40,
+      "verse_label": "40",
+      "section": "Agrya samgraha (collections of best food articles, factors and drugs in various conditions)",
+      "sanskrit": "अतो भूयः कर्मौषधानां च प्राधान्यतः सानुबन्धानि द्रव्याण्यनुव्याख्यास्यामः।\nतद्यथा-\nअन्नं वृत्तिकराणां श्रेष्ठम्, उदकमाश्वासकराणां (सुरा श्रमहराणां), क्षीरं जीवनीयानां, मांसं बृंहणीयानां,रसस्तर्पणीयानां, लवणमन्नद्रव्यरुचिकराणाम्, अम्लं हृद्यानां, कुक्कुटो बल्यानां, नक्ररेतो वृष्याणां, मधुश्लेष्मपित्तप्रशमनानां, सर्पिर्वातपित्तप्रशमनानां, तैलं वातश्लेष्मप्रशमनानां, वमनं श्लेष्महराणां, विरेचनं पित्तहराणां,बस्तिर्वातहराणां, स्वेदो मार्दवकराणां, व्यायामः स्थैर्यकराणां, क्षारः पुंस्त्वोपघातिनां, (तिन्दुकमनन्नद्रव्यरुचिकराणाम्,)आमं कपित्थमकण्ठ्यानाम्, आविकं सर्पिरहृद्यानाम्, अजाक्षीरं शोषघ्नस्तन्यसात्म्यरक्तसाङ्ग्राहिकरक्तपित्तप्रशमनानाम्,अविक्षीरं श्लेष्मपित्तजननानां, महिषीक्षीरं स्वप्नजननानां, मन्दकं दध्यभिष्यन्दकराणां, गवेधुकान्नं कर्शनीयानाम्,उद्दालकान्नं विरूक्षणीयानाम्, इक्षुर्मूत्रजननानां, यवाः पुरीषजननानां, जाम्बवं वातजननानां, शष्कुल्यः श्लेष्मपित्तजननानां,कुलत्था अम्लपित्तजननानां, माषाः श्लेष्मपित्तजननानां, मदनफलं वमनास्थापनानुवासनोपयोगिनां, त्रिवृत् सुखविरेचनानां,चतुरङ्गुलो मृदुविरेचनानां, स्नुक्पयस्तीक्ष्णविरेचननां, प्रत्यक्पुष्पा शिरोविरेचनानां, विडङ्गं क्रिमिघ्नानां, शिरीषो विषघ्नानां,खदिरः कुष्ठघ्नानां, रास्ना वातहराणाम्, आमलकं वयःस्थापनानां, हरीतकी पथ्यानाम्, एरण्डमूलं वृष्यवातहराणां,पिप्पलीमूलं दीपनीयपाचनीयानाहप्रशमनानां, चित्रकमूलं दीपनीयपाचनीयगुदशोथार्शःशूलहराणां, पुष्करमूलंहिक्काश्वासकासपार्श्वशूलहराणां, मुस्तं साङ्ग्राहिकदीपनीयपाचनीयानाम्, उदीच्यंनिर्वापणदीपनीयपाचनीयच्छर्द्यतीसारहराणां, कट्वङ्गं साङ्ग्राहिकपाचनीयदीपनीयानाम्, अनन्तासाङ्ग्राहिकरक्तपित्तप्रशमनानाम्, अमृता साङ्ग्राहिकवातहरदीपनीयश्लेष्मशोणितविबन्धप्रशमनानां, बिल्वंसाङ्ग्राहिकदीपनीयवातकफप्रशमनानाम्, अतिविषा दीपनीयपाचनीयसाङ्ग्राहिकसर्वदोषहराणाम्,उत्पलकुमुदपद्मकिञ्जल्कः साङ्ग्राहिकरक्तपित्तप्रशमनानां, दुरालभा पित्तश्लेष्मप्रशमनानां, गन्धप्रियङ्गुःशोणितपित्तातियोगप्रशमनानां, कुटजत्वक् श्लेष्मपित्तरक्तसाङ्ग्राहिकोपशोषणानां, काश्मर्यफलंरक्तसाङ्ग्राहिकरक्तपित्तप्रशमनानां, पृश्निपर्णी साङ्ग्राहिकवातहरदीपनीयवृष्याणां, विदारिगन्धा वृष्यसर्वदोषहराणां, बलासाङ्ग्राहिकबल्यवातहराणां, गोक्षुरको मूत्रकृच्छ्रानिलहराणां, हिङ्गुनिर्यासश्छेदनीयदीपनीयानुलोमिकवातकफप्रशमनानाम्,अम्लवेतसो भेदनीयदीपनीयानुलोमिकवातश्लेष्महराणां, यावशूकः स्रंसनीयपाचनीयार्शोघ्नानां, तक्राभ्यासोग्रहणीदोषशोफार्शोघृतव्यापत्प्रशमनानां, क्रव्यान्मांसरसाभ्यासो ग्रहणीदोषशोषार्शोघ्नानां, क्षीरघृताभ्यासो रसायनानां,समघृतसक्तुप्राशाभ्यासो वृष्योदावर्तहराणां, तैलगण्डूषाभ्यासो दन्तबलरुचिकराणां, चन्दनं दुर्गन्धहरदाहनिर्वापणलेपनानां,रास्नागुरुणी शीतापनयनप्रलेपनानां, लामज्जकोशीरं दाहत्वग्दोषस्वेदापनयनप्रलेपनानां, कुष्ठंवातहराभ्यङ्गोपनाहोपयोगिनां, मधुकं चक्षुष्यवृष्यकेश्यकण्ठ्यवर्ण्यविरजनीयरोपणीयानां, वायुः प्राणसञ्ज्ञाप्रदानहेतूनाम्,अग्निरामस्तम्भशीतशूलोद्वेपनप्रशमनानां, जलं स्तम्भनीयानां, मृद्भृष्टलोष्ट्रनिर्वापितमुदकंतृष्णाच्छर्द्यतियोगप्रशमनानाम्, अतिमात्राशनमामप्रदोषहेतूनां, यथाग्न्यभ्यवहारोऽग्निसन्धुक्षणानां, यथासात्म्यंचेष्टाभ्यवहारौ सेव्यानां, कालभोजनमारोग्यकराणां, तृप्तिराहारगुणानां, वेगसन्धारणमनारोग्यकराणां, मद्यंसौमनस्यजननानां, मद्याक्षेपो धीधृतिस्मृतिहराणां, गुरुभोजनं दुर्विपाककराणाम्, एकाशनभोजनं सुखपरिणामकराणां,स्त्रीष्वतिप्रसङ्गः शोषकराणां, शुक्रवेगनिग्रहः षाण्ड्यकराणां, पराघातनमन्नाश्रद्धाजननानाम्, अनशनमायुषो ह्रासकराणां,प्रमिताशनं कर्शनीयानाम्, अजीर्णाध्यशनं ग्रहणीदूषणानां, विषमाशनमग्निवैषम्यकराणां, विरुद्धवीर्याशनंनिन्दितव्याधिकराणां, प्रशमः पथ्यानां, आयासः सर्वापथ्यानां, मिथ्यायोगो व्याधिकराणां, रजस्वलाभिगमनमलक्ष्मीमुखानां,ब्रह्मचर्यमायुष्याणां, परदाराभिगमनमनायुष्याणां, सङ्कल्पो वृष्याणां, दौर्मनस्यमवृष्याणाम्, अयथाबलमारम्भःप्राणोपरोधिनां, विषादो रोगवर्धनानां, स्नानं श्रमहराणां, हर्षः प्रीणनानां, शोकः शोषणानां, निवृत्तिः पुष्टिकराणां,पुष्टिःस्वप्नकराणाम्, अतिस्वप्नस्तन्द्राकराणां, सर्वरसाभ्यासो बलकराणाम्, एकरसाभ्यासो दौर्बल्यकराणां,गर्भशल्यमाहार्याणाम्, अजीर्णमुद्धार्याणां, बालो मृदुभेषजीयानां, वृद्धो याप्यानां, गर्भिणीतीक्ष्णौषधव्यवायव्यायामवर्जनीयानां, सौमनस्यं गर्भधारणानां, सन्निपातो दुश्चिकित्स्यानाम्, आमो विषमचिकित्स्यानां,ज्वरो रोगाणां, कुष्ठं दीर्घरोगाणां, राजयक्ष्मा रोगसमूहानां, प्रमेहोऽनुषङ्गिणां, जलौकसोऽनुशस्त्राणां, बस्तिस्तन्त्राणां,हिमवानौषधिभूमीनां, सोम ओषधीनां, मरुभूमिरारोग्यदेशानाम्, अनूपोऽहितदेशानाम्, निर्देशकारित्वमातुरगुणानां, भिषक्चिकित्साङ्गानां, नास्तिकोवर्ज्यानां, लौल्यं क्लेशकराणाम्, अनिर्देशकारित्वमरिष्टानां, अनिर्वेदो वार्तलक्षणानां, वैद्यसमूहोनिःसंशयकराणं, योगो वैद्यगुणानां, विज्ञानमौषधीनां, शास्त्रसहितस्तर्कः साधनानां, सम्प्रतिपत्तिः कालज्ञानप्रयोजनानाम्,अव्यवसायः कालातिपत्तिहेतूनां, दृष्टकर्मता निःसंशयकराणाम्, असमर्थता भयकराणां, तद्विद्यसम्भाषा बुद्धिवर्धनानाम्,आचार्यः शास्त्राधिगमहेतूनाम्, आयुर्वेदोऽमृतानां, सद्वचनमनुष्ठेयानाम्, असद्ग्रहणं सर्वाहितानां, सर्वसन्न्यासःसुखानामिति॥४०॥",
+      "transliteration": "atō bhūyaḥ karmauṣadhānāṁ ca prādhānyataḥ sānubandhāni dravyāṇyanuvyākhyāsyāmaḥ।\ntadyathā- annaṁ vr̥ttikarāṇāṁ śrēṣṭham, udakamāśvāsakarāṇāṁ (surā śramaharāṇāṁ), kṣīraṁjīvanīyānāṁ, māṁsaṁ br̥ṁhaṇīyānāṁ, rasastarpaṇīyānāṁ, lavaṇamannadravyarucikarāṇām, amlaṁhr̥dyānāṁ, kukkuṭō balyānāṁ, nakrarētō vr̥ṣyāṇāṁ, madhu ślēṣmapittapraśamanānāṁ,sarpirvātapittapraśamanānāṁ, tailaṁ vātaślēṣmapraśamanānāṁ, vamanaṁ ślēṣmaharāṇāṁ, virēcanaṁpittaharāṇāṁ, bastirvātaharāṇāṁ, svēdō mārdavakarāṇāṁ, vyāyāmaḥ sthairyakarāṇāṁ, kṣāraḥpuṁstvōpaghātināṁ, (tindukamanannadravyarucikarāṇām,) āmaṁ kapitthamakaṇṭhyānām, āvikaṁsarpirahr̥dyānām, ajākṣīraṁ śōṣaghnastanyasātmyaraktasāṅgrāhikaraktapittapraśamanānām, avikṣīraṁślēṣmapittajananānāṁ, mahiṣīkṣīraṁ svapnajananānāṁ, mandakaṁ dadhyabhiṣyandakarāṇāṁ,gavēdhukānnaṁ karśanīyānām, uddālakānnaṁ virūkṣaṇīyānām, ikṣurmūtrajananānāṁ, yavāḥpurīṣajananānāṁ, jāmbavaṁ vātajananānāṁ, śaṣkulyaḥ ślēṣmapittajananānāṁ, kulatthāamlapittajananānāṁ, māṣāḥ ślēṣmapittajananānāṁ, madanaphalaṁvamanāsthāpanānuvāsanōpayōgināṁ, trivr̥t sukhavirēcanānāṁ, caturaṅgulō mr̥duvirēcanānāṁ,snukpayastīkṣṇavirēcananāṁ, pratyakpuṣpā śirōvirēcanānāṁ, viḍaṅgaṁ krimighnānāṁ, śirīṣōviṣaghnānāṁ, khadiraḥ kuṣṭhaghnānāṁ, rāsnā vātaharāṇām, āmalakaṁ vayaḥsthāpanānāṁ, harītakīpathyānām, ēraṇḍamūlaṁ vr̥ṣyavātaharāṇāṁ, pippalīmūlaṁ dīpanīyapācanīyānāhapraśamanānāṁ,citrakamūlaṁ dīpanīyapācanīyagudaśōthārśaḥśūlaharāṇāṁ, puṣkaramūlaṁhikkāśvāsakāsapārśvaśūlaharāṇāṁ, mustaṁ sāṅgrāhikadīpanīyapācanīyānām, udīcyaṁnirvāpaṇadīpanīyapācanīyacchardyatīsāraharāṇāṁ, kaṭvaṅgaṁ sāṅgrāhikapācanīyadīpanīyānām, anantāsāṅgrāhikaraktapittapraśamanānām, amr̥tāsāṅgrāhikavātaharadīpanīyaślēṣmaśōṇitavibandhapraśamanānāṁ, bilvaṁsāṅgrāhikadīpanīyavātakaphapraśamanānām, ativiṣā dīpanīyapācanīyasāṅgrāhikasarvadōṣaharāṇām,utpalakumudapadmakiñjalkaḥ sāṅgrāhikaraktapittapraśamanānāṁ, durālabhā pittaślēṣmapraśamanānāṁ,gandhapriyaṅguḥ śōṇitapittātiyōgapraśamanānāṁ, kuṭajatvak ślēṣmapittaraktasāṅgrāhikōpaśōṣaṇānāṁ,kāśmaryaphalaṁ raktasāṅgrāhikaraktapittapraśamanānāṁ, pr̥śniparṇīsāṅgrāhikavātaharadīpanīyavr̥ṣyāṇāṁ, vidārigandhā vr̥ṣyasarvadōṣaharāṇāṁ, balāsāṅgrāhikabalyavātaharāṇāṁ, gōkṣurakō mūtrakr̥cchrānilaharāṇāṁ,hiṅguniryāsaśchēdanīyadīpanīyānulōmikavātakaphapraśamanānām, amlavētasōbhēdanīyadīpanīyānulōmikavātaślēṣmaharāṇāṁ, yāvaśūkaḥ sraṁsanīyapācanīyārśōghnānāṁ,takrābhyāsō grahaṇīdōṣaśōphārśōghr̥tavyāpatpraśamanānāṁ, kravyānmāṁsarasābhyāsōgrahaṇīdōṣaśōṣārśōghnānāṁ, kṣīraghr̥tābhyāsō rasāyanānāṁ, samaghr̥tasaktuprāśābhyāsōvr̥ṣyōdāvartaharāṇāṁ, tailagaṇḍūṣābhyāsō dantabalarucikarāṇāṁ, candanaṁdurgandhaharadāhanirvāpaṇalēpanānāṁ, rāsnāguruṇī śītāpanayanapralēpanānāṁ, lāmajjakōśīraṁdāhatvagdōṣasvēdāpanayanapralēpanānāṁ, kuṣṭhaṁ vātaharābhyaṅgōpanāhōpayōgināṁ, madhukaṁcakṣuṣyavr̥ṣyakēśyakaṇṭhyavarṇyavirajanīyarōpaṇīyānāṁ, vāyuḥ prāṇasañjñāpradānahētūnām,agnirāmastambhaśītaśūlōdvēpanapraśamanānāṁ, jalaṁ stambhanīyānāṁ,mr̥dbhr̥ṣṭalōṣṭranirvāpitamudakaṁ tr̥ṣṇācchardyatiyōgapraśamanānām,atimātrāśanamāmapradōṣahētūnāṁ, yathāgnyabhyavahārō'gnisandhukṣaṇānāṁ, yathāsātmyaṁcēṣṭābhyavahārau sēvyānāṁ, kālabhōjanamārōgyakarāṇāṁ, tr̥ptirāhāraguṇānāṁ,vēgasandhāraṇamanārōgyakarāṇāṁ, madyaṁ saumanasyajananānāṁ, madyākṣēpōdhīdhr̥tismr̥tiharāṇāṁ, gurubhōjanaṁ durvipākakarāṇām, ēkāśanabhōjanaṁ sukhapariṇāmakarāṇāṁ,strīṣvatiprasaṅgaḥ śōṣakarāṇāṁ, śukravēganigrahaḥ ṣāṇḍyakarāṇāṁ,parāghātanamannāśraddhājananānām, anaśanamāyuṣō hrāsakarāṇāṁ, pramitāśanaṁ karśanīyānām,ajīrṇādhyaśanaṁ grahaṇīdūṣaṇānāṁ, viṣamāśanamagnivaiṣamyakarāṇāṁ, viruddhavīryāśanaṁninditavyādhikarāṇāṁ, praśamaḥ pathyānāṁ, āyāsaḥ sarvāpathyānāṁ, mithyāyōgō vyādhikarāṇāṁ,rajasvalābhigamanamalakṣmīmukhānāṁ, brahmacaryamāyuṣyāṇāṁ,paradārābhigamanamanāyuṣyāṇāṁ, saṅkalpō vr̥ṣyāṇāṁ, daurmanasyamavr̥ṣyāṇām,ayathābalamārambhaḥ prāṇōparōdhināṁ, viṣādō rōgavardhanānāṁ, snānaṁ śramaharāṇāṁ, harṣaḥprīṇanānāṁ, śōkaḥ śōṣaṇānāṁ, nivr̥ttiḥ puṣṭikarāṇāṁ, puṣṭiḥsvapnakarāṇām, atisvapnastandrākarāṇāṁ,sarvarasābhyāsō balakarāṇām, ēkarasābhyāsō daurbalyakarāṇāṁ, garbhaśalyamāhāryāṇām,ajīrṇamuddhāryāṇāṁ, bālō mr̥dubhēṣajīyānāṁ, vr̥ddhō yāpyānāṁ, garbhiṇītīkṣṇauṣadhavyavāyavyāyāmavarjanīyānāṁ, saumanasyaṁ garbhadhāraṇānāṁ, sannipātōduścikitsyānām, āmō viṣamacikitsyānāṁ, jvarō rōgāṇāṁ, kuṣṭhaṁ dīrgharōgāṇāṁ, rājayakṣmārōgasamūhānāṁ, pramēhō'nuṣaṅgiṇāṁ, jalaukasō'nuśastrāṇāṁ, bastistantrāṇāṁ,himavānauṣadhibhūmīnāṁ, sōma ōṣadhīnāṁ, marubhūmirārōgyadēśānām, anūpō'hitadēśānām,nirdēśakāritvamāturaguṇānāṁ, bhiṣak cikitsāṅgānāṁ, nāstikōvarjyānāṁ, laulyaṁ klēśakarāṇām,anirdēśakāritvamariṣṭānāṁ, anirvēdō vārtalakṣaṇānāṁ, vaidyasamūhō niḥsaṁśayakarāṇaṁ, yōgōvaidyaguṇānāṁ, vijñānamauṣadhīnāṁ, śāstrasahitastarkaḥ sādhanānāṁ, sampratipattiḥkālajñānaprayōjanānām, avyavasāyaḥ kālātipattihētūnāṁ, dr̥ṣṭakarmatā niḥsaṁśayakarāṇām,asamarthatā bhayakarāṇāṁ, tadvidyasambhāṣā buddhivardhanānām, ācāryaḥ śāstrādhigamahētūnām,āyurvēdō'mr̥tānāṁ, sadvacanamanuṣṭhēyānām, asadgrahaṇaṁ sarvāhitānāṁ, sarvasannyāsaḥsukhānāmiti॥40॥",
+      "transliteration_generated": false,
+      "english": "In addition to the above mentioned food articles, the table below provides a ready reference of key food articles and Ayurvedic therapies and their superior qualities:\n1. Food (anna) | Sustenance of life (Vrittikara)\n2.Water (udaka) | Production of soothing effect/refreshing agent (ashwaskara)\n3.Wine (sura) | Dispelling fatigue/wine among acopics(shramahara)\n4.Milk (ksheera) | Invigorating/vitilizers (jivaniya)\n5.Meat (mamsa) | Nourishing (brihmana)\n6.Meat soup (mamsa rasa) | Refreshing/Demulcents (Tarpana)\n7.Salt (lavana) | Appetizers (ruchikaraka) for taste\n8.Sour things (amla rasa) | Tasty medication for the heart (hridya)\n9.Meat of chicken (kukkuta mamsa) | Strength promoting (balya)\n10.Semen of crocodile (''nakraretasa'') | Having aphrodisiac action/virility enhancers (vrishya)\n11.Honey (madhu) | Alleviating kapha and pitta (shlesma pitta prashamana)\n12.Ghee (ghrita) | Alleviating vata and pitta (vata pitta prashamana)\n13. Sesame oil ( tila taila) | Alleviating vata and kapha (vata shleshmana prashamana)\n14. Emesis (vamana) | Eliminating kapha (shlesmahara)\n15.Purgation (virechana) | Eliminating pitta (pittahara)\n16.Enema (basti) | Eliminating vata(vatahara)\n17.Fomentation/sudation (sweda) | Bringing about smoothness in body/soften the body(mardavakara)\n18.Exercise (vyayama) | Bringing about firmness/stability (sthairyakara)\n19.Alkalies (kshara) | Causing impotency/impair manhood (punsatvopaghata)\n20.Tinduka (Diospyros Peregrina Gurke) | Bringing about deliciousness in non-dietetic food articles. The false mangosteen among appetizers (annadravyaruchikara)\n21.Unripe Kapittha (FeroniaLimonia Swingle) or unripe wood apple | Producing harmful effect on throat (akanthyanam)\n22.Ghee of sheep milk (Avika sarpi) | Producing bad effect on heart/Non cardials (ahridryakara)\n23.Goat milk (ajaksheera) | Producing wholesome and galactogoque effect, and curing consumption, and raktapitta (A disease characterized by bleeding from different part of body)\n24.Sheep milk (aviksheera) | Vitiating kapha and pitta (shleshmana pitta janana)\n25.Buffalo milk (mahishi ksheera) | Inducing sleep (swapna janana)\n26.Immature (incompletely formed) curd (mandak dadhi) | Obstructing channels of circulation/viscidifying agents (abhishyandakara)\n27.Food Prepared of boiled Job's tears/gavedhuka [Tritium aestivum Linn.] | Emaciating/depleters (karshaniya)\n28.Food prepared of boiled uddalaka (Paspalum scrobiculatum) | Drying/reduces unctuous element in body (virukshaniya)\n29.Sugarcane (ikshu) | Produces diuresis / increases quantity of urine (mutrajanana)\n30.Barley (yava) | Increasing quantity of feces (purishajanana)\n31.Jambu [Syzygium cumini skeels] | Aggreviating vata (vata janana)\n32.Shashkuli (type of pastry) (or oils) | Provoke kapha and pitta (shleshma pitta janana)\n33.Kulattha (Dolichos biflorus Linn) or horse gram | Causes amlapitta (acid dyspepsia)\n34.Masha (Phaseolous radiates Linn or black gram) | Increase of kapha and pitta(shleshmana pitta janana)\n35.Fruit of madana [Randiadumetorun Lam.] or emetic Nut | Used in emesis, and corrective and unctuous enema (Vamana asthapanaanuvasanopayogi)\n36.Trivrita [Operculina turpethum R.B.] or turpeth | Causes easy purgation (sukha virechana)\n37.Aragvadha [Cassia fistula Linn] | Causes mild purgation (mridu virechana)\n38.Milk of Snuhi [Euphorbia nerifolia Linn.] thorny milk hedge plant | Causing strong purgations (tikshna virechana)\n39.Apamarga [Achyranthes aspera Linn.] Rough chaff | Eliminating doshas from head/these are errhines (shiro virechana)\n40.Vidanga [Embelia ribes Bur M.F.] | Killing parasites/among all Anthelmintics (krimighna)\n41.Shirisha [Albizzia lebbeck Benth.] | Produces antitoxic effects/among all antidotes (vishaghna)\n42.Khadira [Acacia catechu Willd.] | Curing obstinate skin desease including leprosy/dermic remedics (kushtaghna)\n43.Rasna [Pluchea lanceolata Oliver and Hiern] | Alleviating vata (vatahara)\n44.Amalaka [Emblica offiinalis Gaern] or Emblic Myrobalan | Anti-ageing / causing rejuventation (vaya sthapana)\n45.Haritaki [Terminalia Chebula] or Chebulic Myrobalan | Producing wholesome effect (pathya)\n46.Root of Eranda [Ricinus communis Linn] or castor oil | Increasing virility and alleviating vata (vrishya vatahara)\n47.Root of pippali [Piper longum Linn] or long pepper | Digestive stimulant, carminative, relieves abdominal distension (Deepaniya pachaniya anahprasamana)\n48.Root of chitraka [Plumbago Zeylanica] or white flowered lead wort | Promotes digestion, carmination,inflammation in anal region, curing of piles, subside colic pain [Deepaniya pachaniya gudashotha arshashula haranam]\n49.Pushkaramula [Inula racemosa] or orris root | Curtive of hiccups, dyspnea, pleurodynea, cough (Hikka shwasa kasa parshvashulahara)\n50.Musta [Cyperus rotundus Linn.] or Nut grass | Causing astringent effect, promoting digestion & carmination (Sangrahika deepaniya pachaniya)\n51.Udichya (Pavonia adorata Willd.) or fragrant Sticky Mallow | Producing cooling effect (refrigerant), promoting digestion and carmination curing vomiting and diarrhea (Nirvapana dipaniya pachaniya chhardi atisarahara)\n52.Shyonaka [Oroxylum indicun Vent.] or free of heaven or katvanga | Causing astringent effect, digestive stimulant, digestives (Sangrahika pachaniya dipaniyanam)\n53.Ananta [Hemidesmus indicus R.B.] or Indian sarsaparilla | Causing astringent, curing raktapitta/ (Sangrahika raktapitta prashama)\n54.Guduchi [Tinospora Cordifolia miers] or amrita | Act as astringent, curative of vata, promotes digestion, curative of vitiation of kapha and blood (sangrahika vataharadipaniya shleshma shonita vibandha prashamana).\n55.Bilva [Aegle Marmelos Corr] or bael | Causing astringent effect, promote digestion, alleviating vata and kapha (sangrahika dipaniya vata kapha prashamana)\n56.Ativisha (Aconitum Heterophylum wall] or atips | Causing astringent effect, promote digestion, carmination and alleviating all the dosha or curative of all the disorders. (dipaniya pachaniya sangrahika sarvadoshaharanam)\n57.Pollens of utpala [Nymphaca alba Linn.], kumuda (a variety of utpala) and padma [Nelumbo nucifera gaertn.] or pollen of blue and white water lilies | Astringent effect, alleviating raktapitta (sangrahika raktapitta prashamana).\n58.Duralabha [Fagonia Cretica Linn.] or cretsn prickly clover | Curative of pitta and kapha (pitta shleshma prashamana)\n59.Priyangu [Callicarpa macrophylla Vahi.] or the perfumed cherry | Alleviate the plethoric condition of blood and pitta (shonita pittatiyoga prashamana)\n60.Bark of kutaja [Holarrhena antidyscenterica wall.] or kurchi bark | Among astringent and dessicant of kapha, pitta and the blood (shlesma pitta raktasangrahikopsosananam).\n61.Fruit of kashmari (Gmelina arboria) or fruit of white teak | Causing haemostasis and curing raktapitta (Rakta sangrahika raktapitta prashamana)\n62.Prishniparni (Uraria picta Desv.) or painted leaved uraria | Causing astringent effect, alleviating vata and promoting digestion and virility (aphrodisiac) (sangrahika vatahara dipaniya vrishyanam)\n63.Shalaparni (Desmodium gangetium D.C.) or tick trefoil or vidarigandha | Aphrodisiac effect and alleviating all the dosha. (Vrishya sarvadoshaharanam)\n64.Bala (Sida Cordifolia Linn.) or the heart leaved sida | Having astringent effect, promoting strength, curative of vata (sangrahikopshoshananam).\n65.Gokshura (Tribulus terrestris Linn.) or the small calatrops | Curing dysuria & vata (mutrakrichchra anilahara)\n66.Extract of hingu (Ferula narthex Boiss) or asafetida | Causing excision or split up the morbid humours, digestive stimulant corrective of perislalsis or downword movement of vata. Alleviates of vata and kapha (chedaniya dipaniya anulomika vata kapha prashamananam)\n67. Amlavetasa (Rheum emodi wall.) | Causing purgation (laxatives) digestive stimulant, corrective of peristalsis and curative of vata and kapha (bhedaniya dipaniya anulomika vata shleshman haranam).\n68. Yavasukah (barley ash) | Having laxative effect causing carmination, curing piles, (stramsana pachana arshoghna)\n69.Habitual use of buttermilk (Takrabhyasa) | Curing grahani (gastrointestinal disorders) oedema, piles, and complication due to improper administration of oleation therapy) (grahanidosha shopha arshoghritvyapatprasaman)\n70.Habitual use of meat soup of carnivorous animal (kravyad Mamsa rasaabhyas) | Curing Grahani (gastrointestinal disorders) (or curing of assimilation disorders, consumption and piles (grahanidosha shosha arshoghnanam)\n71.Habitual use of milk & ghee (kshiraghritabhyasa) | Causing rejuvenation (vitilizers) (rasayananam)\n72.Habitual use of diet consisting of equal part of ghee and roasted corn flour (samaghrutasaktuprashabhyas) | Promoting virility (seminiferous) and cures misperistalsis (vrishya udavartaharanam)\n73.Habitual gargling with tila oil (taila gandusha abhyas | Promoting taste of food and strength of teeth. (danta bala ruchikaranam)\n74.Application of sandlewood paste | Removes foul odour and removes burning sensation of body (durgandhahar daha nirvapanlepananam)\n75.Application of rasna (Pluchea lenciolata Oliver and Hiern.) or Indian groundsel and aguru [Aquilaria agalocha Roxb.) in ointment form or eagle wood | Application of these dispel coldness of body (shita panayanpralepananam).\n76. Lamajjaka or geranium grass (Cymbopogon Jivarancusa Schult) and ushira (Vetiveria Zizanioides Nash.) or cus-cus | Cures burning sensation skin deseases and sweating (daha tvaga dosha swedapanayan).\n77.Massage and poultice of kushtha (Saussurea lappa C.B. Clarke) | Alleviating vata (Vatahara) and useful in unctions and poultices (vatahara abhyangopanahopayoginan)\n78.Madhuka (Glycyrrhiza glabra Linn.] or liquorice | Beneficial for eye, virility, the hair, throat, completion and promote pigmentation and Healing (cakshushya vrishya keshya kanthya varnya viranjaniya)\n79.Fresh air (vayu) | Restores animation and consciousness (or gives life) (pranasajna pradana hetunam)\n80.Heat (agni) | Curative of ama disorder (or curing indigestion), stiffness, chill, colic pain and shivering (ama stambha shita shulodvepana prashamana)\n81.Water (jala) | Produces astringent effect (stambhaniyanam)\n82.Water with a hot clod of earth plunged therein (Mrud bhrushta loshtra nirvapit udaka) | Alleviates acute attack of thirst and vomiting (trishna chhardi atiyoga prashaman)\n83.Intake of food in excess quantity (Atimatrashana) | Causes serious indigestion or inductive ama disorders (Amapradosha hetunam)\n84.Intake of food according to power of digestion (yatha agnya abhyavahara) | Promoting digestion (agni sandhukshnanam)\n85.Wholesome diet and regimen (Yatha satmya cheshtbhyavahara) or eating and working in conformity to one's constitution | Worth adopting regimen or among good practices (sevyanam)\n86.Intake of food in time (kalabhojana) | Healthy practices or promote health (arogyakaranam)\n87.Contentment or satisfaction (trupti) | Qualities of food or properties of food (ahara gunanam)\n88.Suppression of natural urges (Vegasandharana) | Unhealthy practices or causes ill health (anarogyakaranam)\n89.Wine (madya) | Exhilerating (saumanasyajananam)\n90.Intoxication due to excessive drinking (madyaakshepa) | Causes loss of intelligence, patience and memory (resolution) (dhi dhriti smriti haranam)\n91.Heavy food eating (guru bhojana) | Causes indigestion or misdigestion (durvipaka)\n92.Intakeof food only once in 24 hours (ekashanbhojana) | Bringing about happiness or that conduce to easy digestion and assimilation (sukha parinama karanam)\n93.Excessive indulgence in sexual act (strishva atiprasanga) | Causing consumption (shoshakaranam)\n94.Suppression of urge of seminal ejaculation (shukraveganigraha) | Causing impotency (shandhyakaranam)\n95.The sight of a slaughtering place (paraghatanam) | That destroy the inclination for food or causing aversion for food (anna ashraddhajanan)\n96.Fasting or abstinence from food (anashana) | That tend to curtail life or reduces longevity (ayusho hrasakaranan)\n97.Under eating or intake of food in reduced quantity (pramitashanam) | That tend to reduce a person or causing emaciation (karshaniyanam)\n98.Predigestion meal or intake of meal before the digestion of previous meal (ajirna adhyashana) | Induces the assimilation disorder or causes impairement of grahani (grahani dushana)\n99.Intake of irregular meal (vishamashana) | Causing irregularity in digestive power (agnivaishamyakaranam)\n100.Intake of food having mutually contradictory property or antagonostic property (viruddha viryashana) | Leads to eight censurable diseases\n(nindita vyadhikaranam)\n101.Self restraint or tranquility (prashamah) | That are wholesome or healthy regimen (pathyanam)\n102.Exertion/straining on self (ayasa) | Unwholesome/unhealthy regimen (sarva apathyanam)\n103.Wrong indulgence/improper utilization (of object of sense) (mithya yoga) | Generate diseases (Vyadhikaranam)\n104.Sex with a menstruating woman (rajaswala abhigamana) | That is inauspiscious (alaksmimukhanam)\n105.Celibacy/continence (brahmacharya) | Promote longevity (ayushyanam)\n106.Adultery (paradara abhigamana) | Reducing longevity (anayushyanam)\n107.Determnation (sankalpa) | Aphrodisiacs/virility enhancer (vrushyanam)\n108.Unhappiness/Disgust (daurmanasya) | Loss of virility (avrushyanam)\n109.Strenuous efforts exceeding the limit's of one's own capacity (ayathabalamarambha) | Shortening of lifespan (pranoparodhinam)\n110.Grief (vishada) | Aggravation of diseases (rogavardhananam)\n111.Bath (snana) | Removes fatigue (shramaharanam)\n112.Cheerfulness/joy (harsha) | Gives delight (prinananam)\n113.Worrry/grief (shoka) | Emaciating/wasting (shoshananam)\n114.Nourishment (pushti) | Causing good sleep (swapnakaranam)\n115.Excessive sleep (atiswapna) | Causing drowsiness (tandrakaranam)\n116.Detachment/inactivity (nivrutti) | Promote corpulence/nourishing (pushtikaranam)\n117.Regular intake of diet of all taste/habitual use of food (sarvarasa abhyasa) | Promote strength (balakaranam)\n118.Regular intake of food having only one taste (eka rasabhyas) | Causing weakness (daurbalyakaranam)\n119.Dead or obstructing foetus (garbhashalya) | Required to be extracted (aharyanam)\n120.Indigestion (ajirna) | Requiring to be expelled out (by emesis) (uddharyanam).\n121.Child/infant (bala) | Requires mild drug/medicatives (mrudu bheshajiyanam)\n122.Old person (vriddha) | Who requires palliative treatment (yapyanam)\n123.Pregnant woman (garbhini) | Requiring abstinence from the intake of strong medicines, resorting to sexual act and excess physical exercise (tikshna aushadha vyavaya vyayama varjaniyanam)\n124.Happiness or cheerful spirit (saumanasya) | Helping retention of conception (garbhadharanam).\n125.Disease due to vitiation of all the three dosha (sannipata) | Causing difficulty in cure (dushchikitsya)\n126.Poisining due to amavisham (Product of improper Metabolism) and digestion | Causing incurable disease or irremediable (achikitsya)\n127.Fever (jwara) | Important disease (roganam)\n128.Kushtha or dermatosis (Obstinate skin disease including leprosy (kushtha) | Among chronic disease (dirgharoganam)\n129.Rajayakshma (pthisis) | Combination of diseases or among syndrome of disease (rogasamuhanam)\n130.Prameha (obstinate urinary disorder including diabetis mellitus) | Among relapsing diseases (anushamginam)\n131.Leech (jalauka) | Auxilliary surgical devices (anushastranam)\n132.Enema (basti) | Among those requiring practical technique or elimination therapies(tantranama)\n133.The Himalayas (Himvanaushadhi) | Habitats of medicinal plant (bhuminam)\n134.Soma | Among herbs (aushadhinama)\n135.Desert/ arid region (marubhumi) | Among sanatoria or healthy places (arogya deshanam)\n136.Marshy land or wet region (anupa) | Among unhealthy places (Ahita deshanam).\n137.Compliance with the instruction of the physician (Nirdeshakaritva) | Qualities of patients (Aturagunanam)\n138.Physician (Bhishak) | Among factors of therapeutics or Among aspects of treatment (chikitsa anganam)\n139.An atheist/disbiliever (nastika) | Among those who are to be avoided/boycott (varjyanam)\n140.Greed or yielding to temptation (laulya) | Troublesome practices or causes mortification (klesha karanam)\n141.Disobedience to the instruction of physician (Anirdeshakaritva) | Bad prognostic sign. (Arishtanam)\n142.Self confidence or zest for life (anirveda) | Signs of recovery or among attributes of health (vartalakshananam)\n143.An assemblage of physicians (vaidyasamuha) | Helps to resolve doubts (nihsamshaya karanam)\n144.Sense of propriety or practical skill (yoga) | Among qualities of physician (vaidyagunanam)\n145.Applied scientific knowledge or proper understanding (vijnanam) | In pharmacology or therapeutic devices (aushadhinam).\n146.Reasoning based on scriptures (shastra sahitatarka) | Among mean of knowledge or devices for success (sadhananam)\n147.Presence of mind or sense of propriety (sampratipatti) | Among the result accruing from a knowledge of time or timely grasp of situation (Kalajnanaprayojananam)\n148.Inaction or Indolence (Adhyavasaya) | Among the causes of procrastination or waste of time (kalatipattihetunam)\n149.Practical experience (drushta karmata) | Among those that resolve doubts (nihsamshayakaranam)\n150.Incapability/Incompetency (asamarthata) | Terrifying factors/phobia creating factors (bhayakaranam)\n151.Clinical seminars/discussion (tadvidyasambhasha) | Increasing wisdom or that broaden one's understanding (buddhivardhananam)\n152.The teacher/preceptors (acharya) | Who helps in the acquisition of learning or providing scriptural knowledge (shastradhigamahetunam)\n153. Knowlwdge of Ayurveda (Science of living being) | Among elixirs or bringing about immortality (Amrutanam)\n154.Good percepts or words of noble person (sadvachana) | Among those that deserve to be practised or requiring to be complied with (anushtheyanam)\n155.Words of wicked or misunderstanding (asadgrahana) | Leading to harmful result or that is injurious (sarva ahitanam)\n156.An absolute detachment from action or renunciation of all thing (sarva sanyasa) | Giving happiness (sukhanam)",
+      "english_source": "carakaonline",
+      "english_alt": "Again we shall describe the main actions of drugs aud the substances producing those effects predominantly. They are:-Food is the foremost among those that sustain life; water among those that are refreshing agents; wine among acopics; milk among vitalizers; flesh among roborants; meat-juice among demulcents; salt among appetizers; acid juices (fruit etc.) among cordials; the flesh of the cock or hen among promoters of strength; the semen of the alligator among virilifics; honey among those that are curative of Kapha and Pitta; ghee among those that allay Vata and Pitta; the oil of til among those that allay Vata and Kapha; the procedure of emesis among those that allay Kapha; purgation among those that allay Pitta; enema among those that allay Vata; sudation among those that soften the body; exercise among those that make for firmness of the body; alkali among those that impair manhood; (the false mangosteen among appetizers); the unripe wood-apple among those that are non-cordials; the milk of the goat among those that are curative of consumption, galactagogue,homologatory, hemostatic and curative of hemothermia; sheep's milk among those that provoke Kapha and Pitta; buffalo's milk among those that induce sleep; immature curds among delaying factors of digestion, food made up of boiled job's tears among depleters; food made up of boiled Uddalaka [uddālaka] grain among those that reduce the unctuous element in the body; the juice of the sugar-cane among those that increase the quantity of urine; barley among those that-increase the quantity of feces; the jambul fruit among those that provoke Vata; Shashkuli [śaṣkuli] coils among those, that provoke Kapha and Pitta; the horse-gratis among those that cause acid dyspepsia; the black gram among those that cause the increase of Kapha and pitta.\n\nThe emetic nut among articles used in emesis and corrective and unctuous enemata; the turpeth among those that are easeful purgatives, the purging cassia among those that are mild purgatives; the milk of the thorny milk-hedge plant among those that are strong purgatives; the rough chaff among those that are errhines; the embelia among the anthelmintics; the Shirisha [śirīṣa] among antidotes; the catechu among dermic remedies; Indian groundsel among those that are curative of Vata; the emblic myrobalan among those that are rejuvenators; the chebulic myrobalan among wholesome articles; the root of the castor-oil plant among those that promote virility and alleviate Vata; the root of long pepper among digestive stimulants, that are digestive and curative of constipation; the root of white-flowered lead-wort among digestive stimulants, digestives and curatives of appetite and digestion, and curatives of proctitis, piles and colic; orris root among those that are curative of hiccup, dyspnea and pleurodynea; the nut-grass among those that are astringent and digestivestimulants and digestives; fragrant stickly mallow among those that are refrigerant digestive-stimulants, digestives and curatives of vomiting and diarrhea; the tree of heaven among those that are astringent, digestive-stimulant and digestive. Indian sarsaparilla among those that are astringent and curative of hemothermia; guduch among those that are astringent, curative of Vata, digestive-stimulant and curative of inspissation of Kapha and blood; the bael among those that are astringent, digestive-stimulant, and curative of Vata and Kapha; the atees among those that are digestive stimulants, digestives, astringents and curatives of all disorders; the pollen of the blue and the white water lilies among those that are astringent and curtives [curatives?] of hemothermia; the cretan prickly clover among those that are curative of Pitta and Kapha; the perfumed cherry among those that alleviate the plethoric condition of blood and Pitta; the kurchi bark among astringents and desiccants of Kapha, Pitta and the blood; the fruit of the white teak among hemostatics and curatives of hemothermia; the pained-leaved uraria among those that are astringents, sedatives of Vata, digestive-stimulants and aphrodisiacs; the ticktrefoil among aphrodisiacs and curatives of all disorders; the heartleaved sida among astringents, promoters of strength and curatives of Vata.\n\nThe small caltrops among those that are curative of dysuria and Vata; the asafoetida among those that split up the morbid humors, that are digestive-stimulants and correctives of peristalsis and are alleviatives of Vata and Kapha. The Amlavetasa [āmlavetasa] among those that are laxatives, digestive-stimulants. correctives of peristalsis and curatives of Vata and Kapha; the barley-ash among those that are laxatives, digestives and curatives of piles; the habitual use of buttermilk among those that are curative of the assimilation-disorder, edema and piles and complications due to wrongful use of ghee; the habitual use of the meat-juice of carnivorous animals among those curative of the assimilation-disorders, consumption and piles; the habitual use of milk and ghee among those that are vitalizers; the habitual use of a diet consisting of equal parts of ghee and roasted corn-flour among those that are seminiferous and curative of misperistalsis; the habitual gargling with til oil among those that increase the sense of taste and the strength of the teeth; the paste of sandal among applications that remove fetor and are alleviative of burning; the Indian groundsel and eagle-wood among applications that dispel the coldness of the body; geranium grass and cuscus among applications that alleviate burning, skin affections and sweating; the costus among those that are curative of Vata and useful in inunctions and poultices; the liquorice among those that are beneficial for the eyes virility, the hair, the threat, the complexion, pigmentation and are promotive of healing; air among those that restore animation and consciousness; heat among those that are curative of chyme-disorders, stiffness, chill, colic and shivering; water among astringents; the water in which a heated clod of earth has been quenched is the foremost among those that are alleviative of excessive thirst and excessive vomiting; over-eating among those that are inducive of chyme-disorders; eating according to one's digestive capacity among those that are stimulative of the gastric fire; eating and working in conformity to one's constitution among good practices; timely eating among those that promote health; the giving of satisfaction among the properties of food;\n\nThe suppression of natural urges among those that are causative of ill-health; wine among those that cause exhilaration; intemperate indulgence. in wine among those that impair understanding, resolution and memory; heavy eating among those that give rise to misdigestion; eating one meal in the day among those that coduce[?] to easy digestion and assimilation; excessive indulgence in sex among those that cause consumption; the constant suppression of seminal ejaculation among those that cause emasculation; the sight of a slaughtering place among those that destroy the inclination for food; abstinence from food among those that tend to curtail life; under eating among those that tend to reduce a person; predigestion-meal among those that induce the assimilation disorders; irregular eating among those that cause irregularity of gastric fire; the eating of foods of antagonistic potency among those that lead to censurable diseases; self-restraint among those that are wholesome; over-straining oneself among those that are unwhole some; wrong indulgence among those that are generative of diseases\n\nCohabitation with a woman in her menses among those that are inauspicious; continence among those that promote longevity; adultery among those that lead to the shortening of life; determination among virilifics; disgust among anti-virilifics; enterprises that are beyond one's capacity among those that are. harmful to one's life; grief among those that promote disease; bathing among those that remove fatigue; joy among those that give delight; grief among those that cause wasting; inactivity among those that tend to promote corpulence; corpulence among those that induce sleep; excessive sleep among those that give rise to torpor, the habitual use of food containing all the tastes among those that promote strength; the habitual indulgence in only one taste among those that cause weakness.\n\nA dead fetus among those that require to be extracted; a waning digestion among those that require to be stimulated; an infant among those that require mild medications; an old man among those who require palliative treatment; a pregnant woman among those that should be spared strong medication, sex-act and exercise; cheerful spirits among things that help to retain conception in women; the simultaneous provocation of all the three humors among those that are difficult of treatment; the chyme-toxemia among those that are irremediable; the fever among diseases; dermatosis among chronic diseases; consumption among the syndromes of diseases; anomalies of the urinary secretion among relapsing diseases; leeches among those that are auxiliaries to surgical instruments; enemata among those requiring practical technique;\n\nthe Himalayas are the foremost among the habitats of medicinal Herbs; Soma among herbs; an arid country among sanatoria; a wet country among insalubrious regions; obedience to the physician's direction among the virtues of a patient; the physician among the factors of therapeutics, the disbelievers among those who are to be avoided; yielding to temptation among those that cause mortification; the disobedience of the patient among fatal prognostic symptoms; zest for life among attributes of health; an assemblage of physicians among those that help to resolve doubts; practical skill among the qualities of a physician; applied scientific knowledge in pharmacology; reason supported by scripture among the means of knowledge; a sense of propriety among the results accruing from a knowledge of time; indolence among the causes of procrastination; practical work and observation among those that dispel doubts; incompetence among the causes of fear; clinical discussions among those that help to broaden one's understanding; the teacher among those who help one in the acquisition of learning; the Science of Life among those that deserve to be practised; a misunderstanding among those that are injurious; and the renunciation of all things among those that give happiness.\nHere are verses again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "40"
+        ],
+        "wisdomlib": [
+          "40-1",
+          "40-2",
+          "40-3",
+          "40-4",
+          "40-5",
+          "40-6",
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 2284
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v041-041",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 41,
+      "verse_label": "41",
+      "section": "Agrya samgraha (collections of best food articles, factors and drugs in various conditions)",
+      "sanskrit": "भवन्ति चात्र-\nअग्र्याणां शतमुद्दिष्टं यद्द्विपञ्चाशदुत्तरम्।\nअलमेतद्विकाराणां विघातायोपदिश्यते॥४१॥",
+      "transliteration": "bhavanti cātra-\nagryāṇāṁ śatamuddiṣṭaṁ yaddvipañcāśaduttaram।\nalamētadvikārāṇāṁ vighātāyōpadiśyatē॥41॥",
+      "transliteration_generated": false,
+      "english": "Thus, it is said -\nThe foremost in their class, one hundred and fifty-two varieties of the best drug, regimen, etc. have been explained as enumerated above. These are sufficient for guiding treatment of various diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "The foremost of their kinds numbering a hundred and fifty two which have been enumerated above, are pronounced to be sufficient for curing all disorders.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41"
+        ],
+        "wisdomlib": [
+          "41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v042-044",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 44,
+      "verse_label": "42-44",
+      "section": "Use in therapeutics",
+      "sanskrit": "समानकारिणो येऽर्थास्तेषां श्रेष्ठस्य लक्षणम्।\nज्यायस्त्वं कार्यकर्तृत्वे वरत्वं चाप्युदाहृतम्॥४२॥\nवातपित्तकफानां च यद्यत् प्रशमने हितम्।\nप्राधान्यतश्च निर्दिष्टं यद्व्याधिहरमुत्तमम्॥४३॥\nएतन्निशम्य निपुणं चिकित्सां सम्प्रयोजयेत्।\nएवं कुर्वन् सदा वैद्यो धर्मकामौ समश्नुते॥४४॥",
+      "transliteration": "pathyaṁ pathō'napētaṁ yadyaccōktaṁ manasaḥ priyam।\nyaccāpriyamapathyaṁ ca niyataṁ tanna lakṣayēt॥45॥\nmātrākālakriyābhūmidēhadōṣaguṇāntaram ।\nprāpya tattaddhi dr̥śyantē tē tē bhāvāstathā tathā॥46॥\ntasmāt svabhāvō nirdiṣṭastathā mātrādirāśrayaḥ।\ntadapēkṣyōbhayaṁ karma prayōjyaṁ siddhimicchatā॥47॥",
+      "transliteration_generated": false,
+      "english": "Thus,this chapter provided a detailed list of dietary preparations and therapies having superior qualities that keep a person healthy. The most effective medicines to pacify vata, pitta and kapha are described. A skillful physician should prescribe the right dietary regimen and therapy after gaining a thorough understanding of the qualities of these articles. Only then does he attain his dharma(duties) and kama(all desires)",
+      "english_source": "carakaonline",
+      "english_alt": "With regard to things that produce the same or similar results, the characteristics of the best among drugs having similar action as well as that which is the worst, and the main actions of drugs and the best of drugs productive of those effects have also been illustrated.\n\nWhatever is most efficacious in allaying the discordance of Vata, Pitta and Kapha has been laid dawn; likewise, whatever is best as a remedy in disease-conditions has also been laid down in the main.\n\nHaving paid heed to these instructions, the skilful man should prescribe the treatment. Acting thus, the physician enjoys constantly both the merits of virtue as well as worldly desires.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42-44"
+        ],
+        "wisdomlib": [
+          "42",
+          "43",
+          "44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 63
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v045-047",
+      "pada": null,
+      "verse_start": 45,
+      "verse_end": 47,
+      "verse_label": "45-47",
+      "section": "Pathya (wholesome regimen)",
+      "sanskrit": "पथ्यं पथोऽनपेतं यद्यच्चोक्तं मनसः प्रियम्।\nयच्चाप्रियमपथ्यं च नियतं तन्न लक्षयेत्॥४५॥\nमात्राकालक्रियाभूमिदेहदोषगुणान्तरम् ।\nप्राप्य तत्तद्धि दृश्यन्ते ते ते भावास्तथा तथा॥४६॥\nतस्मात् स्वभावो निर्दिष्टस्तथा मात्रादिराश्रयः।\nतदपेक्ष्योभयं कर्म प्रयोज्यं सिद्धिमिच्छता॥४७॥",
+      "transliteration": "pathyaṁ pathō'napētaṁ yadyaccōktaṁ manasaḥ priyam।\nyaccāpriyamapathyaṁ ca niyataṁ tanna lakṣayēt॥45॥\nmātrākālakriyābhūmidēhadōṣaguṇāntaram ।\nprāpya tattaddhi dr̥śyantē tē tē bhāvāstathā tathā॥46॥\ntasmāt svabhāvō nirdiṣṭastathā mātrādirāśrayaḥ।\ntadapēkṣyōbhayaṁ karma prayōjyaṁ siddhimicchatā॥47॥",
+      "transliteration_generated": false,
+      "english": "The dietary articles and activities that do not adversely affect the body systems and are liked by the mind are regarded as pathya (wholesome). Likewise, dietary articles and activities that adversely affect the body system and are disliked by the mind are regarded as unwholesome. This is, however, not a cardinal rule, and food articles and drugs do have a variety of effects depending on the dosage, time, mode of preparation, geographical location, the body constitution of the patient, and dosha.\nHence, the physician who desires success in treatment shall consider effects of the natural properties of drugs and dietary articles, as well as the usage patterns associated with such articles.",
+      "english_source": "carakaonline",
+      "english_alt": "That is the wholesome regimen which does not impair the bodysystem and which is pleasing to the mind. That which is not pleasing is the unwholesome regimen. This should not be regarded as an invariable rule.\n\nThis or that factor, by reason of variation in effects due to measure, time, mode of preparation, habitat of the drug, bodily constitution, and morbid humor, shows itself either as wholesome or unwholesome condition.\n\nHence it is that we have described the innate nature of substances and their dependence far their wholesome effect etc. on measure and the rest. Accordingly, one who desires success should devise treatment with due consideration of both these factors.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "45-47"
+        ],
+        "wisdomlib": [
+          "45",
+          "46",
+          "47"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 111
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v048-048",
+      "pada": null,
+      "verse_start": 48,
+      "verse_end": 48,
+      "verse_label": "48",
+      "section": "Agnivesha's query regarding asava (self generated fermented alcoholic beverages)",
+      "sanskrit": "तदात्रेयस्य भगवतो वचनमनुनिशम्य पुनरपि भगवन्तमात्रेयमग्निवेश उवाच-\nयथोद्देशमभिनिर्दिष्टः केवलोऽयमर्थो भगवता श्रुतश्चास्माभिः।\nआसवद्रव्याणामिदानीमनपवादं लक्षणमनतिसङ्क्षेपेणोपदिश्यमानं शुश्रूषामह इति॥४८॥",
+      "transliteration": "tadātrēyasya bhagavatō vacanamanuniśamya punarapi bhagavantamātrēyamagnivēśa uvāca-\nyathōddēśamabhinirdiṣṭaḥkēvalō'yamarthō bhagavatā śrutaścāsmābhiḥ।\nāsavadravyāṇāmidānīmanapavādaṁ lakṣaṇamanatisaṅkṣēpēṇōpadiśyamānaṁ śuśrūṣāmaha iti॥48॥",
+      "transliteration_generated": false,
+      "english": "Having listened to this above statement of the Lord Atreya, Agnivesha once again asked Lord Atreya, \"O Lord, this subject has been dealt with exhaustively as proposed and we have followed it too. Now we would like to hear from you a detailed and precise description of the ingredients that get into asava (alcoholic) preparations.\"",
+      "english_source": "carakaonline",
+      "english_alt": "Having listened to this statement of the worshipful Atreya, Agnivesha asked the worshipful teacher once again. \"This subject has been dealt with exhaustively as proposed by your worship, and we too, have followed it diligently.\n\nNow, we desire to listen to an unexceptionable description of spirituous beverages given by your reverence in not too brief a manner.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "48"
+        ],
+        "wisdomlib": [
+          "48-1",
+          "48"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.55,
+      "notes": [],
+      "word_count": 55
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v049-049",
+      "pada": null,
+      "verse_start": 49,
+      "verse_end": 49,
+      "verse_label": "49",
+      "section": "Explanation by Atreya about asava (self generated fermented alcoholic preparation)",
+      "sanskrit": "तमुवाच भगवानात्रेयः-\nधान्यफलमूलसारपुष्पकाण्डपत्रत्वचो भवन्त्यासवयोनयोऽग्निवेश! सङ्ग्रहेणाष्टौ शर्करानवमीकाः।\nतास्वेव द्रव्यसंयोगकरणतोऽपरिसङ्ख्येयासु यथापथ्यतमानामासवानां चतुरशीतिं निबोध।\nतद्यथा-\nसुरासौवीरतुषोदकमैरेयमेदकधान्याम्लाः षड् धान्यासवा भवन्ति,मृद्वीकाखर्जूरकाश्मर्यधन्वनराजादनतृणशून्यपरूषकाभयामलकमृगलिण्डिकाजाम्बवकपित्थ-\nकुवलबदरकर्कन्धुपीलुप्रियालपनसन्यग्रोधाश्वत्थप्लक्षकपीतनोदुम्बराजमोदशृङ्गाटकशाङ्खिनीफलासवाः षड्विंशतिर्भवन्ति,विदारिगन्धाश्वगन्धाकृष्णगन्धाशतावरीश्यामात्रिवृद्दन्तीद्रवन्तीबिल्वोरुबूकचित्रकमूलैरेकादश\nमूलासवा भवन्ति,शालप्रियकाश्वकर्णचन्दनस्यन्दनखदिरकदरसप्तपर्णार्जुनासनारिमेदतिन्दुककिणिहीशमी-शुक्तिशिंशपाशिरीषवञ्जलधन्वनमधूकैः सारासवा\nविंशतिर्भवन्ति,पद्मोत्पलनलिकुमुदसौगन्धिकपुण्डरीकशतपत्रमधूकप्रियङ्गुधातकीपुष्पैर्दश पुष्पासवा भवन्ति,इक्षुकाण्डेक्ष्विक्षुवालिकापुण्ड्रकचतुर्थाः काण्डासवा भवन्ति, पटोलताडकपत्रासवौ द्वौ\nभवतः,तिल्वकलोध्रैलवालुकक्रमुकचतुर्थास्त्वगासवा भवन्ति, शर्करासव एक एवेति।\nएवमेषामासवानां चतुरशीतिः परस्परेणासंसृष्टानामासवद्रव्याणामुपनिर्दिष्टा भवति।\nएषामासवानामासुतत्वादासवसञ्ज्ञा।\nद्रव्यसंयोगविभागविस्तारस्त्वेषां बहुविधकल्पः संस्कारश्च।\nयथास्वं संयोगसंस्कारसंस्कृता ह्यासवाः स्वं कर्म कुर्वन्ति।\nसंयोगसंस्कारदेशकालमात्रादयश्च भावास्तेषां तेषामासवानां ते ते समुपदिश्यन्ते तत्तत्कार्यमभिसमीक्ष्येति॥४९॥",
+      "transliteration": "tamuvāca bhagavānātrēyaḥ-\ndhānyaphalamūlasārapuṣpakāṇḍapatratvacō bhavantyāsavayōnayō'gnivēśa!saṅgrahēṇāṣṭau śarkarānavamīkāḥ।\ntāsvēva dravyasaṁyōgakaraṇatō'parisaṅkhyēyāsu yathāpathyatamānāmāsavānāṁ caturaśītiṁ nibōdha।\ntadyathā- surāsauvīratuṣōdakamairēyamēdakadhānyāmlāḥ ṣaḍ dhānyāsavā\nbhavanti,mr̥dvīkākharjūrakāśmaryadhanvanarājādanatr̥ṇaśūnyaparūṣakābhayāmalakamr̥galiṇḍikājāmbavakapittha-\nkuvalabadarakarkandhupīlupriyālapanasanyagrōdhāśvatthaplakṣakapītanōdumbarājamōdaśr̥ṅgāṭakaśāṅkhinīphalāsavāḥṣaḍviṁśatirbhavanti,vidā\nrigandhāśvagandhākr̥ṣṇagandhāśatāvarīśyāmātrivr̥ddantīdravantībilvōrubūkacitrakamūlairēkādaśa mūlāsavābhavanti,\nśālapriyakāśvakarṇacandanasyandanakhadirakadarasaptaparṇārjunāsanārimēdatindukakiṇihīśamī-\nśuktiśiṁśapāśirīṣavañjaladhanvanamadhūkaiḥ\nsārāsavā viṁśatirbhavanti,padmōtpalanalikumudasaugandhikapuṇḍarīkaśatapatramadhūkapriyaṅgudhātakīpuṣpairdaśa puṣpāsavā\nbhavanti,ikṣukāṇḍēkṣvikṣuvālikāpuṇḍrakacaturthāḥ kāṇḍāsavā bhavanti, paṭōlatāḍakapatrāsavau dvau\nbhavataḥ,tilvakalōdhrailavālukakramukacaturthāstvagāsavā bhavanti, śarkarāsava ēka ēvēti।\nēvamēṣāmāsavānāṁ caturaśītiḥ parasparēṇāsaṁsr̥ṣṭānāmāsavadravyāṇāmupanirdiṣṭā bhavati।\nēṣāmāsavānāmāsutatvādāsavasañjñā।\ndravyasaṁyōgavibhāgavistārastvēṣāṁ bahuvidhakalpaḥ saṁskāraśca।\nyathāsvaṁ saṁyōgasaṁskārasaṁskr̥tā hyāsavāḥ svaṁ karma kurvanti।\nsaṁyōgasaṁskāradēśakālamātrādayaśca bhāvāstēṣāṁ tēṣāmāsavānāṁ tē tē samupadiśyantētattatkāryamabhisamīkṣyēti॥49॥",
+      "transliteration_generated": false,
+      "english": "Lord Atreya replied to him, \"O Agnivesha! In brief there are eight types of ingredients that are used in alcoholic preparations: grains, fruits, roots, pith, flowers, branches, leaves, and barks. The ninth additive is sugar. Asava is innumerable because there could be innumerable combinations of ingredients and methods for preparation. However, 84 asavas are regarded very wholesome:\nDhanyasava (alcoholic preparation from grain): There are six alcoholic preparations made from grain (dhanyasava) viz. sura, sauvira, tushodaka, maireya, medaka, and dhanyamla.\nPhalasava (alcoholic preparation from the following fruits): Grapes (draksha, vitis vinifera Linn), kharjura (phoerix sylvestrys Roxb), kashmarya (Fruit of white teak, Gmelina arborea Linn), dhanvana (Grewia tiliaefolia vohl.),rajadana (Indian ape flower, Mimusops hexanodra soland), parushaka (sweet falsah, Geusa asiatica soland, abhaya(Terminalia chebula Linn), amalaka (Emblica Officinalis Gaertn.), mṛigaliṇḍika (gooseberry, Terminalia belerica Roxb.], jambu (Syzygium cermini skills), kapittha (wood apple, Foronia limonia swingle), kuvala (jujube, zizyphus Sativa Gaertn), badara (small jujube, zizyphus jujube Lam.), karkandhu (Wild jujube, zizy phus nummularia W.A.), pilu (Salvadora Persica Linn.), priyāla (buchanan's mango, Buchanania lanzen sreng.), panas (Indian Jack, Artocarpus hetero phyllus lam.), nyagrodha (banyan, ficus bengalensis Linn.), ashvattha (holy Fig, Ficus religiosa linn), plaksha (ficus lacor Buch-Nam), kapitana (Albizzia lebbeck Benth), udumbara (Ficus recemosa Linn.), ajmoda (Trachyspermum roxburghi anum), shringataka (Trapa bispinosa Roxb.), shankhini (Etenolepsis, cansocora decussate roem.). Thus, there are twenty-six fruits from which phalasava (alcoholic preparations using fruit) are prepared.\nMulasava (alcoholic preparation from roots): There are eleven mulasava (alcoholic preparations made by root). The roots are: vidarigandha (Shalaparṇi, Desmodium gangeticum DC), ashvagandha (Withania Somnifera Dunal), kṛiṣhnagandha (drumstick, Moringa Oleifera Lam.), shatavari (climbing asparagus, Asparagus racemosus wild), shyama (Black turpeth, Operculina turpethum), trivṛit (Red physic-nut), danti (physic-nut, Baliospermum montanum Muell-Arg.), dravanti (Jatropha glandulifera Roxb), bilva (Aegle marmelos corr.), eranda (Castor-pil plant, Ricinus communis Linn) and chitraka (plumbago zeylanica Linn.).\nSarasava (alcoholic preparation from pith or tree-pulp):Shala (Shorea robusta gaertn.), priyaka (Buchanania Lanzan Spreng.) aśvakarna (small sala),chandana (Sandalwood, santalum albumlinn), syandana (timisa, oojein black wood), khadira (catechu, Acacia catechu willd), kadara (Gun arabiatree), saptaparna (Ditabark, Alstonia Scholaris R. Br.), arjuna (Terminalia arjuna), asana (aplnous Kino, Terminalia tometosa),arimeda, tinduka (False mangosteen, Diospyrus peregrine Gurke), kiṇihī (White Sirsa), shami (Thamee, prosopis spicigera Linn.), shukti (Badar, Ziyphus Jujuba Lann.), shimshapa (Dalbergia Sisso Roxb.), shirisha (Albizzia lebbeck Benth), vanjula, dhanvana (Common Indian lindem, Greusa ileaefolia vahl), madhuka (Madhuka Indica). The pulp or sara of these twenty trees are considered to be ideal for preparation of asava.\nPushpasava (alcoholic preparation from flowers): Padma (Red lotus, Nelumbo nucifera Gaertn), utpala (Blue water lily, Nymphaca alba), nalina (indigo lotus), kumuda (Night-flowering Lotus), sanghandhika (fragrant white lotus), pundarika (Nymphaea lotus linn), shatapatra (centripetal lotus), madhuka (Madhuka Indica), priyangu (perfumed cherry, Calliarpa macrophylla), and dhataki (Fulsee flower, woodfordia fruticosa kurz). These ten flowers are considered suitable for making pushpasava.\nKandasava (alcoholic preparation from stem): Ikshu (Sugar cane), kandeksu (big sugar lane, Saccharum Spontanium lim), iksuvallika (Asteracanth longifilia Ness), pundraka (white Sugercane). The kanda (stem) of these four plants are considered ideal for making kandasava (alcoholic preparation of stem).\nPatrasava (alcoholic preparation from leaves): Patola (Wild Snake gourd, Trichosanthes culumerina Linn), and padaka (palmyra palm, Borassus flabellifer lin). The leaves of these two plants are considered best suited for preparation of patrasava (alcoholic preparation from leaves).\nTwagasava (alcoholic preparation from bark): Tilvaka (Vibrunnum nervosum), lodhra (Symplocos racemosa Roxb.], elavaluka (cherry, Brunus cerasus),and karmuka (Aroca catchu linn.). The barks of these four trees are used for making twagasava (alcoholic preparations from barks).\nSharakarasava (alcoholic preparation from sugar): Sugar is the only one thing from which sharakarasava (sugar wine) is prepared.\nUsing each of these ingredients exclusively (i.e., without mixing or combining with any other additive or ingredient) results in eighty four varieties of alcoholic preparations. All these are known as asava (self generated alcoholic preparation) because of the process of fermentation involved in their preparation. The outcome or result of these asavas (alcoholic preparations) is based on the combination, properties of ingredients and the process or method of preparation. Thus, a skillful Ayurvedic practitioner proficient in the art of preparing asavas should be able to concoct a preparation with the right combination of ingredients, depending upon the doshas of the patient, his physical constitution, time, season, location, and other factors",
+      "english_source": "carakaonline",
+      "english_alt": "To him replied the worshipful Atreya:-\"O, Agnivesha! Eight in brief are the sources of spirituous liquors viz., grains, fruits, roots, pith, flowers, stalks, leaves and barks and the ninthly sugar.\n\nNow listen to the enumeration of the 84 varieties of wines which are considered the most wholesome out of the innumerable varieties resulting from different combinations of the above-mentioned ingredients.\n\nSura [surā], Sauvira [sauvīra], Tushodaka [tuṣodaka], Maireya, Medaka, and Dhanyamla [dhānyāmla] are the six made from corn.\n\nGrapes, date, fruits of white teak common Indian linder, Indian ape flower, screw pine, sweet falsah, chebulic myrobalan, emblic myrobalan, goose berry, jambul, wood apple, jujube, wild jujube, tooth brush tree, buchanan's mango, Indian jack, banyan, holy fig yellow-barked fig, flowering peepal, gular fig, celery seeds, Indian water chestnut, and clenolepis:-these are the six and twenty fruits from which fruit wines are manufactured.\n\nTicktrefoil, winter cherry, drumstick, climbling [climbing?] asparagus, black turpeth, red physic nut, physic nut bael, red-flowered castor-oil plant and white flowered lead wort are the eleven plants from whose roots, the eleven root-wines are manufactured.\n49-(6) Sal, Priyaka [priyakā], small sal, sandalwood, oojein black wood, catechu, gum arable tree, dita bark, arjun, spinous kino, white babool, false mangosteen, white siris. shami [śamī], small julube, sisoo siris, country-willow, common Indian linden, mohwah:-these are trees from whose pith, the twenty pith-wines are manufactured.\n49(7). Red lotus, blue water-lily, indigo lotus, night-flowering lotus, fragrant white. lotus, white lotus, centipetal lotus, mohwah, perfumed cherry, and fulsee flower:-these are the ten flowers from which flowerwines are manufactured.\n\nSugar-cane, big sugar-cane, Ikshuvalika [ikṣuvālika] and white sugar-cane are the four plants from whose stems; stem-wines are manufactured.\n\nWild snake gourd and palmyra palm are the two plants from whose leaves leaf-wines are manufactured.\n\nTilvaka, lodh, cherry and pathani lodh are the four plants from whose barks, bark-wines are manufactured. Sugar is the only thing from which sugar-wine is manufactured.\n\nThe eighty-four varieties here mentioned are all produced severally from the different fermentable ingredients unmixed with each other.\n\nAll these fermented wines are so called because they are obtained by fermentation. Unlimited are the combinations and permutations of which these ingredients are capable and likewise they admit of diverse methods of preparation.\n\nAgreeably to their nature and by virtue of the modification resulting from combination and preparation, the wines manifest specific properties. And combination, preparation, time place, and mode of preservation, dose etc., are prescribed in relation to particular wines in view of particular desired results.\nHere is a verse again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "49"
+        ],
+        "wisdomlib": [
+          "49-1",
+          "49-2",
+          "49-3",
+          "49-4",
+          "49-5",
+          "49-8",
+          "49-9",
+          "49-10",
+          "49-11",
+          "49-12",
+          "49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "49",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 694
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v050-050",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 50,
+      "verse_label": "50",
+      "section": "Beneficial effects of asava",
+      "sanskrit": "भवति चात्र-\nमनःशरीराग्निबलप्रदानामस्वप्नशोकारुचिनाशनानाम्।\nसंहर्षणानां प्रवरासवानामशीतिरुक्ता चतुरुत्तरैषा॥५०॥",
+      "transliteration": "bhavati cātra-\nmanaḥśarīrāgnibalapradānāmasvapnaśōkārucināśanānām।\nsaṁharṣaṇānāṁ pravarāsavānāmaśītiruktā caturuttaraiṣā॥50॥",
+      "transliteration_generated": false,
+      "english": "Here is the verse, again -\nThe eighty four types of best alcoholic preparations have been enumerated that strengthen the mind, body and digestive power. Such preparations dispel insomnia, depression, anorexia and induce exhilaration.",
+      "english_source": "carakaonline",
+      "english_alt": "Thus have been enumerated the eighty-four kinds of the best wines, which promote the strength of mind, body and digestive fire, dispel insomnia, depression and anorexia and induce exhilaration.\nHere is the recapitulatory verse:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50"
+        ],
+        "wisdomlib": [
+          "50"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.71,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sutrasthana_ch25_v051-051",
+      "pada": null,
+      "verse_start": 51,
+      "verse_end": 51,
+      "verse_label": "51",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः\nशरीररोगप्रकृतौ मतानि तत्त्वेन चाहारविनिश्चयं च।\nउवाच यज्जःपुरुषादिकेऽस्मिन् मुनिस्तथाऽग्र्याणि वरासवांश्च॥५१॥",
+      "transliteration": "tatra ślōkaḥ-\nśarīrarōgaprakr̥tau matāni tattvēna cāhāraviniścayaṁ ca।\nuvāca yajjaḥpuruṣādikē'smin munistathā'gryāṇi varāsavāṁśca॥51॥",
+      "transliteration_generated": false,
+      "english": "Here is the verse -\nIn this chapter titled Yajjah Purushiya (Origin of the Human Being), sages debated upon the origin of human being and diseases with different thoughts on the topic. Finally, Lord Atreya presented his view on the most wholesome and unwholesome food articles (eatables as well as beverages).",
+      "english_source": "carakaonline",
+      "english_alt": "In this chapter entitled \"The Origin of Man\", the sage has described the source of the body and of disease, and the different schools of thought thereon, the rules concerning diet and lastly the most excellent among the wines.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "51"
+        ],
+        "wisdomlib": [
+          "51"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 51
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "39",
+      "sanskrit": null,
+      "english": "Thus have been enumerated those varieties of foods, each of which is by nature the most unwholesome of its class. Thus ends the elucidition [elucidation?] of the wholesome and the unwholesome among various kinds of food."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "25",
+      "sanskrit": null,
+      "english": "Thus, in the section on General Principles in the treatise compiled by Agnivesha and revised by Caraka, the twenty fifth chapter entitled \"The Origin of Man (Purusha-samjnaka-puruṣa-saṃjñaka)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 31,
+    "verses": 51,
+    "both_english": 31,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 31,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 5157,
+    "words_english_alt": 4097
+  }
+}

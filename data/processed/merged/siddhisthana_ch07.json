@@ -1,0 +1,646 @@
+{
+  "sthana": "Siddhisthana",
+  "sthana_number": 8,
+  "chapter_number": 7,
+  "chapter_slug": "siddhisthana_ch07",
+  "chapter_title_english": "Management of complications of therapeutic enema",
+  "chapter_title_english_alt": "Complications of Enema (basti-vyapad-siddhi)",
+  "chapter_title_sanskrit": "Bastivyapat Siddhi Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Bastivyapat_Siddhi_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083083.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "Complications of Enema (basti-vyapad-siddhi)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083083.html",
+        "verses": 46
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "siddhisthana_ch07_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो बस्तिव्यापत्सिद्धिं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātobastivyāpatsiddhiṃvyākhyāsyāmaḥ॥1॥\nitihasmāhabhagavānātreyaḥ॥2।",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Bastivyapat Siddhi\" (Management of complications of therapeutic enema). Thus said Lord Atreya.\nNote: The term \"basti\" refers to therapeutic enema including trans-rectal drug administration.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Success in Treatment of the Complications arising from the administration of the Enema [basti-vyapad-siddhi].'\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.47,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v003-004",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 4,
+      "verse_label": "3-4",
+      "section": null,
+      "sanskrit": "धीधैर्यौदार्यगाम्भीर्यक्षमादमतपोनिधिम्।\nपुनर्वसुंशिष्यगणःपप्रच्छविनयान्वितः॥३॥\nकाःकतिव्यापदोबस्तेःकिंसमुत्थानलक्षणाः।\nकाचिकित्साइतिप्रश्नाञ्छ्रुत्वातानब्रवीद्गुरुः॥४॥",
+      "transliteration": "dhīdhairyaudāryagāmbhīryakṣamādamatapōnidhim।\npunarvasuṁśiṣyagaṇaḥpapracchavinayānvitaḥ॥3॥\nkāḥkativyāpadōbastēḥkiṁsamutthānalakṣaṇāḥ।\nkācikitsāitipraśnāñchrutvātānabravīdguruḥ॥4॥",
+      "transliteration_generated": false,
+      "english": "The disciples obediently requested Punarvasu (who is) endowed with dhi (intelligence), dhairya (courage), audarya (generosity), gambhirya (dignity), kshama (forgiveness), dama (self-discpline) and tapas (dedicated learning) to explain\nWhat are the complications of basti?\nHow many are the complications?\nWhat are causes for these complications?\nWhat are the signs and symptoms of these complications?\nHow to manage these complications?\nIn response to request by disciples Punarvasu explained:",
+      "english_source": "carakaonline",
+      "english_alt": "The assembly of disciples inquired with due humility the great teacher Punarvasu, a veritable storehouse of intelligence, fortitude, large-heartedness, profundity, patience, restraint and austerity, saying:-\"What are the complications arising from the administration of enema? How many are they? What are their causes and their symptoms? What are the therapeutic measures?\" On bearing these questions, the teacher answered and said to the disciples:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-4"
+        ],
+        "wisdomlib": [
+          "3-4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 66
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v005-006",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 6,
+      "verse_label": "5-6",
+      "section": "Complications of basti",
+      "sanskrit": "नातियोगौक्लमाध्मानेहिक्काहृत्प्राप्तिरूर्ध्वता।\nप्रवाहिकाशिरोङ्गार्तिःपरिकर्तःपरिस्रवः॥५॥\nद्वादशव्यापदोबस्तेरसम्यग्योगसम्भवाः।\nआसामेकैकशोरूपंचिकित्सांचनिबोधत॥६॥",
+      "transliteration": "nātiyōgauklamādhmānēhikkāhr̥tprāptirūrdhvatā।\npravāhikāśirōṅgārtiḥparikartaḥparisravaḥ॥5॥\ndvādaśavyāpadōbastērasamyagyōgasambhavāḥ।\nāsāmēkaikaśōrūpaṁcikitsāṁcanibōdhata॥6॥",
+      "transliteration_generated": false,
+      "english": "There are twelve complications of basti' administration viz. ayoga, atiyoga, klama, adhamana, hikka, hritprapti, urdhvata, pravahika, siroarti, angaarti, parikartika, parisrava. Atiyoga, ayoga and mithyayoga are the mechanisims of manifestations of these complications. The clinical manifestation and the management of each condition will be explained to you:",
+      "english_source": "carakaonline",
+      "english_alt": "'Inadequate action, over-action, exhaustion, distension of abdomen, hiccup, cardiac disorder, excessive upward mounting of the enema, diarrhea, headache, body-ache, griping pain and excessive discharge-these twelve, are the possible complications arising from the improper use of the enema. Hear now the symptoms and treatment of each of these separately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5-6"
+        ],
+        "wisdomlib": [
+          "5-6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.08,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v007-011",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 11,
+      "verse_label": "7-11",
+      "section": "Preparation of basti",
+      "sanskrit": "गुरुकोष्ठेऽनिलप्रायेरूक्षेवातोल्बणेऽपिवा।\nशीतोऽल्पलवणस्नेहद्रवमात्रोघनोऽपिवा॥७॥\nबस्तिःसङ्क्षोभ्यतंदोषंदुर्बलत्वादनिर्हरन्।\nकरोतिगुरुकोष्ठत्वंवातमूत्रशकृद्ग्रहम्॥८॥\nनाभिबस्तिरुजंदाहंहृल्लेपंश्वयथुंगुदे।\nकण्डूगण्डानिवैवर्ण्यमरुचिंवह्निमार्दवम्॥९॥\nतत्रोष्णायाःप्रमथ्यायाःपानंस्वेदाःपृथग्विधाः।\nफलवर्त्योऽथवाकालंज्ञात्वाशस्तंविरेचनम्॥१०॥\nबिल्वमूलत्रिवृद्दारुयवकोलकुलत्थवान्।\nसुरादिमूत्रवान्बस्तिःसप्राक्पेष्यस्तमानयेत्॥११॥",
+      "transliteration": "gurukōṣṭhē:'nilaprāyērūkṣēvātōlbaṇē:'pivā।\nśītō:'lpalavaṇasnēhadravamātrōghanō:'pivā॥7॥\nbastiḥsaṅkṣōbhyataṁdōṣaṁdurbalatvādanirharan।\nkarōtigurukōṣṭhatvaṁvātamūtraśakr̥dgraham॥8॥\nnābhibastirujaṁdāhaṁhr̥llēpaṁśvayathuṁgudē।\nkaṇḍūgaṇḍānivaivarṇyamaruciṁvahnimārdavam॥9॥\ntatrōṣṇāyāḥpramathyāyāḥpānaṁsvēdāḥpr̥thagvidhāḥ।\nphalavartyō:'thavākālaṁjñātvāśastaṁvirēcanam॥10॥\nbilvamūlatrivr̥ddāruyavakōlakulatthavān।\nsurādimūtravānbastiḥsaprākpēṣyastamānayēt॥11॥",
+      "transliteration_generated": false,
+      "english": "When basti having following mentioned qualities administered in patients with conditions mentioned below (any one or in combinations) result in ayoga type of basti complication (insufficient effect or no effect). Basti dravya of less potency cannot eliminate doshas and the remnant vitiated doshas lead to ayoga.\nGuru kostha (hard bowel)\nRuksha sharira (excess dryness in body/dehydrated person)\nVata predominance\nProcessed out of sheetaguna (cold potency) drugs\nInsufficient quantity of lavana (salt)\nInsufficient quantity of sneha (unctuous substance)\nInsufficient quantity of drava (liquid media)\nMore thick or ghana form (excessively dense/more viscosity)\nOverall insufficient dose\nHeaviness of abdomen\nAbdominal distension\nRetention of flatus\nAnuria/dysuria\nConstipation\nPain over naval and bladder region\nBurning sensation\nHeaviness in cardiac region (hrillepa)\nSwelling of anal region/orifice\nItching\nSkin discoloration on cheeks\nLoss of taste\nLoss of appetite\nThe following is the management choices for ayoga:\nAdministration of lukewarm water processed with pramathya (pachana kashaya mentioned in Cha.Chi.19/19-22)\nDifferent types of swedana (sudation therapy)\nPhala varti (anal suppository)\nVirechana (subject to suitability and season)\nAdministration of basti prepared as mentioned below relieves vibaddha (obstruction) caused due to the ayoga of basti.\nKashaya (decoction) of dravya - bilva mula (roots of Aegle marmelos Corr.), trivrit (Operculina turpethum (Linn.) silva manso.), daru- (Devadaru) (Cedrus deodara ( Roxb.) Loud), kola (Zyzyphus jujuba Lam.), kulattha (Vigna unquiculata (Linn.) Walp.);\nkalka (paste) of dravya - as explained in Bastisutriyam Siddhi chapter i.e. yavani (Trachyspermum ammi Linn. Sprague ex Turril.), madanaphala (fruits of Xeromphis spinosa (Thunb) Keay), bilva, kustha ((Saussurea lappa CB. Clarke)), vacha (Acorus calamus Linn), shatahva (Anethum sowa Roxb.ex Flem), ghana- must) Cyperus rotundus Linn., pippali Piper longum Linn - each ingredient one karsha; added with sura etc i.e. souveeraka, tushodaka etc., and gomutra (Cow urine).",
+      "english_source": "carakaonline",
+      "english_alt": "The enema [basti] given to a hard-bowelled person or to a person with predominance of Vata, or to a dehydrated person or to a person with provoked Vata; the enema which is given cold or prepared with an insufficiency of salt, unctuous substance or drugs; the enema which is very dense; the enema [basti] of this description will only stir up the morbid nutter without eliminating it owing to its weak action. It will consequently produce heaviness of the alimentary tract and retention of flatus, urine and feces, pain in the umbilical aud hypogastric regions, burning, increased mucus secretion in the stomach, edema of the anorectal region, pruritus, onchoma, discoloration, anorexia and dullness of the gastric fire.\n\nIn these conditions a warm potion of digestive decoctions, various methods of sudation, suppositories prepared of emetic nut or at the light time the administration of purgation are recommended.\n\nThe enema [basti] prepared of bael root, turpeth, deodar bark, barley, jujube, horse gram, Sura and other wines and cow's urine mixed with the medicinal paste described earlier will draw out the morbid matter.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7-11"
+        ],
+        "wisdomlib": [
+          "7-9",
+          "10",
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 286
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v012-014",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 14,
+      "verse_label": "12-14",
+      "section": "Basti preparation",
+      "sanskrit": "स्निग्धस्विन्नेऽतितीक्ष्णोष्णोमृदुकोष्ठेऽतियुज्यते।\nतस्यलिङ्गंचिकित्साचशोधनाभ्यांसमाभवेत्॥१२॥\nपृश्निपर्णींस्थिरांपद्मंकाश्मर्यंमधुकंबलाम्।\nपिष्ट्वाद्राक्षांमधूकंचक्षीरेतण्डुलधावने॥१३॥\nद्राक्षायाःपक्वलोष्टस्यप्रसादेमधुकस्यच।\nविनीयसघृतंबस्तिंदद्याद्दाहेऽतियोगजे ॥१४॥",
+      "transliteration": "snigdhasvinnē:'titīkṣṇōṣṇōmr̥dukōṣṭhē:'tiyujyatē।\ntasyaliṅgaṁcikitsācaśōdhanābhyāṁsamābhavēt॥12॥\npr̥śniparṇīṁsthirāṁpadmaṁkāśmaryaṁmadhukaṁbalām।\npiṣṭvādrākṣāṁmadhūkaṁcakṣīrētaṇḍuladhāvanē॥13॥\ndrākṣāyāḥpakvalōṣṭasyaprasādēmadhukasyaca।\nvinīyasaghr̥taṁbastiṁdadyāddāhē:'tiyōgajē ॥14॥",
+      "transliteration_generated": false,
+      "english": "Atiyoga complication will occur when basti prepared out of drugs possessing ushna (hot potency) and teekshna (sharply acting/penetrating) property administered in patients of mridukostha (soft bowel) who had undergone sneha and sweda.\nSigns, symptoms and the management is similar to that mentioned for shodhana-atiyoga:\nVisrava (Flow/Oozing) of vit (stools), pitta, kapha, drava dhatu\nBala kshaya (loss/ decrease in strength)\nSwara kshaya (low voice)\nKantha sosha (dryness of throat)\nBhrama (giddiness)\nTrishna (thirst)\nBasti prepared as mentioned below is to be administered along with ghrita (ghee) which relieves burning caused by atiyoga.\nKalka made of prisniparni (Uraria picta Desv)., sthira -shaliparni -(Desmodium gangeticum DC.), padma -kamala - (Nelumbo nucifera Gaertn), kashmarya - gambhari -(Gmelina arborea Roxb), madhuka -yastimadhu (Glycyrrhiza glabra Linn), bala (Sida cordifolia Linn.), draksha (Vitis vinifera Linn.), madhuka (Madhuca indica J.F.Gmel) add this kalka to ksheera (milk), tandulodaka (washed rice water), draksha prasada (i.e. sheeta kashaya), pakvalostra prasada (supernatant water taken after heated earthen pot pieces were dipped in a vessel containing water), yastimadhu prasada (i.e.sheeta kashaya).",
+      "english_source": "carakaonline",
+      "english_alt": "The enema which is given to a person who has previously been subjected to oleation and sudation and who is soft-bowelled, and the enema which is prepared with strong and hot medications will produce over action. The symptoms and treatment of this condition will be similar to those given in over-action of purificatory procedures.\n\nTo relieve the burning sensation induced by the over-action, the physician should give an enema prepared with the paste of painted-leaved tick-trefoil, lotus, white teak, liquorice, sida, grapes, or mahwa in milk or rice water or the cold infusion of grapes or of baked earth or of liquorice, mixed with ghee.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12-14"
+        ],
+        "wisdomlib": [
+          "12",
+          "13-14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 168
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v015-020",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 20,
+      "verse_label": "15-20",
+      "section": "Method of preparation of sruta",
+      "sanskrit": "आमशेषेनिरूहेणमृदुनादोषईरितः।\nमार्गंरुणद्धिवातस्यहन्त्यग्निंमूर्च्छयत्यपि॥१५॥\nक्लमंविदाहंहृच्छूलंमोहवेष्टनगौरवम्।\nकुर्यात्स्वेदैर्विरूक्षैस्तंपाचनैश्चाप्युपाचरेत्॥१६॥\nपिप्पलीकत्तृणोशीरदारुमूर्वाशृतंजलम्।\nपिबेत्सौवर्चलोन्मिश्रंदीपनंहृद्विशोधनम्॥१७॥\nवचानागरशट्येलादधिमण्डेनमूर्च्छिताः।\nपेयाःप्रसन्नयावास्युररिष्टेनासवेनवा॥१८॥\nदारुत्रिकटुकंपथ्यांपलाशंचित्रकंशटीम्।\nपिष्ट्वाकुष्ठंचमूत्रेणपिबेत्क्षारांश्चदीपनान्॥१९॥\nबस्तिमस्यविदध्याच्चसमूत्रंदाशमूलिकम्।\nसमूत्रमथवाव्यक्तलवणंमाधुतैलिकम्॥२०॥",
+      "transliteration": "āmaśēṣēnirūhēṇamr̥dunādōṣaīritaḥ।\nmārgaṁruṇaddhivātasyahantyagniṁmūrcchayatyapi॥15॥\nklamaṁvidāhaṁhr̥cchūlaṁmōhavēṣṭanagauravam।\nkuryātsvēdairvirūkṣaistaṁpācanaiścāpyupācarēt॥16॥\npippalīkattr̥ṇōśīradārumūrvāśr̥taṁjalam।\npibētsauvarcalōnmiśraṁdīpanaṁhr̥dviśōdhanam॥17॥\nvacānāgaraśaṭyēlādadhimaṇḍēnamūrcchitāḥ।\npēyāḥprasannayāvāsyurariṣṭēnāsavēnavā॥18॥\ndārutrikaṭukaṁpathyāṁpalāśaṁcitrakaṁśaṭīm।\npiṣṭvākuṣṭhaṁcamūtrēṇapibētkṣārāṁścadīpanān॥19॥\nbastimasyavidadhyāccasamūtraṁdāśamūlikam।\nsamūtramathavāvyaktalavaṇaṁmādhutailikam॥20॥",
+      "transliteration_generated": false,
+      "english": "Etiology clinical manifestation and management of basti complication - klama (fatigue): In amashesha (remnant of ama- undigested material) condition, mridu type of niruha basti (transrectal administration of non-unctuous formulation) is administered, doshas (pitta, kapha along with ama) gets vitiated and leads to obstruction of marga (srotas), resulting in vata aggravation and agni impairement.\nKlama (fatigue)\nDaha (burning Sensation)\nHritsula (pain the heart region)\nMoha (delusion)\nGaurava (heaviness of body)\nVeshtana (colic)\nRukshasveda (dry fomentation)\nPachana (digestive therapies)\nShruta (decoction) prepared as mentioned below\nDecoction prepared with pippali (Piper longum Linn.), katrina (Cymbopogon schoenanthus Linn.), ushira (Andropogon muricatus Retz.), devadaru (Cedrus deodara Roxb.Loud), murva (Marsdenia tenacissima W.& A.) and added with souvarchala lavana. This shruta acts as dipana and hritshodhana.\nPowders of vacha (Acorus calamus Linn.), nagara (Zingiber officinale Roscoe.), shati (Hedychium spicatum, ela (Elettaria cardamomum Matan.) have to be mixed with either of dadhimanda or prasanna or aristha or asava, to be given as a peya (drink).\nDevadaru (Cedrus deodara Roxb.Loud), trikatu i.e. shunthi-maricha-pippali (Zingiber officinale Roscoe, Piper nigrum Linn., Piper longum Linn.), pathya - haritaki (Terminalia chebula Retz.), palasha (Butea frondosa Koen.ex.Roxb.), chitraka (Plumbago zeylalanica Linn.), shati (Hedychium spicatum Ham ex.Smith) and kushtha (Saussurea lappa C.B.Clarke) have to be made a paste with gomutra (cow's urine) and administered orally for deepana.\nAdminister kshara (kshara preparations mentioned in Grahani Chikitsa) orally for deepana.\nAdminister basti prepared out of dashamula (dashamulaniruhabasti) and gomutra.\nDashamula viz.\nBilva- (Aegle marmelos Carr.)\nKashamarya- gambhari (Gmelina arborea Linn.)\nTarkari- agnimantha (Premna integrifolia Linn.)\nPatala-(Stereospermum suaveolens DC.)\nTintuka- shyonak (Oroxylum indicum Vent.)\nBrihati (Solanum indicum Linn.)\nKantakari- (Solanum xanthocarpum Schrad & Wendl.)\nPrisniparni -(Desmodium gangeticum DC.)\nShalaparni -(Uraria picta Desv.)\nGokshura -(Tribulus terrestris Linn.)\nOr administer Madhutailikabasti - added with gomutra and sufficient quantity of salt.",
+      "english_source": "carakaonline",
+      "english_alt": "If there is a residue of chyme and then evacuative enema given is mild, the stirring up of the morbid matter obstructs the course of Vata, impairs the gastric fire and also provokes the Vata and causes exhaustion, burning, cardiac pain, stupefaction, cramps and heaviness. The physician should treat this condition with dry method of sudation and digestive medication.\n\nThe patient may drink the water medicated with long pepper, ginger grass, cuscus, deodar, and trilobed virgin's bower mixed with sanchal salt. This is digestive stimulant and cleanses the stomach.\n\nOr the patient may drink whey mixed with sweet flag, dry ginger, long zedoary and small cardamom in conjunction with Prasanna wine or medicated or simple wines\n\nOr the patient may take as potion the pulp of deodar, the three spices, chebulic myrobalans, Palas, white flowered leadwort and costus mixed with cow's urine, or he may take a potion of alkali which is digestive stimulant. Or he may be given enema prepared with decaradices in cow's urine, or an enema [basti] prepared of honey and oil mixed with cow's urine and well salted.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15-20"
+        ],
+        "wisdomlib": [
+          "15-16",
+          "17",
+          "18",
+          "19-20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.12,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "48",
+          "note": "number out of sequence on the website; fitted between its neighbours"
+        }
+      ],
+      "word_count": 290
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v021-026",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 26,
+      "verse_label": "21-26",
+      "section": "Management",
+      "sanskrit": "अल्पवीर्योमहादोषेरूक्षेक्रूराशयेकृतः।\nबस्तिर्दोषावृतोरुद्धमार्गोरुन्ध्यात्समीरणम्॥२१॥\nसविमार्गोऽनिलःकुर्यादाध्मानंमर्मपीडनम्।\nविदाहंगुरुकोष्ठस्यमुष्कवङ्क्षणवेदनाम्॥२२॥\nरुणद्धिहृदयंशूलैरितश्चेतश्चधावति।\nश्यामाफलादिभिःकुष्ठकृष्णालवणसर्षपैः॥२३॥\nधूममाषवचाकिण्वक्षारचूर्णगुडैःकृताम्।\nकराङ्गुष्ठनिभांवर्तिंयवमध्यांनिधापयेत् ॥२४॥\nअभ्यक्तस्विन्नगात्रस्यतैलाक्तांस्नेहितेगुदे।\nअथवालवणागारधूमसिद्धार्थकैःकृताम्॥२५॥\nबिल्वादिनानिरूहःस्यात्पीलुसर्षपमूत्रवान्।\nसरलामरदारुभ्यासिद्धंचैवानुवासनम्॥२६॥",
+      "transliteration": "alpavīryōmahādōṣērūkṣēkrūrāśayēkr̥taḥ।\nbastirdōṣāvr̥tōruddhamārgōrundhyātsamīraṇam॥21॥\nsavimārgō:'nilaḥkuryādādhmānaṁmarmapīḍanam।\nvidāhaṁgurukōṣṭhasyamuṣkavaṅkṣaṇavēdanām॥22॥\nruṇaddhihr̥dayaṁśūlairitaścētaścadhāvati।\nśyāmāphalādibhiḥkuṣṭhakr̥ṣṇālavaṇasarṣapaiḥ॥23॥\ndhūmamāṣavacākiṇvakṣāracūrṇaguḍaiḥkr̥tām।\nkarāṅguṣṭhanibhāṁvartiṁyavamadhyāṁnidhāpayēt॥24॥\nabhyaktasvinnagātrasyatailāktāṁsnēhitēgudē।\nathavālavaṇāgāradhūmasiddhārthakaiḥkr̥tām॥25॥\nbilvādinānirūhaḥsyātpīlusarṣapamūtravān।\nsaralāmaradārubhyāsiddhaṁcaivānuvāsanam॥26॥",
+      "transliteration_generated": false,
+      "english": "When basti compounded with drugs of less potency administered in patients having mahadosha, krurakostha, rukshasharira, the basti dravya undergo avarana by dosha leading to margavarodha thus obstructs vata. The vata undergo vimarga-gamana results in adhmana (bloating of abdomen) along with following signs and symptoms:\nMarmapida (pain in vital parts) due to adhmana\nVidaha (burning sensation) in guru koshtha\nGuru koshtha (heaviness in abdomen)\nMushka-vankshana vedana (Pain over scrotum, groin)\nHridayarodha and shula (heaviness over chest and pain)\nItacsha itacsha dhavati (restlessness)\nShyama etc. (Trivrit -Operculina terpethum Silva mansa.), chaturangula -Aragvadha (Cassia fistula Linn.), tilvaka, Mahavriksha, saptala, shankhini, danti, dravanti);\nphala, etc (jimutaka, ikshwaku, dhamargava, kutaja (Holarrhena antidysenterica Wall.), kritavedana (drugs mentioned in Kalpa Sthana for virechana and vamanakarma), along with kustha (Saussurea lappa C.B.Clarke), krishna (Pippali-Piper longum Linn.), lavana, sarshapa (Brassica campestris Var.sarson Prain), grihadhuma, masha (Phsseolus mungo Linn.), vacha (Acorus calamus Linn.), kinva (surakitta), yava kshara are powdered and added with required amount of jaggery to prepare the varti of karangusta (thumb of hand) size and of shape of yava (Hordeum vulgare Linn.).\nThis varti (suppository) is to be smeared with oil and inserted into lubricated anal canal of patient, who has initially undergone sneha and sweda.\nSuppositories may also be prepared by adding lavana, grihadhuma, siddharthaka (sarshapa- Brassica campestris Var.sarson Prain.).\nPatients may also be administered niruha basti prepared with bilva (Aegle marmelos Carr.) etc. added with pilu (Salvadora persica Linn.), sarshapa (Brassica campestris Var.sarson Prain.) and gomutra (cow's urine).\nSimilarly anuvasana basti (transrectal administration of unctuous formulations) may be administered with taila prepared with drugs of sarala (Pinus longifolia Roxb.), and amaradaru (Devadaru - Cedrus deodara Roxb.Loud.).",
+      "english_source": "carakaonline",
+      "english_alt": "The enema [basti] of a poor potency given in conditions of great morbidity, dehydration or to a low-bowelled person, gets covered up by the accumulated morbid matter and becomes clogged in the channels, causing obstruction to the movement of the Vata, This obstructed Vata flowing in a wrong course, causes distension of abdomen, pressure on the vital organs, burning, heaviness of the alimentary tract, pain in the scrotum and groin, and impedes the action of the heart and causes pain running about here and there irregularly.\n\nTake emetic nut, turpeth and the other drugs of that group, costus, long pepper, rock-salt, rape seed, kitchen soot, flour of black gram, sweet flag, yeast and barley, alkali; mix this with gur and prepare a suppository of the size of a thumb and of the shape of a barley seed and smearing it with oil, insert it in the lubricated anus of the person who has been previously treated with inunction and sudation. Or a suppository prepared of rock salt, kitchen soot and rape-seed may also be used.\n\nOr the patient may be given eyacuative enema prepared of bael and the other drugs of its group, toothbrush tree, rape-seed and cow's urine; and he may then be administered an unctuous enema prepared with long leaved pine and deodar.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21-26"
+        ],
+        "wisdomlib": [
+          "21-22½",
+          "23-25",
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 270
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v027-029",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 29,
+      "verse_label": "27-29",
+      "section": "Etiology, clinical manifestation and management of basti vyapat - hikka",
+      "sanskrit": "मृदुकोष्ठेऽबलेबस्तिरतितीक्ष्णोऽतिनिर्हरन्।\nकुर्याद्धिक्कां, हितंतस्मैहिक्काघ्नंबृंहणंचयत्॥२७॥\nबलास्थिरादिकाश्मर्यत्रिफलागुडसैन्धवैः।\nसप्रसन्नारनालाम्लैस्तैलंपक्त्वाऽनुवासयेत्॥२८॥\nकृष्णालवणयोरक्षंपिबेदुष्णाम्बुनायुतम् ।\nधूमलेहरसक्षीरस्वेदाश्चान्नंचवातनुत्॥२९॥",
+      "transliteration": "mr̥dukōṣṭhē:'balēbastiratitīkṣṇō:'tinirharan।\nkuryāddhikkāṁ, hitaṁtasmaihikkāghnaṁbr̥ṁhaṇaṁcayat॥27॥\nbalāsthirādikāśmaryatriphalāguḍasaindhavaiḥ।\nsaprasannāranālāmlaistailaṁpaktvā:'nuvāsayēt॥28॥\nkr̥ṣṇālavaṇayōrakṣaṁpibēduṣṇāmbunāyutam ।\ndhūmalēharasakṣīrasvēdāścānnaṁcavātanut॥29॥",
+      "transliteration_generated": false,
+      "english": "Hikka is resulted due to excessive elimination of doshas by basti. Doshas are eliminated in excess when basti having qualities of excessive tikshna (sharply acting/penetrating) qualities administered in a patient of mridu kostha and abala (persons of poor strength).\nIn such cases hikkaghna (hic-cough suppressant therapy) and brimhana (nourishment) therapies are advised.\nAdminister anuvasana basti (unctuous enema) with taila (oil) prepared out of bala (Sida cordifolia Linn.), sthiradi (Sthira/Shaliparni (Desmodium gangeticum DC.), prisnipari (Uraria picta Desv.). brihati (Solanum indicum Linn), kantakari (Solanum xanthocarpum Schrad & Wendl.) and gokshura (Tribulus terrestris Linn.) - laghu panchamula drugs; kashmarya -(gambhari -Gmelina arborea Linn.)), triphala i.e haritaki (Terminalia chebula Retz.), bibhitaki (Terminalia belerica Roxb.), amalaki (Emblica officinalis Gaertn.), guda (Jaggery), saindhava (rock salt), prasanna, amla aranala (sour fermented preparation).\nAdminister mixture of krishna (pippali) (Piper longum Linn.) and saindhava lavana, in the dose of one aksha/karsha (12 g) with hot water.\nDhuma, avaleha, mamsarasa, ksheera, sveda and anna which are vatahara should be administered.",
+      "english_source": "carakaonline",
+      "english_alt": "A very strong enema given to a weak and soft-bowelled person will eliminate over much and cause hiccup. In this condition, treatment which is curative of hiccup and roborant is advised.\n\nThe patient may be given an unctuous enema of the oil prepared with the paste of sida, tick trefoil and other drugs of its group, white teak, the three myrobalans, gur and rock salt along with Prasanna wine and gour conjee.\n\nOr the patient may take the pulvis of long pepper and rock salt of the measure of one tola, with warm water. Inhalations, linctus, meat-juices, milk, sudation and foods that are curative of Vata are also recommended.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27-29"
+        ],
+        "wisdomlib": [
+          "27",
+          "28",
+          "29"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 160
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v030-031",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 31,
+      "verse_label": "30-31",
+      "section": "Management",
+      "sanskrit": "अतितीक्ष्णःसवातोवानवासम्यक्प्रपीडितः।\nघट्टयेद्धृदयंबस्तिस्तत्रकाशकुशेत्कटैः॥३०॥\nस्यात्साम्ललवणस्कन्धकरीरबदरीफलैः।\nशृतैर्बस्तिर्हितःसिद्धंवातघ्नैश्चानुवासनम्॥३१॥",
+      "transliteration": "atitīkṣṇaḥ savātō vā navā samyakprapīḍitaḥ।\nghaṭṭayēddhr̥dayaṁbastistatrakāśakuśētkaṭaiḥ॥30॥\nsyātsāmlalavaṇaskandhakarīrabadarīphalaiḥ।\nśr̥tairbastirhitaḥsiddhaṁvātaghnaiścānuvāsanam॥31॥",
+      "transliteration_generated": false,
+      "english": "When basti administered under following conditions leads to hritprapti (affliction of heart) and cause hridghatta:\nBasti prepared with ati-tikshna dravya (strongly medicated with sharp acting medicines)\nAdministered along with air bubbles\nAdministered without maintaining proper pressure (not properly compressed)\nIn case of hritprapti, niruha basti is to be administered with decoction prepared out of kasha (Saccharum spontaneum Linn.), kusha (Eragrostis cynosuroides Beaur.), utkata (Phragmites kirka Trin.), amla skandha (sour category) drugs, lavana skandha drugs(salt category), karira (Capparis aphylla Rotz.), badaraphala (Zizyphus jujuba Lam.).\nAnuvasana basti may also be administered with medicines having vatahara property (like dashamula etc).",
+      "english_source": "carakaonline",
+      "english_alt": "Enema [basti], strongly medicated or containing air bubbles or improperly compressed, will afflict the heart. In this condition, the evacuative enema prepared with the decoction of thatch grass, sacrificial grass, and Itkata [itkaṭa] grass, the drugs of the sour and salt groups, common caper and jujube are beneficial. This should be followed by an unctuous enema prepared with drugs curative of Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30-31"
+        ],
+        "wisdomlib": [
+          "30-31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 97
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v032-039",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 39,
+      "verse_label": "32-39",
+      "section": "Management",
+      "sanskrit": "वातमूत्रपुरीषाणांदत्तेवेगान्निगृह्णतः।\nअतिवापीडितोबस्तिर्मुखेनायातिवेगवान्॥३२॥\nमूर्च्छाविकारंतस्यादौदृष्ट्वाशीताम्बुनामुखम्।\nसिञ्चेत्पार्श्वोदरंचाधःप्रमृज्याद्वीजयेच्चतम्॥३३॥\nकेशेष्वालम्ब्यचाकाशेधुनुयात्त्रासयेच्चतम्।\nगोखराश्वगजैःसिंहैराजप्रेष्यैस्तथोरगैः॥३४॥\nउल्काभिरेवमन्यैश्चभीतस्याधःप्रवर्तते।\nवस्त्रपाणिग्रहैःकण्ठंरुन्ध्यान्नम्रियतेयथा॥३५॥\nप्राणोदाननिरोधाद्धिप्रसिद्धतरमार्गवान्\nअपानःपवनोबस्तिंतमाश्वेवापकर्षति॥३६॥\nततःक्रमुककल्काक्षंपाययेताम्लसंयुतम्।\nऔष्ण्यात्तैक्ष्यात्सरत्वाच्चबस्तिंसोऽस्यानुलोमयेत्॥३७॥\nपक्वाशयस्थितेस्विन्नेनिरूहोदाशमूलिकः।\nयवकोलकुलत्थैश्चविधेयोमूत्रसाधितः॥३८॥\nबिल्वादिपञ्चमूलेनसिद्धोबस्तिरुरःस्थिते।\nशिरःस्थेनावनंधूमःप्रच्छाद्यंसर्षपैःशिरः॥३९॥",
+      "transliteration": "vātamūtrapurīṣāṇāṁdattēvēgānnigr̥hṇataḥ।\nativāpīḍitōbastirmukhēnāyātivēgavān॥32॥\nmūrcchāvikāraṁtasyādaudr̥ṣṭvāśītāmbunāmukham।\nsiñcētpārśvōdaraṁcādhaḥpramr̥jyādvījayēccatam॥33॥\nkēśēṣvālambyacākāśēdhunuyāttrāsayēccatam।\ngōkharāśvagajaiḥsiṁhairājaprēṣyaistathōragaiḥ॥34॥\nulkābhirēvamanyaiścabhītasyādhaḥpravartatē।\nvastrapāṇigrahaiḥkaṇṭhaṁrundhyānnamriyatēyathā॥35॥\nprāṇōdānanirōdhāddhiprasiddhataramārgavān\napānaḥpavanōbastiṁtamāśvēvāpakarṣati॥36॥\ntataḥkramukakalkākṣaṁpāyayētāmlasaṁyutam।\nauṣṇyāttaikṣyātsaratvāccabastiṁsō:'syānulōmayēt॥37॥\npakvāśayasthitēsvinnēnirūhōdāśamūlikaḥ।\nyavakōlakulatthaiścavidhēyōmūtrasādhitaḥ॥38॥\nbilvādipañcamūlēnasiddhōbastiruraḥsthitē।\nśiraḥsthēnāvanaṁdhūmaḥpracchādyaṁsarṣapaiḥśiraḥ॥39॥",
+      "transliteration_generated": false,
+      "english": "Basti dravya will be expelled from mukha (orally), after administration of basti,\nIf the person suppresses the urge of vata (flatus), mutra (urine) and purisha (stool) or\nIf administered with more pressure.\nInitially when murchha is seen, cold water sprinkling should be done on face.\nFollowed by rubbing on sides of chest, abdomen and lower parts of body and cooling with fan.\nRaise the patient holding his hair only, into air and shake.\nFrighten him by ox, donkey, horse, elephant, lion, servants of king, snakes, ulka (fiery meteor), or by other threatening things.\nThese cause adhopravartana of basti (normal intestinal movement will be restored).\nPress the throat (kantha) with either cloth or hand, taking care to prevent any death.\nThis obstruction of throat leads to obstructing prana and udana vata, thus leading apana vata to take its normal path, reaches basti and eliminates the dosha.\nThen administer drink made with one aksha (karsha=12g) of kramuka (Areca catechu Linn.) paste along with amla (sour) dravya.\nDue to ushna (hot), teekshna (sharply acting), sara (moving) qualities, basti does anulomana (normalize peristaltic movements).\nIf basti dravya stabilises in pakvashaya (large instestine), after swedana, niruha basti has to be administered prepared with dashamula (bilva, agnimantha, shyonaka, patala, gambhari, brihati, kantakari, shaliparni, prishniparni and gokshura) or yava (Hordeum vulgare Linn.), kola (Zizyphus jujube Ram.), kulattha (Dolichos biflorus Linn.), with gomutra (cow urine).\nIf basti dravya is in ura-pradesha (chest region), administer niruha basti prepared of bilvadipanchamula decoction (roots of bilva (Aegle marmelos Carr.), agnimantha (Premna integrifolia Linn), shyonaka (Oroxylum indicum Vent.), patala (Stereospermum suaveolens DC.) and gambhari (Gmelina arborea Linn.).\nIf basti dravya stay in head, administer navana (nasal administration), dhuma (smoke therapy) and external application of sarshapa (Brassica campestris Var. sarson prain) paste on head.",
+      "english_source": "carakaonline",
+      "english_alt": "If after the enema has been given, the urge of the flatus, urine and feces is suppressed, or if the enema is given with great pressure, the forceful flow of the fluid may find its way out through the oral cavity.\n\nOn observing the unctuous condition in the patient, induced by this complication, his face should be immediately washed with cold water, and the sides, abdomen and the nether parts laved with cold water and the patient should be continually fanned. In extreme cases, it may be necessary to hold the patient by his hair, in mid air and shake him and also frighten him by means of infuriated bulls, asses, elephants and lions or the executioners of the king, serpents, fire-works and such other fearful things. When the patient is terrified in this m inner, the aberrant flow of the enema will return to its normal downward course.\n\nOr in certain eases it may be necessary to apply pressure round the neck of the patient by a tight grip of the hand or a piece of cloth taking care, of course, to see that patient is not asphyxiated to death. In this way, in consequence of the blockage of the channels of the upward moving Prana and Udana, the Apana Vata regaining the normal downward tendency, quickly pushes the enema fluid d own.\n\nAt this stage, in order to help the peristaltic movement, the patient should be given to drink one tola of the paste of Pathan lodh mixed with sour articles. These drugs, by virtue of their being hot, acute and diffusive, will help to draw the enema fluid downwards,\n\nIf the enema fluid is lodged in the colon, the patient should be sweated and given an evacuative enema of barley, jujube and horse gram prepared with cow's urine.\n\nIf the enema fluid is lodged higher up in the thoracic region,the evacuative enema to be given should be prepared with the penta-radices of the bael group\n\nIf the enema fluid is lodged still higher in the head, then nasal medications, inhalations and anointing of the head with the paste of rapeseed should be resorted to.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32-39"
+        ],
+        "wisdomlib": [
+          "32",
+          "33-34½",
+          "35-36",
+          "37",
+          "38",
+          "38½",
+          "39"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 291
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v040-042",
+      "pada": null,
+      "verse_start": 40,
+      "verse_end": 42,
+      "verse_label": "40-42",
+      "section": "Management",
+      "sanskrit": "स्निग्धस्विन्नेमहादोषेबस्तिर्मृद्वल्पभेषजः।\nउत्क्लिश्याल्पंहरेद्दोषंजनयेच्चप्रवाहिकाम्॥४०॥\nसबस्तिपायुशोफेनजङ्घोरुसदनेनवा।\nनिरुद्धमारुतोजन्तुरभीक्ष्णंसम्प्रवाहते॥४१॥\nस्वेदाभ्यङ्गान्निरूहांश्चशोधनीयानुलोमिकान्।\nविदध्याल्लङ्घयित्वातुवृत्तिंकुर्याद्विरिक्तवत्॥४२॥",
+      "transliteration": "snigdhasvinnēmahādōṣēbastirmr̥dvalpabhēṣajaḥ।\nutkliśyālpaṁharēddōṣaṁjanayēccapravāhikām॥40॥\nsabastipāyuśōphēnajaṅghōrusadanēnavā।\nniruddhamārutōjanturabhīkṣṇaṁsampravāhatē॥41॥\nsvēdābhyaṅgānnirūhāṁścaśōdhanīyānulōmikān।\nvidadhyāllaṅghayitvātuvr̥ttiṁkuryādviriktavat॥42॥",
+      "transliteration_generated": false,
+      "english": "Pravahika occurs when patient of mahadosha (excessively vitiated dosha) having undergone snehana (oleation) and swedana (sudation), administered with niruha basti, prepared of drugs with mridu quality and in lower dose. In such conditions dosha undergo utklesha (exciting) and doshas are expelled in alpamatra (little quantity) thus result in pravahika (dysentery).\nFollowing other signs and symptoms are also seen:\nShopha (swelling/inflammation) of basti/mutrashaya (bladder) & payu (anorectal region)\nSadana (exhaustion) of jangha (calf region) and uru (thighs).\nIncreased frequency of bowels due to obstructed vata\nAbhyanga ( oil massage)\nSwedana (sudation)\nNiruha basti ( non-unctous enema with decoction)\nShodhana dravya (trivrit etc. as mentioned in[ Cha. Sa. Kalpa Sthana 1] and\nAnulomana drugs (like ksheera (milk), ikshurasa (Saccharum officinarum Linn.)\nLanghana (fasting)\nPatient is to be advised to adopt vritti (specific diet regimen) i.e. peyadi krama /samsarjanakarma (post virechana management as per [Cha.Sa.Sutra Sthana 15/16].",
+      "english_source": "carakaonline",
+      "english_alt": "When a mild and insufficiently medicated eneta is given to a patient who is suffering from heavy accumulation of morbid matter, the oleation and sudation procedures, followed by such an enema [basti] will stir up the morbid matter and eliminate it only partially, thus setting up a tendency to diarrhea. One afflicted with this complication, suffers from frequency of stools resulting from the swelling of the bladder and the rectum, or from asthenia of the shanks and the thighs.\n\nThe line of treatment in such a condition consists of sudation, inunction and evacuative enema medicated with purificatory drugs and drugs inducive of correct peristalsis. Then after the patient ins undergone the lightening procedure, he should be put on the dietetic regimen laid down for those who have undergone purgation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "40-42"
+        ],
+        "wisdomlib": [
+          "40-41",
+          "42"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 144
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v043-046",
+      "pada": null,
+      "verse_start": 43,
+      "verse_end": 46,
+      "verse_label": "43-46",
+      "section": "Management",
+      "sanskrit": "दुर्बलेक्रूरकोष्ठेचतीव्रदोषेतनुर्मृदुः।\nशीतोऽल्पश्चावृतोदोषैर्बस्तिस्तद्विहतोऽनिलः॥४३॥\nमार्गैर्गात्राणिसन्धावन्नूर्ध्वंमूर्ध्निविहन्यते।\nग्रीवांमन्येचगृह्णातिशिरःकण्ठंभिनत्तिच॥४४॥\nबाधिर्यंकर्णनादंचपीनसंनेत्रविभ्रमम्।\nकुर्यादभ्यञ्जनंतैललवणेनयथाविधि॥४५॥\nयुञ्ज्यात्प्रधमनैर्नस्यैर्धूमैरस्यविरेचयेत्।\nतीक्ष्णानुलोमिकेनाथस्निग्धंभुक्तेऽनुवासयेत् ॥४६॥",
+      "transliteration": "durbalēkrūrakōṣṭhēcatīvradōṣē tanurmr̥duḥ।\nśītō:'lpaścāvr̥tōdōṣairbastistadvihatō:'nilaḥ॥43॥\nmārgairgātrāṇisandhāvannūrdhvaṁ mūrdhnivihanyatē।\ngrīvāṁmanyēcagr̥hṇātiśiraḥ kaṇṭhaṁ bhinattica॥44॥\nbādhiryaṁkarṇanādaṁcapīnasaṁ nētravibhramam।\nkuryādabhyañjanaṁtailalavaṇēnayathāvidhi॥45॥\nyuñjyātpradhamanairnasyairdhūmairasyavirēcayēt।\ntīkṣṇānulōmikēnāthasnigdhaṁ bhuktē:'nuvāsayēt ॥46॥",
+      "transliteration_generated": false,
+      "english": "Shiro-arti complication occurs when basti having qualities of tanu (not thick), mridu (mild), sheeta(cold) quality and in less dose administered to patients of durbala (weak), krura koshtha(hard bowel) and tivra dosha (severely vitiated dosha).\nAvarita dosha (covered/ obstructed dosha) will further vitiate the agitated vata by niruha basti. Vitiated vata will run in all directions in the body, especially upward and affect the head.\nGreeva manya graham (stiffness of muscles & tendons of neck)\nShira, kantha bhedana (breaking type of pain in head & neck region)\nBadhirya (deafness)\nkarnanada (tinnitus)\npinasa, (rhinorrhoea)\nnetra vibhrama (giddiness)\nAbhyanga with lavana taila as per standard methods\nShirovirechana with pradhamananasya and dhumapana\nSnigdha, teekshna, anulomaka bhojana\nFollowed by teekshna, anulomika, anuvasana basti.",
+      "english_source": "carakaonline",
+      "english_alt": "When an enema [basti] which is too thin, mild, cold or insufficient in quantity is given to a person who is debilitated, hard-bowelled and suffering from severe morbidity, it gets choked by the morbid accumulations The enema fluid thus blocked, presses on the Vata which gets provoked and courses wildly through the body-channels and is obstructed in the cranium. Thus checked, it renders the neck and its sides rigid and causes cutting pain in the throat and the head. As a result deafness, tinnitus, coryza and agitation of the eyes are induced.\n\nIn such conditions, inunction with oil and rock salt in conformity with the rules laid down are advised. The patient should be further treated with insufflations or nasal medications and inhalations or errhines. Then, after he has been made to eat pungent and peristalsis-inducing articles of food, he should be oleated and administered an unctuous enema.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "43-46"
+        ],
+        "wisdomlib": [
+          "43-44½",
+          "45-46"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 118
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v047-053",
+      "pada": null,
+      "verse_start": 47,
+      "verse_end": 53,
+      "verse_label": "47-53",
+      "section": "Management",
+      "sanskrit": "अङ्गार्तिबस्ति व्यापत् हेतु-लक्षण-चिकित्सा\nस्नेहस्वेदैरनापाद्यगुरुस्तीक्ष्णोऽतिमात्रया।\nयस्यबस्तिःप्रयुज्येतसोऽतिमात्रंप्रवर्तयेत्॥४७॥\nस्रुतेषुतस्यदोषेषुनिरूढस्यातिमात्रशः।\nस्तब्धोदावृतकोष्ठस्यवायुःसम्प्रतिहन्यते॥४८॥\nविलोमनसमुद्भूतोरुजत्यङ्गानिदेहिनः।\nगात्रवेष्टननिस्तोदभेदस्फुरणजृम्भणैः ॥४९॥\nतंतैललवणाभ्यक्तंसेचयेदुष्णवारिणा।\nएरण्डपत्रनिष्क्वाथैःप्रस्तरैश्चोपपादयेत्॥५०॥\nयवान्कुलत्थान्कोलानिपञ्चमूलेतथोभये।\nजलाढकद्वयेपक्त्वापादशेषेणतेनच॥५१॥\nकुर्यात्सबिल्वतैलोष्णलवणेननिरूहणम्।\nतंनिरूढंसमाश्वस्तंद्रोण्यांसमवगाहयेत्॥५२॥\nततोभुक्तवतस्तस्यकारयेदनुवासनम्।\nयष्टीमधुकतैलेनबिल्वतैलेनवाभिषक्॥५३॥",
+      "transliteration": "snēhasvēdairanāpādyagurustīkṣṇō:'timātrayā।\nyasyabastiḥprayujyētasō:'timātraṁpravartayēt॥47॥\nsrutēṣutasyadōṣēṣunirūḍhasyātimātraśaḥ।\nstabdhōdāvr̥takōṣṭhasyavāyuḥsampratihanyatē॥48॥\nvilōmanasamudbhūtōrujatyaṅgānidēhinaḥ।\ngātravēṣṭananistōdabhēdasphuraṇajr̥mbhaṇaiḥ ॥49॥\ntaṁtailalavaṇābhyaktaṁsēcayēduṣṇavāriṇā।\nēraṇḍapatraniṣkvāthaiḥprastaraiścōpapādayēt॥50॥\nyavānkulatthānkōlānipañcamūlētathōbhayē।\njalāḍhakadvayēpaktvāpādaśēṣēṇatēnaca॥51॥\nkuryātsabilvatailōṣṇalavaṇēnanirūhaṇam।\ntaṁnirūḍhaṁsamāśvastaṁdrōṇyāṁsamavagāhayēt॥52॥\ntatōbhuktavatastasyakārayēdanuvāsanam।\nyaṣṭīmadhukatailēnabilvatailēnavābhiṣak॥53॥",
+      "transliteration_generated": false,
+      "english": "Angarti (body ache) occurs when doshas are eliminated in excess.\nWhen basti having guru (heavy to digest) & tikshna (Sharply acting) properties is administered in patient who have not undergone proper purvakarma (snehana & swedana), the doshas are eliminated in excess and thus angarti is resulted.\nDue to excessive elimination there will be stabdha (dullness of abdomen) & avrita koshthata (intestinal obstruction/ intussusception) and the vata gets affected.\nPain over body parts is produced due to upward movement of vata.\nSigns & Symptoms:\nGatra vesthana, (somatic pain)\nNistoda, (pricking pain)\nBheda (piercing type of pain)\nSphurana (fasciculations)\nJrimbhana (yawning) are also seen.\nAbhyanga with lavanataila followed by sprinkling of hot water all over body.\nPrastara sweda through eranda patra kwatha (decoction of leaves of Ricinus communis Linn.).\nYava (Hordeum vulgare Linn), kulattha (Dolichos biflorus Linn.), kola (Zizyphus jujube Lam.) and both types of panchamula i.e. Dashamula (as described in shloka no.37) added with two adhakha (12 kg. 228 g.) 13 of water and reduced to one-fourth. To this decoction add bilva (Aegle marmelos Carr.) taila and lavana. This is to be given as niruha basti when it is warm. Patient is to be given assurance as well as avagahasveda (sudation therapy through tub-bath). When once the patient taken food anuvasana basti is to be given with bilwa-taila (Aegle marmelos Carr.) or yastimadhu (Glycyrrhizaglabra Linn.) taila.",
+      "english_source": "carakaonline",
+      "english_alt": "If a patient is given an excessive dose of a heavy and acute enema without his being first prepared with the oleation and sudation procedures, the enema [basti] so administered will cause excessive elimination. When the excretory matter has thus been eliminated in an excessive measure by the evacuative enema, the patient's gastro-intestinal tract becomes rigid and an upward peristalsis is set up, with the result that the course of Vata is impeded. On account of this abnormal course of Vata, the patient is afflicted in his limbs with various kinds of pain such as girdle pain, pricking pain, breaking pain, throbbing pain and stretching pain.\n\nIn such conditions, the patient [? could?] be anointed with salted oil and affused with hot water. He should then be sweated with decoctions of the leaves of the castor-plant and with hot-bed method of sudation.\n\nHe should then be given an evacuative enema prepared with barley, black-gram and jujube and the two kinds of penta-radices in 512 tolas of water till the water is reduced to one fourth its original quantity and mixed with the paste of bael, warm oil and salt When he has been administered this evacuative enema and comforted, he should be given an immersion bath in a tub. After that he should be made by the physician to eat and immediately on completing his meal, he should be given an unctuous enema with oil medicated with liquorice or with the oil medicated with bael.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "47-53"
+        ],
+        "wisdomlib": [
+          "47-49",
+          "50",
+          "51-53"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 225
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v054-057",
+      "pada": null,
+      "verse_start": 54,
+      "verse_end": 57,
+      "verse_label": "54-57",
+      "section": "Management",
+      "sanskrit": "मृदुकोष्ठाल्पदोषस्य रूक्षस्तीक्ष्णोऽतिमात्रवान्।\nबस्तिर्दोषान्निरस्याशु जनयेत् परिकर्तिकाम्॥५४॥\nत्रिकवङ्क्षणबस्तीनां तोदं नाभेरधो रुजम्।\nविबन्धोऽल्पाल्पमुत्थानं बस्तिनिर्लेखनाद्भवेत्॥५५॥\nस्वादुशीतौषधैस्तत्र पय इक्ष्वादिभिः शृतम्।\nयष्ट्याह्वतिलकल्काभ्यां बस्तिः स्यात् क्षीरभोजिनः॥५६॥\nससर्जरसयष्ट्याह्वजिङ्गिनीकर्दमाञ्जनम्।\nविनीय दुग्धे बस्तिः स्यात् व्यक्ताम्लमृदुभोजिनः॥५७॥",
+      "transliteration": "mṛdukoṣṭhālpadoṣasyarūkṣastīkṣṇo:'timātravān।\nbastirdoṣānnirasyāśujanayetparikartikām॥54॥\ntrikavaṅkṣaṇabastīnāṃtodaṃnābheradhorujam।\nvibandho:'lpālpamutthānaṃbastinirlekhanādbhavet॥55॥\nsvāduśītauṣadhaistatrapayaikṣvādibhiḥśṛtam।\nyaṣṭyāhvatilakalkābhyāṃbastiḥsyātkṣīrabhojinaḥ॥56॥\nsasarjarasayaṣṭyāhvajiṅginīkardamāñjanam।\nvinīyadugdhebastiḥsyātvyaktāmlamṛdubhojinaḥ॥57॥",
+      "transliteration_generated": false,
+      "english": "Parikartika (anal pain due to proctitis) manifested when the patients of mridu koshtha, alpa dosha are administered with niruha basti of qualities -ruksha, tikshna or in higher dose.\nToda (pricking type of pain) over low-back, groins and urinary bladder.\nRuja (pain) over lower umbilical region\nLekhana effect of basti may result in constipation and bowel evacuation in little quantities\nBasti prepared out of milk processed with drugs having madhura & sita properties for example ikshurasa (sugar cane juice); and by adding paste of yastimadhu (Glycyrrhiza glabra Linn.) & tila (Sesamum indicum Linn.) is to be administered.\nPatient is to be kept on milk diet.\nAdminister basti prepared with milk by adding sarjarasa (Vateria indica Linn.), yastimadhu (Glycyrrhiza glabra Linn.), jingini (Lannea grandis Engi.), kardama (Nelumbium speciosum Willd.), anjana (Extract of Berberis asiatica - Roxb. ex DC). The patient is to be kept on mridubhojana (soft diet) with amla rasa ( little sour in taste).",
+      "english_source": "carakaonline",
+      "english_alt": "If an enema which is unctuous, acute and excessive in dose is given to a soft-bowelled person suffering from slight morbidity causing precipitous elimination of the morbid matter, it gives rise to an all round shooting pain in the abdomen. The patient in this condition is afflicted with pricking pains in the sacrum, groins and the bladder, and pain in the region below the navel, obstipation and frequent urge with scanty evacuation due to the very strong and irritating action of the enema fluid.\n\nIn the condition, treatment consists of the administration of an enema consisting of milk prepared with sweet and cooling drugs such as sugarcane etc., and which has been mixed with the paste of liquorice and til. The patient should be kept on milk diet.\n\nOr the patient may be given an enema of milk prepared with calophany, liquorice, Indian ash tree, Kardama and Indian berberry, after the patient is put on an acid and soft diet.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "54-57"
+        ],
+        "wisdomlib": [
+          "54-55",
+          "56",
+          "57"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 154
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v058-062",
+      "pada": null,
+      "verse_start": 58,
+      "verse_end": 62,
+      "verse_label": "58-62",
+      "section": "Management",
+      "sanskrit": "पित्तरोगेऽम्ल उष्णो वा तीक्ष्णो वा लवणोऽथवा।\nबस्तिर्लिखति पायुं तु क्षिणोति विदहत्यपि॥५८॥\nस विदग्धः स्रवत्यस्रं पित्तं चानेकवर्णवत्।\nसार्यते बहुवेगेन मोहं गच्छति चासकृत्॥५९॥\nआर्द्रशाल्मलिवृन्तैस्तु क्षुण्णैराजं पयः शृतम्।\nसर्पिषा योजितं शीतं बस्तिमस्मै प्रदापयेत्॥६०॥\nवटादिपल्लवेष्वेष कल्पो यवतिलेषु च।\nसुवर्चलोपोदिकयोः कर्बुदारे च शस्यते॥६१॥\nगुदे सेकाः प्रदेहाश्च शीताः स्युर्मधुराश्च ये।\nरक्तपित्तातिसारघ्नी क्रिया चात्र प्रशस्यते॥६२॥",
+      "transliteration": "pittaroge:'mlauṣṇovātīkṣṇovālavaṇo:'thavā।\nbastirlikhatipāyuṃtukṣiṇotividahatyapi॥58॥\nsavidagdhaḥsravatyasraṃpittaṃcānekavarṇavat।\nsāryatebahuvegenamohaṃgacchaticāsakṛt॥59॥\nārdraśālmalivṛntaistukṣuṇṇairājaṃpayaḥśṛtam।\nsarpiṣāyojitaṃśītaṃbastimasmaipradāpayet॥60॥\nvaṭādipallaveṣveṣakalpoyavatileṣuca।\nsuvarcalopodikayoḥkarbudārecaśasyate॥61॥\ngudesekāḥpradehāścaśītāḥsyurmadhurāścaye।\nraktapittātisāraghnīkriyācātrapraśasyate॥62॥",
+      "transliteration_generated": false,
+      "english": "In a patient of pitta roga (pitta dominant disorders), if basti having any of the qualities of amla (sour), ushna (hot potency), tikshna (sharply acting), lavana(salt) is administered, the basti dravya causes lekhana (irritates and injures) of payu (anus) resulting in injury and even vidaha (burning sensation). This leads to rakta (blood) and pitta oozes in different colors. Frequent/forced excretion will be followed by moha (unconsciousness) and asakrit (feeling of continuous defecation).\nBasti made with -paste of ardra shalmali vrinta (leaf stalk/petioles of Bombax malabaricum DC) and goat milk, then heat it. Along with ghee basti is to be given when it is cold.\nOr administer basti prepared as a kalpa (like the above mentioned Shalmalivrintaksheerasamksarakalpa), with tender leaves of vata (Ficus bengalensis Linn.) etc., Yava (Hordeum vulgare Linn.), tila (Sesamum indicum Linn.), sauvarchala, upodika (Bacellaalba), karbudara (Bauhinia variegate Linn.).\nSheka (sprinkling) or pradeha (application of paste) on anal region is also indicated with the drugs of madhura rasa (sweet taste) and shita guna (cold property).\nTherapies indicated in raktapitta and atisara are also beneficial.",
+      "english_source": "carakaonline",
+      "english_alt": "If an enema [basti] which is very acid or hot or acute or salt, is given to a person suffering from Pitta disorders, the enema irritates, injures and inflames the anal tract. The anus thus inflamed exudes blood and Pitta of various colors, flows out with a great force at frequent intervals, and the man faints.\n\nIn such a conditon, a cold enema of goat's milk, in which have been boiled triturated bits of green stalks of silk cotton tree and to which has been added a quantity of ghee, should be given.\n\nThis method of preparing the enema is. also recommended in the case of banyan and other drugs of its group, or in the case of barley and til with heliotrope and Indian spinach as also with white mountain ebony.\n\nIn addition, affusion of the anus, applications prepared with old and sweet drugs, and procedures advised in hemothermia and diarrhea, are recommended.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "58-62"
+        ],
+        "wisdomlib": [
+          "58-59",
+          "60",
+          "61",
+          "62"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 175
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v063-063",
+      "pada": null,
+      "verse_start": 63,
+      "verse_end": 63,
+      "verse_label": "63",
+      "section": "Management",
+      "sanskrit": "तीक्ष्णत्वं मूत्रपील्वग्निलवणक्षारसर्षपैः।\nप्राप्तकालं विधातव्यं क्षीराद्यैर्मार्दवं तथा॥६३॥",
+      "transliteration": "tīkṣṇatvaṃmūtrapīlvagnilavaṇakṣārasarṣapaiḥ।\nprāptakālaṃvidhātavyaṃkṣīrādyairmārdavaṃtathā॥63॥",
+      "transliteration_generated": false,
+      "english": "The tikshnata (strong sharp action) of basti dravya may be increased by adding gomutra (cow urine), pilu (Salvadora persica Linn.), agni (Chitraka-Plumbago zeylanica Linn.), lavana (salt), kshara (alkali), sarshapa (Brassica campestris Var.sarson Prain) and to improve mridutva of basti dravya, ksheera (milk) etc. is to be added.",
+      "english_source": "carakaonline",
+      "english_alt": "An enema [basti] should be made acute when so required in a given condition by the addition of cow's urine, tooth brush tree, white-flowered lead-wort, salts, alkalis and rape seed; and it should be made mild when so required by the addition of milk etc.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "63"
+        ],
+        "wisdomlib": [
+          "63"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.12,
+      "notes": [],
+      "word_count": 47
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v064-064",
+      "pada": null,
+      "verse_start": 64,
+      "verse_end": 64,
+      "verse_label": "64",
+      "section": "Overall cleansing effect of basti",
+      "sanskrit": "आपादतलमूर्धस्थान् दोषान् पक्वाशये स्थितः।\nवीर्येण बस्तिरादत्ते खस्थोऽर्को भूरसानिव॥६४॥",
+      "transliteration": "āpādatalamūrdhasthāndoṣānpakvāśayesthitaḥ।\nvīryeṇabastirādattekhastho:'rkobhūrasāniva॥64॥",
+      "transliteration_generated": false,
+      "english": "As sun located high in the sky dries up moisture of earth, in the same fashion basti situated in the pakvashaya due to its potency draws the doshas present entire in the body (head to toe).",
+      "english_source": "carakaonline",
+      "english_alt": "The enema [basti], when living the colon draws by its potency, the morbid matter lodged in the entire body from the foot to the head, just as the sun situated in the sky sucks up the moisture from the earth.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "64"
+        ],
+        "wisdomlib": [
+          "64"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v065-065",
+      "pada": null,
+      "verse_start": 65,
+      "verse_end": 65,
+      "verse_label": "65",
+      "section": "Overall cleansing effect of basti",
+      "sanskrit": "यद्वत् कुसुम्भसम्मिश्रात्तोयाद्रागं हरेत् पटः।\nतद्वद्द्रवीकृताद्देहान्निरूहो निर्हरेन्मलान्॥६५॥",
+      "transliteration": "yadvatkusumbhasammiśrāttoyādrāgaṃharetpaṭaḥ।\ntadvaddravīkṛtāddehānnirūhonirharenmalān॥65॥",
+      "transliteration_generated": false,
+      "english": "Purvakarma in the form of sneha and sweda commonly dissolves the doshas as well as body nutrients. However basti dravya eliminates only doshas as a piece of cloth soaked in a mixture of kusumbha (Carthamus tinctorius Linn.) (dye) and water get only dye.\nNiruha basti will eliminate the liquefied malas (doshas) from body like the cloth which will remove (attains) the color of kusumbha (Carthamus tinctorius Linn.) mixed water.",
+      "english_source": "carakaonline",
+      "english_alt": "Again, just as the cloth sucks up the pigment from the water dyed with the safflower, even so, the evacuative enema sucks up and eliminates the morbid matter from the body which has been prepared by the liquifacient procedures of oleation aud sudation.\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "65"
+        ],
+        "wisdomlib": [
+          "65"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 69
+    },
+    {
+      "passage_id": "siddhisthana_ch07_v066-066",
+      "pada": null,
+      "verse_start": 66,
+      "verse_end": 66,
+      "verse_label": "66",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः\nइत्येता व्यापदः प्रोक्ता बस्तेः साकृतिभेषजाः।\nबुद्ध्वा कार्त्स्न्येन तान् बस्तीन्नियुञ्जन्नापराध्यति॥६६॥",
+      "transliteration": "tatraślokaḥ\nityetāvyāpadaḥproktābasteḥsākṛtibheṣajāḥ।\nbuddhvākārtsnyenatānbastīnniyuñjannāparādhyati॥66॥",
+      "transliteration_generated": false,
+      "english": "To summarize, complications of basti along with their causes, signs, symptoms and management are described. If a physician administers basti with proper knowledge and understanding of all these will never commit a mistake.",
+      "english_source": "carakaonline",
+      "english_alt": "Thus have been described the complications arising from the administration of the enema, together with the clinical picture presented in each case and the appropriate remedial measures. The physician who administers the enema, after thoroughly acquainting himself with all this, is not liable to err.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "66"
+        ],
+        "wisdomlib": [
+          "66"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 33
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "7",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृतेऽप्राप्ते दृढबलसम्पूरिते\nसिद्धिस्थाने बस्तिव्यापत्सिद्धिर्नाम सप्तमोऽध्यायः॥७॥",
+      "english": "In this way seventh chapter namely successful treatment of complications of basti of Siddhi Sthana of Charaka Samhita written by Agnivesha, edited by Charaka and redacted by Dridhabala is completed."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "7",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Success in Treatment, in the treatise compiled by Agnivesha and revised by Caraka, the seventh chapter entitled 'The Success in Treatment of the Complications arising from the Administration of the Enema [basti-vyapad-siddhi]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 19,
+    "verses": 66,
+    "both_english": 19,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 19,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 2705,
+    "words_english_alt": 2361
+  }
+}

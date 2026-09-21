@@ -1,0 +1,498 @@
+{
+  "sthana": "Indriyasthana",
+  "sthana_number": 5,
+  "chapter_number": 9,
+  "chapter_slug": "indriyasthana_ch09",
+  "chapter_title_english": "Signs and Symptoms useful for Palliative Care among Patients approaching Death",
+  "chapter_title_english_alt": "Prognosis from the Dark-red coloration",
+  "chapter_title_sanskrit": "Yasyashyavanimittiyam Indriyam Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Yasyashyavanimittiyam_Indriyam_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083019.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "Prognosis from the Dark-red coloration",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083019.html",
+        "verses": 24
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "indriyasthana_ch09_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "यस्यश्यावनिमित्तेन्द्रियोपक्रमः\nअथातो यस्यश्यावनिमित्तीयमिन्द्रियं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō yasyaśyāvanimittīyamindriyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "We shall now expound the chapter \"Yasyashyavanimittiyam Indriyam Adhyaya\" (Signs and Symptoms useful for Palliative Care among Patients approaching Death). Thus said Lord Atreya.\nNote: The chapter deals with sensorial prognosis from the observation of the dark brown color of the eye of a man.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Sensorial prognosis from the observation of the dark-brown color of the eye of a man.\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.54,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v003-005",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 5,
+      "verse_label": "3-5",
+      "section": "Poor prognosis in Pitta disorders",
+      "sanskrit": "यस्य श्यावे परिध्वस्ते हरिते चापि दर्शने।\nआपन्नो व्याधिरन्ताय ज्ञेयस्तस्य विजानता॥३॥\nनिःसञ्ज्ञः परिशुष्कास्यः समृद्धो व्याधिभिश्च यः।\nउपरुद्धायुषं ज्ञात्वा तं धीरः परिवर्जयेत्॥४॥\nहरिताश्च सिरा यस्य लोमकूपाश्च संवृताः।\nसोऽम्लाभिलाषी पुरुषः पित्तान्मरणमश्नुते॥५॥",
+      "transliteration": "yasya śyāvē paridhvastē haritē cāpi darśanē।\nāpannō vyādhirantāya jñēyastasya vijānatā॥3॥\nniḥsañjñaḥ pariśuṣkāsyaḥ samr̥ddhō vyādhibhiśca yaḥ।\nuparuddhāyuṣaṁ jñātvā taṁ dhīraḥ parivarjayēt॥4॥\nharitāśca sirā yasya lōmakūpāśca saṁvr̥tāḥ।\nsō'mlābhilāṣī puruṣaḥ pittānmaraṇamaśnutē॥5॥",
+      "transliteration_generated": false,
+      "english": "If patient eyes are brownish/blackish, distorted or displaced or greenish in color, then such condition indicates impending death.\nThe patient who is unconscious, having dry mouth and is suffering from various diseases should be considered as having short life span and such patient should be discarded by the wise physician.\nThe man whose veins are green and whose hair follicles are closed and who craves for sour things succumb to death due to pitta disorders.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient, whose eyes are dark-brown or have lost their vision or are green of hue, should be known by the wise physician to be affected with a disease that is about to terminate fatally.\n\nThe wise physician should avoid a patient who is unconscious, completely parched in the mouth, and replete with various disorders knowing him to have come to the end of his life.\n\nThe man, whose veins are greenish and whose hair follicles are closed and who craves for sour things, dies of Pitta-disorder.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-5"
+        ],
+        "wisdomlib": [
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 75
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v006-007",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 7,
+      "verse_label": "6-7",
+      "section": "Poor prognosis in Rajayakshma and Shosha",
+      "sanskrit": "शरीरान्ताश्च शोभन्ते शरीरं चोपशुष्यति।\nबलं च हीयते यस्य राजयक्ष्मा हिनस्ति तम्॥६॥\nअंसाभितापो हिक्का च छर्दनं शोणितस्य च।\nआनाहः पार्श्वशूलं च भवत्यन्ताय शोषिणः॥७॥",
+      "transliteration": "śarīrāntāśca śōbhantē śarīraṁ cōpaśuṣyati।\nbalaṁ ca hīyatē yasya rājayakṣmā hinasti tam॥6॥\naṁsābhitāpō hikkā ca chardanaṁ śōṇitasya ca।\nānāhaḥ pārśvaśūlaṁ ca bhavatyantāya śōṣiṇaḥ॥7॥",
+      "transliteration_generated": false,
+      "english": "In a patient of rajayakshma, waning strength, shining extremities and emaciated body parts denotes that patient will succumb to death soon.\nThe burning pain in the shoulder region, hiccup, hematemesis, distension of the stomach and pain in the flanks in patient of consumption will end the life of patient.",
+      "english_source": "carakaonline",
+      "english_alt": "Consumption will destroy the man whose body shines bright in its terminals and is getting emaciated, and whose strength is waning.\n\nThe sense of burning in the shoulder region hiccup, vomiting of blood, distension of the stomach and pain in the sides, occurring in a consumptive patient, mark the end",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6-7"
+        ],
+        "wisdomlib": [
+          "6",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v008-009",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 9,
+      "verse_label": "8-9",
+      "section": "Poor prognosis in grave diseases",
+      "sanskrit": "वातव्याधिरपस्मारी कुष्ठी शोफी तथोदरी।\nगुल्मी च मधुमेही च राजयक्ष्मी च यो नरः॥८॥\nअचिकित्स्या भवन्त्येते बलमांसक्षये सति।\nअन्येष्वपि विकारेषु तान् भिषक् परिवर्जयेत्॥९॥",
+      "transliteration": "vātavyādhirapasmārī kuṣṭhī śōphī tathōdarī।\ngulmī ca madhumēhī ca rājayakṣmī ca yō naraḥ॥8॥\nacikitsyā bhavantyētē balamāṁsakṣayē sati।\nanyēṣvapi vikārēṣu tān bhiṣak parivarjayēt॥9॥",
+      "transliteration_generated": false,
+      "english": "When diseases like Vatavyadhi (diseases due to vata), Apasmara (Epilepsy), Kushtha (Skin diseases), Shopha (Swellings), Udara (abdominal diseases including ascitis), Gulma (lumps and tumors), Madhumeha (urinary disorders including Diabetes) and Rajayakshma (Tuberculosis) are associated with loss of strength and muscle wasting then such patient should be discarded by the physician as patient will not recover and will succumb to death.\nPatients suffering from other diseases too having above features should be avoided by the physician.",
+      "english_source": "carakaonline",
+      "english_alt": "Those that suffer from diseases of Vata or epilepsy, or dermatosis, or edema, abdominal disorders, Gulma, diabetes or consumption, if they also suffer loss of strength and flesh, become incurable. Patients suffering from other diseases too, who are of this description-debilitated and emaciated, should be avoided by the physician.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8-9"
+        ],
+        "wisdomlib": [
+          "8-9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 75
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Poor prognosis after Virechana (therapeutic purgation)",
+      "sanskrit": "विरेचनहृतानाहो यस्तृष्णानुगतो नरः।\nविरिक्तः पुनराध्माति यथा प्रेतस्तथैव सः॥१०॥",
+      "transliteration": "virēcanahr̥tānāhō yastr̥ṣṇānugatō naraḥ।\nviriktaḥ punarādhmāti yathā prētastathaiva saḥ॥10॥",
+      "transliteration_generated": false,
+      "english": "If abdominal distension of a patient is relieved by purgation for short time and then patient develops thirst, distension of abdomen and severe pain again, then such patient should be considered as a ghost i.e. the patients will surely die soon.",
+      "english_source": "carakaonline",
+      "english_alt": "If the man whose abdominal distension is relieved by purgation, develops thirst and distension in spite of being purged, that man is as good as dead,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Poor prognosis in dysphagia",
+      "sanskrit": "पेयं पातुं न शक्नोति कण्ठस्य च मुखस्य च।\nउरसश्च विशुष्कत्वाद्यो नरो न स जीवति ॥११॥",
+      "transliteration": "pēyaṁ pātuṁ na śaknōti kaṇṭhasya ca mukhasya ca।\nurasaśca viśuṣkatvādyō narō na sa jīvati ॥11॥",
+      "transliteration_generated": false,
+      "english": "One who is unable to drink/swallow anything because of excessive dryness of throat, mouth and chest does not survive.",
+      "english_source": "carakaonline",
+      "english_alt": "The man that is unable to drink a beverage on account of the dryness of the throat, mouth and the gullet, does not survive long.\nOther Fatal prognostics",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.55,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Poor prognosis with feeble voice",
+      "sanskrit": "स्वरस्य दुर्बलीभावं हानिं च बलवर्णयोः।\nरोगवृद्धिमयुक्त्या च दृष्ट्वा मरणमादिशेत्॥१२॥",
+      "transliteration": "svarasya durbalībhāvaṁ hāniṁ ca balavarṇayōḥ।\nrōgavr̥ddhimayuktyā ca dr̥ṣṭvā maraṇamādiśēt॥12॥",
+      "transliteration_generated": false,
+      "english": "If a patient develops weakness of voice, diminution of strength and complexion, and aggravation of disease without an apparent cause then such patient will die soon.",
+      "english_source": "carakaonline",
+      "english_alt": "The faint condition of the voice, the loss of strength and bodycolor, and the untoward development of symptoms-seeing these, the physician should recognise the approach of death.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Poor prognosis with shallow breathing and groin pain",
+      "sanskrit": "ऊर्ध्वश्वासं गतोष्माणं शूलोपहतवङ्क्षणम्।\nशर्म चानधिगच्छन्तं बुद्धिमान् परिवर्जयेत्॥१३॥",
+      "transliteration": "ūrdhvaśvāsaṁ gatōṣmāṇaṁ śūlōpahatavaṅkṣaṇam।\nśarma cānadhigacchantaṁ buddhimān parivarjayēt॥13॥",
+      "transliteration_generated": false,
+      "english": "The person/ individual whose breathing has been shallow, has subnormal temperature and who feels piercing pains in the groins without experiencing a moment of comfort, should be discarded by the wise physician.",
+      "english_source": "carakaonline",
+      "english_alt": "The man whose breathing has been shallow, who has lost his body-heat, who feels piercing pains in the groins and experiences not a moment of comfort, should be given up by the wise physician as incurable.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.61,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v014-017",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 17,
+      "verse_label": "14-17",
+      "section": "Signs of impending death and ethics in critical care",
+      "sanskrit": "अपस्वरं भाषमाणं प्राप्तं मरणमात्मनः।\nश्रोतारं चाप्यशब्दस्य दूरतः परिवर्जयेत्॥१४॥\nयं नरं सहसा रोगो दुर्बलं परिमुञ्चति।\nसंशयप्राप्तमात्रेयो जीवितं तस्य मन्यते॥१५॥\nअथ चेज्ज्ञातयस्तस्य याचेरन् प्रणिपाततः।\nरसेनाद्यादिति ब्रूयान्नास्मै दद्याद्विशोधनम्॥१६॥\nमासेन चेन्न दृश्येत विशेषस्तस्य शोभनः।\nरसैश्चान्यैर्बहुविधैर्दुर्लभं तस्य जीवितम्॥१७॥",
+      "transliteration": "apasvaraṁ bhāṣamāṇaṁ prāptaṁ maraṇamātmanaḥ।\nśrōtāraṁ cāpyaśabdasya dūrataḥ parivarjayēt॥14॥\nyaṁ naraṁ sahasā rōgō durbalaṁ parimuñcati।\nsaṁśayaprāptamātrēyō jīvitaṁ tasya manyatē॥15॥\natha cējjñātayastasya yācēran praṇipātataḥ।\nrasēnādyāditi brūyānnāsmai dadyādviśōdhanam॥16॥\nmāsēna cēnna dr̥śyēta viśēṣastasya śōbhanaḥ।\nrasaiścānyairbahuvidhairdurlabhaṁ tasya jīvitam॥17॥",
+      "transliteration_generated": false,
+      "english": "The man speaking irrelevantly about death or patient suffering from auditory hallucinations should not be treated.\nIf in any disease, patient deteriorates all of a sudden, his survival is doubtful as told by Atreya.\nIf the relatives of the patient request the physician begging for his life, the physician should prescribe the diet of soup prepared out of meat; but purification therapy (shodhana) should not be done in such patient as it will further deteriorate the condition.\nIf after one month, no signs of improvement as the result of soup prepared out of meat and varied other nutritive agents are seen, then the patient's survival is rare.",
+      "english_source": "carakaonline",
+      "english_alt": "The man that speaks in an unnatural voice about his approaching death, or who hears sounds that do hot exist, should be avoided from distance.\n\nIf disease leaves the weakened patient all of a sudden, Atreya is of opinion that his life is in danger.\n\nIf the patient's kinsmen beseech the physician with great importunity for treatment, he should prescribe the diet of meat-juice; but purificatory therapy should be administered.\n\nAnd if, at the end of a month there is no sign of improvement as the result of the diet of meat-juice and varied other nutritive agents, then the patient's survival is to be despaired of.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14-17"
+        ],
+        "wisdomlib": [
+          "14",
+          "15",
+          "16",
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 107
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Poor prognosis based on sputum, stool and semen test",
+      "sanskrit": "निष्ठ्यूतं च पुरीषं च रेतश्चाम्भसि मज्जति।\nयस्य तस्यायुषः प्राप्तमन्तमाहुर्मनीषिणः॥१८॥",
+      "transliteration": "niṣṭhyūtaṁ ca purīṣaṁ ca rētaścāmbhasi majjati।\nyasya tasyāyuṣaḥ prāptamantamāhurmanīṣiṇaḥ॥18॥",
+      "transliteration_generated": false,
+      "english": "If a man's sputum, feces and semen sink into water, the wise physicians say that he has come to the end of his life.",
+      "english_source": "carakaonline",
+      "english_alt": "If a man's sputum, feces and semen sink if cast into water, the wise physicians say that he has come to the end of bis life",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.95,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Poor prognosis based on discoloration of sputum",
+      "sanskrit": "निष्ठ्यूते यस्य दृश्यन्ते वर्णा बहुविधाः पृथक्।\nतच्च सीदत्यपः प्राप्य न स जीवितुमर्हति ॥१९॥",
+      "transliteration": "niṣṭhyūtē yasya dr̥śyantē varṇā bahuvidhāḥ pr̥thak।\ntacca sīdatyapaḥ prāpya na sa jīvitumarhati ॥19॥",
+      "transliteration_generated": false,
+      "english": "If the sputum has various color and sinks in water, the patient does not survive.",
+      "english_source": "carakaonline",
+      "english_alt": "The man whose sputum displays streaks of various colors and which sinks when placed in water, cannot survive long",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 15
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Poor prognosis in shankhaka",
+      "sanskrit": "पित्तमूष्मानुगं यस्य शङ्खौ प्राप्य विमूर्च्छति ।\nस रोगः शङ्खको नाम्ना त्रिरात्राद्धन्ति जीवितम्॥२०॥",
+      "transliteration": "pittamūṣmānugaṁ yasya śaṅkhau prāpya vimūrcchati ।\nsa rōgaḥ śaṅkhakō nāmnā trirātrāddhanti jīvitam॥20॥",
+      "transliteration_generated": false,
+      "english": "The morbid condition in which the pitta, reaches up to temporal area and accumulates there, is known by the name of Shankhaka. It kills the patient in three nights.",
+      "english_source": "carakaonline",
+      "english_alt": "The morbid condition in which the Pitta, arising from heat, mounts up to the temples and accumulates there, is known by the name of 'Shankhaka [śaṅkhaka]'. It kills its victim within three nights.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.65,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Poor prognosis based on hemoptysis",
+      "sanskrit": "सफेनं रुधिरं यस्य मुहुरास्यात् प्रसिच्यते।\nशूलैश्च तुद्यते कुक्षिः प्रत्याख्येयस्तथाविधः॥२१॥",
+      "transliteration": "saphēnaṁ rudhiraṁ yasya muhurāsyāt prasicyatē।\nśūlaiśca tudyatē kukṣiḥ pratyākhyēyastathāvidhaḥ॥21॥",
+      "transliteration_generated": false,
+      "english": "The man frequently spitting frothy blood and suffering from piercing pains in the stomach, should be refused for the treatment by the physician.",
+      "english_source": "carakaonline",
+      "english_alt": "The man from whose mouth issue blood and foam together repeatedly and who suffers from piercing pains in the stomach, should be refused treatment by the physician.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.59,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Poor prognosis with cachexia",
+      "sanskrit": "बलमांसक्षयस्तीव्रो रोगवृद्धिररोचकः।\nयस्यातुरस्य लक्ष्यन्ते त्रीन् पक्षान्न स जीवति॥२२॥",
+      "transliteration": "balamāṁsakṣayastīvrō rōgavr̥ddhirarōcakaḥ।\nyasyāturasya lakṣyantē trīn pakṣānna sa jīvati॥22॥",
+      "transliteration_generated": false,
+      "english": "The patient, who suffers from rapid loss of strength and muscle wasting, aggravation of disease symptoms and anorexia, does not survive more than three fortnights.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient who suffers from rapid loss of strength and flesh, aggravation of disease-symptoms and anorexia, does not live to complete three fortnights.\nHere are the two recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.71,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "indriyasthana_ch09_v023-024",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 24,
+      "verse_label": "23-24",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकौ-\nविज्ञानानि मनुष्याणां मरणे प्रत्युपस्थिते।\nभवन्त्येतानि सम्पश्येदन्यान्येवंविधानि च॥२३॥\nतानि सर्वाणि लक्ष्यन्ते न तु सर्वाणि मानवम्।\nविशन्ति विनशिष्यन्तं तस्माद्बोध्यानि सर्वतः॥२४॥",
+      "transliteration": "tatra ślōkau-\nvijñānāni manuṣyāṇāṁ maraṇē pratyupasthitē।\nbhavantyētāni sampaśyēdanyānyēvaṁvidhāni ca॥23॥\ntāni sarvāṇi lakṣyantē na tu sarvāṇi mānavam।\nviśanti vinaśiṣyantaṁ tasmādbōdhyāni sarvataḥ॥24॥",
+      "transliteration_generated": false,
+      "english": "These features in human beings denote impending death.\nThe physician should observe these and other similar features.\nIt is not necessarily that one founds them collectively in one person who is approaching death. Only few of them may appear in one person.\nHence, the physician should know with all the signs and symptoms, prognosticative of death.",
+      "english_source": "carakaonline",
+      "english_alt": "These are the signs and symptoms occurring in men that are about to die These should be carefully observed, as also other symptoms of this kind\n\nAll of these are known to occur in such men as are about to die though they do not all occur in the same dying patient. Hence, the need for the physician to be conversant with all the signs and symptoms, prognosticative of death.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23-24"
+        ],
+        "wisdomlib": [
+          "23",
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 56
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "9",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Sensorial Prognosis, in the treatise compiled by Agnivesha and revised by Carat a, the ninth chapter entitled \"The Sensorial prognosis from the observation of the dark-brown color of the eye of a man\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 15,
+    "verses": 24,
+    "both_english": 15,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 14,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 641,
+    "words_english_alt": 641
+  }
+}

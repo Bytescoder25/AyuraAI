@@ -5,7 +5,7 @@
   "chapter_number": 18,
   "chapter_title": "The Three Kinds of Edema (shotha)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627528.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -159,10 +159,20 @@
     },
     {
       "verse_number": "14",
-      "text": "That again is edema (shotha) due to Kapha from which no blood flows out when incised with an instrument or a blade of sacred grass, but only slimy fluid oozes out with difficulty.\n15 That is edema (shotha) due to bi-discor-dance wherin there is combination of causes and symptoms of two humors. That is an edema due to tridiscordance wherein all of the above symptoms appear owing to a combination of all the causative factors.",
+      "text": "That again is edema (shotha) due to Kapha from which no blood flows out when incised with an instrument or a blade of sacred grass, but only slimy fluid oozes out with difficulty.",
       "section": "Definitions of the Vata and Other Types of Edema (shotha)",
       "verse_start": 14,
       "verse_end": 14,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "15",
+      "text": "That is edema (shotha) due to bi-discor-dance wherin there is combination of causes and symptoms of two humors. That is an edema due to tridiscordance wherein all of the above symptoms appear owing to a combination of all the causative factors.",
+      "section": "Definitions of the Vata and Other Types of Edema (shotha)",
+      "verse_start": 15,
+      "verse_end": 15,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -558,14 +568,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 55,
-  "word_count": 2100,
+  "total_verses": 56,
+  "word_count": 2099,
   "pages": [
     {
       "page": "-",
       "title": "The Three Kinds of Edema (shotha)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627528.html",
-      "verses": 55
+      "verses": 56
     }
   ]
 }

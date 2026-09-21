@@ -30,7 +30,7 @@
     },
     {
       "chapter": "Nidanasthana 1",
-      "verses": "16-44",
+      "verses": "15-44",
       "anchors": [
         [
           14,
@@ -78,7 +78,7 @@
     },
     {
       "chapter": "Chikitsasthana 26",
-      "verses": "258-259",
+      "verses": "255-259",
       "anchors": [
         [
           260,
@@ -123,76 +123,8 @@
       "reason": "NIIMH has no text for [108]"
     }
   ],
-  "numbers_settled": [
-    {
-      "chapter": "Sutrasthana 7",
-      "guessed": "34-34",
-      "niimh": "1"
-    },
-    {
-      "chapter": "Chikitsasthana 7",
-      "guessed": "23-23",
-      "niimh": "23"
-    },
-    {
-      "chapter": "Chikitsasthana 7",
-      "guessed": "25-25",
-      "niimh": "25"
-    },
-    {
-      "chapter": "Chikitsasthana 7",
-      "guessed": "26-26",
-      "niimh": "26"
-    },
-    {
-      "chapter": "Chikitsasthana 9",
-      "guessed": "20-20",
-      "niimh": "20"
-    },
-    {
-      "chapter": "Chikitsasthana 9",
-      "guessed": "20-20",
-      "niimh": "20"
-    },
-    {
-      "chapter": "Chikitsasthana 9",
-      "guessed": "20-20",
-      "niimh": "20"
-    },
-    {
-      "chapter": "Chikitsasthana 9",
-      "guessed": "20-20",
-      "niimh": "20"
-    },
-    {
-      "chapter": "Chikitsasthana 9",
-      "guessed": "20-20",
-      "niimh": "20"
-    },
-    {
-      "chapter": "Chikitsasthana 9",
-      "guessed": "20-20",
-      "niimh": "20"
-    }
-  ],
-  "numbers_unsettled": [
-    {
-      "chapter": "Sutrasthana 29",
-      "guessed": "1-2"
-    },
-    {
-      "chapter": "Chikitsasthana 7",
-      "guessed": "21-21"
-    },
-    {
-      "chapter": "Chikitsasthana 7",
-      "guessed": "22-22"
-    },
-    {
-      "chapter": "Chikitsasthana 9",
-      "guessed": "20-20"
-    }
-  ],
+  "numbers_settled": [],
+  "numbers_unsettled": [],
   "beyond_chapter_end": [
     {
       "chapter": "Indriyasthana 1",

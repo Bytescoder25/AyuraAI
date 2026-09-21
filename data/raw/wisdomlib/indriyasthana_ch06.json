@@ -5,7 +5,7 @@
   "chapter_number": 6,
   "chapter_title": "Prognosis from some General symptoms",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083016.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -129,10 +129,20 @@
     },
     {
       "verse_number": "14",
-      "text": "If the man of poor complexion, vitality and digestive power, develops swelling in the hands, feet, genitals and the abdomen, he should not be given treatment.\n15 One who constantly expectorates from his chest copious quantities of phlegm which is tinged blue or yellow or with blood, should be avoided even from a distance",
+      "text": "If the man of poor complexion, vitality and digestive power, develops swelling in the hands, feet, genitals and the abdomen, he should not be given treatment.",
       "section": "Incurable types",
       "verse_start": 14,
       "verse_end": 14,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "15",
+      "text": "One who constantly expectorates from his chest copious quantities of phlegm which is tinged blue or yellow or with blood, should be avoided even from a distance",
+      "section": "Incurable types",
+      "verse_start": 15,
+      "verse_end": 15,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -219,10 +229,20 @@
     },
     {
       "verse_number": "24",
-      "text": "The man whose health ebbs away suddenly and whose natural dispositions deteriorate suddenly, him does death seize and carry away quickly.\nHere is the recapitulatory verse-\n25 Thus, these are the diseased persons that are to be avoided; the wise never see any success of treatment in such cases.",
+      "text": "The man whose health ebbs away suddenly and whose natural dispositions deteriorate suddenly, him does death seize and carry away quickly.\nHere is the recapitulatory verse-",
       "section": "Incurable types",
       "verse_start": 24,
       "verse_end": 24,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "25",
+      "text": "Thus, these are the diseased persons that are to be avoided; the wise never see any success of treatment in such cases.",
+      "section": "Summary",
+      "verse_start": 25,
+      "verse_end": 25,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -238,14 +258,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 23,
-  "word_count": 628,
+  "total_verses": 25,
+  "word_count": 626,
   "pages": [
     {
       "page": "-",
       "title": "Prognosis from some General symptoms",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083016.html",
-      "verses": 23
+      "verses": 25
     }
   ]
 }

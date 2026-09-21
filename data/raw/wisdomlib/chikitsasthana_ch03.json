@@ -5,7 +5,7 @@
   "chapter_number": 3,
   "chapter_title": "The therapeutics of Fever (jvara-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083032.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -641,10 +641,20 @@
     },
     {
       "verse_number": "86-87",
-      "text": "Of the fever arising from Vata and Kapha, the following are the symptoms-chilliness, heaviness, torpor, rigidity, breaking pain in the joints, head-ache, coryza, cough, anhidrosis and moderate temperature.\n88-88¾. Of the fever arising from the discordance of Kapha and Pitta; the following are the symptoms-frequent stoppage of perspiration, stupefaction, cough, anorexia, thirst, discharge of phlegm and bile, furred condition and bitter taste of the mouth and somnolence. Thus the fevers born of the bi-discordance have been described.",
+      "text": "Of the fever arising from Vata and Kapha, the following are the symptoms-chilliness, heaviness, torpor, rigidity, breaking pain in the joints, head-ache, coryza, cough, anhidrosis and moderate temperature.",
       "section": "Fever in relation to Season etc.",
       "verse_start": 86,
       "verse_end": 87,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "88-88¾",
+      "text": "Of the fever arising from the discordance of Kapha and Pitta; the following are the symptoms-frequent stoppage of perspiration, stupefaction, cough, anorexia, thirst, discharge of phlegm and bile, furred condition and bitter taste of the mouth and somnolence. Thus the fevers born of the bi-discordance have been described.",
+      "section": "Fever in relation to Season etc.",
+      "verse_start": 88,
+      "verse_end": 88,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1501,10 +1511,20 @@
     },
     {
       "verse_number": "194-194½",
-      "text": "When the patient is thirsty, he may be given warm water to drink after his diet, or wine, if he is habituated to alcohol, with due consideration to the patient's vitality and the morbidity of the humor,\nI95-195½.in the early stage of fever, the heavy, hot and unctuous articles of sweet and astringent tastes should be generally avoided, with a view to allowing the morbidity to mature.",
+      "text": "When the patient is thirsty, he may be given warm water to drink after his diet, or wine, if he is habituated to alcohol, with due consideration to the patient's vitality and the morbidity of the humor,",
       "section": "Diet in fever [jvara]",
       "verse_start": 194,
       "verse_end": 194,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "195-195½",
+      "text": "in the early stage of fever, the heavy, hot and unctuous articles of sweet and astringent tastes should be generally avoided, with a view to allowing the morbidity to mature.",
+      "section": "Diet in fever [jvara]",
+      "verse_start": 195,
+      "verse_end": 195,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1953,11 +1973,21 @@
     },
     {
       "verse_number": "257",
-      "text": "The physician may administer inunction with the 'thousand times washed ghee' or with compound sandalwood oil, for the relief of fever [jvara] accompanied with burning.\n258-(l). Now we shall expound the compound sandal-wood oil.",
+      "text": "The physician may administer inunction with the 'thousand times washed ghee' or with compound sandalwood oil, for the relief of fever [jvara] accompanied with burning.",
       "section": "Remedies in fever [jvara]",
       "verse_start": 257,
       "verse_end": 257,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "258-1",
+      "text": "Now we shall expound the compound sandal-wood oil.",
+      "section": "Remedies in fever [jvara]",
+      "verse_start": 258,
+      "verse_end": 258,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -2812,14 +2842,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 280,
-  "word_count": 10768,
+  "total_verses": 283,
+  "word_count": 10766,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Fever (jvara-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083032.html",
-      "verses": 280
+      "verses": 283
     }
   ]
 }

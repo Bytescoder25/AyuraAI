@@ -5,7 +5,7 @@
   "chapter_number": 25,
   "chapter_title": "The Origin of Man and Disease (Purusha-samjnaka)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627535.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -19,10 +19,20 @@
     },
     {
       "verse_number": "2",
-      "text": "Thus declared the worshipfull Atreya.\n3-4 Long ago among the great sages gathered about the worshipful Atreya to whom all knowledge was a matter of direct perception, there arose first the following discussion as to determining the truth concerning the primal origin of man (purusha-samjnaka) who is the aggregate of the spirit, senses, mind and sense-objects, as also concerning the diseases affecting him.",
+      "text": "Thus declared the worshipfull Atreya.",
       "section": "",
       "verse_start": 2,
       "verse_end": 2,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "3-4",
+      "text": "Long ago among the great sages gathered about the worshipful Atreya to whom all knowledge was a matter of direct perception, there arose first the following discussion as to determining the truth concerning the primal origin of man (purusha-samjnaka) who is the aggregate of the spirit, senses, mind and sense-objects, as also concerning the diseases affecting him.",
+      "section": "Discussion Among Sages",
+      "verse_start": 3,
+      "verse_end": 4,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -69,10 +79,20 @@
     },
     {
       "verse_number": "9",
-      "text": "It is the spirit that acquires and enjoys the merits of action and their fruits respectively; for in the absence of the element of consciousness there is no activity either pleasurable or painful\".\n10 But the sage Saraloma, said \"No, this is not so; for surely the spirit, seeing that it dislikes pain, would never yoke itself of its own accord to diseases which cause pain.\"",
+      "text": "It is the spirit that acquires and enjoys the merits of action and their fruits respectively; for in the absence of the element of consciousness there is no activity either pleasurable or painful\".",
       "section": "Discussion Among Sages",
       "verse_start": 9,
       "verse_end": 9,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "10",
+      "text": "But the sage Saraloma, said \"No, this is not so; for surely the spirit, seeing that it dislikes pain, would never yoke itself of its own accord to diseases which cause pain.\"",
+      "section": "Discussion Among Sages",
+      "verse_start": 10,
+      "verse_end": 10,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -720,14 +740,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 71,
-  "word_count": 4164,
+  "total_verses": 73,
+  "word_count": 4162,
   "pages": [
     {
       "page": "-",
       "title": "The Origin of Man and Disease (Purusha-samjnaka)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627535.html",
-      "verses": 71
+      "verses": 73
     }
   ]
 }

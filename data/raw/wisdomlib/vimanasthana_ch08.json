@@ -5,7 +5,7 @@
   "chapter_number": 8,
   "chapter_title": "The Treatment of Disease (roga-bhishaj-jiti-vimana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730015.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -629,11 +629,21 @@
     },
     {
       "verse_number": "30",
-      "text": "As regards Proposition-the statement that has to be proved is the 'Proposition,' as for example. 'Man is eternal.'\n31-(1) As regards Proof-the proving of a proposition by means of reason, example, application and deduction is called 'Proof'.",
+      "text": "As regards Proposition-the statement that has to be proved is the 'Proposition,' as for example. 'Man is eternal.'",
       "section": "Definition of Statement and other terms",
       "verse_start": 30,
       "verse_end": 30,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "31-1",
+      "text": "As regards Proof-the proving of a proposition by means of reason, example, application and deduction is called 'Proof'.",
+      "section": "Definition of Statement and other terms",
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -1341,10 +1351,20 @@
     },
     {
       "verse_number": "67",
-      "text": "In a debate between physicians, they should discuss Ayurveda and no other subject. For, in this, the conclusions are fully evolved out of statements and rejoinders on every subject. One should speak reflecting well on all statements and should say nothing that is irrelevant, unauthoritative, uninvestigated, unhelpful, confused or is too particular. Everything spoken must.be supported by reason. Such statements with their support in reason and clear in their nature, are of use in the science of treatment, for they help to clarify the intellect. The unimpeded intellect achieves the fulfilment of all its efforts.\n68 (1). These are the subjects-that we instruct for the enlightenment of the physicians. For the wise, indeed, applaud the beginning of actions only after a thorough knowledge of their nature beforehand.",
+      "text": "In a debate between physicians, they should discuss Ayurveda and no other subject. For, in this, the conclusions are fully evolved out of statements and rejoinders on every subject. One should speak reflecting well on all statements and should say nothing that is irrelevant, unauthoritative, uninvestigated, unhelpful, confused or is too particular. Everything spoken must.be supported by reason. Such statements with their support in reason and clear in their nature, are of use in the science of treatment, for they help to clarify the intellect. The unimpeded intellect achieves the fulfilment of all its efforts.",
       "section": "54-(6). as regards Contradiction-",
       "verse_start": 67,
       "verse_end": 67,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "68",
+      "text": "(1). These are the subjects-that we instruct for the enlightenment of the physicians. For the wise, indeed, applaud the beginning of actions only after a thorough knowledge of their nature beforehand.",
+      "section": "Some Subjects to be learnt by physicians",
+      "verse_start": 68,
+      "verse_end": 68,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1651,11 +1671,21 @@
     },
     {
       "verse_number": "88",
-      "text": "The 'Source of action' is the discordance of body-elements, Its indication is the advent of disease Its examination consists in diagnosing the signs of decrease or increase of the morbid humors, the constitution and the symptoms of curability or incurability and the mild or the acute stage of disease\n89-(1) The 'purpose of action' is the restoring of the equilibrium of body-elements. Its indication is the alleviation of the morbid condition.",
+      "text": "The 'Source of action' is the discordance of body-elements, Its indication is the advent of disease Its examination consists in diagnosing the signs of decrease or increase of the morbid humors, the constitution and the symptoms of curability or incurability and the mild or the acute stage of disease",
       "section": "The Ten subjects for Examination",
       "verse_start": 88,
       "verse_end": 88,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "89-1",
+      "text": "The 'purpose of action' is the restoring of the equilibrium of body-elements. Its indication is the alleviation of the morbid condition.",
+      "section": "The Ten subjects for Examination",
+      "verse_start": 89,
+      "verse_end": 89,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -1671,10 +1701,20 @@
     },
     {
       "verse_number": "90",
-      "text": "The 'fruit of action' is the attainment of happiness. Its characteristics are satisfaction of the mind, intellect, senses and the body.\n91 The 'subsequence' is indeed life. Its indication is its combination with the vital breath.",
+      "text": "The 'fruit of action' is the attainment of happiness. Its characteristics are satisfaction of the mind, intellect, senses and the body.",
       "section": "The Ten subjects for Examination",
       "verse_start": 90,
       "verse_end": 90,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "91",
+      "text": "The 'subsequence' is indeed life. Its indication is its combination with the vital breath.",
+      "section": "The Ten subjects for Examination",
+      "verse_start": 91,
+      "verse_end": 91,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1781,11 +1821,21 @@
     },
     {
       "verse_number": "95",
-      "text": "Hence, some are of Kapha habitus, some are of Pitta habitus and some of Vata habitus. Some are of the combined types of habitus. Some are possessed of humoral equipoise. The characteristics of these, we shall describe here.\n96-(l). The Kapha humor is unctuous, smooth, soft, sweet, firm, dense slow, stable, heavy, cold, viscid and clear.",
+      "text": "Hence, some are of Kapha habitus, some are of Pitta habitus and some of Vata habitus. Some are of the combined types of habitus. Some are possessed of humoral equipoise. The characteristics of these, we shall describe here.",
       "section": "The Examination of constitutional traits",
       "verse_start": 95,
       "verse_end": 95,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "96-1",
+      "text": "The Kapha humor is unctuous, smooth, soft, sweet, firm, dense slow, stable, heavy, cold, viscid and clear.",
+      "section": "The Examination of constitutional traits",
+      "verse_start": 96,
+      "verse_end": 96,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -1801,11 +1851,21 @@
     },
     {
       "verse_number": "96",
-      "text": "Owing to the combination of such qualities, those of Kapha habitus are possessed of strength, wealth, knowledge, vitality, gentleness and long life.\n97-(1) Pitta is hot, acute, fluid, raw meatish in smell, acid and pungent.",
+      "text": "Owing to the combination of such qualities, those of Kapha habitus are possessed of strength, wealth, knowledge, vitality, gentleness and long life.",
       "section": "The Examination of constitutional traits",
       "verse_start": 96,
       "verse_end": 96,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "97-1",
+      "text": "Pitta is hot, acute, fluid, raw meatish in smell, acid and pungent.",
+      "section": "The Examination of constitutional traits",
+      "verse_start": 97,
+      "verse_end": 97,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -2141,11 +2201,21 @@
     },
     {
       "verse_number": "117",
-      "text": "The full length of the body is eighty-four fingers, and the breadth which is the full length of the outspread of the arms, is of the same length. Such proportion of the body is the proper proportion. Long life, strength, vitality, happiness, power, wealth and other desirable qualities are dependant on the proper proportion of the body. The contrary qualities characterise the body that falls short of or exceeds these proportions.\n118-(1) As regards Homologation-that is called homologous which has become agreeable to a person by constant use.",
+      "text": "The full length of the body is eighty-four fingers, and the breadth which is the full length of the outspread of the arms, is of the same length. Such proportion of the body is the proper proportion. Long life, strength, vitality, happiness, power, wealth and other desirable qualities are dependant on the proper proportion of the body. The contrary qualities characterise the body that falls short of or exceeds these proportions.",
       "section": "Examination of the Body-build etc.",
       "verse_start": 117,
       "verse_end": 117,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "118-1",
+      "text": "As regards Homologation-that is called homologous which has become agreeable to a person by constant use.",
+      "section": "Examination of the Body-build etc.",
+      "verse_start": 118,
+      "verse_end": 118,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -2423,10 +2493,20 @@
     },
     {
       "verse_number": "128",
-      "text": "Its examination is thus:-repeated investigation of the details of all the stages of a disease in order to determine the mode of administration and the proper drug. For, the use of a drug when the proper time has gone by or when it has not yet come, does not bear fruit It is the opportuneness of time that brings about success of the administration of a drug.\n129 Treatment is the beginning of a curative action Its characteristic or sign is the proper and combined action of the physicion, the drug, the patient and the attendant",
+      "text": "Its examination is thus:-repeated investigation of the details of all the stages of a disease in order to determine the mode of administration and the proper drug. For, the use of a drug when the proper time has gone by or when it has not yet come, does not bear fruit It is the opportuneness of time that brings about success of the administration of a drug.",
       "section": "Seasonal indications and Contra-indications as regards Emesis etc.",
       "verse_start": 128,
       "verse_end": 128,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "129",
+      "text": "Treatment is the beginning of a curative action Its characteristic or sign is the proper and combined action of the physicion, the drug, the patient and the attendant",
+      "section": "Seasonal indications and Contra-indications as regards Emesis etc.",
+      "verse_start": 129,
+      "verse_end": 129,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -2543,7 +2623,7 @@
     },
     {
       "verse_number": "138-1",
-      "text": "Some physicians are of opinion that there are six varieties of drugs used in corrective enema each possessing a single taste. But that is not possible, as each drug is possessed of a combination of tastes.\n138 It is therefore, that drugs that are sweet, or are primarily sweet, or that are sweet in postdigestive effect, or sweet in action are described as belonging to the sweet class of drugs. Similar is the case with other classifications of drugs.\n139-(1) They are:-Jivaka (Jīvaka), Rishabhaka (Ṛṣabhaka), cork-swallow wort, Vira (Vīrā), featherfoil, Kakoli (Kākolī), Kshirakakoli (Kṣīrakākolī), wild green gram, wild black gram, tick trefoil, painted leaved uraria, mussel shell creeper, guduch, Meda (Medā), Mahameda (Mahāmedā), galls, Indian waterchestnut, guduch, wild dill, wild fennel, Shravani (Śrāvaṇī), east Indian globe thistle, wild cumin, common millet, Shukla (Śuklā), Kshirashukla (Kṣīraśuklā), heart-leaved sida, evening mallow, white yam, milky yam, small wild black gram, large wild black gram, elephant creeper, winter cherry, white and red flowered hog's weed, Indian nightshade, yellow-berried nightshade, red flowered castor plant, tri-lobed virgin's bower, small caltrops, epiphytic orchid (vanda), climbing asparagus, dill, mahwa, liquorice, Madhulika (Madhūlikā), grapes, date, sweet [falseh?] cowage seeds of orris root, rashnut, bulrush, Indian ape flower, clearing nut, fruits of white teak, Shitapaki (Śītapāki), crested purple nail-dye, sprouts of palmyra palm and date, sugar cane, long leaved barleria, sacrificial grass, elephant grass, prickly sesbane, penreed grass (roots), asthma weed, wild black gram, teak, devil's cotton, oblong leaved croton wild asparagus maiden's hair fern, small stinking swallow wort, white scutch grass or blepharis, [ring?] coronet swallow wort, cardamom, Somavalli, Indian sarsaparilla and guduch.",
+      "text": "Some physicians are of opinion that there are six varieties of drugs used in corrective enema each possessing a single taste. But that is not possible, as each drug is possessed of a combination of tastes.\n138 It is therefore, that drugs that are sweet, or are primarily sweet, or that are sweet in postdigestive effect, or sweet in action are described as belonging to the sweet class of drugs. Similar is the case with other classifications of drugs.",
       "section": "Drugs for Corrective enema to be selected by their Taste out of the innumerability of drugs",
       "verse_start": 138,
       "verse_end": 138,
@@ -2552,11 +2632,31 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "139",
-      "text": "Of these and similar other drugs as are classified as the sweet group of drugs, those that are fit for cutting should be cut into bits and those that are fit to be ground should be ground into a fine powder, and placed, after washing with water, in a clean pot and soaked in equal quantities of milk and water and should be boiled, and the decoction kept stirring with a ladle. When it has been reduced to the required quantity and the essence of the drugs has got into the decoction, and before the milk has been charred, the pot should be taken down from the fire and the decoction strained. When it is genially warm, ghee, oil, fat, marrow, rock-salt and treacle should be mixed with it in due measure and properly administered as enema, by the expert physician in case of Vata-disorders. The cooled decoction, mixed with honey and ghee, should be -properly administered in Pitta disorders Thus has been described the sweet group of drugs\n140 (1) Fruits of mango, Indian hog plum, Lakuca, bengal currant, citron, common sorrel, jujube, small jujube, pomegranate, pomello, Gandira (Gaṇḍīra), emblic myrobaian, oval-leaved fig, Shitaka (Śītaka), tamarind, lemon, orange, ceylon oak, Indian linden, leaves of Indian hog plum, heart-leaved fig, yellow wood sorrel, acid of the four kinds of acid plants, both kinds of jujube-green and dried, both kinds of dried sour bulbs-wild kind and the kind growing in villages, the articles used for making medicated wines, the wines called Sura (Surā), Sauvira (Sauvīra), Tushodaka (Tuṣodaka), Maireya Medaka, honey-vinegar, Shidhu (Śīdhu) wine, curds, whey, diluted butter-milk, sour conjee and such other things",
+      "verse_number": "139-1",
+      "text": "They are:-Jivaka (Jīvaka), Rishabhaka (Ṛṣabhaka), cork-swallow wort, Vira (Vīrā), featherfoil, Kakoli (Kākolī), Kshirakakoli (Kṣīrakākolī), wild green gram, wild black gram, tick trefoil, painted leaved uraria, mussel shell creeper, guduch, Meda (Medā), Mahameda (Mahāmedā), galls, Indian waterchestnut, guduch, wild dill, wild fennel, Shravani (Śrāvaṇī), east Indian globe thistle, wild cumin, common millet, Shukla (Śuklā), Kshirashukla (Kṣīraśuklā), heart-leaved sida, evening mallow, white yam, milky yam, small wild black gram, large wild black gram, elephant creeper, winter cherry, white and red flowered hog's weed, Indian nightshade, yellow-berried nightshade, red flowered castor plant, tri-lobed virgin's bower, small caltrops, epiphytic orchid (vanda), climbing asparagus, dill, mahwa, liquorice, Madhulika (Madhūlikā), grapes, date, sweet [falseh?] cowage seeds of orris root, rashnut, bulrush, Indian ape flower, clearing nut, fruits of white teak, Shitapaki (Śītapāki), crested purple nail-dye, sprouts of palmyra palm and date, sugar cane, long leaved barleria, sacrificial grass, elephant grass, prickly sesbane, penreed grass (roots), asthma weed, wild black gram, teak, devil's cotton, oblong leaved croton wild asparagus maiden's hair fern, small stinking swallow wort, white scutch grass or blepharis, [ring?] coronet swallow wort, cardamom, Somavalli, Indian sarsaparilla and guduch.",
       "section": "Drugs for Corrective enema to be selected by their Taste out of the innumerability of drugs",
       "verse_start": 139,
       "verse_end": 139,
+      "verse_part": 1,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "139",
+      "text": "Of these and similar other drugs as are classified as the sweet group of drugs, those that are fit for cutting should be cut into bits and those that are fit to be ground should be ground into a fine powder, and placed, after washing with water, in a clean pot and soaked in equal quantities of milk and water and should be boiled, and the decoction kept stirring with a ladle. When it has been reduced to the required quantity and the essence of the drugs has got into the decoction, and before the milk has been charred, the pot should be taken down from the fire and the decoction strained. When it is genially warm, ghee, oil, fat, marrow, rock-salt and treacle should be mixed with it in due measure and properly administered as enema, by the expert physician in case of Vata-disorders. The cooled decoction, mixed with honey and ghee, should be -properly administered in Pitta disorders Thus has been described the sweet group of drugs",
+      "section": "Drugs for Corrective enema to be selected by their Taste out of the innumerability of drugs",
+      "verse_start": 139,
+      "verse_end": 139,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "140",
+      "text": "(1) Fruits of mango, Indian hog plum, Lakuca, bengal currant, citron, common sorrel, jujube, small jujube, pomegranate, pomello, Gandira (Gaṇḍīra), emblic myrobaian, oval-leaved fig, Shitaka (Śītaka), tamarind, lemon, orange, ceylon oak, Indian linden, leaves of Indian hog plum, heart-leaved fig, yellow wood sorrel, acid of the four kinds of acid plants, both kinds of jujube-green and dried, both kinds of dried sour bulbs-wild kind and the kind growing in villages, the articles used for making medicated wines, the wines called Sura (Surā), Sauvira (Sauvīra), Tushodaka (Tuṣodaka), Maireya Medaka, honey-vinegar, Shidhu (Śīdhu) wine, curds, whey, diluted butter-milk, sour conjee and such other things",
+      "section": "Drugs for Corrective enema to be selected by their Taste out of the innumerability of drugs",
+      "verse_start": 140,
+      "verse_end": 140,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -2812,14 +2912,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 280,
-  "word_count": 14306,
+  "total_verses": 290,
+  "word_count": 14296,
   "pages": [
     {
       "page": "-",
       "title": "The Treatment of Disease (roga-bhishaj-jiti-vimana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730015.html",
-      "verses": 280
+      "verses": 290
     }
   ]
 }

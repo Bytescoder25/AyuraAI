@@ -5,7 +5,7 @@
   "chapter_number": 10,
   "chapter_title": "The (major) Fourfold Basic Factors in Therapeusis (Cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627520.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -69,11 +69,21 @@
     },
     {
       "verse_number": "4",
-      "text": "Thus, recovery follows treatment, death too follows treatment. Similarly, recovery follows in the absence of treatment, and in the absence of treatment, death too follows. Hence it is to be concluded that treatment is in no way better than no treatment.\"\n5-(1) \"Maitreya! you think wrongly\", said Atreya; and \"how? Because what has been stated by you that patients, though given the systematic treatment possessed of all the sixteen qualities, die, is not sound. Treatment does not become inconsequential in regard to diseases amenable to treatment.",
+      "text": "Thus, recovery follows treatment, death too follows treatment. Similarly, recovery follows in the absence of treatment, and in the absence of treatment, death too follows. Hence it is to be concluded that treatment is in no way better than no treatment.\"",
       "section": "Maitreya's Proposition",
       "verse_start": 4,
       "verse_end": 4,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "5-1",
+      "text": "\"Maitreya! you think wrongly\", said Atreya; and \"how? Because what has been stated by you that patients, though given the systematic treatment possessed of all the sixteen qualities, die, is not sound. Treatment does not become inconsequential in regard to diseases amenable to treatment.",
+      "section": "Atreya's Decision on the Subject",
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -238,14 +248,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 23,
-  "word_count": 1295,
+  "total_verses": 24,
+  "word_count": 1294,
   "pages": [
     {
       "page": "-",
       "title": "The (major) Fourfold Basic Factors in Therapeusis (Cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627520.html",
-      "verses": 23
+      "verses": 24
     }
   ]
 }

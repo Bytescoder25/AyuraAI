@@ -1,0 +1,1374 @@
+{
+  "sthana": "Chikitsasthana",
+  "sthana_number": 6,
+  "chapter_number": 19,
+  "chapter_slug": "chikitsasthana_ch19",
+  "chapter_title_english": "Management of Atisara (diarrhea and associated disorders)",
+  "chapter_title_english_alt": "The therapeutics of Diarrhea (atisara-cikitsa)",
+  "chapter_title_sanskrit": "Atisara Chikitsa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Atisara_Chikitsa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083048.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The therapeutics of Diarrhea (atisara-cikitsa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083048.html",
+        "verses": 108
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "chikitsasthana_ch19_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातोऽतीसारचिकित्सितं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō'tīsāracikitsitaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Atisara chikitsa\" (Management of diarrhea and associated disorders). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Therapeutics of Diarrhea [atisara-cikitsa]'.\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 18
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Query by Agnivesha",
+      "sanskrit": "भगवन्तंखल्वात्रेयंकृताह्निकंहुताग्निहोत्रमासीनमृषिगणपरिवृतमुत्तरेहिमवतःपार्श्वेविनयादुपेत्याभिवाद्यचाग्निवेशउवाच-\nभगवन्! अतीसारस्यप्रागुत्पत्तिनिमित्तलक्षणोपशमनानिप्रजानुग्रहार्थमाख्यातुमर्हसीति ॥३॥",
+      "transliteration": "bhagavantaṁ khalvātrēyaṁ kr̥tāhnikaṁ hutāgnihōtramāsīnamr̥ṣigaṇaparivr̥tamuttarē himavataḥ pārśvēvinayādupētyābhivādya cāgnivēśa uvāca\nbhagavan! atīsārasya prāgutpattinimittalakṣaṇōpaśamanāniprajānugrahārthamākhyātumarhasīti॥3॥",
+      "transliteration_generated": false,
+      "english": "On one occasion, when Lord Atreya was sitting on the northern slope of the Himalayas surrounded by the sages after completing his daily worship and oblations to the fire, Agnivesha approached him, offered his humble salutations to him, and requested him to expound the origin, etiology, signs and symptoms, and treatment of atisara (diarrhea) for the well-being of humanity",
+      "english_source": "carakaonline",
+      "english_alt": "Having approached obediently the worshipful Atreya as he was seated in the northern region of the Himalayas, surrounded by an assembly of sages after he had concluded his daily austerities and tended the sacred fire, Agnivesha after salutations said, 'Worshipful One! it behoves you to instruct for the well-being of the humanity, regarding the primogenesis, etiology, signs and symptoms and therapeutics of Diarrhea.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.52,
+      "notes": [],
+      "word_count": 59
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Historical origins of atisara",
+      "sanskrit": "अथभगवान्पुनर्वसुरात्रेयस्तदग्निवेशवचनमनुनिशम्योवाच- श्रूयतामग्निवेश! सर्वमेतदखिलेनव्याख्यायमानम् ।\nआदिकालेखलुयज्ञेषुपशवःसमालभनीयाबभूवुर्नालम्भायप्रक्रियन्तेस्म ।\nततोदक्षयज्ञंप्रत्यवरकालंमनोःपुत्राणांनरिष्यन्नाभागेक्ष्वाकुनृगशर्यात्यादीनांक्रतुषुपशूनामेवाभ्यनुज्ञानात्पशवःप्रोक्षणमवापुः ।\nअतश्चप्रत्यवरकालंपृषध्रेणदीर्घसत्रेणयजतापशूनामलाभाद्गवामालम्भःप्रवर्तितः ।\nतंदृष्ट्वाप्रव्यथिताभूतगणाः, तेषांचोपयोगादुपाकृतानांगवांगौरवादौष्ण्यादसात्म्यत्वादशस्तोपयोगाच्चोपहताग्नीनामुपहतमनसांचातीसारःपूर्वमुत्पन्नःपृषध्रयज्ञे ॥४॥",
+      "transliteration": "atha bhagavān punarvasurātrēyastadagnivēśavacanamanuniśamyōvāca- śrūyatāmagnivēśa!sarvamētadakhilēna vyākhyāyamānam।\nādikālē khalu yajñēṣu paśavaḥ samālabhanīyā babhūvurnālambhāya prakriyantē sma।\ntatō dakṣayajñaṁ pratyavarakālaṁ manōḥ putrāṇāṁ nariṣyannābhāgēkṣvākunr̥gaśaryātyādīnāṁ kratuṣupaśūnāmēvābhyanujñānāt paśavaḥ prōkṣaṇamavāpuḥ।\nataśca pratyavarakālaṁ pr̥ṣadhrēṇa dīrghasatrēṇa yajatā paśūnāmalābhādgavāmālambhaḥ pravartitaḥ।\ntaṁ dr̥ṣṭvā pravyathitā bhūtagaṇāḥ, tēṣāṁ cōpayōgādupākr̥tānāṁ gavāṁgauravādauṣṇyādasātmyatvādaśastōpayōgāccōpahatāgnīnāmupahatamanasāṁ cātīsāraḥpūrvamutpannaḥ pr̥ṣadhrayajñē॥4॥",
+      "transliteration_generated": false,
+      "english": "After consideration of the above submission of Agnivesha, Lord Punarvasu said, \"O Agnivesha, listen to me. I shall give a detailed response to your question.\nIn the Vedic age/ancient times, sacrificial animals used to get released in the wild soon after the recitation of the sacrificial mantras, and these animals were not killed during the course of the sacrifice (yajna). However, in the subsequent periods following the reign of Daksha Prajapati, the sons of Manu named Narishyana, Nabhag, Ikshvaku, Nriga, and Sharyati, sacrifice of these animals became a part of the yajna (sacrificial ritual) at their instinctive acquiescence. After that, during the sacrifice over a long course of time performed by Prushadra (name of a king), as goats were not obtainable, even the sacred cows were also offered up for sacrifice. This deviation bewildered (or disturbed) all of humanity leading to grief. When the flesh of these sanctified cows were eaten, by the heavy, hot and incompatible to human nature properties of their flesh, as well as the use of what was not prescribed by the scriptures, the people started suffering from the loss of their ability to digest and losing their mental equilibrium, resulting in atisara (diarrhea). Thus, diarrhea originated from the yajna performed by Prushadhra",
+      "english_source": "carakaonline",
+      "english_alt": "Hearing these words of Agnivesha, the worshipful Punarvasu Atreya said, 'Listen, Agnivesha! to the full exposition of the subject. During the first or the golden age, the sacrificial animals were indeed only sanctified and turned away but never slaughtered. But after the time of Daksha's sacrifice, in the sacrifices performed by the sons of Manu, Narishyat, Nabhaga, Ikshvaku, Nriga, Sharyati and others, the animals were sacrificed at their instinctive acquiescence. After that, during the long sacrifice that Prishadhra performed, as goats were not obtainable, cows were offered up for sacrifice, perceiving which, all living creatures were grief-stricken. When the flesh of these sanctified cows were eaten, by the heavy, hot and disagreeable nature of their flesh, as well as by the use of what was not prescribed by the scriptures, people got impaired in their gastric fire and diminished in their mental faculties and were afflicted with diarrhea [atisara], for the first time during the sacrifice performed by Prishadhra.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 207
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Vataja atisara",
+      "sanskrit": "अथावरकालंवातलस्यवातातपव्यायामात्रनिषेविणोरूक्षाल्पप्रमिताशिनस्तीक्ष्णमद्यव्यवायनित्यस्योदावर्तयतश्चवेगान्वायुःप्रकोपमापद्यते, पक्ताचोपहन्यते; सवायुःकुपितोऽग्नावुपहतेमूत्रस्वेदौपुरीषाशयमुपहृत्य, ताभ्यांपुरीषंद्रवीकृत्य, अतीसारायप्रकल्पते ।\nतस्यरूपाणि- विज्जलमामंविप्लुतमवसादिरूक्षंद्रवंसशूलमामगन्धमीषच्छब्दमशब्दंवाविबद्धमूत्रवातमतिसार्यतेपुरीषं, वायुश्चान्तःकोष्ठेसशब्दशूलस्तिर्यक्चरतिविबद्धइत्यामातिसारोवातात् ।\nपक्वंवाविबद्धमल्पाल्पंसशब्दंसशूलफेनपिच्छापरिकर्तिकंहृष्टरोमाविनिःश्वसञ्शुष्कमुखःकट्यूरुत्रिकजानुपृष्ठपार्श्वशूलीभ्रष्टगुदोमुहुर्मुहुर्विग्रथितमुपवेश्यतेपुरीषंवातात्; तमाहुरनुग्रथितमित्येके, वातानुग्रथितवर्चस्त्वात् ॥५॥",
+      "transliteration": "athāvarakālaṁ vātalasya vātātapavyāyāmātimātraniṣēviṇōrūkṣālpapramitāśinastīkṣṇamadyavyavāyanityasyōdāvartayataśca vēgān vāyuḥ prakōpamāpadyatē, paktācōpahanyatē; sa vāyuḥ kupitō'gnāvupahatē mūtrasvēdau purīṣāśayamupahr̥tya, tābhyāṁ purīṣaṁdravīkr̥tya, atīsārāya prakalpatē।\ntasya rūpāṇivijjalamāmaṁ viplutamavasādi rūkṣaṁ dravaṁ saśūlamāmagandhamīṣacchabdamaśabdaṁvā vibaddhamūtravātamatisāryatē purīṣaṁ, vāyuścāntaḥkōṣṭhē saśabdaśūlastiryak carati vibaddhaityāmātisārō vātāt।\npakvaṁ vā vibaddhamalpālpaṁ saśabdaṁ saśūlaphēnapicchāparikartikaṁ hr̥ṣṭarōmā viniḥśvasañśuṣkamukhaḥ kaṭyūrutrikajānupr̥ṣṭhapārśvaśūlī bhraṣṭagudō muhurmuhurvigrathitamupavēśyatē purīṣaṁvātāt; tamāhuranugrathitamityēkē, vātānugrathitavarcastvāt॥5॥",
+      "transliteration_generated": false,
+      "english": "Vata dominant atisara occurs if a person with vata dominant constitution indulges in following: Exposure to strong wind, excess sunlight, and physical exercise;\nIndulgence in dry and rough or less quantities of food (pramitashana) or irregular meals or strong alcoholic drinks or excessive sexual intercourse; and\nSuppression of natural urges.\nThe above factors aggravate vata, afflicting the power of digestion (or, reducing the agni). With the depletion of agni, the aggravated vata forces urine and sweat to the colon (purishashaya), liquefying the stool and manifesting vataja atisara.\nVataja amaja atisara (early stages of vataja atisara):\nThe early signs and symptoms of vataja amaja atisara are as follows:\nThe stool is slimy and has mucus (ama);\nThe stool floats on water;\nThe stool, when placed over the earth, gets soaked;\nThe stool is rough (i.e., not oily) and liquid;\nEvacuation of stool is accompanied with colic pain;\nThe stool smells like undigested food;\nEvacuation of stool is associated with little or no sound;\nEvacuation of the stool is not accompanied with flatus and urine; and\nThe aggravated vata (flatus) moves in the koshtha (gastrointestinal tract) obliquely along with gurgling sound, causing colic pain.\nThe above mentioned signs and symptoms pertain to the ama stage (primary or immature stage) of the vataja atisara.\nVataja niramaja atisara (advanced stage of vataja atisara):\nIn the pakva stage (advanced or mature stage) of vataja atisara, the signs and symptoms manifested are as follows:\nThe patient evacuates hard stool in small quantities;\nThe evacuation of stool is associated with sound and colic pain;\nThe stool is frothy and slimy;\nThe patient suffers from griping pain, horripilation, groaning, dryness of the mouth, pain in the lumbar region, thighs, sacral region, knees, back and sides of the chest, and prolapse of the rectum; and\nEvacuates scybalous stool frequently.\nAccording to some physicians, this type of diarrhea is also called anugrathita-atisara because of evacuation the scybalous stool.",
+      "english_source": "carakaonline",
+      "english_alt": "In the present days, in a person of Vata habitus, the Vata gets provoked by excessive exposure to wind and sun, by over-exertion, by dry, scanty and late meals, daily indulgence in strong wine and the sexual act and the suppression of peristaltic movement of natural urges, the gastric fire gets impaired and the provoked Vata, consequent upon the impairment of the gastric fire, carries the urine and the sweat to the habitat of the fecal deposit and liquefying the fecal matter with these fluids, produces diarrhea [atisara].\n\nIts signs and symptoms are-the patinet [patient?] passes stools that are slimy, that contain undigested matter, that are flowing and that sink when put into water, which are dry and liquid, attended with pain, smelling like putrid flesh and are passed with or without sounds and accompanied with retention of urine and flatus. The Vata, lodged in the alimentary tract, getting obstructed moves obliquely making gurgling sounds and causing colicky pain. Thus has been described 'The diarrhea of indigestion due to Vata'.\n\nThe patient may pass stools that are fully digested or hardened, in very scanty measure, attended with sound and colicky pain, that is frothy and slimy and accompanied with griping pain, horripilation, groans, parching of the mouth, pain in the waist, thigh, hips, knees, back and sides and attended with prolapse of rectum. He passes stools frequently in scybalous masses owing to morbid Vata. Some call it scybalous diarrhea as the stools contain scybalous masses due to Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5-1",
+          "5-2",
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 318
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Pittaja atisara",
+      "sanskrit": "पित्तलस्यपुनरम्ललवणकटुकक्षारोष्णतीक्ष्णातिमात्रनिषेविणःप्रतताग्निसूर्यसन्तापोष्णमारुतोपहतगात्रस्यक्रोधेर्ष्याबहुलस्यपित्तंप्रकोपमापद्यते ।\nतत्प्रकुपितंद्रवत्वादूष्माणमुपहत्यपुरीषाशयविसृतमौष्ण्याद्द्रवत्वात्सरत्वाच्चभित्त्वापुरीषमतिसारायप्रकल्पते ।\nतस्यरूपाणि- हारिद्रंहरितंनीलंकृष्णंरक्तपित्तोपहितमतिदुर्गन्धमतिसार्यतेपुरीषं, तृष्णादाह स्वेद मूर्च्छाशूलब्रध्नसन्तापपाकपरीतइतिपित्तातिसारः ॥६॥",
+      "transliteration": "pittalasya punaramlalavaṇakaṭukakṣārōṣṇatīkṣṇātimātraniṣēviṇaḥpratatāgnisūryasantāpōṣṇamārutōpahatagātrasya krōdhērṣyābahulasya pittaṁ prakōpamāpadyatē।\ntat prakupitaṁ dravatvādūṣmāṇamupahatya purīṣāśayavisr̥tamauṣṇyād dravatvāt saratvācca bhittvāpurīṣamatisārāya prakalpatē।\ntasya rūpāṇi- hāridraṁ haritaṁ nīlaṁ\nkr̥ṣṇaṁ raktapittōpahitamatidurgandhamatisāryatē purīṣaṁ,tr̥ṣṇādāhasvēdamūrcchāśūlabradhnasantāpapākaparīta iti pittātisāraḥ॥6॥",
+      "transliteration_generated": false,
+      "english": "A person of pittaja constitution, by indulging in the following etiological factors, gets afflicted by pittaja atisara:\nExcessive intake of sour, saline, pungent, alkaline (kshara), hot and sharp (teekshna) ingredients;\nAffliction of the body by excessive exposure to the heat of strong fire, hot rays of the sun and hot wind; and\nExcessive disposition to negative emotions such as anger, jealousy, etc.\nDue to the above mentioned factors, pitta gets aggravated, in turn suppressing the power of agni (digestion) on account of its liquidity and reaches the colon, disintegrates the stool because of its heat, liquidity and mobility leading to the manifestation of pittaja atisara.\nThe signs and symptoms of pittaja atisara are as follows:\nThe patient experiences frequent loose motions which are either yellow, green, blue or black in color;\nThe stool is mixed with blood and bile, and is excessively foul smelling;\nThe patient suffers from morbid thirst, burning sensation, excessive sweating, fainting, colic pain and hot sensation; and\nThere is suppuration of the anus",
+      "english_source": "carakaonline",
+      "english_alt": "In a person of Pitta habitus, Pitta gets provoked by excessive use of acid, salt, pungent, alkaline, hot and acute articles of diet, by the impairment of the body by the strong effects of long exposure to fire, sun heat and hot winds. By the effects of strong emotions of anger and envy too, the Pitta gets provoked. The provoked Pitta, due to its fluid nature, impairing the vital heat, flows into the colon; by its qualities of heat, liquidity and fluidity it breaks up. the stools and prodaces diarrhea [atisara].\n\nIts signs and symptoms are-the patient passes liquid stools which are yellowish, greenish, bluish, blackish, tinged with blood and Pitta, and very offensive. He is afflicted with thirst, burning, perspiration, fainting, colic, heat in the anal region and inflammation....",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6-1",
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 167
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Kaphaja atisara",
+      "sanskrit": "श्लेष्मलस्यतुगुरुमधुरशीतस्निग्धोपसेविनःसम्पूरकस्याचिन्तयतोदिवास्वप्नपरस्यालसस्यश्लेष्माप्रकोपमापद्यते ।\nसस्वभावाद्गुरुमधुरशीतस्निग्धःस्रस्तोऽग्निमुपहत्य सौम्यस्वभावात्पुरीषाशयमुपहत्यो पक्लेद्यपुरीषमतिसारायकल्पते ।\nतस्यरूपाणि- स्निग्धंश्वेतंपिच्छिलंतन्तुमदामंगुरुदुर्गन्धंश्लेष्मोपहितमनुबद्धशूलमल्पाल्पमभीक्ष्णमतिसार्यतेसप्रवाहिकं, गुरूदरगुदबस्तिवङ्क्षणदेशःकृतेऽप्यकृतसञ्ज्ञःसलोमहर्षःसोत्क्लेशोनिद्रालस्यपरीतःसदनोऽन्नद्वेषीचेतिश्लेष्मातिसारः ॥७॥",
+      "transliteration": "ślēṣmalasya tu gurumadhuraśītasnigdhōpasēvinaḥ sampūrakasyācintayatō divāsvapnaparasyālasasyaślēṣmā prakōpamāpadyatē।\nsa svabhāvād gurumadhuraśītasnigdhaḥ srastō'gnimupahatya saumyasvabhāvātpurīṣāśayamupahatyōpaklēdya purīṣamatisārāya kalpatē।\ntasya rūpāṇi- snigdhaṁ śvētaṁ picchilaṁ tantumadāmaṁ guru durgandhaṁślēṣmōpahitamanubaddhaśūlamalpālpamabhīkṣṇamatisāryatē sapravāhikaṁ,gurūdaragudabastivaṅkṣaṇadēśaḥ kr̥tē'pyakr̥tasañjñaḥ salōmaharṣaḥ sōtklēśō nidrālasyaparītaḥsadanō'nnadvēṣī cēti ślēṣmātisāraḥ॥7॥",
+      "transliteration_generated": false,
+      "english": "A person of kaphaja type of constitution indulging in the following factors experiences the manifestation of kaphaja atisara:\nConsumption of heavy, sweet, cold and unctuous ingredients in excess;\nInactivity of the mind and indolence; and\nHabitually sleeping during the day time.\nBecause of the above mentioned factors, kapha gets aggravated. It moves downwards due to its nature (i.e heavy, sweet, cold and unctuous) and afflicts the agni (power of digestion) on account of its natural cooling property (which is contradictory to the heating effect of agni). Thereafter, having arrived at the colon, it liquefies the stool to cause kaphaja atisara.\nThe signs and symptoms of kaphaja atisara (diarrhea) are as follows:\nThe stool is unctuous, white, slimy, fibrous, mixed with mucus as well as undigested food particles, heavy, foul-smelling and mixed with phlegm;\nThe patient suffers from continuous, griping, colic pain\nThe patient evacuates stool frequently in small quantities;\nThe patient suffers from heaviness in the abdomen, in the region of urinary bladder and in the pelvic region;\nThe patient feels the urge for passing stool even after having evacuated; and\nSuffers from horripilation, nausea, excessive sleep, indolence, prostration and dislike for food.\nThese are the specific features of kaphaja atisara.",
+      "english_source": "carakaonline",
+      "english_alt": "In a person of Kapha habitus, the Kapha gets provoked by constant use of heavy, sweet, cold and unctuous articles, by excessive impletion, by a thoughtless life, by habitual day-sleep and lethargy. The Kapha possessing naturally the qualities of heaviness, sweetness, coldness and unctuousness, and getting loosened, impairs the vital heat; and spreading down the colon it liquefies the feces by its watery quality and thus produces diarrhea [atisara].\n\nIts signs and symptoms are-the patient passes frequent, watery and flowing stools which are unctuous, whitish and slimy and contain fibrinous, shreds and undigested matter, which are heavy, offensive and contain mucus and which are scanty and accompanied with griping pain. The patient feels a sense of heaviness in the abdomen, rectum, hypo-gastric and ilio-inguinal regions; even after passing the stools, he feels he has not voided stools.:He suffers horripilation. He is afflicted with nausea, drowsiness and repugnance for food. Thus has been described 'The Diarrhea due to Kapha'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7-1",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 201
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Sannipataja atisara",
+      "sanskrit": "अतिशीतस्निग्धरूक्षोष्णगुरुखरकठिनविषमविरुद्धासात्म्यभोजनादभोजनात्कालातीतभोजनाद्यत्किञ्चिदभ्यवहरणात्प्रदुष्टमद्यपानीयपानादतिमद्यपानादसंशोधनात्प्रतिकर्मणां\nविषमगमनादनुपचाराज्ज्वलनादित्यपवनसलिलातिसेवनादस्वप्ना-दतिस्वप्नाद्वेगविधारणादृतुविपर्ययादयथाबलमारम्भाद्भयशोकचित्तोद्वेगातियोगात्कृमि\nशोषज्वरार्शोविकारातिकर्षणाद्वाव्यापन्नाग्नेस्त्रयोदोषाः\nप्रकुपिताभूयएवाग्निमुपहत्यपक्वाशयमनुप्रविश्यातीसारंसर्वदोषलिङ्गंजनयन्ति ॥८॥",
+      "transliteration": "atiśītasnigdharūkṣōṣṇagurukharakaṭhinaviṣamaviruddhāsātmyabhōjanādabhōjanāt kālātītabhōjanādyatkiñcidabhyavaharaṇāt praduṣṭamadyapānīyapānādatimadyapānādasaṁśōdhanāt pratikarmaṇāṁviṣamagamanādanupacārājjvalanādityapavanasalilātisēvanādasvapnā-datisvapnādvēgavidhāraṇādr̥tuviparyayādayathābalamārambhādbhayaśōkacittōdvēgātiyōgātkr̥miśōṣajvarārśōvikārātikarṣaṇādvā vyāpannāgnēstrayō dōṣāḥ prakupitā bhūya ēvāgnimupahatyapakvāśayamanupraviśyātīsāraṁ sarvadōṣaliṅgaṁ janayanti॥8॥",
+      "transliteration_generated": false,
+      "english": "The causative factors of sannipataja atisara (diarrhea caused by the simultaneous vitiation of all the three dosha) are as follows:\nIntake of excessively cold, unctuous, ununctuous, hot, heavy, coarse and hard ingredients;\nIntake of irregular meals, ingredients of food having mutually contradictory properties and unwholesome food;\nIntake of food long after the scheduled time;\nIntake of food without caring for its wholesomeness or otherwise;\nDrinking alcohol and other drinks which are \"polluted\", toxic or harmful;\nDrinking alcohol in excess;\nNot resorting to elimination therapies (in appropriate seasons);\nInappropriate administration or non-administration of therapeutics;\nExcessive exposure to fire, hot rays of the sun, strong wind and bath etc., in strong current of water;\nNot sleeping or sleeping in excess;\nSuppression of natural urges;\nNot resorting to appropriate regimens during different seasons,\nOver-courageous attitude;\nExcessive exposure to fear, grief and anxiety; and\nExcessive emaciation due to worm-infection, consumption, fever and piles (bleeding).\nBecause of the above mentioned causative factors, agni (power of digestion) gets vitiated as a result of which all the three dosha get aggravated. These aggravated dosha in turn further afflict the agni, and having entered into pakvashaya (colon) cause sannipataja atisara.",
+      "english_source": "carakaonline",
+      "english_alt": "By taking very cold, unctuous, dry, hot, heavy, rough, hard, irregular, antagonistic and non-homologatory articles of diet, by abstinence from diet, or by late meals, by eating whatever comes in hand, by drinking vitiated wine or beverage, by excessive indulgence in wine, by lack of seasonal purification, by the wrongful effects of therapeusis or by lack of therapeusis or excessive exposure to fire, sun, wind and water, by lack of sleep or by excessive sleep, by suppression of the natural urges, by abnormality of season, by exertions beyond ones capacity, by excess of fear, grief and mental anxiety, and by excessive emaciation due to helminthiasis, consumption, fever and piles-by these factors, the gastric fire gets affected, as a consequence of which all the three humors get provoked and impair the vital heat still further; and entering the colon, produces diarrhea manifesting the combined symptoms of all the above-described varieties of diarrhea [atisara].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 192
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Signs and symptoms of sannipataja atisara",
+      "sanskrit": "अपिचशोणितादीन्धातूनतिप्रकृष्टंदूषयन्तोधातुदोषस्वभावकृतानतीसारवर्णानुपदर्शयन्ति ।\nतत्रशोणितादिषुधातुष्वतिप्रदुष्टेषुहारिद्रहरितनीलमाञ्जिष्ठमांसधावनसन्निकाशंरक्तंकृष्णंश्वेतंवराहभेदःसदृशमनुबद्धवेदनमवेदनंवासमासव्यत्यासादुपवेश्यतेशकृद्ग्रथितमामंसकृत्, सकृदपिपक्वमनतिक्षीणमांसशोणितबलोमन्दाग्निर्विहतमुखरसश्च; तादृशमातुरंकृच्छ्रसाध्यंविद्यात् ।\nएभिर्वर्णैरतिसार्यमाणंसोपद्रवमातुरमसाध्योऽयमितिप्रत्याचक्षीत; तद्यथा- पक्वशोणिताभंयकृत्खण्डोपमंमेदोमांसोदकसन्निकाशंदधिघृतमज्जतैलवसाक्षीरवेसवाराभमतिनीलमतिरक्तमतिकृष्णमुदकमिवाच्छंपुनर्मेचकाभमतिस्निग्धं\nहरितनीलकषायवर्णंकर्बुरमाविलंपिच्छिलंतन्तुमदामंचन्द्रकोपगतमतिकुणपपूतिपूयगन्ध्यामाममत्स्यगन्धिमक्षिकाकान्तंकुथितबहुधातुस्रावमल्पपुरीषमपुरीषंवाऽतिसार्यमाणं\nतृष्णादाहज्वरभ्रमतमकहिक्काश्वासानुबन्धमतिवेदनमवेदनंवास्रस्तपक्वगुदंपतितगुदवलिंमुक्तनालमतिक्षीणबलमांसशोणितं\nसर्वपर्वास्थिशूलिनमरोचकारतिप्रलापसम्मोहपरीतंसहसोपरतविकारमतिसारिणमचिकित्स्यंविद्यात्; इतिसन्निपातातिसारः ॥९॥",
+      "transliteration": "api ca śōṇitādīn dhātūnatiprakr̥ṣṭaṁ dūṣayantō dhātudōṣasvabhāvakr̥tānatīsāravarṇānupadarśayanti।\ntatra śōṇitādiṣu dhātuṣvatipraduṣṭēṣu hāridraharitanīlamāñjiṣṭhamāṁsadhāvanasannikāśaṁ raktaṁkr̥ṣṇaṁ śvētaṁ varāhabhēdaḥsadr̥śamanubaddhavēdanamavēdanaṁ vā samāsavyatyāsādupavēśyatēśakr̥d grathitamāmaṁ sakr̥t, sakr̥dapi\npakvamanatikṣīṇamāṁsaśōṇitabalō mandāgnirvihatamukharasaśca;tādr̥śamāturaṁ kr̥cchrasādhyaṁ vidyāt।\nēbhirvarṇairatisāryamāṇaṁ sōpadravamāturamasādhyō'yamiti pratyācakṣīta; tadyathā- pakvaśōṇitābhaṁ yakr̥tkhaṇḍōpamaṁ mēdōmāṁsōdakasannikāśaṁdadhighr̥tamajjatailavasākṣīravēsavārābhamatinīlamatiraktamatikr̥ṣṇamudakamivācchaṁpunarmēcakābhamatisnigdhaṁ haritanīlakaṣāyavarṇaṁ karburamāvilaṁ picchilaṁ tantumadāmaṁcandrakōpagatamatikuṇapapūtipūyagandhyāmāmamatsyagandhi makṣikākāntaṁ kuthitabahudhātusrāvamalpapurīṣamapurīṣaṁ vā'tisāryamāṇaṁtr̥ṣṇādāhajvarabhramatamakahikkāśvāsānubandhamativēdanamavēdanaṁ vā srastapakvagudaṁpatitagudavaliṁ muktanālamatikṣīṇabalamāṁsaśōṇitaṁsarvaparvāsthiśūlinamarōcakāratipralāpasammōhaparītaṁ sahasōparatavikāramatisāriṇamacikitsyaṁvidyāt; iti sannipātātisāraḥ॥9॥",
+      "transliteration_generated": false,
+      "english": "The three aggravated dosha cause excessive vitiation of dhatu (tissue elements, e.g., rakta (blood)), resulting in the appearance of different colors (in the stool). The nature of these colors depends upon the nature of the vitiated dhatu and dosha.\nIf the dhatu like rakta] are excessively vitiated then the following signs and symptoms are manifested:\nThe patient passes stool having yellow (like the color of turmeric), green, blue, reddish (like the color of manjistha), pink (like the color of water in which meat is washed), red, black, white and yellowish (like the color of pig-fat) in color;\nThe patient suffers from continuous pain or may be free from any pain (in the abdomen). The above mentioned signs and symptoms may be manifested in their entirety or only some of these may be manifested.\nSometimes, the patient may pass scybalous stool, sometimes it may be mixed with mucus (ama) and sometimes, the stool may be free from mucus (pakva);\nThere is depletion of the muscle tissue, blood and strength;\nThe power of digestion (agni) of the patient is suppressed; and\nThere is impairment of the taste in the mouth of the patient.\nSuch a patient is difficult to cure (krichchra-sadhya).\nThe patient becomes incurable (asadhya), if the diarrhea is associated with the colors and complications as follows:\nThe color of stool is like dark blood (melena), piece of liver, appearance like washing of fat or flesh, curd,ghee, marrow, fat, milk and vesavara(minced meat); or dark blue, dark red, dark black, or clear like water.\nThe stool is exceedingly greasy; or green, blue, saffron color;\nCertain patients passes the stool with turbidity, slimy, fibrous, mixed with mucus and spotted with chandraka (colored patches circular in shape and shining like moon);\nThe stool has exceedingly bad smell like that of a dead body or it is exceedingly putrid in smell or the stool bears the smell of undigested products or it is like (raw) fish;\nThe stool attracts flies in excess;\nThe stool contains slough and tissue elements in excess;\nThe stool contains less or no fecal matter;\nThe patient continuously suffers from morbid thirst, burning sensation, fever, giddiness, fainting, hiccup, asthma, excessive pain or no pain;\nThere is prolapse and inflammation of the anal canal or the anal sphincters come out of their sites or the whole of the rectum comes out (mukta-nala);\nThere is excessive loss of strength, muscle tissue and blood;\nThere is pain in all the joints and bones; and\nThere is sudden cessation of the signs and symptoms of the disease.\nSuch a patient should be rejected for the treatment (as it is incurable).",
+      "english_source": "carakaonline",
+      "english_alt": "Further, the morbid humors excessively vitiate the blood and other body-elements and manifest in the stools various colors characteristic of the body-elements which are vitiated.\n\nIf the blood and other bodyelements are excessively vitiated, the stools are yellow, green, blue, coffee-brown, of the color of flesh-washed water, red, black, white or of the color of hog's fat; the patient passes stools with much pain or slight pain. The above colors are seen individually or combined. The patient passes indeterminately hard and undigested stools or even digested stools. He may not suffer from great loss of flesh, blood or vitality, his gastric fire gets dull; he suffers loss of taste in the mouth. Such a case is to be known as of a formidable type.\n\nIf the patient who passes stools of the colors described below develops complications. He should be pronounced to be incurable and sent away.\n\nThey are of the color of the digested blood (melena or tar-colored stools) or like the bits of liver tissue; of the appearance of the washings of fat and flesh, of the likeness of curds, ghee, marrow, fat, milk and minted meat Excessively blue-red, dark, limpid like water, of the color of tar, excessively unctuous, green, blue or brown in color, variegated, dirty, slimy, containing fibrinous shreds, undigested, refracting-various colors attended with offensive and putrid smell as of putrified flesh or of raw fish, attracting flies, containing sloughs and discharge of body-tissues and very little or no fecal matter, very frequent stools complicated by thirst, burning, fever, giddiness, asthma, hiccup and dyspnea; attended with acute or mild pain and prolapse or inflammation of the rectum, drooping of rectal folds, aud prolapse of the rectal tube with exces give loss of vitality, flesh and blood, pain in all the bones and joints, anorexia, apathy, delirium and delusion, and characterised by sudden cessation of symptoms; know such a patient with these symptoms to be incurable. Thus has been described 'The Diarrhea due to Tridiscordance.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9-1",
+          "9-2",
+          "9-3",
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 436
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Guidelines for starting treatment",
+      "sanskrit": "तमसाध्यतामसम्प्राप्तंचिकित्सेद्यथाप्रधानोपक्रमेणहेतूपशयदोषविशेषपरीक्षयाचेति ॥१०॥",
+      "transliteration": "tamasādhyatāmasamprāptaṁ cikitsēd yathāpradhānōpakramēṇa hētūpaśayadōṣaviśēṣaparīkṣayācēti॥10॥",
+      "transliteration_generated": false,
+      "english": "The patient who has not yet reached the stage of absolute incurability should be properly treated after the examination of causative factors, upashaya (pacifying factors) and nature of the aggravation of specific dosha. In this condition, the most aggravated dosha should be treated in the beginning followed by the treatment of the other less aggravated dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "Before it passes into the incurable stage, the physician, by investigating the etiological factors, homologatory signs and the morbidity of humors, should begin the treatment of the most predominant morbid humor in the condition.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 56
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Exogenous (psychological) diarrhea",
+      "sanskrit": "आगन्तूद्वावतीसारौमानसौभयशोकजौ ।\nतत्तयोर्लक्षणंवायोर्यदतीसारलक्षणम् ॥११॥",
+      "transliteration": "āgantū dvāvatīsārau mānasau bhayaśōkajau।\ntattayōrlakṣaṇaṁ vāyōryadatīsāralakṣaṇam॥11॥",
+      "transliteration_generated": false,
+      "english": "The exogenous type of atisara (diarrhea) is of mental origin and is of two types. One of these is caused by fear and the other is caused by grief. Their signs and symptoms are similar to those of the vatika type of atisara. Thus atisara or diarrhea is of two types, viz., nija or endogenous (like vataja, pittaja, kaphaja and sannipataja atisara and agantuja/manasa or exogenous",
+      "english_source": "carakaonline",
+      "english_alt": "The exogenous type of diarrhea born of psychic factors, is of two kinds. One is born of fright and the other of grief. The signs and symptoms of both of them are the same as those of the diarrhea due to Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 66
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v012-013",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 13,
+      "verse_label": "12-13",
+      "section": "Management of exogenous (psychological) diarrhea",
+      "sanskrit": "मारुतोभयशोकाभ्यांशीघ्रंहिपरिकुप्यति ।\nतयोःक्रियावातहरीहर्षणाश्वासनानिच ॥१२॥\nइत्युक्ताःषडतीसाराः, साध्यानांसाधनंत्वतः ।\nप्रवक्ष्याम्यनुपूर्वेणयथावत्तन्निबोधत ॥१३॥",
+      "transliteration": "mārutō bhayaśōkābhyāṁ śīghraṁ hi parikupyati।\ntayōḥ kriyā vātaharī harṣaṇāśvāsanāni ca॥12॥\nityuktāḥ ṣaḍatīsārāḥ, sādhyānāṁ sādhanaṁ tvataḥ।\npravakṣyāmyanupūrvēṇa yathāvattannibōdhata॥13॥",
+      "transliteration_generated": false,
+      "english": "The following therapies help to cure agantuja/manasa or exogenous:\nBoth fear and grief causes aggravation of vata instantaneously. Vata alleviating drugs and therapies should be administered for the treatment of exogenous atisara. The patient suffering from diarrhea caused by fear (bhayaja) should be exhilarated. The patient suffering from diarrhea caused by shoka (grief) should be consoled",
+      "english_source": "carakaonline",
+      "english_alt": "The Vata gets quickly provoked by fear and grief. The treatment is of the Vata-curative type along with inducing cheerfulness and comfort.\n\nThus have been described the six varieties of diarrhea [atisara]. I shall now describe the treatment of the curable conditions in due order. Listen with diligence.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12-13"
+        ],
+        "wisdomlib": [
+          "12",
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 56
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v014-019",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 19,
+      "verse_label": "14-19",
+      "section": "Principles of treatment",
+      "sanskrit": "दोषाःसन्निचितायस्यविदग्धाहारमूर्च्छिताः ।\nअतीसारायकल्पन्तेभूयस्तान्सम्प्रवर्तयेत् ॥१४॥\nनतुसङ्ग्रहणंदेयंपूर्वमामातिसारिणे ।\nविबध्यमानाःप्राग्दोषाजनयन्त्यामयान्बहून् ॥१५॥\nदण्डकालसकाध्मानग्रहण्यर्शोगदांस्तथा ।\nशोथपाण्ड्वामयप्लीहकुष्ठगुल्मोदरज्वरान् ॥१६॥\nतस्मादुपेक्षेतोत्क्लिष्टान्वर्तमानान्स्वयंमलान् ।\nकृच्छ्रंवावहतांदद्यादभयांसम्प्रवर्तिनीम् ॥१७॥\nतयाप्रवाहितेदोषेप्रशाम्यत्युदरामयः ।\nजायतेदेहलघुताजठराग्निश्चवर्धते ॥१८॥\nप्रमथ्यांमध्यदोषाणांदद्याद्दीपनपाचनीम् ।\nलङ्घनंचाल्पदोषाणांप्रशस्तमतिसारिणाम् ॥१९॥",
+      "transliteration": "dōṣāḥ sannicitā yasya vidagdhāhāramūrcchitāḥ।\natīsārāya kalpantē bhūyastān sampravartayēt॥14॥\nna tu saṅgrahaṇaṁ dēyaṁ pūrvamāmātisāriṇē।\nvibadhyamānāḥ prāgdōṣā janayantyāmayān bahūn॥15॥\ndaṇḍakālasakādhmānagrahaṇyarśōgadāṁstathā।\nśōthapāṇḍvāmayaplīhakuṣṭhagulmōdarajvarān॥16॥\ntasmādupēkṣētōtkliṣṭān vartamānān svayaṁ malān।\nkr̥cchraṁ vā vahatāṁ dadyādabhayāṁ sampravartinīm॥17॥\ntayā pravāhitē dōṣē praśāmyatyudarāmayaḥ।\njāyatē dēhalaghutā jaṭharāgniśca vardhatē॥18॥\npramathyāṁ madhyadōṣāṇāṁ dadyāddīpanapācanīm।\nlaṅghanaṁ cālpadōṣāṇāṁ praśastamatisāriṇām॥19॥",
+      "transliteration_generated": false,
+      "english": "The following principles of treatment are used in management of atisara:\nWhen the diarrhea is caused by the accumulated (aggravated) dosha impelled by vidagdha (fermentation of undigested) food, the patient should be given laxative to eliminate the dosha.\nIn the initial state i.e. ama (primary or immature) of diarrhea, stopping or binding therapies are never indicated.\nAdministration of such bowel-binding therapies in the initial stage obstructs the movement and elimination of the already aggravated dosha leading to complications like dandakalasaka (obstruction to intestinal peristalsis), adhmana (flatulence), grahani roga (digestive disorders like sprue syndrome), piles, fistula-in-ano, edema, anemia, splenic disorders, kushtha (obstinate skin diseases including leprosy), gulma (abdominal lumps), udara roga (obstinate abdominal diseases including ascites) and fever.\nHence, the physician should ignore the downward movement of the detached (utklishta) morbid matter, which is moving downwards on its own.\nDiarrhea should be allowed to continue and should not be stopped by constipating medicines.\nIf the diarrhea is associated with griping pain (difficulty in evacuating), then haritaki should be given as a mild laxative.\nOnce the morbid matter is eliminated through downward movement then this abdominal disease (diarrhea) gets cured, the body becomes light and the power of agni becomes strong.\nModerately aggravated dosha should be managed by pramathya (a type of decoction of drugs) which stimulates the power of digestion (dipana) and which is carminative (pachana) should be administered. Slightly aggravated dosha should be managed by langhana (fasting therapy)",
+      "english_source": "carakaonline",
+      "english_alt": "The patient in whom all the morbid humors are aggravated by the undigested food accumulated in the intestines and cause diarrhea [atisara], must be purged again in order to expel all the morbid matter.\n\nNo astringent treatment should be given in the first stages of diarrhea when undigested stools are passed If this morbid matter is retained in the body it produces many disorders such as body-stiffness due to intestinal torpor, distension of the abdomen, assimilation-disorder, piles, edema, anemia, splenic disorders, dermatosis, Gulma, abdominal diseases and fever.\n\nHence, the physician must allow the morbid matter to get expelled spontaneously. If it does not flow down easily, the patient may be given chebulic myrobalan which has a purgative action.\n\nThe morbid matter thus discharged sedates the abdominal condition. The body becomes lighter and the gastric fire increases.\n\nIf the morbid humors are of moderate intensity, the patient may be given the decoction of digestive stimulants and if the morbid humor is of very slight intensity, lightening therapy is recommended.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14-19"
+        ],
+        "wisdomlib": [
+          "14",
+          "15-16",
+          "17",
+          "18",
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 238
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v020-022",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 22,
+      "verse_label": "20-22",
+      "section": "Recipes of pramathya",
+      "sanskrit": "पिप्पलीनागरंधान्यंभूतीकमभयावचा ।\nह्रीवेरंभद्रमुस्तानिबिल्वंनागरधान्यकम् ॥२०॥\nपृश्निपर्णीश्वदंष्ट्राचसमङ्गाकण्टकारिका ।\nतिस्रःप्रमथ्याविहिताःश्लोकार्धैरतिसारिणाम् ॥२१॥\nवचाप्रतिविषाभ्यांवामुस्तपर्पटकेनवा ।\nह्रीवेरशृङ्गवेराभ्यांपक्वंवापाययेज्जलम् ॥२२॥",
+      "transliteration": "pippalī nāgaraṁ dhānyaṁ bhūtīkamabhayā vacā।\nhrīvēraṁ bhadramustāni bilvaṁ nāgaradhānyakam॥20॥\npr̥śniparṇī śvadaṁṣṭrā ca samaṅgā kaṇṭakārikā।\ntisraḥ pramathyā vihitāḥ ślōkārdhairatisāriṇām॥21॥\nvacāprativiṣābhyāṁ vā mustaparpaṭakēna vā।\nhrīvēraśr̥ṅgavērābhyāṁ pakvaṁ vā pāyayējjalam॥22॥",
+      "transliteration_generated": false,
+      "english": "Three recipes of pramathya which are useful in the treatment of diarrhea are as follow:\nDecoction of pippali, nagara, dhanyaka, bhutika, abhaya and vacha for vataja atisara\nDecoction of hrivera, bhadra-musta, bilva, nagara and dhanyaka for pittaja atisara)\nDecoction of prashniparni, svadamstra, samanga and kantakarika for kaphaja atisara\nDecoction of vacha and prativisha for vataja atisara\nDecoction of musta and parpataka for pittaja atisara\nDecoction of hrivera and sringavera for kaphaja atisara\n[Note: Decoction should be prepared as per the procedure described for sandanga-paniya in C.S.Ci.3-145.]",
+      "english_source": "carakaonline",
+      "english_alt": "Long pepper, dry ginger, coriander, bishop's weed, chebulic myrobalan and sweet flag; (2) black cuscus, large variety of nut-grass, bael, dry ginger and coriander; (3) painted leaved ticktrefoil, small caltrops, madder and Indian night-shade; these three groups are described, one in each hemistich, for patients suffering from diarrhea [atisara].\n\nOr, the physician may give as potion the water boiled with sweet flag and Indian atees or with nut-grass and trailing rungia or with black cuscus and dry ginger.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20-22"
+        ],
+        "wisdomlib": [
+          "20-21",
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 86
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v023-025",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 25,
+      "verse_label": "23-25",
+      "section": "Diet and drinks for atisara patient",
+      "sanskrit": "युक्तेऽन्नकालेक्षुत्क्षामंलघून्यन्नानिभोजयेत् ।\nतथासशीघ्रमाप्नोतिरुचिमग्निबलंबलम् ॥२३॥\nतक्रेणावन्तिसोमेनयवाग्वातर्पणेनवा ।\nसुरयामधुनाचादौयथासात्म्यमुपाचरेत् ॥२४॥\nयवागूभिर्विलेपीभिःखडैर्यूषैरसौदनैः ।\nदीपनग्राहिसंयुक्तैःक्रमश्चस्यादतःपरम् ॥२५॥",
+      "transliteration": "yuktē'nnakālē kṣutkṣāmaṁ laghūnyannāni bhōjayēt।\ntathā sa śīghramāpnōti rucimagnibalaṁ balam॥23॥\ntakrēṇāvantisōmēna yavāgvā tarpaṇēna vā।\nsurayā madhunā cādau yathāsātmyamupācarēt॥24॥\nyavāgūbhirvilēpībhiḥ khaḍairyūṣai rasaudanaiḥ।\ndīpanagrāhisaṁyuktaiḥ kramaśca syādataḥ param॥25॥",
+      "transliteration_generated": false,
+      "english": "At appropriate meal time, if the patient feels hungry, light food should be given to eat. It enhances the appetite and stimulates agni and as a result the strength is promoted immediately.\nDepending upon the wholesomeness (satmya) of the patient, light food along with buttermilk or kanji (a sour drink), yavagu (thick gruel), tarpana (roasted flour of serials mixed with water), or alcoholic drink or honey should be given. Then gradually yavagu (thick gruel), vilepi (a sticky gruel), khanda (a sour appetiser), yusha (vegetable soup) and boiled rice mixed with meat soup which are prepared by adding digestive, stimulants and astringent (constipative) drugs should be given.\nIngredients which are dipana (digestive stimulant) and grahi (constipating) are described in [Cha. Sa. Sutra Sthana 4/9] should be administered",
+      "english_source": "carakaonline",
+      "english_alt": "The physician should feed the patient who is emaciated by hunger with light diet at each meal-time. In this way the patient soon regains appetite, the strength of the gastric fire and vitality.\n\nAt first, he should be treated with butter-milk, sour conjee, gruel, demulcent drink or with Sura wine or honey, according to his homologation.\n\nThereafter, his dietetic regimen should consist of thin gruel, thick gruel and vegetable soups, pulse, and rice mixed with meat-juices and the drugs stimulative of the gastric fire and astringent in action.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23-25"
+        ],
+        "wisdomlib": [
+          "23",
+          "24",
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 126
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v026-029",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 29,
+      "verse_label": "26-29",
+      "section": "Treatment of vataja atisara",
+      "sanskrit": "शालपर्णींपृश्निपर्णींबृहतींकण्टकारिकाम् ।\nबलांश्वदंष्ट्रांबिल्वानिपाठांनागरधान्यकम् ॥२६॥\nशटींपलाशंहपुषांवचांजीरकपिप्पलीम् ।\nयवानींपिप्पलीमूलंचित्रकंहस्तिपिप्पलीम् ॥२७॥\nवृक्षाम्लंदाडिमाम्लंचसहिङ्गुबिडसैन्धवम् ।\nप्रयोजयेदन्नपानेविधिनासूपकल्पितम् ॥२८॥\nवातश्लेष्महरोह्येषगणोदीपनपाचनः ।\nग्राहीबल्योरोचनश्चतस्माच्छस्तोऽतिसारिणाम् ॥२९॥",
+      "transliteration": "śālaparṇīṁ pr̥śniparṇīṁ br̥hatīṁ kaṇṭakārikām।\nbalāṁ śvadaṁṣṭrāṁ bilvāni pāṭhāṁ nāgaradhānyakam॥26॥\nśaṭīṁ palāśaṁ hapuṣāṁ vacāṁ jīrakapippalīm।\nyavānīṁ pippalīmūlaṁ citrakaṁ hastipippalīm॥27॥\nvr̥kṣāmlaṁ dāḍimāmlaṁ ca sahiṅgu biḍasaindhavam।\nprayōjayēdannapānē vidhinā sūpakalpitam॥28॥\nvātaślēṣmaharō hyēṣa gaṇō dīpanapācanaḥ।\ngrāhī balyō rōcanaśca tasmācchastō'tisāriṇām॥29॥",
+      "transliteration_generated": false,
+      "english": "The following drugs are useful for the cure of vataja atisara(diarrhea):\nShalaparni, prashniparni, brhati, kantakarika, bala, svadamstra, bilva, patha, nagara, dhanyaka, shati, palasha, hapusha, vacha, jiraka, pippali, yavani, pippali-mula, chitraka, hastipippali, vrikshamla, sour pomegranate, hingu, vida and saindhava-these ingredients should be appropriately used in processing food preparations.\nDrugs belonging to the vata and kapha' alleviative group and those drugs which are dipana (digestive stimulant), pachana (carminative), grahi (constipating), balya (promoter of strength) and rochana (appetizer) should be prescribed.",
+      "english_source": "carakaonline",
+      "english_alt": "Ticktrefoil, painted leaved uraria, yellow-berried night-shade, Indian night shade, heart-leaved sida, small caltrops, bael, Patha, dry ginger, coriander, long zedoary, palas, common juniper, sweet flag, cumin seeds, long pepper, bishop's weed, the roots of long pepper, white-flowered leadwort, elephant pepper, kokum butter, sour pomegranate, asafoetida, bid salt and rock salt; the physician should use the above-mentioned articles methodically prepared in the patient's food and drink. This group of articles is curative of Vata and Kapha, digestive stimulant, digestive-astringent, and promotive of strength and appetite. Hence, it is recommended for the patients suffering from diarrhea [atisara].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26-29"
+        ],
+        "wisdomlib": [
+          "26-29"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 78
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v030-033",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 33,
+      "verse_label": "30-33",
+      "section": "Management of diarrhea associated with pain",
+      "sanskrit": "आमेपरिणतेयस्तुविबद्धमतिसार्यते ।\nसशूलपिच्छमल्पाल्पंबहुशःसप्रवाहिकम् ॥३०॥\nयूषेणमूलकानांतंबदराणामथापिवा ।\nउपोदिकायाःक्षीरिण्यायवान्यावास्तुकस्यवा ॥३१॥\nसुवर्चलायाश्चञ्चोर्वाशाकेनावल्गुजस्यवा ।\nशट्याःकर्कारुकाणांवाजीवन्त्याश्चिर्भटस्यवा ॥३२॥\nलोणिकायाःसपाठायाःशुष्कशाकेनवापुनः ।\nदधिदाडिमसिद्धेनबहुस्नेहेनभोजयेत् ॥३३॥",
+      "transliteration": "āmē pariṇatē yastu vibaddhamatisāryatē।\nsaśūlapicchamalpālpaṁ bahuśaḥ sapravāhikam॥30॥\nyūṣēṇa mūlakānāṁ taṁ badarāṇāmathāpi vā।\nupōdikāyāḥ kṣīriṇyā yavānyā vāstukasya vā॥31॥\nsuvarcalāyāścañcōrvā śākēnāvalgujasya vā।\nśaṭyāḥ karkārukāṇāṁ vā jīvantyāścirbhaṭasya vā॥32॥\nlōṇikāyāḥ sapāṭhāyāḥ śuṣkaśākēna vā punaḥ।\ndadhidāḍimasiddhēna bahusnēhēna bhōjayēt॥33॥",
+      "transliteration_generated": false,
+      "english": "After the maturity of ama (product of indigestion), if the patient experiences loose motions along with scybalous feces associated with colic pain and mucus very frequently in small quantities, and if there is griping pain, then he should be given food along with the soup of mulaka, badara, upodikā, kshirini, yavāni, vāstuka, suvarchala, chanchu (nadika), leaves of avalguja, shati, karkaruka, jivanti, chirbhata (karkati), lonika, patha or shushka-shaka (kasamarda according to Chakrapani). These soups should be cooked along with curd (yogurt) and dadima, and added with ghee in copious quantities",
+      "english_source": "carakaonline",
+      "english_alt": "If the patient, even when his chyme is ripened, still passes his stools excessively formed and in scybalous masses accompanied with colic and mucus or scantily or passes the stools very often, accompanied with griping pain, the physician should feed him with soups of radish and jujube or with curries prepared of Indian spinach, asthma weed, bishop's weed, white goose foot, sun flower, changchu, babchi seeds, long zedoary, cork swallow wort, sweet cucumber, Patha or also with dried vegetables, prepared with curds and pomegranate aud mixed profusely with unctuous article.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30-33"
+        ],
+        "wisdomlib": [
+          "30-33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 89
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v034-034",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 34,
+      "verse_label": "34",
+      "section": "Treatment of pravahika (dysentery)",
+      "sanskrit": "कल्कःस्याद्बालबिल्वानांतिलकल्कश्चतत्समः ।\nदध्नःसरोऽम्लस्नेहाद्यःखडोहन्यात्प्रवाहिकाम् ॥३४॥",
+      "transliteration": "kalkaḥ syādbālabilvānāṁ tilakalkaśca tatsamaḥ।\ndadhnaḥ sarō'mlasnēhādyaḥ khaḍō hanyāt pravāhikām॥34॥",
+      "transliteration_generated": false,
+      "english": "The following khada (a sour appetizer) cures pravahika (dysentery):\nIt is prepared by adding the paste of tender fruits of bilva, equal quantities of the paste of sesame, cream of sour curd and copious quantities of ghee",
+      "english_source": "carakaonline",
+      "english_alt": "The vegetable-soup prepared with equal quantity of the paste of tender bael and til paste mixed with supernatant part of curds, acid substances, and unctuous article, cures dysentery.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34"
+        ],
+        "wisdomlib": [
+          "34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v035-041",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 41,
+      "verse_label": "35-41",
+      "section": "Treatment of varcha-kshaya (scanty formation of stool)",
+      "sanskrit": "यवानांमुद्गमाषाणांशालीनांचतिलस्यच ।\nकोलानांबालबिल्वानांधान्ययूषंप्रकल्पयेत् ॥३५॥\nऐकध्यंयमकेभृष्टंदधिदाडिमसारिकम् ।\nवर्चःक्षयेशुष्कमुखंशाल्यन्नंतेनभोजयेत् ॥३६॥\nदध्नःसरंवायमकेभृष्टंसगुडनागरम् ।\nसुरांवायमकेभृष्टांव्यञ्जनार्थेप्रदापयेत् ॥३७॥\nफलाम्लंयमकेभृष्टंयूषंगृञ्जनकस्यवा ।\nलोपाकरसमम्लंवास्निग्धाम्लंकच्छपस्यवा ॥३८॥\nबर्हितित्तिरिदक्षाणांवर्तकानांतथारसाः ।\nस्निग्धाम्लाःशालयश्चाग्र्यावर्चःक्षयरुजापहाः ॥३९॥\nअन्तराधिरसंपूत्वारक्तंमेषस्यचोभयम् ।\nपचेद्दाडिमसाराम्लंसधान्यस्नेहनागरम् ॥४०॥\nओदनंरक्तशालीनांतेनाद्यात्प्रपिबेच्चतत् ।\nतथावर्चःक्षयकृतैर्व्याधिभिर्विप्रमुच्यते ॥४१॥",
+      "transliteration": "yavānāṁ mudgamāṣāṇāṁ śālīnāṁ ca tilasya ca।\nkōlānāṁ bālabilvānāṁ dhānyayūṣaṁ prakalpayēt॥35॥\naikadhyaṁ yamakē bhr̥ṣṭaṁ dadhidāḍimasārikam।\nvarcaḥkṣayē śuṣkamukhaṁ śālyannaṁ tēna bhōjayēt॥36॥\ndadhnaḥ saraṁ vā yamakē bhr̥ṣṭaṁ saguḍanāgaram।\nsurāṁ vā yamakē bhr̥ṣṭāṁ vyañjanārthē pradāpayēt॥37॥\nphalāmlaṁ yamakē bhr̥ṣṭaṁ yūṣaṁ gr̥ñjanakasya vā।\nlōpākarasamamlaṁ vā snigdhāmlaṁ kacchapasya vā॥38॥\nbarhitittiridakṣāṇāṁ vartakānāṁ tathā rasāḥ।\nsnigdhāmlāḥ śālayaścāgryā varcaḥkṣayarujāpahāḥ॥39॥\nantarādhirasaṁ pūtvā raktaṁ mēṣasya cōbhayam।\npacēddāḍimasārāmlaṁ sadhānyasnēhanāgaram॥40॥\nōdanaṁ raktaśālīnāṁ tēnādyāt prapibēcca tat।\ntathā varcaḥkṣayakr̥tairvyādhibhirvipramucyatē॥41॥",
+      "transliteration_generated": false,
+      "english": "If there is varcha-kshaya (scanty stool), then the patient should be given the following recipes:\nIf there is varcha-kshaya (scanty stool) and dryness of the mouth, then the patient should be given dhanya-yusha (a type of soup prepared of cereals and pulses) made of yava, mudga, masha, and shali type of rice, sesame seeds, kola and tender fruits of bilva, sizzled with yamaka (ghee and oil) taken together with curd and the extract of dadima. One should take boiled shāli rice along with this soup.\nCream of curd sizzled with ghee and oil, and mixed with jaggery and shunthi, alcohol sizzled with ghee and oil, sour fruits sizzled with ghee and oil, soup of granjanaka, meat soup of lopaka added with sour ingredients, meat soup of kachchapa added with ghee and sour ingredients, or the soup of the meat of barhi, tittiri, daksha or vartaka. These soups should be used as vyanjana (side-dish).\nThe red variety of shali rice boiled by adding ghee and sour ingredients.\nThe meat soup of the trunk of sheep should be added with its blood and sizzled by adding the extract of dadima, dhanya, ghee and nagara. This soup should be used for boiling red variety of shali rice. Intake of this cooked rice and drinking this soup make the patient free from the ailments caused by varcha-kshaya (scanty stool)",
+      "english_source": "carakaonline",
+      "english_alt": "Prepare a cereal-soup of barley, green gram, black gram, Shali rice, til, jujube and tender bael fruits; season it with oil and ghee mixed together and add to it the supernatant part of curds and the juice of pomegranate. The physician should feed the patient afflicted with scanty formation of stools and dryness of mouth, with the cooked Shali rice mixed with the above-mentioned soup.\n\nOr, he may give as sauce, the supernatant part of curds seasoned with oil and ghee and mixed with gur and dry ginger, or Sura wine seasoned with oil and ghee or the fruit-acids seasoned with oil and ghee or the soup of carrot similarly seasoned, or the sour meat-juice of the fox or the unctuous and sour meat-juice of tortoise may be given.\n\nOr, the meat juices of the peacock, partridge, cock and quail and cooked Shali rice mixed with unctuous and sour articles are the best remedies in pain due to acoprosis.\n\nFilter the meat-juice of the flesh from goat's trunk as also its blood; mix them both and prepare with coriander, unctuous article and dry ginger, and acidify by adding the juice of pomegranate.\n\nThe patient should eat cooked red Shali rice with this meat-juice and also take it as potion. By this he will be relieved of the afflictions caused by acoprosis (decrease of feces).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35-41"
+        ],
+        "wisdomlib": [
+          "35-36",
+          "37-38",
+          "39",
+          "40",
+          "41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 225
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v042-042",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 42,
+      "verse_label": "42",
+      "section": "Treatment of prolapse of rectum",
+      "sanskrit": "गुदनिःसरणेशूलेपानमम्लस्यसर्पिषः ।\nप्रशस्यतेनिरामाणामथवाऽप्यनुवासनम् ॥४२॥",
+      "transliteration": "gudaniḥsaraṇē śūlē pānamamlasya sarpiṣaḥ।\npraśasyatē nirāmāṇāmathavā'pyanuvāsanam॥42॥",
+      "transliteration_generated": false,
+      "english": "If there is prolapse of rectum and colic pain, and if the diarrhea is free from ama, then the patient should be given medicated ghee prepared with sour drugs or anuvasana (unctuous enema).",
+      "english_source": "carakaonline",
+      "english_alt": "In conditions of the prolapse of rectum and colic, the potion of acidified ghee is recommended, or unctuous enemata, if the patients are free from cyhme-disorders.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42"
+        ],
+        "wisdomlib": [
+          "42"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v043-043",
+      "pada": null,
+      "verse_start": 43,
+      "verse_end": 43,
+      "verse_label": "43",
+      "section": "Changeri ghritam",
+      "sanskrit": "चाङ्गेरीकोलदध्यम्लनागरक्षारसंयुतम् ।\nघृतमुत्क्वथितंपेयंगुदभ्रंशरुजापहम् ॥४३॥\nइतिचाङ्गेरीघृतम् ।",
+      "transliteration": "cāṅgērīkōladadhyamlanāgarakṣārasaṁyutam।\nghr̥tamutkvathitaṁ pēyaṁ gudabhraṁśarujāpaham॥43॥\niti cāṅgērīghr̥tam।",
+      "transliteration_generated": false,
+      "english": "Ghee should be cooked with the juice of changeri, decoction of kola and sour curd, and the paste of nagara and kshara (alkali preparation). Intake of this medicated ghee cures ailments caused by prolapse of rectum. Thus, ends the description of changeri-ghrita",
+      "english_source": "carakaonline",
+      "english_alt": "The patient should drink ghee boiled and mixed with yellow woodsorrel, jujube, sour curds, acid article, dry ginger and alkali, for the cure of the pain due to anal prolapse. Thus has been described 'The Yellow Wood-sorrel Ghee'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "43"
+        ],
+        "wisdomlib": [
+          "43"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 42
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v044-044",
+      "pada": null,
+      "verse_start": 44,
+      "verse_end": 44,
+      "verse_label": "44",
+      "section": "Chavyadi ghritam",
+      "sanskrit": "सचव्यपिप्पलीमूलंसव्योषविडदाडिमम् ।\nपेयमम्लंघृतंयुक्त्यासधान्याजाजिचित्रकम् ॥४४॥\nइतिगुदभ्रंशेचव्यादिघृतम् ।",
+      "transliteration": "sacavyapippalīmūlaṁ savyōṣaviḍadāḍimam।\npēyamamlaṁ ghr̥taṁ yuktyā sadhānyājājicitrakam॥44॥\niti gudabhraṁśē cavyādighr̥tam।",
+      "transliteration_generated": false,
+      "english": "Ghee should be cooked with the sour ingredients (juice of changeri, decoction of kola and sour curd), and the pastes of chavya, pippali-mula, shunthi, pippali, maricha, vida and dadima. Intake of this medicated ghee should be done along with dhanya, ajaji and chitraka in appropriate quantities (for curing prolapse of rectum)\nThus, ends the description of chavyadi -ghrita for prolapsed rectum",
+      "english_source": "carakaonline",
+      "english_alt": "The patient may drink, in due dose, the sour ghee prepared with the paste of chaba pepper, roots of long pepper, the three spices, bid salt, pomegranate, coriander, cumin seeds and white-flowered leadwort. Thus has been described 'The compound Chaba-pepper Ghee' for anal prolapse.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "44"
+        ],
+        "wisdomlib": [
+          "44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.1,
+      "notes": [],
+      "word_count": 61
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v045-045",
+      "pada": null,
+      "verse_start": 45,
+      "verse_end": 45,
+      "verse_label": "45",
+      "section": "Anuvasana basti in prolapse of rectum",
+      "sanskrit": "दशमूलोपसिद्धंवासबिल्वमनुवासनम् ।\nशटीशताह्वाबिल्वैर्वावचयाचित्रकेणवा ॥४५॥\nइतिगुदभ्रंशेऽनुवासनम्",
+      "transliteration": "daśamūlōpasiddhaṁ vā sabilvamanuvāsanam।\nśaṭīśatāhvābilvairvā vacayā citrakēṇa vā॥45॥\niti gudabhraṁśē'nuvāsanam।",
+      "transliteration_generated": false,
+      "english": "For the cure of prolapse rectum, anuvasana basti (oil-based enema therapy) should be administered with the following recipes:\nDashamoola cooked with fat;\nBilva cooked with fat:\nShati, shatahva or bilva cooked in fat;\nVacha cooked with fat; and\nChitraka cooked with fat",
+      "english_source": "carakaonline",
+      "english_alt": "Or, the physician may give unctuous enemata prepared with deca-radices and with bael, or with dill seeds, long zedoary and bael, or with sweet flag and white-flowered leadwort. Thus has been described 'The Unctuous Enema' for anal prolapse.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "45"
+        ],
+        "wisdomlib": [
+          "45"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.1,
+      "notes": [],
+      "word_count": 42
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v046-046",
+      "pada": null,
+      "verse_start": 46,
+      "verse_end": 46,
+      "verse_label": "46",
+      "section": "Management of strangulated prolapsed rectum",
+      "sanskrit": "स्तब्धभ्रष्टगुदेपूर्वंस्नेहस्वेदौप्रयोजयेत् ।\nसुस्विन्नंतंमृदूभूतंपिचुनासम्प्रवेशयेत् ॥४६॥",
+      "transliteration": "stabdhabhraṣṭagudē pūrvaṁ snēhasvēdau prayōjayēt।\nsusvinnaṁ taṁ mr̥dūbhūtaṁ picunā sampravēśayēt॥46॥",
+      "transliteration_generated": false,
+      "english": "If the prolapsed rectum becomes stiff or strangulated, and does not go inside of its own, then oil should be applied over it and fomentation should be given. Thereafter, when the prolapsed rectum is well fomented and has become soft, then with the help of a cotton pad (or pad made of thick cloth) it should be pushed inside and restored to its original place",
+      "english_source": "carakaonline",
+      "english_alt": "When the anal prolapse is irreducible, the oleation and sudation procedures should be first administered; when the anus is well sweated and softened, it should be reduced with the help of a thick cloth and pushed in.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "46"
+        ],
+        "wisdomlib": [
+          "46"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 65
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v047-049",
+      "pada": null,
+      "verse_start": 47,
+      "verse_end": 49,
+      "verse_label": "47-49",
+      "section": "Use of medicated milk",
+      "sanskrit": "विबद्धवातवर्चास्तुबहुशूलप्रवाहिकः ।\nसरक्तपिच्छस्तृष्णार्तःक्षीरसौहित्यमर्हति ॥४७॥\nयमकस्योपरिक्षीरंधारोष्णंवापिबेन्नरः ।\nशृतमेरण्डमूलेनबालबिल्वेनवापयः ॥४८॥\nएवंक्षीरप्रयोगेणरक्तंपिच्छाचशाम्यति ।\nशूलंप्रवाहिकाचैवविबन्धश्चोपशाम्यति ॥४९॥",
+      "transliteration": "vibaddhavātavarcāstu bahuśūlapravāhikaḥ।\nsaraktapicchastr̥ṣṇārtaḥ kṣīrasauhityamarhati॥47॥\nyamakasyōpari kṣīraṁ dhārōṣṇaṁ vā pibēnnaraḥ।\nśr̥tamēraṇḍamūlēna bālabilvēna vā payaḥ ॥48॥\nēvaṁ kṣīraprayōgēṇa raktaṁ picchā ca śāmyati।\nśūlaṁ pravāhikā caiva vibandhaścōpaśāmyati॥49॥",
+      "transliteration_generated": false,
+      "english": "If the movement of flatus and stool is blocked(constipated), if the patient suffers from various kinds of pain, if the patient passes blood and mucus, and if the patient is thirsty, then adequate quantity of milk should be administered. Such a patient should be given yamaka (ghee and oil mixed together), and thereafter, lukewarm milk collected directly from the udder (dharoshna).\nMilk boiled with the root of castor or tender fruit of bilva may also be given in the above mentioned condition. By the intake of the recipes of medicated ghee mentioned above, bleeding and mucus discharge from the anus stops. These recipes also cure colic pain, dysentery and constipation",
+      "english_source": "carakaonline",
+      "english_alt": "The patient afflicted with retention of flatus and feces, who painfully passes liquid motions mixed with blood and mucus, and who is afflicted with thirst, should be given a full diet of milk.\n\nOr, the patient may drink udder warm milk after taking a mixture of oil and ghee; or he may drink milk boiled with tender bael.\n\nBy the administration of milk in this way, the blood and mucus get cured; colic, diarrhea and constipation too get relieved.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "47-49"
+        ],
+        "wisdomlib": [
+          "47",
+          "48",
+          "49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 110
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v050-050",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 50,
+      "verse_label": "50",
+      "section": "Treatment of pittaja atisara",
+      "sanskrit": "पित्तातिसारंपुनर्निदानोपशयाकृतिभिरामान्वयमुपलभ्ययथाबलंलङ्घनपाचनाभ्यामुपाचरेत् ।\nतृष्यतस्तुमुस्तपर्पटकोशीरसारिवाचन्दनकिराततिक्तकोदीच्यवारिभिरुपचारः ।\nलङ्घितस्यचाहारकालेबलातिबलासूर्पपर्णीशालपर्णीपृश्निपर्णीबृहतीकण्टकारिकाशतावरीश्वदंष्ट्रानिर्यूहसंयुक्तेनयथासात्म्यंयवागूमण्डादिनातर्पणादिनावाक्रमेणोपचारः ।\nमुद्गमसूरहरेणुमकुष्ठकाढकीयूषैर्वालावकपिञ्जलशशहरिणैणकालपुच्छकरसैरीषदम्लैरनम्लैर्वाक्रमशोऽग्निंसन्धुक्षयेत् ।\nअनुबन्धेत्वस्यदीपनीयपाचनीयोपशमनीयसङ्ग्रहणीयान्योगान्सम्प्रयोजयेदिति ॥५०॥",
+      "transliteration": "pittātisāraṁ punarnidānōpaśayākr̥tibhirāmānvayamupalabhya yathābalaṁlaṅghanapācanābhyāmupācarēt।\ntr̥ṣyatastu mustaparpaṭakōśīrasārivācandanakirātatiktakōdīcyavāribhirupacāraḥ।\nlaṅghitasya cāhārakālēbalātibalāsūrpaparṇīśālaparṇīpr̥śniparṇībr̥hatīkaṇṭakārikāśatāvarīśvadaṁṣṭrāniryūhasaṁyuktēnayathāsātmyaṁ yavāgūmaṇḍādinā tarpaṇādinā vā kramēṇōpacāraḥ।\nmudgamasūraharēṇumakuṣṭhakāḍhakīyūṣairvālāvakapiñjalaśaśahariṇaiṇakālapucchakarasairīṣadamlairanamlairvā kramaśō'gniṁ sandhukṣayēt।\nanubandhē tvasya dīpanīyapācanīyōpaśamanīyasaṅgrahaṇīyān yōgān samprayōjayēditi॥50॥",
+      "transliteration_generated": false,
+      "english": "For the cure of pittaja atisara, the following therapy should be administered:\nIf pittaja atisara (diarrhea) patient is also afflicted with ama which can be determined by causative factors, upachaya (habituation), and signs and symptoms, then the patient should be given langhana (fasting therapy) and pachana (carminative therapy) appropriate to the strength of the patient.\nIf the patient is thirsty, then the decoction of musta, parpataka, ushira, sariva, chandana, kiratatiktaka and udichya should be given to drink.\nAfter the proper fasting therapy, during meal time, the patient should be gradually given yavagu (thick gruel), manda (a type of thin gruel) and tarpana (roasted flour of cereals added with water) or decoction prepared (according to the procedure suggested for shadanga-paniya[Cha.Sa. Chikitsa Sthana 3/ 145-146] of bala, atibala, surpa-parni (mudga-parni and mansa-parni), shala-parni, prashni-parni, brahati, kantakari, shatavari and shvadanshtra.\nAgni (power of digestion) should be stimulated gradually with the vegetable soup of mudga, masura, harenu, makustha and adhaki or with the soup of the meat of lava, kapinjala, shasha, harina, ena and kalapuchcha. These vegetable soups and meat soups may or may not be sour.\nIf the pittaja atisara persists even after the administration of the above mentioned measures, then the patient should be treated with recipes which are dipaniya (digestive stimulant), pachaniya (carminative), upashamaniya (dosha-alleviator) and sangrahaniya (constipating).",
+      "english_source": "carakaonline",
+      "english_alt": "The physician diagnosing the diarrhea [atisara] attended with mucus to be of the Pitta type by its etiology, homologation and signs and symtoms, should treat the condition according to its intensity, administering to the patient lightening and digestive therapies.\n\nWhen afflicted with thirst, the patient should be given water boiled with nut-grass, trailing rungia, black cuscus, Indian sarsaparilla, sandal, chiretta and fragrant sticky mallow.\n\nWhen he has undergone lightening therapy, he should be given at the meal time, with due consideration to his homologation, the dietetic regimen consisting of the supernatant fluid of barley-gruel, or demulcent drink etc., mixed with the decoction of heart leaved sida, country mallow, wild green gram, ticktrefoil, painted leaved uraria, yellow-berried nightshade, Indian night shade, climbing asparagus and small caltrops.\n\nHis digestive power should be gradually increased by the use of soups of green gram, lentils, peas, tapery beans and pigeon pea or meatjuices of quail, partridge, rabbit, deer, and black tailed deer, in both cases mixed slightly with acid or unmixed with it\n\nWhen the diarrhea is accompanied with Pitta-complications, digestive stimulant, digestive, sedative and astringent preparations should be administered.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50"
+        ],
+        "wisdomlib": [
+          "50-1",
+          "50-2",
+          "50-3",
+          "50-4",
+          "50"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 217
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v051-056",
+      "pada": null,
+      "verse_start": 51,
+      "verse_end": 56,
+      "verse_label": "51-56",
+      "section": "Recipes for pittaja atisara",
+      "sanskrit": "सक्षौद्रातिविषंपिष्ट्वावत्सकस्यफलत्वचम् ।\nपिबेत्पित्तातिसारघ्नंतण्डुलोदकसंयुतम् ॥५१॥\nकिराततिक्तकोमुस्तंवत्सकःसरसाञ्जनः ।\nबिल्वंदारुहरिद्रात्वक्ह्रीबेरंसदुरालभम् ॥५२॥\nचन्दनंचमृणालंचनागरंलोध्रमुत्पलम् ।\nतिलामोचरसोलोध्रंसमङ्गाकमलोत्पलम् ॥५३॥\nउत्पलंधातकीपुष्पंदाडिमत्वङ्महौषधम् ।\nकट्फलंनागरंपाठाजम्ब्वाम्रास्थिदुरालभाः ॥५४॥\nयोगाःषडेतेसक्षौद्रास्तण्डुलोदकसंयुताः ।\nपेयाःपित्तातिसारघ्नाःश्लोकार्धेननिदर्शिताः ॥५५॥\nजीर्णोषधानांशस्यन्तेयथायोगंप्रकल्पितैः ।\nरसैःसाङ्ग्राहिकैर्युक्ताःपुराणारक्तशालयः ॥५६॥",
+      "transliteration": "sakṣaudrātiviṣaṁ piṣṭvā vatsakasya phalatvacam।\npibēt pittātisāraghnaṁ taṇḍulōdakasaṁyutam॥51॥\nkirātatiktakō mustaṁ vatsakaḥ sarasāñjanaḥ।\nbilvaṁ dāruharidrā tvak hrībēraṁ sadurālabham॥52॥\ncandanaṁ ca mr̥ṇālaṁ ca nāgaraṁ lōdhramutpalam।\ntilā mōcarasō lōdhraṁ samaṅgā kamalōtpalam॥53॥\nutpalaṁ dhātakīpuṣpaṁ dāḍimatvaṅmahauṣadham।\nkaṭphalaṁ nāgaraṁ pāṭhā jambvāmrāsthidurālabhāḥ॥54॥\nyōgāḥ ṣaḍētē sakṣaudrāstaṇḍulōdakasaṁyutāḥ।\npēyāḥ pittātisāraghnāḥ ślōkārdhēna nidarśitāḥ॥55॥\njīrṇōṣadhānāṁ śasyantē yathāyōgaṁ prakalpitaiḥ।\nrasaiḥ sāṅgrāhikairyuktāḥ purāṇā raktaśālayaḥ॥56॥",
+      "transliteration_generated": false,
+      "english": "The following recipes are useful in curing pittaja atisara:\nThe fruit and bark of vatsaka should be added with ativisha and honey. It should be taken along with rice-water (tandulodaka).\nThe following recipes should be taken along with honey and rice-water (tandulodaka).\nPowder of kiratatiktaka, musta, vatsaka and rasanjana.\nPowder of bilva, dāruharidra, tvak, hribera and duralabha\nPowder of chandana, mranāla, nagara, lodhra and utpala\nPowder of tila, mocha-rasa, lodhra, samanga, kamala and utpala\nPowder of utpala, dhataki(flower), dadima,tvak and mahaushadha\nKatphala, nagara, patha, seed-pulp of jambu and amra, and duralabha. Once the above mentioned recipes are digested, the patient should be given to eat red variety of rice harvested in earlier seasons, along with appropriately cooked meat-soup added with constipating drugs",
+      "english_source": "carakaonline",
+      "english_alt": "The patient may take as potion the paste of Indian atees and the seeds and bark of kurchi mixed with honey and rice-water, for the cure of diarrhea [atisara] due to Pitta.\n\nChiretta, nut-grass, kurchi bark, the extract of Indian berberry; (2) bael, Indian berberry, cinnamon, cuscus and Cretan prickly clover; (3) sandal, lotus stem, dry ginger, lodh, and blue lily; (4) til, gum of silk cotton, lodh, sensitive plant, sacred lotus and blue lily; (5) blue lily, fulsee flower, the rind of the pomegranate and dry ginger; (6) box myrtle, dry ginger, Patha, jambul, mango-stone and Cretan prickly clover-these are the six curative preparations for diarrhea due to Pitta. Each of these is described in a hemistich These should be taken as potion mixed with honey and rice-water.\n\nWhen the dose has been digested, a meal of old red Shali rice and meat-juices prepared methodically with astringent drugs are beneficial.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "51-56"
+        ],
+        "wisdomlib": [
+          "51",
+          "52-55",
+          "56"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 122
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v057-062",
+      "pada": null,
+      "verse_start": 57,
+      "verse_end": 62,
+      "verse_label": "57-62",
+      "section": "Administration of milk",
+      "sanskrit": "पित्तातिसारोदीपाग्नेःक्षिप्रंसमुपशाम्यति ।\nअजाक्षीरप्रयोगेणबलंवर्णश्चवर्धते ॥५७॥\nबहुदोषस्यदीप्ताग्नेःसप्राणस्यनतिष्ठति ।\nपैत्तिकोयद्यतीसारःपयसातंविरेचयेत् ॥५८॥\nपलाशफलनिर्यूहंपयसासहपाययेत् ।\nततोऽनुपाययेत्कोष्णंक्षीरमेवयथाबलम् ॥५९॥\nप्रवाहितेतेनमलेप्रशाम्यत्युदरामयः ।\nपलाशवत्प्रयोज्यावात्रायमाणाविशोधिनी ॥६०॥\nसांसर्ग्यांक्रियमाणायांशूलंयद्यनुवर्तते ।\nस्रुतदोषस्यतंशीघ्रंयथावदनुवासयेत् ॥६१॥\nशतपुष्पावरीभ्यांचपयसामधुकेनच ।\nतैलपादंघृतंसिद्धंसबिल्वमनुवासनम् ॥६२॥",
+      "transliteration": "pittātisārō dīpāgnēḥ kṣipraṁ samupaśāmyati।\najākṣīraprayōgēṇa balaṁ varṇaśca vardhatē॥57॥\nbahudōṣasya dīptāgnēḥ saprāṇasya na tiṣṭhati।\npaittikō yadyatīsāraḥ payasā taṁ virēcayēt॥58॥\npalāśaphalaniryūhaṁ payasā saha pāyayēt।\ntatō'nupāyayēt kōṣṇaṁ kṣīramēva yathābalam॥59॥\npravāhitē tēna malē praśāmyatyudarāmayaḥ।\npalāśavat prayōjyā vā trāyamāṇā viśōdhinī॥60॥\nsāṁsargyāṁ kriyamāṇāyāṁ śūlaṁ yadyanuvartatē।\nsrutadōṣasya taṁ śīghraṁ yathāvadanuvāsayēt॥61॥\nśatapuṣpāvarībhyāṁ ca payasā madhukēna ca।\ntailapādaṁ ghr̥taṁ siddhaṁ sabilvamanuvāsanam॥62॥",
+      "transliteration_generated": false,
+      "english": "Goat-milk administered to a patient having strong power of digestion cures pittaja atisara and promotes strength as well as complexion.\nDue to excessive aggravation of dosha, if the pittaja atisara is not cured and if the patient has strong power of digestion and vitality, then laxative therapy with milk should be given.\nDecoction of the fruit of palasha along with milk should be given. Later, depending upon the strength of the patient, lukewarm milk should be given. This will restore bowel movement and control the atisara. Decoction of trayamana along with milk should be given. Later, depending upon the strength of the patient lukewarm milk should be given. This will restore bowel movement and control the atisara.\nAnuvasana basti (medicated untuous enema):\nDuring the course of sansarjana-krama (gradual administration of light food) after purification therapy if the colic pain persists, then anuvasana basti therapy should be administered immediately because morbid matter is already eliminated.\nSatapushpadi ghee is advised for anuvasana basti",
+      "english_source": "carakaonline",
+      "english_alt": "The diarrhea [atisara] of the Pitta type is soon cured, if the patients gastric fire is in a strong condition, by the administration of the course of goat's milk; and his vitality and complexion also get enhanced.\n\nIf the diarrhea, of the Pitta type, in a strong person with powerful gastric fire, does not abate, he should be purged with medications mixed with milk.\n\nThe patient should be given as potion the decoction of the seeds of palas mixed with milk, followed by an after-potion of genially warm milk according to his strength.\n\nThus, by means of this mediation when the morbid matter in his bowel gets flushed out, the abdominal trouble gets relieved Zalil should be used in the same manner as a purificatory agent.\n\nWhile being subject to rehabilitatory procedure, if the patient suffers from colic, he should be given purgation followed quickly by unctuous enema in systematic manner.\n\nThe unctuous enema should be of ghee mixed with 1/4 its quantity of oil and prepared with the paste of dill seed, climbing asparagus, liquorice and bael",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "57-62"
+        ],
+        "wisdomlib": [
+          "57",
+          "58",
+          "59",
+          "60",
+          "61",
+          "62"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 161
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v063-068",
+      "pada": null,
+      "verse_start": 63,
+      "verse_end": 68,
+      "verse_label": "63-68",
+      "section": "Piccha basti (slimy medicated enema)",
+      "sanskrit": "कृतानुवासनस्यास्यकृतसंसर्जनस्यच ।\nवर्ततेयद्यतीसारःपिच्छाबस्तिरतःपरम् ॥६३॥\nपरिवेष्ट्यकुशैरार्द्रैरार्द्रवृन्तानिशाल्मलेः ।\nकृष्णमृत्तिकयाऽऽलिप्यस्वेदयेद्गोमयाग्निना ॥६४॥\nसुशुष्कांमृत्तिकांज्ञात्वातानिवृन्तानिशाल्मलेः ।\nशृतेपयसिमृद्नीयादापोथ्योलूखलेततः ॥६५॥\nपिण्डंमुष्टिसमंप्रस्थेतत्पूतंतैलसर्पिषोः ।\nस्नेहितंमात्रयायुक्तंकल्केनमधुकस्यच ॥६६॥\nबस्तिमभ्यक्तगात्रायदद्यात्प्रत्यागतेततः ।\nस्नात्वाभुञ्जीतपयसाजाङ्गलानांरसेनवा ॥६७॥\nपित्तातिसारज्वरशोथगुल्मजीर्णातिसारग्रहणीप्रदोषान् ।\nजयत्ययंशीघ्रमतिप्रवृद्धान्विरेचनास्थापनयोश्चबस्तिः ॥६८॥",
+      "transliteration": "kr̥tānuvāsanasyāsya kr̥tasaṁsarjanasya ca।\nvartatē yadyatīsāraḥ picchābastirataḥ param॥63॥\nparivēṣṭya kuśairārdrairārdravr̥ntāni śālmalēḥ।\nkr̥ṣṇamr̥ttikayālipya svēdayēdgōmayāgninā॥64॥\nsuśuṣkāṁ mr̥ttikāṁ jñātvā tāni vr̥ntāni śālmalēḥ।\nśr̥tē payasi mr̥dnīyādāpōthyōlūkhalē tataḥ॥65॥\npiṇḍaṁ muṣṭisamaṁ prasthē tat pūtaṁ tailasarpiṣōḥ।\nsnēhitaṁ mātrayā yuktaṁ kalkēna madhukasya ca॥66॥\nbastimabhyaktagātrāya dadyāt pratyāgatē tataḥ।\nsnātvā bhuñjīta payasā jāṅgalānāṁ rasēna vā॥67॥\npittātisārajvaraśōthagulmajīrṇātisāragrahaṇīpradōṣān।\njayatyayaṁ śīghramatipravr̥ddhān virēcanāsthāpanayōśca bastiḥ ॥68॥",
+      "transliteration_generated": false,
+      "english": "If diarrhea persists in spite of the administration of anuvasana basti and observing the samsarjana-krama (gradual administration of lighter to heavier food) then piccha basti (mucilaginous type of medicated enema) should be given.\nGreen stalks of shalmali should be covered with green kusha and tied. This bundle is then smeared with the mud of black soil and placed over cow-dung fire. After the mud is dried up, the stalks of shalmali is removed. These stalks are then triturated in a pestle and mortar. One mushti (pala or handful) of this paste should be mixed with one prastha of boiled milk and filtered. In this milk, oil, ghee and paste of madhuka are added in adequate quantity. This recipe is used for the medicated enema to be given to the patient after massaging the body with oil. When the nasty material comes out, the patient should take bath and thereafter take food along with either milk or the meat soup of the wild animals. This piccha-basti (mucilaginous enema) cures paittika type of diarrhea, fever, edema, gulma (abdominal lumps), chronic diarrhea, grahani (digestive disorders) and the acute complications of purgation as well as of asthapana basti",
+      "english_source": "carakaonline",
+      "english_alt": "If even after the administration of the unctuous enema and of the rehabilitative regimen, diarrhea [atisara] still persists, then the mucilaginous enema should be given.\n\nEnvelope the green leafstalks of silk-cotton tree with green sacrificial grass and plaster it with black earth, and steam-boil it in the cow-dung fire, till the earth gets dried up. Take out the leaf-stalks of silk cotton and crush them in boiled milk and pound them in a mortar and make into boluses of 4 tolas each. The bolus should be mixed with 64 tolas of oil and ghee and filtered and added with the paste of liquorice, this unctuous enema should be given to the patient previously inuncted. After the enema has returned, the patient should take his bath and then eat his meal mixed with milk or with meat-juice of Jangala animals.\n\nThis purgative as well as corrective enema cures quickly severe types of diarrhea [atisara] of the Pitta type, fever, edema, Gulma, chronic diarrhea, and assimilation-disorders.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "63-68"
+        ],
+        "wisdomlib": [
+          "63",
+          "64-67",
+          "68"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 194
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v069-070",
+      "pada": null,
+      "verse_start": 69,
+      "verse_end": 70,
+      "verse_label": "69-70",
+      "section": "Raktatisara (bloody diarrhoea)",
+      "sanskrit": "पित्तातिसारीयस्त्वेतांक्रियांमुक्त्वानिषेवते ।\nपित्तलान्यन्नपानानितस्यपित्तंमहाबलम् ॥६९॥\nकुर्याद्रक्तातिसारंतुरक्तमाशुप्रदूषयेत् ।\nतृष्णांशूलंविदाहंचगुदपाकंचदारुणम् ॥७०॥",
+      "transliteration": "pittātisārī yastvētāṁ kriyāṁ muktvā niṣēvatē।\npittalānyannapānāni tasya pittaṁ mahābalam॥69॥\nkuryādraktātisāraṁ tu raktamāśu pradūṣayēt।\ntr̥ṣṇāṁ śūlaṁ vidāhaṁ ca gudapākaṁ ca dāruṇam॥70॥",
+      "transliteration_generated": false,
+      "english": "If a pittaja atisara patient does not follow the therapeutic measures and resorts to such foods and drinks which cause aggravation of pitta, then the excessively provoked pitta causes raktatisara and instantaneous vitiation of rakta (blood). This leads to serious complications like morbid thirst, colic pain, burning sensation and suppuration of the anus. It can also manifest itself directly on account of excessive aggravation of pitta and vitiation of blood",
+      "english_source": "carakaonline",
+      "english_alt": "If the patient suffering from Pitta type of diarrhea [atisara] gives up the treatment and indulges in Pitta-provoking eats, and drinks, his Pitta gets greatly provoked and produces dysentery or hemorrhagic-diarrhea, vitiates the blood and produces thirst, colic, burning sensation and serious anal inflammation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "69-70"
+        ],
+        "wisdomlib": [
+          "69-70"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 70
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v071-076",
+      "pada": null,
+      "verse_start": 71,
+      "verse_end": 76,
+      "verse_label": "71-76",
+      "section": "Treatment of raktatisara",
+      "sanskrit": "तत्रच्छागंपयःशस्तंशीतंसमधुशर्करम् ।\nपानार्थंभोजनार्थंचगुदप्रक्षालनेतथा ॥७१॥\nओदनंरक्तशालीनांपयसातेनभोजयेत् ।\nरसैःपारावतादीनांघृतभृष्टैःसशर्करैः ॥७२॥\nशशपक्षिमृगाणांचशीतानांधन्वचारिणाम् ।\nरसैरनम्लैःसघृतैर्भोजयेत्तंसशर्करैः ॥७३॥\nरुधिरंमार्गमाजंवाघृतभृष्टंप्रशस्यते ।\nकाश्मर्यफलयूषोवाकिञ्चिदम्लःसशर्करः ॥७४॥\nनीलोत्पलंमोचरसंसमङ्गापद्मकेशरम् ।\nअजाक्षीरयुतंदद्याज्जीर्णेचपयसौदनम् ॥७५॥\nदुर्बलंपाययित्वावातस्यैवोपरिभोजयेत् ।\nप्राग्भक्तंनवनीतंवादद्यात्समधुशर्करम् ॥७६॥",
+      "transliteration": "tatra cchāgaṁ payaḥ śastaṁ śītaṁ samadhuśarkaram।\npānārthaṁ bhōjanārthaṁ ca gudaprakṣālanē tathā॥71॥\nōdanaṁ raktaśālīnāṁ payasā tēna bhōjayēt।\nrasaiḥ pārāvatādīnāṁ ghr̥tabhr̥ṣṭaiḥ saśarkaraiḥ॥72॥\nśaśapakṣimr̥gāṇāṁ ca śītānāṁ dhanvacāriṇām।\nrasairanamlaiḥ saghr̥tairbhōjayēttaṁ saśarkaraiḥ॥73॥\nrudhiraṁ mārgamājaṁ vā ghr̥tabhr̥ṣṭaṁ praśasyatē।\nkāśmaryaphalayūṣō vā kiñcidamlaḥ saśarkaraḥ॥74॥\nnīlōtpalaṁ mōcarasaṁ samaṅgā padmakēśaram।\najākṣīrayutaṁ dadyājjīrṇē ca payasaudanam॥75॥\ndurbalaṁ pāyayitvā vā tasyaivōpari bhōjayēt।\nprāgbhaktaṁ navanītaṁ vā dadyāt samadhuśarkaram॥76॥",
+      "transliteration_generated": false,
+      "english": "For the treatment of raktatisara, the following therapy should be administered:\nGoat's milk is very useful. It should be used, when cooled, with honey and sugar for drink, along with food, and for washing the anal region.\nGoat's milk along with the boiled rice of red variety of shali should be given.\nThe boiled rice may also be given along with the soup of the meat of paravata, etc., sizzled with ghee and mixed with sugar. The soup of the meat having cooling effect like that of rabbits, birds and deer inhabiting deserts should be sizzled with ghee, mixed with sugar should be given. It may be ensured that these soups are free from any sour ingredients.\nThe blood of deer or goat, sizzled with ghee is also very useful.\nThe soup of the fruits of kashmarya, made slightly sour and mixed with sugar should be given.\nThe powder of nilotpala, mocharasa, samanga and padmakeshara should be administered along with the goat's milk. After the digestion of this potion, the patient should be given rice with milk. If the patient is weak, then food can be given to him even before the above mentioned potion is digested.\nButter along with honey and sugar may be given before meals",
+      "english_source": "carakaonline",
+      "english_alt": "In this condition, goat's cold milk mixed with honey and sugar is recommended as drink and sauce and also for anal douching.\n\nThe patient should be made to eat cooked red Shali rice with this milk or with meat-juices of the pigeon and other birds, seasoned with ghee and mixed with sugar\n\nHe may be fed with the nonacidified meat juices of rabbits, birds and animals of the Jangala type which are cooling in action, seasoned with ghee and mixed with sugar.\n\nThe blood of the deer or of the goat, seasoned with ghee, or the slightly acidified soup of the fruits of silk-cotton tree mixed with sugar, is recommended in the above condition.\n\nBlue lily, the gum of silk-cotton, madder and lotus anthers should be given mixed with goat's milk; and when this dose is digested, milk and rice should be given as diet. If the patient is weak, he should be given this potion and should immediately be made to take his food, or he should be given butter with honey and sugar before meals.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "71-76"
+        ],
+        "wisdomlib": [
+          "71",
+          "72",
+          "73",
+          "74",
+          "75-76"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 208
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v077-079",
+      "pada": null,
+      "verse_start": 77,
+      "verse_end": 79,
+      "verse_label": "77-79",
+      "section": "Measures to alleviate bleeding in raktatisara",
+      "sanskrit": "प्राश्यक्षीरोत्थितंसर्पिःकपिञ्जलरसाशनः ।\nत्र्यहादारोग्यमाप्नोतिपयसाक्षीरभुक्तथा ॥७७॥\nपीत्वाशतावरीकल्कंपयसाक्षीरभुग्जयेत् ।\nरक्तातिसारंपीत्वावातयासिद्धंघृतंनरः ॥७८॥\nघृतंयवागूमण्डेनकुटजस्यफलैःशृतम् ।\nपेयंतस्यानुपातव्यापेयारक्तोपशान्तये ॥७९॥",
+      "transliteration": "prāśya kṣīrōtthitaṁ sarpiḥ kapiñjalarasāśanaḥ।\ntryahādārōgyamāpnōti payasā kṣīrabhuk tathā॥77॥\npītvā śatāvarīkalkaṁ payasā kṣīrabhugjayēt।\nraktātisāraṁ pītvā vā tayā siddhaṁ ghr̥taṁ naraḥ॥78॥\nghr̥taṁ yavāgūmaṇḍēna kuṭajasya phalaiḥ śr̥tam।\npēyaṁ tasyānu pātavyā pēyā raktōpaśāntayē॥79॥",
+      "transliteration_generated": false,
+      "english": "After taking ghee collected from the cream of milk along with milk, the patient should take the meat soup of kapinjala. During this therapy, he should take milk in adequate quantity. It cures raktatisara in three days.\nWhile consuming milk as food (drink), the patient should take the paste of shatavari mixed with milk. He may also take ghee boiled with the paste of shatavari.\nConsumption of ghee cooked by adding the paste of fruits of kutaja, along with the scum (upper part) of yavagu, and followed by intake of peya (thin gruel) is advised",
+      "english_source": "carakaonline",
+      "english_alt": "The person taking the meatjuice of partridge for his diet, or living on a milk diet, recovers within three days from this disease by taking milk-churned ghee with milk.\n\nThe patient observing milk-diet should get his hemorrhagic diarrhea (dysentery) cured by drinking the paste of climbing asparagus mixed with milk or by drinking ghee prepared with climbing asparagus.\n\nGhee prepared with the paste of kurchi seeds may be taken with the supernatant part of gruel, followed by a potion of thin gruel, for the cure of blood in the stools.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "77-79"
+        ],
+        "wisdomlib": [
+          "77",
+          "78",
+          "79"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 95
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v080-081",
+      "pada": null,
+      "verse_start": 80,
+      "verse_end": 81,
+      "verse_label": "80-81",
+      "section": "Treatment of sannipataja atisara",
+      "sanskrit": "त्वक्चदारुहरिद्रायाःकुटजस्यफलानिच ।\nपिप्पलीशृङ्गवेरंचद्राक्षाकटुकरोहिणी ॥८०॥\nषड्भिरेतैर्घृतंसिद्धंपेयामण्डावचारितम् ।\nअतीसारंजयेच्छीघ्रंत्रिदोषमपिदारुणम् ॥८१॥",
+      "transliteration": "tvak ca dāruharidrāyāḥ kuṭajasya phalāni ca।\npippalī śr̥ṅgavēraṁ ca drākṣā kaṭukarōhiṇī॥80॥\nṣaḍbhirētairghr̥taṁ siddhaṁ pēyāmaṇḍāvacāritam।\natīsāraṁ jayēcchīghraṁ tridōṣamapi dāruṇam॥81॥",
+      "transliteration_generated": false,
+      "english": "Ghee should be cooked by adding the six drugs, viz., the bark of daru-haridra, fruits of kutaja, pippali, shringavera, draksa and katukarohini. Intake of peya (thin gruel) and manda (very thin gruel) along with this medicated ghee cures a serious type of diarrhea even if caused by sannipata (simultaneous aggravation of all the three dosha).",
+      "english_source": "carakaonline",
+      "english_alt": "The ghee prepared with the bark of Indian berberry, kurchi seeds, long pepper, ginger, grapes and kurroa, when taken with the supernatant part of gruel, cures quickly even severe diarrhea caused by tridiscordance.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "80-81"
+        ],
+        "wisdomlib": [
+          "80-81"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 55
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v082-086",
+      "pada": null,
+      "verse_start": 82,
+      "verse_end": 86,
+      "verse_label": "82-86",
+      "section": "Hemostatic recipes",
+      "sanskrit": "कृष्णमृन्मधुकंशङ्खंरुधिरंतण्डुलोदकम् ।\nपीतमेकत्रसक्षौद्रंरक्तसङ्ग्रहणंपरम् ॥८२॥\nपीतःप्रियङ्गुकाकल्कःसक्षौद्रस्तण्डुलाम्भसा ।\nरक्तस्रावंजयेच्छीघ्रंधन्वमांसरसाशिनः ॥८३॥\nकल्कस्तिलानांकृष्णानांशर्करापञ्चभागिकः ।\nआजेनपयसापीतःसद्योरक्तंनियच्छति ॥८४॥\nपलंवत्सकबीजस्यश्रपयित्वारसंपिबेत् ।\nयोरसाशीजयेच्छीघ्रंसपैत्तंजठरामयम् ॥८५॥\nपीत्वासशर्कराक्षौद्रंचन्दनंतण्डुलाम्भसा ।\nदाहतृष्णाप्रमेहेभ्योरक्तस्रावाच्चमुच्यते ॥८६॥",
+      "transliteration": "kr̥ṣṇamr̥nmadhukaṁ śaṅkhaṁ rudhiraṁ taṇḍulōdakam।\npītamēkatra sakṣaudraṁ raktasaṅgrahaṇaṁ param॥82॥\npītaḥ priyaṅgukākalkaḥ sakṣaudrastaṇḍulāmbhasā।\nraktasrāvaṁ jayēcchīghraṁ dhanvamāṁsarasāśinaḥ॥83॥\nkalkastilānāṁ kr̥ṣṇānāṁ śarkarāpañcabhāgikaḥ।\nājēna payasā pītaḥ sadyō raktaṁ niyacchati॥84॥\npalaṁ vatsakabījasya śrapayitvā rasaṁ pibēt।\nyō rasāśī jayēcchīghraṁ sa paittaṁ jaṭharāmayam॥85॥\npītvā saśarkarākṣaudraṁ candanaṁ taṇḍulāmbhasā।\ndāhatr̥ṣṇāpramēhēbhyō raktasrāvācca mucyatē॥86॥",
+      "transliteration_generated": false,
+      "english": "Intake of krishnamrita (black earth), madhuka, shankha, rudhira (blood or kesara) and rice-water, mixed with honey controls bleeding instantaneously.\nThe paste of priyangu should be added with rice-water (tandulambu). Intake of this, while taking the soup of the meat of animals inhabiting arid zone, in food, controls bleeding instantaneously.\nOne part of the paste of the black variety of tila should be added with four parts of sugar. Intake of this potion along with the goat's milk checks bleeding instantaneously.\nIntake of the decoction of the seeds of vatsaka, while taking meat-soup as food, cures pittaja disorders of abdomen (jathara).\nIntake of chandana along with rice-water, mixed with sugar and honey cures burning sensation, morbid thirst, prameha and bleeding",
+      "english_source": "carakaonline",
+      "english_alt": "Black earth, liquorice, conch, saffron and rice-water mixed together and taken with honey, act as a good hemostatic.\n\nThe paste of perfumed cherry taken with honey and rice water, stops quickly the hemorrhage in a person living on a diet of the meat juice of Jangala animals.\n\nThe paste of black til, mixed with five times its quantity of sugar, and taken with goat's milk, stops the blood in stools immediately.\n\nThe man who observes a diet of meat-juice, gets cured of stomachdisorders due to Pitta by taking the decoction of four tolas of kurchi seeds.\n\nBy taking sandal mixed with sugar, honey and rice-water, the patient gets cured of burning, thirst, urinary disorders and hemorrhage.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "82-86"
+        ],
+        "wisdomlib": [
+          "82",
+          "83",
+          "84",
+          "85",
+          "86"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 119
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v087-092",
+      "pada": null,
+      "verse_start": 87,
+      "verse_end": 92,
+      "verse_label": "87-92",
+      "section": "Treatment of anal suppuration",
+      "sanskrit": "गुदोबहुभिरुत्थानैर्यस्यपित्तेनपच्यते ।\nसेचयेत्तंसुशीतेनपटोलमधुकाम्बुना ॥८७॥\nपञ्चवल्कमधूकानांरसैरिक्षुरसैर्घृतैः ।\nछागैर्गव्यैःपयोभिर्वाशर्कराक्षौद्रसंयुतैः ॥८८॥\nप्रक्षालनानांकल्कैर्वाससर्पिष्कैःप्रलेपयेत् ।\nएषांवासुकृतैश्चूर्णैस्तंगुदंप्रतिसारयेत् ॥८९॥\nधातकीलोध्रचूर्णैर्वासमांशैःप्रतिसारयेत् ।\nतथास्रवतिनोरक्तंगुदंतैःप्रतिसारितम् ॥९०॥\nपक्वताप्रशमंयातिवेदनाचोपशाम्यति ।\nयथोक्तैःसेचनैःशीतैःशोणितेऽतिस्रवत्यपि ॥९१॥\nगुदवङ्क्षणकट्यूरुसेचयेद्घृतभावितम् ।\nचन्दनाद्येनतैलेनशतधौतेनसर्पिषा ॥९२॥\nकार्पाससङ्गृहीतेनसेचयेद्गुदवङ्क्षणम् ।९३।",
+      "transliteration": "gudō bahubhirutthānairyasya pittēna pacyatē।\nsēcayēttaṁ suśītēna paṭōlamadhukāmbunā॥87॥\npañcavalkamadhūkānāṁ rasairikṣurasairghr̥taiḥ।\nchāgairgavyaiḥ payōbhirvā śarkarākṣaudrasaṁyutaiḥ॥88॥\nprakṣālanānāṁ kalkairvā sasarpiṣkaiḥ pralēpayēt।\nēṣāṁ vā sukr̥taiścūrṇaistaṁ gudaṁ prAtisārayēt॥89॥\ndhātakīlōdhracūrṇairvā samāṁśaiḥ prAtisārayēt।\ntathā sravati nō raktaṁ gudaṁ taiḥ pratisāritam॥90॥\npakvatā praśamaṁ yāti vēdanā cōpaśāmyati।\nyathōktaiḥ sēcanaiḥ śītaiḥ śōṇitē'tisravatyapi॥91॥\ngudavaṅkṣaṇakaṭyūru sēcayēdghr̥tabhāvitam।\ncandanādyēna tailēna śatadhautēna sarpiṣā॥92॥\nkārpāsasaṅgr̥hītēna sēcayēdgudavaṅkṣaṇam।93।",
+      "transliteration_generated": false,
+      "english": "Aggravated pitta suppurates the anus due to frequent evacuation of stool. The anus of such a patient should be sprinkled and applied with the following recipes which stops bleeding and pacifies suppuration and pain.\nExceedingly cold decoction of patola and madhuka\nDecoction of pancha-valkala (barks of nyagrodha, udumbara, ashvattha, parisa and plaksha) or sugar-cane juice. Milk or ghee of goat or cow mixed with sugar and honey. The paste of drugs mentioned above for washing (sprinkling over) the anus may be mixed with ghee and applied over the suppurated anus. The powder of the above mentioned drugs may also be used for pratisarana (dusting) over the suppurated anus.\nThe powder of dhataki and lodhra, taken in equal quantities, may be used for dusting over the suppurated anus.\nIf there is excessive bleeding (from the anus), the cold decoction of the above mentioned drugs should be impregnated with ghee, and sprinkled over the anal region, pelvic region, lumbar region and thighs.\nExcessive bleeding should be controlled with a cotton pad soaked with chandanadya-taila[Cha.Sa. Chikitsa Sthana 3-258] or satadhauta-ghrita (ghee washed with cold water for one hundred times), and the oil or ghee; squeeze this pad over the anal and pelvic regions",
+      "english_source": "carakaonline",
+      "english_alt": "If the anus of the patient gets inflamed by frequent pissing of stools, it should be affused with well-cooked decoction of wild snake-gourd and liquorice or with the deoction of the bark of the pentad of milkexuding trees and liquorice, or with sugar-cane juice or with goat's or cow's ghee or milk, mixed with sugar and honey.\n\nThe anus should be smeared with the paste of the drugs described with reference to affusion, mixed with ghee; or the prolapsed anus may be dusted with the fine powder of those drugs.\n\nOr, the prolapsed anus may be dusted with the powder of fulsee flower and lodh in equal quantity. The anus thus dusted does not bleed, the inflammation gets alleviated and the pain relieved\n\nIf the bleeding still continues even after the above described cool affusions, the anus, groins, waist and thighs should be anointed with ghee and affused. The anus and groins should be affused with a swab soaked in the Compound Sandal Oil or with the Hundred times Washed Ghee.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "87-92"
+        ],
+        "wisdomlib": [
+          "87-88",
+          "89",
+          "90-90½",
+          "91-92½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 200
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v093-095",
+      "pada": null,
+      "verse_start": 93,
+      "verse_end": 95,
+      "verse_label": "93-95",
+      "section": "Pichcha-basti(mucilaginous enema) for dysentery",
+      "sanskrit": "अल्पाल्पंबहुशोरक्तंसशूलमुपवेश्यते ॥९३॥\nयदावायुर्विबद्धश्चकृच्छ्रंचरतिवानवा ।\nपिञ्छाबस्तिंतदातस्ययथोक्तमुपकल्पयेत् ॥९४॥\nप्रपौण्डरीकसिद्धेनसर्पिषाचानुवासयेत् ।\nप्रायशोदुर्बलगुदाश्चिरकालातिसारिणः ॥९५॥\nतस्मादभीक्ष्णशस्तेषांगुदेस्नेहंप्रयोजयेत् ।९६।",
+      "transliteration": "alpālpaṁ bahuśō raktaṁ saśūlamupavēśyatē॥93॥\nyadā vāyurvibaddhaśca kr̥cchraṁ carati vā na vā।\npicchābastiṁ tadā tasya yathōktamupakalpayēt॥94॥\nprapauṇḍarīkasiddhēna sarpiṣā cānuvāsayēt।\nprāyaśō durbalagudāścirakālātisāriṇaḥ॥95॥\ntasmādabhīkṣṇaśastēṣāṁ gudē snēhaṁ prayōjayēt।96।",
+      "transliteration_generated": false,
+      "english": "When the movement of the aggravated vata (flatus) gets obstructed or moves with difficulty or seizing of vata inside the abdomen, then the patient voids blood frequently in small quantities which is associated with pain. Piccha-basti should be administered to such patients. This type of patient may also be managed by anuvasana basti given with medicated ghee prepared with prapaundarika. Because of chronic diarrhea, the anus of the patient generally becomes weak. Therefore cotton soaked in medicated ghee should be inserted into the anus frequently or anuvasana basti with medicated ghee is given",
+      "english_source": "carakaonline",
+      "english_alt": "If the patient passes scanty aud frequent stools mixed with blood and accompanied with colic, and if he passes the obstructed flatus with difficulty or does not pass at all, he should be given the mucilaginous enema as described before, or the unctuous enema of ghee medicated with tubers of white lotus.\n\nThe anus of patients suffering from chronic diarrhea generally gets weak; hence repeated application of unctuous substance should be given to it.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "93-95"
+        ],
+        "wisdomlib": [
+          "93-94½",
+          "95-95½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 93
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v096-100",
+      "pada": null,
+      "verse_start": 96,
+      "verse_end": 100,
+      "verse_label": "96-100",
+      "section": "Medicated enema and recipes of linctus",
+      "sanskrit": "पवनोऽतिप्रवृत्तोहिस्वेस्थानेलभतेऽधिकम् ॥९६॥\nबलंतस्यसपित्तस्यजयार्थेबस्तिरुत्तमः ।\nरक्तंविट्सहितंपूर्वंपश्चाद्वायोऽतिसार्यते ॥९७॥\nशतावरीघृतंतस्यलेहार्थमुपकल्पयेत् ।\nशर्करार्धांशिकंलीढंनवनीतंनवोद्धृतम् ॥९८॥\nक्षौद्रपादंजयेच्छीघ्रंतंविकारंहिताशिनः ।\nन्यग्रोधोदुम्बराश्वत्थशुङ्गानापोथ्यवासयेत् ॥९९॥\nअहोरात्रंजलेतप्तेघृतंतेनाम्भसापचेत् ।\nतदर्धशर्करायुक्तंलिह्यात्सक्षौद्रपादिकम् ॥१००॥\nअधोवायदिवाऽप्यूर्ध्वंयस्यरक्तंप्रवर्तते ।१०१।",
+      "transliteration": "pavanō'tipravr̥ttō hi svē sthānē labhatē'dhikam॥96॥\nbalaṁ tasya sapittasya jayārthē bastiruttamaḥ।\nraktaṁ viṭsahitaṁ pūrvaṁ paścādvā yō'tisāryatē॥97॥\nśatāvarīghr̥taṁ tasya lēhārthamupakalpayēt।\nśarkarārdhāṁśikaṁ līḍhaṁ navanītaṁ navōddhr̥tam॥98॥\nkṣaudrapādaṁ jayēcchīghraṁ taṁ vikāraṁ hitāśinaḥ।\nnyagrōdhōdumbarāśvatthaśuṅgānāpōthya vāsayēt॥99॥\nahōrātraṁ jalē taptē ghr̥taṁ tēnāmbhasā pacēt।\ntadardhaśarkarāyuktaṁ lihyāt sakṣaudrapādikam॥100॥\nadhō vā yadi vā'pyūrdhvaṁ yasya raktaṁ pravartatē।101।",
+      "transliteration_generated": false,
+      "english": "The aggravated vata becomes stronger in its own site in atisara patients. For the pacification of aggravated vata associated with pitta (which takes place in bloody diarrhea), basti (both the anuvasana and niruha types) is the best therapy.\nIf bleeding takes place before evacuating the stool or after evacuation of stool (i.e., a case of raktatisara), then shatavari-ghrita [Cha.Sa. Chikitsa Sthana 30/64-69] in the form of linctus should be given.\nIntake of freshly collected butter along with half the quantity of sugar and one fourth quantity of honey cures the above mentioned ailments. While taking this potion, the patient should take wholesome food. Adventitious roots of nyagrodha, udumbara and ashvattha should be crushed and kept soaked in hot water for twenty four hours. Ghee should be cooked along with this water. This medicated ghee should be added with half the quantity of sugar and one fourth in quantity of honey, and taken in the form of linctus. It cures raktatisara, associated with bleeding either before or after the passing of stool",
+      "english_source": "carakaonline",
+      "english_alt": "The Vata that is excessively agitated gets even more augmented in its own habitat; to subdue its strength when in association with Pitta, enema is the best remedy.\n\nFor the patient who passes blood with or before or after the stools, the medicated Climbing Asparagus Ghee should be prepared and administered as a linctus.\n\nThis disorder in a man observing wholesome dietetic regimen, will be cured by fresh-churned butter mixed with half its quantity of sugar and one fourth its quantity of honey.\n\nReduce into paste the buds of banyan, gular fig and holy fig and keep them for a day and night in hot water; prepare ghee with this water.\n\nThis ghee should be used as linctus, mixed with 1/2 its part of sugar and 1/4 its part of honey and given to one who bleeds from the orifices of the upper or lower region of the body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "96-100"
+        ],
+        "wisdomlib": [
+          "96-96½",
+          "97-97½",
+          "98-98½",
+          "99-99½",
+          "100-100½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 171
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v101-101",
+      "pada": null,
+      "verse_start": 101,
+      "verse_end": 101,
+      "verse_label": "101",
+      "section": "Suppuration of anal sphincters",
+      "sanskrit": "यस्त्वेवंदुर्बलोमोहात्पित्तलान्येवसेवते ॥१०१॥\nदारुणंसवलीपाकंप्राप्यशीघ्रंविपद्यते ।१०२।",
+      "transliteration": "yastvēvaṁ durbalō mōhāt pittalānyēva sēvatē॥101॥\ndāruṇaṁ sa valīpākaṁ prāpya śīghraṁ vipadyatē।102।",
+      "transliteration_generated": false,
+      "english": "A patient who has become weak because of raktatisara, if indulges in pitta-aggravating ingredients out of ignorance, then the anal sphincters gets suppurated. This is a serious condition leading to instantaneous death",
+      "english_source": "carakaonline",
+      "english_alt": "The person that is debilitated and still makes use of Pitta-provoking articles out of ignorance, soon comes to grief, being afflicted with severe suppuration of the anal region.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "101"
+        ],
+        "wisdomlib": [
+          "101-101½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v102-112",
+      "pada": null,
+      "verse_start": 102,
+      "verse_end": 112,
+      "verse_label": "102-112",
+      "section": "Treatment of kaphaja atisara",
+      "sanskrit": "श्लेष्मातिसारेप्रथमंहितंलङ्घनपाचनम् ॥१०२॥\nयोज्यश्चामातिसारघ्नोयथोक्तोदीपनोगणः ।\nलङ्घितस्यानुपूर्व्यांचकृतायांननिवर्तते ॥१०३॥\nकफजोयद्यतीसारःकफघ्नैस्तमुपाचरेत् ।\nबिल्वंकर्कटिकामुस्तमभयाविश्वभेषजम् ॥१०४॥\nवचाविडङ्गंभूतीकंधान्यकंदेवदारुच ।\nकुष्ठंसातिविषापाठाचव्यंकटुकरोहिणी ॥१०५॥\nपिप्पलीपिप्पलीमूलंचित्रकंहस्तिपिप्पली ।\nयोगाञ्छ्लोकार्धविहितांश्चतुरस्तान्प्रयोजयेत् ॥१०६॥\nशृताञ्छ्लेष्मातिसारेषुकायाग्निबलवर्धनान् ।\nअजाजीमसितांपाठांनागरंमरिचानिच ॥१०७॥\nधातकीद्विगुणंदद्यान्मातुलुङ्गरसाप्लुतम् ।\nरसाञ्जनंसातिविषंकुटजस्यफलानिच ॥१०८॥\nधातकीद्विगुणंदद्यात्पातुंसक्षौद्रनागरम् ।\nधातकीनागरंबिल्वंलोध्रंपद्मस्यकेशरम् ॥१०९॥\nजम्बूत्वङ्नागरंधान्यंपाठामोचरसोबला ।\nसमङ्गाधातकीबिल्वमध्यंजम्ब्वाम्रयोस्त्वचः ॥११०॥\nकपित्थानिविडङ्गानिनागरंमरिचानिच ।\nचाङ्गेरीकोलतक्राम्लांश्चतुरस्तान्कफोत्तरे ॥१११॥\nश्लोकार्धविहितान्दद्यात्सस्नेहलवणान्खडान् ।\nकपित्थमध्यंलीढ्वातुसव्योषक्षौद्रशर्करम् ॥११२॥\nकट्फलंमधुयुक्तंवामुच्यतेजठरामयात् ।११३।",
+      "transliteration": "ślēṣmātisārē prathamaṁ hitaṁ laṅghanapācanam॥102॥\nyōjyaścāmātisāraghnō yathōktō dīpanō gaṇaḥ।\nlaṅghitasyānupūrvyāṁ ca kr̥tāyāṁ na nivartatē॥103॥\nkaphajō yadyatīsāraḥ kaphaghnaistamupācarēt\nbilvaṁ karkaṭikā mustamabhayā viśvabhēṣajam॥104॥\nvacā viḍaṅgaṁ bhūtīkaṁ dhānyakaṁ dēvadāru ca।\nkuṣṭhaṁ sātiviṣā pāṭhā cavyaṁ kaṭukarōhiṇī॥105॥\npippalī pippalīmūlaṁ citrakaṁ hastipippalī।\nyōgāñchlōkārdhavihitāṁścaturastān prayōjayēt॥106॥\nśr̥tāñchlēṣmātisārēṣu kāyāgnibalavardhanān।\najājīmasitāṁ pāṭhāṁ nāgaraṁ maricāni ca॥107॥\ndhātakīdviguṇaṁ dadyānmātuluṅgarasāplutam।\nrasāñjanaṁ sātiviṣaṁ kuṭajasya phalāni ca॥108॥\ndhātakīdviguṇaṁ dadyāt pātuṁ sakṣaudranāgaram।\ndhātakī nāgaraṁ bilvaṁ lōdhraṁ padmasya kēśaram॥109॥\njambūtvaṅnāgaraṁ dhānyaṁ pāṭhā mōcarasō balā।\nsamaṅgā dhātakī bilvamadhyaṁ jambvāmrayōstvacaḥ॥110॥\nkapitthāni viḍaṅgāni nāgaraṁ maricāni ca।\ncāṅgērīkōlatakrāmlāṁścaturastān kaphōttarē॥111॥\nślōkārdhavihitān dadyāt sasnēhalavaṇān khaḍān।\nkapitthamadhyaṁ līḍhvā tu savyōṣakṣaudraśarkaram॥112॥\nkaṭphalaṁ madhuyuktaṁ vā mucyatē jaṭharāmayāt।113।",
+      "transliteration_generated": false,
+      "english": "For the cure of kaphaja atisara, following therapy and recipes should be administered:\nFasting (langhana) and carminative (pachana) therapies should be administered in the beginning.\nThe group of drugs which stimulates the power of digestion (dipana-gana) which is prescribed for the treatment of ama-atisara should be given.\nIf the kaphaja atisara persists even after the administration of the above mentioned measures, then the patient should be given kapha alleviating therapies.\nThe following four decoctions cure kaphaja atisara as well as promotes kayagni (power of digestion and metabolism)\nDecoction of bilva, karkatika, musta, abhaya and vishva-bheshaja(shunthi)\nDecoction of vacha, vidanga, bhutika, dhanyaka and devadaru\nDecoction of kushtha, ativisha, pātha, chavya and katukarohini\nDecoction of pippali, pippali-mula, chitraka and gajapippali\nAdministration of the recipe containing one part each of black variety of ajaji, pachana, nagara and maricha and two parts of dhataki along with profuse quantity of lime juice.\nOne part each of rasanjana, ativisha and fruits of kutaja, and two parts of dhataki should be added with honey and ginger. This potion should be given to drink.\nFor the treatment of kaphaja atisara, the following four recipes should be given in the form of khada (a type of sour drink which stimulates the power of digestion). Dhataki, nagara, bilva, lodhra and padmakesara; bark of jambu, nagara, dhanya, patha, mocha-rasa and bala; samanga, dhataki, pulp of bilva and the bark of jambu and amra; and kapittha, vidanga, nagara and maricha.\nThe above mentioned recipes should be added with the sour juice of changeri and kola and butter-milk and given to the patient after adding ghee and salt.\nIntake of the pulp of kapittha along with shunthi, pippali, maricha, honey and sugar, or katphala along with honey cures diseases of digestive system (jathara).\nIntake of pippali along with honey, or butter-milk added with the powder of chitraka or the powder of the tender fruits of bilva cures diseases of digestive system",
+      "english_source": "carakaonline",
+      "english_alt": "In diarrhea [atisara] due to Kapha, lightening and digestive therapies are beneficial to begin with. The drugs of the digestive-stimulant group, if used in the early stage of diarrhea, prove beneficial.\n\nEven if after the lightening therapy and observance of progressive dietetic regimen, the diarrhea born of Kapha does not abate, it should be treated with articles possessing Kapha-curing properties.\n\n(1) Bael, galls, nut-grass, chebulic myrobalan and dry ginger; (2) sweet flag, embelia, bishop's weed, coriander and deodar; (3) costus, Indian atees, Patha, chaba pepper and kurroa; (4) long pepper, roots of long pepper, white-flowered leadwort and elephant pepper-these four recipes each described in a hemistich should be decocted and used in diarrhea due to Kapha; these are promotive of the metabolic heat and body-strength,\n\nTake cumin seeds, long pepper, Patha dry ginger and black pepper one part each and two parts of fulsee flower; give these mixed liberally with the juice of pomelo. Take extract of Indian berberry, Indian atees and kurchi seeds in one part each and fulsee flower in two parts and give as potion, mixed with honey and dry ginger.\n\nTake, (1) fulsee flower, dry ginger, bael, lodh and lotus anthers; (2) jambul barb, dry ginger, coriander, Patha, gum of silk cotton, and heart leaved sida; (3) madder, fulsee flower, the pulp of bael, the barks of jambul and mango tree; (4) wood-apple, embelia, dry ginger and black pepper; prepare four vegetable soups of the drugs described above in each hemistich, acidified with yellow-wood sorrel, jujube and buttermilk and adding unctuous article and salt, administer it in diarrhea attended with excess of Kapha.\n\nBy taking as linctus the pulp of wood-apple mixed with the three spices, honey and sugar, or the powder of box myrtle with honey, the patient gets cured of gastric disorder.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "102-112"
+        ],
+        "wisdomlib": [
+          "102-102½",
+          "103-103½",
+          "104-106½",
+          "107-108½",
+          "109-111½",
+          "112-112½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 318
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v113-116",
+      "pada": null,
+      "verse_start": 113,
+      "verse_end": 116,
+      "verse_label": "113-116",
+      "section": "Management of complications of atisara",
+      "sanskrit": "कणांमधुयुतांपीत्वातक्रंपीत्वासचित्रकम् ॥११३॥\nजग्ध्वावाबालबिल्वानिमुच्यतेजठरामयात् ।\nबालबिल्वंगुडंतैलंपिप्पलींविश्वभेषजम् ।\nलिह्याद्वातेप्रतिहतेसशूलःसप्रवाहिकः ॥११४॥\nभोज्यंमूलकषायेणवातघ्नैश्चोपसेवनैः ।\nवातातिसारविहितैर्यूषैर्मांसरसैःखडैः ॥११५॥\nपूर्वोक्तमम्लसर्पिर्वाषट्पलंवायथाबलम् ।\nपुराणंवाघृतंदद्याद्यवागूमण्डमिश्रितम् ॥११६॥",
+      "transliteration": "kaṇāṁ madhuyutāṁ pītvā takraṁ pītvā sacitrakam॥113॥\njagdhvā vā bālabilvāni mucyatē jaṭharāmayāt।\nbālabilvaṁ guḍaṁ tailaṁ pippalīṁ viśvabhēṣajam।\nlihyādvātē pratihatē saśūlaḥ sapravāhikaḥ॥114॥\nbhōjyaṁ mūlakaṣāyēṇa vātaghnaiścōpasēvanaiḥ।\nvātātisāravihitairyūṣairmāṁsarasaiḥ khaḍaiḥ॥115॥\npūrvōktamamlasarpirvā ṣaṭpalaṁ vā yathābalam।\npurāṇaṁ vā ghr̥taṁ dadyādyavāgūmaṇḍamiśritam॥116॥",
+      "transliteration_generated": false,
+      "english": "If the movement of vata (flatus) is obstructed resulting in colic pain and dysentery, then the patient should be given tender fruits of bilva, jaggery, oil, pippali and shunthi.\nDiet prepared with vata alleviating ingredients along with the vegetable soup, meat soup and khada (a type of sour drink) described under vataja atisara should be given.\nSour medicated ghee like changeri ghrita or shatpala ghrita [Cha.Sa. Chikitsa Sthana 5/ 147-148] or (ten years) old ghee mixed with yavagu (thick gruel) and manda (thin gruel) should be given",
+      "english_source": "carakaonline",
+      "english_alt": "By a potion of long pepper with honey or buttermilk mixed with the powder of white flowered leadwort or by eating tender bael, the patient gets cured of gastric disorders\n\nTender bael, gur, oil, long pepper and dry ginger should be taken by a patient as linctus, in obstruction of Vata accompanied with colic and dysentery.\n\nHe may take his food with the decoction of radish and sauces prepared with the Vata-curative articles and vegetable soups recommended in diarrhea [atisara] due to Vata.\n\nOr, he may take sour ghee mentioned before or the Shatpala ghee or old ghee mixed with supernatant part of gruel, according to his strength.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "113-116"
+        ],
+        "wisdomlib": [
+          "113-113½",
+          "114",
+          "115",
+          "116"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 87
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v117-120",
+      "pada": null,
+      "verse_start": 117,
+      "verse_end": 120,
+      "verse_label": "117-120",
+      "section": "Piccha-basti and anuvasana-basti",
+      "sanskrit": "वातश्लेष्मविबन्धेवाकफेवाऽतिस्रवत्यपि ।\nशूलेप्रवाहिकायांवापिच्छाबस्तिंप्रयोजयेत् ॥११७॥\nपिप्पलीबिल्वकुष्ठानांशताह्वावचयोरपि ।\nकल्कैःसलवणैर्युक्तंपूर्वोक्तंसन्निधापयेत् ॥११८॥\nप्रत्यागतेसुखंस्नातंकृताहारंदिनात्यये ।\nबिल्वतैलेनमतिमान्सुखोष्णेनानुवासयेत् ॥११९॥\nवचान्तैरथवाकल्कैस्तैलंपक्त्वाऽनुवासयेत् ।\nबहुशःकफवातार्तस्तथासलभतेसुखम् ॥१२०॥",
+      "transliteration": "vātaślēṣmavibandhē vā kaphē vā'tisravatyapi।\nśūlē pravāhikāyāṁ vā picchābastiṁ prayōjayēt॥117॥\npippalībilvakuṣṭhānāṁ śatāhvāvacayōrapi।\nkalkaiḥ salavaṇairyuktaṁ pūrvōktaṁ sannidhāpayēt॥118॥\npratyāgatē sukhaṁ snātaṁ kr̥tāhāraṁ dinātyayē।\nbilvatailēna matimānsukhōṣṇēnānuvāsayēt॥119॥\nvacāntairathavā kalkaistailaṁ paktvā'nuvāsayēt।\nbahuśaḥ kaphavātārtastathā sa labhatē sukham॥120॥",
+      "transliteration_generated": false,
+      "english": "For the cure of kaphaja and vataja-predominant atisara, the following therapy and recipes should be administered:\nIf vata and kapha are obstructed in the mahasrotas, if there is excessive evacuation of kapha (mucus) and if there is colic pain as well as dysentery, then piccha-basti (mucilaginous enema) should be administered.\nPiccha-basti should be prepared of the paste of pippali, bilva, kustha, shatahva and vacha by adding salt.\nPatient feels comfortable after the ingredients of pichcha-basti come out of the rectum and then patient should be advised to take bath followed by intake of food. Anuvasana basti with lukewarm oil of bilva [Cha.Sa.Siddhi Sthana 4/ 4-7] should be given in the afternoon.The anuvasana basti can also be given frequently with the oil cooked with the paste of pippali, bilva, kushtha, shatahva and vacha",
+      "english_source": "carakaonline",
+      "english_alt": "In obstruction of Vata and Kapha or in excessive discharge of mucus, in colic, or iu dysentery, the mucilaginous enema should be given.\n\nThe mucilaginous enema should be given mixed with the paste of long pepper, bael, costus, dill seeds and sweet flag, mixed with salt.\n\nWhen the enema fluid has returned, the wise physician should give unctuous enema of genially warm medicated bael-oil in the evening after the patient has bathed comfortably and has taken his meal.\n\nOr, the unctuous enema may be given very often with the oil prepared with the group of drugs-ending with sweet flag; thus treated, the patient suffering from Kapha-cum-Vata disorders, gets relieved.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "117-120"
+        ],
+        "wisdomlib": [
+          "117",
+          "118",
+          "119",
+          "120"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 132
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v121-121",
+      "pada": null,
+      "verse_start": 121,
+      "verse_end": 121,
+      "verse_label": "121",
+      "section": "Need for immediate control of vata",
+      "sanskrit": "स्वेस्थानेमारुतोऽवश्यंवर्धतेकफसङ्क्षये ।\nसवृद्धःसहसाहन्यात्तस्मात्तंत्वरयाजयेत् ॥१२१॥",
+      "transliteration": "svē sthānē mārutō'vaśyaṁ vardhatē kaphasaṅkṣayē।\nsa vr̥ddhaḥ sahasā hanyāttasmāttaṁ tvarayā jayēt॥121॥",
+      "transliteration_generated": false,
+      "english": "When kapha gets reduced because of the above mentioned therapeutic measures, the vata undoubtedly gets aggravated in its own location (colon). This aggravated vata may cause instantaneous death and hence should be controlled without delay",
+      "english_source": "carakaonline",
+      "english_alt": "The Vata necessarily gets aroused in its own habitat consequent upon the decrease of Kapha. Thus aroused, it may suddenly cause death; hence the physician should subdue it quickly.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "121"
+        ],
+        "wisdomlib": [
+          "121"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v122-122",
+      "pada": null,
+      "verse_start": 122,
+      "verse_end": 122,
+      "verse_label": "122",
+      "section": "Principle of treatment of sannipataja atisara",
+      "sanskrit": "वातस्यानुजयेत्पित्तं, पित्तस्यानुजयेत्कफम् ।\nत्रयाणांवाजयेत्पूर्वंयोभवेद्बलवत्तमः ॥१२२॥",
+      "transliteration": "vātasyānu jayēt pittaṁ, pittasyānu jayēt kapham।\ntrayāṇāṁ vā jayēt pūrvaṁ yō bhavēdbalavattamaḥ॥122॥",
+      "transliteration_generated": false,
+      "english": "For the cure of sannipataja atisara, following therapy and recipes should be administered:\nThe aggravated vata should be pacified first followed by the alleviation of the aggravated pitta followed by alleviation of kapha.\nAlternatively, the most aggravated one should be controlled first followed by the treatment of the remaining two dosha",
+      "english_source": "carakaonline",
+      "english_alt": "The Pitta should be subdued after the Vata, and the Kapha should be subdued after the Pitta, or, that humor should be controlled first which happens to be the most predominant of all the three.\nHere is the recapitulatory verse.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "122"
+        ],
+        "wisdomlib": [
+          "122"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "chikitsasthana_ch19_v123-123",
+      "pada": null,
+      "verse_start": 123,
+      "verse_end": 123,
+      "verse_label": "123",
+      "section": "Summary",
+      "sanskrit": "तत्रश्लोकः-\nप्रागुत्पत्तिनिमित्तानिलक्षणंसाध्यतानच ।\nक्रियाचावस्थिकीसिद्धानिर्दिष्टाह्यतिसारिणाम् ॥१२३॥",
+      "transliteration": "tatra ślōkaḥ-\nprāgutpattinimittāni lakṣaṇaṁ sādhyatā na ca।\nkriyā cāvasthikī siddhā nirdiṣṭā hyatisāriṇām॥123॥",
+      "transliteration_generated": false,
+      "english": "In this chapter, the following topics in respect of the patient suffering from atisara (diarrhea) are described:\nHistorical origin of atisara\nEtiology of different types of atisara\nSigns and symptoms of atisara\nCurability and incurability of atisara\nEffective treatment for different stages of atisara",
+      "english_source": "carakaonline",
+      "english_alt": "The primogenesis, etiology, signs and symptoms, curability or otherwise, and treatment according to the stage of disease in diarrhea [atisara] have been described herein.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "123"
+        ],
+        "wisdomlib": [
+          "123"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.47,
+      "notes": [],
+      "word_count": 44
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "19",
+      "sanskrit": "इत्यग्निवेशकृतेतन्त्रेचरकप्रतिसंस्कृतेचिकित्सास्थानेऽतिसारचिकित्सितंनामैकोनविंशोऽध्यायः ॥१९॥",
+      "english": "Thus, ends the nineteenth chapter of Chikitsa Sthana (section on the treatment of diseases) dealing with the treatment of atisara (diarrhea) in the work of Agnivesha as redacted by Charak"
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "19",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Therapeutics, in the treatise compiled by Agnivesha and revised by Caraka, the nineteenth chapter entitled 'The Therapeutics of Diarrhea [atisara-cikitsa]' is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 43,
+    "verses": 123,
+    "both_english": 43,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 43,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 5412,
+    "words_english_alt": 4582
+  }
+}

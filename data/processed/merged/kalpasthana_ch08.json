@@ -1,0 +1,442 @@
+{
+  "sthana": "Kalpasthana",
+  "sthana_number": 7,
+  "chapter_number": 8,
+  "chapter_slug": "kalpasthana_ch08",
+  "chapter_title_english": "Pharmaceutical preparations of Chaturangula",
+  "chapter_title_english_alt": "The Pharmaceutics of the Purging Cassia (caturangula-kalpa)",
+  "chapter_title_sanskrit": "Chaturangula Kalpa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Chaturangula_Kalpa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083069.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Pharmaceutics of the Purging Cassia (caturangula-kalpa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083069.html",
+        "verses": 16
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "kalpasthana_ch08_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातश्चतुरङ्गुलकल्पं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaścaturaṅgulakalpaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Chaturangula Kalpa\" (Pharmaceutics of Chaturangula). Thus said Lord Atreya.\nNote: Chturangula is Cassia fistula Linn.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Pharmaceutics of the Purging Cassia [caturangula-kalpa]'.\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.52,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "kalpasthana_ch08_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Synonyms of Chaturangula",
+      "sanskrit": "आरग्वधो राजवृक्षः शम्पाकश्चतुरङ्गुलः।\nप्रग्रहः कृतमालश्च कर्णिकारोऽवघातकः॥३॥",
+      "transliteration": "āragvadhō rājavr̥kṣaḥ śampākaścaturaṅgulaḥ।\npragrahaḥ kr̥tamālaśca karṇikārō'vaghātakaḥ॥3॥",
+      "transliteration_generated": false,
+      "english": "The different names of chaturangula are as aragwadha (One which overcomes diseases), rajavriksha (royal beautiful tree), shampaka (which gives auspicious fruits), chaturangula (four angula in pramana), pragriha (which seizes the disease), kritamala (flowering forms a garland), karnikara (tree/golden shower) and avaghatuka (which overcomes the diseases) are the synonyms of chaturangula.",
+      "english_source": "carakaonline",
+      "english_alt": "Aragvadha [āragvadha], Rajavriksha [rājavṛkṣa], Shampaka [śampāka], Caturangula [caturaṅgula], Pragraha, Kritamala [kṛtamāla], Karnikara [karṇikāra] and Avaghataka [avaghātaka] are its synonyms.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 50
+    },
+    {
+      "passage_id": "kalpasthana_ch08_v004-005",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 5,
+      "verse_label": "4-5",
+      "section": "Therapeutic utility of Chaturangula",
+      "sanskrit": "ज्वरहृद्रोगवातासृगुदावर्तादिरोगिषु।\nराजवृक्षोऽधिकं पथ्यो मृदुर्मधुरशीतलः॥४॥\nबाले वृद्धे क्षते क्षीणे सुकुमारे च मानवे।\nयोज्यो मृद्वनपायित्वाद्विशेषाच्चतुरङ्गुलः॥५॥",
+      "transliteration": "jvarahr̥drōgavātāsr̥gudāvartādirōgiṣu।\nrājavr̥kṣō'dhikaṁ pathyō mr̥durmadhuraśītalaḥ॥4॥\nbālē vr̥ddhē kṣatē kṣīṇē sukumārē ca mānavē।\nyōjyō mr̥dvanapāyitvādviśēṣāccaturaṅgulaḥ॥5॥",
+      "transliteration_generated": false,
+      "english": "Guna- mridu(mild), sheetala(cooling effect)\nKarma- Aragwadha is very much beneficial to people who are suffering from diseases viz.,\nJwara (fever)\nHridroga (cardiac ailments)\nVatarakta (gouty arthritis dominant of vata-pitta dosha) and\nUdavarta (upward movement of wind in abdomen).\nAragwadha is a drug of choice for\nBala (children),\nVriddha(aged),\nSukumara (delicate constitution)\nUrakshata (injury to Chest),\nKshina (debilitated).\nThe reason for this is due to its guna (attributes) and anapayitvata(harmlessness/safe).",
+      "english_source": "carakaonline",
+      "english_alt": "It is mild, sweet and cooling and is exceedingly wholesome to persons suffering from fever, cardiac disorders and misperistalsis etc.\n\nThe purging cassia [caturangula] is specially suitable for administration to children, the aged, those suffering from pectoral lesions and cachexia and persons who are of delicate constitution as it is mild and harmless in action.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4-5"
+        ],
+        "wisdomlib": [
+          "4",
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 69
+    },
+    {
+      "passage_id": "kalpasthana_ch08_v006-007",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 7,
+      "verse_label": "6-7",
+      "section": "Processing and storage of aragwadha",
+      "sanskrit": "फलकाले फलं तस्य ग्राह्यं परिणतं च यत्।\nतेषं गुणवतां भारं सिकतासु निधापयेत्॥६॥\nसप्तरात्रात् समुद्धृत्य शोषयेदातपे भिषक्।\nततो मज्जानमुद्धृत्य शुचौ भाण्डे निधापयेत्॥७॥",
+      "transliteration": "phalakālē phalaṁ tasya grāhyaṁ pariṇataṁ ca yat।\ntēṣaṁ guṇavatāṁ bhāraṁ sikatāsu nidhāpayēt॥6॥\nsaptarātrāt samuddhr̥tya śōṣayēdātapē bhiṣak।\ntatō majjānamuddhr̥tya śucau bhāṇḍē nidhāpayēt॥7॥",
+      "transliteration_generated": false,
+      "english": "Aragwadha fruits that are mature are collected by an intelligent physician at an appropriate season.\nSuch mature fruits which are endowed with therapeutic attributes are then covered with cloth.\nIt is then kept beneath the sand for seven days.\nAfter seven days the fruit of aragwadha are taken out and washed and dried in the sun.\nThe fruits when dried, the pulp is taken out and stored in clean containers.",
+      "english_source": "carakaonline",
+      "english_alt": "During the proper season of fruition, its ripe fruits should be garthered and those that are heavy and\nrich in pulp should be preserved in sand. Taking them out after seven nights, the physician should dry them in the sun. Then, the pulp should be taken out and preserved in a clean pot.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6-7"
+        ],
+        "wisdomlib": [
+          "6-7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 70
+    },
+    {
+      "passage_id": "kalpasthana_ch08_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Method of administration of pulp of aragwadha",
+      "sanskrit": "द्राक्षारसयुतं दद्याद्दाहोदावर्तपीडिते।\nचतुर्वर्षमुखे बाले यावद्द्वादशवार्षिके॥८॥\nचतुरङ्गुलमज्ज्ञस्तु प्रसृतं वाऽथवाऽञ्जलिम्।९।",
+      "transliteration": "drākṣārasayutaṁ dadyāddāhōdāvartapīḍitē।\ncaturvarṣamukhē bālē yāvaddvādaśavārṣikē॥8॥\ncaturaṅgulamajjñastu prasr̥taṁ vā'thavā'ñjalim।9।",
+      "transliteration_generated": false,
+      "english": "Children (between age group of 4 years to 12 years) who are suffering from daha (burning sensation) and udawarta (upward movement of vata in abdomen) should be administered Aragwadha (fruit pulp) mixed with draksha rasa (juice/decoction). The dosage of fruit pulp may be either one prasruta(2 pala = 96 gram) or one anjali ( 4 pala=192 gram).\nNote: Specific age mentioned here indicates that this recipe should not be given to the patients below four years and above twelve years of age.",
+      "english_source": "carakaonline",
+      "english_alt": "In persons affected with burning and misperistalsis, in children from four years upto twelve years of age, the pulp of the purging cassia should be given mixed with grape juice.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 82
+    },
+    {
+      "passage_id": "kalpasthana_ch08_v009-010",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 10,
+      "verse_label": "9-10",
+      "section": "Other Recipes of aragwadha (chaturangula)",
+      "sanskrit": "सुरामण्डेन संयुक्तमथवा कोलसीधुना॥९॥\nदधिमण्डेन वा युक्तं रसेनामलकस्य वा।\nकृत्वा शीतकषायं तं पिबेत् सौवीरकेण वा॥१०॥",
+      "transliteration": "surāmaṇḍēna saṁyuktamathavā kōlasīdhunā॥9॥\ndadhimaṇḍēna vā yuktaṁ rasēnāmalakasya vā।\nkr̥tvā śītakaṣāyaṁ taṁ pibēt sauvīrakēṇa vā॥10॥",
+      "transliteration_generated": false,
+      "english": "Aragwadha (fruit pulp) in a dose of 2 pala to 4 pala to be taken with anupana (adjuvants) namely Suramanda (supernatent fluid of sura a type of alcoholic drink), Kola sidhu (A type of wine prepared from jujube fruit), Dadhi Manda (whey) and Amalaki swarasa(fresh juice of gooseberries). The Sheeta kashaya (cold infusion) of Aragwadha fruit pulp with Sauviraka (A type of vinegar) can be consumed. These combinations can be as according to the taste and likes of the patient or his disease pathology.",
+      "english_source": "carakaonline",
+      "english_alt": "Making a cold infusion of the purging cassia [caturangula] weighing 8 tolas or 16 tolas, it may be given mixed with the supernatant; part of Sura wine, or Sidhu wine prepared from the jujube, with whey or with the juice of the emblic myrobalans, or it may be given mixed with Sauviraka-wine.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9-10"
+        ],
+        "wisdomlib": [
+          "9-10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 84
+    },
+    {
+      "passage_id": "kalpasthana_ch08_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Other Recipes of aragwadha (chaturangula)",
+      "sanskrit": "त्रिवृतो वा कषायेण मज्ज्ञः कल्कं तथा पिबेत्।\nतथा बिल्वकषायेण लवणक्षौद्रसंयुतम्॥११॥",
+      "transliteration": "trivr̥tō vā kaṣāyēṇa majjñaḥ kalkaṁ tathā pibēt।\ntathā bilvakaṣāyēṇa lavaṇakṣaudrasaṁyutam॥11॥",
+      "transliteration_generated": false,
+      "english": "Paste(kalka) of the pulp Addition with decoction of trivrita (decoction of Operculina turpethum) or bilva kashaya (decoction of Aegle marmelos) and addition of lavana (rock salt) and kshoudra (honey)",
+      "english_source": "carakaonline",
+      "english_alt": "The paste of the pulp should be similarly taken as potion mixed with the decoction of turpeth or with the decoction of bael, adding rock-salt and honey.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "kalpasthana_ch08_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Other Recipes of aragwadha (chaturangula)",
+      "sanskrit": "कषायेणाथवा तस्य त्रिवृच्चूर्णं गुडान्वितम्।\nसाधयित्वा शनैर्लेहं लेहयेन्मात्रया नरम्॥१२॥",
+      "transliteration": "kaṣāyēṇāthavā tasya trivr̥ccūrṇaṁ guḍānvitam।\nsādhayitvā śanairlēhaṁ lēhayēnmātrayā naram॥12॥",
+      "transliteration_generated": false,
+      "english": "Avaleha (linctus) of kashaya of aragwadha kashaya of aragwadha is dissolved in four parts of trivrita kwatha (decoction of Operculina turpethum). To this twice the amount of jaggery is added and heated on mild flame till it attains semisolid consistency.",
+      "english_source": "carakaonline",
+      "english_alt": "Preparing a linctus by cooking On a low fire the powder of turpeth and gur in the decoction of the purging cassia till it is reduced to the proper consistency, that linctus should be administered to a person in a proper dose.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "kalpasthana_ch08_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Other Recipes of aragwadha (chaturangula)",
+      "sanskrit": "चतुरङ्गुलसिद्धाद्वा क्षीराद्यदुदियाद्घृतम्।\nमज्ज्ञः कल्केन धात्रीणां रसे तत्साधितं पिबेत्॥१३॥",
+      "transliteration": "caturaṅgulasiddhādvā kṣīrādyadudiyādghr̥tam।\nmajjñaḥ kalkēna dhātrīṇāṁ rasē tatsādhitaṁ pibēt॥13।",
+      "transliteration_generated": false,
+      "english": "Ghrita (ghee)- Milk is processed with aragwadha phala majja; this milk is boiled and from the cream of this, ghee is prepared. Addition of aragwadha phala majja and amalaki(Emblica officinalis) juice. Processed and given to the patients as and when required.",
+      "english_source": "carakaonline",
+      "english_alt": "A medicated ghee may be made by taking the ghee obtained from the milk prepared with the purging cassia and the paste of the purging cassia-pulp and the expressed juice of emblic myrobalans; it may be taken as a purgative potion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "kalpasthana_ch08_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Other Recipes of aragwadha (chaturangula)",
+      "sanskrit": "तदेव दशमूलस्य कुलत्थानां यवस्य च।\nकषाये साधितं सर्पिः कल्कैः श्यामादिभिः पिबेत्॥१४॥",
+      "transliteration": "tadēva daśamūlasya kulatthānāṁ yavasya ca।\nkaṣāyē sādhitaṁ sarpiḥ kalkaiḥ śyāmādibhiḥ pibēt॥14॥",
+      "transliteration_generated": false,
+      "english": "Ghrita (ghee)-To the ghee add dashamoola(ten medicinal roots) decoction, kulattha (Dolichos biflora) decoction and yava kwatha (Hordeum vulgare) and add paste of shyama trivrita(Operculina turpethum), aragwadha (Casia fistula), tilvaka (Symplocos racemosa), snuhi (Euphorbia tirucauli), saptala, shankhini, danti (Baliospermum montanum), dravanti(jatropa sp). in one fourth quantity and it is processed.",
+      "english_source": "carakaonline",
+      "english_alt": "Medicated ghee made by taking the purging cassia ghee and preparing it with the decoction of the deca-radices horse gram or barley and the paste of black turpeth etc., may be taken as a purgative potion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.12,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "kalpasthana_ch08_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Other Recipes of aragwadha (chaturangula)",
+      "sanskrit": "दन्तीक्वाथेऽञ्जलिं मज्ज्ञाः शम्पाकस्य गुडस्य च।\nदत्त्वा मासार्धमासस्थमरिष्टं पाययेत च॥१५॥",
+      "transliteration": "dantīkvāthē'ñjaliṁ majjñāḥ śampākasya guḍasya ca।\ndattvā māsārdhamāsasthamariṣṭaṁ pāyayēta ca॥15॥",
+      "transliteration_generated": false,
+      "english": "Arishta- Pulp of aragwadha 96g is added with danti kwatha. To this jaggery is added and then fermented in a vessel which is previously oleated with ghee for one and half months.",
+      "english_source": "carakaonline",
+      "english_alt": "Adding 16 tolas of the pulp of the purging cassia and of gur into the decoction of the red physic nut, it should be allowed to ferment for a month and a half. The medicated wine thus prepared, may be used as potion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "kalpasthana_ch08_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Other Recipes of aragwadha (chaturangula)",
+      "sanskrit": "यस्य यत् पानमन्नं च हृद्यं स्वाद्वथ वा कटु।\nलवणं वा भवेत्तेन युक्तं दद्याद्विरेचनम्॥१६॥",
+      "transliteration": "yasya yat pānamannaṁ ca hr̥dyaṁ svādvatha vā kaṭu।\nlavaṇaṁ vā bhavēttēna yuktaṁ dadyādvirēcanam॥16॥",
+      "transliteration_generated": false,
+      "english": "Food and drinks - Pulp of aragwadha. Is added to sweet (swadu), pungent (katu), and lavana (salt) food articles.\nThe tastes are as such chosen and added so that they are hridya or pleasing to the heart of the patient.",
+      "english_source": "carakaonline",
+      "english_alt": "The purgative dose should be given to a man mixed with whatever food and drink is agreeable in taste to him i.e., either sweet, pungent or salt.\nHere are the recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "kalpasthana_ch08_v017-018",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 18,
+      "verse_label": "17-18",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः\nद्राक्षारसे सुरासीध्वोर्दध्नि चामलकीरसे।\nसौवीरके कषाये च त्रिवृतो बिल्वकस्य च॥१७॥\nलेहेऽरिष्टे घृते द्वे च योगा द्वादश कीर्तिताः।\nचतुरङ्गुलकल्पेऽस्मिन् सुकुमाराः सुखोदयाः॥१८॥",
+      "transliteration": "tatra ślōkāḥ\ndrākṣārasē surāsīdhvōrdadhni cāmalakīrasē।\nsauvīrakē kaṣāyē ca trivr̥tō bilvakasya ca॥17॥\nlēhē'riṣṭē ghr̥tē dvē ca yōgā dvādaśa kīrtitāḥ।\ncaturaṅgulakalpē'smin sukumārāḥ sukhōdayāḥ॥18॥",
+      "transliteration_generated": false,
+      "english": "To sum up:\nIn the chapter dealing with Pharmaceutics of aragwadha,\ntwelve formulations have been detailed for the mild natured person's betterment. These formulations are mridu (mild) and sukhakara (pleasing).\nThe recipes are as follows.\nRecipe to be taken with grape juice - 1 formulation\nRecipe to be taken with sura manda - 1 formulation\nRecipe to be taken with kola seedhu - 1 formulation\nRecipe to be taken with dadhi manda - 1 formulation\nRecipe to be taken with amalaki Juice - 1 formulation\nRecipe to be taken with sauviraka - 1 formulation\nRecipe to be taken with trivrit kwatha - 1 formulation\nRecipe to be taken with bilva kashaya - 1 formulation\nRecipe in the form of avaleha(linctus) - 1 formulation\nRecipe to be taken in the form of arishta (mild wine) - 1 formulation\nRecipe to be taken in the form of ghee - 2 formulations",
+      "english_source": "carakaonline",
+      "english_alt": "One preparation each in grape juice, Sura wine, Sidhu wine, in curds, the juice of emblic myrobalans, Sauviraka wine, the deeoction of turpeth or that of bael; one in the form of linctus, one in that of\nmedicated wine and two in the form of ghee-thus, in all, twelve preparations suitable for delicate persons and attended with happy results are described in this chapter on the Pharmaceutics of the Purging Cassia [caturangula].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17-18"
+        ],
+        "wisdomlib": [
+          "17-18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 149
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "8",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृतेऽप्राप्ते दृढबलसम्पूरिते\nकल्पस्थाने चतुरङ्गुलकल्पो नामाष्टमोऽध्यायः॥८॥",
+      "english": "Thus, ends the eighth chapter of Kalpa Sthana which deals with Pharmaceutics of chaturangula in Agnivesha's work which is redacted by Charaka, supplemented by Dridabala, due to non availability of further contents."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "8",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Pharmaceutics, in the treatise compiled by Agnivesha and revised by Caraka, the eighth chapter entitled 'The Pharmaceutics of the Purging Cassia [caturangula-kalpa]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 13,
+    "verses": 18,
+    "both_english": 13,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 13,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 756,
+    "words_english_alt": 521
+  }
+}

@@ -5,7 +5,7 @@
   "chapter_number": 6,
   "chapter_title": "The Seasonal Dietary and Regimen of Man (tasyashita)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627516.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -249,10 +249,20 @@
     },
     {
       "verse_number": "26",
-      "text": "One should drink wholesome seedhu or honey wine and enjoy the youthful loveliness of women and the woods.\n27 In summer, the sun drinks up the unctuous element of the earth. During this season, therefore, foods and drinks that are sweet, cool, liquid, and unctuous are conducive to health.",
+      "text": "One should drink wholesome seedhu or honey wine and enjoy the youthful loveliness of women and the woods.",
       "section": "The Regimen During the Spring",
       "verse_start": 26,
       "verse_end": 26,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "27",
+      "text": "In summer, the sun drinks up the unctuous element of the earth. During this season, therefore, foods and drinks that are sweet, cool, liquid, and unctuous are conducive to health.",
+      "section": "The Regimen During the Summer",
+      "verse_start": 27,
+      "verse_end": 27,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -488,14 +498,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 48,
-  "word_count": 1791,
+  "total_verses": 49,
+  "word_count": 1790,
   "pages": [
     {
       "page": "-",
       "title": "The Seasonal Dietary and Regimen of Man (tasyashita)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627516.html",
-      "verses": 48
+      "verses": 49
     }
   ]
 }

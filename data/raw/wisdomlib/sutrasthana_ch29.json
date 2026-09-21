@@ -5,7 +5,7 @@
   "chapter_number": 29,
   "chapter_title": "The Ten Resorts of Life (Dasha-Prana-Ayatana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627551.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -169,10 +169,20 @@
     },
     {
       "verse_number": "9",
-      "text": "Finding themselves unable to check the course of the disease, they give it out that it. is the patient himself who is wanting in the necessary appurtenances, in attendants and in self-control. When they realise that the patient is at deaths door, they make themselves scarce and seek another neighbourhood. In the presence of uncultured people, they brag about their adroitness in the most unadroit manner, and like the ignoramuses that they are, they run down the learning of the savants. But if they sight a company of the learned, they slink away from a distance, like a roadster at the sight of a dark wood. If by any chance they happen to have conned a stray maxim, they constantly quote it in season and out of season. They can brook neither being questioned nor questioning others. They dread all questions as if they were the very devil. People such as these know not either teacher, disciple, co-student or disputant.\nHere are verses again-\n10-11 Those who, putting on the garb of physicians, thus, gull their patients just as the bird-catchers in the forest gull the birds by camouflaging themselves in nests, such persons, devoid of the knowledge of healing both theoretical and practical, of time and of measure, are to be shunned, for they are the messengers of death on earth.",
+      "text": "Finding themselves unable to check the course of the disease, they give it out that it. is the patient himself who is wanting in the necessary appurtenances, in attendants and in self-control. When they realise that the patient is at deaths door, they make themselves scarce and seek another neighbourhood. In the presence of uncultured people, they brag about their adroitness in the most unadroit manner, and like the ignoramuses that they are, they run down the learning of the savants. But if they sight a company of the learned, they slink away from a distance, like a roadster at the sight of a dark wood. If by any chance they happen to have conned a stray maxim, they constantly quote it in season and out of season. They can brook neither being questioned nor questioning others. They dread all questions as if they were the very devil. People such as these know not either teacher, disciple, co-student or disputant.\nHere are verses again-",
       "section": "The Characteristics of Quacks",
       "verse_start": 9,
       "verse_end": 9,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "10-11",
+      "text": "Those who, putting on the garb of physicians, thus, gull their patients just as the bird-catchers in the forest gull the birds by camouflaging themselves in nests, such persons, devoid of the knowledge of healing both theoretical and practical, of time and of measure, are to be shunned, for they are the messengers of death on earth.",
+      "section": "Avoidance of Quacks",
+      "verse_start": 10,
+      "verse_end": 11,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -218,14 +228,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 21,
-  "word_count": 1494,
+  "total_verses": 22,
+  "word_count": 1493,
   "pages": [
     {
       "page": "-",
       "title": "The Ten Resorts of Life (Dasha-Prana-Ayatana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627551.html",
-      "verses": 21
+      "verses": 22
     }
   ]
 }

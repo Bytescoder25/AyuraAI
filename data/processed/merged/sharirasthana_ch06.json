@@ -1,0 +1,898 @@
+{
+  "sthana": "Sharirasthana",
+  "sthana_number": 4,
+  "chapter_number": 6,
+  "chapter_slug": "sharirasthana_ch06",
+  "chapter_title_english": "Analytical study of the Human body",
+  "chapter_title_english_alt": "The Analysis of the Body (sharira-vicaya)",
+  "chapter_title_sanskrit": "Sharira Vichaya Sharira Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Sharira_Vichaya_Sharira_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083007.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Analysis of the Body (sharira-vicaya)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083007.html",
+        "verses": 40
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sharirasthana_ch06_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः शरीरविचयं शारीरं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ śarīravicayaṁ śārīraṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Sharira Vichaya Sharira\" (Analytical study of the Human body). Thus said Lord Atreya.\nNote: The knowledge of anatomy and physiology is given simultaneously under common heading of \"sharira vichaya\".",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Analysis of the Body [i.e., sharira-vicaya]\" in the Section on Human Embodiment.\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Advantages of analytical knowledge of body",
+      "sanskrit": "शरीरविचयः शरीरोपकारार्थमिष्यते।\nज्ञात्वा हि शरीरतत्त्वं शरीरोपकारकरेषु भावेषु ज्ञानमुत्पद्यते।\nतस्माच्छरीरविचयं प्रशंसन्ति कुशलाः॥३॥",
+      "transliteration": "śarīravicayaḥ śarīrōpakārārthamiṣyatē।\njñātvā hi śarīratattvaṁ śarīrōpakārakarēṣu bhāvēṣu jñānamutpadyatē।\ntasmāccharīravicayaṁ praśaṁsanti kuśalāḥ॥3॥",
+      "transliteration_generated": false,
+      "english": "Gaining this analytical knowledge of the human body helps in improving the well-being of the individual. Only after gaining such knowledge of the body, one can know the factors that are healthy and unhealthy. Hence, the analytical knowledge of the body is advocated by the experts.",
+      "english_source": "carakaonline",
+      "english_alt": "The knowledge of the analysis of the body subserves the purpose of helping the maintenance of the health of the body. For it is only in consequence of the knowledge of the nature of the body that knowledge of the factors that contribute to the good of the body arises. Hence do the experts extol the knowledge of the analysis of the body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Definition of sharira and disequilibrium in body elements",
+      "sanskrit": "तत्र शरीरं नाम चेतनाधिष्ठानभूतं पञ्चमहाभूतविकारसमुदायात्मकं समयोगवाहि ।\nयदा ह्यस्मिञ् शरीरे धातवो वैषम्यमापद्यन्ते तदा क्लेशं विनाशं वा प्राप्नोति।\nवैषम्यगमनं हि पुनर्धातूनां वृध्दिह्रासगमनमकार्त्स्न्येन प्रकृत्या च॥४॥",
+      "transliteration": "tatra śarīraṁ nāma cētanādhiṣṭhānabhūtaṁ pañcamahābhūtavikārasamudāyātmakaṁ samayōgavāhi ।\nyadā hyasmiñ śarīrē dhātavō vaiṣamyamāpadyantē tadā klēśaṁ vināśaṁ vā prāpnōti।\nvaiṣamyagamanaṁ hi punardhātūnāṁ vr̥ddhihrāsagamanamakārtsnyēna prakr̥tyā ca॥4॥",
+      "transliteration_generated": false,
+      "english": "The body is defined as the site of manifestation of chetana (consciousness) and a union of factors derived from the five mahabhuta in a specific proportion that maintains equilibrium. When the relative proportions of these dhatus become inappropriate, then there is either discomfort or destruction of the body. The change in the relative proportion of the dhatu is either in terms of aggravation or diminution, either partially or completely.",
+      "english_source": "carakaonline",
+      "english_alt": "The body [sharira] here means the 'vehicle of equilibrium', being the dwelling place of consciousness, and comprising the sum of modifications of the five great elements. When, therefore, the elements in the body become discordant, the organism suffers affliction or death. Now, the discordant tendency of the elements is brought about\nby their tendency to hypertrophy or atrophy, whether partial or complete.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 69
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Factors responsible for increase and decrease of body elements",
+      "sanskrit": "यौगपद्येन तु विरोधिनां धातूनां वृध्दिह्रासौ भवतः।\nयध्दि यस्य धातोर्वृध्दिकरं तत्ततो विपरीतगुणस्य धातोः प्रत्यवायकरं सम्पद्यते॥५॥",
+      "transliteration": "yaugapadyēna tu virōdhināṁ dhātūnāṁ vr̥ddhihrāsau bhavataḥ।\nyaddhi yasya dhātōrvr̥ddhikaraṁ tattatō viparītaguṇasya dhātōḥ pratyavāyakaraṁ sampadyatē॥5॥",
+      "transliteration_generated": false,
+      "english": "Dhatus with mutually opposing properties simultaneously undergo increase and decrease. A factor which increases a particular dhatu can prove antagonist for the other dhatu of opposing properties.",
+      "english_source": "carakaonline",
+      "english_alt": "The hypertrophy and atrophy of conflicting elements take place simultaneously. For, whatever factor serves to increase one element tends to decrease another element having the opposite disposition.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Objective of therapy",
+      "sanskrit": "तदेव तस्माद्भेषजं सम्यगवचार्यमाणं युगपन्न्यूनातिरिक्तानां धातूनां साम्यकरं भवति, अधिकमपकर्षतिन्यूनमाप्याययति॥६॥",
+      "transliteration": "tadēva tasmādbhēṣajaṁ samyagavacāryamāṇaṁ yugapannyūnātiriktānāṁ dhātūnāṁ sāmyakaraṁ bhavati, adhikamapakarṣati nyūnamāpyāyayati॥6॥",
+      "transliteration_generated": false,
+      "english": "Therefore medical therapies, when properly administered simultaneously, bring both the reduced and increased dhatus to their normal states by reducing the increased ones and increasing the diminished ones.",
+      "english_source": "carakaonline",
+      "english_alt": "Therefore, medicine is that which, being well administered, becomes an equalizer of increased and diminished elements at the same time It brings down the excessive element and augments the deficient one.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Objective of therapy",
+      "sanskrit": "एतावदेव हि भैषज्यप्रयोगे फलमिष्टं स्वस्थवृत्तानुष्ठाने च यावध्दातूनां साम्यं स्यात्।\nस्वस्था ह्यपि धातूनां साम्यानुग्रहार्थमेव कुशला रसगुणानाहारविकारांश्च पर्यायेणेच्छन्त्युपयोक्तुं सात्म्यसमाज्ञातान्;एकप्रकारभूयिष्ठांश्चोपयुञ्जानास्तद्विपरीतकरसमाज्ञातया चेष्टया सममिच्छन्ति कर्तुम्॥७।",
+      "transliteration": "ētāvadēva hi bhaiṣajyaprayōgē phalamiṣṭaṁ svasthavr̥ttānuṣṭhānē ca yāvaddhātūnāṁ sāmyaṁ syāt।\nsvasthā hyapi dhātūnāṁ sāmyānugrahārthamēva kuśalā rasaguṇānāhāravikārāṁśca paryāyēṇēcchantyupayōktuṁ sātmyasamājñātān;ēkaprakārabhūyiṣṭhāṁścōpayuñjānāstadviparītakarasamājñātayā cēṣṭayā samamicchanti kartum॥7॥",
+      "transliteration_generated": false,
+      "english": "While administering medicines and also while following regimens for the maintenance of health, the ultimate aim should be to balance the dhatus. Even healthy persons should use the food with different rasa and guna alternately so as to maintain the equilibrium of dhatus. After taking the food dominated by a particular attribute, it is desirable to neutralize its effects with regimens that have opposing attributes.",
+      "english_source": "carakaonline",
+      "english_alt": "Indeed, this alone is the end sought in the employment of medicine as also in the observance of wholesome habits, that the equilibrium of the elements may be achieved or maintained as the case may be. For it is only with a view to help to maintain the balance of the elements that the intelligent while being healthy, would make use, by rotation, of a dietary of tastes and properties which have been ascertained to be agreeable and balanced, while those who are given to the excessive use of one particular variety of food endeavour to balance it by recourse to effort that is known to be counter-active.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 65
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Guidelines for sustaining equilibrium",
+      "sanskrit": "देशकालात्मगुणविपरीतानां हि कर्मणामाहारविकाराणां च क्रियोपयोगः सम्यक्, सर्वातियोगसन्धारणम्,असन्धारणमुदीर्णानां च गतिमतां, साहसानां च वर्जनं, स्वस्थवृत्तमेतावध्दातूनां साम्यानुग्रहार्थमुपदिश्यते॥८॥",
+      "transliteration": "dēśakālātmaguṇaviparītānāṁ hi karmaṇāmāhāravikārāṇāṁ ca kriyōpayōgaḥ samyak, sarvātiyōgasandhāraṇam, asandhāraṇamudīrṇānāṁ ca gatimatāṁ,sāhasānāṁ ca varjanaṁ, svasthavr̥ttamētāvaddhātūnāṁ sāmyānugrahārthamupadiśyatē॥8॥",
+      "transliteration_generated": false,
+      "english": "For the maintenance of the equilibrium of dhatus, one should follow proper activities and diet having properties opposite to the geographical condition, season and physical constitution of the individual; one should observe proper utilization of (physical and mental) capabilities as well as of available resources like time; One should avoid excess utilization of anything; one should not suppress manifested natural urges and should also avoid working beyond one's capacity.",
+      "english_source": "carakaonline",
+      "english_alt": "Right performance or use of acts, or dietary modes, that are counteractive to local, seasonal and bodily idiosyncrasies, the suppression of all extravagant tendencies, the non-suppression of the excretory impulses that are tending to go out and the avoidance of violent activities; wholesome living, comprising these, is taught to bring about the concordance of the body-elements.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.03,
+      "notes": [],
+      "word_count": 69
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Increase and decrease in body elements",
+      "sanskrit": "धातवः पुनः शारीराः समानगुणैः समानगुणभूयिष्ठैर्वाऽप्याहारविकारैरभ्यस्यमानैर्वृध्दिं प्राप्नुवन्ति, ह्रासं तुविपरीतगुणैर्विपरीतगुणभूयिष्ठैर्वाऽप्याहारैरभ्यस्यमानैः॥९॥",
+      "transliteration": "dhātavaḥ punaḥ śārīrāḥ samānaguṇaiḥ samānaguṇabhūyiṣṭhairvā'pyāhāravikārairabhyasyamānairvr̥ddhiṁ prāpnuvanti,hrāsaṁ tu viparītaguṇairviparītaguṇabhūyiṣṭhairvā'pyāhārairabhyasyamānaiḥ॥9॥",
+      "transliteration_generated": false,
+      "english": "Dhatus get increased by the habitual use of food preparations which are either of similar attributes or are dominated by such attributes. Habitual use of food having opposite qualities or having elements that are predominantly of opposing qualities reduces the dhatus.",
+      "english_source": "carakaonline",
+      "english_alt": "Now the body-elements attain increase by the repeated use of dietary modes that either wholly consist of, or preponderate in, like qualities; while they suffer diminution by the repeated use of foods that either wholly consist of, or preponderate in, unlike qualities.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Attributes",
+      "sanskrit": "तत्रेमे शरीरधातुगुणाः संख्यासामर्थ्यकराः; तद्यथा-गुरुलघुशीतोष्णस्निग्धरूक्षमन्दतीक्ष्णस्थिरसरमृदुकठिनविशदपिच्छिलश्लक्ष्णखरसूक्ष्मस्थूलसान्द्रद्रवाः।\nतेषु ये गुरवस्ते गुरुभिराहारविकारगुणैरभ्यस्यमानैराप्याय्यन्ते, लघवश्च ह्रसन्ति; लघवस्तु लघुभिराप्याय्यन्ते, गुरवश्चह्रसन्ति।\nएवमेव सर्वधातुगुणानां सामान्ययोगाद्वृध्दि:, विपर्ययादध्द्रासः।\nतस्मान्मांसमाप्याय्यते मांसेन भूयस्तरमन्येभ्यः शरीरधातुभ्यः, तथा लोहितं लोहितेन, मेदो मेदसा, वसा वसया, अस्थितरुणास्थ्ना, मज्जा मज्ज्ञा, शुक्रं शुक्रेण, गर्भस्त्वामगर्भेण॥१०॥",
+      "transliteration": "tatrēmē śarīradhātuguṇāḥ saṅkhyāsāmarthyakarāḥ; tadyathā-gurulaghuśītōṣṇasnigdharūkṣamandatīkṣṇasthirasaramr̥dukaṭhinaviśadapicchilaślakṣṇakharasūkṣmasthūlasāndradravāḥ।\ntēṣu yē guravastē gurubhirāhāravikāraguṇairabhyasyamānairāpyāyyantē, laghavaśca hrasanti; laghavastu laghubhirāpyāyyantē, guravaśca hrasanti।\nēvamēva sarvadhātuguṇānāṁ sāmānyayōgādvr̥ddhiḥ, viparyayāddhrāsaḥ।\ntasmānmāṁsamāpyāyyatē māṁsēna bhūyastaramanyēbhyaḥ śarīradhātubhyaḥ, tathā lōhitaṁ lōhitēna, mēdō mēdasā, vasā vasayā, asthi taruṇāsthnā, majjāmajjñā, śukraṁ śukrēṇa, garbhastvāmagarbhēṇa॥10॥",
+      "transliteration_generated": false,
+      "english": "Guru, laghu, sheeta, ushna, snigdha, ruksha, manda, tikshna, sthira, sara, mridu, kathina, vishada, picchila, shlakshna, khara, sukshma, sthula, sandra and drava - these are the twenty attributes of bodily dhatu that increase or decrease. For example, the habitual use of guru food preparations cause an increase in dhatu among them that are guru whilst reducing the laghu dhatu. Conversely, the use of laghu (food preparations) cause the dhatu that are laghu to get increased whilst reducing the guru dhatu.\nThus, the mamsa dhatu get increased predominantly with the consumption of meat, rakta by rakta, meda by fat, vasa by muscle fat, asthi by tarunasthi(cartilage), shukra by shukra(semen) and garbha(fetus) by ama garbha, like egg.",
+      "english_source": "carakaonline",
+      "english_alt": "Here these properties of the body-elements indicate the effective modes of the dietary etc. They are-heavy, light, cold, hot, unctuous, dry, dull, keen, stable, moving, soft, hard, clear, turbid, smooth, rough, subtle, gross, viscid and aqueous\n\nOf these, those body-elements which are heavy, grow more by the repeated use of such dietary modes as are heavy in quality, while the light ones grow less The light ones again grow more by the light foods; while the heavy ones grow less. In this very manner, there is increase of the tendencies of the body elements by the accession of like factors, and decrease by the accession of unlike factors\n\nConsequently, the flesh-element grows more by the intake of flesh, relatively to the rest of the body-elements; similarly, the bloodelement increases by the intake of blood; the fat-element by fat; the flesh-marrow by flesh-marrow; the bones by cartilage; the bone-marrow by the bone-marrow; the semen by semen and the fetus by embryo.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10-1",
+          "10-2",
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [],
+      "word_count": 114
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Management of disequilibrium of body elements",
+      "sanskrit": "यत्र त्वेवंलक्षणेन सामान्येन सामान्यवतामाहारविकाराणामसान्निध्यं स्यात्, सन्निहितानां वाऽप्ययुक्तत्वान्नोपयोगो घृणित्वादन्यस्माद्वा कारणात्, स च धातुरभिवर्धयितव्यः स्यात्, तस्य ये समानगुणाः स्युराहारविकारा\nअसेव्याश्च, तत्रसमानगुणभूयिष्ठानामन्यप्रकृतीनामप्याहारविकाराणामुपयोगः स्यात्।\nतद्यथा- शुक्रक्षये क्षीरसर्पिषोरुपयोगो मधुरस्निग्धशीतसमाख्यातानां चापरेषां द्रव्याणां, मूत्रक्षये पुनरिक्षुरसवारुणीमण्डद्रवमधुराम्ललवणोपक्लेदिनां, पुरीषक्षये कुल्माषमाषकुष्कुण्डाजमध्ययवशाकधान्याम्लानां, वातक्षयेकटुकतिक्तकषायरूक्षलघुशीतानां, पित्तक्षयेऽम्ललवणकटुकक्षारोष्णतीक्ष्णानां, श्लेष्मक्षये स्निग्धगुरुमधुरसान्द्रपिच्छिलानां द्रव्याणाम्।\nकर्मापि यद्यस्य धातोर्वृध्दिकरं तत्तदासेव्यम्।\nएवमन्येषामपि शरीरधातूनां सामान्यविपर्ययाभ्यां वृध्दिह्रासौ यथाकालं कार्यौ।\nइति सर्वधातूनामेकैकशोऽतिदेशतश्च वृध्दिह्रासकराणि व्याख्यातानि भवन्ति॥११॥",
+      "transliteration": "yatra tvēvaṁlakṣaṇēna sāmānyēna sāmānyavatāmāhāravikārāṇāmasānnidhyaṁ syāt, sannihitānāṁvā'pyayuktatvānnōpayōgō ghr̥ṇitvādanyasmādvā kāraṇāt, sa ca dhāturabhivardhayitavyaḥ syāt, tasya yē samānaguṇāḥsyurāhāravikārā asēvyāśca, tatra samānaguṇabhūyiṣṭhānāmanyaprakr̥tīnāmapyāhāravikārāṇāmupayōgaḥ syāt।\ntadyathā- śukrakṣayē kṣīrasarpiṣōrupayōgō madhurasnigdhaśītasamākhyātānāṁ cāparēṣāṁ dravyāṇāṁ, mūtrakṣayēpunarikṣurasavāruṇīmaṇḍadravamadhurāmlalavaṇōpaklēdināṁ, purīṣakṣayēkulmāṣamāṣakuṣkuṇḍājamadhyayavaśākadhānyāmlānāṁ, vātakṣayē kaṭukatiktakaṣāyarūkṣalaghuśītānāṁ,pittakṣayē'mlalavaṇakaṭukakṣārōṣṇatīkṣṇānāṁ, ślēṣmakṣayē snigdhagurumadhurasāndrapicchilānāṁ dravyāṇām।\nkarmāpi yadyasya dhātōrvr̥ddhikaraṁ tattadāsēvyam।\nēvamanyēṣāmapi śarīradhātūnāṁ sāmānyaviparyayābhyāṁ vr̥ddhihrāsau yathākālaṁ kāryau।\niti sarvadhātūnāmēkaikaśō'tidēśataśca vr̥ddhihrāsakarāṇi vyākhyātāni bhavanti॥11॥",
+      "transliteration_generated": false,
+      "english": "If a particular dhatu is to be increased and the dietary articles with similar properties cannot be consumed because of their non-availability or even if available they cannot be used because of unsuitability, intolerable nature or any other cause, then food preparations of different nature having the predominance of the attributes of the dhatu (that needs to be enhanced) should be used. Here are some examples to illustrate this. When there is a deficiency of shukra, milk, ghee and other such substances known to be madhura (sweet), snigdha(unctuous), and sheeta(cold) should be administered.\nIn case of diminution of mutra, sugarcane juice, varuni type of wine, manda (thin gruel), liquid food articles and substances having madhura, lavana,and amla tastes and sticky nature should be administered.\nFor diminution of purisha (feces), kulmasha, masha, kuskund (mushrooms), ajamadhya (meat of abdomen and trunk of goat), yava, shaka (leafy vegetables), and dhanyamla (sour rice gruel) should be given.\nThe diminution of vata should be treated with substances having katu, tikta, and kashaya tastes, and ruksha, laghu and sheeta properties.\nIn case of diminution of pitta, substances having amla, lavana, katu tastes, and ushna and tikshna properties should be administered.\nWhereas for diminution of kapha, substances having madhura taste, and snigdha, guru, sandra and picchila properties should be administered.\nThe activities which would increase these dhatu should also be followed. Similarly other dhatu should also be either increased or decreased by the administration of similar and dissimilar substances respectively in appropriate time.\nThus, the factors which increase or decrease all the dhatus have been described- some dhatu have been specifically described while for the rest of the dhatus, the same principles should be extended.",
+      "english_source": "carakaonline",
+      "english_alt": "Now in places where dietary articles of absolutely like nature, in conformity to this rule of similarity, are not available, or even if available, the dietary at tides cannot be used either because they are unsuitable or because they are disgusting or because of some other reason, and nevertheless it becomes necessary to increase that particular body-element whose perfectly corresponding type of dietary article cannot be made use of, then recourse must be had to other types of dietary articles which abound in like properties to these of the body-element whose increase is sought.\n\nThus for instance, in diminution of semen, use may ba made of milk and clarified butter, as also of other articles listed as sweet, unctuous and cooling; in diminution of urine, use may be made of the juice of sugar-cane, Varuni wine and of ingredients having aqueous, sweet, acid, salt and moisture-producing properties; in diminution of fecal matter, use may be made of horse-gram, blackgram, mushroom, the viscera of goats, barley, vegetables, and the sour gruel of grains in diminution of Vata, use may be made of bitter, astringent, dry, light and cooling at tides; in diminution of Pitta, use may be made of sour, salt, pungent, alkaline, hot and acute articles; in diminution of Kapha use may be made of unctuous, heavy, sweet, viscid and turbid articles. Exertion, too, which is of the kind that stimulates the growth of a particular body-element whose growth is sought, should be indulged in. In this manner by the use of like and unlike food and exertion, the increase and diminution of the rest of the body-elements are to be brought about opportunely. Thus, we have explained, specifically and by indication, the methods of bringing about the increase and decrease of all the body-elements.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11-1",
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 278
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Factors responsible for growth",
+      "sanskrit": "कार्त्स्न्येन शरीरवृध्दिकरास्त्विमे भावा भवन्ति; तद्यथा- कालयोगः, स्वभावसंसिध्दि:, आहारसौष्ठवम्,अविघातश्चेति॥१२॥",
+      "transliteration": "kārtsnyēna śarīravr̥ddhikarāstvimē bhāvā bhavanti; tadyathā- kālayōgaḥ, svabhāvasaṁsiddhiḥ, āhārasauṣṭhavam,avighātaścēti॥12॥",
+      "transliteration_generated": false,
+      "english": "Overall, the following factors are responsible for the growth of the body:\nFavourable time (in terms of age and season): For example, youth is the proper time for the growth of an individual.\nNatural tendencies: For example, favourable natural tendency for growth of an individual's body (these factors may be unseen).\nObservance of all rule of taking diet of good quality.\nAbsence of inhibiting factors for growth i.e. not indulging one in improper, less or excess utilization",
+      "english_source": "carakaonline",
+      "english_alt": "These factors promote the growth of the body [sharira] in every way. They are-opportunity, favorable natural endowment excellence of diet, and freedom from retardation",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 77
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Factors responsible for strength",
+      "sanskrit": "बलवृध्दिकरास्त्विमे भावा भवन्ति।\nतद्यथा- बलवत्पुरुषे देशे जन्म बलवत्पुरुषे काले च, सुखश्च कालयोगः, बीजक्षेत्रगुणसंपच्च, आहारसंपच्च, शरीरसंपच्च,सात्म्यसंपच्च, सत्त्वसंपच्च, स्वभावसंसिध्दिश्च, यौवनं च, कर्म च, संहर्षश्चेति॥१३॥",
+      "transliteration": "balavr̥ddhikarāstvimē bhāvā bhavanti।\ntadyathā- balavatpuruṣē dēśē janma balavatpuruṣē kālē ca, sukhaśca kālayōgaḥ, bījakṣētraguṇasampacca,āhārasampacca, śarīrasampacca, sātmyasampacca, sattvasampacca, svabhāvasaṁsiddhiśca, yauvanaṁ ca, karma ca,saṁharṣaścēti॥13॥",
+      "transliteration_generated": false,
+      "english": "The following factors are responsible for enhancing strength:\nBirth in a geographical region where people are naturally strong\nBirth in a race of strong people\nBirth at a time when people naturally gain strength\nFavorable disposition of time\nExcellence of beeja (sperm and ovum) and kshetra (uterus) qualities\nExcellence of ingested food\nExcellence of physique\nExcellence of satmya (adaptability to various factors responsible for the maintenance of the body)\nExcellence of mind qualities\nNatural tendency\nYouth\nExercise\nCheerful nature",
+      "english_source": "carakaonline",
+      "english_alt": "These factors promote the increase of strength. They are:-birth in a country of strong people, or at a time when people are strong, favorable opportunity, excellence of paternal and maternal endowment, excellence of nourishment, excellence of bodily constitution, excellence of regimen, excellence of the mind, excellence of natural endowment, youth, exercise and good cheer",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 79
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Factors responsible for transformation of food",
+      "sanskrit": "आहारपरिणामकरास्त्विमे भावा भवन्ति।\nतद्यथा- ऊष्मा, वायुः, क्लेदः, स्नेहः, कालः, समयोगश्चेति ॥१४॥",
+      "transliteration": "āhārapariṇāmakarāstvimē bhāvā bhavanti।\ntadyathā- ūṣmā, vāyuḥ, klēdaḥ, snēhaḥ, kālaḥ, samayōgaścēti ॥14॥",
+      "transliteration_generated": false,
+      "english": "Factors responsible for transformation (digestion, assimilation and metabolism) of food are ushma, vayu, kleda, sneha, kala (time required for digestion) and samayoga (appropriate administration).",
+      "english_source": "carakaonline",
+      "english_alt": "These are the factors that promote the transformation of the ingested food into the body elements. They are-heat, Vata, moisture, unctuousness, time and their appropriate combination.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Factors responsible for transformation of food",
+      "sanskrit": "तत्र तु खल्वेषामूष्मादीनामाहारपरिणामकराणां भावानामिमे कर्मविशेषा भवन्ति।\nतद्यथा- ऊष्मा पचति, वायुरपकर्षति, क्लेदः शैथिल्यमापादयति, स्नेहो मार्दवं जनयति, कालः पर्याप्तिमभिनिर्वर्तयति,समयोगस्त्वेषां परिणामधातुसाम्यकरः सम्पद्यते॥१५॥",
+      "transliteration": "tatra tu khalvēṣāmūṣmādīnāmāhārapariṇāmakarāṇāṁ bhāvānāmimē karmaviśēṣā bhavanti।\ntadyathā- ūṣmā pacati, vāyurapakarṣati, klēdaḥ śaithilyamāpādayati, snēhō mārdavaṁ janayati, kālaḥparyāptimabhinirvartayati, samayōgastvēṣāṁ pariṇāmadhātusāmyakaraḥ sampadyatē॥15॥",
+      "transliteration_generated": false,
+      "english": "Factors that are responsible for transformation (digestion, assimilation and metabolism) of food (mentioned in the preceding verse), perform the following specific actions:\nUshma (in the form of pitta) digests the food\nVata transports the food for digestion\nKleda loosens the food particles\nSneha makes the ingredients softer\nKala indicates duration which is required to complete the digestion\nAppropriate administration of food brings about equilibrium of dhatu.",
+      "english_source": "carakaonline",
+      "english_alt": "Now, of these food-transforming agents, these are the various functions.\n\nThus, heat cooks, Vata lowers the food into its place, moisture renders it loose, unctuousness makes it soft, time completes the process, and the equilibrium of all these promotes metabolism and the concordance of the body elements",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15-1",
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 66
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Factors responsible for transformation of food",
+      "sanskrit": "परिणमतस्त्वाहारस्य गुणाः शरीरगुणभावमापद्यन्ते यथास्वमविरुध्दा:; विरुध्दाश्च विहन्युर्विहताश्च विरोधिभिःशरीरम्॥१६॥",
+      "transliteration": "pariṇamatastvāhārasya guṇāḥ śarīraguṇabhāvamāpadyantē yathāsvamaviruddhāḥ; viruddhāśca vihanyurvihatāścavirōdhibhiḥ śarīram॥16॥",
+      "transliteration_generated": false,
+      "english": "The attributes of the food ingredients assume the attributes of (or become homologous with) the tissue elements of the body during the process of transformation. These are not contradictory in nature. Whereas when they are contradictory, the properties of one act against the other resulting in the destruction of the body.",
+      "english_source": "carakaonline",
+      "english_alt": "The several properties of the food, undergoing transformation into nourishment, convert themselves into the nature of such body-elements as are not inimical to their own, while they inhibit the opposing elements These, thus inhibited by the hostile food-elements, in turn retard the organism.\nThe Nature and Function of the pure and the impure Body-elements",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Categories of attributes",
+      "sanskrit": "शरीरगुणाः पुनर्व्दिविधाः संग्र्हेण- मलभूताः, प्रसादभूताश्च।\nतत्र मलभूतास्ते ये शरीरस्याबाधकराः स्युः।\nतद्यथा- शरीरच्छिद्रेषूपदेहाः पृथग्जन्मानो बहिर्मुखाः, परिपक्वाश्च धातवः, प्रकुपिताश्च वातपित्तश्लेष्माणः, ये चान्येऽपिकेचिच्छरीरे तिष्ठन्तो भावाः शरीरस्योपघातायोपपद्यन्ते, सर्वांस्तान्मले संचक्ष्महे; इतरांस्तु प्रसादे, गुर्वादींश्चद्रवान्तान् गुणभेदेन, रसादींश्च शुक्रान्तान् द्रव्यभेदेन॥१७॥",
+      "transliteration": "śarīraguṇāḥ punardvividhāḥ saṅgrahēṇa- malabhūtāḥ, prasādabhūtāśca।\ntatra malabhūtāstē yē śarīrasyābādhakarāḥ syuḥ।\ntadyathā- śarīracchidrēṣūpadēhāḥ pr̥thagjanmānō bahirmukhāḥ, paripakvāśca dhātavaḥ, prakupitāścavātapittaślēṣmāṇaḥ, yē cānyē'pi kēciccharīrē tiṣṭhantō bhāvāḥ śarīrasyōpaghātāyōpapadyantē, sarvāṁstānmalē sañcakṣmahē; itarāṁstu prasādē, gurvādīṁśca dravāntān guṇabhēdēna, rasādīṁśca śukrāntān dravyabhēdēna॥17॥",
+      "transliteration_generated": false,
+      "english": "The attributes of the body are of two categories viz. prasada (nourishing factors) and mala (body wastes). Of these, the body wastes afflict the body with pain. These impurities stick to the various orifices inside the body. These are either paripakva dhatu (mature tissue elements of the body) or vitiated vata, pitta and kapha doshas which while existing in the body cause its destruction.\nAll the remaining are prasada (building blocks). Further, they are classified into twenty categories on the basis of their guna (attributes), beginning with gurutva and ending with dravatva and also seven types of tissues (dravya bheda), beginning with rasa and ending with shukra.",
+      "english_source": "carakaonline",
+      "english_alt": "The body-elements again are briefly of two kinds-impure and pure.\nOf these, they are the impure which are hurtful, to the body. These are-excreta issuing outwards from the orifices of the body in various forms, putrescent humors, irritated Vata, Pitta and Kapha; also such other tendencies residing in the body as tend to injure the body; all these we regard as impurities and the rest as pure. All these again are listed, beginning with 'heavy' and ending with 'aqueous', according to difference in property, and beginning with 'body-nutrient fluid', and ending with 'semen', according to difference in substance.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 107
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Categories of attributes",
+      "sanskrit": "तेषां सर्वेषामेव वातपित्तश्लेष्माणो दुष्टा दूषयितारो भवन्ति, दोषस्वभावात्।\nवातादीनां पुनर्धात्वन्तरे कालान्तरे प्रदुष्टानां विविधाशितपीतीयेऽध्याये विज्ञानान्युक्तानि।\nएतावत्येव दुष्टदोषगतिर्यावत् संस्पर्शनाच्छरीरधातूनाम्।\nप्रकृतिभूतानां तु खलु वातादीनां फलमारोग्यम्।\nतस्मादेषां प्रकृतिभावे प्रयतितव्यं बुध्दिमद्भ्दिरिति॥१८॥",
+      "transliteration": "tēṣāṁ sarvēṣāmēva vātapittaślēṣmāṇō duṣṭā dūṣayitārō bhavanti, dōṣasvabhāvāt।\nvātādīnāṁ punardhātvantarē kālāntarē praduṣṭānāṁ vividhāśitapītīyē'dhyāyē vijñānānyuktāni।\nētāvatyēva duṣṭadōṣagatiryāvat saṁsparśanāccharīradhātūnām।\nprakr̥tibhūtānāṁ tu khalu vātādīnāṁ phalamārōgyam।\ntasmādēṣāṁ prakr̥tibhāvē prayatitavyaṁ buddhimadbhiriti॥18॥",
+      "transliteration_generated": false,
+      "english": "Of all these, the three doshas are, by their very nature, vitiators that, when vitiated (by extraneous factors), vitiate other (doshas and dhatus) in the body. Signs and symptoms of the vitiation of various dhatus in different times have already been described. [Cha.Sa.Sutra Sthana 28] Such are the manifestations of the vitiated dosha when they come in contact with the tissue elements of the body. When in normal state, the doshas maintain the health of the individual. Hence, the wise man should try to keep them in normal state.",
+      "english_source": "carakaonline",
+      "english_alt": "Of all these elements, it is Vata, Pitta and Kapha alone that become the vitiators, being themselves first vitiated; for they are by nature vitiating. We have outlined the diagnostics of Vata etc., (the triad of faults) when they are vitiated in the rest of the body-elements and by reference to seasonal variation, in the chapter on 'The various foods and drinks'. To the extent that there is contact with the body-elements, to that extent alone is the spread of corruption by corrupting influences. The result of Vata etc., when in natural state, is of course, health. The intelligent should therefore strive for the natural state of these three humors.\nHere is a verse again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 89
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Categories of attributes",
+      "sanskrit": "भवति चात्र-\nशरीरं सर्वथा सर्वं सर्वदा वेद यो भिषक्।\nआयुर्वेदं स कार्त्स्न्येन वेद लोकसुखप्रदम्॥१९॥",
+      "transliteration": "bhavati cātra-\nśarīraṁ sarvathā sarvaṁ sarvadā vēda yō bhiṣak।\nāyurvēdaṁ sa kārtsnyēna vēda lōkasukhapradam॥19॥",
+      "transliteration_generated": false,
+      "english": "The physician who is always well versed with the various aspects of the entire body is highly proficient in Ayurveda, and therefore can bring about happiness to the universe.",
+      "english_source": "carakaonline",
+      "english_alt": "That physician who understands the body [sharira] in every respect and in entirety and at all times, knows in its fullness the science of life, that is joy-giving to the world.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Questions by Agnivesha",
+      "sanskrit": "एवंवादिनं भगवन्तमात्रेयमग्निवेश उवाच श्रुतमेतद्यदुक्तं भगवता शरीराधिकारे वचः।\nकिन्नु खलु गर्भस्याङ्गं पूर्वमभिनिर्वर्तते कुक्षौ, कुतो मुखः कथं चान्तर्गतस्तिष्ठति, किमाहारश्च वर्तयति, कथम्भूतश्चनिष्क्रामति, कैश्चायमाहारोपचारैर्जातः सद्यो हन्यते, कैरव्याधिरभिवर्धते, किं चास्य देवादिप्रकोपनिमित्ता विकाराःसम्भवन्ति आहोस्विन्न, किंचास्य कालाकालमृत्य्वोर्भावाभावयोर्भगवानध्यवस्यति, किंचास्य परमायुः, कानि चास्यपरमायुषो निमित्तानीति॥२०॥",
+      "transliteration": "ēvaṁvādinaṁ bhagavantamātrēyamagnivēśa uvāca śrutamētadyaduktaṁ bhagavatā śarīrādhikārē vacaḥ।\nkinnu khalu garbhasyāṅgaṁ pūrvamabhinirvartatē kukṣau, kutō mukhaḥ kathaṁ cāntargatastiṣṭhati, kimāhāraścavartayati, kathambhūtaśca niṣkrāmati, kaiścāyamāhārōpacārairjātaḥ sadyō hanyatē, kairavyādhirabhivardhatē, kiñcāsyadēvādiprakōpanimittā vikārāḥ sambhavanti āhōsvinna, kiñcāsya kālākālamr̥tyvōrbhāvābhāvayōrbhagavānadhyavasyati,kiñcāsya paramāyuḥ, kāni cāsya paramāyuṣō nimittānīti॥20॥",
+      "transliteration_generated": false,
+      "english": "After listening to the above deliberations by Lord Atreya, Agnivesha said, \"Now we would like to hear the following:\nWhich of the organs of the foetus is manifested first in the womb of the mother?\nWhere does the face of the foetus lie and what posture does it maintain inside?\nWhich food nourishes it and how does it come out?\nWhich food and regimens are responsible for its immediate death after the delivery process?\nWhat factors help in the growth of the foetus without any disease?\nAre there afflictions of diseases caused by Gods or divinities? Or not? (idiopathic)\nWhat is your opinion regarding the existence or non-existence of the child's timely or untimely death?\nWhat is the span of its life?\nWhat are the factors which are responsible for the maintenance of its life span?",
+      "english_source": "carakaonline",
+      "english_alt": "Unto the sage Atreya, thus discoursing, Agnivesha said, \"We have listened to this, that your reverence has spoken, on the subject of the body [sharira]. Now we desire to know this. Which member of the embryo first develops in the womb? In which direction does it face? What position does it assume inside the womb? What food sustains it? In what condition does it come out? Being born, by what wrong foods and ministrations does it get killed instantly? Again, by what right foods and ministrations does it grow without disease? Are there infantile disorders which result from the displeasure of the super-natural being or are there indeed no such? What does your reverence opine in the matter of the variety or otherwise of timely and untimely death of this man? What is his maximum longevity? And finally, what are the means for such maximum longevity?\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 136
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Different views regarding origin of foetus",
+      "sanskrit": "तमेवमुक्तवन्तमग्निवेशं भगवान् पुनर्वसुरात्रेय उवाच- पूर्वमुक्तमेतद्गर्भावक्रान्तौ यथाऽयमभिनिर्वर्तते कुक्षौ, यच्चास्य यदासंतिष्ठतेऽङ्गजातम्।\nविप्रतिवादास्त्वत्र बहुविधाः सूत्रकृतामृषीणां सन्ति सर्वेषां; तानपि निबोधोच्यमानान्- शिरः पूर्वमभिनिर्वर्तते कुक्षावितिकुमारशिरा भरव्दाजः पश्यति, सर्वेन्द्रियाणां तदधिष्ठानमिति कृत्वा; हृदयमिति काङ्कायनो बाह्लीकभिषक्,चेतनाधिष्ठानत्वात्; नाभिरिति भद्रकाप्यः, आहारागम इति कृत्वा; पक्वाशयगुदमिति भद्रशौनकः, मारुताधिष्ठानत्वात्;हस्तपादमिति बडिशः, तत्करणत्वात् पुरुषस्य; इन्द्रियाणीति जनको वैदेहः, तान्यस्य बुध्द्याधिष्ठानानीति कृत्वा;परोक्षत्वादचिन्त्यमिति मारीचिः कश्यपः; सर्वाङ्गाभिनिर्वृत्तिर्युगपदिति धन्वन्तरिः; तदुपपन्नं, सर्वाङ्गानांतुल्यकालाभिनिर्वृत्तत्वाध्दृदयप्रभृतीनाम्।\nसर्वाङ्गानां ह्यस्य हृदयं मूलमधिष्ठानं च केषाञ्चिद्भावानाम्, नच तस्मात् पूर्वाभिनिर्वृत्तिरेषां; तस्माध्दृदयप्रभृतीनां सर्वाङ्गानां तुल्यकालाभिनिर्वृत्तिः, सर्वे भावा ह्यन्योन्यप्रतिबध्दा:; तस्माद्यथाभूतदर्शनं साधु॥२१॥",
+      "transliteration": "tamēvamuktavantamagnivēśaṁ bhagavān punarvasurātrēya uvāca- pūrvamuktamētadgarbhāvakrāntauyathā'yamabhinirvartatē kukṣau, yaccāsya yadā santiṣṭhatē'ṅgajātam।\nviprativādāstvatra bahuvidhāḥ sūtrakr̥tāmr̥ṣīṇāṁ santi sarvēṣāṁ; tānapi nibōdhōcyamānān- śiraḥ pūrvamabhinirvartatēkukṣāviti kumāraśirā bharadvājaḥ paśyati, sarvēndriyāṇāṁ tadadhiṣṭhānamiti kr̥tvā; hr̥dayamiti kāṅkāyanō bāhlīkabhiṣak,cētanādhiṣṭhānatvāt; nābhiriti bhadrakāpyaḥ, āhārāgama iti kr̥tvā; pakvāśayagudamiti bhadraśaunakaḥ,mārutādhiṣṭhānatvāt; hastapādamiti baḍiśaḥ, tatkaraṇatvāt puruṣasya; indriyāṇīti janakō vaidēhaḥ, tānyasyabuddhyadhiṣṭhānānīti kr̥tvā; parōkṣatvādacintyamiti mārīciḥ kaśyapaḥ; sarvāṅgābhinirvr̥ttiryugapaditi dhanvantariḥ;tadupapannaṁ, sarvāṅgānāṁ tulyakālābhinirvr̥ttatvāddhr̥dayaprabhr̥tīnām।\nsarvāṅgānāṁ hyasya hr̥dayaṁ mūlamadhiṣṭhānaṁ ca kēṣāñcidbhāvānām, naca tasmāt pūrvābhinirvr̥ttirēṣāṁ;tasmāddhr̥dayaprabhr̥tīnāṁ sarvāṅgānāṁ tulyakālābhinirvr̥ttiḥ, sarvē bhāvā hyanyōnyapratibaddhāḥ;tasmādyathābhūtadarśanaṁ sādhu॥21॥",
+      "transliteration_generated": false,
+      "english": "Lord Atreya's reply to Agnivesha is already well described in the fourth chapter of the Sharira Sthana dealing with the formation of embryo, detailing the manner in which the foetus is formed in the uterus of the mother and the mode of manifestation of its various organs. However, there are various controversies on this subject, which are listed below:\nKumarashira Bharadvaja observed that the head of the foetus is first manifested in the uterus because it is the seat/base of all sense organs.\nAccording to Kankayana, the physician from Bahlika, heart being the seat of chetana, consciousness is the first to be formed.\nAccording to Bhadrakapya, nabhi (umbilicus) is first formed as it serves to provide nourishment to the fetus.\nAccording to Bhadrashaunaka, rectum located near the colon is first formed as it is the site for vata.\nAccording to Badisha, hands and feet are first formed being the instruments of individual for his activities.\nAccording to Janaka of Videha, sense organs being the seat of senses are first formed.\nMarichi Kashyapa is of the view that is not possible to make any statement about first formation of any organs as they cannot be observed directly.\nDhanvantari is of the view that all organs are formed simultaneously.\nOf these, the view of Dhanvantari seems to be correct as all the organs like heart etc. are formed at the same time. Since the heart is the origin of all organs and also serves as developmental origin of certain organs, it is less likely that development of other organs precedes the formation of heart. Hence, it is evident that all organs are formed simultaneously. All organs are connected to each other. Hence the view of Dhanvantari seems to be quite correct.",
+      "english_source": "carakaonline",
+      "english_alt": "Unto Agnivesha who had thus questioned, the sage Punarvasu Atreya said, \"As to how this fetus develops in the womb, what and when organic differentiation takes place, we have already explained in the chapter on the descent of the fetus. On this subject there are various conflicting theories of all the sage [?] aphorists. Listen to them being recounted-\n\n\"It is the head that first develops in the womb, seeing that it is the seat of all the senses,\" thus views Kumarashira Bharadvaja. \"It is the heart, because that is the seat of animation,\" thus the physician Kankayana of Bahlika. \"The navel, because it is the inlet for nourishment,\" thus Bhadrakapya \"The abdominal rectum, because it is the seat of motor activity\", thus Bhadrashaunaka. \"The hands and feet, because they are the primary instruments of man,\" thus Badisha. \"The sense-organs, because they are the seat of perception in man,\" thus Janaka Videha. \"Because the embryo is hidden from the eye, it is uninferable\". thus Marici Kashyapa. \"All the members develop simultaneously,\" thus Dhanvantari. This last is acceptable; for all the members, headed by the heart, take the same time for development. Since the heart is as it were the main stem for all the bodily members, they being grouped round it and it is also the seat of several activities; therefore; there is no question of the prior manifestation of these others. Hence there is simultaneous manifestation of all the body-members, including the heart Indeed all organic functions are interdependent Therefore the objective view is the right view.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21-1",
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 289
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Position of foetus",
+      "sanskrit": "गर्भस्तु खलु मातुः पृष्ठाभिमुख ऊर्ध्वशिराः सङ्कुच्याङ्गान्यास्तेऽन्तःकुक्षौ ॥२२॥",
+      "transliteration": "garbhastu khalu mātuḥ pr̥ṣṭhābhimukha ūrdhvaśirāḥ saṅkucyāṅgānyāstē'ntaḥkukṣau ॥22॥",
+      "transliteration_generated": false,
+      "english": "The foetus lies in the uterus with its face towards the back of the mother, head upwards and the limbs folded.",
+      "english_source": "carakaonline",
+      "english_alt": "The fetus slays inside the womb with its face towards the back of the mother, its head above, and its limbs folded.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.61,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Position of foetus",
+      "sanskrit": "व्यपगतपिपासाबुभुक्षस्तु खलु गर्भः परतन्त्रवृत्तिर्मातरमाश्रित्य वर्तयत्युपस्नेहोपस्वेदाभ्यां गर्भाशये सदसभ्दूताङ्गावयवः,तदनन्तरं ह्यस्य कश्चिल्लोमकूपायनैरुपस्नेहः कश्चिन्नाभिनाड्ययनैः।\nनाभ्यां ह्यस्य नाडी प्रसक्ता, नाड्यां चापरा, अपरा चास्य मातुः प्रसक्ता हृदये, मातृहृदयं ह्यस्य तामपरामभिसम्प्लवतेसिराभिः स्यन्दमानाभिः; स तस्य रसो बलवर्णकरः सम्पद्यते, स च सर्वरसवानाहारः।\nस्त्रिया ह्यापन्नगर्भायास्त्रिधा रसः प्रतिपद्यते- स्वशरीरपुष्टये, स्तन्याय, गर्भवृध्दये च।\nस तेनाहारेणोपष्टब्धः (परतन्त्रवृत्तिर्मातरमाश्रित्य) वर्तयत्यन्तर्गतः॥२३॥",
+      "transliteration": "vyapagatapipāsābubhukṣastu khalu garbhaḥ paratantravr̥ttirmātaramāśritya vartayatyupasnēhōpasvēdābhyāṁgarbhāśayē sadasadbhūtāṅgāvayavaḥ, tadanantaraṁ hyasya kaścillōmakūpāyanairupasnēhaḥ kaścinnābhināḍyayanaiḥ।\nnābhyāṁ hyasya nāḍī prasaktā, nāḍyāṁ cāparā, aparā cāsya mātuḥ prasaktā hr̥dayē, mātr̥hr̥dayaṁ hyasyatāmaparāmabhisamplavatē sirābhiḥ syandamānābhiḥ; sa tasya rasō balavarṇakaraḥ sampadyatē, sa casarvarasavānāhāraḥ।\nstriyā hyāpannagarbhāyāstridhā rasaḥ pratipadyatē- svaśarīrapuṣṭayē, stanyāya, garbhavr̥ddhayē ca।\nsa tēnāhārēṇōpaṣṭabdhaḥ (paratantravr̥ttirmātaramāśritya) vartayatyantargataḥ॥23॥",
+      "transliteration_generated": false,
+      "english": "The foetus is free from thirst and hunger. It is dependent upon the mother for all its activities. Its manifested and non-manifested organs get nourishment by the process of upasneha (perfusion) and upasweda (thermal regulation). It gets nourishment by the process of perfusion- sometimes through the hair follicles and sometimes through the umbilical cord. The umbilical cord of the fetus is attached to the umbilicus on one end and the placenta on the other end. The placenta is in turn connected with the heart (circulatory system) of the mother. The heart of the mother floods the placenta (with nourishment) through the pulsating vessels. This rasa (nutritive fluid) promotes strength and complexion of the fetus as it is composed of material having all six rasa (tastes).\nRasa (digestive product of food) of the pregnant woman serves three purposes viz.\nNourishment of her own body\nLactation and\nGrowth of the fetus\nBeing supported by that food, the foetus that is dependent upon the mother keeps living inside (the uterus).",
+      "english_source": "carakaonline",
+      "english_alt": "Free from thirst and hunger, and its movements controlled by another than itself the embryo grows in the womb with dependence on the mother, by means of Upasneha and Upasveda, its limbs being but imperfectly differentiated[?]. Thereafter, the fetus is nourished partly by way of the pores in the hair-follicles and partly by way of the umbilical chord. To the navel of the fetus is attached the umbilical chord, to the umbilical chord is attached the placenta and the placenta is in turn attached to the heart of the mother; and it is indeed the mothers heart that floods the placenta by means of the pulsating arteries; the fluid thus transmitted is generative of strength and color, for it is indeed food containing all nutritive elements.\n\nFor, in a pregnant woman the nutritional juice is distributed in three ways-for her own nourishment for lactation and for the growth of the fetus, which being sustained by this nourishment, flourishes inside the womb",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23-1",
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 167
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Position of foetus",
+      "sanskrit": "स चोपस्थितकाले जन्मनि प्रसूतिमारुतयोगात् परिवृत्त्यावाक् शिरा निष्क्रामत्यपत्यपथेन, एषा प्रकृतिः, विकृतिःपुनरतोऽन्यथा।\nपरं त्वतः स्वतन्त्रवृत्तिर्भवति॥२४॥",
+      "transliteration": "sa cōpasthitakālē janmani prasūtimārutayōgāt parivr̥ttyāvākśirā niṣkrāmatyapatyapathēna, ēṣā prakr̥tiḥ, vikr̥tiḥpunaratō'nyathā।\nparaṁ tvataḥ svatantravr̥ttirbhavati॥24॥",
+      "transliteration_generated": false,
+      "english": "During a normal labor, the fetus turns its head downwards by virtue of the prasuti maruta (vayu, which regulates the process of delivery) and gets delivered through the vaginal path. Any deviation in this process constitutes abnormality. After delivery, the child starts behaving independently.",
+      "english_source": "carakaonline",
+      "english_alt": "When the time for birth arrives the child is delivered, its head foremost, being turned over by the force of the birth-wind (uterine contractions), by way of the birth-path (vagina). This is the norm; other than this is abnormality. After this, the child becomes independent of the mother in its movements.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v025-026",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 26,
+      "verse_label": "25-26",
+      "section": "Position of foetus",
+      "sanskrit": "तस्याहारोपचारौ जातिसूत्रीयोपदिष्टावविकारकरौ चाभिवृध्दिकरौ भवतः॥२५॥\nताभ्यामेव च विषमसेविताभ्यां जातः सद्य उपहन्यते तरुरिवाचिरव्यपरोपितो वातातपाभ्यामप्रतिष्ठितमूलः॥२६॥",
+      "transliteration": "tasyāhārōpacārau jātisūtrīyōpadiṣṭāvavikārakarau cābhivr̥ddhikarau bhavataḥ॥25॥\ntābhyāmēva ca viṣamasēvitābhyāṁ jātaḥ sadya upahanyatē tarurivāciravyaparōpitōvātātapābhyāmapratiṣṭhitamūlaḥ॥26॥",
+      "transliteration_generated": false,
+      "english": "The diet and regimen mentioned in the eighth chapter of this section, if adopted, promotes the growth of fetus without causing any disorder.\nThe same diet and regimens inappropriately administered might destroy the fetus immediately after birth as the wind and sun destroy a newly planted tree whose roots are not yet firmly established.",
+      "english_source": "carakaonline",
+      "english_alt": "The prenatal nourishment and care taught in the \"Jatisutriya\" chapter help to prevent disease-conditions and promote proper growth.\n\nBy these very two (nourishment and care) improperly given, the child is killed as soon as born, just as a recently-planted tree is undermined by the wind and the sun",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25-26"
+        ],
+        "wisdomlib": [
+          "25",
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 54
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Position of foetus",
+      "sanskrit": "आप्तोपदेशादद्भुतरूपदर्शनात् समुत्थानलिङ्गचिकित्सितविशेषाच्चादोषप्रकोपानुरूपा देवादिप्रकोपनिमित्ता विकाराःसमुपलभ्यन्ते॥२७॥",
+      "transliteration": "āptōpadēśādadbhutarūpadarśanāt samutthānaliṅgacikitsitaviśēṣāccādōṣaprakōpānurūpā dēvādiprakōpanimittā vikārāḥsamupalabhyantē॥27॥",
+      "transliteration_generated": false,
+      "english": "The displeasure of the Gods (supernatural powers) can also cause diseases and this can be established with the following evidence:\nAuthoritative statements by peers\nSome unbelievable experiences like super-natural strength, knowledge, charm etc.\n(Unexplainable) nature, etiology, signs, symptoms and treatment of certain diseases which do not have any basis corresponding to the aggravation of any of these dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "The disorders wrought in children by means of the displeasure of super-natural beings, not conforming to diseases born of irritated humors, may be known by authoritative instruction, by marking extra-ordinary signs in the young patient, and by the unusual nature of the etiology, symptoms and reaction to treatment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 58
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v028-028",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_label": "28",
+      "section": "Timely and untimely death",
+      "sanskrit": "कालाकालमृत्य्वोस्तु खलु भावाभावयोरिदमध्यवसितं नः- \"यः कश्चिन् म्रियते स काल एव म्रियते, न हि कालच्छिद्रमस्ति\"इत्येके भाषन्ते।\nतच्चासम्यक्।\nन ह्यच्छिद्रता सच्छिद्रता वा कालस्योपपद्यते, कालस्वलक्षणस्वभावात्।\nतत्राहुरपरे- यो यदा म्रियते स तस्य नियतो मृत्युकालः; स सर्वभूतानां सत्यः, समक्रियत्वादिति।\nएतदपि चान्यथाऽर्थग्रहणम्।\nन हि कश्चिन्न म्रियत इति समक्रियः।\nकालो ह्यायुषः प्रमाणमधिकृत्योच्यते।\nयस्य चेष्टं यो यदा म्रियते स तस्य मृत्युकाल इति, तस्य सर्वे भावा यथास्वं नियतकाला भविष्यन्ति; तच्च नोपपद्यते, प्रत्यक्षंह्यकालाहारवचनकर्मणां फलमनिष्टं, विपर्यये चेष्टं; प्रत्यक्षतश्चोपलभ्यते खलु कालाकालव्यक्तिस्तासु तास्ववस्थासु तंतमर्थमभिसमीक्ष्य, तद्यथा- कालोऽयमस्य व्याधेराहारस्यौषधस्य प्रतिकर्मणो विसर्गस्य, अकालो वेति।\nलोकेऽप्येतभ्दवति- काले देवो वर्षत्यकाले देवो वर्षति, काले शीतमकाले शीतं, काले तपत्यकाले तपति, काले पुष्पफलमकाले चपुष्पफलमिति।\nतस्मादुभयमस्ति- काले मृत्युरकाले च; नैकान्तिकमत्र।\nयदि ह्यकाले मृत्युर्न स्यान्नियतकालप्रमाणमायुः सर्वं स्यात्; एवं गते हिताहितज्ञानमकारणं स्यात्,प्रत्यक्षानुमानोपदेशाश्चाप्रमाणानि स्युर्ये प्रमाणभूताः सर्वतन्त्रेषु, यैरायुष्याण्यनायुष्याणि चोपलभ्यन्ते।\nवाग्वस्तुमात्रमेतद्वादमृषयो मन्यन्ते- नाकाले मृत्युरस्तीति॥२८॥",
+      "transliteration": "kālākālamr̥tyvōstu khalu bhāvābhāvayōridamadhyavasitaṁ naḥ- \"yaḥ kaścin mriyatē sa kāla ēva mriyatē, na hikālacchidramasti\" ityēkē bhāṣantē।\ntaccāsamyak।\nna hyacchidratā sacchidratā vā kālasyōpapadyatē, kālasvalakṣaṇasvabhāvāt।\ntatrāhuraparē- yō yadā mriyatē sa tasya niyatō mr̥tyukālaḥ; sa sarvabhūtānāṁ satyaḥ, samakriyatvāditi।\nētadapi cānyathā'rthagrahaṇam।\nna hi kaścinna mriyata iti samakriyaḥ।\nkālō hyāyuṣaḥ pramāṇamadhikr̥tyōcyatē।\nyasya cēṣṭaṁ yō yadā mriyatē sa tasya mr̥tyukāla iti, tasya sarvē bhāvā yathāsvaṁ niyatakālā bhaviṣyanti; taccanōpapadyatē, pratyakṣaṁ hyakālāhāravacanakarmaṇāṁ phalamaniṣṭaṁ, viparyayē cēṣṭaṁ; pratyakṣataścōpalabhyatēkhalu kālākālavyaktistāsu tāsvavasthāsu taṁ tamarthamabhisamīkṣya, tadyathā- kālō'yamasyavyādhērāhārasyauṣadhasya pratikarmaṇō visargasya, akālō vēti।\nlōkē'pyētadbhavati- kālē dēvō varṣatyakālē dēvō varṣati, kālē śītamakālē śītaṁ, kālē tapatyakālē tapati, kālēpuṣpaphalamakālē ca puṣpaphalamiti।\ntasmādubhayamasti- kālē mr̥tyurakālē ca; naikāntikamatra।\nyadi hyakālē mr̥tyurna syānniyatakālapramāṇamāyuḥ sarvaṁ syāt; ēvaṁ gatē hitāhitajñānamakāraṇaṁ syāt,pratyakṣānumānōpadēśāścāpramāṇāni syuryē pramāṇabhūtāḥ sarvatantrēṣu, yairāyuṣyāṇyanāyuṣyāṇi cōpalabhyantē।\nvāgvastumātramētadvādamr̥ṣayō manyantē- nākālē mr̥tyurastīti॥28॥",
+      "transliteration_generated": false,
+      "english": "Our opinion on the existence and non-existence of timely and untimely death is as follows: Some scholars opine that 'Whosoever dies, dies on time since time has no void'. However, this is not correct. Time has neither void nor absence of void. Time has a distinct feature of its own which does not admit any void or absence thereof in its definition. Some others say 'whenever one dies, he dies at the scheduled, or pre-destined hour of death'. Being free from hatred or attachment (and therefore unbiased), time deals equally with all creatures (so death always occurs at the predestined moment)'. This also is simply a distortion of facts. The universal fact of equality is that there is no one who is not going to die. Time is always construed in relation to the standard span of life. If it is said that the time when one dies is the time predetermined for his death, then every movement of life as and when it occurs can be taken as pre- determined in respect of time. However, this also is not true as it is seen that inappropriate food, speech and activities lead to undesirable effects and if these factors are rectified appropriately, desirable effects are seen.\nOne can also observe by means of pratyaksha (direct perception), manifestation of various factors depending upon their timely or untimely action. For example, such and such diseases, food, medicine, therapy and remission (can act timely or untimely). Even a layman talks in these terms, such as, it rains on time or otherwise. This thing holds true even for death and hence it can occur on time and even otherwise. One cannot say that it always occurs on time. If there was no untimely death, then the lifespan of every one would have been fixed and therefore the knowledge of wholesome and unwholesome objects would be of no use at all. The sources of knowledge like perception, inference and verbal testimony accepted in all scriptures would cease to be sources of knowledge because all these sources of knowledge clearly prove that there are factors which are conducive to longevity and otherwise. Hence, the statement of some sages that untimely death cannot occur is confined to words only and not to facts.",
+      "english_source": "carakaonline",
+      "english_alt": "This is our conviction in the matter of the truth or otherwise of timely and untimely death. \"Whoever dies, dies in good time, for there is no such thing as a gap in time (that is when there is no time),\" thus some people argue. But this is improper. For there is no question of time having 'gap' or 'no gaps'. Time is what it is, its own unique self.\n\nHere others declare-\n\"Whenever a man dies that is the appointed time of death for him; for time is the arbiter of all creatures and acts impartially.\" This is also taking hold of the matter by the wrong end. Time's impartiality is not established by the mere fact that there is none who does not die. For we speak of time in relation to the period of life. To one who would have it that 'whenever a man dies, that is his appointed time of death, all other happenings too, whenever occurring, must seem to occur at the appointed time.' Such a view is certainly unacceptable. Evident to our eyes are the undesirable consequences of untimely eating, speaking and performance as also the desirable consequences of contrary behaviour. With our eyes we see too, the distinction of timeliness and untimeliness regarding this or that thing, in this or that condition. Thus for instance, we physicians say, this is the time or this is not the time for this disease, this diet, this medicine, this counter-action, or this relief.\n\nIn the world at large too, there is this usage: it rains in time; it also rains out of time. The cold is timely; the cold is not timely. The heat is timely, the heat is not timely. The efflorescence and fruitage are timely, the efflorescence and fruitage are not timely. Therefore, there is both, timely death and untimely death. There is nothing exclusively acceptable here.\n\nIf there were no untimely death, then all life should be of the appointed time-measure. Under such circumstances, the knowledge of the wholesome and the unwholesome would be purposeless, and all observation, inference and instruction, which are regarded as being valid in all sciences and by which we know what promotes and what curtails longevity, would be invalidated. For these reasons, the sages consider this argument-that there is no untimely death, as merely a verbal display.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28"
+        ],
+        "wisdomlib": [
+          "28-1",
+          "28-2",
+          "28-3",
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 376
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v029-030",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 30,
+      "verse_label": "29-30",
+      "section": "Lifespan of human beings",
+      "sanskrit": "वर्षशतं खल्वायुषः प्रमाणमस्मिन् काले॥२९॥\nतस्य निमित्तं प्रकृतिगुणात्मसंपत् सात्म्योपसेवनं चेति॥३०॥",
+      "transliteration": "varṣaśataṁ khalvāyuṣaḥ pramāṇamasmin kālē॥29॥\ntasya nimittaṁ prakr̥tiguṇātmasampat sātmyōpasēvanaṁ cēti॥30॥",
+      "transliteration_generated": false,
+      "english": "In the Kali Age, the normal span of life (of human beings) is one hundred years. The factors responsible for the maintenance (of the normal span) of life are:\nPrakriti sampat i.e. equilibrium of dosha in the constitution of individual\nGuna sampat i.e. excellence of the compactness of the body and excellence of hereditary qualities; and\natma sampat i.e. virtuous acts",
+      "english_source": "carakaonline",
+      "english_alt": "During this age the full measure of a man's life is a hundred years.\n\nTo this end are the excellence of physical and spiritual endowments and the observance of right living needed.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29-30"
+        ],
+        "wisdomlib": [
+          "29",
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 61
+    },
+    {
+      "passage_id": "sharirasthana_ch06_v031-034",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 34,
+      "verse_label": "31-34",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nशरीरं यद्यथा तच्च वर्तते क्लिष्टमामयैः।\nयथा क्लेशं विनाशं च याति ये चास्य धातवः॥३१॥\nवृध्दिह्रासौ यथा तेषां क्षीणानामौषधं च यत्।\nदेहवृध्दिकरा भावा बलवृद्धिकराश्च ये॥३२॥\nपरिणामकरा भावा या च तेषां पृथक् क्रिया।\nमलाख्याः सम्प्रसादाख्या धातवः प्रश्न एव च॥३३॥\nनवको निर्णयश्चास्य विधिवत् संप्रकाशितः।\nतथ्यः शरीरविचये शारीरे परमर्षिणा॥३४॥",
+      "transliteration": "tatra ślōkāḥ-\nśarīraṁ yadyathā tacca vartatē kliṣṭamāmayaiḥ।\nyathā klēśaṁ vināśaṁ ca yāti yē cāsya dhātavaḥ॥31॥\nvr̥ddhihrāsau yathā tēṣāṁ kṣīṇānāmauṣadhaṁ ca yat।\ndēhavr̥ddhikarā bhāvā balavr̥ddhikarāśca yē॥32॥\npariṇāmakarā bhāvā yā ca tēṣāṁ pr̥thak kriyā।\nmalākhyāḥ samprasādākhyā dhātavaḥ praśna ēva ca॥33॥\nnavakō nirṇayaścāsya vidhivat samprakāśitaḥ।\ntathyaḥ śarīravicayē śārīrē paramarṣiṇā॥34॥",
+      "transliteration_generated": false,
+      "english": "To summarize this chapter:\nThe following nine topics were duly discussed by the great sage in this chapter on the 'Analytical Study of the Body':\nDefinition of sharira (body), with a focus on how it is afflicted leading to disease and destruction\nIncrease or decrease of dhatu\nTreatment of deficient dhatu\nFactors responsible for the growth of the body\nFactors responsible for the promotion of strength\nFactors which help in the digestion and metabolism of food\nThe mode of action of each of the above mentioned factors\nmala (body wastes) and prasada (building blocks) types of dhatu (body elements)\nVarious queries (related to fetus development, birth process, life span and time of death etc.)",
+      "english_source": "carakaonline",
+      "english_alt": "Here are the recapitulatory verses-31-34. What the body is, how it functions., how it is afflicted by diseases, how it suffers pain and death., what are its elements, how they increase and decrease, how the deficient humors should be augmented, what factors promote the growth of the body [sharira] and what [???? because] [strength wh?] metabolic factors there are and what their individual function is what body-elements are known by the name of impurities and what by the name of purities, the ninefold question and the answer thereto-all this, has been presented truthfully and in due order by the great sage, in this chapter on the Analysis of the Body in the Section on \"Human Embodiment\".",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31-34"
+        ],
+        "wisdomlib": [
+          "31-34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "31-34",
+          "note": "unnumbered paragraph on the website, printed under verse 30; numbered from CarakaSamhitaOnline verse 31-34 (word overlap 0.33, lead 0.18)"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "31-34",
+          "note": "verse number set by carakaonline"
+        }
+      ],
+      "word_count": 114
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "6",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते शारीरस्थाने\nशरीरविचयशारीरं नाम षष्ठोऽध्यायः॥६॥",
+      "english": "Thus ends the sixth chapter of Sharira Sthana on the 'Analytical Study of the Body' of Agnivesha's work as redacted by Charaka."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "6",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Human Embodiment, in the treatise compiled by Agnivesha and revised by Caraka, the sixth chapter entitled \"The Analysis of the Body [i.e., sharira-vicaya]\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 28,
+    "verses": 34,
+    "both_english": 28,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 28,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 2614,
+    "words_english_alt": 2590
+  }
+}

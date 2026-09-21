@@ -5,7 +5,7 @@
   "chapter_number": 9,
   "chapter_title": "The therapeutics of Insanity (unmada-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083038.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -461,10 +461,20 @@
     },
     {
       "verse_number": "32½",
-      "text": "The potion of ghee and other similar measures, and the incantation-therapy, are recommended in the exogenous variety of insanity.\n33 Now listen to a description of the most successful recipes curative of insanity [unmada].",
+      "text": "The potion of ghee and other similar measures, and the incantation-therapy, are recommended in the exogenous variety of insanity.",
       "section": "Therapeutic Measures",
       "verse_start": 32,
       "verse_end": 32,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "33",
+      "text": "Now listen to a description of the most successful recipes curative of insanity [unmada].",
+      "section": "Therapeutic Measures",
+      "verse_start": 33,
+      "verse_end": 33,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -571,10 +581,20 @@
     },
     {
       "verse_number": "58-59",
-      "text": "The patient may be -given a potion of ancint [ancient?] ghee alone or the medicated ghee above described. Being given the maximum dose, he may be locked up in an under-ground cellar or in a house. The physician may administer specially old ghee to the patient. It will be found curative of tridiscordance and being perfectly pure, it is specially curative of spiritpossession.\n60-60¾. Its properties and actions are intensified when drunk as a potion, aud it is pungent and bitter in taste. The ghee kept for a period of ten years is called 'Ancient' ghee and it possesses very strong odor. The ghee, preserved for a longer period (i.e., for more than ten years) is of the color of lac-juice, cooling and curative of all kinds of possessions. It is highly promotive of the intellect and stands first as a purgative.",
+      "text": "The patient may be -given a potion of ancint [ancient?] ghee alone or the medicated ghee above described. Being given the maximum dose, he may be locked up in an under-ground cellar or in a house. The physician may administer specially old ghee to the patient. It will be found curative of tridiscordance and being perfectly pure, it is specially curative of spiritpossession.",
       "section": "Recipes",
       "verse_start": 58,
       "verse_end": 59,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "60-60¾",
+      "text": "Its properties and actions are intensified when drunk as a potion, aud it is pungent and bitter in taste. The ghee kept for a period of ten years is called 'Ancient' ghee and it possesses very strong odor. The ghee, preserved for a longer period (i.e., for more than ten years) is of the color of lac-juice, cooling and curative of all kinds of possessions. It is highly promotive of the intellect and stands first as a purgative.",
+      "section": "Recipes",
+      "verse_start": 60,
+      "verse_end": 60,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -701,10 +721,20 @@
     },
     {
       "verse_number": "80-81",
-      "text": "Or the patient may be anointed with mustard oil and tied hand and foot, laid out on his back in the sun; or he may be smeared with the leaves of cowage, or lightly branded with hot irons or scalded with boiling oil or water, or having scourged him with light whips, he may be left well secured with ropes in solitary confinement. From such drastic measures, the disorientated mind of the man is restored to normality.\n82-83 Thus, he may also be terrorised by means of snakes whose fangs have been removed or by trained lions and elephants, or by men dressed as bandits or foemen with weapons in their hands or men impersonating the king's officers may, having dragged him out securely bound, intimidate him with threats of immediate execution by order of the king.",
+      "text": "Or the patient may be anointed with mustard oil and tied hand and foot, laid out on his back in the sun; or he may be smeared with the leaves of cowage, or lightly branded with hot irons or scalded with boiling oil or water, or having scourged him with light whips, he may be left well secured with ropes in solitary confinement. From such drastic measures, the disorientated mind of the man is restored to normality.",
       "section": "Recipes",
       "verse_start": 80,
       "verse_end": 81,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "82-83",
+      "text": "Thus, he may also be terrorised by means of snakes whose fangs have been removed or by trained lions and elephants, or by men dressed as bandits or foemen with weapons in their hands or men impersonating the king's officers may, having dragged him out securely bound, intimidate him with threats of immediate execution by order of the king.",
+      "section": "Recipes",
+      "verse_start": 82,
+      "verse_end": 83,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -850,14 +880,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 84,
-  "word_count": 3936,
+  "total_verses": 87,
+  "word_count": 3933,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Insanity (unmada-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083038.html",
-      "verses": 84
+      "verses": 87
     }
   ]
 }

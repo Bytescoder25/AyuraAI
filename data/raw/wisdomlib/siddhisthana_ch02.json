@@ -5,7 +5,7 @@
   "chapter_number": 2,
   "chapter_title": "The Fivefold Purificatory Therapy (panchakarma-siddhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083078.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -209,13 +209,26 @@
     },
     {
       "verse_number": "23",
-      "text": "If errhine treatment is to be given in urgent conditions, in seasons other than the first rains, autumn or spring, then it should be given by making artificial conditions of these seasons. It should be given in the morning in summer, in the noon in the winter and in the rainy season when there are no clouds in the sky.\nHere are the recapitulatory verses-24. Thus has the fivefold mode of purificatory therapy been propounded regarding what is contra-indicated, in whom and wherefore and similarly what is indicated and in whom.",
+      "text": "If errhine treatment is to be given in urgent conditions, in seasons other than the first rains, autumn or spring, then it should be given by making artificial conditions of these seasons. It should be given in the morning in summer, in the noon in the winter and in the rainy season when there are no clouds in the sky.",
       "section": "Subjects Fit and Unfit for the Procedures",
       "verse_start": 23,
       "verse_end": 23,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
+    },
+    {
+      "verse_number": "24",
+      "text": "Here are the recapitulatory verses-24. Thus has the fivefold mode of purificatory therapy been propounded regarding what is contra-indicated, in whom and wherefore and similarly what is indicated and in whom.",
+      "section": "Subjects Fit and Unfit for the Procedures",
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "split_from": "23",
+      "number_source": "carakaonline",
+      "label_note": "unnumbered paragraph on the website, printed under verse 23; numbered from CarakaSamhitaOnline verse 24-28 (word overlap 0.36, lead 0.29)"
     },
     {
       "verse_number": "25",
@@ -268,7 +281,7 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 26,
+  "total_verses": 27,
   "word_count": 3063,
   "pages": [
     {

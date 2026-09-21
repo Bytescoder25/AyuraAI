@@ -5,7 +5,7 @@
   "chapter_number": 1,
   "chapter_title": "Successful line of Treatment (kalpana-siddhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083077.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -49,10 +49,20 @@
     },
     {
       "verse_number": "7-7½",
-      "text": "Oleation cures the morbidity of Vata, makes the body soft and disintegrates the accumulation of morbid matter, while sudation liquefies the morbid matter which is stuck up in the minute channels of the body of the person who has undergone oleation therapy.\n8-8¼. The person who is to be subjected to emesis should have his Kapha in the stomach roused up by a diet of milk mixed with meat juice and the flesh of domestic, aquatic aud wet-land animals. The person who is to be administered purgation should be given the meat-juice of Jangala animals, soups mixed with unctuous articles and articles non-promotive of Kapha.",
+      "text": "Oleation cures the morbidity of Vata, makes the body soft and disintegrates the accumulation of morbid matter, while sudation liquefies the morbid matter which is stuck up in the minute channels of the body of the person who has undergone oleation therapy.",
       "section": "Agnivesha's Inquiry",
       "verse_start": 7,
       "verse_end": 7,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "8-8¼",
+      "text": "The person who is to be subjected to emesis should have his Kapha in the stomach roused up by a diet of milk mixed with meat juice and the flesh of domestic, aquatic aud wet-land animals. The person who is to be administered purgation should be given the meat-juice of Jangala animals, soups mixed with unctuous articles and articles non-promotive of Kapha.",
+      "section": "Agnivesha's Inquiry",
+      "verse_start": 8,
+      "verse_end": 8,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -129,10 +139,20 @@
     },
     {
       "verse_number": "16-16½",
-      "text": "If the emesis goes wrong, then there occur eruptions, wheals and itching on the body, imperfect cleansing of the stomach and body-channels and heaviness of the limbs. Thirst, stupor,Tainting, provocation bi Vata, loss of sleep and loss of strength etc, occur in case of over-action of emesis.\n17-17½ Purification of the alimentary tract, clarity of the senses, lightness of the body, stimulation of the gastric fire, a sense of well-being and passing of feces, bile, mucus and wind in succession in his motions are the signs of successful purgation.",
+      "text": "If the emesis goes wrong, then there occur eruptions, wheals and itching on the body, imperfect cleansing of the stomach and body-channels and heaviness of the limbs. Thirst, stupor,Tainting, provocation bi Vata, loss of sleep and loss of strength etc, occur in case of over-action of emesis.",
       "section": "Symptoms of Right, Under and Over Action of Emesis and Purgation",
       "verse_start": 16,
       "verse_end": 16,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "17-17½",
+      "text": "Purification of the alimentary tract, clarity of the senses, lightness of the body, stimulation of the gastric fire, a sense of well-being and passing of feces, bile, mucus and wind in succession in his motions are the signs of successful purgation.",
+      "section": "Symptoms of Right, Under and Over Action of Emesis and Purgation",
+      "verse_start": 17,
+      "verse_end": 17,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -279,10 +299,20 @@
     },
     {
       "verse_number": "32",
-      "text": "Enema is specially indicated in persons whose limbs have become •tiff or contracted, who are suffering from lameness in both legs, who have suffered from fractures and dislocation and who suffer from rheumatic lesions affecting the extremities.\n33; Enema is also indicated in distension of abdomen, scybalous stools, colic, inappetence and similar other disorders affecting the gastro-intestinal tract.",
+      "text": "Enema is specially indicated in persons whose limbs have become •tiff or contracted, who are suffering from lameness in both legs, who have suffered from fractures and dislocation and who suffer from rheumatic lesions affecting the extremities.",
       "section": "All about Enemata",
       "verse_start": 32,
       "verse_end": 32,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "33",
+      "text": "Enema is also indicated in distension of abdomen, scybalous stools, colic, inappetence and similar other disorders affecting the gastro-intestinal tract.",
+      "section": "All about Enemata",
+      "verse_start": 33,
+      "verse_end": 33,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -558,14 +588,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 55,
-  "word_count": 2776,
+  "total_verses": 58,
+  "word_count": 2773,
   "pages": [
     {
       "page": "-",
       "title": "Successful line of Treatment (kalpana-siddhi)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083077.html",
-      "verses": 55
+      "verses": 58
     }
   ]
 }

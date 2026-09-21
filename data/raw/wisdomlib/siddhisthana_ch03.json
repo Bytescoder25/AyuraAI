@@ -5,7 +5,7 @@
   "chapter_number": 3,
   "chapter_title": "The Principles of the Enema Procedure (basti-sutra-sddhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083079.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -29,10 +29,30 @@
     },
     {
       "verse_number": "3",
-      "text": "Agnivesha, with folded hands made the following inquiry of Punarvasu, as he was sitting at leisure surrounded by a host of great sages amidst the pleasant Himalaya as in the neighbourhood of the abode of Kubera, the god of wealth:-\n4-5 \"What are the factors, observing which, an enema [basti] administered to a patient is attended with success? Of what material is the tube made? What is its length and shape? What is its quality and what are the sources of the enema-receptacle and what should be the qualities of those receptacles? What is the pharmaceutical formula of the evacuative enema? What is the mode of administration? What is the measure of the enema solution? What is the proportion of the unctuous substance? What is the method to be observed in the bed? What are the varieties of enema and in whom are they indicated?\" Hearing these questions, the great sage spoke in answer thus.\n6 \"If the enema [basti] is administered after a full investigation of morbid humors, the medications, clime and season, homologation of the patient, his digestive power, psychic condition, age and vitality etc., it will give definite results in bringing about the success of the enema and achieving all its objects.",
+      "text": "Agnivesha, with folded hands made the following inquiry of Punarvasu, as he was sitting at leisure surrounded by a host of great sages amidst the pleasant Himalaya as in the neighbourhood of the abode of Kubera, the god of wealth:-",
       "section": "",
       "verse_start": 3,
       "verse_end": 3,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "4-5",
+      "text": "\"What are the factors, observing which, an enema [basti] administered to a patient is attended with success? Of what material is the tube made? What is its length and shape? What is its quality and what are the sources of the enema-receptacle and what should be the qualities of those receptacles? What is the pharmaceutical formula of the evacuative enema? What is the mode of administration? What is the measure of the enema solution? What is the proportion of the unctuous substance? What is the method to be observed in the bed? What are the varieties of enema and in whom are they indicated?\" Hearing these questions, the great sage spoke in answer thus.",
+      "section": "",
+      "verse_start": 4,
+      "verse_end": 5,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "6",
+      "text": "\"If the enema [basti] is administered after a full investigation of morbid humors, the medications, clime and season, homologation of the patient, his digestive power, psychic condition, age and vitality etc., it will give definite results in bringing about the success of the enema and achieving all its objects.",
+      "section": "",
+      "verse_start": 6,
+      "verse_end": 6,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -49,10 +69,20 @@
     },
     {
       "verse_number": "8-9½",
-      "text": "The length of the enema tube should be six, twelve or eight finger-breadths, according as the age of the patient is six, twenty or twelve years respectively. The hole or calibre of the tube should be such that it allows the passage of a green gram, jujube or math grain respectively, and stopped with a stylet, and the circumference of the tube at the base and apex should be respectively of the thumb and the little finger of the patient. It should be straight and tapering like the cow's tail, smooth and globular at the mouth. There should be one ear attached to it at the first quarter from the mouth and there should be two ears more at the base for linking it with the receptaele.\n10-11; The enema receptacle should be made of the bladder of an old ox, buffallo, deer, hog or goat. It should be firm, thin, with all its veins removed, free from smell, tanned and colored red with astringents and very soft and very clean. On ascertaining the age of the patient, the bladder should be connected with the appropriate kind of enema-tube, and well secured by means of strings.",
+      "text": "The length of the enema tube should be six, twelve or eight finger-breadths, according as the age of the patient is six, twenty or twelve years respectively. The hole or calibre of the tube should be such that it allows the passage of a green gram, jujube or math grain respectively, and stopped with a stylet, and the circumference of the tube at the base and apex should be respectively of the thumb and the little finger of the patient. It should be straight and tapering like the cow's tail, smooth and globular at the mouth. There should be one ear attached to it at the first quarter from the mouth and there should be two ears more at the base for linking it with the receptaele.",
       "section": "The Material and Size etc., of Enema Tube",
       "verse_start": 8,
       "verse_end": 9,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "10-11",
+      "text": "The enema receptacle should be made of the bladder of an old ox, buffallo, deer, hog or goat. It should be firm, thin, with all its veins removed, free from smell, tanned and colored red with astringents and very soft and very clean. On ascertaining the age of the patient, the bladder should be connected with the appropriate kind of enema-tube, and well secured by means of strings.",
+      "section": "The Material and Size etc., of Enema Tube",
+      "verse_start": 10,
+      "verse_end": 11,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -368,14 +398,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 36,
-  "word_count": 3150,
+  "total_verses": 39,
+  "word_count": 3147,
   "pages": [
     {
       "page": "-",
       "title": "The Principles of the Enema Procedure (basti-sutra-sddhi)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083079.html",
-      "verses": 36
+      "verses": 39
     }
   ]
 }

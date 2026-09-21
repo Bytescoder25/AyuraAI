@@ -5,7 +5,7 @@
   "chapter_number": 16,
   "chapter_title": "The therapeutics of Anemia (panduroga-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083045.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -49,10 +49,20 @@
     },
     {
       "verse_number": "5",
-      "text": "Thereafter the complexion, vitality, unctuousness and other qualities of the vital essence become excessively diminished as a result of the morbidity of humors as well as of the body-elements.\n6 In consequence, the person becomes depleted in blood and fat and devitalized and suffers from asthenia of the sense-organs and discoloration of the skin. Now listen to a description of the etiology and signs and symptoms of anemia.",
+      "text": "Thereafter the complexion, vitality, unctuousness and other qualities of the vital essence become excessively diminished as a result of the morbidity of humors as well as of the body-elements.",
       "section": "Varieties",
       "verse_start": 5,
       "verse_end": 5,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "6",
+      "text": "In consequence, the person becomes depleted in blood and fat and devitalized and suffers from asthenia of the sense-organs and discoloration of the skin. Now listen to a description of the etiology and signs and symptoms of anemia.",
+      "section": "Varieties",
+      "verse_start": 6,
+      "verse_end": 6,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -339,10 +349,20 @@
     },
     {
       "verse_number": "65-65½",
-      "text": "Take tender sprouts of pomelo and having roasted them on the fire, quench and crush them up in cow's urine. A potion of its filtered solution i« curative of edema induced by anemia[panduroga].\n66 67. The patient may take the yellow milk plant, white and black turpeths, deodar and dried ginger either reduced to paste in 16 tolas of cows urine or decocted in the cow's urine or boiled in cow's milk. This medicament is promotive of the elimination of the waste products in the body.",
+      "text": "Take tender sprouts of pomelo and having roasted them on the fire, quench and crush them up in cow's urine. A potion of its filtered solution i« curative of edema induced by anemia[panduroga].",
       "section": "Medicated Ghees",
       "verse_start": 65,
       "verse_end": 65,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "66-67",
+      "text": "The patient may take the yellow milk plant, white and black turpeths, deodar and dried ginger either reduced to paste in 16 tolas of cows urine or decocted in the cow's urine or boiled in cow's milk. This medicament is promotive of the elimination of the waste products in the body.",
+      "section": "Medicated Ghees",
+      "verse_start": 66,
+      "verse_end": 67,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -760,14 +780,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 75,
-  "word_count": 4265,
+  "total_verses": 77,
+  "word_count": 4262,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Anemia (panduroga-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083045.html",
-      "verses": 75
+      "verses": 77
     }
   ]
 }

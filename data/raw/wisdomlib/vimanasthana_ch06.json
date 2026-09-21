@@ -5,7 +5,7 @@
   "chapter_number": 6,
   "chapter_title": "Nosology (roganika-vimana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730013.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -129,10 +129,20 @@
     },
     {
       "verse_number": "5",
-      "text": "Vata, Pitta and Kapha are the morbific factors affecting the body. Among the disorders engendered by these three morbid humors are fever, diarrhea, edema, consumption, dyspnea, urinary anomalies and dermatosis etc.\n6 Of both kinds of morbific factors (Psychic and somatic), the exciting factors are three. They are-non-homologatory contact of the senses with their sense-objects, volitional transgression and time-effect.",
+      "text": "Vata, Pitta and Kapha are the morbific factors affecting the body. Among the disorders engendered by these three morbid humors are fever, diarrhea, edema, consumption, dyspnea, urinary anomalies and dermatosis etc.",
       "section": "The Somatic Disease-factors",
       "verse_start": 5,
       "verse_end": 5,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "6",
+      "text": "Of both kinds of morbific factors (Psychic and somatic), the exciting factors are three. They are-non-homologatory contact of the senses with their sense-objects, volitional transgression and time-effect.",
+      "section": "The three kinds of exciting factors",
+      "verse_start": 6,
+      "verse_end": 6,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -149,10 +159,20 @@
     },
     {
       "verse_number": "8",
-      "text": "These disorders both psychic such as desire etc., and somatic such as fever etc., following one another, occasionally occur together.\n9 The natural concurrence between passion and ignorance is invariable. For ignorance cannot act in the absence of passion.",
+      "text": "These disorders both psychic such as desire etc., and somatic such as fever etc., following one another, occasionally occur together.",
       "section": "The Inter-relation between both",
       "verse_start": 8,
       "verse_end": 8,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "9",
+      "text": "The natural concurrence between passion and ignorance is invariable. For ignorance cannot act in the absence of passion.",
+      "section": "The Inter-relation between both",
+      "verse_start": 9,
+      "verse_end": 9,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -249,7 +269,7 @@
     },
     {
       "verse_number": "13",
-      "text": "On account of the preponderance of this or that humor in a man, he is spoken of, for convenience, as belonging to this or that humoral habitus; but there is no question of such a type being considered as normal as it is definitely an abnormal condition, the humors being aggravated. Therefore, these different types of habitus cannot be said to exist as representing the normal condition of health. There are, to be sure, persons with a preponderance of Vata, Pitta or Kapha humor but these are to be known as departures from the normal condition.\n14-(1) For these four classes of men there are four different kinds of regimen which are beneficial.",
+      "text": "On account of the preponderance of this or that humor in a man, he is spoken of, for convenience, as belonging to this or that humoral habitus; but there is no question of such a type being considered as normal as it is definitely an abnormal condition, the humors being aggravated. Therefore, these different types of habitus cannot be said to exist as representing the normal condition of health. There are, to be sure, persons with a preponderance of Vata, Pitta or Kapha humor but these are to be known as departures from the normal condition.",
       "section": "The Nature of Habitus as Vata etc.",
       "verse_start": 13,
       "verse_end": 13,
@@ -258,11 +278,31 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "14",
-      "text": "For those who evince the balanced condition of the three humors, the regimen too, is of the balanced type As regards the remaining three who suffer from the preponderance of one or the other of the humors, three distinct regimens that are antagonistic to the preponderant humors are devised for their benefit, keeping in view the particular humoral excess which has to be corrected. These regimens are to be observed till the thermal processes have returned to the normal. Once they have become normal, a regimen of moderation should be followed. Whatever else, by way of medicine, contributes to this end-all that, is the desideratum we shall now explain at length.\n15 All the three following types of men are to be regarded as diseased, although in the opinion of the physicians belonging to another school of thought, they are not to be so regarded. They are: persons of the Vata type, the Pitta type and the Kapha type. The special characteristics of these three types are as follows:-The Vata disorders in the case of the Vata type, the Pitta disorders in the case of the Pitta type and the Kapha disorders in the case of the Kapha type are more liable to occur and in greater severity.",
+      "verse_number": "14-1",
+      "text": "For these four classes of men there are four different kinds of regimen which are beneficial.",
       "section": "The Nature of Habitus as Vata etc.",
       "verse_start": 14,
       "verse_end": 14,
+      "verse_part": 1,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "14",
+      "text": "For those who evince the balanced condition of the three humors, the regimen too, is of the balanced type As regards the remaining three who suffer from the preponderance of one or the other of the humors, three distinct regimens that are antagonistic to the preponderant humors are devised for their benefit, keeping in view the particular humoral excess which has to be corrected. These regimens are to be observed till the thermal processes have returned to the normal. Once they have become normal, a regimen of moderation should be followed. Whatever else, by way of medicine, contributes to this end-all that, is the desideratum we shall now explain at length.",
+      "section": "The Nature of Habitus as Vata etc.",
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "15",
+      "text": "All the three following types of men are to be regarded as diseased, although in the opinion of the physicians belonging to another school of thought, they are not to be so regarded. They are: persons of the Vata type, the Pitta type and the Kapha type. The special characteristics of these three types are as follows:-The Vata disorders in the case of the Vata type, the Pitta disorders in the case of the Pitta type and the Kapha disorders in the case of the Kapha type are more liable to occur and in greater severity.",
+      "section": "The Nature of Habitus as Vata etc.",
+      "verse_start": 15,
+      "verse_end": 15,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -358,14 +398,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 35,
-  "word_count": 2262,
+  "total_verses": 39,
+  "word_count": 2258,
   "pages": [
     {
       "page": "-",
       "title": "Nosology (roganika-vimana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730013.html",
-      "verses": 35
+      "verses": 39
     }
   ]
 }

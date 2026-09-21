@@ -1,0 +1,946 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 8,
+  "chapter_slug": "sutrasthana_ch08",
+  "chapter_title_english": "The Disciplinary Protocol for Sense and Motor Organs",
+  "chapter_title_english_alt": "The Discipline of the Senses (indriya-upakrama)",
+  "chapter_title_sanskrit": "Indriyopakramaniya Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Indriyopakramaniya_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627518.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Discipline of the Senses (indriya-upakrama)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627518.html",
+        "verses": 57
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch08_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथात इन्द्रियोपक्रमणीयमध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥2॥",
+      "transliteration": "Ahāta indriyōpakramaṇīyamadhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Indriyopakramaniya\" (Disciplinary protocol for sense organs). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The discipline of the senses (indriya-upakrama).\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Indriya pancha-panchaka (Five pentads of sense organs)",
+      "sanskrit": "इह खलु पञ्चेन्द्रियाणि, पञ्चेन्द्रियद्रव्याणि, पञ्चेन्द्रियाधिष्ठानानि, पञ्चेन्द्रियार्थाः,\nपञ्चेन्द्रियबुद्धयो भवन्ति,इत्युक्तमिन्द्रियाधिकारे॥३॥",
+      "transliteration": "Iha khalu pañcēndriyāṇi, pañcēndriyadravyāṇi, pañcēndriyādhiṣṭhānāni, pañcēndriyārthāḥ,pañcēndriyabuddhayō bhavanti, ityuktamindriyādhikārē॥3॥",
+      "transliteration_generated": false,
+      "english": "There are five sense organs, five (types of) matters of sense organs, five (different) sites of sense organs, five sense objects and five (types of) sensory perceptions, thus said in the context of sense organs.",
+      "english_source": "carakaonline",
+      "english_alt": "According to this science, there are five sense-faculties (Pancendriya-pañcendriya), five sense-materials (Pancendriya-dravya-pañcendriya-dravya), five sense-organs (Pancendriya-adhishthana-pañcendriya-adhiṣṭhāna), five sense-objects (Pancendriya-artha-pañcendriya-artha) and five sense-perceptions (Pancendriya-buddha-pañcendriya-buddha). Thus it has been laid down on the subject of the senses (indriya).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Super-sensuality of mind",
+      "sanskrit": "अतीन्द्रियं पुनर्मनः सत्त्वसञ्ज्ञकं, 'चेतः' इत्याहुरेके, तदर्थात्मसम्पदायत्तचेष्टं चेष्टाप्रत्ययभूतमिन्द्रियाणाम्॥४॥",
+      "transliteration": "Atīndriyaṁ punarmanaḥ sattvasañjñakaṁ, 'cētaḥ' ityāhurēkē, tadarthātmasampadāyattacēṣṭaṁcēṣṭāpratyayabhūtamindriyāṇām॥4॥",
+      "transliteration_generated": false,
+      "english": "Mind transcends the sense organs. It is termed as sattva, while some others call it as chetas. Its action is dependent on its objects and accomplishments of the Self i.e. atman or atma. It is responsible for the actions of the sense organs.",
+      "english_source": "carakaonline",
+      "english_alt": "The mind which is super-sensual is designated \"Sattva\" or Psyche and some call it \"Cetah\" [Cetas] (consciousness). Its function is dependent on the presence of the mental object and the spirit. It is the cause of the activity of the sense-organs.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Cause of diverse manifestations of one and same mind",
+      "sanskrit": "स्वार्थेन्द्रियार्थसङ्कल्पव्यभिचरणाच्चानेकमेकस्मिन् पुरुषे सत्त्वं, रजस्तमःसत्त्वगुणयोगाच्च; न चानेकत्वं, नह्येकं ह्येककालमनेकेषु प्रवर्तते; तस्मान्नैककाला सर्वेन्द्रियप्रवृत्तिः॥५॥",
+      "transliteration": "Svārthēndriyārthasaṅkalpavyabhicaraṇāccānēkamēkasmin puruṣē sattvaṁ,rajastamaḥsattvaguṇayōgācca; na cānēkatvaṁ, nahyēkaṁ hyēkakālamanēkēṣu pravartatē;tasmānnaikakālā sarvēndriyapravr̥ttiḥ॥5॥",
+      "transliteration_generated": false,
+      "english": "In a single person, mind seems to be numerous because of variations in its own objects, objects of sense organs, its analytical activity related to quickly moving and making its contact with different sensory organs and also due to its inherent connection with the qualities of rajas, tamas and sattva, but in reality it is one. Mind being one, there is no contact with more than one sense organ at a time and therefore there is no simultaneous activity of all the sense organs.",
+      "english_source": "carakaonline",
+      "english_alt": "On account of the multiplicity of mental objects, sense-objects and impulses, as also of the combinations of the qualities of Rajas, Tamas and Sattva, the mind appears as multi faceted in one and the same person. There is no multiplicity of minds, because a single mind cannot have contact with many sense objects simultaneously. Hence, all sense-organs do not function at one and the same moment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 84
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Determination of Psychological Trait",
+      "sanskrit": "यद्गुणं चाभीक्ष्णं पुरुषमनुवर्तते सत्त्वं तत्सत्त्वमेवोपदिशन्ति मुनयो बाहुल्यानुशयात्॥६॥",
+      "transliteration": "Yadguṇaṁ cābhīkṣṇaṁ puruṣamanuvartatē sattvaṁ tatsattvamēvōpadiśanti munayō bāhulyānuśayāt॥6॥",
+      "transliteration_generated": false,
+      "english": "The sages describe the mind according to the predominance of the guna (quality or predisposition), which is predominantly and repeatedly represented in the mind of a person.",
+      "english_source": "carakaonline",
+      "english_alt": "Whatever trait manifests most frequently in a man's mental make up, of that mentality he is said to be by the wise, on account of his predominant association with it.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Perception by Association of Mind and Sense Organs",
+      "sanskrit": "मनःपुरःसराणीन्द्रियाण्यर्थग्रहणसमर्थानि भवन्ति॥७॥",
+      "transliteration": "Manaḥpuraḥsarāṇīndriyāṇyarthagrahaṇasamarthāni bhavanti॥7॥",
+      "transliteration_generated": false,
+      "english": "The sense organs are capable of perceiving objects only when they are associated with the mind.",
+      "english_source": "carakaonline",
+      "english_alt": "The sense-organs when led by the mind, are capable of contacting the sense-objects.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Five sense organs",
+      "sanskrit": "तत्र चक्षुः श्रोत्रं घ्राणं रसनं स्पर्शनमिति पञ्चेन्द्रियाणि॥८॥",
+      "transliteration": "Tatra cakṣuḥ śrōtraṁ ghrāṇaṁ rasanaṁ sparśanamiti pañcēndriyāṇi॥8॥",
+      "transliteration_generated": false,
+      "english": "The five sense organs are-visual, auditory, olfactory, gustatory and the tactile.",
+      "english_source": "carakaonline",
+      "english_alt": "Sight, hearing, smell, taste and touch are the five sense faculties?",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 11
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Origin of five sense matters",
+      "sanskrit": "पञ्चेन्द्रियद्रव्याणि- खं वायुर्ज्योतिरापो भूरिति॥९॥",
+      "transliteration": "pañcēndriyadravyāṇi- khaṁ vāyurjyōtirāpō bhūriti॥9॥",
+      "transliteration_generated": false,
+      "english": "The five (types of) matter of sense organs are- akasha, vayu, tejas, apa and prithvi.",
+      "english_source": "carakaonline",
+      "english_alt": "The five sense-materials are ether, air, light, water and earth.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 15
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Five sites of sensations",
+      "sanskrit": "पञ्चेन्द्रियाधिष्ठानानि- अक्षिणी कर्णौ नासिके जिह्वा त्वक् चेति॥१०॥",
+      "transliteration": "Pañcēndriyādhiṣṭhānāni- akṣiṇī karṇau nāsikē jihvā tvak cēti॥10॥",
+      "transliteration_generated": false,
+      "english": "The five (different) sites of sense organs are- eyes, ears, nose, tongue and skin.",
+      "english_source": "carakaonline",
+      "english_alt": "The five sense-organs are the eyes, the cars, the nose, the tongue and the skin.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.78,
+      "notes": [],
+      "word_count": 14
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Five sense objects",
+      "sanskrit": "पञ्चेन्द्रियार्थाः- शब्दस्पर्शरूपरसगन्धाः॥११॥",
+      "transliteration": "Pañcēndriyārthāḥ- śabdasparśarūparasagandhāḥ॥11॥",
+      "transliteration_generated": false,
+      "english": "The five sense objects are - shabda (sound), sparsha (touch), rupa (vision), rasa (taste) and gandha (smell).",
+      "english_source": "carakaonline",
+      "english_alt": "The five sense-objects are sound, touch, shape, taste and smell.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.69,
+      "notes": [],
+      "word_count": 17
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Five sensory perceptions",
+      "sanskrit": "पञ्चेन्द्रियबुद्धयः- चक्षुर्बुद्ध्यादिकाः; ताः पुनरिन्द्रियेन्द्रियार्थसत्त्वात्मसन्निकर्षजाः, क्षणिका, निश्चयात्मिकाश्च, इत्येतत्पञ्चपञ्चकम्॥१२॥",
+      "transliteration": "Cakṣurbuddhyādikāḥ; tāḥ punarindriyēndriyārthasattvātmasannikarṣajāḥ,kṣaṇikā, niścayātmikāśca, ityētat pañcapañcakam॥12॥",
+      "transliteration_generated": false,
+      "english": "The five (types of) sensory perceptions are- visual perception etc. They are produced in conjunction with the senses, sense objects, mind and the self (atman). They are momentary and determinative. The five pentads are thus described.",
+      "english_source": "carakaonline",
+      "english_alt": "The five perceptions are the visual perception etc. These perceptions are the results of the coordination of the senses, sense-objects (Indriyartha-indriyārtha), mind and soul; they are fleeting and are of the nature of decisions. These then are the five pentads.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Adhyatma dravya guna samgraha (substances and qualities pertaining to soul)",
+      "sanskrit": "मनो मनोर्थो बुद्धिरात्मा चेत्यध्यात्मद्रव्यगुणसङ्ग्रहः शुभाशुभप्रवृत्तिनिवृत्तिहेतुश्च, द्रव्याश्रितं चकर्म; यदुच्यते क्रियेति॥१३॥",
+      "transliteration": "Manō manōrthō buddhirātmā cētyadhyātmadravyaguṇasaṅgrahaḥ śubhāśubhapravr̥ttinivr̥ttihētuśca, dravyāśritaṁ ca karma; yaducyatē kriyēti॥13॥",
+      "transliteration_generated": false,
+      "english": "In brief, the substances and qualities pertaining to self (atman) comprise of - the mind, objects of the mind, intellect and the self. This entire set is responsible for an individual's proclivity towards and abstinence from auspicious and inauspicious acts respectively. Actions also known as therapeutic measures are dependent on substance.",
+      "english_source": "carakaonline",
+      "english_alt": "The mind, the mind-objects, the understanding and the spirit constitute the aggregate of spiritual elements and qualities. This aggregate is the source of good or bad activity or inactivity. Action which is also called Therapeusis, depends on the substance.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Specific constituents and subjects of sense organs",
+      "sanskrit": "तत्रानुमानगम्यानां पञ्चमहाभूतविकारसमुदायात्मकानामपि सतामिन्द्रियाणां तेजश्चक्षुषि, खं श्रोत्रे, घ्राणे क्षितिः, आपो रसने,स्पर्शनेऽनिलो विशेषेणोपपद्यते।\nतत्र यद्यदात्मकमिन्द्रियं विशेषात्तत्तदात्मकमेवार्थमनुगृह्णाति, तत्स्वभावाद्विभुत्वाच्च॥१४॥",
+      "transliteration": "Tatrānumānagamyānāṁ pañcamahābhūtavikārasamudāyātmakānāmapi satāmindriyāṇāṁ tējaścakṣuṣi,khaṁ śrōtrē, ghrāṇē kṣitiḥ, āpō rasanē, sparśanē'nilō viśēṣēṇōpapadyatē।\ntatra yadyadātmakamindriyaṁ viśēṣāttattadātmakamēvārthamanugr̥hṇāti, tatsvabhāvādvibhutvācca॥14॥",
+      "transliteration_generated": false,
+      "english": "The extant sense organs, which are comprehensible by inference, are composed of the (various) combinations of the five mahabhuta (or basic elements). There is a predominance of tejas in the eyes, akasha in ears, prithvi in nose, apa in tongue and vayu in skin sense organs. Thus, the sense organs perceive their objects according to the predominance of their constituent mahabhuta because of the similarity of their inherent nature (svabhava) and specific capability of sense perception (vibhu).",
+      "english_source": "carakaonline",
+      "english_alt": "Although the senses, which are recognised by means of inference, are in general aggregates of all the five proto-elements, yet light in the eye, ether in the ear, earth in the smell, water in the taste, and air in the touch are found to predominate.\n\nFrom among these, each sense, predominant in one element in particular, contacts objects which have a similar predominance of that element, owing to innate affinity and ubiquity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14",
+          "14-1"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 77
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Causes of abnormal and normal sensations",
+      "sanskrit": "तदर्थातियोगायोगमिथ्यायोगात् समनस्कमिन्द्रियं विकृतिमापद्यमानं यथास्वं बुद्ध्युपघाताय सम्पद्यते, सामर्थ्ययोगात् पुनः प्रकृतिमापद्यमानं यथास्वं बुद्धिमाप्याययति॥१५॥",
+      "transliteration": "Tadarthātiyōgāyōgamithyāyōgāt samanaskamindriyaṁ vikr̥timāpadyamānaṁ yathāsvaṁbuddhyupaghātāya sampadyatē, sāmarthyayōgāt punaḥ prakr̥timāpadyamānaṁ yathāsvaṁbuddhimāpyāyayati॥15॥",
+      "transliteration_generated": false,
+      "english": "Skewed (excessive, deficient and improper) association of senses with their objects of focus, together with the mind, leads to abnormal sensations and emotions, while proper association returns such sensations to normalcy.",
+      "english_source": "carakaonline",
+      "english_alt": "By over-contact, non-contact and mis-contact of the senses with their objects, the senses, together with the mind, getting vitiated, lead to the impairment of understanding in their own respective spheres. On the other hand right contact, regaining the normal state, conduces to the enhancement of understanding in due manner.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Object of mind",
+      "sanskrit": "मनसस्तु चिन्त्यमर्थः।\nतत्र मनसो मनोबुद्धेश्च त एव समानातिहीनमिथ्यायोगाः प्रकृतिविकृतिहेतवो भवन्ति॥१६॥",
+      "transliteration": "Manasastu cintyamarthaḥ।\ntatra manasō manōbuddhēśca ta ēva samānātihīnamithyāyōgāḥ prakr̥tivikr̥tihētavō bhavanti॥16॥",
+      "transliteration_generated": false,
+      "english": "The object of the mind is to think. Proper and improper (excessive, deficient and deviant) association of mind and its ultimate perception (mano-buddhi) causes normal and abnormal perceptions respectively.",
+      "english_source": "carakaonline",
+      "english_alt": "The object of the mind is that which is thinkable. The right, as well as excessive, deficient and erroneous perceptions are the causes respectively, of the order and the disorder of the mind and understanding.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Preservation of normal mind",
+      "sanskrit": "तत्रेन्द्रियाणां समनस्कानामनुपतप्तानामनुपतापाय प्रकृतिभावे प्रयतितव्यमेभिर्हेतुभिः; तद्यथा सात्म्येन्द्रियार्थसंयोगेनबुद्ध्या सम्यगवेक्ष्यावेक्ष्य कर्मणां सम्यक् प्रतिपादनेन, देशकालात्मगुणविपरीतोपासनेन चेति। तस्मादात्महितं चिकीर्षता सर्वेण सर्वं सर्वदा स्मृतिमास्थाय सद्वृत्तमनुष्ठेयम्॥१७॥",
+      "transliteration": "Tatrēndriyāṇāṁ samanaskānāmanupataptānāmanupatāpāya prakr̥tibhāvē prayatitavyamēbhirhētubhiḥ;tadyathā- sātmyēndriyārthasaṁyōgēna buddhyā samyagavēkṣyāvēkṣya karmaṇāṁ samyakpratipādanēna, dēśakālātmaguṇaviparītōpāsanēna cēti।\ntasmādātmahitaṁ cikīrṣatā sarvēṇa sarvaṁ sarvadā smr̥timāsthāya sadvr̥ttamanuṣṭhēyam॥17॥",
+      "transliteration_generated": false,
+      "english": "One should always make efforts to maintain normalcy of sense organs with mind and protect them from any kind of trauma. This can be achieved by proper association of sense organs and their objects, performance of duties after duly considering their pros and cons with the help of the intellect together with the sense faculties and by following (preventive) measures opposite to the qualities of place, season and one's own constitution. So all, who are desirous of their own well-being, should always remember and abide by all the codes of conduct (described in the following verse).",
+      "english_source": "carakaonline",
+      "english_alt": "For preserving the normality of the sense-organs and the mind, and for protecting them from abnormality, effort should be made by the following means.\n\nThe wholesome contact of the sense-organs and their objects, the proper performance of actions after intelligent and repeated scrutiny, and resorting to the habitual use of agents that counteract the prevailing traits of clime, season and one's own constitution.\n\nTherefore, all those desirous of their welfare should always remember and put into practice all the rules of right conduct.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17-1",
+          "17-2",
+          "17-3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 96
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Sadvritta for positive health and control of senses",
+      "sanskrit": "तद्ध्यनुतिष्ठन् युगपत् सम्पादयत्यर्थद्वयमारोग्यमिन्द्रियविजयं चेति; तत् सद्वृत्तमखिलेनोपदेक्ष्यामोऽग्निवेश!तद्यथा-\nदेवगोब्राह्मणगुरुवृद्धसिद्धाचार्यानर्चयेत्,\nअग्निमुपचरेत्,\nओषधीः प्रशस्ता धारयेत्,\nद्वौ कालावुपस्पृशेत्,\nमलायनेष्वभीक्ष्णं पादयोश्च वैमल्यमादध्यात्,\nत्रिःपक्षस्य केशश्मश्रुलोमनखान् संहारयेत्,\nनित्यमनुपहतवासाः सुमनाः सुगन्धिः स्यात्,\nसाधुवेशः, प्रसिद्धकेशः,\nमूर्धश्रोत्रघ्राणपादतैलनित्यः, धूमपः, पूर्वाभिभाषी, सुमुखः,\nदुर्गेष्वभ्युपपत्ता, होता,यष्टा, दाता,\nचतुष्पथानां नमस्कर्ता, बलीनामुपहर्ता,\nअतिथीनां पूजकः, पितृभ्यः पिण्डदः,\nकाले हितमितमधुरार्थवादी,वश्यात्मा, धर्मात्मा,\nहेतावीर्ष्युः, फले नेर्ष्युः,\nनिश्चिन्तः, निर्भीकः, ह्रीमान्, धीमान्, महोत्साहः, दक्षः, क्षमावान्,\nधार्मिकः,आस्तिकः, विनयबुद्धिविद्याभिजनवयोवृद्धसिद्धाचार्याणामुपासिता,\nछत्री दण्डी मौली सोपानत्को युगमात्रदृग्विचरेत्,\nमङ्गलाचारशीलः,\nकुचेलास्थिकण्टकामेध्यकेशतुषोत्करभस्मकपालस्नानबलिभूमीनां परिहर्ता,\nप्राक् श्रमाद् व्यायामवर्जीस्यात्,\nसर्वप्राणिषु बन्धुभूतः स्यात्,\nक्रुद्धानामनुनेता, भीतानामाश्वासयिता, दीनानामभ्युपपत्ता,\nसत्यसन्धः, सामप्रधानः,\nपरपरुषवचनसहिष्णुः, अमर्षघ्नः,\nप्रशमगुणदर्शी, रागद्वेषहेतूनां हन्ता च॥१८॥",
+      "transliteration": "Taddhyanutiṣṭhan yugapat sampādayatyarthadvayamārōgyamindriyavijayaṁ cēti; tatsadvr̥ttamakhilēnōpadēkṣyāmō'gnivēśa! tadyathā-dēvagōbrāhmaṇaguruvr̥ddhasiddhācāryānarcayēt,agnimupacarēt, ōṣadhīḥ praśastā dhārayēt, dvau kālāvupaspr̥śēt, malāyanēṣvabhīkṣṇaṁ pādayōścavaimalyamādadhyāt, triḥpakṣasya kēśaśmaśrulōmanakhān saṁhārayēt, nityamanupahatavāsāḥ sumanāḥ sugandhiḥ syāt, sādhuvēśaḥ, prasiddhakēśaḥ, mūrdhaśrōtraghrāṇapādatailanityaḥ,dhūmapaḥ, pūrvābhibhāṣī, sumukhaḥ, durgēṣvabhyupapattā, hōtā, yaṣṭā, dātā, catuṣpathānāṁnamaskartā, balīnāmupahartā, atithīnāṁ pūjakaḥ, pitr̥bhyaḥ piṇḍadaḥ, kālē hitamitamadhurārthavādī,vaśyātmā, dharmātmā, hētāvīrṣyuḥ, phalē nērṣyuḥ, niścintaḥ, nirbhīkaḥ, hrīmān, dhīmān, mahōtsāhaḥ,dakṣaḥ, kṣamāvān, dhārmikaḥ, āstikaḥ, vinayabuddhividyābhijanavayōvr̥ddhasiddhācāryāṇāmupāsitā,chatrī daṇḍī maulī sōpānatkō yugamātradr̥gvicarēt, maṅgalācāraśīlaḥ,kucēlāsthikaṇṭakāmēdhyakēśatuṣōtkarabhasmakapālasnānabalibhūmīnāṁ parihartā, prāk śramādvyāyāmavarjī syāt, sarvaprāṇiṣu bandhubhūtaḥ syāt, kruddhānāmanunētā, bhītānāmāśvāsayitā,dīnānāmabhyupapattā, satyasandhaḥ, sāmapradhānaḥ, paraparuṣavacanasahiṣṇuḥ, amarṣaghnaḥ,praśamaguṇadarśī, rāgadvēṣahētūnāṁ hantā ca॥18॥",
+      "transliteration_generated": false,
+      "english": "That (sadvritta), if practiced simultaneously fulfils two objectives - maintenance of positive health and control over sense organs. Agnivesha! I shall entirely explain the codes of conduct, such as:\nOne should worship God, cows, Brahmins, preceptors, elderly persons, highly accomplished persons and teachers\nOne should honor fire with oblation, should put on auspicious herbs\nOne should bathe twice a day, and one should clean his excretory passages and feet frequently\nCutting of hair, shaving & nail cutting should be done thrice a fortnight\nOne should always wear untorn clothes, should be cheerful, use flowers and fragrance. The attire should be gentle and style of hair should be as commonly in practice\nOne should apply oil to head, ear, nose, and feet daily and should resort to (healthy) smoking\nOne should take an initiative during discourses and remain pleasant faced.\nOne should save persons in dire situations or distress\nShould offer oblation, perform religious sacrifices, donations, pay respect to road crossings, offer bali (religious offerings or ritualistic sacrifices)\nShould offer hospitality to guests, offer pindas (rice balls) to forefathers\nOne should timely speak useful, measured, sweet & meaningful words\nShould be self controlled & virtuous\nOne should be zealous to the cause but not be anxious about the result/outcome\nOne should be free from anxiety, fearless, shy (from committing bad deeds), wise, highly enthusiastic, skillful, fore bearing, religious, with positive attitude\nOne should be devoted to the teachers, accomplished persons and to those who are superior in modesty, intellect, learning, clan and age.\nOne should walk with an umbrella, stick, turban & foot wear, and look six feet ahead\nOne should adopt auspicious conduct, should avoid places with dirty clothes, bones, thorns, impure articles, hairs, chaff, garbage, ash, and skull and one should bathe & sacrifice\nShould discontinue exercise before feeling of fatigue.\nShould behave like brother to all living beings (i.e., should be compassionate), should pacify the angry and the discontent, and console the frightened\nShould help the poor, be truthful & peaceful.\nShould be tolerant of harsh words, and should curb the practice of intolerance\nShould always concentrate on the qualities of peaceful life and should be the remover of the causes of attachment and aversion.",
+      "english_source": "carakaonline",
+      "english_alt": "By the observance of these rules, one achieves at once both the objects viz. health and the conquest of the senses (indriyavijaya).\n\nO, Agnivesha! we shall now describe the entire code of right conduct.\n\nIt includes reverence for the gods, cows, brahmanas, preceptor, elders, adepts and for teachers; the tending of the ceremonial fire; the wearing of the holy herbs; bathing twice daily; repeated cleansing of the excretory orifices and the feet; trimming the hair of the head and the beard and the nails thrice a fortnight;\n\nThe wearing of clean and untorn apparel; keeping a cheerful disposition and the use of perfumes; being well-dressed; keeping the hair well-toiletted; the daily use of oil for the head, ears, nostrils and feet; smoking; taking the initiative in conversation; being pleasant-faced; helping the distressed; making burnt-offerings; offering sacrifice, charitableness; saluting at public places; making peace-offerings: hospitality to guests; offering of food-balls to the manes; wholesome, measured, palatable and timely speech; self-control; piety; envy of merits and non-envy of the fruits of merits; freedom from anxiety; fearlessness; modesty; sagacity; high spirits; dexterity; forgiveness; goodness, faith; the service of those who arc superior to oneself in modesty, intellect, learning, birth and age, as also service of the adepts and preceptors;\n\nCarrying an umbrella and a staff; wearing a turban; the wearing of shoes; looking ahead while walking with heedfulness;\n18-(6) Auspicious behaviour; avoidance of rags, bones, thorns, offal hair, refuse, ashes, fragments of earthen vessels and of places of bathing and sacrifice; relaxing from work before feeling the strain;\n\nFellow ship with all creatures; winning over the angry; consoling the frightened; befriending the destitute; truthfulness; peaceful disposition; bearing with harsh words, from others, overcoming impatience; showing a tranquil disposition; and removing the causes of passion and aversion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18-1",
+          "18-2",
+          "18-3",
+          "18-4",
+          "18-5",
+          "18-7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 367
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "The forbidden codes of conduct",
+      "sanskrit": "नानृतं ब्रूयात्, नान्यस्वमाददीत,\nनान्यस्त्रियमभिलषेन्नान्यश्रियं,\nन वैरं रोचयेत्, न कुर्यात् पापं, न पापेऽपि पापी स्यात्,नान्यदोषान् ब्रूयात्, नान्यरहस्यमागमयेन्, नाधार्मिकैर्न नरेन्द्रद्विष्टैः सहासीत नोन्मत्तैर्न पतितैर्न भ्रूणहन्तृभिर्न क्षुद्रैर्नदुष्टैः, न दुष्टयानान्यारोहेत, न जानुसमं कठिनमासनमध्यासीत, नानास्तीर्णमनुपहितमविशालमसमं वा शयनं प्रपद्येत,न गिरिविषममस्तकेष्वनुचरेत्, न द्रुममारोहेत्, न जलोग्रवेगमवगाहेत, न कुलच्छायामुपासीत, नाग्न्युत्पातमभितश्चरेत्,नोच्चैर्हसेत्, न शब्दवन्तं मारुतं मुञ्चेत्, नानावृतमुखो जृम्भां क्षवथुं हास्यं वा प्रवर्तयेत्, न नासिकां कुष्णीयात्, न दन्तान्विघट्टयेत्, न नखान् वादयेत्, नास्थीन्यभिहन्यात्, न भूमिं विलिखेत्, न छिन्द्यात्तृणं, न लोष्टं मृद्नीयात्, नविगुणमङ्गैश्चेष्टेत, ज्योतींष्यनिष्टममेध्यमशस्तं च नाभिवीक्षेत, न हुङ्कुर्याच्छवं, नचैत्यध्वजगुरुपूज्याशस्तच्छायामाक्रामेत्, न क्षपास्वमरसदनचैत्यचत्वरचतुष्पथोपवनश्मशानाघातनान्यासेवेत, नैकःशून्यगृहं न चाटवीमनुप्रविशेत्, न पापवृत्तान् स्त्रीमित्रभृत्यान् भजेत, नोत्तमैर्विरुध्येत, नावरानुपासीत, न जिह्मं रोचयेत्,नानार्यमाश्रयेत्, न भयमुत्पादयेत्, न साहसातिस्वप्नप्रजागरस्नानपानाशनान्यासेवेत, नोर्ध्वजानुश्चिरं तिष्ठेत्, नव्यालानुपसर्पेन्न दंष्ट्रिणो न विषाणिनः, पुरोवातातपावश्यायातिप्रवाताञ्जह्यात्, कलिं नारभेत, नासुनिभृतोऽग्निमुपासीत नोच्छिष्टः, नाधः कृत्वा प्रतापयेत्, नाविगतक्लमो नानाप्लुतवदनो न नग्न उपस्पृशेत्, न स्नानशाट्या स्पृशेदुत्तमाङ्गं, नकेशाग्राण्यभिहन्यात्, नोपस्पृश्य ते एव वाससी बिभृयात्, नास्पृष्ट्वा रत्नाज्यपूज्यमङ्गलसुमनसोऽभिनिष्क्रामेत्, नपूज्यमङ्गलान्यपसव्यं गच्छेन्नेतराण्यनुदक्षिणम्॥१९॥",
+      "transliteration": "Nānr̥taṁ brūyāt, nānyasvamādadīta, nānyastriyamabhilaṣēnnānyaśriyaṁ, na vairaṁ rōcayēt, na kuryātpāpaṁ, na pāpē'pi pāpī syāt, nānyadōṣān brūyāt, nānyarahasyamāgamayēn, nādhārmikairnanarēndradviṣṭaiḥ sahāsīta nōnmattairna patitairna bhrūṇahantr̥bhirna kṣudrairna duṣṭaiḥ, naduṣṭayānānyārōhēta, na jānusamaṁ kaṭhinamāsanamadhyāsīta,nānāstīrṇamanupahitamaviśālamasamaṁ vā śayanaṁ prapadyēta, na giriviṣamamastakēṣvanucarēt, nadrumamārōhēt, na jalōgravēgamavagāhēta, na kulacchāyāmupāsīta, nāgnyutpātamabhitaścarēt,nōccairhasēt, na śabdavantaṁ mārutaṁ muñcēt, nānāvr̥tamukhō jr̥mbhāṁ kṣavathuṁ hāsyaṁ vāpravartayēt, na nāsikāṁ kuṣṇīyāt, na dantān vighaṭṭayēt, na nakhān vādayēt, nāsthīnyabhihanyāt, nabhūmiṁ vilikhēt, na chindyāttr̥ṇaṁ, na lōṣṭaṁ mr̥dnīyāt, na viguṇamaṅgaiścēṣṭēta,jyōtīṁṣyaniṣṭamamēdhyamaśastaṁ ca nābhivīkṣēta, na huṅkuryācchavaṁ, nacaityadhvajagurupūjyāśastacchāyāmākrāmēt, nakṣapāsvamarasadanacaityacatvaracatuṣpathōpavanaśmaśānāghātanānyāsēvēta, naikaḥ śūnyagr̥haṁna cāṭavīmanupraviśēt, na pāpavr̥ttān strīmitrabhr̥tyān bhajēta, nōttamairvirudhyēta, nāvarānupāsīta, najihmaṁ rōcayēt, nānāryamāśrayēt, na bhayamutpādayēt, nasāhasātisvapnaprajāgarasnānapānāśanānyāsēvēta, nōrdhvajānuściraṁ tiṣṭhēt, na vyālānupasarpēnnadaṁṣṭriṇō na viṣāṇinaḥ, purōvātātapāvaśyāyātipravātāñjahyāt, kaliṁ nārabhēta, nāsunibhr̥tō'gnimupāsīta nōcchiṣṭaḥ, nādhaḥ kr̥tvā pratāpayēt, nāvigataklamō nānāplutavadanō na nagna upaspr̥śēt, nasnānaśāṭyā spr̥śēduttamāṅgaṁ, na kēśāgrāṇyabhihanyāt, nōpaspr̥śya tē ēva vāsasī bibhr̥yāt, nāspr̥ṣṭvāratnājyapūjyamaṅgalasumanasō'bhiniṣkrāmēt, na pūjyamaṅgalānyapasavyaṁgacchēnnētarāṇyanudakṣiṇam॥19॥",
+      "transliteration_generated": false,
+      "english": "One should not tell lies and should not take other's possessions\nShould not covet other's women or property\nShould not indulge in enmity, sinful acts, or be vicious (even to a sinner)\nShould not point out defects of others and should not try to know other's secrets\nOne should not keep company of the unvirtuous, those hated by the king, insane persons, those not following social ethics, foetus killers, wretched and wicked ones\nOne should not ride on defective vehicles, sit on hard place of knee height, sleep on uncovered hard bed or having no pillow, not having sufficient dimensions or uneven\nOne should not move on uneven tops of the mountains, climb trees, and take dip in water with strong currents\nOne should not tread on the shade of a bank, or move around the place that are prone to fire hazards, should not laugh loudly, release flatus with sound, should not yawn, sneeze, or laugh with uncovered mouth, should not contort the nose, grind teeth, make scratching sounds using nails, strike the bones, scrape the earth, cut the grass, press the earthen lamp, perform any improper actions of body parts.\nOne should not see light, undesirable, impure and inauspicious objects, should not produce any abnormally loud sound at the sight of corpse and tread on the shadow of sacred persons, teachers, revered ones or any such persons.\nOne should not stay for long in the temples, sacred places, raised platforms, crossroads, gardens, cremation grounds & places of execution during nights, and should not enter a deserted house or forests alone.\nOne should not be attached to women, friends and servants with sinful conduct, should not oppose or antagonize superior persons and be attached to inferior persons.\nOne should not take interest in crooked things, take refuge of wicked persons and indulge in frightening/ terrorising acts.\nOne should not indulge in undue courage or excessive sleep, night awakening, bath, drinks and food. One should not stay for long with knees up and approach fierce animals and those having prominent teeth and horns.\nOne should not be exposed to easterly winds, the sun, dews and the strong currents of wind.\nOne should not initiate quarrels.\nOne should not do yajna (worship fire) in secluded place, should not keep feet close to fire, and should not wear spotted clothes. One should not take bath when tired and exhausted, and should rest and wash the face before taking bath. Should not touch the head with dirty clothes nor should strike at hair tips and should wear fresh clothes after bathing.\nOne should not leave without touching the gems, ghee, the respectable, the auspicious and flowers.\nOne should not pass the respectable and the auspicious on left and others on right side.",
+      "english_source": "carakaonline",
+      "english_alt": "Speak no untruth; take not away other's goods; covet not another's wife nor another's wealth; delight not in vengeance; commit no sin; sin not even against a sinner; expose not another's shortcomings; pry not into others' secrets; keep not the company of those who are irreligious, disloyal to the king, arrogant, depraved, given to feticide, mean and wicked;\n\nRide not a bad mount; sit not on a hard and knee-high seat;sleep not on an unspread, uncovered, narrow and uneven bed; roam not on the jagged peaks of mountains; climb not trees; bathe not in rapidly flowing waters; rest not under the shade of a bank; move not in the vicinity of conflagrations;\n\nLaugh not loudly; indulge not in audible release of wind; do not yawn, sneeze or laugh without covering the mouth; do not pick the nose; do not gnash the teeth; do not drum with the nails; do not strike the bones one with another; scratch not the ground; do not idly pick at grass-blades or knead a clod of earth; make not unseemly gestures;\n\nGaze not at luminaries or at undesirable, unclean and inauspicious sights: despise not a dead body; cross not the shadow of a tutelary tree, flag, teacher, or of any worshipful or unwholesome object; do not repair at night to a temple, totem tree, public hall, square public park, crematorium or scaffold; enter not alone an uninhabited house or a forest;\n\nTake not for wife, friend or servant a person of sinful conduct; contend not with your superiors; consort not with your inferiors; do not curry favour with the crooked; take not the shelter of a non-Arya i.e. untrustworthy man; spread not panic; do not indulge in rash acts or in excess of sleep, waking, bathing, drinking or eating; sit not long on the haunches with the knees up;\n\nGo not near cruel, fanged or horned animals; avoid headwinds, severe sun, frost and storms; provoke not a quarrel;\n\nTend not the sacrificial fire inattentively or in a state of pollution; do not warm yourself by keeping a fire underneath; bathe not while fatigued or without first washing the face or in a naked condition; dry not the head with a cloth worn while bathing; do not thrash the tresses with the hands; do not put on the same clothes after a bath;\n\nStep not out of doors without touching precious stones, sacrificial ghee, worshipful and auspicious objects, and flowers; do not walk by having holy and auspicious objects to your left and things of a dissimilar nature to your right;",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19-1",
+          "19-2",
+          "19-3",
+          "19-4",
+          "19-5",
+          "19-6",
+          "19-7",
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 459
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Codes/Etiquette for eating",
+      "sanskrit": "नारत्नपाणिर्नास्नातो नोपहतवासा नाजपित्वा नाहुत्वा देवताभ्यो नानिरूप्य पितृभ्यो नादत्त्वा गुरुभ्यो नातिथिभ्योनोपाश्रितेभ्यो नापुण्यगन्धो नामाली नाप्रक्षालितपाणिपादवदनो नाशुद्धमुखो नोदङ्मुखो न विमनानाभक्ताशिष्टाशुचिक्षुधितपरिचरो न पात्रीष्वमेध्यासु नादेशे नाकाले नाकीर्णे नादत्त्वाऽग्रमग्नये नाप्रोक्षितं प्रोक्षणोदकैर्नमन्त्रैरनभिमन्त्रितं न कुत्सयन्न कुत्सितं न प्रतिकूलोपहितमन्नमाददीत, न पर्युषितमन्यत्रमांसहरितकशुष्कशाकफलभक्ष्येभ्यः, नाशेषभुक् स्यादन्यत्र दधिमधुलवणसक्तुसर्पिभ्यः, न नक्तं दधि भुञ्जीत, नसक्तूनेकानश्नीयान्न निशि न भुक्त्वा न बहून्न द्विर्नोदकान्तरितात्, न छित्त्वा द्विजैर्भक्षयेत्॥२०॥",
+      "transliteration": "Nāratnapāṇirnāsnātō nōpahatavāsā nājapitvā nāhutvā dēvatābhyō nānirūpya pitr̥bhyō nādattvā gurubhyōnātithibhyō nōpāśritēbhyō nāpuṇyagandhō nāmālī nāprakṣālitapāṇipādavadanō nāśuddhamukhōnōdaṅmukhō na vimanā nābhaktāśiṣṭāśucikṣudhitaparicarō na pātrīṣvamēdhyāsu nādēśē nākālē nākīrṇēnādattvā'gramagnayē nāprōkṣitaṁ prōkṣaṇōdakairna mantrairanabhimantritaṁ na kutsayanna kutsitaṁna pratikūlōpahitamannamādadīta, na paryuṣitamanyatra māṁsaharitakaśuṣkaśākaphalabhakṣyēbhyaḥ,nāśēṣabhuk syādanyatra dadhimadhulavaṇasaktusarpibhyaḥ, na naktaṁ dadhi bhuñjīta, nasaktūnēkānaśnīyānna niśi na bhuktvā na bahūnna dvirnōdakāntaritāt, na chittvā dvijairbhakṣayēt॥20॥",
+      "transliteration_generated": false,
+      "english": "One should not eat without wearing precious stones in the hand or without taking bath or while wearing torn clothes, without reciting mantras, without offering oblations to God, without offerings to the departed forefathers, teachers, guests and dependants.\nOne should not eat without applying purifying fragrance and garland, without washing hands, feet and face, without cleaning the mouth, facing towards the north, with depressed /stressed mind, surrounded by the disloyal, undisciplined, unclean and hungry attendants, in unclean utensils or at improper place and time, in crowded surroundings, without first offering to the fire, without sprinkling with sacred water, without sanctifying it with mantras, with contemptuous disposition towards the food.\nOne should not take contaminated meal or food which has been served by enemies or opponents.\nOne should not take stale food (meat, salad, dry vegetables, fruit and hard eatables).\nOne should not finish the all food (served in the plate) articles except the curd, honey, salt, roasted grain flour and ghee (these should be finished).\nOne should not take curd at night. One should not consume roasted grain flour without mixing it with ghee and sugar, in the night, after meals, in large quantity, twice daily or interrupted with water intake or tearing with teeth.",
+      "english_source": "carakaonline",
+      "english_alt": "Partake not of a meal without wearing a jewel on the hand; without having had a bath: or clad in tattered clothes, without saying your prayers, without performing the Homa-rites, without offering to the household gods and the manes, without first feeding the elders, guests and dependants; or unscented; ungarlanded; or without clausing the hands feet and face; or with unclean mouth, with the face towards the north, or listlessly, or waited on by an undevoted, unmannerly, unclean or hungry attendant; or in improper vessels; in an improper place; or at an improper time; or amidst a crowd; or without first offering to Agni; or without besprinkling the food with sanctified water or without saying scriptural chants over it; or while reviling any one; nor eat food of a vile description; served by ill-wishers; nor consisting of stale articles with the exception of flesh, greens, dry vegetables and fruits;\n\nPartake not of a meal without leaving remnants except of curds, honey, salt, roasted-grain-flour and ghee; eat not curds at night, eat not roasted grain flour by itself or at night or after a meal or in large quantities or at both meals, or interspersed with draughts of water; eat not by tearing with the teeth.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20-1",
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 205
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Codes for following natural urges",
+      "sanskrit": "नानृजुः क्षुयान्नाद्यान्न शयीत, न वेगितोऽन्यकार्यः स्यात्, न वाय्वग्निसलिलसोमार्कद्विजगुरुप्रतिमुखंनिष्ठीविका(वात)वर्चोमूत्राण्युत्सृजेत्, न पन्थानमवमूत्रयेन्न जनवति नान्नकाले, न जपहोमाध्ययनबलिमङ्गलक्रियासुश्लेष्मसिङ्घाणकं मुञ्चेत्॥२१॥",
+      "transliteration": "Nānr̥juḥ kṣuyānnādyānna śayīta, na vēgitō'nyakāryaḥ syāt, navāyvagnisalilasōmārkadvijagurupratimukhaṁ niṣṭhīvikā(vāta)varcōmūtrāṇyutsr̥jēt, napanthānamavamūtrayēnna janavati nānnakālē, na japahōmādhyayanabalimaṅgalakriyāsuślēṣmasiṅghāṇakaṁ muñcēt॥21॥",
+      "transliteration_generated": false,
+      "english": "One should not sneeze, eat and sleep in curved position.\nOne should not be engaged in other works while urge for the natural urges.(One should pass natural urge first and then do other works).\nOne should not spit out sputum, pass feces and urine in front of the winds, fire, water, the moon, the sun, Brahmins and the preceptors.\nOne should not urinate on the road, in crowded (public) places and while taking food.\nOne should not let out oral or nasal excreta at the time of recitation of mantras, oblation, studies, and sacrifice, religious and auspicious acts.",
+      "english_source": "carakaonline",
+      "english_alt": "Do not sneeze, eat or sleep in a crooked posture. While pressed by natural urges, do not attend to other work. Do not void spittle, flatus stools and urine facing the wind, fire water, moon, sun, a brahman a or an elder.\n\nDo not make water on the road, do not blow the nose amidst a crowd, while eating and while engaged in auspicious acts like Japa, Homa, study and Bali-offerings to gods.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21-1",
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 98
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Codes for behaviour with women",
+      "sanskrit": "न स्त्रियमवजानीत, नातिविश्रम्भयेत्, न गुह्यमनुश्रावयेत्, नाधिकुर्यात्।\nन रजस्वलां नातुरां नामेध्यां नाशस्तां नानिष्टरूपाचारोपचारां नादक्षां नादक्षिणां नाकामां नान्यकामां नान्यस्त्रियं नान्ययोनिंनायोनौ न चैत्यचत्वरचतुष्पथोपवनश्मशानाघातनसलिलौषधिद्विजगुरुसुरालयेषु न सन्ध्ययोर्नातिथिषु नाशुचिर्नाजग्धभेषजो नाप्रणीतसङ्कल्पो नानुपस्थितप्रहर्षो नाभुक्तवान्नात्यशितो न विषमस्थो न मूत्रोच्चारपीडितो नश्रमव्यायामोपवासक्लमाभिहतो नारहसि व्यवायं गच्छेत्॥२२॥",
+      "transliteration": "Na striyamavajānīta, nātiviśrambhayēt, na guhyamanuśrāvayēt, nādhikuryāt।\nna rajasvalāṁ nāturāṁ nāmēdhyāṁ nāśastāṁ nāniṣṭarūpācārōpacārāṁ nādakṣāṁ nādakṣiṇāṁ nākāmāṁnānyakāmāṁ nānyastriyaṁ nānyayōniṁ nāyōnau nacaityacatvaracatuṣpathōpavanaśmaśānāghātanasalilauṣadhidvijagurusurālayēṣu na sandhyayōrnātithiṣu nāśucirnājagdhabhēṣajō nāpraṇītasaṅkalpō nānupasthitapraharṣō nābhuktavānnātyaśitō na viṣamasthōna mūtrōccārapīḍitō na śramavyāyāmōpavāsaklamābhihatō nārahasi vyavāyaṁ gacchēt॥22॥",
+      "transliteration_generated": false,
+      "english": "One should not insult women, and should not place too much of faith in them. One should not disclose secrets to them nor should give authority indiscriminately.\nOne should not perform sexual intercourse with a woman during her menstrual period, with a woman suffering from a disease, or one who is impure, inauspicious, with undesirable appearance, with bad behaviour/conducts and manners or with the one devoid of skills.\nOne should not perform sexual intercourse with women who are not friendly, or one who is not having passionate desire or has passionate desire for some other person or is married to some other person.\nOne should not perform sexual intercourse with other animal species except human being, and with other body parts except genitals.\nOne should not perform sexual intercourse under holy trees, at sacred places, public courtyard, on a crossroad, in a garden, at cremation ground, execution place/ slaughter house, near water reservoir, in the medicine stores. Sexual intercourse is also prohibited in the houses of brahmins, teachers and in temples.\nOne should not perform sexual intercourse during the dawn and dusk and on inauspicious days i.e. on full moon days and pratipadas(first day of lunar month), etc. One should not perform sexual intercourse if unclean, if not taken aphrodisiacs, without prior determination and desire, without having proper erection, without food or after excessive food intake, on uneven place, while under the urge of micturition or defecation, after exertion, physical exercise, during fasting, after exhaustion or in a place having no privacy.",
+      "english_source": "carakaonline",
+      "english_alt": "Do not contemn nor confide in the woman overmuch, nor divulge secrets to her, nor place her in power,\n\nDo not indulge in the sex -act with a woman who is in her courses, or diseased, unclean, unfit, of undesirable appearance, conduct and nature, unskilful, unresponsive or desirous of another; or do not mate with another's wife, or with a female of another species of animal, or in extra-genital organs, or under a tutelary tree, in a public hall, at cross roads, in a public park, crematorium, or in the house of a brahmana or of a teacher, or of God; or during the twilights or forbidden days, in an unclean condition or without taking an aphrodisiac, or without having made up your mind beforehand, or without having achieved the necessary erotic urge, or without having partaken of nourishment, or in an over-eaten condition, in an awkward position, or hard pressed by the urges of urine and feces or in a state afflicted by fatigue, physical exercise, fasting and exhaustion or in a place that has no privacy.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22-1",
+          "22-2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 252
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Behavioural code with preceptors",
+      "sanskrit": "न सतो न गुरून् परिवदेत्, नाशुचिरभिचारकर्मचैत्यपूज्यपूजाध्ययनमभिनिर्वर्तयेत्॥२३॥",
+      "transliteration": "Na satō na gurūn parivadēt, nāśucirabhicārakarmacaityapūjyapūjādhyayanamabhinirvartayēt॥23॥",
+      "transliteration_generated": false,
+      "english": "One should not speak ill of noble persons and preceptors.\nOne should not perform spells, worship of sacred trees and superiors, and studies while remaining impure.",
+      "english_source": "carakaonline",
+      "english_alt": "Do not speak ill of good people and your elders; when you are in an unclean condition, do not practise necromancy nor worship the tutelary tree, temples and venerable things and persons, nor practise studies.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Code for learning and studying",
+      "sanskrit": "न विद्युत्स्वनार्तवीषु नाभ्युदितासु दिक्षु नाग्निसम्प्लवे न भूमिकम्पे न महोत्सवे नोल्कापाते न महाग्रहोपगमने ननष्टचन्द्रायां तिथौ न सन्ध्ययोर्नामुखाद्गुरोर्नावपतितं नातिमात्रं न तान्तं न विस्वरं नानवस्थितपदं नातिद्रुतं न विलम्बितंनातिक्लीबं नात्युच्चैर्नातिनीचैः स्वरैरध्ययनमभ्यस्येत्॥२४॥",
+      "transliteration": "Na vidyutsvanārtavīṣu nābhyuditāsu dikṣu nāgnisamplavē na bhūmikampē na mahōtsavē nōlkāpātē namahāgrahōpagamanē na naṣṭacandrāyāṁ tithau na sandhyayōrnāmukhādgurōrnāvapatitaṁ nātimātraṁna tāntaṁ na visvaraṁ nānavasthitapadaṁ nātidrutaṁ na vilambitaṁ nātiklībaṁ nātyuccairnātinīcaiḥsvarairadhyayanamabhyasyēt॥24॥",
+      "transliteration_generated": false,
+      "english": "One should not study when there is unseasonal lightning, houses appear as if they are burnt, during outbreak of fire, earthquake, grand festivals, fall of meteors, eclipses (solar or lunar). One should not study on a new moon day, during dawn or dusk.\nOne should not study without being instructed by preceptor. One should not pronounce words in low, high, weak or deranged voice, without proper accents and morphological symmetry, neither too fast nor too slow, nor with excessive delay and nor with too high or too low pitch of sound.",
+      "english_source": "carakaonline",
+      "english_alt": "Do not conduct your studies during unseasonal lightning, when the quarters are lit up with a lurid glow or while a conflagration is in progress, or during an earthquake, festivetide, the time of meteoric showers, eclipses of the sun and the moon, the new moon day, and the two twilights or without being taught by the teacher or by slurring over letters or overstressing them, or raucously or in a falsetto tone or without punctuating or too hurriedly or too leisurely, or in a spiritless manner or very loudly or in a very low voice.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 91
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Codes for social behavior",
+      "sanskrit": "नातिसमयं जह्यात्, न नियमं भिन्द्यात्, न नक्तं नादेशे चरेत्, न सन्ध्यास्वभ्यवहाराध्ययनस्त्रीस्वप्नसेवी स्यात्, नबालवृद्धलुब्धमूर्खक्लिष्टक्लीबैः सह सख्यं कुर्यात्, न मद्यद्यूतवेश्याप्रसङ्गरुचिः स्यात्, न गुह्यं विवृणुयात्, नकञ्चिदवजानीयात्, नाहम्मानी स्यान्नादक्षो नादक्षिणो नासूयकः, न ब्राह्मणान् परिवदेत्, न गवां दण्डमुद्यच्छेत्, नवृद्धान्न गुरून्न गणान्न नृपान् वाऽधिक्षिपेत्, न चातिब्रूयात्, न बान्धवानुरक्तकृच्छ्रद्वितीयगुह्यज्ञान् बहिष्कुर्यात्॥२५॥",
+      "transliteration": "Nātisamayaṁ jahyāt, na niyamaṁ bhindyāt, na naktaṁ nādēśē carēt, nasandhyāsvabhyavahārādhyayanastrīsvapnasēvī syāt, na bālavr̥ddhalubdhamūrkhakliṣṭaklībaiḥ sahasakhyaṁ kuryāt, na madyadyūtavēśyāprasaṅgaruciḥ syāt, na guhyaṁ vivr̥ṇuyāt, na kañcidavajānīyāt,nāhammānī syānnādakṣō nādakṣiṇō nāsūyakaḥ, na brāhmaṇān parivadēt, na gavāṁ daṇḍamudyacchēt,na vr̥ddhānna gurūnna gaṇānna nr̥pān vā'dhikṣipēt, na cātibrūyāt, nabāndhavānuraktakr̥cchradvitīyaguhyajñān bahiṣkuryāt॥25॥",
+      "transliteration_generated": false,
+      "english": "One should not deviate from generally approved social practices and should not break any code of conduct.\nOne should not move in the night or in an inappropriate place. One should not indulge in taking food, studies, sexual relations or sleep during the dawn or dusk.\nOne should not make friendship with children, the old, the greedy, the fools, the persons under affliction and the eunuchs.\nOne should not have interest in taking wine, gambling and making physical relationship with prostitutes.\nOne should not disclose secrets and should not insult anybody. One should not be self conceited, unskilled, inexperienced and envious.\nOne should not insult the brahmins nor should beat the cow with sticks. One should not abuse the old, the preceptors, the administrative class and the king.\nOne should not speak too much nor treat kins, persons attached, that stood along in difficult times and the persons who know the secrets disparagingly.",
+      "english_source": "carakaonline",
+      "english_alt": "Transgress not the majority decision; break not a rule, move not at night in an improper place; resort not to dinner, study, sex-act or sleep\nat the two twilights; do not contract friendship with the very young, the very old, the greedy, the foolish, the diseased and the impotent; do not develop a taste for drinking, gambling and the company of prostitutes;\n\nDivulge not secrets; do not contemn any one; be not self conceited; be not inept; be not obstructive; be not carping; speak not ill of the brahmanas; raise not your staff against a cow; defy not the elders, teachers, guilds and kings; do not talk over-much; break not off with the relations, companions, helpers in adversity and those who know your secrets.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25-1",
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 153
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Codes for maintaining good psyche in society",
+      "sanskrit": "नाधीरो नात्युच्छ्रितसत्त्वः स्यात्, नाभृतभृत्यः, नाविश्रब्धस्वजनः, नैकः सुखी, न दुःखशीलाचारोपचारः, न सर्वविश्रम्भी, नसर्वाभिशङ्की, न सर्वकालविचारी॥२६॥",
+      "transliteration": "Nādhīrō nātyucchritasattvaḥ syāt, nābhr̥tabhr̥tyaḥ, nāviśrabdhasvajanaḥ, naikaḥ sukhī, naduḥkhaśīlācārōpacāraḥ, na sarvaviśrambhī, na sarvābhiśaṅkī, na sarvakālavicārī॥26॥",
+      "transliteration_generated": false,
+      "english": "One should not be impatient, or overexcited/ over exhilarated.\nOne should not be the person who does not support his attendants, confide in his kins, be happy alone and has unpleasant conduct, behaviour and attendance.\nOne should not rely on everybody nor suspect all and should not be critical (too meticulous) at all times.",
+      "english_source": "carakaonline",
+      "english_alt": "Be neither timid nor overbold; be not ungenerous to your dependants; be not distrustful of your kinsmen; take not your pleasures alone; regard not the maintaining of character, scriptural enjoinments and social observances as a tax on you; do not trust every one nor distrust every one; be not always ruminative.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.05,
+      "notes": [],
+      "word_count": 54
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Code of conduct at work-place",
+      "sanskrit": "न कार्यकालमतिपातयेत्, नापरीक्षितमभिनिविशेत्, नेन्द्रियवशगः स्यात्, न चञ्चलं मनोऽनुभ्रामयेत्, नबुद्धीन्द्रियाणामतिभारमादध्यात्, न चातिदीर्घसूत्री स्यात्, न क्रोधहर्षावनुविदध्यात्, न शोकमनुवसेत्, न सिद्धावुत्सेकं यच्छेन्नासिद्धौ दैन्यं, प्रकृतिमभीक्ष्णं स्मरेत्, हेतुप्रभावनिश्चितः स्याद्धेत्वारम्भनित्यश्च, न कृतमित्याश्वसेत्, न वीर्यंजह्यात्, नापवादमनुस्मरेत्॥२७॥",
+      "transliteration": "Na kāryakālamatipātayēt, nāparīkṣitamabhiniviśēt, nēndriyavaśagaḥ syāt, na cañcalaṁmanō'nubhrāmayēt, na buddhīndriyāṇāmatibhāramādadhyāt, na cātidīrghasūtrī syāt, nakrōdhaharṣāvanuvidadhyāt, na śōkamanuvasēt, na siddhāvutsēkaṁ yacchēnnāsiddhau dainyaṁ,prakr̥timabhīkṣṇaṁ smarēt, hētuprabhāvaniścitaḥ syāddhētvārambhanityaśca, na kr̥tamityāśvasēt, navīryaṁ jahyāt, nāpavādamanusmarēt॥27॥",
+      "transliteration_generated": false,
+      "english": "One should not be in a habit of postponing things at the time of action.\nOne should not indulge in any activity without properly examining it.\nOne should not be submissive to his senses nor should let his fickle mind move around.\nOne should not overburden his/her intellect or senses.\nOne should avoid procrastinating.\nOne should not do things in a fit of anger or rejoicing.\nOne should not be under continuous grief.\nOne should not be conceited over achievements or desperate in loss.\nOne should always remember his own constitution of mind (nature).\nOne should have faith in the correlation of the cause and effect that is good and bad deeds and their corresponding results and should always act on it.\nOne should not be despondent and assume that now nothing can be done.\nOne should not lose spirit (give up courage) nor should remember his insults.",
+      "english_source": "carakaonline",
+      "english_alt": "Do not let slip the right moment of action; do not undertake anything without deliberation; do not be a slave to your sense-appetites; do not pander to the fickle mind; do not over-burden the senses and the understanding; do not over-procrastinate;\n\nDo not give way to anger and joy; do not nurse your sorrows; be not arrogant in success and dejected iu defeat; remind yourself constantly of the vanity of things: be decided as to causes and their effects and consequently devoted to benevolent enterprises; do not grow complacent with your achievements; do not lose heart; do not recall calumny.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27-1",
+          "27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 148
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v028-028",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_label": "28",
+      "section": "Codes of conduct for blissful well-being",
+      "sanskrit": "नाशुचिरुत्तमाज्याक्षततिलकुशसर्षपैरग्निं जुहुयादात्मानमाशीर्भिराशासानः, अग्निर्मे नापगच्छेच्छरीराद्वायुर्मे प्राणानादधातु विष्णुर्मे बलमादधातु इन्द्रो मे वीर्यं शिवा मां प्रविशन्त्वाप आपोहिष्ठेत्यपः स्पृशेत्, द्विः परिमृज्योष्ठौ पादौचाभ्युक्ष्य मूर्धनि खानि चोपस्पृशेदद्भिरात्मानं हृदयं शिरश्च॥२८॥",
+      "transliteration": "Nnāśuciruttamājyākṣatatilakuśasarṣapairagniṁ juhuyādātmānamāśīrbhirāśāsānaḥ, agnirmēnāpagacchēccharīrādvāyurmē prāṇānādadhātu viṣṇurmē balamādadhātu indrō mē vīryaṁ śivā māṁpraviśantvāpa āpōhiṣṭhētyapaḥ spr̥śēt, dviḥ parimr̥jyōṣṭhau pādau cābhyukṣya mūrdhani khānicōpaspr̥śēdadbhirātmānaṁ hr̥dayaṁ śiraśca॥28॥",
+      "transliteration_generated": false,
+      "english": "One who is desirous of well-being should not offer oblation to the fire with cow ghee, whole rice grains, tila (Sesamum indicum Linn.), kusha grass (Desmostachya bipinnata Staff.) and mustard seeds while in impure condition. One should touch water, reciting mantra- Agnirme na apagachhet sharirad, vayurme pranan aadadahatu, vishnurme balam aadadhatu, indro me viryam shiva mam pravishantva apa apohishthetyapah sprushet. After touching the lips and feet, one should daub water on all the orifices of the head (two nasal, one buccal, two auditory, and two ocular orifices), the seats of his soul (mentally), heart and head.",
+      "english_source": "carakaonline",
+      "english_alt": "Pour not libations of holu ghee, barley, til, small sacrificial grass and rape seed in the sacrificial fire, in an unclean condition, if you desire blessings.\n\nBathe to the incantation of the scriptural texts beginning with the words, \"May the Fire not leave me\", \"May the wind grant me life\", \"May Vishnu grant me strength\", \"May Indra grant me virility\", \"May the waters enter me auspiciously\", \"The Waters are indeed the source of happiness\" etc. and having laved the lips twice and having besprinkled the feet, touch the body with water on the cavities of the head, on the heart and on the top of the head.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28"
+        ],
+        "wisdomlib": [
+          "28",
+          "28-1"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 96
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v029-029",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 29,
+      "verse_label": "29",
+      "section": "Codes of conduct for blissful well-being",
+      "sanskrit": "ब्रह्मचर्यज्ञानदानमैत्रीकारुण्यहर्षोपेक्षाप्रशमपरश्च स्यादिति॥२९॥",
+      "transliteration": "Brahmacaryajñānadānamaitrīkāruṇyaharṣōpēkṣāpraśamaparaśca syāditi॥29॥",
+      "transliteration_generated": false,
+      "english": "One should follow the path of brahmacharya (chastity/celibacy), knowledge, charity, friendship, compassion, cheerfulness, detachment and peace.",
+      "english_source": "carakaonline",
+      "english_alt": "Be devoted to brahmacharya, knowledge, charity, friendliness, kindness, joy,.impartiality and peace.\nHere are the recapitulatory verses:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29"
+        ],
+        "wisdomlib": [
+          "29"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "sutrasthana_ch08_v030-034",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 34,
+      "verse_label": "30-34",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nपञ्चपञ्चकमुद्दिष्टं मनो हेतुचतुष्टयम्।\nइन्द्रियोपक्रमेऽध्याये सद्वृत्तमखिलेन च॥३०॥\nस्वस्थवृत्तं यथोद्दिष्टं यः सम्यगनुतिष्ठति।\nस समाः शतमव्याधिरायुषा न वियुज्यते॥३१॥\nनृलोकमापूरयते यशसा साधुसम्मतः।\nधर्मार्थावेति भूतानां बन्धुतामुपगच्छति॥३२॥\nपरान् सुकृतिनो लोकान् पुण्यकर्मा प्रपद्यते।\nतस्माद्वृत्तमनुष्ठेयमिदं सर्वेण सर्वदा॥३३॥\nयच्चान्यदपि किञ्चित् स्यादनुक्तमिह पूजितम्।\nवृत्तं तदपि चात्रेयः सदैवाभ्यनुमन्यते॥३४॥",
+      "transliteration": "Tatra ślōkāḥ-\npañcapañcakamuddiṣṭaṁ manō hētucatuṣṭayam।\nindriyōpakramē'dhyāyē sadvr̥ttamakhilēna ca॥30॥\nsvasthavr̥ttaṁ yathōddiṣṭaṁ yaḥ samyaganutiṣṭhati।\nsa samāḥ śatamavyādhirāyuṣā na viyujyatē॥31॥\nnr̥lōkamāpūrayatē yaśasā sādhusammataḥ।\ndharmārthāvēti bhūtānāṁ bandhutāmupagacchati॥32॥\nparān sukr̥tinō lōkān puṇyakarmā prapadyatē।\ntasmādvr̥ttamanuṣṭhēyamidaṁ sarvēṇa sarvadā॥33॥\nyaccānyadapi kiñcit syādanuktamiha pūjitam।\nvr̥ttaṁ tadapi cātrēyaḥ sadaivābhyanumanyatē॥34॥",
+      "transliteration_generated": false,
+      "english": "Now, summing up the contents of the chapter,\nIn this chapter, \"the description of the sense organs\", the five pentads and four etiological factors and the code of good conduct have been fully described. One who follows the code of good conduct for the maintenance of positive health lives for a hundred years without any abnormality. Such persons, praised by the noble ones, earn fame all over the world, attain virtue and wealth, friendship of all living beings and at the end, with holy acts, attain the excellent abode (virtuous world) of good souls after the death. Hence this code of conduct should be followed by everybody. Even if something has not been stated here, but prescribed elsewhere as a virtuous act, is also acceptable to Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "In this chapter entitled \"The discipline of the senses (indriya-upakrama)\" are related the five pentads, the mind, the tetrad of causes, and the regimen of good conduct in detail.\n\nHe who rightly observes the rules of health laid down here will not be deprived of the full measure of the hundred years of diseaseless life.\n\nThe man, approved of good men, fills the world of mortals with his fame, attains both wealth and spiritual merit and becomes the friend of all creatures.\n\nHe of virtuous deeds, attains the supreme world of the doers of good. Therefore, this regimen should always he observed by all.\n\nWhatever other observances there may be that are not spoken of here, provided they are good, are always to be respected, in the opinion of Atreya,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30-34"
+        ],
+        "wisdomlib": [
+          "30",
+          "31",
+          "32",
+          "33",
+          "34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 128
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "8",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने इन्द्रियोपक्रमणीयो नामाष्टमोऽध्यायः॥८॥",
+      "english": "Thus ends the eighth chapter on \"the description of the Sense organs\" of the Sutra section of Agnivesha's work as redacted by Charak."
+    },
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "2",
+      "sanskrit": "इति स्वस्थचतुष्को द्वितीयः॥२॥",
+      "english": "Here ends the second quadruplet on the maintenance of positive Health."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "8",
+      "sanskrit": null,
+      "english": "Thus, in the section on General Principles, in the treatise compiled by Agnivesha and revised by Caraka, the eighth chapter entitled \"The Discipline of the Senses (indriya-upakrama)\", is completed."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "2",
+      "sanskrit": null,
+      "english": "Thus, the second tetrad of chapters concerning healthful living is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 29,
+    "verses": 34,
+    "both_english": 29,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 27,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 4,
+    "words_english": 2691,
+    "words_english_alt": 2399
+  }
+}

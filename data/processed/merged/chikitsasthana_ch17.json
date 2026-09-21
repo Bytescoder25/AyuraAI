@@ -1,0 +1,1233 @@
+{
+  "sthana": "Chikitsasthana",
+  "sthana_number": 6,
+  "chapter_number": 17,
+  "chapter_slug": "chikitsasthana_ch17",
+  "chapter_title_english": "Management of Hikka (Hiccups) and Shwasa (Dyspnea)",
+  "chapter_title_english_alt": "The therapeutics of Hiccup and Dyspnea (hikka-shvasa-cikitsa)",
+  "chapter_title_sanskrit": "Hikka Shwasa Chikitsa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Hikka_Shwasa_Chikitsa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083046.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The therapeutics of Hiccup and Dyspnea (hikka-shvasa-cikitsa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083046.html",
+        "verses": 102
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "chikitsasthana_ch17_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो हिक्काश्वासचिकित्सितं व्याख्यास्यामः ॥१॥\nइति ह स्माह भगवानात्रेयः ॥२॥",
+      "transliteration": "athātō hikkāśvāsacikitsitaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Hikka-Shwasa chikitsa\"(Management of Hikka (Hiccups) and Shwasa (Dyspnea)). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Therapeutics of Hiccup and Dyspnea [hikka-shvasa-cikitsa].'\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 18
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v003-004",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 4,
+      "verse_label": "3-4",
+      "section": "Agnivesha's query",
+      "sanskrit": "वेदलोकार्थतत्त्वज्ञमात्रेयमृषिमुत्तमम् ।\nअपृच्छत् संशयं धीमानग्निवेशः कृताञ्जलिः ॥३॥\nय इमे द्विविधाः प्रोक्तास्त्रिदोषास्त्रिप्रकोपणाः ।\nरोगा नानात्मकास्तेषां कस्को भवति दुर्जयः ॥४॥",
+      "transliteration": "vēdalōkārthatattvajñamātrēyamr̥ṣimuttamam।\napr̥cchat saṁśayaṁ dhīmānagnivēśaḥ kr̥tāñjaliḥ॥3॥\nya imē dvividhāḥ prōktāstridōṣāstriprakōpaṇāḥ।\nrōgā nānātmakāstēṣāṁ kaskō bhavati durjayaḥ॥4॥",
+      "transliteration_generated": false,
+      "english": "Agnivesha, an intelligent disciple, asked his doubt with modest salute of folded hands to Lord Atreya, who has the knowledge about the subject and principles of the Vedas \"The diseases are categorized under two categories (samanyaja and nanatmaja) of three dosha (vata, pitta and kapha) aggravated due to three factors (like unwholesome utilization of sense organs (asatmendriyartha samyoga), intellectual errors (pajnaparadha) and advent of maturity of time (parinama)). Which among these diseases is most difficult to cure?\"",
+      "english_source": "carakaonline",
+      "english_alt": "Agnivesha, with folded hands, asked the following question of Atreya, the greatest of sages, the knower of the nature of truth contained in both, the religion and in lay sciences.\n\nWhich of the diseases, classified into two categories (general and specific or mild and acute) and resulting from the morbidity of any or all of the three humors and caused by the three kinds of etiological factors and manifesting various kinds of symptoms, are difficult of cure?",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-4"
+        ],
+        "wisdomlib": [
+          "3",
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 77
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v005-007",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 7,
+      "verse_label": "5-7",
+      "section": "Atreya's reply and nature of disease of shwasa and hikka",
+      "sanskrit": "अग्निवेशस्य तद्वाक्यं श्रुत्वा मतिमतां वरः ।\nउवाच परमप्रीतः परमार्थविनिश्चयम् ॥५॥\nकामं प्राणहरा रोगा बहवो न तु ते तथा ।\nयथा श्वासश्च हिक्का च प्राणानाशु निकृन्ततः ॥६॥\nअन्यैरप्युपसृष्टस्य रोगैर्जन्तोः पृथग्विधैः ।\nअन्ते सञ्जायते हिक्का श्वासो वा तीव्रवेदनः ॥७॥",
+      "transliteration": "agnivēśasya tadvākyaṁ śrutvā matimatāṁ varaḥ।\nuvāca paramaprītaḥ paramārthaviniścayam॥5॥\nkāmaṁ prāṇaharā rōgā bahavō na tu tē tathā।\nyathā śvāsaśca hikkā ca prāṇānāśu nikr̥ntataḥ॥6॥\nanyairapyupasr̥ṣṭasya rōgairjantōḥ pr̥thagvidhaiḥ।\nantē sañjāyatē hikkā śvāsō vā tīvravēdanaḥ॥7॥",
+      "transliteration_generated": false,
+      "english": "After listening to Agnivesha, Lord Punarvasu, the most prudent among the sages was very delighted and made ultimate and conclusive statement. \"In fact there are many diseases which can kill a patient. But none of the diseases is as lethal as shwasa and hikka as they can cause immediate death. The person suffering from any other disease can also get eventually afflicted with enormously painful hikka and shwasa at the time of death.\"",
+      "english_source": "carakaonline",
+      "english_alt": "On hearing these words of Agnivesha, Atreya, the foremost of wise men, being exceedingly pleased, delivered in the following manner the established truth on this most vital subject.\n\nAlthough many are the diseases which take away human life, there are none that terminate a patient's life so rapidly as hiccup [hikka] and dyspnea [shvasa].\n\neven in patients affected with various other kinds of disease, there develops in the end hiccup [hikka] or accutely painful dyspnea (terminal complication).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5-7"
+        ],
+        "wisdomlib": [
+          "5",
+          "6",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "5-7",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 73
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v008-009",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 9,
+      "verse_label": "8-9",
+      "section": "Predominance of dosha and affliction of dhatu",
+      "sanskrit": "कफवातात्मकावेतौ पित्तस्थानसमुद्भवौ ।\nहृदयस्य रसादीनां धातूनां चोपशोषणौ ॥८॥\nतस्मात् साधारणावेतौ मतौ परमदुर्जयौ ।\nमिथ्योपचरितौ क्रुद्धौ हत आशीविषाविव ॥९॥",
+      "transliteration": "kaphavātātmakāvētau pittasthānasamudbhavau।\nhr̥dayasya rasādīnāṁ dhātūnāṁ cōpaśōṣaṇau॥8॥\ntasmāt sādhāraṇāvētau matau paramadurjayau।\nmithyōpacaritau kruddhau hata āśīviṣāviva॥9॥",
+      "transliteration_generated": false,
+      "english": "Hikka and shwasa are mainly kapha and vata dominant in nature. They originate at the site of pitta (upper part of stomach). This results in further depletion of dhatu like rasa dhatu situated in heart. Hence generally they are extremely difficult to treat. After getting afflicted with this disease, if one indulges in unwholesome regimens, then disease gets aggravated and results in death just as from fatal snake venom.",
+      "english_source": "carakaonline",
+      "english_alt": "These two being of the nature of Kapha and Vata, originate in the seat of Pitta in the body and dry up the nutrient fluid and other body-elements of the stomach. Thus these two diseases are considered to be of similar nature and very intractable, and if wrongly treated, get exacerbated and kill the patient as rapidly as snake-venom.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8-9"
+        ],
+        "wisdomlib": [
+          "8-9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 69
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v010-016",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 16,
+      "verse_label": "10-16",
+      "section": "Etiological factors",
+      "sanskrit": "पृथक् पञ्चविधावेतौ निर्दिष्टौ रोगसङ्ग्रहे ।\nतयोः शृणु समुत्थानं लिङ्गं च सभिषग्जितम् ॥१०॥\nरजसा धूमवाताभ्यां शीतस्थानाम्बुसेवनात् ।\nव्यायामाद्ग्राम्यधर्माध्वरूक्षान्नविषमाशनात् ॥११॥\nआमप्रदोषादानाहाद्रौक्ष्यादत्यपतर्पणात् ।\nदौर्बल्यान्मर्मणो घाताद्द्वन्द्वाच्छुद्ध्यतियोगतः ॥१२॥\nअतीसारज्वरच्छर्दिप्रतिश्यायक्षतक्षयात् ।\nरक्तपित्तादुदावर्ताद्विसूच्यलसकादपि ॥१३॥\nपाण्डुरोगाद्विषाच्चैव प्रवर्तेते गदाविमौ ।\nनिष्पावमाषपिण्याकतिलतैलनिषेवणात् ॥१४॥\nपिष्टशालूकविष्टम्भिविदाहिगुरुभोजनात् ।\nजलजानूपपिशितदध्यामक्षीरसेवनात् ॥१५॥\nअभिष्यन्द्युपचाराच्च श्लेष्मलानां च सेवनात् ।\nकण्ठोरसः प्रतीघाताद्विबन्धैश्च पृथग्विधैः ॥१६॥",
+      "transliteration": "pr̥thak pañcavidhāvētau nirdiṣṭau rōgasaṅgrahē।\ntayōḥ śr̥ṇu samutthānaṁ liṅgaṁ ca sabhiṣagjitam॥10॥\nrajasā dhūmavātābhyāṁ śītasthānāmbusēvanāt।\nvyāyāmādgrāmyadharmādhvarūkṣānnaviṣamāśanāt॥11॥\nāmapradōṣādānāhādraukṣyādatyapatarpaṇāt।\ndaurbalyānmarmaṇō ghātāddvandvācchuddhyatiyōgataḥ॥12॥\natīsārajvaracchardipratiśyāyakṣatakṣayāt।\nraktapittādudāvartādvisūcyalasakādapi॥13॥\npāṇḍurōgādviṣāccaiva pravartētē gadāvimau।\nniṣpāvamāṣapiṇyākatilatailaniṣēvaṇāt॥14॥\npiṣṭaśālūkaviṣṭambhividāhigurubhōjanāt।\njalajānūpapiśitadadhyāmakṣīrasēvanāt॥15॥\nabhiṣyandyupacārācca ślēṣmalānāṁ ca sēvanāt।\nkaṇṭhōrasaḥ pratīghātādvibandhaiśca pr̥thagvidhaiḥ॥16॥",
+      "transliteration_generated": false,
+      "english": "Five types of hikka and shwasa, based on etiology, signs, symptoms and treatment are being elaborated here, listen to them carefully:\nEnvironmental factors: Dust, smoke and wind, residing in cold place, use of cold water.\nRegimen: Excessive exercise, excessive sexual intercourse, excess walking,\nDiet: Intake of dry food, vishamashana (food in excessive or less quantity at irregular time)\nConditions: Accumulation of ama, anaha (constipation associated with flatulence), dryness in the body, excessive depletion (apatarpana), weakness, injury to marmas (vital points), rapid change in exposure to heat and cold, diarrhea, fever, vomiting, rhinitis, kshata (injury), kshaya (wasting), raktapitta (bleeding disorder), udavarta (upward movement of vata), visuchika (enteritis), alasaka (sluggish bowel), pandu (anemia) and intake of poisons can result in hikka and shwasa.\nDiet: Regular intake of nishpava (beans), masha (black gram), pinyaka (oil cake), tila taila (sesame oil), pishta (cakes and pastry), shaluka (lotus stem), vishtambhi anna (food aggravating vata), vidahi (food causing burning sensations), heavy to digest food, flesh of aquatic and marshy animals, curd, raw milk, abhishyandhi (ingredients leading to obstruction of channels), food aggravating kapha\nInjury: Injury to throat and chest\nOthers: Various types of vibandha (obstructions)",
+      "english_source": "carakaonline",
+      "english_alt": "Each of these two is described to be of five kinds in the chapter on Eight Abdominal Diseases (Chap. XIX Sūtra). Now listen to a description of their etiology, symptoms and treatment.\n\nFrom dust, smoke and wind, from residence in cold climes and use of cold water, from undue exertion or sex-act, from excessive walking and from taking of dry and irregular diet, from chyme-disorders, constipation, dehydration and extreme inanition, from debility and trauma to vital organs, from recourse to mutually antagonistic procedures, from overdoing of purificatory procedures, from diarrhea, fever, vomiting, coryza, wasting due to pectoral lesions, hemothermia; misperistalsis, acute gastro-intestinal irritation, intestinal torpor, anemia and toxicosis, these two diseases take their origin. Also by the habitual use of lablab bean, black gram, til-paste and til-oil, by eating preparations of paste, lotus rhizomes and food that is slowly digested, irritant or heavy, by constant use of the flesh of the aquatic and wet-land animals, curds and raw milk, by liquefacient medications and by indulgence in Kapha-producing articles, by trauma and constriction of various kinds affecting the throat and chest, these two diseases are produced.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10-16"
+        ],
+        "wisdomlib": [
+          "10",
+          "11-16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 189
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v017-020",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 20,
+      "verse_label": "17-20",
+      "section": "General Samprapti (pathogenesis)",
+      "sanskrit": "मारुतः प्राणवाहीनि स्रोतांस्याविश्य कुप्यति ।\nउरःस्थः कफमुद्धूय हिक्काश्वासान् करोति सः ॥१७॥\nघोरान् प्राणोपरोधाय प्राणिनां पञ्च पञ्च च ।१८।\nउभयोः पूर्वरूपाणि शृणु वक्ष्याम्यतः परम् ॥१८॥\nकण्ठोरसोर्गुरुत्वं च वदनस्य कषायता ।\nहिक्कानां पूर्वरूपाणि कुक्षेराटोप एव च ॥१९॥\nआनाहः पार्श्वशूलं च पीडनं हृदयस्य च ।\nप्राणस्य च विलोमत्वं श्वासानां पूर्वलक्षणम् ॥२०॥",
+      "transliteration": "mārutaḥ prāṇavāhīni srōtāṁsyāviśya kupyati।\nuraḥsthaḥ kaphamuddhūya hikkāśvāsān karōti saḥ॥17॥\nghōrān prāṇōparōdhāya prāṇināṁ pañca pañca ca।18।\nubhayōḥ pūrvarūpāṇi śr̥ṇu vakṣyāmyataḥ param॥18॥\nkaṇṭhōrasōrgurutvaṁ ca vadanasya kaṣāyatā।\nhikkānāṁ pūrvarūpāṇi kukṣērāṭōpa ēva ca॥19॥\nānāhaḥ pārśvaśūlaṁ ca pīḍanaṁ hr̥dayasya ca।\nprāṇasya ca vilōmatvaṁ śvāsānāṁ pūrvalakṣaṇam॥20॥",
+      "transliteration_generated": false,
+      "english": "By the above mentioned etiological factors the vata gets aggravated in the pranavahasrotas ( channels carrying prana) and deranges the kapha situated in the chest region producing lethal blockage of pranavayu and five types of dreadful hikka and shwasa.\n\nFollowing are the premonitory symptoms of both the diseases:\nHeaviness in throat and chest, astringent taste in mouth, and distension of abdomen are the premonitory symptoms of hikka.\nAnaha (constipation with flatulence), pain in the flanks, pain in the cardiac region, abnormal movement of pranavayu are the premonitory symptoms of shwasa.",
+      "english_source": "carakaonline",
+      "english_alt": "The Vata, having entered the respiratory channels, becomes irritated and rouses up the Kapha lying in the chest and produces hiccup [hikka] and dyspnea [shvasa], each of which is of five varieties, dreadful and often fatal to life.\n\nNow, listen as I describe the premonitory symptoms of both these.\n\nHeaviness in the throat and chest, astringent taste in the mouth as well as distension of the abdomen are the premonitory symptoms of hiccup. Constipation, pleurodynia, sense of compression on the heart, and derangement of the respiratory function are the premonitory symptoms of dyspnea [shvasa].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17-18",
+          "18-20"
+        ],
+        "wisdomlib": [
+          "17-17½",
+          "18",
+          "19-20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 90
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v021-026",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 26,
+      "verse_label": "21-26",
+      "section": "Specific pathogenesis of hikka",
+      "sanskrit": "प्राणोदकान्नवाहीनि स्रोतांसि सकफोऽनिलः ।\nहिक्का करोति संरुध्य तासां लिङ्गं पृथक् शृणु ॥२१॥\nक्षीणमांसबलप्राणतेजसः सकफोऽनिलः ।\nगृहीत्वा सहसा कण्ठमुच्चैर्घोषवतीं भृशम् ॥२२॥\nकरोति सततं हिक्कामेकद्वित्रिगुणं तथा ।\nप्राणः स्रोतांसि मर्माणि संरुध्योष्माणमेव च ॥२३॥\nसञ्ज्ञां मुष्णाति गात्राणां स्तम्भं सञ्जनयत्यपि ।\nमार्गं चैवान्नपानानां रुणद्ध्युपहतस्मृतेः ॥२४॥\nसाश्रुविप्लुतनेत्रस्य स्तब्धशङ्खच्युतभ्रुवः ।\nसक्तजल्पप्रलापस्य निर्वृतिं नाधिगच्छतः ॥२५॥\nमहामूला महावेगा महाशब्दा महाबला ।\nमहाहिक्केति सा नॄणां सद्यः प्राणहरा मता ॥२६॥\nइति महाहिक्का ।",
+      "transliteration": "prāṇōdakānnavāhīni srōtāṁsi sakaphō'nilaḥ।\nhikkāḥ karōti saṁrudhya tāsāṁ liṅgaṁ pr̥thak śr̥ṇu॥21॥\nkṣīṇamāṁsabalaprāṇatējasaḥ sakaphō'nilaḥ।\ngr̥hītvā sahasā kaṇṭhamuccairghōṣavatīṁ bhr̥śam॥22॥\nkarōti satataṁ hikkāmēkadvitriguṇaṁ tathā।\nprāṇaḥ srōtāṁsi marmāṇi saṁrudhyōṣmāṇamēva ca॥23॥\nsañjñāṁ muṣṇāti gātrāṇāṁ stambhaṁ sañjanayatyapi।\nmārgaṁ caivānnapānānāṁ ruṇaddhyupahatasmr̥tēḥ॥24॥\nsāśruviplutanētrasya stabdhaśaṅkhacyutabhruvaḥ।\nsaktajalpapralāpasya nirvr̥tiṁ nādhigacchataḥ॥25॥\nmahāmūlā mahāvēgā mahāśabdā mahābalā।\nmahāhikkēti sā nr̥̄ṇāṁ sadyaḥ prāṇaharā matā॥26॥\niti mahāhikkā।",
+      "transliteration_generated": false,
+      "english": "Vishesha samprapti: Vata along with kapha blocks the channels carrying prana, udaka and anna and produces hikka.\nA List of the signs and symptoms of many types is elaborated further:\nMahahikka: Vata along with kapha affects the throat of an individual whose mamsa dhatu (muscles), strength, prana and agni are depleted. It further produces remarkably loud and resonant hiccups occurring in bouts of two or three constantly. The blockage of pranavaha srotas (channels carrying prana).\nVayu along with aggravated kapha obstructs the pranavaha srotas and marma jatharagni resulting in loss of consciousness, stiffness in the body and also obstructs the channels of food and drinks. There is impairment of memory, tears in the eyes and stiffness in the temples and displacement of eyebrows. He suffers from delirium along with obstruction of speech, which does not get relief by any means. Maha hikka is mahamula (deep rooted), mahavega (massive attack), mahashabda (very loud sound), maha bala (very strong). This can lead to death immediately, hence named as mahahikka.",
+      "english_source": "carakaonline",
+      "english_alt": "The Vata, combined with Kapha, obstructing the respiratory and deglutitory channels, produces various kinds of hiccup. Now listen to a description of the signstand symptoms of each type.\n\nIn the body of the patient whose flesh, strength, vitality and lustre have wasted away, the Vata, in association with Kapha, laying spasmodic hold of the patient's throat produces persistent hiccup characterised by loud and strident sound, which manifests in a series of one, two or three at a time in each paroxysm. The Prana-Vata, further smothering the body-channels, vital organs aud the vital fire, deprives the man of his consciousness, causes stiffness of the limbs, obstructs the deglutitory passage and also causes loss of memory; the patient's eyes are suffused with tears; his temples are rigid and his eye-brows are askew; his speech is spasmodic and delirious, and the patient finds no relief whatever. This hiccup, originating as it does from the vital parts of the body and being exceedingly fulminating, exceedingly strident, and exceedingly powerful, is called the Hiccup Major; it is regarded as immediately destructive of life. Thus has been described 'The Hiccup Major' (Terminal Hiccup)",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21-26"
+        ],
+        "wisdomlib": [
+          "21",
+          "22-26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 167
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v027-030",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 30,
+      "verse_label": "27-30",
+      "section": "Gambhira hikka",
+      "sanskrit": "हिक्कते यः प्रवृद्धस्तु कृशो दीनमना नरः ।\nजर्जरेणोरसा कृच्छ्रं गम्भीरमनुनादयन् ॥२७॥\nसञ्जृम्भन् सङ्क्षिपंश्चैव तथाऽङ्गानि प्रसारयन् ।\nपार्श्वे चोभे समायम्य कूजन् स्तम्भरुगर्दितः ॥२८॥\nनाभेः पक्वाशयाद्वाऽपि हिक्का चास्योपजायते ।\nक्षोभयन्ती भृशं देहं नामयन्तीव ताम्यतः ॥२९॥\nरुणद्ध्युच्छ्वासमार्गं तु प्रनष्टबलचेतसः ।\nगम्भीरा नाम सा तस्य हिक्का प्राणान्तिकी मता ॥३०॥\nइति गम्भीरा हिक्का ।",
+      "transliteration": "hikkatē yaḥ pravr̥ddhastu kr̥śō dīnamanā naraḥ।\njarjarēṇōrasā kr̥cchraṁ gambhīramanunādayan॥27॥\nsañjr̥mbhan saṅkṣipaṁścaiva tathā'ṅgāni prasārayan।\npārśvē cōbhē samāyamya kūjan stambharugarditaḥ॥28॥\nnābhēḥ pakvāśayādvā'pi hikkā cāsyōpajāyatē।\nkṣōbhayantī bhr̥śaṁ dēhaṁ nāmayantīva tāmyataḥ॥29॥\nruṇaddhyucchvāsamārgaṁ tu pranaṣṭabalacētasaḥ।\ngambhīrā nāma sā tasya hikkā prāṇāntikī matā॥30॥\niti gambhīrā hikkā।",
+      "transliteration_generated": false,
+      "english": "Excessive aggravation of kapha and vayu in an aged, emaciated and mentally depressed individual leads to hikka. This hikka is characterised by deep and resonant sound, and affliction of the chest. He yawns, contracts and expands his body, and while respiring he contracts both the flanks making murmuring sounds, and suffers from stiffness and pain. In such a patient the hikka arises from the umbilicus or pakvashaya (intestines) with pain all over the body. During this time his body bends and he suffers from black outs, obstruction in the respiratory tract and loss of strength and unconsciousness. Such hikka is known as gambhira hikka which ultimately results in death.",
+      "english_source": "carakaonline",
+      "english_alt": "The person who is aged, emaciated and dispirited, hiccups [hikka] painfully, producing deep resonating sounds from the dilapidated chest. He pendiculates, contracts and extends his limbs, and being, afflicted with rigidity and pain, he presses in both his sides and groans; his hiccup rises either from the umbilical region or from the lower part of the abdomen; his whole body is greatly agitated and flexed; he feels choked as the result of obstructions in the respiratory tract; his strength and mind are depressed; this condition is called the Deep Hiccup. This too, is considered fatal. Thus has been described 'The Deep Hiccup.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27-30"
+        ],
+        "wisdomlib": [
+          "27-30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 109
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v031-033",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 33,
+      "verse_label": "31-33",
+      "section": "Vyapeta hikka",
+      "sanskrit": "व्यपेता जायते हिक्का याऽन्नपाने चतुर्विधे ।\nआहारपरिणामान्ते भूयश्च लभते बलम् ॥३१॥\nप्रलापवम्यतीसारतृष्णार्तस्य विचेतसः ।\nजृम्भिणो विप्लुताक्षस्य शुष्कास्यस्य विनामिनः ॥३२॥\nपर्याध्मातस्य हिक्का या जत्रुमूलादसन्तता ।\nसा व्यपेतेति विज्ञेया हिक्का प्राणोपरोधिनी ॥३३॥\nइति व्यपेता हिक्का ।",
+      "transliteration": "vyapētā jāyatē hikkā yā'nnapānē caturvidhē।\nāhārapariṇāmāntē bhūyaśca labhatē balam॥31॥\npralāpavamyatīsāratr̥ṣṇārtasya vicētasaḥ।\njr̥mbhiṇō viplutākṣasya śuṣkāsyasya vināminaḥ॥32॥\nparyādhmātasya hikkā yā jatrumūlādasantatā।\nsā vyapētēti vijñēyā hikkā prāṇōparōdhinī॥33॥\niti vyapētā hikkā।",
+      "transliteration_generated": false,
+      "english": "The vyapeta hikka produced after the intake of four types of food (i.e. eatable, chewable, drinkable, lickable) and gets aggravated after food gets digested. He suffers from delirium, vomiting, diarrhea, thirst and unconsciousness. There is yawning, watering of eyes, dryness of mouth and bending of the body, and adhmana (distension of the abdomen). This hikka originates from the root of the clavicle and attack is not continuous. Hikka is injurious to life.",
+      "english_source": "carakaonline",
+      "english_alt": "The hiccup [hikka], which appears on ingestion of food and drink of any of the four types, gains greatly in intensity at the time when the digestion is completed. It is accompanied with delirium, vomiting, diarrhea, thirst and unconsciousness. The patient pendiculates often; his eyes are flowing with tears; his mouth is dry; his body becomes flexed; his abdomen is distended all round. This hiccup originates from the clavicular region of the body and is not continuous. This is called the Cyclical Hiccup. It is also harmful to life. Thus has been described 'The Cyclical Hiccup.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31-33"
+        ],
+        "wisdomlib": [
+          "31-33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 72
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v034-037",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 37,
+      "verse_label": "34-37",
+      "section": "Kshudra hikka",
+      "sanskrit": "क्षुद्रवातो यदा कोष्ठाद्व्यायामपरिघट्टितः ।\nकण्ठे प्रपद्यते हिक्कां तदा क्षुद्रां करोति सः ॥३४॥\nअतिदुःखा न सा चोरःशिरोमर्मप्रबाधिनी ।\nन चोच्छ्वासान्नपानानां मार्गमावृत्य तिष्ठति ॥३५॥\nवृद्धिमायस्यतो याति भुक्तमात्रे च मार्दवम् ।\nयतः प्रवर्तते पूर्वं तत एव निवर्तते ॥३६॥\nहृदयं क्लोम कण्ठं च तालुकं च समाश्रिता ।\nमृद्वी सा क्षुद्रहिक्केति नृणां साध्या प्रकीर्तिता ॥३७॥\nइति क्षुद्रहिक्का ।",
+      "transliteration": "kṣudravātō yadā kōṣṭhādvyāyāmaparighaṭṭitaḥ।\nkaṇṭhē prapadyatē hikkāṁ tadā kṣudrāṁ karōti saḥ॥34॥\natiduḥkhā na sā cōraḥśirōmarmaprabādhinī।\nna cōcchvāsānnapānānāṁ mārgamāvr̥tya tiṣṭhati॥35॥\nvr̥ddhimāyasyatō yāti bhuktamātrē ca mārdavam।\nyataḥ pravartatē pūrvaṁ tata ēva nivartatē॥36॥\nhr̥dayaṁ klōma kaṇṭhaṁ ca tālukaṁ ca samāśritā।\nmr̥dvī sā kṣudrahikkēti nr̥ṇāṁ sādhyā prakīrtitā॥37॥\niti kṣudrahikkā।",
+      "transliteration_generated": false,
+      "english": "The vayu gets slightly aggravated in the koshtha (alimentary tract), due to the physical exercises and reaches the throat and produces kshudra hikka. This does not produce much pain and does not afflict the head and vital parts (hridaya marma). In this type of hikka, the doshas do not reside or get lodged in the channels of respiration, food and drinks. This gets aggravated on exertion and subsides on taking food. Hikka gets subsided by itself also. The doshas are situated in cardiac region, kloma, throat and palate. This mild form of hikka is curable and known as kshudra hikka.",
+      "english_source": "carakaonline",
+      "english_alt": "When a small part of Vata, constrained by violent exercise, is driven up from the alimentary tract into the throat, it gives rise to the hiccup [hikka] called Hiccup Minor.\n\nThis variety of hiccup [hikka] is not very painful, nor does it afflict much the vital centres in the chest and head; nor does it obstruct the respiratory and deglutitory passages.\n\nThis condition is aggravated by exertion and abates immediately on the ingestion of food. It disappears as abruptly as it comes into appearance. Affecting the heart, the Kloman, the throat and the palate, this mild variety of hiccup in men, known as the Minor, is said to be curable. Thus has been described 'The Hiccup Minor'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34-37"
+        ],
+        "wisdomlib": [
+          "34",
+          "35",
+          "36-37"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "34-37",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 100
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v038-041",
+      "pada": null,
+      "verse_start": 38,
+      "verse_end": 41,
+      "verse_label": "38-41",
+      "section": "Annaja Hikka",
+      "sanskrit": "सहसाऽत्यभ्यवहृतैः पानान्नैः पीडितोऽनिलः ।\nऊर्ध्वं प्रपद्यते कोष्ठान्मद्यैर्वाऽतिमदप्रदैः ॥३८॥\nतथाऽतिरोषभाष्याध्वहास्यभारातिवर्तनैः ।\nवायुः कोष्ठगतो धावन् पानभोज्यप्रपीडितः ॥३९॥\nउरःस्रोतः समाविश्य कुर्याद्धिक्कां ततोऽन्नजाम् ।\nतथा शनैरसम्बन्धं क्षुवंश्चापि स हिक्कते ॥४०॥\nन मर्मबाधाजननी नेन्द्रियाणां प्रबाधिनी ।\nहिक्का पीते तथा भुक्ते शमं याति च साऽन्नजा ॥४१॥\nइत्यन्नजा हिक्का ।",
+      "transliteration": "Sahas ā'tyabhyavahr̥taiḥ pānānnaiḥ pīḍitō'nilaḥ।\nūrdhvaṁ prapadyatē kōṣṭhānmadyairvā'timadapradaiḥ॥38॥\ntathā'tirōṣabhāṣyādhvahāsyabhārātivartanaiḥ।\nvāyuḥ kōṣṭhagatō dhāvan pānabhōjyaprapīḍitaḥ॥39॥\nuraḥsrōtaḥ samāviśya kuryāddhikkāṁ tatō'nnajām।\ntathā śanairasambandhaṁ kṣuvaṁścāpi sa hikkatē॥40॥\nna marmabādhājananī nēndriyāṇāṁ prabādhinī।\nhikkā pītē tathā bhuktē śamaṁ yāti ca sā'nnajā॥41॥\nityannajā hikkā।",
+      "transliteration_generated": false,
+      "english": "The vayu gets aggravated and moves in the upward direction due to the intake of excess food or drinks in hurry or excess of alcohol, anger, talking, laughing, weightlifting etc. factors aggravate vayu in koshtha (alimentary tract) gets afflicted by food and drinks and move in the upward direction and get lodged in channels of chest and produce annaja hikka. This hikka occurs slowly and intermittently along with sneezing. The hikka that does not afflict vital points (marma) and organs and it subsides after drinking water or taking food is known as annaja hikka.",
+      "english_source": "carakaonline",
+      "english_alt": "By the ingestion of food aud drink in great haste or in excessive quantities or by consuming highly intoxicating drinks, the Vata, getting compressed, travels upwards from the alimentary tract. So too, by inordinate indulgence in anger, talk, wayfaring, laughing and load-carrying, the Vata which is normally located in the alimentary tract, getting compressed by the ingested food and drink, goes wandering hither and thither in the body. In such conditions, it enters the passages in the chest and gives rise to the hiccup [hikka] which makes its appearance on ingestion of meals. When under the attack, the patient hiccups at long and uneven intervals and even while sneezing. This variety of hiccup does not cause affliction to the vital centres nor does it afflict the sense-organs. It subsides on ingestion of food and drink. This is the alimental hiccup induced by ingestion of food. Thus has been described 'The Alimental Hiccup.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "38-41"
+        ],
+        "wisdomlib": [
+          "38-41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 94
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v042-044",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 44,
+      "verse_label": "42-44",
+      "section": "Prognosis of hikka",
+      "sanskrit": "अतिसञ्चितदोषस्य भक्तच्छेदकृशस्य च ।\nव्याधिभिः क्षीणदेहस्य वृद्धस्यातिव्यवायिनः ॥४२॥\nआसां या सा समुत्पन्ना हिक्का हन्त्याशु जीवितम् ।\nयमिका च प्रलापार्तितृष्णामोहसमन्विता ॥४३॥\nअक्षीणश्चाप्यदीनश्च स्थिरधात्विन्द्रियश्च यः ।\nतस्य साधयितुं शक्या यमिका हन्त्यतोऽन्यथा ॥४४॥",
+      "transliteration": "atisañcitadōṣasya bhaktacchēdakr̥śasya ca।\nvyādhibhiḥ kṣīṇadēhasya vr̥ddhasyātivyavāyinaḥ॥42॥\nāsāṁ yā sā samutpannā hikkā hantyāśu jīvitam।\nyamikā ca pralāpārtitr̥ṣṇāmōhasamanvitā॥43॥\nakṣīṇaścāpyadīnaśca sthiradhātvindriyaśca yaḥ।\ntasya sādhayituṁ śakyā yamikā hantyatō'nyathā॥44॥",
+      "transliteration_generated": false,
+      "english": "The hikka destroys a person suffering from excessive accumulation of dosha, emaciated due to fasting, emaciated due to disease, weak due to ageing or excessive indulgence in sex. The symptoms of delirium, pain, excess thirst and stupor in yamika hikka patient make it incurable for treatment.\nThe yamika hikka is curable in an individual who is not emaciated, not weak mentally, the dhatu and indriya are unaffected and performing their normal function. Otherwise in case if body is weak, it is incurable.",
+      "english_source": "carakaonline",
+      "english_alt": "The hiccup that occurs in persons suffering from excessive accumulation of morbidity or from emaciation resulting from abstinence or in persons with bodies that have been wasted away by disease or in persons who are aged or given to inordinate indulgence in sex, soon takes away the life of its victim. When the curable varieties of hiccup [hikka] mentioned above are seen to occur in paroxysms of two hiccups at a time, this is called the 'Twin Hiccup' and is marked by delirium, distress, thirst and fainting.\n\nThis variety of hiccup [hikka] occurring in a patient who is neither wasted in body, nor run-down, but has his body-elements and sense-organs in a sound condition, is curable. Under other circumstances, it terminates fatally.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42-44"
+        ],
+        "wisdomlib": [
+          "42-43",
+          "44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 82
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v045-045",
+      "pada": null,
+      "verse_start": 45,
+      "verse_end": 45,
+      "verse_label": "45",
+      "section": "Specific pathogenesis of Shwasa",
+      "sanskrit": "यदा स्रोतांसि संरुध्य मारुतः कफपूर्वकः ।\nविष्वग्व्रजति संरुद्धस्तदा श्वासान्करोति सः ॥४५॥",
+      "transliteration": "yadā srōtāṁsi saṁrudhya mārutaḥ kaphapūrvakaḥ।\nviṣvagvrajati saṁruddhastadā śvāsānkarōti saḥ॥45॥",
+      "transliteration_generated": false,
+      "english": "The aggravated vayu along with vitiated kapha obstructs the channels (of prana, udaka and annavaha) and spreads throughout the body and produces shwasa.",
+      "english_source": "carakaonline",
+      "english_alt": "If Vata, in association with Kapha, obstructing the respiratory passages, gets itself obstructed and spreads in all directions, it causes disorders of respiration.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "45"
+        ],
+        "wisdomlib": [
+          "45"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v046-048",
+      "pada": null,
+      "verse_start": 46,
+      "verse_end": 48,
+      "verse_label": "46-48",
+      "section": "Mahashwasa",
+      "sanskrit": "उद्धूयमानवातो यः शब्दवद्दुखितो नरः ।\nउच्चैः श्वसिति संरुद्धो मत्तर्षभ इवानिशम् ॥४६॥\nप्रनष्टज्ञानविज्ञानस्तथा विभ्रान्तलोचनः ।\nविकृताक्ष्याननो बद्धमूत्रवर्चा विशीर्णवाक् ॥४७॥\nदीनः प्रश्वसितं चास्य दूराद्विज्ञायते भृशम् ।\nमहाश्वासोपसृष्टः स क्षिप्रमेव विपद्यते ॥४८॥\nइति महाश्वासः ।",
+      "transliteration": "uddhūyamānavātō yaḥ śabdavadduḥkhitō naraḥ।\nuccaiḥ śvasiti saṁruddhō mattarṣabha ivāniśam॥46॥\npranaṣṭajñānavijñānastathā vibhrāntalōcanaḥ।\nvikr̥tākṣyānanō baddhamūtravarcā viśīrṇavāk॥47॥\ndīnaḥ praśvasitaṁ cāsya dūrādvijñāyatē bhr̥śam।\nmahāśvāsōpasr̥ṣṭaḥ sa kṣipramēva vipadyatē॥48॥\niti mahāśvāsaḥ।",
+      "transliteration_generated": false,
+      "english": "The patient breathes with a loud noise during the night due to the upward movement of aggravated vayu like intoxicated bull. The vayu gets obstructed and the person becomes unconscious. The eyes get distorted and he cannot visualize properly. The eyes and face become abnormal and the elimination of urine and feces is obstructed and the voice becomes feeble and the person looks tired and respiration could be heard from distance, such person suffering from mahashwasa succumbs to death very fast.",
+      "english_source": "carakaonline",
+      "english_alt": "The person, in whom the expiratory movement of Vata is aroused, is greatly afflicted and being obstructed in his respiration, breathes incessantly with a loud and long stertor like an intoxicated bull. He loses all sense of knowledge and understanding; his eyes are restless; his face gets distorted, his urine and feces get constipated; his voice is weakened; he gets into a moribund state; and his intensely hurried breathing is noticeable even from a distance. A person afflicted with this greatest of disorders of breathing will indeed succumb to it soon. Thus has deen described 'Dyspnea Major (Terminal Dyspnea)'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "46-48"
+        ],
+        "wisdomlib": [
+          "46-48"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 81
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v049-051",
+      "pada": null,
+      "verse_start": 49,
+      "verse_end": 51,
+      "verse_label": "49-51",
+      "section": "Urdhva Shwasa",
+      "sanskrit": "दीर्घं श्वसिति यस्तूर्ध्वं न च प्रत्याहरत्यधः ।\nश्लेष्मावृतमुखस्रोताः क्रुद्धगन्धवहार्दितः ॥४९॥\nऊर्ध्वदृष्टिर्विपश्यंश्च विभ्रान्ताक्ष इतस्ततः ।\nप्रमुह्यन् वेदनार्तश्च शुष्कास्योऽरतिपीडितः ॥५०॥\nऊर्ध्वश्वासे प्रकुपिते ह्यधःश्वासो निरुध्यते ।\nमुह्यतस्ताम्यतश्चोर्ध्वं श्वासस्तस्यैव हन्त्यसून् ॥५१॥\nइत्यूर्ध्वश्वासः ।",
+      "transliteration": "dīrghaṁ śvasiti yastūrdhvaṁ na ca pratyāharatyadhaḥ।\nślēṣmāvr̥tamukhasrōtāḥ kruddhagandhavahārditaḥ॥49॥\nūrdhvadr̥ṣṭirvipaśyaṁśca vibhrāntākṣa itastataḥ।\npramuhyan vēdanārtaśca śuṣkāsyō'ratipīḍitaḥ॥50॥\nūrdhvaśvāsē prakupitē hyadhaḥśvāsō nirudhyatē।\nmuhyatastāmyataścōrdhvaṁ śvāsastasyaiva hantyasūn॥51॥\nityūrdhvaśvāsaḥ।",
+      "transliteration_generated": false,
+      "english": "The vitiated kapha obstructs channels of respiration leading to aggravation of vata resulting in prolonged expiration and shallow inspiration (breath doesn't get deeply inspired). The patient looks up with moving eye balls as if he is scared of something. When he gets afflicted with this type of shwasa he suffers from unconsciousness, dryness of mouth, restlessness. The upward movement of vayu is aggravated resulting in obstruction of downward movement and unconsciousness, black outs and he succumbs to death quickly.",
+      "english_source": "carakaonline",
+      "english_alt": "That condition is known as expiratory dyspnea where the expiratory phase is prolonged while the inspiratory process is insignificant. The mouth and respiratory tract are obstructed by mucus; the patient is greatly afflicted with his provoked Vata; his eyes are turned upwards, he is oblivious to his surroundings (coma vigil) and his gaze is restless, moving hither and thither. Afflicted with pain, he passes into a stupor; his mouth is parched and he is listless and in great distress. His expiratory process, being excessively provoked and the inspiratory process being obstructed, the patient suffers from dilution and fainting This condition of expiratory dyspnea soon takes away the patient's life. Thus has been described 'The Expiratory Dyspnea'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "49-51"
+        ],
+        "wisdomlib": [
+          "49-51"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 79
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v052-054",
+      "pada": null,
+      "verse_start": 52,
+      "verse_end": 54,
+      "verse_label": "52-54",
+      "section": "Chhinna Shwasa",
+      "sanskrit": "यस्तु श्वसिति विच्छिन्नं सर्वप्राणेन पीडितः ।\nन वा श्वसिति दुःखार्तो मर्मच्छेदरुगर्दितः ॥५२॥\nआनाहस्वेदमूर्च्छार्तो दह्यमानेन बस्तिना ।\nविप्लुताक्षः परिक्षीणः श्वसन् रक्तैकलोचनः ॥५३॥\nविचेताः परिशुष्कास्यो विवर्णः प्रलपन्नरः ।\nछिन्नश्वासेन विच्छिन्नः स शीघ्रं प्रजहात्यसून् ॥५४॥\nइति छिन्नश्वासः ।",
+      "transliteration": "yastu śvasiti vicchinnaṁ sarvaprāṇēna pīḍitaḥ।\nna vā śvasiti duḥkhārtō marmacchēdarugarditaḥ॥52॥\nānāhasvēdamūrcchārtō dahyamānēna bastinā।\nviplutākṣaḥ parikṣīṇaḥ śvasan raktaikalōcanaḥ॥53॥\nvicētāḥ pariśuṣkāsyō vivarṇaḥ pralapannaraḥ।\nchinnaśvāsēna vicchinnaḥ sa śīghraṁ prajahātyasūn॥54॥\niti chinnaśvāsaḥ।",
+      "transliteration_generated": false,
+      "english": "The patient suffering from chhinna shwasa has interrupted breath as the prana(vital centers) [Cha. Sa. Sutra Sthana 29] is afflicted. There is complete stoppage of breath, such individual suffers from intense pain as if cutting of the marma (vital parts), constipation with abdominal distension, sweating, unconsciousness, burning sensation in basti (bladder and urinary system), excessive tears in the eyes, emaciation of the body, the eyes become red when patient struggles to breath, mental disorientation, dryness of mouth, discoloration of skin, delirium, looseness of joints. An individual suffering from above said features of chhinna shwasa succumbs to death very quickly.",
+      "english_source": "carakaonline",
+      "english_alt": "In that condition, the patient, being afflicted in all his vital breaths, breathes with interruptions or ceases to breathe altogether (apnea) and is in great distress and afflicted with pain as if his vital parts had been sundered. He is afflicted with constipation, sweat and fainting, burning and retention of urine; his eyes are filled with tears; he is greatly emaciated; while struggling for breath his eyes become excessively injected; he is unconscious; his mouth is dry; he is cyanosed; he becomes delirious; a man who is thus broken down with interrupted breathing (Cheyne-Stoke's Respiration) soon abandons his life. Thus has been described 'The interrupted respiratory dyspnea (Cheyne-Stoke's Respiration).'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "52-54"
+        ],
+        "wisdomlib": [
+          "52-54"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 99
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v055-062",
+      "pada": null,
+      "verse_start": 55,
+      "verse_end": 62,
+      "verse_label": "55-62",
+      "section": "Tamaka Shwasa",
+      "sanskrit": "प्रतिलोमं यदा वायुः स्रोतांसि प्रतिपद्यते ।\nग्रीवां शिरश्च सङ्गृह्य श्लेष्माणं समुदीर्य च ॥५५॥\nकरोति पीनसं तेन रुद्धो घुर्घुरुकं तथा ।\nअतीव तीव्रवेगं च श्वासं प्राणप्रपीडकम् ॥५६॥\nप्रताम्यत्यतिवेगाच्च कासते सन्निरुध्यते ।\nप्रमोहं कासमानश्च स गच्छति मुहुर्मुहुः ॥५७॥\nश्लेष्मण्यमुच्यमाने तु भृशं भवति दुःखितः ।\nतस्यैव च विमोक्षान्ते मुहूर्तं लभते सुखम् ॥५८॥\nअथास्योद्ध्वंसते कण्ठः कृच्छ्राच्छक्नोति भाषितुम् ।\nन चापि निद्रां लभते शयानः श्वासपीडितः ॥५९॥\nपार्श्वे तस्यावगृह्णाति शयानस्य समीरणः ।\nआसीनो लभते सौख्यमुष्णं चैवाभिनन्दति ॥६०॥\nउच्छ्रिताक्षो ललाटेन स्विद्यता भृशमर्तिमान् ।\nविशुष्कास्यो मुहुः श्वासो मुहुश्चैवावधम्यते ॥६१॥\nमेघाम्बुशीतप्राग्वातैः श्लेष्मलैश्चाभिवर्धते ।\nस याप्यस्तमकश्वासः साध्यो वा स्यान्नवोत्थितः ॥६२॥\nइति तमकश्वासः ।",
+      "transliteration": "pratilōmaṁ yadā vāyuḥ srōtāṁsi pratipadyatē।\ngrīvāṁ śiraśca saṅgr̥hya ślēṣmāṇaṁ samudīrya ca॥55॥\nkarōti pīnasaṁ tēna ruddhō ghurghurukaṁ tathā।\natīva tīvravēgaṁ ca śvāsaṁ prāṇaprapīḍakam॥56॥\npratāmyaty ativēgācca kāsatē sannirudhyatē।\npramōhaṁ kāsamānaśca sa gacchati muhurmuhuḥ॥57॥\nślēṣmaṇyamucyamānē tu bhr̥śaṁ bhavati duḥkhitaḥ।\ntasyaiva ca vimōkṣāntē muhūrtaṁ labhatē sukham॥58॥\nathāsyōddhvaṁsatē kaṇṭhaḥ kr̥cchrācchaknōti bhāṣitum।\nna cāpi nidrāṁ labhatē śayānaḥ śvāsapīḍitaḥ॥59॥\npārśvē tasyāvagr̥hṇāti śayānasya samīraṇaḥ।\nāsīnō labhatē saukhyamuṣṇaṁ caivābhinandati॥60॥\nucchritākṣō lalāṭēna svidyatā bhr̥śamartimān।\nviśuṣkāsyō muhuḥ śvāsō muhuścaivāvadhamyatē॥61॥\nmēghāmbuśītaprāgvātaiḥ ślēṣmalaiścābhivardhatē।\nsa yāpyastamakaśvāsaḥ sādhyō vā syānnavōtthitaḥ॥62॥\niti tamakaśvāsaḥ।",
+      "transliteration_generated": false,
+      "english": "The vayu moves in the opposite direction due to the obstruction in the respiratory tract, stiffness in the neck, head aggravates the kapha and produces rhinorrhoea, and gurghuraka sound (rhonchi). Exceedingly severe attack afflicts the prana and enhances severity. During severe attack, the patient faints repeatedly, has severe cough and becomes unconscious. The patient finds it difficult to expectorate the phlegm and feels relieved for period of 1 muhurta (3 hours) after expectoration of phlegm. There is hoarseness of voice and patient speaks with difficulty, even he does not get proper sleep, and on lying down he suffers from dyspnea as his flanks are afflicted by vayu. He feels comfortable in the sitting position. He likes hot things. His eye balls are always prominent, there is sweat on the forehead, dryness of the mouth, gets repeated attacks of dyspnea, and it increases and subsides repeatedly. In gets aggravated when appearance of clouds in the sky, rains, cold weather, easterly winds and kapha enhancing food and behavior. The tamaka shwasa having above mentioned features is yapya (palliable) and in the initial stages it is curable disease.",
+      "english_source": "carakaonline",
+      "english_alt": "If the Vata, becoming reversed in its course, reaches the respiratory tract, lays hold of the neck and the head and rouses up the Kapha, then it causes coryza- Obstructed by this coryza there is produced a variety of dyspnea [shvasa] associated with a wheezing sound and characterized by acute condition and causing great affliction to the vital breath. On account of the force of the paroxysm the patient faints, coughs and becomes motionless. While thus constantly coughing, he feels faint frequently. Owing to inability to expectorate, he feels greatly distressed and on the sputum being expectorated, he feels comfort for a while. His throat is afflicted and he can hardly speak; and embarrassed by dyspnea he is not able to get sleep while lying flat in his bed, because the Vata presses upon both his sides while he is in bed. He finds comfort in a sitting posture (orthopnea) and he likes only hot things. His eyes are wide open; his forehead is covered with sweat; he is in great distress all the time; his mouth is dry; he breathes easily once and again his respiration becomes violent. These proxysms are intensified by cloudy, humid and cold weather and an easterly wind, as well as by Kapha-increasing things. This bronchial asthma is palliable. It is curable if it be of recent origin. Thus has been described '(Tamaka-śvāsa) Bronchial Asthma.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "55-62"
+        ],
+        "wisdomlib": [
+          "55-62"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 185
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v063-064",
+      "pada": null,
+      "verse_start": 63,
+      "verse_end": 64,
+      "verse_label": "63-64",
+      "section": "Types of Tamaka Shwasa",
+      "sanskrit": "ज्वरमूर्च्छापरीतस्य विद्यात् प्रतमकं तु तम् ।\nउदावर्तरजोऽजीर्णक्लिन्नकायनिरोधजः ॥६३॥\nतमसा वर्धतेऽत्यर्थं शीतैश्चाशु प्रशाम्यति ।\nमज्जतस्तमसीवाऽस्य विद्यात् सन्तमकं तु तम् ॥६४॥\nइति प्रतमकसन्तमकश्वासौ ।",
+      "transliteration": "jvaramūrcchāparītasya vidyāt pratamakaṁ tu tam।\nudāvartarajō'jīrṇaklinnakāyanirōdhajaḥ॥63॥\ntamasā vardhatē'tyarthaṁ śītaiścāśu praśāmyati।\nmajjatastamasīvā'sya vidyāt santamakaṁ tu tam॥64॥\niti pratamakasantamakaśvāsau।",
+      "transliteration_generated": false,
+      "english": "In a patient of tamaka shwasa if jwara (fever) and unconsciousness are occurring as complication, then it is called as pratamaka shwasa. The shwasa produced due to udavarta (upward movement of vayu in koshtha), dust, indigestion, excessive liquid accumulation in the body (klinna kaya), and suppression of natural urges results in increase of tama. This gets relieved by following of cooling regimen. The person suffering from this shwasa feels as if he is submerged in darkness, thus it is known as santamaka.",
+      "english_source": "carakaonline",
+      "english_alt": "That should be known as Pratamaka or febrile dyspnea [shvasa] which appears in a patient overcome with fever and fainting. That which is excited by misperistalsis, inhalation of dust, indigestion, old age or debilitated condition or the suppression of natural urges, which is greatly aggravated during night and which is alleviated by cold medications and in which the patient feels as if he is submerged in a sea of darkness, is to be known as Santamaka or cardiac asthma, Thus have been described 'The Febrile Dyspnea and Cardiac Asthma.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "63-64"
+        ],
+        "wisdomlib": [
+          "63-64"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 82
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v065-067",
+      "pada": null,
+      "verse_start": 65,
+      "verse_end": 67,
+      "verse_label": "65-67",
+      "section": "Kshudra shwasa",
+      "sanskrit": "रूक्षायासोद्भवः कोष्ठे क्षुद्रो वात उदीरयन् ।\nक्षुद्रश्वासो न सोऽत्यर्थं दुःखेनाङ्गप्रबाधकः ॥६५॥\nहिनस्ति न स गात्राणि न च दुःखो यथेतरे ।\nन च भोजनपानानां निरुणद्ध्युचितां गतिम् ॥६६॥\nनेन्द्रियाणां व्यथां नापि काञ्चिदापादयेद्रुजम् ।\nस साध्य उक्तो बलिनः सर्वे चाव्यक्तलक्षणाः ॥६७॥\nइति श्वासाः समुद्दिष्टा हिक्काश्चैव स्वलक्षणैः ।६८।",
+      "transliteration": "rūkṣāyāsōdbhavaḥ kōṣṭhē kṣudrō vāta udīrayan।\nkṣudraśvāsō na sō'tyarthaṁ duḥkhēnāṅgaprabādhakaḥ॥65॥\nhinasti na sa gātrāṇi na ca duḥkhō yathētarē।\nna ca bhōjanapānānāṁ niruṇaddhyucitāṁ gatim॥66॥\nnēndriyāṇāṁ vyathāṁ nāpi kāñcidāpādayēdrujam।\nsa sādhya uktō balinaḥ sarvē cāvyaktalakṣaṇāḥ॥67॥\niti śvāsāḥ samuddiṣṭā hikkāścaiva svalakṣaṇaiḥ।68।",
+      "transliteration_generated": false,
+      "english": "Due to intake of dry food and exertion, vata is mildly vitiated in koshtha and moves in the upward direction i.e respiratory tract resulting in kshudra shwasa. The patient suffering from this type of shwasa does not have any affliction of various body parts and the functions are not affected. It is not very painful as it does not affect the channels of food and drinks nor does it cause pain to the sense organs. This is curable if the symptom is not completely manifested and the patient is strong. Thus all the types of hikka and shwasa are elaborated along with their signs and symptoms.",
+      "english_source": "carakaonline",
+      "english_alt": "Owing to the use of un-unctuous things or to exertion, there takes place a minor disturbance of Vata in the alimentary tract, which causes dyspnea minor. This minor dyspnea does not afflict the body with great pain; it does not hurt the limbs, and is not so formidable as the other types of dyspnea [shvasa]. It does not interfere with the normal course of food and drink, or afflict the sense-organs, or cause painful conditions. This condition is regarded as curable. All the other conditions too, where the symptoms are not fully manifest and occur in strong people, are similarly curable. Thus the different varieties of dyspnea and hiccup [hikka], together with their different symptoms, have been described.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "65-67"
+        ],
+        "wisdomlib": [
+          "65-67½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 106
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v068-069",
+      "pada": null,
+      "verse_start": 68,
+      "verse_end": 69,
+      "verse_label": "68-69",
+      "section": "Necessity of quick management of hikka and shwasa",
+      "sanskrit": "एषां प्राणहरा वर्ज्या घोरास्ते ह्याशुकारिणः ॥६८॥\nभेषजैः साध्ययाप्यांस्तु क्षिप्रं भिषगुपाचरेत् ।\nउपेक्षिता दहेयुर्हि शुष्कं कक्षमिवानलः ॥६९॥",
+      "transliteration": "ēṣāṁ prāṇaharā varjyā ghōrāstē hyāśukāriṇaḥ॥68॥\nbhēṣajaiḥ sādhyayāpyāṁstu kṣipraṁ bhiṣagupācarēt।\nupēkṣitā dahēyurhi śuṣkaṁ kakṣamivānalaḥ॥69॥",
+      "transliteration_generated": false,
+      "english": "Among them the fatal varieties (like maha hikka, gambhira hikka, vyapeta hikka, maha shwasa, urdhva shwasa, chhinna shwasa are incurable types) should not be treated. While the curable and controllable variety of hikka and shwasa should be treated with medicine quickly. If neglected then it destroys the prana of the patient as the fire burns away the dry grass very fast.",
+      "english_source": "carakaonline",
+      "english_alt": "From among these, those that are fatal should not be accepted for treatment for they are indeed serious and fulminating. As regards those which are curable or palliable, the physician should take them in hand immediately. If they are neglected they will consume the patient as fire consumes dry grass",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "68-69"
+        ],
+        "wisdomlib": [
+          "68-69"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 61
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v070-076",
+      "pada": null,
+      "verse_start": 70,
+      "verse_end": 76,
+      "verse_label": "70-76",
+      "section": "Guidelines for treatment of hikka and shwasa",
+      "sanskrit": "कारणस्थानमूलैक्यादेकमेव चिकित्सितम् ।\nद्वयोरपि यथादृष्टमृषिभिस्तन्निबोधत ॥७०॥\nहिक्काश्वासार्दितं स्निग्धैरादौ स्वेदैरुपाचरेत् ।\nआक्तं लवणतैलेन नाडीप्रस्तरसङ्करैः ॥७१॥\nतैरस्य ग्रथितः श्लेष्मा स्रोतःस्वभिविलीयते ।\nखानि मार्दवमायान्ति ततो वातानुलोमता ॥७२॥\nयथाऽद्रिकुञ्जेष्वर्कांशुतप्तं विष्यन्दते हिमम् ।\nश्लेष्मा तप्तः स्थिरो देहे स्वेदैर्विष्यन्दते तथा ॥७३॥\nस्विन्नं ज्ञात्वा ततस्तूर्णं भोजयेत् स्निग्धमोदनम् ।\nमत्स्यानां शूकराणां वा रसैर्दध्युत्तरेण वा ॥७४॥\nततः श्लेष्मणि संवृद्धे वमनं पाययेत्तु तम् ।\nपिप्पलीसैन्धवक्षौद्रैर्युक्तं वाताविरोधि यत् ॥७५॥\nनिर्हृते सुखमाप्नोति स कफे दुष्टविग्रहे ।\nस्रोतःसु च विशुद्धेषु चरत्यविहतोऽनिलः ॥७६॥",
+      "transliteration": "kāraṇasthānamūlaikyādēkamēva cikitsitam।\ndvayōrapi yathādr̥ṣṭamr̥ṣibhistannibōdhata॥70॥\nhikkāśvāsārditaṁ snigdhairādau svēdairupācarēt।\nāktaṁ lavaṇatailēna nāḍīprastarasaṅkaraiḥ॥71॥\ntairasya grathitaḥ ślēṣmā srōtaḥsvabhivilīyatē।\nkhāni mārdavamāyānti tatō vātānulōmatā॥72॥\nyathā'drikuñjēṣvarkāṁśutaptaṁ viṣyandatē himam।\nślēṣmā taptaḥ sthirō dēhē svēdairviṣyandatē tathā॥73॥\nsvinnaṁ jñātvā tatastūrṇaṁ bhōjayēt snigdhamōdanam।\nmatsyānāṁ śūkarāṇāṁ vā rasairdadhyuttarēṇa vā॥74॥\ntataḥ ślēṣmaṇi saṁvr̥ddhē vamanaṁ pāyayēttu tam।\npippalīsaindhavakṣaudrairyuktaṁ vātāvirōdhi yat॥75॥\nnirhr̥tē sukhamāpnōti sa kaphē duṣṭavigrahē।\nsrōtaḥsu ca viśuddhēṣu caratyavihatō'nilaḥ॥76॥",
+      "transliteration_generated": false,
+      "english": "The etiological factors, site, origin of both hikka and shwasa are same and hence the treatment is also same. Kindly listen attentively the treatment of hikka and shwasa as known by the seers.\nInitially the patient suffering from hikka and shwasa should be treated with massage with combination of rock salt and sesame oil over the chest region followed by administration of unctuous sudation by means of nadi sveda or prastara sveda or sankara sveda. By this the clogged kapha gets liquefied in the channels and the channels become soft and vata moves in the downward direction (vatanulomana). As the ice on the top of the mountain gets liquefied by the rays of the sun, the kapha accumulated in the srotas get liquefied by swedana.\nAfter the administration snehana (oleation) and swedana (sudation), one has to give rice along with unctuous substances. The meat soup prepared from fish or pig or curds in large quantity should be taken in meals. When the kapha gets aggravated due to above mentioned means vamana (emesis therapy) should be administrated with powder of pippali (piper longum Linn), saindhava (rock salt) and honey. While selection of the drugs care should be taken not to administer the vata aggravating drugs. After the expulsion of vitiated kapha the patient feels relieved as the vata gets alleviated and moves in the normal direction as obstructed srotas are cleared.",
+      "english_source": "carakaonline",
+      "english_alt": "In view of the fact that the pathogenetic factors, habitat and humoral morbidity being the same in both the diseases (hiccup and dyspnea), the treatment too follows the same lines. Now learn from me the line of treatment as laid down by the sages.\n\nThe patient afflicted with hiccup [hikka] and dyspnea [shvasa] should be first anointed with salted oils and then subjected to unctuous sudation by methods of steamkettle sudation, hot-bed sudation and mixed sudation.\n\nBy these procedures, the Kapha which has become inspissated in the patient's body, gets dissolved in the body passages; the body-outlets become softened and as a result, the movement of Vata is restored to normal condition.\n\nJust as the snow lying in mountain-bushes thaws, warmed by the rays of the sun, in the same manner, the congealed Kapha in the body melts when subjected to the sudation therapy.\n\nWhen the patient is ascertained to have sweated to the proper degree, he should be immediately given to eat a dish of unctuous rice supplemented by the soup either of fish or pork and the supernatant part of curds,\n\nWhen as the result of this diet, the Kapha is increased in the patient, he should be administered an emetic, compounded of long pepper, rock-salt and honey, after ascertainment that such an emetic is not antagonistic to Vata.\n\nWhen the vitiated and stagnant Kapha has thus been expelled from the system, the patient attains ease and the body-channels being purified, the Vata moves through the channels unimpeded.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "70-76"
+        ],
+        "wisdomlib": [
+          "70",
+          "71",
+          "72",
+          "73",
+          "74",
+          "75",
+          "76"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 230
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v077-080",
+      "pada": null,
+      "verse_start": 77,
+      "verse_end": 80,
+      "verse_label": "77-80",
+      "section": "Treatment of remaining dosha",
+      "sanskrit": "लीनश्चेद्दोषशेषः स्याद्धूमैस्तं निर्हरेद्बुधः ।\nहरिद्रां पत्रमेरण्डमूलं लाक्षां मनःशिलाम् ॥७७॥\nसदेवदार्वलं मांसीं पिष्ट्वा वर्तिं प्रकल्पयेत् ।\nतां घृताक्तां पिबेद्धूमं यवैर्वा घृतसंयुतैः ॥७८॥\nमधूच्छिष्टं सर्जरसं घृतं मल्लकसम्पुटे ।\nकृत्वा धूमं पिबेच्छृङ्गं बालं वा स्नायु वा गवाम् ॥७९॥\nस्योनाकवर्धमानानां नाडीं शुष्कां कुशस्य वा ।\nपद्मकं गुग्गुलुं लोहं शल्लकीं वा घृताप्लुतम् ॥८०॥",
+      "transliteration": "līnaścēddōṣaśēṣaḥ syāddhūmaistaṁ nirharēdbudhaḥ।\nharidrāṁ patramēraṇḍamūlaṁ lākṣāṁ manaḥśilām॥77॥\nsadēvadārvalaṁ māṁsīṁ piṣṭvā vartiṁ prakalpayēt।\ntāṁ ghr̥tāktāṁ pibēddhūmaṁ yavairvā ghr̥tasaṁyutaiḥ॥78॥\nmadhūcchiṣṭaṁ sarjarasaṁ ghr̥taṁ mallakasampuṭē।\nkr̥tvā dhūmaṁ pibēcchr̥ṅgaṁ bālaṁ vā snāyu vā gavām॥79॥\nsyōnākavardhamānānāṁ nāḍīṁ śuṣkāṁ kuśasya vā।\npadmakaṁ gugguluṁ lōhaṁ śallakīṁ vā ghr̥tāplutam॥80॥",
+      "transliteration_generated": false,
+      "english": "The dosha remaining after the administration of vamana treatment should be expelled by means of dhuma (medicated smoking). The haridra (turmeric), roots of eranda (Ricinus communis Linn), laksha (Ficus Lacor Buch-Ham), manahshila (realgar, an Arsenic compound), jatamansi (Nardostachys jatamansone BC), are powdered properly and wick is prepared. This wick is smeared with ghee and used for medicated smoking.\nThe barley should be mixed with ghee and used for smoking.\nThe bee wax, rala (exudate of Shorea robusta Gaertn.) and ghee are kept in inside two mud plates (mallaka samputa). The smoke coming out of it after application of heat should be inhaled for smoking.\nCow's horn, hair, ligaments are mixed and used for smoking by putting it in dhuma netra. Shyonaka, roots of eranda (Ricinis communis Linn) and kusha (Desmostachya bipinnata Stapf.) should be filled with above mentioned drugs and used as a pipe for smoking. Padmaka (Prunus puddum), guggulu (Commiphora mukul (Hook ex Stocks), agaru (Aquallaria agollacha Roxb) and shallaki (Boswellia serrata Roxb.) are powdered and mixed with ghee and used for smoking.",
+      "english_source": "carakaonline",
+      "english_alt": "If at the end of the above treatment there is found a residue of morbidity still lodged in the body, the wise physician should endeavour to remove it by means of the inhalation therapy. Thus cigars should be made of the paste of turmeric, cassia, cinnamon, the roots of the castor plant, lac, red arsenic, deodar, yellow orpiment and nardus; these cigars should be smeared with ghee and smoked; also the patient may inhale the fumes of barley-paste mixed with ghee.\n\nOr, the patient may inhale the fumes of bee's wax, sal resin and ghee by burning them in a couple of earthen vessels placed one above the other, the upper being provided with holes for the escape of the fumes. Or, the patient may inhale the fumes of the horns, the hairs or sinews of a cow, or of Indian calosanthes, castor plant, wild potherbs, dry reeds of small sacrificial grass, Himalayan cherry, or gum guggul, eagle wood or Indian olibanum, soaked in ghee.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "77-80"
+        ],
+        "wisdomlib": [
+          "77-78",
+          "79-80"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 174
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v081-081",
+      "pada": null,
+      "verse_start": 81,
+      "verse_end": 81,
+      "verse_label": "81",
+      "section": "Management of complications",
+      "sanskrit": "स्वरक्षीणातिसारासृक्पित्तदाहानुबन्धजान् ।\nमधुरस्निग्धशीताद्यैर्हिक्काश्वासानुपाचरेत् ॥८१॥",
+      "transliteration": "svarakṣīṇātisārāsr̥kpittadāhānubandhajān।\nmadhurasnigdhaśītādyairhikkāśvāsānupācarēt॥81॥",
+      "transliteration_generated": false,
+      "english": "The hikka and shwasa patient accompanied with complications like feeble voice, diarrhea, raktapitta (bleeding disorder) should be treated with medicines having properties of sweet, unctuous, and cold.",
+      "english_source": "carakaonline",
+      "english_alt": "The dyspnea [shvasa] and cough, appearing as sequele of laryngeal affection, diarrhea, hemothermia aud burning should be treated by means of therapeutic agents which are sweet, unctuous, refrigerant etc.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "81"
+        ],
+        "wisdomlib": [
+          "81"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v082-087",
+      "pada": null,
+      "verse_start": 82,
+      "verse_end": 87,
+      "verse_label": "82-87",
+      "section": "Vamana",
+      "sanskrit": "न स्वेद्याः पित्तदाहार्ता रक्तस्वेदातिवर्तिनः ।\nक्षीणधातुबला रूक्षा गर्भिण्यश्चापि पित्तलाः ॥८२॥\nकोष्णैः काममुरःकण्ठं स्नेहसेकैः सशर्करैः ।\nउत्कारिकोपनाहैश्च स्वेदयेन् मृदुभिः क्षणम् ॥८३॥\nतिलोमामाषगोधूमचूर्णैर्वातहरैः सह ।\nस्नेहैश्चोत्कारिका साम्लैः सक्षीरैर्वा कृता हिता ॥८४॥\nनवज्वरामदोषेषु रूक्षस्वेदं विलङ्घनम् ।\nसमीक्ष्योल्लेखनं वाऽपि कारयेल्लवणाम्बुना ॥८५॥\nअतियोगोद्धतं वातं दृष्ट्वा वातहरैर्भिषक् ।\nरसाद्यैर्नातिशीतोष्णैरभ्यङ्गैश्च शमं नयेत् ॥८६॥\nउदावर्ते तथाऽऽध्माने मातुलुङ्गाम्लवेतसैः ।\nहिङ्गुपीलुबिडैश्चान्नं युक्तं स्यादनुलोमनम् ॥८७॥",
+      "transliteration": "na svēdyāḥ pittadāhārtā raktasvēdātivartinaḥ।\nkṣīṇadhātubalā rūkṣā garbhiṇyaścāpi pittalāḥ॥82॥\nkōṣṇaiḥ kāmamuraḥkaṇṭhaṁ snēhasēkaiḥ saśarkaraiḥ।\nutkārikōpanāhaiśca svēdayēn mr̥dubhiḥ kṣaṇam॥83॥\ntilōmāmāṣagōdhūmacūrṇairvātaharaiḥ saha।\nsnēhaiścōtkārikā sāmlaiḥ sakṣīrairvā kr̥tā hitā॥84॥\nnavajvarāmadōṣēṣu rūkṣasvēdaṁ vilaṅghanam।\nsamīkṣyōllēkhanaṁ vā'pi kārayēllavaṇāmbunā॥85॥\natiyōgōddhataṁ vātaṁ dr̥ṣṭvā vātaharairbhiṣak।\nrasādyairnātiśītōṣṇairabhyaṅgaiśca śamaṁ nayēt॥86॥\nudāvartē tathādhmānē mātuluṅgāmlavētasaiḥ।\nhiṅgupīlubiḍaiścānnaṁ yuktaṁ syādanulōmanam॥87॥",
+      "transliteration_generated": false,
+      "english": "The patient of shwasa and hikka suffering from burning sensation, bleeding, and excessive sweating, depleted dhatu, loss of strength, dryness, and associated with condition of pregnancy or having pitta Prakriti should not be administered swedana(sudation).\nIn such condition, if it is very essential then mild sudation should be given over chest and throat region for short duration, in the form of parisheka with warm oil or application of warm utkarika (a kind of poultice) mixed with sugar or upanaha(poultice).\nUtkarika is prepared with powders of sesame, black gram and wheat are mixed with vatahara sneha and gruel and swedana is done or warm gruel and milk are used for swedana in the form of parisheka.\nThe patient suffering from fever of recent origin and ama dosha should be treated with ruksha sweda and langhana. Or vamana (emesis) should be induced by administering saindhavalavana (rock salt) and water.\nMeal should be taken along with vata alleviating meat soups etc. in condition of aggravation of vata due to excessive vamana. Alleviation of vata should also be done by massage with vatahara drugs which are not cold, nor hot in property.",
+      "english_source": "carakaonline",
+      "english_alt": "The following type of dyspnea and hiccup [hikka] patients should not be subjected to sudation-therapy. Those afflicted with Pitta and burning, those evincing hemorrhagic tendency and hyperhidrosis, those who have suffered loss of body-elements and strength, those who are dehydrated, the gravida and those who are of the Pitta-habitus\n\nIf sudation therapy be found desirable, they should be made to sweat only for a short while by the use of lukewarm, unctuous affusion or by mild Utkarika poultices mixed with sugar, applied preferably to the neck and chest.\n\nThe poultice which is made of the powder of til seeds, linseeds, blackgram and wheat, mixed with unctuous substances that are alleviative of Vata and combined with acid articles or with cow's milk is recommended.\n\nIn cases of recent fever and chyme-disorders, the physician should prescribe dry sudation in conjunction with fasting or he may, after careful examination, administer emesis by means of saline water.\n\nThe physician, if he finds that the Vata has become exacerbated by the over-action of the purificatory procedures should bring it under control, by the administration of meat-juices etc., which are alleviative of Vata and by means of inunctions which are neither too hot nor too cold.\n\nIn disorders of misperistalsis and abdominal distension, a diet containing pomelo, common sorrel, asafoetida, tooth brush tree and vid salt, brings about the rectification of the peristaltic movement of Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "82-87"
+        ],
+        "wisdomlib": [
+          "82",
+          "83",
+          "84",
+          "85",
+          "86",
+          "87"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 188
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v088-090",
+      "pada": null,
+      "verse_start": 88,
+      "verse_end": 90,
+      "verse_label": "88-90",
+      "section": "Two types of patients as per dosha dominance",
+      "sanskrit": "हिक्काश्वासामयी ह्येको बलवान् दुर्बलोऽपरः ।\nकफाधिकस्तथैवैको रूक्षो बह्वनिलोऽपरः ॥८८॥\nकफाधिके बलस्थे च वमनं सविरेचनम् ।\nकुर्यात् पथ्याशिने धूमलेहादिशमनं ततः ॥८९॥\nवातिकान् दुर्बलान् बालान् वृद्धांश्चानिलसूदनैः ।\nतर्पयेदेव शमनैः स्नेहयूषरसादिभिः ॥९०॥",
+      "transliteration": "hikkāśvāsāmayī hyēkō balavān durbalō'paraḥ।\nkaphādhikastathaivaikō rūkṣō bahvanilō'paraḥ॥88॥\nkaphādhikē balasthē ca vamanaṁ savirēcanam।\nkuryāt pathyāśinē dhūmalēhādiśamanaṁ tataḥ॥89॥\nvātikān durbalān bālān vr̥ddhāṁścānilasūdanaiḥ।\ntarpayēdēva śamanaiḥ snēhayūṣarasādibhiḥ॥90॥",
+      "transliteration_generated": false,
+      "english": "The patients suffering from hikka and shwasa are of two types i.e. one having strength and other weak. One has aggravation of kapha and other having dryness and vata predominance.\nManagement of patient having strength: The patient of hikka and shwasa having kapha predominance and strength should be treated with therapeutic emesis and purgation along with wholesome food and regimen. Further alleviation should be done with medicated smoking and administration of lehya etc.\nManagement of weak patient:The patient having aggravation of vata and weakness, children and elderly hikka, shwasa patients should be managed with vata alleviating medicines and nourishing sneha, soups, and meat soup.",
+      "english_source": "carakaonline",
+      "english_alt": "Among the patients suffering from hiccup and dyspnea [shvasa], some are of strong constitution and others are of weak constitution; some again, show a preponderance of Kapha and others are marked by dryness and excess of Vata.\n\nAs regards patients who are characterised by the excess of Kapha, as also those who are of strong constitution, emesis in conjunction with purgation, should be carried out. After the patient has been put on the proper diet, sedation-therapy by means of inhalation and linctuses, should be given.\n\nThose who evince an excess of Vata or are of weak constitution, or those who are young or aged should only be impleted by means of sedative unctuous articles, soups, meat-juices etc., which are curative of Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "88-90"
+        ],
+        "wisdomlib": [
+          "88",
+          "89",
+          "90"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 104
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v091-093",
+      "pada": null,
+      "verse_start": 91,
+      "verse_end": 93,
+      "verse_label": "91-93",
+      "section": "Contra-indication for Purification therapy in hikka and shwasa patients",
+      "sanskrit": "अनुत्क्लिष्टकफास्विन्नदुर्बलानां विशोधनात् ।\nवायुर्लब्धास्पदो मर्म संशोष्याशु हरेदसून् ॥९१॥\nदृढान् बहुकफांस्तस्माद्रसैरानूपवारिजैः ।\nतृप्तान्विशोधयेत्स्विन्नान् बृंहयेदितरान् भिषक् ॥९२॥\nबर्हितित्तिरिदक्षाश्च जाङ्गलाश्च मृगद्विजाः ।\nदशमूलीरसे सिद्धाः कौलत्थे वा रसे हिताः ॥९३॥",
+      "transliteration": "anutkliṣṭakaphāsvinnadurbalānāṁ viśōdhanāt।\nvāyurlabdhāspadō marma saṁśōṣyāśu harēdasūn॥91॥\ndr̥ḍhān bahukaphāṁstasmādrasairānūpavārijaiḥ।\ntr̥ptānviśōdhayētsvinnān br̥ṁhayēditarān bhiṣak॥92॥\nbarhitittiridakṣāśca jāṅgalāśca mr̥gadvijāḥ।\ndaśamūlīrasē siddhāḥ kaulatthē vā rasē hitāḥ॥93॥",
+      "transliteration_generated": false,
+      "english": "If purification therapy is administered in the hikka shwasa patients without aggravation of kapha, in patients contraindicated for swedana or in very weak patients, then the aggravated vayu afflicts marma (vital points) and results in death instantaneously.\nBrimhana therapy in hikka shwasa: Strong and sturdy patient with aggravated kapha should be administered with meat soup prepared from aquatic and marshy animals followed by swedana and vamana. Weak patient without aggravation of kapha should be administered brimhana (nourishment therapy).",
+      "english_source": "carakaonline",
+      "english_alt": "If the purificatory procedures are administered to those whose Kapha has not been relaxed, the Vata, gaining ground, will dry up the vital parts, aud take away the life of the patient.\n\nTherefore, the patients with strong constitution and those with an excess of Kapha, should first be impleted by means of meat-juices of wet-land and aquatice [aquatic?] animals and then sweated before they are administered the purificatory measures. The other kinds of patients (those of weak constitution and with an excess of Vāta) should be given impletion-therapy straightway by the physician.\n\nFor this purpose, the fleshes of peacock, partridge, cock and birds and animals of the Jangala type, prepared with the decoction of the decaradices or with the soup of horse-gram are beneficial.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "91-93"
+        ],
+        "wisdomlib": [
+          "91",
+          "92",
+          "93"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 78
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v094-104",
+      "pada": null,
+      "verse_start": 94,
+      "verse_end": 104,
+      "verse_label": "94-104",
+      "section": "Various formulations",
+      "sanskrit": "निदिग्धिकां बिल्वमध्यं कर्कटाख्यां दुरालभाम् ।\nत्रिकण्टकं गुडूचीं च कुलत्थांश्च सचित्रकान् ॥९४॥\nजले पक्त्वा रसः पूतः पिप्पलीघृतभर्जितः ।\nसनागरः सलवणः स्याद्यूषो भोजने हितः ॥९५॥\nरास्नां बलां पञ्चमूलं ह्रस्वं मुद्गान् सचित्रकान् ।\nपक्त्वाऽम्भसि रसे तस्मिन् यूषः साध्यश्च पूर्ववत् ॥९६॥\nपल्लवान्मातुलुङ्गस्य निम्बस्य कुलकस्य च ।\nपक्त्वा मुद्गांश्च सव्योषान् क्षारयूषं विपाचयेत् ॥९७॥\nदत्त्वा सलवणं क्षारं शिग्रूणि मरिचानि च ।\nयुक्त्या संसाधितो यूषो हिक्काश्वासविकारनुत् ॥९८॥\nकासमर्दकपत्राणां यूषः शोभाञ्जनस्य च ।\nशुष्कमूलकयूषश्च हिक्काश्वासनिवारणः ॥९९॥\nसदधिव्योषसर्पिष्को यूषो वार्ताकजो हितः ।\nशालिषष्टिकगोधूमयवान्नान्यनवानि च ॥१००॥\nहिङ्गुसौवर्चलाजाजीबिडपौष्करचित्रकैः ।\nसिद्धा कर्कटशृङ्ग्या च यवागूः श्वासहिक्किनाम् ॥१०१॥\nदशमूलीशटीरास्नापिप्पलीमूलपौष्करैः ।\nशृङ्गीतामलकीभार्गीगुडूचीनागराम्बुभिः ॥१०२॥\nयवागूं विधिना सिद्धां कषायं वा पिबेन्नरः ।\nकासहृद्ग्रहपार्श्वार्तिहिक्काश्वासप्रशान्तये ॥१०३॥\nपुष्कराह्वशटीव्योषमातुलुङ्गाम्लवेतसैः ।\nयोजयेदन्नपानानि ससर्पिर्बिडहिङ्गुभिः ॥१०४॥",
+      "transliteration": "nidigdhikāṁ bilvamadhyaṁ karkaṭākhyāṁ durālabhām।\ntrikaṇṭakaṁ guḍūcīṁ ca kulatthāṁśca sacitrakān॥94॥\njalē paktvā rasaḥ pūtaḥ pippalīghr̥tabharjitaḥ।\nsanāgaraḥ salavaṇaḥ syādyūṣō bhōjanē hitaḥ॥95॥\nrāsnāṁ balāṁ pañcamūlaṁ hrasvaṁ mudgān sacitrakān।\npaktvā'mbhasi rasē tasmin yūṣaḥ sādhyaśca pūrvavat॥96॥\npallavānmātuluṅgasya nimbasya kulakasya ca।\npaktvā mudgāṁśca savyōṣān kṣārayūṣaṁ vipācayēt॥97॥\ndattvā salavaṇaṁ kṣāraṁ śigrūṇi maricāni ca।\nyuktyā saṁsādhitō yūṣō hikkāśvāsavikāranut॥98॥\nkāsamardakapatrāṇāṁ yūṣaḥ śōbhāñjanasya ca।\nśuṣkamūlakayūṣaśca hikkāśvāsanivāraṇaḥ॥99॥\nsadadhivyōṣasarpiṣkō yūṣō vārtākajō hitaḥ।\nśāliṣaṣṭikagōdhūmayavānnānyanavāni ca॥100॥\nhiṅgusauvarcalājājībiḍapauṣkaracitrakaiḥ।\nsiddhā karkaṭaśr̥ṅgyā ca yavāgūḥ śvāsahikkinām॥101॥\ndaśamūlīśaṭīrāsnāpippalīmūlapauṣkaraiḥ।\nśr̥ṅgītāmalakībhārgīguḍūcīnāgarāmbubhiḥ॥102॥\nyavāgūṁ vidhinā siddhāṁ kaṣāyaṁ vā pibēnnaraḥ।\nkāsahr̥dgrahapārśvārtihikkāśvāsapraśāntayē॥103॥\npuṣkarāhvaśaṭīvyōṣamātuluṅgāmlavētasaiḥ।\nyōjayēdannapānāni sasarpirbiḍahiṅgubhiḥ॥104॥",
+      "transliteration_generated": false,
+      "english": "Nidigdhikadi yoga: Nidigdhika (Solanum surattense Burm. f), bilva (Aegle marmelos Corr.), karkta (Rhus succedania Linn.), duralabha (Fagonia cretica Linn.), trikanthaka (Tribulus terrestris Linn.), guduchi (Tinospora cordifolia Willd Miers ex Hook f. & Thoms), chitraka (Plumbago zyelanica Linn.) and kulattha (horse gram- Dolicus lab lab) are taken in equal quantity and boiled in water as yusha and filtered. This filtrate is fried in ghee and taken with pippali (Piper longum Linn.), shunthi (Zingiber officinale Roxb.) and saindhava lavana (rock salt) is conducive to hikka shwasa patients.\nRasnadi yusha: Rasna (Pluchea lanceolata C B Clarke), bala (Sida cordifolia Linn.), laghupanchamula (Shalaparni- Desmodium gangeticum DC., prishniparni -Uraria picta Desv., Brihati- Solanum Indicum Linn., kanthakari - Solanum surattense Burm. f, gokshura- Tribulus terrestris Linn.) and chitraka (Plumbago zeylanica Linn.) are taken in equal quantity and boiled with mudga (green gram) and water as earlier described yusha.\nMatulungadi yusha: Leaves of matulunga (Citrus medica Linn.), nimba (Azadirachta indica A. Juss), kulaka are taken in equal quantity and mixed with mudga (green gram) and cooked in water as yusha. Further trikatu powder (maricha-Piper nigrum Linn, pippali- Piper longum linn. and shunthi-Zingiber officinale Roxb.) should be added at the time drinking in hikka shwasa patients.\nMudga yusha: Rock salt, yavakshara, seeds of drum stick and maricha (pepper) powder should be added to the already prepared mudga yusha and consumed in hikka shwasa patients.\nYusha prepared from leaves of kasamarda (Senna occidentalis Linn), shobhanjana (drum stick- Moringa oleifera Lam.), and dry radish should also be given in hikka shwasa.\nThe yusha prepared from juice or decoction of brihati (Solanum indica Linn.) should be mixed with ghee, curd, maricha, pippali and shunthi is conducive in hikka and shwasa disease. Old shali (Oriza sativa Linn.), shashthika (variety of rice maturing in 60 days), godhuma (wheat- Triticum aestivum Linn.), yava (Barley- Hordium vulgare Linn.) are pathya in hikka and shwasa.\nHingvadi yavagu: The yavagu (gruel) prepared from hingu (Ferula narthex Boiss.), sauvarchala (variety of salt), ajaji (Cuminum cyminum Linn.), bida (variety of salt), pushkara (Inula racemosa Hook. f.), chitraka (Plumbago zeylanica Linn.) and karkataka shringi (Rhus succedania Linn.) is beneficial in hikka and shwasa patients.\nDashamuladi yavagu: yavagu prepared from dashamula, shati (Hedychium spicatum Buch Ham.), rasna (Pluchea lanceolata C B Clarke), pippalimula (Piper longum Linn), pushkara (Inula racemosa Hook. f), karkata shringi (Rhus succedania Linn), amalaki (Emblica officinals Gaertn), bharngi (Clerodendrum serratum Linn. Moon.), guduchi (Tinospora cordifolia Wiild Miers ex Hook f. & Thoms), nagara (Zingiber officinale Roxb.) and water alleviates kasa (cough), hridgraha (heart problem), parshvarti (pain in the flanks), hikka (hiccough) and shwasa (dysnea).\nPushkaradi yavagu: Yavagu prepared from pushkara (Inula racemosa Hook f.), shati (Hedychium spicatum Buch Ham.), vyosha (maricha, pippali, shunthi), matulunga (Citrus medica Linn.), amlavetasa (Garcenia morella Desr) and hingu (Ferula narthex Boiss.) should be used in hikka shwasa patient.",
+      "english_source": "carakaonline",
+      "english_alt": "Take a quantity of Indian night-shade, the pulp of bael fruit, gall, Cretan prickly clover, small caltrops, guduch, horse-gram and white flowered leadwort; cook these in water. The decoction, when filtered, should be seasoned with ghee and long pepper. Taken with the addition of the powder of dry ginger and salt, this soup makes a good article of diet.\n\nTake a quantity of Indian groundsel, heart leaved sida, minor pentaradices, green gram and white-flowered leadwort, and having cooked them in water, prepare as before, a soup out of the decoction thus obtained.\n\nTake the tender shoots of pomelo, neem and of the carilia fruit and boil these together with green gram and the three spices and prepare an alkaline soup. A soup skilfully prepared by means of barley-alkali, drumstick and black pepper makes a good remedy for the disorders of hiccup [hikka] and dyspnea [shvasa].\n\nThe soup made from the leaves of negro coffee and of drumstick as also the soup prepared from dry radish are curative of hiccup and dyspnea.\n\nThe soup made of brinjals mixed with curds, the three spices and ghee is beneficial in conditions of hiccup and dyspnea, as also a boiled dish of old Shali or Shashtika rice or wheat or barley.\n\nThe thin gruel prepared with asafoetida, sanchal salt, cumin seeds, vid salt, orris root, white-flowered leadwort and galls is good for patients suffering from hiccup [hikka] and dyspnea.\n\nFor the relief of cough, cardiac seizure, pain in the sides, hiccup, and dyspnea, one should drink the gruel or decoction made in prescribed manner from decaradices, long zedoary, Indian groundsel, the roots of long pepper, orris root, galls, feather foil, bettie killer, guduch, dry ginger and water.\n\nTo the diet of these patients should be added either as drink or as food, the following articles:-orris root, long zedoary, the three spices, pomelo and common sorrel, seasoned with ghee, vid salt and asafoetida.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "94-104"
+        ],
+        "wisdomlib": [
+          "94-95",
+          "96",
+          "97-98",
+          "99",
+          "100",
+          "101",
+          "102-103",
+          "104"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 465
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v105-120",
+      "pada": null,
+      "verse_start": 105,
+      "verse_end": 120,
+      "verse_label": "105-120",
+      "section": "Various formulations",
+      "sanskrit": "दशमूलस्य वा क्वाथमथवा देवदारुणः ।\nतृषितो मदिरां वाऽपि हिक्काश्वासी पिबेन्नरः ॥१०५॥\nपाठां मधुरसां रास्नां सरलं देवदारु च ।\nप्रक्षाल्य जर्जरीकृत्य सुरामण्डे निधापयेत् ॥१०६॥\nतं मन्दलवणं कृत्वा भिषक् प्रसृतसम्मितम् ।\nपाययेत्तु ततो हिक्का श्वासश्चैवोपशाम्यति ॥१०७॥\nहिङ्गु सौवर्चलं कोलं समङ्गां पिप्पलीं बलाम् ।\nमातुलुङ्गरसे पिष्टमारनालेन वा पिबेत् ॥१०८॥\nसौवर्चलं नागरं च भार्गीं द्विशर्करायुतम् ।\nउष्णाम्बुना पिबेदेतद्धिक्काश्वासविकारनुत् ॥१०९॥\nभार्गीनागरयोः कल्कं मरिचक्षारयोस्तथा ।\nपीतद्रुचित्रकास्फोतामूर्वाणां चाम्बुना पिबेत् ॥११०॥\nमधूलिका तुगाक्षीरी नागरं पिप्पली तथा ।\nउत्कारिका घृते सिद्धा श्वासे पित्तानुबन्धजे ॥१११॥\nश्वाविधं शशमांसं च शल्लकस्य च शोणितम् ।\nपिप्पलीघृतसिद्धानि श्वासे वातानुबन्धजे ॥११२॥\nसुवर्चलारसो दुग्धं घृतं त्रिकटुकान्वितम् ।\nशाल्योदनस्यानुपानं वातपित्तानुगे हितम् ॥११३॥\nशिरीषपुष्पस्वरसः सप्तपर्णस्य वा पुनः ।\nपिप्पलीमधुसंयुक्तः कफपित्तानुगे मतः ॥११४॥\nमधुकं पिप्पलीमूलं गुडो गोश्वशकृद्रसः ।\nघृतं क्षौद्रं कासश्वासहिक्काभिष्यन्दिनां शुभम् ॥११५॥\nखराश्वोष्ट्रवराहाणां मेषस्य च गजस्य च ।\nशकृद्रसं बहुकफे चैकैकं मधुना पिबेत् ॥११६॥\nक्षारं चाप्यश्वगन्धाया लिह्यान्ना क्षौद्रसर्पिषा ।\nमयूरपादनालं वा शकलं शल्लकस्य वा ॥११७॥\nश्वाविज्जाण्डकचाषाणां रोमाणि कुररस्य वा ।\nशृङ्ग्येकद्विशफानां वा चर्मास्थीनि खुरांस्तथा ॥११८॥\nसर्वाण्येकैकशो वाऽपि दग्ध्वा क्षौद्रघृतान्वितम् ।\nचूर्णं लीढ्वा जयेत् कासं हिक्कां श्वासं च दारुणम् ॥११९॥\nएते हि कफसंरुद्धगतिप्राणप्रकोपजाः ।\nतस्मात्तन्मार्गशुद्ध्यर्थं देया लेहा न निष्कफे ॥१२०॥",
+      "transliteration": "daśamūlasya vā kvāthamathavā dēvadāruṇaḥ।\ntr̥ṣitō madirāṁ vā'pi hikkāśvāsī pibēnnaraḥ॥105॥\npāṭhāṁ madhurasāṁ rāsnāṁ saralaṁ dēvadāru ca।\nprakṣālya jarjarīkr̥tya surāmaṇḍē nidhāpayēt॥106॥\ntaṁ mandalavaṇaṁ kr̥tvā bhiṣak prasr̥tasammitam।\npāyayēttu tatō hikkā śvāsaścaivōpaśāmyati॥107॥\nhiṅgu sauvarcalaṁ kōlaṁ samaṅgāṁ pippalīṁ balām।\nmātuluṅgarasē piṣṭamāranālēna vā pibēt॥108॥\nsauvarcalaṁ nāgaraṁ ca bhārgīṁ dviśarkarāyutam।\nuṣṇāmbunā pibēdētaddhikkāśvāsavikāranut॥109॥\nbhārgīnāgarayōḥ kalkaṁ maricakṣārayōstathā।\npītadrucitrakāsphōtāmūrvāṇāṁ cāmbunā pibēt॥110॥\nmadhūlikā tugākṣīrī nāgaraṁ pippalī tathā।\nutkārikā ghr̥tē siddhā śvāsē pittānubandhajē॥111॥\nśvāvidhaṁ śaśamāṁsaṁ ca śallakasya ca śōṇitam।\npippalīghr̥tasiddhāni śvāsē vātānubandhajē॥112॥\nsuvarcalārasō dugdhaṁ ghr̥taṁ trikaṭukānvitam।\nśālyōdanasyānupānaṁ vātapittānugē hitam॥113॥\nśirīṣapuṣpasvarasaḥ saptaparṇasya vā punaḥ।\npippalīmadhusaṁyuktaḥ kaphapittānugē mataḥ॥114॥\nmadhukaṁ pippalīmūlaṁ guḍō gōśvaśakr̥drasaḥ ।\nghr̥taṁ kṣaudraṁ kāsaśvāsahikkābhiṣyandināṁ śubham॥115॥\nkharāśvōṣṭravarāhāṇāṁ mēṣasya ca gajasya ca।\nśakr̥drasaṁ bahukaphē caikaikaṁ madhunā pibēt॥116॥\nkṣāraṁ cāpyaśvagandhāyā lihyānnā kṣaudrasarpiṣā।\nmayūrapādanālaṁ vā śakalaṁ śallakasya vā॥117॥\nśvāvijjāṇḍakacāṣāṇāṁ rōmāṇi kurarasya vā।\nśr̥ṅgyēkadviśaphānāṁ vā carmāsthīni khurāṁstathā॥118॥\nsarvāṇyēkaikaśō vā'pi dagdhvā kṣaudraghr̥tānvitam।\ncūrṇaṁ līḍhvā jayēt kāsaṁ hikkāṁ śvāsaṁ ca dāruṇam॥119॥\nētē hi kaphasaṁruddhagatiprāṇaprakōpajāḥ ।\ntasmāttanmārgaśuddhyarthaṁ dēyā lēhā na niṣkaphē॥120॥",
+      "transliteration_generated": false,
+      "english": "Drinks in hikka shwasa patients: The patient suffering from hikka shwasa should drink water prepared in dashamula or devadaru (Cedrus deodara (Roxb.) Loud.) or madira (variety of alcohol) on feeling thirst.\nPathadyasava: patha (Cissampelos pareira Linn.), madhurasa (Marsdenia tenacissima Wight. & Am), rasna (Pluchea lanceolata C B Clarke), sarala (Operculina turpethum (Linn.) silva Manso) and devadaru (Cedrus deodara (Roxb.) Loud.) are washed and crushed and these ingredients should be put in suramanda (an alcoholic preparation). Small quantity of salt is added to this and administered in one prasrita dosage to alleviate hikka shwasa.\nHingvadi dravya: Hingu (Ferula northex Boiss), sauvarchala (Variety of salt), kola (Zizipus jujube Lam), samanga (Rubia cordifolia Linn.), pippali (Piper longum Linn.), bala (Sida cordifolia Linn.) are taken in equal quantity and made in to fine paste in juice of matulunga (Citrus medica Linn.). This paste is mixed in aranala and given to hikka shwasa patient.\nSauvarchaladi churna: Sauvarchala (variety of salt), nagara (zingiber officinale Roxb.), bharngi (Clerodendrum serratum Linn.) should be taken in equal quantity and mixed with double quantity of sharkara (sugar). This combination should be taken with hot water.\nBharngi nagaradi churna: Bharngi and shunthi (Zingiber officinale Roxb.), maricha (Piper nigrum Linn.), yavakshara (alkali prepared from barley), pitadru (Berberis aristata DC.), chitraka (Plumbago zeylanica Linn.), asphota (Hemidesmus indicus R Br.) are used individually with hot water in hikka shwasa.\nUtkarika: Utkarika should be prepared from madhulika (finger millet), vamshalochana, shunthi (Zingiber officinale Roxb.), pippali (Piper longum Linn.) by cooking in ghee and used in shwasa associated with pitta.\nThe meat of shashvita or rabbit or blood of shallaka should be cooked with pippali ghrita should be used in shwasa associated with vata.\nIn the shwasa associated with vata and kapha should be administered combination of juice of sauvarchala, milk, ghee and trikatu and shali variety of rice.\nIn shwasa associated with kapha pitta should be given juice of flowers of shirisha (Albizzia lebbeck Benth), or juice of saptaparna leaves (Alstonia scholaris R Br.) along with pippali powder (Piper longum Linn.).\nMadhukadi yoga: Madhuka (Glycyrrhiza glabra Linn.), pippalimoola (root of Piper longum Linn.), jaggery, juice of dungs of cow or horse, ghee, honey subsides kasa (cough), shwasa (dyspnea), hikka (hiccups) and abhishyanda (conjunctivitis).\nIn shwasa with aggravated kapha the juice of dung of donkey, horse, camel or pig should be administered with honey.\nThe alkali prepared from roots of ashvagandha (Withania somnifera Linn.) should be licked with honey and ghee. Alkali prepared stalk of feather of peacock, alkali of quills of fish, hair of shashvita, alkali of bones of jandaka, chasha, or kurara, skin, bones and hooves of shringi, ekashapha, dvishapha etc. animals are burnt into ash separately and alkali is prepared. This powder administered with honey and ghee results in cure of kasa (cough), hikka (hiccups) and shwasa (dyspnea).\nAbove said kshara lehya (Alkaline linctus) clear the kapha in the obstructed respiratory tract and subsides the aggravated pranavayu. Hence the alkaline linctus should be given to purify the channels obstructed by kapha if there is no obstruction by kapha it should not be administered.",
+      "english_source": "carakaonline",
+      "english_alt": "The dyspnea or hiccup [hikka] patient should drink for the relief of thirst, the decoction either of decaradices, or of deodar, or Madira wine.\n\nTaking trilobed virgins bower, Indian groundsel, long-leaved pine and deodar and having washed and ground them into bits, the physician should drop these into a vessel containing the supernatant part of Sura wine.\n\nSalting it slightly, he should cause the patient to drink the potion in the dose of 8 tolas. This potion relieves hiccup as well as dyspnea [shvasa].\n\nThe patient may drink asafoetida, sanchal salt, jujube, sensitive plant, long pepper and heart-leaved sida, reduced to paste in the juice of pomelo or mixed with sour conjee.\n\nThe paste of sanchal salt, dry ginger and bettle killer mixed with double the measure of sugar should be taken as potion in hot water. This is curative of hiccup and dyspnea.\n\nOne may drink with water the paste of bettie killer and dry ginger, or the paste of black pepper, and barley-alkali, or the paste of Indian berberry, white-flowered leadwort, Indian sarsaparilla and trilobed virgin's bower.\n\nIn dyspnea, resulting from complications of Pitta, one may take small wheat, bamboo manna, dry ginger and long pepper made into Utka-rika pancakes and cooked in ghee.\n\nIn dyspnea occurring as a complication of Vata-discordance, one may take the flesh of the porcupine and the rabbit and the blood of the pangolin, each cooked with ghee and long pepper.\n\nIn dyspnea occurring as a sequela of Vata and Pitta, the juice of the leaves of the heliotrope, cow's milk and ghee, seasoned with the three spices is a beneficial beverage, following a dish of boiled Shali rice\n\nThe expressed juice of the siris flower or that of the dita bark, mixed with the powder of long pepper and honey is regarded as beneficial in hiccup [hikka] and dyspnea [shvasa], following on the provocation of Kapha and Pitta.\n\nLiquorice, the roots of long pepper, gur, the juice of the dung of cow or horse, ghee and honey are good for those affected with cough, hiccup and dyspnea and with profuse expectoration.\n\nIn affections of hiccup and dyspnea marked by an excess of Kapha, the patient should drink along with honey, the juice of any of the dungs of ass, horse, camel, boar, ram and elephant.\n\nThe patient may lick the alkali of winter-cherry with honey and ghee.\n\nHe will get over severe attacks of hiccup and dyspnea by licking mixed with ghee and honey, the powder consisting of the ashes of the talons and quills of the peacock or the quills of the pangolin, or the bristles of the porcupine, the armadillo, the blue jay, or of osprey and the horns of the single hoofed or cloven hoofed animals, as also their skins, bones and hoofs. These ailments of Kapha, hiccup and dyspnea arise as the result of provocation of the life-breaths whose course has been obstructed by the accumulation of Kapha; therefore it is only with a view to clearing the respiratory passages of morbid Kapha that the linctuses mentioned above should be given and not in conditions where there is no morbidity of Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "105-120"
+        ],
+        "wisdomlib": [
+          "105",
+          "106",
+          "107",
+          "108",
+          "109",
+          "110",
+          "111",
+          "112",
+          "113",
+          "114",
+          "115",
+          "116",
+          "116½",
+          "117-120"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 510
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v121-122",
+      "pada": null,
+      "verse_start": 121,
+      "verse_end": 122,
+      "verse_label": "121-122",
+      "section": "Guidelines for management of tamaka shwasa",
+      "sanskrit": "कासिने च्छर्दनं दद्यात् स्वरभङ्गे च बुद्धिमान् ।\nवातश्लेष्महरैर्युक्तं तमके तु विरेचनम् ॥१२१॥\nउदीर्यते भृशतरं मार्गरोधाद्वहज्जलम् ।\nयथा तथाऽनिलस्तस्य मार्गं नित्यं विशोधयेत् ॥१२२॥",
+      "transliteration": "kāsinē cchardanaṁ dadyāt svarabhaṅgē ca buddhimān।\nvātaślēṣmaharairyuktaṁ tamakē tu virēcanam॥121॥\nudīryatē bhr̥śataraṁ mārgarōdhādvahajjalam।\nyathā tathā'nilastasya mārgaṁ nityaṁ viśōdhayēt॥122॥",
+      "transliteration_generated": false,
+      "english": "An intelligent doctor in shwasa associated with cough and hoarseness of voice should be administered vamana and in tamaka shwasa virechana should be given with vata-kaphahara medicines.\nIf the path of flowing water is blocked the enhancing pressure of water breaks the dam similarly the path obstructed by kapha aggravates vata and causes harm, hence always the path of vayu should be cleaned by means of purification.",
+      "english_source": "carakaonline",
+      "english_alt": "The intelligent physician should give emesis medicated with drugs alleviative of Vata and Kapha to patients suffering from cough and cracked voice (hoarseness); and to asthmatics, he should give purgation medicated with drugs alleviative of Vata and Kapha.\n\nJust as the flowing waters of a stream, when dammed in their course, swell up and press on all sides, so does the constantly moving Vata behave. Hence its passage should ever be kept clear.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "121-122"
+        ],
+        "wisdomlib": [
+          "121",
+          "122"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 67
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v123-124",
+      "pada": null,
+      "verse_start": 123,
+      "verse_end": 124,
+      "verse_label": "123-124",
+      "section": "Shatyadi churna",
+      "sanskrit": "शटीचोरकजीवन्तीत्वङ्मुस्तं पुष्कराह्वयम् ।\nसुरसं तामलक्येला पिप्पल्यगुरु नागरम् ॥१२३॥\nवालकं च समं चूर्णं कृत्वाऽष्टगुणशर्करम् ।\nसर्वथा तमके श्वासे हिक्कायां च प्रयोजयेत् ॥१२४॥",
+      "transliteration": "śaṭīcōrakajīvantītvaṅmustaṁ puṣkarāhvayam।\nsurasaṁ tāmalakyēlā pippalyaguru nāgaram॥123॥\nvālakaṁ ca samaṁ cūrṇaṁ kr̥tvā'ṣṭaguṇaśarkaram।\nsarvathā tamakē śvāsē hikkāyāṁ ca prayōjayēt॥124॥",
+      "transliteration_generated": false,
+      "english": "An equal quantity of the fine powders of shati (Hedychium spicatum Buch Ham.), choraka (Angelica glauca Edgew), jivanti (Leptadenia reticulate W & A.), tvak (Cinnamomum zeylanica Breyn), musta (Cyperus rotundus Linn.), pushkara mula (Inula recimosa Hook f.), surasa (Ocimum sanctum Linn.), tamalaka (Phyllanthus urinaria Linn.), pippali (Piper longum Linn.), agaru (Aquilaria agollacha Roxb.), nagara (Zingiber officinale Roxb.), balaka (Vetiveria zizinioidis (Linn.) Nash.) is mixed with eight parts of sugar should be kept and us in tamaka shwasa and hikka.",
+      "english_source": "carakaonline",
+      "english_alt": "Take equal quantities of long zedoary, angelica, cork swallow wort, cinnamon-bark, nutgrass, orris root, holy basil, feather foil, long pepper, eagle-wood, dry ginger and fragrant sticky mallow and reducing all these to powder, mix with eight times the total quantity of sugar. This powder may be used in all therapeutic modes in asthma and hiccup [hikka].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "123-124"
+        ],
+        "wisdomlib": [
+          "123-124"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 79
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v125-128",
+      "pada": null,
+      "verse_start": 125,
+      "verse_end": 128,
+      "verse_label": "125-128",
+      "section": "Muktadi churna",
+      "sanskrit": "मुक्ताप्रवालवैदूर्यशङ्खस्फटिकमञ्जनम् ।\nससारगन्धकाचार्कसूक्ष्मैलालवणद्वयम् ॥१२५॥\nताम्रायोरजसी रूप्यं ससौगन्धिकसीसकम् ।\nजातीफलं शणाद्बीजमपामार्गस्य तण्डुलाः ॥१२६॥\nएषां पाणितलं चूर्णं तुल्यानां क्षौद्रसर्पिषा ।\nहिक्कां श्वासं च कासं च लीढमाशु नियच्छति ॥१२७॥\nअञ्जनात्तिमिरं काचं नीलिकां पुष्पकं तमः ।\nमल्यं कण्डूमभिष्यन्दमर्म चैव प्रणाशयेत् ॥१२८॥\nइति मुक्ताद्यं चूर्णम् ।",
+      "transliteration": "muktāpravālavaidūryaśaṅkhasphaṭikamañjanam।\nsasāragandhakācārkasūkṣmailālavaṇadvayam ॥125॥\ntāmrāyōrajasī rūpyaṁ sasaugandhikasīsakam ।\njātīphalaṁ śaṇādbījamapāmārgasya taṇḍulāḥ॥126॥\nēṣāṁ pāṇitalaṁ cūrṇaṁ tulyānāṁ kṣaudrasarpiṣā।\nhikkāṁ śvāsaṁ ca kāsaṁ ca līḍhamāśu niyacchati॥127॥\nañjanāttimiraṁ kācaṁ nīlikāṁ puṣpakaṁ tamaḥ।\nmalyaṁ kaṇḍūmabhiṣyandamarma caiva praṇāśayēt॥128॥\niti muktādyaṁ cūrṇam।",
+      "transliteration_generated": false,
+      "english": "Equal quantities of the bhasmas of mukta (pearls), pravala (coral), vaidurya (cat's aye gem), shankha (conch), sphatika (crystal quartz), anjana (lead), sasara (potent crystals of above mentioned drugs), gandhaka (sulfur), arka (Calotropis procera (Ait) R Br.), sukshmaila (Elettaria cardomum Maton), lavana dvayam (sauvarchala and saindhava), tamra (copper), ayas (iron), rajata (silver), saugandhika (variety of manikya, ruby), jatiphala (Myristica fragrans Houtt), seeds of shana, apamarga (Achyranthes aspera Linn.) are given in the dose of one panitala (karsha-12gms) along with ghee and honey. The administration of this powder cures hikka, shwasa and kasa. On application in the form of anjana (collyrium) to eyes destroys timira (blindness), kacha(glaucoma), nilika, pushpaka, vision defects, itching of eyes, abhishyanda (conjunctivitis) and arma (pterigium).",
+      "english_source": "carakaonline",
+      "english_alt": "Pearl, coral, cat's eye beryl, conch, crystal, antimony, motley gem, sulphur, glass, mudar, small cardamom, rock salt and sanchal salt, powders of iron, copper and silver, sulphur, lead, nutmeg, seeds of flaxhemp and seeds of rough chaff; the compound powder of these, licked in the dosage of 1 tola mixed with an equal quantity of honey and ghee, is curative of hiccup, dyspnea [shvasa] and cough.\n\nIf used as collyrium, it cures Timira, Kaca, Nilika, Pushpaka, Tama, Malya, Kandu, Abhishyanda and Arma. Thus has been described 'The compound Pearl Powder.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "125-128"
+        ],
+        "wisdomlib": [
+          "125-127",
+          "128"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 117
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v129-129",
+      "pada": null,
+      "verse_start": 129,
+      "verse_end": 129,
+      "verse_label": "129",
+      "section": "Shatyadi churna",
+      "sanskrit": "शटीपुष्करमूलानां चूर्णमामलकस्य च ।\nमधुना संयुतं लेह्यं चूर्णं वा काललोहजम् ॥१२९॥",
+      "transliteration": "śaṭīpuṣkaramūlānāṁ cūrṇamāmalakasya ca।\nmadhunā saṁyutaṁ lēhyaṁ cūrṇaṁ vā kālalōhajam॥129॥",
+      "transliteration_generated": false,
+      "english": "Equal quantity of fine powders of shati (Hedychium spicatum Buch Ham.), pushkaramula (Inula racemosa Hook f.) or amalaki (Emblica officinalis Gaertn.) or loha bhasma ( iron ore) should be licked along with honey.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient may lick the compound powder of long zedoary, orris root and emblic myrobalan or the powder of eagle-wood, with honey.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "129"
+        ],
+        "wisdomlib": [
+          "129"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.06,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v130-134",
+      "pada": null,
+      "verse_start": 130,
+      "verse_end": 134,
+      "verse_label": "130-134",
+      "section": "Nasya formulations",
+      "sanskrit": "सशर्करां तामलकीं द्राक्षां गोश्वशकृद्रसम् ।\nतुल्यं गुडं नागरं च प्राशयेन्नावयेत्तथा ॥१३०॥\nलशुनस्य पलाण्डोर्वा मूलं गृञ्जनकस्य वा ।\nनावयेच्चन्दनं वाऽपि नारीक्षीरेण संयुतम् ॥१३१॥\nसुखोष्णं घृतमण्डं वा सैन्धवेनावचूर्णितम् ।\nनावयेन्माक्षिकीं विष्ठामलक्तकरसेन वा ॥१३२॥\nनारीक्षीरेण सिद्धं वा सर्पिर्मधुरकैरपि ।\nपीतं नस्तो निषिक्तं वा सद्यो हिक्कां नियच्छति ॥१३३॥\nसकृदुष्णं सकृच्छीतं व्यत्यासाद्धिक्किनां पयः ।\nपाने नस्तःक्रियायां वा शर्करामधुसंयुतम् ॥१३४॥",
+      "transliteration": "saśarkarāṁ tāmalakīṁ drākṣāṁ gōśvaśakr̥drasam।\ntulyaṁ guḍaṁ nāgaraṁ ca prāśayēnnāvayēttathā॥130॥\nlaśunasya palāṇḍōrvā mūlaṁ gr̥ñjanakasya vā।\nnāvayēccandanaṁ vā'pi nārīkṣīrēṇa saṁyutam॥131॥\nsukhōṣṇaṁ ghr̥tamaṇḍaṁ vā saindhavēnāvacūrṇitam।\nnāvayēnmākṣikīṁ viṣṭhāmalaktakarasēna vā॥132॥\nnārīkṣīrēṇa siddhaṁ vā sarpirmadhurakairapi।\npītaṁ nastō niṣiktaṁ vā sadyō hikkāṁ niyacchati॥133॥\nsakr̥duṣṇaṁ sakr̥cchītaṁ vyatyāsāddhikkināṁ payaḥ।\npānē nastaḥkriyāyāṁ vā śarkarāmadhusaṁyutam॥134॥",
+      "transliteration_generated": false,
+      "english": "Juice of tamalaki (Phyllanthus urinaria Linn.), draksha (Vitis vinifera Linn.), cow dung and horse mixed with sugar or equal quantities of jaggery, ginger should be used for licking or nasya.\nAt the time of severe attack of hikka and shwasa, nasya should be administered from juice of roots of lashuna (Allium sativum Linn.) or palandu (Allium cepa Linn.) or grinjana (Daucas carota Linn) or chandana (Santalum album Linn.) with human milk.\nThe supernatant part of ghee mixed with saindhava lavana or juice of alaktaka along with bees' feces or human milk should be given in the form of nasya. Medicated ghee prepared from madhura varga should be given orally or in the form of nasya pacifies hikka and shwasa very quickly. Alternate oral consumption of hot and cold milk or usage in the form of nasya alleviates hikka quickly.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient may take orally and also use as nasal errhine the compound prepared of sugar, feather foil, grapes, juice of cow-dung and horsedung, gur and dry ginger.\n\nThe patient may take a nasal errhine of the juice of the roots Of garlic, onion or turnip, or of sandalwood mixed with breast-milk.\n\nThe patient may take a nasal errhine of the supernatant part of ghee, sprinkled with rock-salt or the fecal deposits of flies, mixed with the juice of lac.\n\nOr the medicated ghee prepared with breast-milk and the paste of the drugs of the sweet group, used either as potion or as nasal errhine cures hiccup immediately.\n\nMilk mixed with sugar and honey should be given as potion and nasal errhine to the hiccup-patient; it should be administered hot and cold alternately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "130-134"
+        ],
+        "wisdomlib": [
+          "130",
+          "131",
+          "132",
+          "133",
+          "134"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 139
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v135-140",
+      "pada": null,
+      "verse_start": 135,
+      "verse_end": 140,
+      "verse_label": "135-140",
+      "section": "Ghee formulations and other therapies",
+      "sanskrit": "अधोभागैर्घृतं सिद्धं सद्यो हिक्कां नियच्छति ।\nपिप्पलीमधुयुक्तौ वा रसौ धात्रीकपित्थयोः ॥१३५॥\nलाजालाक्षामधुद्राक्षापिप्पल्यश्वशकृद्रसान् ।\nलिह्यात् कोलमधुद्राक्षापिप्पलीनागराणि वा ॥१३६॥\nशीताम्बुसेकः सहसा त्रासो विस्मापनं भयम् ।\nक्रोधहर्षप्रियोद्वेगा हिक्काप्रच्यावना मताः ॥१३७॥\nहिक्काश्वासविकाराणां निदानं यत् प्रकीर्तितम् ।\nवर्ज्यमारोग्यकामैस्तद्धिक्काश्वासविकारिभिः ॥१३८॥\nहिक्काश्वासानुबन्धा ये शुष्कोरःकण्ठतालुकाः ।\nप्रकृत्या रूक्षदेहाश्च सर्पिर्भिस्तानुपाचरेत् ॥१३९॥\nदशमूलरसे सर्पिर्दधिमण्डे च साधयेत् ।\nकृष्णासौवर्चलक्षारवयःस्थाहिङ्गुचोरकैः ॥१४०॥\nकायस्थया च तत् पानाद्धिक्काश्वासौ प्रणाशयेत् ।१४१।",
+      "transliteration": "adhōbhāgairghr̥taṁ siddhaṁ sadyō hikkāṁ niyacchati।\npippalīmadhuyuktau vā rasau dhātrīkapitthayōḥ॥135॥\nlājālākṣāmadhudrākṣāpippalyaśvaśakr̥drasān।\nlihyāt kōlamadhudrākṣāpippalīnāgarāṇi vā॥136॥\nśītāmbusēkaḥ sahasā trāsō vismāpanaṁ bhayam।\nkrōdhaharṣapriyōdvēgā hikkāpracyāvanā matāḥ॥137॥\nhikkāśvāsavikārāṇāṁ nidānaṁ yat prakīrtitam।\nvarjyamārōgyakāmaistaddhikkāśvāsavikāribhiḥ॥138॥\nhikkāśvāsānubandhā yē śuṣkōraḥkaṇṭhatālukāḥ।\nprakr̥tyā rūkṣadēhāśca sarpirbhistānupācarēt॥139॥\ndaśamūlarasē sarpirdadhimaṇḍē ca sādhayēt।\nkr̥ṣṇāsauvarcalakṣāravayaḥsthāhiṅgucōrakaiḥ॥140॥\nkāyasthayā ca tat pānāddhikkāśvāsau praṇāśayēt।141।",
+      "transliteration_generated": false,
+      "english": "The administration of ghee prepared by boiling adhobhagahara (purgatives) drugs instantly cures hikka. Administration of pippali (Piper longum Linn.) along with honey or juice of dhatri (Emblica officinalis Gaertn.), and kapittha (Limonia acidissima L.) alleviates hikka quickly.\nLaja (puffed rice), laksha (Ficus lacor Buch Ham.), madhu (honey), draksha (Vitis vinifera Linn.), pippali (Piper longum Linn.), juice of horse dung or kola (Zizipus jujube Lam.), draksha (Vitis vinifera Linn.), pippali (Piper longum Linn.), nagara (Zingiber officinale Roxb.) should be licked along with honey by patient suffering from hikka.\nSudden sprinkling of water, intimidation, distraction from thoughts, fear, anger, happiness, love, anxiety alleviate hikka.\nThe individual suffering from hikka and shwasa should refrain from etiological factors if he wants to get relief.\nThe patient of hikka and shwasa having associated with complications like dryness of chest, throat, and palate or having dryness of body by nature should be administered medicated ghee preparations.\nDashamuladi ghrita: Medicated ghee prepared from boiling dashamula kashaya, dadhimanda (supernatant part of curd), krishna (Piper nigrum Linn.), and sauvarchala (Variety of salt), yava kshara (alkali made of barley), vayastha (Bacopa monnieri), hingu (Ferula narthex Boiss), choraka (Angelica glauca Edgew), kayastha (Ocimum sanctum) are used internally in hikka and shwasa.",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated ghee prepared with purgative drugs soon cures hiccup; the juice of emblic myrobalan or of wood-apple mixed with long pepper and honey, acts similarly.\n\nThe patient with hiccup [hikka] should take as linctus roasted paddy, lac, honey, grapes and long pepper, with the juice of the horse-dung or the linctus of jujube, honey, grapes, long pepper and dry ginger.\n\nSubjecting the patient to sudden affusions of cold water, to intimidation, distraction and fright, or rousing him to anger, pleasure, love or anxiety, is said to avert an attack of hiccup.\n\nWhatever has been laid down as being causative of hiccup [hikka] and dyspnea [shvasa] should be eschewed by subjects of hiccup and dyspnea who desire to keep themselves in health.\n\nThose who suffer from the complications of hiccup [hikka] and dyspnea [shvasa], whose chest, throat and palate have been rendered dry, and who are by nature dry, should be treated with ghee.\n\nThe medicated ghee prepared with the decoction of decaradices, ghee and the supernatant fluid of curds and with the paste of long pepper, sanchal salt, alkali, emblic myrobalans, asafoetida, angelica and chebulic myrobalans, is curative of hiccup and dyspnea.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "135-140"
+        ],
+        "wisdomlib": [
+          "135",
+          "136",
+          "137",
+          "138",
+          "139",
+          "140-140½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 200
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v141-144",
+      "pada": null,
+      "verse_start": 141,
+      "verse_end": 144,
+      "verse_label": "141-144",
+      "section": "Tejovatyadi ghee",
+      "sanskrit": "तेजोवत्यभया कुष्ठं पिप्पली कटुरोहिणी ॥१४१॥\nभूतीकं पौष्करं मूलं पलाशश्चित्रकः शटी ।\nसौवर्चलं तामलकी सैन्धवं बिल्वपेशिका ॥१४२॥\nतालीसपत्रं जीवन्ती वचा तैरक्षसम्मितैः ।\nहिङ्गुपादैर्घृतप्रस्थं पचेत्तोये चतुर्गुणे ॥१४३॥\nएतद्यथाबलं पीत्वा हिक्काश्वासौ जयेन्नरः ।\nशोथानिलार्शोग्रहणीहृत्पार्श्वरुज एव च ॥१४४॥\nइति तेजोवत्यादिघृतम् ।",
+      "transliteration": "tējōvatyabhayā kuṣṭhaṁ pippalī kaṭurōhiṇī॥141॥\nbhūtīkaṁ pauṣkaraṁ mūlaṁ palāśaścitrakaḥ śaṭī।\nsauvarcalaṁ tāmalakī saindhavaṁ bilvapēśikā॥142॥\ntālīsapatraṁ jīvantī vacā tairakṣasammitaiḥ।\nhiṅgupādairghr̥taprasthaṁ pacēttōyē caturguṇē॥143॥\nētadyathābalaṁ pītvā hikkāśvāsau jayēnnaraḥ।\nśōthānilārśōgrahaṇīhr̥tpārśvaruja ēva ca॥144॥\niti tējōvatyādighr̥tam।",
+      "transliteration_generated": false,
+      "english": "Tejovatyadi ghrita: Tejovati (Zanthoxylun armatum DC.), abhaya (Terminalia chebula Retz.), kushtha (Saussurea lappa C.B. Clarke.), pippali (Piper longum Linn.), katukarohini (Picrorhiza kurroa Royle ex Benth), bhutika (Cymbopogon Citratus), paushkara mula (Inula recemosa Hook f.), palasha (Butea monosperma (Linn.) Kuntze.), chitraka (Plumbago zeylanica Linn.), shati (Hedychium spicatium Buch Ham.), sauvarchala (variety of salt), tamalaki (Phyllanthus urinaria Linn.), saindhava (rock salt), bilva (Aegle marmelos Corr.), talisa patra (Abies webbiana Lindle.), jivanti (Leptadenia reticulate W & A.), each are taken in one karsha quantity and hingu (Ferula narthex Boiss.) in 1/4th quantity and ghee in one prastha quantity (4 parts) and ghee is prepared as per classics. This ghee should be taken as per ones strength to conquer hikka and shwasa. It is also effective in edema vataja arsha (hemorrhoids), grahani (digestive disorders), hritparshva rija (pain in the cardiac region and flanks).",
+      "english_source": "carakaonline",
+      "english_alt": "A. Medicated ghee should be prepared of 64 tolas of ghee, with the paste of 1 tola of each of Indian tooth-ache tree, chebulic myrobalan, costus, long pepper, kurroa, ginger grass, orris root, palas, white-flowered leadwort, long zedoary, sanchal salt, feather foil, rock salt, pulp of bael, bark of the Himalayan fir tree, cork swallow-wort and sweet flag, and l/4th its quantity of asafoetida, in four times its quantity of water.\n\nThis, taken in proper dosage, cures hiccup [hikka], dyspnea [shvasa], edema, piles due to Vata-provocation, assimilationdisorders, pain in the cardiac region and pleurodynia. Thus has been described 'The compound Cinnamon-leaf Ghee'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "141-144"
+        ],
+        "wisdomlib": [
+          "141-143",
+          "144"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 139
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v145-146",
+      "pada": null,
+      "verse_start": 145,
+      "verse_end": 146,
+      "verse_label": "145-146",
+      "section": "Manahshiladi ghee",
+      "sanskrit": "मनःशिलासर्जरसलाक्षारजनिपद्मकैः ।\nमञ्जिष्ठैलैश्च कर्षांशैः प्रस्थः सिद्धो घृताद्धितः ॥१४५॥\nजीवनीयोपसिद्धं वा सक्षौद्रं लेहयेद्धृतम् ।\nत्र्यूषणं दाधिकं वाऽपि पिबेद्वासाघृतं तथा ॥१४६॥\nइति मनःशिलादिघृतम् ।",
+      "transliteration": "manaḥśilāsarjarasalākṣārajanipadmakaiḥ।\nmañjiṣṭhailaiśca karṣāṁśaiḥ prasthaḥ siddhō ghr̥tāddhitaḥ॥145॥\njīvanīyōpasiddhaṁ vā sakṣaudraṁ lēhayēddhr̥tam।\ntryūṣaṇaṁ dādhikaṁ vā'pi pibēdvāsāghr̥taṁ tathā॥146॥\niti manaḥśilādighr̥tam।",
+      "transliteration_generated": false,
+      "english": "Manashila (realgar), sarja rasa (exudate of Shorea robusta Gaertn.), laksha (Ficus lacor Buch Ham.), rajani (Curcuma longa Linn), padmaka (Nelumbo nucifera Gaertn.), manjishtha (Rubia cordifolia Linn.), alai (Haratala- yellow orpiment), are each taken in one karsha (12 gm) quantity and ghee in one prastha quantity and ghee is prepared in classical way.\nGhee prepared in jivaniya gana drugs is licked with honey or trishna (maricha, pippali, shunthi) or dadhika ghrita or vasa ghrita should be consumed in hikka and shwasa.",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated ghee prepared of 64 tolas of cow's ghee, with one tola each of red arsenic, calophany, lac, turmeric, Himalayan cherry, Indian madder and cardamom, is beneficial.\n\nOr, the medicated ghee prepared with the drugs of the life-promoter group and with honey may be taken as linctus, or the compound Three Spices Ghee, or the compound Curd Ghee or the compound Vasaka Ghee may be taken as potion. Thus has been described 'The compound Red Arsenic Ghee.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "145-146"
+        ],
+        "wisdomlib": [
+          "145",
+          "146"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 80
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v147-150",
+      "pada": null,
+      "verse_start": 147,
+      "verse_end": 150,
+      "verse_label": "147-150",
+      "section": "General guidelines for prevention and management",
+      "sanskrit": "यत्किञ्चित् कफवातघ्नमुष्णं वातानुलोमनम् ।\nभेषजं पानमत्रं वा तद्धितं श्वासहिक्किने ॥१४७॥\nवातकृद्वा कफहरं कफकृद्वाऽनिलापहम् ।\nकार्यं नैकान्तिकं ताभ्यां प्रायः श्रेयोऽनिलापहम् ॥१४८॥\nसर्वेषां बृंहणे ह्यल्पः शक्यश्च प्रायशो भवेत् ।\nनात्यर्थं शमनेऽपायो भृशोऽशक्यश्च कर्शने ॥१४९॥\nतस्माच्छुद्धानशुद्धांश्च शमनैर्बृंहणैरपि ।\nहिक्काश्वासार्दिताञ्जन्तून् प्रायशः समुपाचरेत् ॥१५०॥",
+      "transliteration": "yatkiñcit kaphavātaghnamuṣṇaṁ vātānulōmanam।\nbhēṣajaṁ pānamatraṁ vā taddhitaṁ śvāsahikkinē॥147॥\nvātakr̥dvā kaphaharaṁ kaphakr̥dvā'nilāpaham।\nkāryaṁ naikāntikaṁ tābhyāṁ prāyaḥ śrēyō'nilāpaham॥148॥\nsarvēṣāṁ br̥ṁhaṇē hyalpaḥ śakyaśca prāyaśō bhavēt।\nnātyarthaṁ śamanē'pāyō bhr̥śō'śakyaśca karśanē॥149॥\ntasmācchuddhānaśuddhāṁśca śamanairbr̥ṁhaṇairapi।\nhikkāśvāsārditāñjantūn prāyaśaḥ samupācarēt॥150॥",
+      "transliteration_generated": false,
+      "english": "The food, drinks and drugs having kapha-vatahara and ushna (hot) property which facilitate the normal movement of vata (vatanulomana) should be given in the patient of hikka and shwasa.\nHikka shwasa treatment based on dosha: The medicines or food that aggravate vata and destroy kapha or aggravate kapha and alleviate vata must never be used in the treatment.\nHowever drugs that alleviate vata and aggravate kapha can be used in exceptional conditions.\nBrimhana(nourishment therapy) administered in hikka and shwasa and its complications make them curable. The shamana treatment (palliative therapy) prevents the complications. Karshana (depletion therapy) makes hikka and shwasa incurable.\nHence shamana (palliative) and brimhana (nourishment) therapy should be done in hikka and shwasa with or without purification of the body.",
+      "english_source": "carakaonline",
+      "english_alt": "Whatever drug, food or drink is alleviative of Kapha and Vata, and is heat-giving and regulative of the movements of Vata, is beneficial for patients afflicted with hiccup [hikka] and dyspnea.\n\nOne should not use exclusively drugs that belong to either of the two groups viz., those which alleviate Kapha but aggravate Vata; and those which alleviate Vata but aggravate Kapha. If one has to choose between the two, the drugs alleviative of Vata are to be preferred,\n\nThe undesirable side-effects of treatment by roborant drugs are, in all cases, slight and for the most part, easily corrected. As regards treatment by sedative drugs, there is not great risk; while in that by depletive drugs, the ill-effects are many aud intractable.\n\nTherefore, persons suffering from hiccup [hikka] and dyspnea should, as a rule, be treated with drugs that are sedative and roborant, whether these persons have undergone preliminary purificatory procedures or not.\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "147-150"
+        ],
+        "wisdomlib": [
+          "147",
+          "148",
+          "149",
+          "150"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 122
+    },
+    {
+      "passage_id": "chikitsasthana_ch17_v151-151",
+      "pada": null,
+      "verse_start": 151,
+      "verse_end": 151,
+      "verse_label": "151",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः\nदुर्जयत्वे समुत्पत्तौ क्रियैकत्वे च कारणम् ।\nलिङ्गं पथ्यं च हिक्कानां श्वासानां चेह दर्शितम् ॥१५१॥\nइत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृतेऽप्राप्ते दृढबलसम्पूरिते चिकित्सास्थाने हिक्काश्वासचिकित्सितं नाम सप्तदशोऽध्यायः ॥१७॥",
+      "transliteration": "tatra ślōkaḥ\ndurjayatvē samutpattau kriyaikatvē ca kāraṇam।\nliṅgaṁ pathyaṁ ca hikkānāṁ śvāsānāṁ cēha darśitam॥151॥\nityagnivēśakr̥tē tantrē carakapratisaṁskr̥tē'prāptē dr̥ḍhabalasampūritē cikitsāsthānē hikkāśvāsacikitsitaṁnāma saptadaśō'dhyāyaḥ॥17॥",
+      "transliteration_generated": false,
+      "english": "In the chapter of hikka and shwasa the reason for explaining them together, their similarity in causes, treatment, the features and pathyas are explained. Thus in the treatise by Agnivesha, redacted by Charaka and completed by Dridhabala, this concludes the chapter entitled Hikka Shwasa Chikitsa.",
+      "english_source": "carakaonline",
+      "english_alt": "The formidable nature, reasons explaining the commonness in the manifestation and treatment of both hiccup and dyspnea, the signs and symptoms of these disorders, and the dietetic rules to be observed, have all been set forth in this chapter.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "151"
+        ],
+        "wisdomlib": [
+          "151"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 45
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "17",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Therapeutics in the treatise compiled by Agnivesha and revised by Caraka, the seventeenth chapter entitled 'The Therapeutics of Hiccup and Dyspnea [hikka-shvasa-cikitsa]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 38,
+    "verses": 151,
+    "both_english": 38,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 38,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 4653,
+    "words_english_alt": 4826
+  }
+}

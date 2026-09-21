@@ -5,7 +5,7 @@
   "chapter_number": 4,
   "chapter_title": "The therapeutics of Hemothermia (raktapitta-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083033.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -179,10 +179,20 @@
     },
     {
       "verse_number": "22",
-      "text": "That condition, is curable where Hemothermia [raktapitta] spreads only in one direction, where the patient is strong, where the force of the disease is not great, where it is of recent origin, where it occurs in a favourable season and where it is not accompanied with complications.\n23 The etiological factors of hemothermia [raktapitta] affecting the upper channels are mostly unctuous and hot things, and those affecting the lower channels are mostly hot and dry things.",
+      "text": "That condition, is curable where Hemothermia [raktapitta] spreads only in one direction, where the patient is strong, where the force of the disease is not great, where it is of recent origin, where it occurs in a favourable season and where it is not accompanied with complications.",
       "section": "Signs of curability or otherwise",
       "verse_start": 22,
       "verse_end": 22,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "23",
+      "text": "The etiological factors of hemothermia [raktapitta] affecting the upper channels are mostly unctuous and hot things, and those affecting the lower channels are mostly hot and dry things.",
+      "section": "Signs of curability or otherwise",
+      "verse_start": 23,
+      "verse_end": 23,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -429,10 +439,20 @@
     },
     {
       "verse_number": "53-53½",
-      "text": "Whatever things have been described as the etiological factors of hemothermia should be avoided by the hemothermic patient aspiring for long life and good health. Thus hag been described the systematic regimen of food and drink, curative of hemothermia [raktapitta].\n54 56. Hereafter will be described the procedure to be done on a patient who is very strong and who suffers from severe morbidity, whose body is strong, whose vitality aud flesh are not wasted, who has developed the hemothermic condition and severe morbidity as a result of excessive diet. The condition in which purificatory therapy is indicated and which shows no complications, should be treated with purgation for purifying the lower region, and with emesis for purifying the upper region of the body.",
+      "text": "Whatever things have been described as the etiological factors of hemothermia should be avoided by the hemothermic patient aspiring for long life and good health. Thus hag been described the systematic regimen of food and drink, curative of hemothermia [raktapitta].",
       "section": "Remedial Measures",
       "verse_start": 53,
       "verse_end": 53,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "54-56",
+      "text": "Hereafter will be described the procedure to be done on a patient who is very strong and who suffers from severe morbidity, whose body is strong, whose vitality aud flesh are not wasted, who has developed the hemothermic condition and severe morbidity as a result of excessive diet. The condition in which purificatory therapy is indicated and which shows no complications, should be treated with purgation for purifying the lower region, and with emesis for purifying the upper region of the body.",
+      "section": "Purificatory Procedure",
+      "verse_start": 54,
+      "verse_end": 56,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -729,10 +749,20 @@
     },
     {
       "verse_number": "95",
-      "text": "Ghee should be prepared, by the wise physician, with the paste of climbing asparagus, pomegranate, tamarind, Kakoli, Meda, liquorice, white yam and the root of citron and four times the quantity of milk\n96 This ghee cures cough, fever, constipation, obstipation, colic and hemothermia. The ghee prepared with all the five kinds of pentaradices serves the same purpose. Thus has been described the Compound Climbing Asparagus Ghee.",
+      "text": "Ghee should be prepared, by the wise physician, with the paste of climbing asparagus, pomegranate, tamarind, Kakoli, Meda, liquorice, white yam and the root of citron and four times the quantity of milk",
       "section": "General Recipes",
       "verse_start": 95,
       "verse_end": 95,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "96",
+      "text": "This ghee cures cough, fever, constipation, obstipation, colic and hemothermia. The ghee prepared with all the five kinds of pentaradices serves the same purpose. Thus has been described the Compound Climbing Asparagus Ghee.",
+      "section": "General Recipes",
+      "verse_start": 96,
+      "verse_end": 96,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -850,14 +880,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 84,
-  "word_count": 3449,
+  "total_verses": 87,
+  "word_count": 3445,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Hemothermia (raktapitta-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083033.html",
-      "verses": 84
+      "verses": 87
     }
   ]
 }

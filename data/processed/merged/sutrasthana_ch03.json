@@ -1,0 +1,709 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 3,
+  "chapter_slug": "sutrasthana_ch03",
+  "chapter_title_english": "Aragvadha(cassia) and other medicines",
+  "chapter_title_english_alt": "The Purging Cassia (aragvadha)",
+  "chapter_title_sanskrit": "Aragvadhiya Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Aragvadhiya_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627513.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Purging Cassia (aragvadha)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627513.html",
+        "verses": 31
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch03_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथात आरग्वधीयमध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athāta āragvadhīyamadhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Aragvadhiya\" (Cassia and other medicines). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Purging Cassia (Aragvadha-āragvadha).\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 15
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v003-007",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 7,
+      "verse_label": "3-7",
+      "section": "Six formulations used for local application",
+      "sanskrit": "आरग्वधः सैडगजः करञ्जो वासा गुडूची मदनं हरिद्रे।\nश्र्याह्वः सुराह्वः खदिरो धवश्च निम्बो विडङ्गं करवीरकत्वक्॥३॥\nग्रन्थिश्च भौर्जो लशुनः शिरीषः सलोमशो गुग्गुलुकृष्णगन्धे।\nफणिज्झको वत्सकसप्तपर्णौ पीलूनि कुष्ठं सुमनःप्रवालाः॥४॥\nवचा हरेणुस्त्रिवृता निकुम्भो भल्लातकं गैरिकमञ्जनं च।\nमनःशिलाले गृहधूम एला काशीसलोध्रार्जुनमुस्तसर्जाः॥५॥\nइत्यर्धरूपैर्विहिताः षडेते गोपित्तपीताः पुनरेव पिष्टाः।\nसिद्धाः परं सर्षपतैलयुक्ताश्चूर्णप्रदेहा भिषजा प्रयोज्याः॥६॥\nकुष्ठानि कृच्छ्राणि नवं किलासं सुरेशलुप्तं किटिभं सदद्रु।\nभगन्दरार्शांस्यपचीं सपामां हन्युः प्रयुक्तास्त्वचिरान्नराणाम्॥७॥",
+      "transliteration": "āragvadhaḥ saiḍagajaḥ karañjō vāsā guḍūcī madanaṁ haridrē।\nśryāhvaḥ surāhvaḥ khadirō dhavaśca nimbō viḍaṅgaṁ karavīrakatvak॥3॥\ngranthiśca bhaurjō laśunaḥ śirīṣaḥ salōmaśō guggulukr̥ṣṇagandhē।\nphaṇijjhakō vatsakasaptaparṇau pīlūni kuṣṭhaṁ sumanaḥpravālāḥ॥4॥\nvacā harēṇustrivr̥tā nikumbhō bhallātakaṁ gairikamañjanaṁ ca।\nmanaḥśilālē gr̥hadhūma ēlā kāśīsalōdhrārjunamustasarjāḥ॥5॥\nityardharūpairvihitāḥ ṣaḍētē gōpittapītāḥ punarēva piṣṭāḥ।\nsiddhāḥ paraṁ sarṣapatailayuktāścūrṇapradēhā bhiṣajā prayōjyāḥ॥6॥\nkuṣṭhāni kr̥cchrāṇi navaṁ kilāsaṁ surēśaluptaṁ kiṭibhaṁ sadadru।\nbhagandarārśāṁsyapacīṁ sapāmāṁ hanyuḥ prayuktāstvacirānnarāṇām॥7॥",
+      "transliteration_generated": false,
+      "english": "Aragvadha, aidagaja (chakramarda), karanja, vasa, guduchi, madana, haridra and daruharidra;\nShryahvah(sarala), surahvah (devadaru), khadira, dhava, nimba, vidanga, bark of karaviraka;\nGranthi (nodes) of bhorja, lashuna, shirisha, lomasha (kasisa), guggulu, and krishnagandha (shigru);\nPhanizzaka, vatsaka (kutaja), saptaparna, pilu, kushtha, and sumana pravala (tender leaves of Jati);\nVacha, harenu, trivruta, nikumbha (danti), bhallataka, gairika and anjana;\nManashila, gr̥uhadhuma, ela kasisa, lodhra, arjuna, musta, and sarja;\nThese six formulations, when mixed with pita-gopitta (ox-bile) and ground, and then mixed again with sarshapa-taila (mustard oil) before their administration by a wise physician in the form of a churnapradeha (paste), cure kushtha diseases (which are difficult to treat otherwise), kilasa (leucoderma) in the early stages, sureshalupta (alopecia), kitibha (resembling psoriasis), dadru (ringworm), bhagandara (fistula), arsha (piles), apachi (cervical and axillary lymphadenitis), and pama (papular eruptions) quickly.",
+      "english_source": "carakaonline",
+      "english_alt": "(1) The Purging cassia (aragvadha) with the fetid cassia, Indian beech, vasaka, guduch, emetic nut, turmeric and Indian berberry; (2) pine-resin, deodar catechu, crane tree, neem, embelia and Indian oleander bark;\n\n(3) The nodes of birch tree, garlic shirish [shirisha], green vitriol, gum guggul and drumstick; (4) sweet marjoran, kurchi, dita bark, Indian tooth brush, costas and sprouts of Spanish jasmine;\n\n(5) sweet-flag, fragrant piper, turpeth, red physic nut, marking nut, red ochre and black antimony; (6) red and yellow arsenics, kitchen soot, cardamom, green vitriol, lodh, arjuna, nut grass and sarja sal;\n\nThese six groups of drugs mentioned in each of the six distichs, when soaked in ox-bile and pounded again, have proved very efficacious. These powders should be prescribed by the physician to be used as external applications mixed with rape-seed oil.\n\nThese when administered, quickly cure persons of obstinate skin diseases, recent leprous lesions, alopecia, keloids, ringworm, fistula-in-ano, piles, scrofula and papules.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-7"
+        ],
+        "wisdomlib": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 131
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v008-009",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 9,
+      "verse_label": "8-9",
+      "section": "Kushthadi formulation-I",
+      "sanskrit": "कुष्ठं हरिद्रे सुरसं पटोलं निम्बाश्वगन्धे सुरदारुशिग्रू।\nससर्षपं तुम्बुरुधान्यवन्यं चण्डां च चूर्णानि समानि कुर्यात्॥८॥\nतैस्तक्रपिष्टैः प्रथमं शरीरं तैलाक्तमुद्वर्तयितुं यतेत।\nतेनास्यकण्डूः पिडकाः सकोठाः कुष्ठानि शोफाश्च शमं व्रजन्ति॥९॥",
+      "transliteration": "kuṣṭhaṁ haridrē surasaṁ paṭōlaṁ nimbāśvagandhē suradāruśigrū।\nsasarṣapaṁ tumburudhānyavanyaṁ caṇḍāṁ ca cūrṇāni samāni kuryāt॥8॥\ntaistakrapiṣṭaiḥ prathamaṁ śarīraṁ tailāktamudvartayituṁ yatēta।\ntēnāsyakaṇḍūḥ piḍakāḥ sakōṭhāḥ kuṣṭhāni śōphāśca śamaṁ vrajanti॥9॥",
+      "transliteration_generated": false,
+      "english": "Kushtha, (both types of) haridra, surasa (tulasi), patola, nimba, ashvagandha, suradaru, shigru, sarshapa, tumburudhanya (seeds of tumburu), vanya (kaivarta mustaka), and chanda- powdered in equal quantities, admixed with takra (buttermilk) and grounded well - make for an effective formulation that alleviates diseases like kandu, pidaka, kotha, all types of kushtha and shopha. Before anointing this formulation, the body or an affected part of the body is smeared with oil.",
+      "english_source": "carakaonline",
+      "english_alt": "Costas, turmeric and Indian berberry, holy basil, wild snake gourd, neem, winter cherry, deodar, drumstick, rape-seed, Indian toothache, coriander, rush nut and angelica the powders of these should be taken in equal quantity.\n\nThey should be rubbed into paste with buttermilk and rubbed over the body which has been previously smeared with oil; this gives relief in pruritus, pimples, wheals, dermatosis and edema.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8-9"
+        ],
+        "wisdomlib": [
+          "8",
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.1,
+      "notes": [],
+      "word_count": 69
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v010-011",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 11,
+      "verse_label": "10-11",
+      "section": "Kushthadi formulation-II",
+      "sanskrit": "कुष्ठामृतासङ्गकटङ्कटेरीकासीसकम्पिल्लकमुस्तलोध्राः।\nसौगन्धिकं सर्जरसो विडङ्गं मनःशिलाले करवीरकत्वक्॥१०॥\nतैलाक्तगात्रस्य कृतानि चूर्णान्येतानि दद्यादवचूर्णनार्थम्।\nदद्रूः सकण्डूः किटिभानि पामा विचर्चिका चैव तथैति शान्तिम्॥११॥",
+      "transliteration": "kuṣṭhāmr̥tāsaṅgakaṭaṅkaṭērīkāsīsakampillakamustalōdhrāḥ।\nsaugandhikaṁ sarjarasō viḍaṅgaṁ manaḥśilālē karavīrakatvak॥10॥\ntailāktagātrasya kr̥tāni cūrṇānyētāni dadyādavacūrṇanārtham।\ndadrūḥ sakaṇḍūḥ kiṭibhāni pāmā vicarcikā caiva tathaiti śāntim॥11॥",
+      "transliteration_generated": false,
+      "english": "Kushtha, amritasanga (tuttha), katankateri (daruharidra), kasisa, kampillaka, mustaka, lodhra, saugandhika (gandhatruna or sulphur), sarjarasa (rala), vidanga, manahshila, ala (haratala), and the bark of karaviraka - mixed and ground into a powder - is used for the purpose of dusting (avachurnana) on the body already smeared with oil. This medication helps cure dadru(ring worms), kandu (itching), as well as all kinds of kiṭibha (resembling psoriasis), pama(papular eruptions) and vicharchika (eczema).",
+      "english_source": "carakaonline",
+      "english_alt": "Costus, blue vitriol, Indian berberry, green vitriol, kamala, nut grass lodh, sulphur, yellow resin, embelia, red and yellow arsenics and oleander bark:-\n\nThese should be pulverised and used as dusting powders over the parts previously anointed with oil. It relieves ringworm, pruritus, keloids, papules and bullous eruption.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10-11"
+        ],
+        "wisdomlib": [
+          "10",
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 69
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Manahshiladi formulation-I",
+      "sanskrit": "मनःशिलाले मरिचानि तैलमार्कं पयः कुष्ठहरः प्रदेहः।\nतुत्थं विडङ्गं मरिचानि कुष्ठं लोध्रं च तद्वत् समनःशिलं स्यात्॥१२॥",
+      "transliteration": "manaḥśilālē maricāni tailamārkaṁ payaḥ kuṣṭhaharaḥ pradēhaḥ।\ntutthaṁ viḍaṅgaṁ maricāni kuṣṭhaṁ lōdhraṁ ca tadvat samanaḥśilaṁ syāt॥12॥",
+      "transliteration_generated": false,
+      "english": "Manahshila, ala, maricha (seeds of maricha), taila (mustard oil), and arka-paya (latex of arka), ground and made into a paste (pradeha), alleviates kushtha. Tuttha, vidanga, maricha, kushtha, and lodhra, along with manahshila can also be used in the preparation.",
+      "english_source": "carakaonline",
+      "english_alt": "Red and yellow arsenics, black pepper, til oil and milk of mudar make a good application in dermatosis. Blue vitriol, embelia, black pepper, costus, lodh and red arsenic act similarly.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Rasanjanadi formulation",
+      "sanskrit": "रसाञ्जनं सप्रपुन्नाडबीजं युक्तं कपित्थस्य रसेन लेपः।\nकरञ्जबीजैडगजं सकुष्ठं गोमूत्रपिष्टं च परः प्रदेहः॥१३॥",
+      "transliteration": "rasāñjanaṁ saprapunnāḍabījaṁ yuktaṁ kapitthasya rasēna lēpaḥ।\nkarañjabījaiḍagajaṁ sakuṣṭhaṁ gōmūtrapiṣṭaṁ ca paraḥ pradēhaḥ॥13॥",
+      "transliteration_generated": false,
+      "english": "Rasanjana and prapunnadabija, mixed with the juice of kapittha makes a good lepa for kushtha. Similarly, karanjabija, aidagaja, and kushtha -ground with gomutra - makes an effective pradeha (for kushtha).",
+      "english_source": "carakaonline",
+      "english_alt": "The unguent prepared of extract of Indian berberry and the seeds of fetid cassia with the juice of wood-apple, is another good application; the seeds of Indian beech,fetid cassia and costus, pounded in cow's urine, make an excellent ointment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Haridradi formulation",
+      "sanskrit": "उभे हरिद्रे कुटजस्य बीजं करञ्जबीजं सुमनःप्रवालान्।\nत्वचं समध्यां हयमारकस्य लेपं तिलक्षारयुतं विदध्यात्॥१४॥",
+      "transliteration": "ubhē haridrē kuṭajasya bījaṁ karañjabījaṁ sumanaḥpravālān।\ntvacaṁ samadhyāṁ hayamārakasya lēpaṁ tilakṣārayutaṁ vidadhyāt॥14॥",
+      "transliteration_generated": false,
+      "english": "Both types of haridra, seeds of kutaja, seeds of karanja, tender leaves of sumana (jati), bark and pith of hayamaraka (karaviraka) - mixed with kshara of tila (alkali preparation of sesame) - make a good lepa (for kushtha).",
+      "english_source": "carakaonline",
+      "english_alt": "The unguent of turmeric and Indian berberry, seeds of kurchi, seeds of Indian beech, sprouts of Spanish jasmine and bark and pith of oleander, should be used with til alkali.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v015-016",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 16,
+      "verse_label": "15-16",
+      "section": "Manahshiladi formulation-II",
+      "sanskrit": "मनःशिला त्वक् कुटजात् सकुष्ठात् सलोमशः सैडगजः करञ्जः।\nग्रन्थिश्च भौर्जः करवीरमूलं चूर्णानि साध्यानि तुषोदकेन॥१५॥\nपलाशनिर्दाहरसेन चापि कर्षोद्धृतान्याढकसम्मितेन।\nदर्वीप्रलेपं प्रवदन्ति लेपमेतं परं कुष्ठनिसूदनाय॥१६॥",
+      "transliteration": "manaḥśilā tvak kuṭajāt sakuṣṭhāt salōmaśaḥ saiḍagajaḥ karañjaḥ।\ngranthiśca bhaurjaḥ karavīramūlaṁ cūrṇāni sādhyāni tuṣōdakēna॥15॥\npalāśanirdāharasēna cāpi karṣōddhr̥tānyāḍhakasammitēna।\ndarvīpralēpaṁ pravadanti lēpamētaṁ paraṁ kuṣṭhanisūdanāya॥16॥",
+      "transliteration_generated": false,
+      "english": "Powder of manashila, bark of kuṭaja, kushtha, lomasha, aidagaja, karanja, bhurja granthi, and roots of karavira, - each of these taken one karsha (10 g) and cooked with adhaka (2.56 liters) quantity of tushodaka and palashanirdaharasa (juice of palasha that is obtained from burning the roots), when reduced to a semi-solid state (darvipralepa), makes the best lepa for kushtha.",
+      "english_source": "carakaonline",
+      "english_alt": "Red arsenic, bark of kurchi, costus, green vitriol, fetid cassia, Indian beech, nodes of birch-tree, Indian oleander root:-the powder of the measure of one tola of each of these drugs should be taken.\n\nThese should be boiled in 256 tolas of exudation-juice of palash-roots-to a semi-solid consistency. This ointment is said to be most beneficial in the eradication of skin diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15-16"
+        ],
+        "wisdomlib": [
+          "15",
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 59
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Chaturanguladi formulation",
+      "sanskrit": "पर्णानि पिष्ट्वा चतुरङ्गुलस्य तक्रेण पर्णान्यथ काकमाच्याः।\nतैलाक्तगात्रस्य नरस्य कुष्ठान्युद्वर्तयेदश्वहनच्छदैश्च॥१७॥",
+      "transliteration": "parṇāni piṣṭvā caturaṅgulasya takrēṇa parṇānyatha kākamācyāḥ।\ntailāktagātrasya narasya kuṣṭhānyudvartayēdaśvahanacchadaiśca॥17॥",
+      "transliteration_generated": false,
+      "english": "A lepa prepared by grinding the leaves of chaturangula (aragvadha), the leaves of kakamachi, and the leaves of ashvahana (karaviraka) with takra, should be anointed on the (oil-smeared) body of a person affected with kushtha.",
+      "english_source": "carakaonline",
+      "english_alt": "The ointment, prepared of the leaves of purging cassia or black night-shade or Indian oleander and buttermilk, should be rubbed over the skin lesions of the person who has been previously anointed with oil.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Kola-kulatthadi formulation in Vata disorders",
+      "sanskrit": "कोलं कुलत्थाः सुरदारुरास्नामाषातसीतैलफलानि कुष्ठम्।\nवचा शताह्वा यवचूर्णमम्लमुष्णानि वातामयिनां प्रदेहः॥१८॥",
+      "transliteration": "kōlaṁ kulatthāḥ suradārurāsnāmāṣātasītailaphalāni kuṣṭham।\nvacā śatāhvā yavacūrṇamamlamuṣṇāni vātāmayināṁ pradēhaḥ॥18॥",
+      "transliteration_generated": false,
+      "english": "Kola, kulattha, suradaru, rasna, masha, atasi, tailaphalani, kushtha, vachaa, shatahva, yavachurna (all in equal quantity), ground with amla (kanji or a fermented sour beverage), is used as a hot (ushna) pradeha for patients suffering from vatika disorders.",
+      "english_source": "carakaonline",
+      "english_alt": "Indian jujube, horse gram, deodar, Indian groundsel, black gram linseed, oil-seeds, costus, sweet flag, dill and barley flour-these, acidified and warmed, make a good application for those afflicted with vata disorders.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.04,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Anup matsyadi pradeha formulation",
+      "sanskrit": "आनूपमत्स्यामिषवेसवारैरुष्णैः प्रदेहः पवनापहः स्यात्।\nस्नेहैश्चतुर्भिर्दशमूलमिश्रैर्गन्धौषधैश्चानिलहः प्रदेहः॥१९॥",
+      "transliteration": "ānūpamatsyāmiṣavēsavārairuṣṇaiḥ pradēhaḥ pavanāpahaḥ syāt।\nsnēhaiścaturbhirdaśamūlamiśrairgandhauṣadhaiścānilahaḥ pradēhaḥ॥19॥",
+      "transliteration_generated": false,
+      "english": "Pradeha made of hot veshavara (a preparation of meat) prepared with anupamatsyamisha (meat of marshy fish) subsides vata. Similarly, four types of sneha, dashamula and gandhaushadha, when mixed together, make a vata alleviating pradeha.",
+      "english_source": "carakaonline",
+      "english_alt": "The warm application of the minced and prepared flesh of wetland animals and fishes will cure vata-disorders; the application of decaradices and drugs of the fragrant group, prepared in the tetrad of unctuous-substances, cures vata-disorders.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Yavadi formulation",
+      "sanskrit": "तक्रेण युक्तं यवचूर्णमुष्णं सक्षारमर्तिं जठरे निहन्यात्।\nकुष्ठं शताह्वां सवचां यवानां चूर्णं सतैलाम्लमुशन्ति वाते॥२०॥",
+      "transliteration": "takrēṇa yuktaṁ yavacūrṇamuṣṇaṁ sakṣāramartiṁ jaṭharē nihanyāt।\nkuṣṭhaṁ śatāhvāṁ savacāṁ yavānāṁ cūrṇaṁ satailāmlamuśanti vātē॥20॥",
+      "transliteration_generated": false,
+      "english": "Yavachurṇa mixed with takra, heated and added with kshara serves as an abdominal pain relieving drug. Kushtha, shatahva, vacha, and yavachurna - mixed with taila and amla - is indicated in vata related disorders.",
+      "english_source": "carakaonline",
+      "english_alt": "Barley powder and alkali mixed with buttermilk, and administered warm, relieves pain in the stomach. Costus, dill, sweet flag and barley-flour, mixed with oil and acid articles are prescribed in vata-disorders.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Shatavhadi formulation",
+      "sanskrit": "उभे शताह्वे मधुकं मधूकं बलां प्रियालं च कशेरुकं च।\nघृतं विदारीं च सितोपलां च कुर्यात् प्रदेहं पवने सरक्ते॥२१॥",
+      "transliteration": "ubhē śatāhvē madhukaṁ madhūkaṁ balāṁ priyālaṁ ca kaśērukaṁ ca।\nghr̥taṁ vidārīṁ ca sitōpalāṁ ca kuryāt pradēhaṁ pavanē saraktē॥21॥",
+      "transliteration_generated": false,
+      "english": "Both types of shatahva, madhuka, bala, priyala, kasheruka, and vidari - ground and mixed with ghrita and sitopala - makes a pradeha in vatarakta disorders.",
+      "english_source": "carakaonline",
+      "english_alt": "Dill and fennel, liquorice mohwah, heart-leaved sida, buchanan's mango, luffa, ghee, white yam and sugar candy-these should be used as application in rheumatic conditions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Rasnadi formulation",
+      "sanskrit": "रास्ना गुडूची मधुकं बले द्वे सजीवकं सर्षभकं पयश्च।\nघृतं च सिद्धं मधुशेषयुक्तं रक्तानिलार्तिं प्रणुदेत् प्रदेहः॥२२॥",
+      "transliteration": "rāsnā guḍūcī madhukaṁ balē dvē sajīvakaṁ sarṣabhakaṁ payaśca।\nghr̥taṁ ca siddhaṁ madhuśēṣayuktaṁ raktānilārtiṁ praṇudēt pradēhaḥ॥22॥",
+      "transliteration_generated": false,
+      "english": "Ghrita prepared with rasna, guduchi, madhuka, two types of bala (bala and atibala), jivaka, rishabhaka, mixed with milk and added with honey-wax (madhushesha) is used to prepare a pradeha for alleviating discomfort due to vatarakta.",
+      "english_source": "carakaonline",
+      "english_alt": "The ointment prepared from Indian groundsel, guduch, liquorice, heart-leaved sida, country mallow, Jivaka, Rishabhaka, milk and ghee and mixed with bees' wax, relieves the pain in rheumatic condition, when used as external application.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Godhumadi formulation",
+      "sanskrit": "वाते सरक्ते सघृतं प्रदेहो गोधूमचूर्णं छगलीपयश्च।\nनतोत्पलं चन्दनकुष्ठयुक्तं शिरोरुजायां सघृतं प्रदेहः॥२३॥",
+      "transliteration": "vātē saraktē saghr̥taṁ pradēhō gōdhūmacūrṇaṁ chagalīpayaśca।\nnatōtpalaṁ candanakuṣṭhayuktaṁ śirōrujāyāṁ saghr̥taṁ pradēhaḥ॥23॥",
+      "transliteration_generated": false,
+      "english": "In vatarakta, the pradeha is prepared using godhumachurna mixed with ghrita and chagalipaya (goat's milk). In the case of shiroruja, the pradeha is prepared by mixing nata, utpala, chandana, kushtha with ghrita.",
+      "english_source": "carakaonline",
+      "english_alt": "The application of wheat-flour mixed with goat's milk and ghee is also good in rheumatic conditions. The unguent of Indian valerian, blue water lily, sandalwood and costus, prepared in ghee, cures headache.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Prapaudarikadi formulation",
+      "sanskrit": "प्रपौण्डरीकं सुरदारु कुष्ठं यष्ट्याह्वमेला कमलोत्पले च।\nशिरोरुजायां सघृतः प्रदेहो लोहैरकापद्मकचोरकैश्च॥२४॥",
+      "transliteration": "prapauṇḍarīkaṁ suradāru kuṣṭhaṁ yaṣṭyāhvamēlā kamalōtpalē ca।\nśirōrujāyāṁ saghr̥taḥ pradēhō lōhairakāpadmakacōrakaiśca॥24॥",
+      "transliteration_generated": false,
+      "english": "A pradeha prepared by mixing prapaundarika, suradaru, kushtha, yashtyahva, ela, kamala, utpala, loha (agaru), eraka, padmaka and choraka with ghrita is useful in treating headache ( shiroruja).",
+      "english_source": "carakaonline",
+      "english_alt": "The unguent of root-stocks of white lotus, deodar, costus, liquorice cardamom sacred lotus, blue waterlily, eagle-wood, elephant grass, himalayan cherry and angelica, prepared in ghee, is a good application in headache.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Rasna-Haridradi formulation",
+      "sanskrit": "रास्ना हरिद्रे नलदं शताह्वे द्वे देवदारूणि सितोपला च।\nजीवन्तिमूलं सघृतं सतैलमालेपनं पार्श्वरुजासु कोष्णम्॥२५॥",
+      "transliteration": "rāsnā haridrē naladaṁ śatāhvē dvē dēvadārūṇi sitōpalā ca।\njīvantimūlaṁ saghr̥taṁ satailamālēpanaṁ pārśvarujāsu kōṣṇam॥25॥",
+      "transliteration_generated": false,
+      "english": "Rasna, two types of haridra, nalada (jatamamsi), two types of shatavha, devadaru (seeds of devadaru), sitopala and roots of jivanti, mixed with ghrita and taila, is used to prepare a luke warm alepana that serves as an effective medication to treat parshvaruja (pain in flanks).",
+      "english_source": "carakaonline",
+      "english_alt": "The unguent of Indian groundsel turmeric and Indian be berberry, nardus, dill and fennel, deodar, sugar candy and cork swallow wort root, prepared in ghee and oil and applied lukewarm, relieves pleurodynia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Shaivaladi formulation",
+      "sanskrit": "शैवालपद्मोत्पलवेत्रतुङ्गप्रपौण्डरीकाण्यमृणाललोध्रम्।\nप्रियङ्गुकालेयकचन्दनानि निर्वापणः स्यात् सघृतः प्रदेहः॥२६॥",
+      "transliteration": "śaivālapadmōtpalavētratuṅgaprapauṇḍarīkāṇyamr̥ṇālalōdhram।\npriyaṅgukālēyakacandanāni nirvāpaṇaḥ syāt saghr̥taḥ pradēhaḥ॥26॥",
+      "transliteration_generated": false,
+      "english": "Shaivala, padma, utpala, vetra, tunga (punnaga), prapaunḍarika, amranala (uhira), lodhra, priyangu, kaleyaka, and chandana mixed with ghrita makes an effective nirvapaṇa (heat alleviating) pradeha.",
+      "english_source": "carakaonline",
+      "english_alt": "Moss, lotus, blue water-lily, country willow, fragrant peon, tubers of white lotus, cuscus grass, lodh, perfumed cherry, yellow sandalwood, and sandalwood:-the unguent of these prepared in ghee is refrigerant.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Sita-latadi formulation",
+      "sanskrit": "सितालतावेतसपद्मकानि यष्ट्याह्वमैन्द्री नलिनानि दूर्वा।\nयवासमूलं कुशकाशयोश्च निर्वापणः स्याज्जलमेरका च॥२७॥",
+      "transliteration": "sitālatāvētasapadmakāni yaṣṭyāhvamaindrī nalināni dūrvā।\nyavāsamūlaṁ kuśakāśayōśca nirvāpaṇaḥ syājjalamērakā ca॥27॥",
+      "transliteration_generated": false,
+      "english": "Sita (shweta durva), lata (manjishtha), vetasa, padmaka, yashtyavha, aindri (gorakshakarkati), nalina (kamala), durva, roots of yavasa, kusha and kasha, jala (hribera) and eraka are used to make a nirvapana (pradeha) for alleviating heat.",
+      "english_source": "carakaonline",
+      "english_alt": "The salve prepared of sugar, madder, country willow, himalayan cherry, liquorice, Aindri, nalin lotus, scutch grass, camel thorn root, small sacrificial grass, thatch grass, fragrant sticky mallow and elephant grass, is refrigerant.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.04,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v028-028",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_label": "28",
+      "section": "Shaileyadi formulation",
+      "sanskrit": "शैलेयमेलागुरुणी सकुष्ठे चण्डा नतं त्वक् सुरदारु रास्ना।\nशीतं निहन्यादचिरात् प्रदेहो विषं शिरीषस्तु ससिन्धुवारः॥२८॥",
+      "transliteration": "śailēyamēlāguruṇī sakuṣṭhē caṇḍā nataṁ tvak suradāru rāsnā।\nśītaṁ nihanyādacirāt pradēhō viṣaṁ śirīṣastu sasindhuvāraḥ॥28॥",
+      "transliteration_generated": false,
+      "english": "Shaileya, ela, aguru, kushtha, chanda, nata (tagara), tvak (dalachini), suradaru and rasna are key ingredients needed for preparing a quick, cold alleviating pradeha. A pradeha made of shirisha mixed with sindhuvara neutralizes poisons quickly.",
+      "english_source": "carakaonline",
+      "english_alt": "The application of lichen, cardamom, eagle wood, costas, angelica, Indian valerian, cinnamon, deodar and Indian groundsel will soon relieve the condition of algidity.\nThe applicationof shiris with chaste tree will counteract the effects of toxicosis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28"
+        ],
+        "wisdomlib": [
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v029-029",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 29,
+      "verse_label": "29",
+      "section": "Shirishadi formulation",
+      "sanskrit": "शिरीषलामज्जकहेमलोध्रैस्त्वग्दोषसंस्वेदहरः प्रघर्षः।\nपत्राम्बुलोध्राभयचन्दनानि शरीरदौर्गन्ध्यहरः प्रदेहः॥२९॥",
+      "transliteration": "śirīṣalāmajjakahēmalōdhraistvagdōṣasaṁsvēdaharaḥ pragharṣaḥ।\npatrāmbulōdhrābhayacandanāni śarīradaurgandhyaharaḥ pradēhaḥ॥29॥",
+      "transliteration_generated": false,
+      "english": "Shirisha, lamajjaka (ushira), hema (nagakeshara) and lodhra help prepare balms for pragharsha (rubbing) that help alleviate skin diseases and excessive perspiration. A pradeha made of patra (tejapatra), ambu (hribera), lodhra, abhaya (ushira) and chandana alleviates foul smell of the body.",
+      "english_source": "carakaonline",
+      "english_alt": "Rubbing the body well with the powder of shiris, geranium grass, fragrant poon and lodh cures morbidity of the skin and hyperhidrosis; the salve of cinnamon leaves, fragrant sticky mallow, lodh, cuscus grass, and sandalwood removes body fetor.\nHere is the recapitulatory verse:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29"
+        ],
+        "wisdomlib": [
+          "29"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "sutrasthana_ch03_v030-030",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 30,
+      "verse_label": "30",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nइहात्रिजः सिद्धतमानुवाच द्वात्रिंशतं सिद्धमहर्षिपूज्यः।\nचूर्णप्रदेहान् विविधामयघ्नानारग्वधीये जगतो हितार्थम्॥३०॥",
+      "transliteration": "tatra ślōkaḥ-\nihātrijaḥ siddhatamānuvāca dvātriṁśataṁ siddhamaharṣipūjyaḥ।\ncūrṇapradēhān vividhāmayaghnānāragvadhīyē jagatō hitārtham॥30॥",
+      "transliteration_generated": false,
+      "english": "Now (the concluding) verses:\nHere, Atri's son (i.e., Lord Atreya), worshipped by accomplished and great sages, mentioned 32 successful (disease alleviating) churnapradeha, destroyers of various disorders (described in the chapter of aragvadhiya) for the welfare of the world.",
+      "english_source": "carakaonline",
+      "english_alt": "Here in this chapter entitled \"The Purging Cassia\", the son of Atri, revered of the great sages of attainment, has described for the good of the world, the thirty-two most efficacious powders and unguents that are dispellers of manifold diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30"
+        ],
+        "wisdomlib": [
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 38
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "3",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने आरग्वधीयो नाम तृतीयोऽध्यायः॥३॥",
+      "english": "Thus ends the third chapter titled Aragvadhiya in Sutra Sthana in the treaties composed by Agnivesha and redacted by Charak."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "3",
+      "sanskrit": null,
+      "english": "Thus, in the Section on General Principles, in the treatise compiled by Agnivesha and revised by Caraka, the third chapter entitled \"the Purging Cassia (Aragvadha-āragvadha)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 22,
+    "verses": 30,
+    "both_english": 22,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 21,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 923,
+    "words_english_alt": 903
+  }
+}

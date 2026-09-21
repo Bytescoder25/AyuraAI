@@ -5,7 +5,7 @@
   "chapter_number": 11,
   "chapter_title": "The Three Pursuits (eshana) of Man",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627521.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -128,12 +128,12 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "8",
-      "text": "-(1) Further, even a perceivable object escapes observation under the following conditions-viz., when it is either too close or too remote from the observer, when it is obstructed by other objects, when there is some defect in the perceiving sense-organ, when the observer's attention is elsewhere, when the object is merged in the mass, when it is over-shadowed by something else, or lastly, when it is microscopic.",
+      "verse_number": "8-1",
+      "text": "Further, even a perceivable object escapes observation under the following conditions-viz., when it is either too close or too remote from the observer, when it is obstructed by other objects, when there is some defect in the perceiving sense-organ, when the observer's attention is elsewhere, when the object is merged in the mass, when it is over-shadowed by something else, or lastly, when it is microscopic.",
       "section": "The Proof of the Existence of the Soul",
       "verse_start": 8,
       "verse_end": 8,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -919,7 +919,7 @@
     }
   ],
   "total_verses": 91,
-  "word_count": 3908,
+  "word_count": 3907,
   "pages": [
     {
       "page": "-",

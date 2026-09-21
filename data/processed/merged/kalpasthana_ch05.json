@@ -1,0 +1,299 @@
+{
+  "sthana": "Kalpasthana",
+  "sthana_number": 7,
+  "chapter_number": 5,
+  "chapter_slug": "kalpasthana_ch05",
+  "chapter_title_english": "Pharmaceutical preparations of Vatsaka",
+  "chapter_title_english_alt": "The Pharmaceutics of Kurchi (vatsaka-kalpa)",
+  "chapter_title_sanskrit": "Vatsaka Kalpa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Vatsaka_Kalpa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083066.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Pharmaceutics of Kurchi (vatsaka-kalpa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083066.html",
+        "verses": 10
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "kalpasthana_ch05_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो वत्सककल्पं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō vatsakakalpaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Vatsaka kalpa\"(Pharmaceutical preparations of Vatsaka). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Pharmaceutics of Kurchi [vatsaka-kalpa].'\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.56,
+      "notes": [],
+      "word_count": 15
+    },
+    {
+      "passage_id": "kalpasthana_ch05_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Types and synonyms of vatsaka",
+      "sanskrit": "अथ वत्सकनामानि भेदं स्त्रीपुंसयोस्तथा।\nकल्पं चास्य प्रवक्ष्यामि विस्तरेण यथातथम्॥३॥",
+      "transliteration": "atha vatsakanāmāni bhēdaṁ strīpuṁsayōstathā।\nkalpaṁ cāsya pravakṣyāmi vistarēṇa yathātatham॥3॥",
+      "transliteration_generated": false,
+      "english": "Now I shall say in detail about the synonyms, difference between male and female plants and pharmaceutical preparation.",
+      "english_source": "carakaonline",
+      "english_alt": "I shall declare the various names of kurchi, the difference between the female and the male of the species and expound the pharmaceutics of kurchi in a systematic and elaborate manner.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 18
+    },
+    {
+      "passage_id": "kalpasthana_ch05_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Types and synonyms of vatsaka",
+      "sanskrit": "वत्सकः कुटजः शक्रो वृक्षको गिरिमल्लिका।\nबीजानीन्द्रयवास्तस्य तथोच्यन्ते कलिङ्गकाः॥४॥",
+      "transliteration": "vatsakaḥ kuṭajaḥ śakrō vr̥kṣakō girimallikā।\nbījānīndrayavāstasya tathōcyantē kaliṅgakāḥ॥4॥",
+      "transliteration_generated": false,
+      "english": "Vatsaka, kutaja, shakra, vrikshaka and girimallika are synonymous. Its seeds are known as indrayava with synonyms as kalingaka.",
+      "english_source": "carakaonline",
+      "english_alt": "It is known by the names of Vatsaka, Kutaja [kuṭaja], Shakra [śakra], Vrikshaka [vṛkṣaka] and Girimallika [girimallikā]. Its seeds are known as Indrayava and Kalingaka [kaliṅgaka].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.73,
+      "notes": [],
+      "word_count": 18
+    },
+    {
+      "passage_id": "kalpasthana_ch05_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Types and synonyms of vatsaka",
+      "sanskrit": "बृहत्फलः श्वेतपुष्पः स्निग्धपत्रः पुमान् भवेत्।\nश्यामा चारुणपुष्पा स्त्री फलवृन्तैस्तथाऽणुभिः ॥५॥",
+      "transliteration": "br̥hatphalaḥ śvētapuṣpaḥ snigdhapatraḥ pumān bhavēt।\nśyāmā cāruṇapuṣpā strī phalavr̥ntaistathā'ṇubhiḥ ॥5॥",
+      "transliteration_generated": false,
+      "english": "The male plant has big fruits, white flowers and smooth leaves while the female one is blackish, with reddish flowers and smaller fruits and their stalk.",
+      "english_source": "carakaonline",
+      "english_alt": "The male variety of the species is known by its big fruit, white flowers and thick leaves. The female variety is known by its dark and red flowers and by the small size of its fruit and stalk.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "kalpasthana_ch05_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Types and synonyms of vatsaka",
+      "sanskrit": "रक्तपित्तकफघ्नस्तु सुकुमारेष्वनत्ययः।\nहृद्रोगज्वरवातासृग्वीसर्पादिषु शस्यते॥६॥",
+      "transliteration": "raktapittakaphaghnastu sukumārēṣvanatyayaḥ।\nhr̥drōgajvaravātāsr̥gvīsarpādiṣu śasyatē॥6॥",
+      "transliteration_generated": false,
+      "english": "Vatsaka destroys raktapitta and kapha, is free from harmful effects and as such useful for the delicate persons. It is indicated in cardiac disorders, fever, vatarakta, erysipelas etc.",
+      "english_source": "carakaonline",
+      "english_alt": "This (either variety) is curative of hemothermia and is free from any risk if administered even to delicate people. It is recommended in cardiac troubles, fever, rheumatic conditions and acute spreading affections.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "kalpasthana_ch05_v007-008",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 8,
+      "verse_label": "7-8",
+      "section": "Various preparations",
+      "sanskrit": "काले फलानि सङ्गृह्या तयोः शुष्काणि निक्षिपेत् ।\nतेषामन्तर्नखं मुष्टिं जर्जरीकृत्य भावयेत् ॥७॥\nमधुकस्य कषायेण कोविदारादिभिस्तथा।\nनिशि स्थितं विमृद्यैतल्लवणक्षौद्रसंयुतम्॥८॥\nपिबेत्तद्वमनं श्रेष्ठं पित्तश्लेष्मनिबर्हणम्।९।",
+      "transliteration": "kālē phalāni saṅgr̥hyā tayōḥ śuṣkāṇi nikṣipēt ।\ntēṣāmantarnakhaṁ muṣṭiṁ jarjarīkr̥tya bhāvayēt ॥7॥\nmadhukasya kaṣāyēṇa kōvidārādibhistathā।\nniśi sthitaṁ vimr̥dyaitallavaṇakṣaudrasaṁyutam॥8॥\npibēttadvamanaṁ śrēṣṭhaṁ pittaślēṣmanibarhaṇam।9।",
+      "transliteration_generated": false,
+      "english": "The fruit (seeds) of both types when mature and dry should be collected in proper time. They should be crushed in quantity as borne in closed fist (40 gm) and impregnated with the decoction of madhuka and kovidaradi drugs and kept there in for the whole night. In the next morning it should be pressed and added with salt and honey.",
+      "english_source": "carakaonline",
+      "english_alt": "The fruits of kurchi should be culled in their proper season aud should be dried and stored. A fistful of them should be crushed and soaked in the decoction of liquorice and the mountain ebony group of drugs, for a night. This should then be rubbed with rock-salt and honey and taken as a potion. This is a good emetic dose curative of Pitta and Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7-8"
+        ],
+        "wisdomlib": [
+          "7-8½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 61
+    },
+    {
+      "passage_id": "kalpasthana_ch05_v009-011",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 11,
+      "verse_label": "9-11",
+      "section": "Various preparations",
+      "sanskrit": "अष्टाहं पयसाऽऽर्केण तेषां चूर्णानि भावयेत्॥९॥\nजीवकस्य कषायेण ततः पाणितलं पिबेत्।\nफलजीमूतकेक्ष्वाकुजीवन्तीनां पृथक् तथा॥१०॥\nसर्षपाणां मधूकानां लवणस्याथवाऽम्बुना\nकृशरेणाथवा युक्तं विदध्याद्वमनं भिषक्॥११॥",
+      "transliteration": "aṣṭāhaṁ payasārkēṇa tēṣāṁ cūrṇāni bhāvayēt॥9॥\njīvakasya kaṣāyēṇa tataḥ pāṇitalaṁ pibēt।\nphalajīmūtakēkṣvākujīvantīnāṁ pr̥thak tathā॥10॥\nsarṣapāṇāṁ madhūkānāṁ lavaṇasyāthavā'mbunā\nkr̥śarēṇāthavā yuktaṁ vidadhyādvamanaṁ bhiṣak॥11॥",
+      "transliteration_generated": false,
+      "english": "This excellent emetic should be taken to eliminate pitta and kapha.\n\nThe powder of these seeds should be impregnated with latex of arka for eight days and then should be taken in quantity of 10 mg with decoction of jivaka.\n\nLikewise this may be taken with the decoction of madanaphala, jimutaka, ikshavaku and jivanti separately.\n\nThe powder may be taken with water of mustard, madhuka or salt. Or the physician may administer it as emetic mixed with krishara.",
+      "english_source": "carakaonline",
+      "english_alt": "The powder of the fruits should be impregnated for eight days in the milky exudation of mudar, and dose of one tola of this powder should be taken as potion with the decoction of Jivaka. In a similar manner, the decoction of the emetic nut, bristly luffa, bottle gourd, cork swallow wort, rape seed or mahwa may be used, or even water mixed with rock-salt. The powder of its seeds may be given mixed with kedgeree, for the purpose of emesis\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9-1",
+          "9-2",
+          "10",
+          "11"
+        ],
+        "wisdomlib": [
+          "9-11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 78
+    },
+    {
+      "passage_id": "kalpasthana_ch05_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nकषायैर्नव चूर्णैश्च पञ्चोक्ताः सलिलैस्त्रयः।\nएकश्च कृशरायां स्याद्योगास्तेऽष्टादश स्मृताः ॥१२॥",
+      "transliteration": "tatra ślōkaḥ-\nkaṣāyairnava cūrṇaiśca pañcōktāḥ salilaistrayaḥ।\nēkaśca kr̥śarāyāṁ syādyōgāstē'ṣṭādaśa smr̥tāḥ ॥12॥",
+      "transliteration_generated": false,
+      "english": "Now the summing up verse -\nNine preparations with decoction, five with powder, three with waters and one with krishara - thus total eighteen formulations have been said.",
+      "english_source": "carakaonline",
+      "english_alt": "Nine preparations of decoctions, five of powders, three in water and one in kedgeree-thus in all, eighteen preparations have been described of kurchi.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 28
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "5",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृतेऽप्राप्ते दृढबलसम्पूरिते\nकल्पस्थाने वत्सककल्पो नाम पञ्चमोऽध्यायः॥५॥",
+      "english": "Thus ends the fifth chapter on pharmaceutical preparations of vatsaka in Kalpa Sthana in the treatise composed by Agnivesha, redacted by Charaka and reconstructed by Dridhabala as it was not available.\nFig. 1 Holarrhena antidysenterica Linn. and its fruit\nFig. 2 Wrightia tinctoria R. Br. and its fruit"
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "5",
+      "sanskrit": null,
+      "english": "Thus in the Section on Pharmaceutics in the treatise compiled by Agnivesha and revised by Caraka, the fifth chapter entitled 'The Pharmaceutics of Kurchi [vatsaka-kalpa]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 8,
+    "verses": 12,
+    "both_english": 8,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 8,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 272,
+    "words_english_alt": 319
+  }
+}

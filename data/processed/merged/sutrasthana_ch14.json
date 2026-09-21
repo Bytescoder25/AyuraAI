@@ -1,0 +1,1073 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 14,
+  "chapter_slug": "sutrasthana_ch14",
+  "chapter_title_english": "Sudation Therapies",
+  "chapter_title_english_alt": "The Sudation Therapy (sveda)",
+  "chapter_title_sanskrit": "Sweda Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Sweda_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627524.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Sudation Therapy (sveda)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627524.html",
+        "verses": 58
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch14_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः स्वेदाध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ svēdādhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Sweda\"(sudation). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Sudation Procedure (sveda)\".\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 11
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v003-005",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 5,
+      "verse_label": "3-5",
+      "section": "Importance of swedana",
+      "sanskrit": "अतः स्वेदाः प्रवक्ष्यन्ते यैर्यथावत्प्रयोजितैः।\nस्वेदसाध्याः प्रशाम्यन्ति गदा वातकफात्मकाः॥३॥\nस्नेहपूर्वं प्रयुक्तेन स्वेदेनावजितेऽनिले।\nपुरीषमूत्ररेतांसि न सज्जन्ति कथञ्चन॥४॥\nशुष्काण्यपि हि काष्ठानि स्नेहस्वेदोपपादनैः।\nनमयन्ति यथान्यायं किं पुनर्जीवतो नरान्॥५॥",
+      "transliteration": "ataḥ svēdāḥ pravakṣyantē yairyathāvatprayōjitaiḥ।\nsvēdasādhyāḥ praśāmyanti gadā vātakaphātmakāḥ॥3॥\nsnēhapūrvaṁ prayuktēna svēdēnāvajitē'nilē।\npurīṣamūtrarētāṁsi na sajjanti kathañcana॥4॥\nśuṣkāṇyapi hi kāṣṭhāni snēhasvēdōpapādanaiḥ।\nnamayanti yathānyāyaṁ kiṁ punarjīvatō narān॥5॥",
+      "transliteration_generated": false,
+      "english": "Now the various techniques of sudation will be explained. A well administered sudation cures various disorders of vata and kapha origin, provided they have been identified among a set of diseases that are curable by inducing sweat. Administering sudation, especially after oleation, controls vata and prevents clogging of feces, urine as well as semen. If oleation and sudation could soften dried out timber, then why not a human being?",
+      "english_source": "carakaonline",
+      "english_alt": "Now we shall describe the various sudation procedures (sveda) which, if properly administered, alleviate such diseases of Vata and Kapha as are amenable to the sudation therapy.\n\nIf the morbid Vata in a man is corrected by oleation procedure preceded by oleation, his urine, semen and feces do not get inspissated.\n\nEven dry inanimate sticks, treated with oiling and sweating, become soft and elastic. The same principle applies with\" even greater force to animate human bodies.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-5"
+        ],
+        "wisdomlib": [
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 69
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Scope of Swedana",
+      "sanskrit": "रोगर्तुव्याधितापेक्षो नात्युष्णोऽतिमृदुर्न च।\nद्रव्यवान् कल्पितो देशे स्वेदः कार्यकरो मतः॥६॥",
+      "transliteration": "rōgartuvyādhitāpēkṣō nātyuṣṇō'timr̥durna ca।\ndravyavān kalpitō dēśē svēdaḥ kāryakarō mataḥ॥6॥",
+      "transliteration_generated": false,
+      "english": "Sudation that is neither too hot (and unbearable) nor too mild (and insufficient), administered with suitable drugs and applied as per the disease condition, season and the diseased person in specific, at the affected and the indicated body part, is indeed effective.",
+      "english_source": "carakaonline",
+      "english_alt": "That sudation (sveda) is considered efficacious, which is well contrived, well-medicated and which is neither too hot nor too mild, and applied to the proper region with due consideration to the disease, season and vitality of the patient.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 42
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v007-008",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 8,
+      "verse_label": "7-8",
+      "section": "Scope of Swedana",
+      "sanskrit": "व्याधौ शीते शरीरे च महान् स्वेदो महाबले।\nदुर्बले दुर्बलः स्वेदो मध्यमे मध्यमो हितः॥७॥\nवातश्लेष्मणि वाते वा कफे वा स्वेद इष्यते।\nस्निग्धरूक्षस्तथा स्निग्धो रूक्षश्चाप्युपकल्पितः॥८॥",
+      "transliteration": "vyādhau śītē śarīrē ca mahān svēdō mahābalē।\ndurbalē durbalaḥ svēdō madhyamē madhyamō hitaḥ॥7॥\nvātaślēṣmaṇi vātē vā kaphē vā svēda iṣyatē।\nsnigdharūkṣastathā snigdhō rūkṣaścāpyupakalpitaḥ॥8॥",
+      "transliteration_generated": false,
+      "english": "Strong fomentation is indicated in a physically strong patient with severe illness in an extreme cold climate. In a weak person, mild fomentation and in a moderately strong patient, moderate fomentation is preferred. In vatakapha, vata or kapha-dominant, sudation technique is to be applied with the help of unctuous and dry agents, only unctuous agents or only dry agents respectively.",
+      "english_source": "carakaonline",
+      "english_alt": "Where the vitality of the patient and the condition of morbidity are very great and the season is very old, the maximum dose of sudation should be administered. Where these conditions are low, the dose should be minimum; where they are moderate, the dose should be moderate.\n\nSudation (sveda) is indicated in disorders of Vata-cum-Kapha or of Vata or Kapha. It should be prescribed unctuous-cum-dry, unctuous and dry respectively in the above conditions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7-8"
+        ],
+        "wisdomlib": [
+          "7",
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 60
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Mode of swedana as per site of dosha",
+      "sanskrit": "आमाशयगते वाते कफे पक्वाशयाश्रिते।\nरूक्षपूर्वो हितः स्वेदः स्नेहपूर्वस्तथैव च॥९॥",
+      "transliteration": "āmāśayagatē vātē kaphē pakvāśayāśritē।\nrūkṣapūrvō hitaḥ svēdaḥ snēhapūrvastathaiva ca॥9॥",
+      "transliteration_generated": false,
+      "english": "When vata is located at the site of ama (amashaya or stomach), sudation is administered with dry agents and when kapha is located in the site of pakva (pakwashaya,or colon), sudation is initiated with unctuous agents.",
+      "english_source": "carakaonline",
+      "english_alt": "When Vata is localized in the stomach and Kapha is accumulated in the colon, the procedure of sudation in the first case should begin with the dry type and in the second with the unctuous type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Sensitive body parts for swedana",
+      "sanskrit": "वृषणौ हृदयं दृष्टी स्वेदयेन्मृदु नैव वा।\nमध्यमं वङ्क्षणौ शेषमङ्गावयवमिष्टतः॥१०॥",
+      "transliteration": "vr̥ṣaṇau hr̥dayaṁ dr̥ṣṭī svēdayēnmr̥du naiva vā।\nmadhyamaṁ vaṅkṣaṇau śēṣamaṅgāvayavamiṣṭataḥ॥10॥",
+      "transliteration_generated": false,
+      "english": "In the sensitive areas of testicles, precordium and eyes, sudation is not done or done very gently. Moderate sudation may be applied in the area of groins. In other parts of the body, sudation is done as desired.",
+      "english_source": "carakaonline",
+      "english_alt": "The testes, heart and eyes should be sweated mildly or not at all. The groins should be sweated moderately and the rest of the bodyparts as required.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Pre-sudation care",
+      "sanskrit": "सुशुद्धैर्नक्तकैः पिण्ड्या गोधूमानामथापि वा।\nपद्मोत्पलपलाशैर्वा स्वेद्यः संवृत्य चक्षुषी॥११॥",
+      "transliteration": "Suśuddhairnaktakaiḥ piṇḍyā gōdhūmānāmathāpi vā।\npadmōtpalapalāśairvā svēdyaḥ saṁvr̥tya cakṣuṣī॥11॥",
+      "transliteration_generated": false,
+      "english": "Before starting sudation, eyes should be closed and covered with very clean cloth or bolus of wet wheat powder or petals of lotus (Nelumbo nucifera) or white lotus (Nymphaea alba).",
+      "english_source": "carakaonline",
+      "english_alt": "A person while being sweated should have his eyes shielded with a clear piece of doth or wheat-dough or with the leaves of the lotus plant or of bengal kino.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Care during sudation therapy",
+      "sanskrit": "मुक्तावलीभिः शीताभिः शीतलैर्भाजनैरपि।\nजलार्द्रैर्जलजैर्हस्तैः स्विद्यतो हृदयं स्पृशेत्॥१२॥",
+      "transliteration": "muktāvalībhiḥ śītābhiḥ śītalairbhājanairapi।\njalārdrairjalajairhastaiḥ svidyatō hr̥dayaṁ spr̥śēt॥12॥",
+      "transliteration_generated": false,
+      "english": "While sudation is being administered, the precordial region should be frequently touched with a string of cool pearls or cold vessels or wet lotuses or even with wet hands.",
+      "english_source": "carakaonline",
+      "english_alt": "Cool strings of pearls, cool vessels, wet lotuses or wet hands should be applied to the cardiac region of the person who is being sweated.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Indications for stopping sudation",
+      "sanskrit": "शीतशूलव्युपरमे स्तम्भगौरवनिग्रहे।\nसञ्जाते मार्दवे स्वेदे स्वेदनाद्विरतिर्मता॥१३॥",
+      "transliteration": "śītaśūlavyuparamē stambhagauravanigrahē।\nsañjātē mārdavē svēdē svēdanādviratirmatā॥13॥",
+      "transliteration_generated": false,
+      "english": "It is indicated that sudation procedure should be stopped when the patient is relieved from feeling cold, pain, stiffness, heaviness and feels softness in the body.",
+      "english_source": "carakaonline",
+      "english_alt": "The cessation of the sudation procedure is advised when the cold and the colicky pain have ceased, stiffness and heaviness of body have disappeared and softness and perspiration have set in.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.57,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v014-015",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 15,
+      "verse_label": "14-15",
+      "section": "Signs of over-sudation and its treatment",
+      "sanskrit": "पित्तप्रकोपो मूर्च्छा च शरीरसदनं तृषा।\nदाहः स्वराङ्गदौर्बल्यमतिस्विन्नस्य लक्षणम्॥१४॥\nउक्तस्तस्याशितीये यो ग्रैष्मिकः सर्वशो विधिः।\nसोऽतिस्विन्नस्य कर्तव्यो मधुरः स्निग्धशीतलः॥१५॥",
+      "transliteration": "pittaprakōpō mūrcchā ca śarīrasadanaṁ tr̥ṣā।\ndāhaḥ svarāṅgadaurbalyamatisvinnasya lakṣaṇam॥14॥\nuktastasyāśitīyē yō graiṣmikaḥ sarvaśō vidhiḥ।\nsō'tisvinnasya kartavyō madhuraḥ snigdhaśītalaḥ॥15॥",
+      "transliteration_generated": false,
+      "english": "The symptoms of oversudation include aggravation of pitta, fainting, generalized fatigue, thirst, burning sensation, low or weak voice, and weakness of limbs. In oversudation the entire regimen explained for summer season in Tasyashiteeya chapter, and consuming food articles that are sweet, unctuous and cool is to be followed.",
+      "english_source": "carakaonline",
+      "english_alt": "The symptoms of over-sudation are provocation of pitta, fainting, prostration of body, thirst, burning, weakness of voice and limbs-\n\nAll the treatment advised in disorders due to excessive heat of summer, in the chapter on \"Seasonal Dietary\", is to be given in condition of over-sudation, viz., the sweet, the unctuous and the cooling medications.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14-15"
+        ],
+        "wisdomlib": [
+          "14",
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 48
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v016-019",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 19,
+      "verse_label": "16-19",
+      "section": "Contra-indications of swedana",
+      "sanskrit": "कषायमद्यनित्यानां गर्भिण्या रक्तपित्तिनाम्।\nपित्तिनां सातिसाराणां रूक्षाणां मधुमेहिनाम्॥१६॥\nविदग्धभ्रष्टब्रध्नानां विषमद्यविकारिणाम्।\nश्रान्तानां नष्टसञ्ज्ञानां स्थूलानां पित्तमेहिनाम्॥१७॥\nतृष्यतां क्षुधितानां च क्रुद्धानां शोचतामपि।\nकामल्युदरिणां चैव क्षतानामाढ्यरोगिणाम्॥१८॥\nदुर्बलातिविशुष्काणामुपक्षीणौजसां तथा।\nभिषक् तैमिरिकाणां च न स्वेदमवतारयेत्॥१९॥",
+      "transliteration": "kaṣāyamadyanityānāṁ garbhiṇyā raktapittinām।\npittināṁ sātisārāṇāṁ rūkṣāṇāṁ madhumēhinām॥16॥\nvidagdhabhraṣṭabradhnānāṁ viṣamadyavikāriṇām।\nśrāntānāṁ naṣṭasañjñānāṁ sthūlānāṁ pittamēhinām॥17॥\ntr̥ṣyatāṁ kṣudhitānāṁ ca kruddhānāṁ śōcatāmapi।\nkāmalyudariṇāṁ caiva kṣatānāmāḍhyarōgiṇām॥18॥\ndurbalātiviśuṣkāṇāmupakṣīṇaujasāṁ tathā।\nbhiṣak taimirikāṇāṁ ca na svēdamavatārayēt॥19॥",
+      "transliteration_generated": false,
+      "english": "The physician should be aware that sudation is contraindicated in those who regularly consume astringents and alcohol, in pregnant women, persons with bleeding disorders, individuals with pitta predominance, those who are suffering from diarrhoea and sicca, patients with diabetes mellitus, inflamed colon, prolapsed rectum, in toxic conditions, fatigued, unconscious, obese, pitta-predominant diabetics, individuals having thirst, hunger, anger, depression, jaundice, ascitis, injured, rheumatoid diseases, weakness, extremely emaciated, highly immune compromised and those who often suffer from blackouts.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician should not administer sudation to addicts to astringent wines, to the gravida, to persons suffering from hemothermia, to persons of pitta-habitus suffering- from diarrhea, to those whose body fluid has been diminished, to those who suffer from glycosuria, to persons with sloughing or prolapsed rectum, to persons suffering from toxicosis or alcoholism, persons who are fatigued or unconscious or are obese, or who suffer from urinary anomalies due to Pitta, or from thirst, hunger, anger, grief and jaundice, and to those who suffer from abdominal diseases, helcosis, rheumatic troubles, debility, excessive dehydration, diminution of vitality or faintness.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16-19"
+        ],
+        "wisdomlib": [
+          "16-19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 76
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v020-024",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 24,
+      "verse_label": "20-24",
+      "section": "Indications of swedana",
+      "sanskrit": "प्रतिश्याये च कासे च हिक्काश्वासेष्वलाघवे।\nकर्णमन्याशिरःशूले स्वरभेदे गलग्रहे॥२०॥\nअर्दितैकाङ्गसर्वाङ्गपक्षाघाते विनामके।\nकोष्ठानाहविबन्धेषु मूत्राघाते विजृम्भके॥२१॥\nपार्श्वपृष्ठकटीकुक्षिसङ्ग्रहे गृध्रसीषु च।\nमूत्रकृच्छ्रे महत्त्वे च मुष्कयोरङ्गमर्दके॥२२॥\nपादजानूरुजङ्घार्तिसङ्ग्रहे श्वयथावपि।\nखल्लीष्वामेषु शीते च वेपथौ वातकण्टके॥२३॥\nसङ्कोचायामशूलेषु स्तम्भगौरवसुप्तिषु ।\nसर्वाङ्गेषु विकारेषु स्वेदनं हितमुच्यते॥२४॥",
+      "transliteration": "pratiśyāyē ca kāsē ca hikkāśvāsēṣvalāghavē।\nkarṇamanyāśiraḥśūlē svarabhēdē galagrahē॥20॥\narditaikāṅgasarvāṅgapakṣāghātē vināmakē।\nkōṣṭhānāhavibandhēṣu mūtrāghātē vijr̥mbhakē॥21॥\npārśvapr̥ṣṭhakaṭīkukṣisaṅgrahē gr̥dhrasīṣu ca।\nmūtrakr̥cchrē mahattvē ca muṣkayōraṅgamardakē॥22॥\npādajānūrujaṅghārtisaṅgrahē śvayathāvapi।\nkhallīṣvāmēṣu śītē ca vēpathau vātakaṇṭakē॥23॥\nsaṅkōcāyāmaśūlēṣu stambhagauravasuptiṣu ।\nsarvāṅgēṣu vikārēṣu svēdanaṁ hitamucyatē॥24॥",
+      "transliteration_generated": false,
+      "english": "It is said that swedana is useful in rhinitis, cough, hiccups, breathing difficulties, heaviness of body, earache, headache, cervical pain, hoarseness of voice, choking sensation of throat, facial palsy, monoplegia, quadriplegia, hemiplegia, prostrated postures, abdominal flatulence, constipation, urinary retention, excessive yawning, stiffness of flanks, dorsum, lumbar and abdomen, sciatica, dysuria, scrotal enlargement, body ache, pain and stiffness of dorsum of foot, knee, thigh and calf, edema, severely painful radiculopathy, indigestion, chills and shivering, subluxation of ankle, contractures, convulsions, colicky pains, stiffness, heaviness and numbness, and such disorders anywhere in the body.",
+      "english_source": "carakaonline",
+      "english_alt": "Sudation (sveda) is considered beneficial in coryza, cough, hiccup, dyspnea, heaviness of body, aching pain in the ear, neck and head, cacophonia, throatspasm, facial paralysis, paralysis of one limb or the entire body or hemiplegia or in flexures of the body, in distension of the abdomen, constipation and suppression of urine, pendiculation, stiffness of the sides, body, back, waist and abdomen; in sciatica dysuria enlargement of scrotum body-aches, pain and stiffness of feet knee, thigh and calves in edema, in neuralgia of upper and lower extremities, in disorders of chyme, in chills, tremors, ortho-arthritis, in contractions or extensions, colicky pain, in stiffness, heaviness, numbness and in diseases affecting the whole body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20-24"
+        ],
+        "wisdomlib": [
+          "20-24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 91
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v025-027",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 27,
+      "verse_label": "25-27",
+      "section": "Swedana dravya (material for sudation)",
+      "sanskrit": "तिलमाषकुलत्थाम्लघृततैलामिषौदनैः।\nपायसैः कृशरैर्मांसैः पिण्डस्वेदं प्रयोजयेत्॥२५॥\nगोखरोष्ट्रवराहाश्वशकृद्भिः सतुषैर्यवैः।\nसिकतापांशुपाषाणकरीषायसपूटकैः॥२६॥\nश्लैष्मिकान् स्वेदयेत् पूर्वैर्वातिकान् समुपाचरेत्।\nद्रव्याण्येतानि शस्यन्ते यथास्वं प्रस्तरेष्वपि॥२७॥",
+      "transliteration": "tilamāṣakulatthāmlaghr̥tatailāmiṣaudanaiḥ।\npāyasaiḥ kr̥śarairmāṁsaiḥ piṇḍasvēdaṁ prayōjayēt॥25॥\ngōkharōṣṭravarāhāśvaśakr̥dbhiḥ satuṣairyavaiḥ।\nsikatāpāṁśupāṣāṇakarīṣāyasapūṭakaiḥ॥26॥\nślaiṣmikān svēdayēt pūrvairvātikān samupācarēt।\ndravyāṇyētāni śasyantē yathāsvaṁ prastarēṣvapi॥27॥",
+      "transliteration_generated": false,
+      "english": "Fomentation bolus prepared with tila (Sesamum indicum Linn.), masha (Phaseolus radiates Linn.), kulatha (Dolichos biflorus Linn.), sour preparations, ghee, oil, meat, boiled rice (odana), sweet porridge (payasa), boiled mixture of cereals and legumes (krishara) and flesh, feces of cow, ass, camel, pig and horse along with barley grains with chaff, sand, dust, stone, dried cow dung and iron powder is effective for fomentation in the cases of kapha and vata related diseases. These articles may also be used for fomentation using a hot stone (prastara sweda).",
+      "english_source": "carakaonline",
+      "english_alt": "The lumps for sudation (sveda) should be made of til black gram, horse-gram, acid substances, ghee, oil, meat and cooked rice, milk-pudding, kedgeree or flesh; or they may also be made of the excrements of cow, ass, camel, hog and horse, or of unhusked barley, sand, earth, stone, dry dung and iron powder. The first group is used for persons of the Vata habitus, while the second for those of Kapha habitus. The same articles are recommended to be used as required in hot-bed sudation too.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25-27"
+        ],
+        "wisdomlib": [
+          "25-27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 86
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v028-028",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_label": "28",
+      "section": "Preparation for comfortable sudation",
+      "sanskrit": "भूगृहेषु च जेन्ताकेषूष्णगर्भगृहेषु च।\nविधूमाङ्गारतप्तेषु स्वभ्यक्तः स्विद्यते सुखम्॥२८॥",
+      "transliteration": "bhūgr̥hēṣu ca jēntākēṣūṣṇagarbhagr̥hēṣu ca।\nvidhūmāṅgārataptēṣu svabhyaktaḥ svidyatē sukham॥28॥",
+      "transliteration_generated": false,
+      "english": "To get a comfortable sudation experience, the patient should have oil applied to his body and then exposed to some heat in an underground cellar (jentaka) type room, or a warm enclosed room that is heated with firebrands and is devoid of smoke.",
+      "english_source": "carakaonline",
+      "english_alt": "In the sudation-cellar, in the hothouse sudatorium, in warm enclosed central rooms, the person who is well anointed will sweat easily by the smokeless heat of live-coals.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28"
+        ],
+        "wisdomlib": [
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v029-033",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 33,
+      "verse_label": "29-33",
+      "section": "Decoctions for nadi sweda (tubular fomentation)",
+      "sanskrit": "ग्राम्यानूपौदकं मांसं पयो बस्तशिरस्तथा।\nवराहमध्यपित्तासृक् स्नेहवत्तिलतण्डुलाः॥२९॥\nइत्येतानि समुत्क्वाथ्य नाडीस्वेदं प्रयोजयेत्।\nदेशकालविभागज्ञो युक्त्यपेक्षो भिषक्तमः॥३०॥\nवारुणामृतकैरण्डशिग्रुमूलकसर्षपैः।\nवासावंशकरञ्जार्कपत्रैरश्मन्तकस्य च॥३१॥\nशोभाञ्जनकसैरेयमालतीसुरसार्जकैः ।\nपत्रैरुत्क्वाथ्य सलिलं नाडीस्वेदं प्रयोजयेत्॥३२॥\nभूतीकपञ्चमूलाभ्यां सुरया दधिमस्तुना।\nमूत्रैरम्लैश्च सस्नेहैर्नाडीस्वेदं प्रयोजयेत्॥३३॥",
+      "transliteration": "grāmyānūpaudakaṁ māṁsaṁ payō bastaśirastathā।\nvarāhamadhyapittāsr̥k snēhavattilataṇḍulāḥ॥29॥\nityētāni samutkvāthya nāḍīsvēdaṁ prayōjayēt।\ndēśakālavibhāgajñō yuktyapēkṣō bhiṣaktamaḥ॥30॥\nvāruṇāmr̥takairaṇḍaśigrumūlakasarṣapaiḥ।\nvāsāvaṁśakarañjārkapatrairaśmantakasya ca॥31॥\nśōbhāñjanakasairēyamālatīsurasārjakaiḥ ।\npatrairutkvāthya salilaṁ nāḍīsvēdaṁ prayōjayēt॥32॥\nbhūtīkapañcamūlābhyāṁ surayā dadhimastunā।\nmūtrairamlaiśca sasnēhairnāḍīsvēdaṁ prayōjayēt॥33॥",
+      "transliteration_generated": false,
+      "english": "Proper decoctions may be prepared out of flesh of domesticated, marshy or aquatic animals, milk, head of goat, blood, bile and flesh of pig, unctuous substances like sesame seeds and cereals, and tubular fomentation may be applied appropriately by an expert physician, considering variations in geography and season. Tubular fomentation can also be done with decoctions of leaves of varuna (Crataeva religiosa Forst.), amritaka (Tinospora cordifolia), eranda (Ricinus communis), shigru (Moringa oleifera), mulaka (Raphanus sativus), sarshapa (Brassica nigra), vasa (Adathoda vasica), vamsha (Bambusa arundinacea), karanja (Pongamia pinnata), arka (Calotropis gigantea), ashmantaka (Bauhinia racemosa), sobhanjana (variety of shigru), saireya (Barleria prionitis), malati (Jasminum grandiflorum), surasa (Ocimum sanctum), and arjaka (Ocimum gratissimum).",
+      "english_source": "carakaonline",
+      "english_alt": "The flesh of domestic, wetland and aquatic animals, milk, the head of a goat, the trunk, bile and blood of a hog, unctuous articles, til and rice-these should the wise physician, who is conversant with the nature of clime and season, make use of, in the right manner after they are well decocted, in kettle sudation.\n\nBy decocting in water, three leaved caper, guducb, castor oil plant, drumstick, garden radish, rape-seeds, leaves of vasaka, bamboo, indian beech, leaves of mudar, heart-leaved fig seeds of drumstick, common yellow nail dye, arabian jasmine, holy basil, and shrubby basil, the kettle sudation should be carried out.\n\nBishop's weed, penta-radices, whey, urines, sour drugs and unctuous articles should be used in kettle sudation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29-33"
+        ],
+        "wisdomlib": [
+          "29-30",
+          "31-32",
+          "33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 110
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v034-034",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 34,
+      "verse_label": "34",
+      "section": "Material for avagaha sweda (tub fomentation)",
+      "sanskrit": "एत एव च निर्यूहाः प्रयोज्या जलकोष्ठके।\nस्वेदनार्थं घृतक्षीरतैलकोष्ठांश्च कारयेत्॥३४॥",
+      "transliteration": "ēta ēva ca niryūhāḥ prayōjyā jalakōṣṭhakē।\nsvēdanārthaṁ ghr̥takṣīratailakōṣṭhāṁśca kārayēt॥34॥",
+      "transliteration_generated": false,
+      "english": "These same decoctions can be used in a water tub for fomentation. In a similar manner, ghee, milk, and sesame oil may also be used in tub fomentation.",
+      "english_source": "carakaonline",
+      "english_alt": "These very decoctions i. e. the three mentioned above, may be used in preparing the tub-bath sudation. Ghee, milk or oil may also be used in the tub intended for bath-sudation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34"
+        ],
+        "wisdomlib": [
+          "34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v035-037",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 37,
+      "verse_label": "35-37",
+      "section": "Material for upanaha sweda (poultice fomentation)",
+      "sanskrit": "गोधूमशकलैश्चूर्णैर्यवानामम्लसंयुतैः।\nसस्नेहकिण्वलवणैरुपनाहः प्रशस्यते॥३५॥\nगन्धैः सुरायाः किण्वेन जीवन्त्या शतपुष्पया।\nउमया कुष्ठतैलाभ्यां युक्तया चोपनाहयेत्॥३६॥\nचर्मभिश्चोपनद्धव्यः सलोमभिरपूतिभिः।\nउष्णवीर्यैरलाभे तु कौशेयाविकशाटकैः॥३७॥",
+      "transliteration": "gōdhūmaśakalaiścūrṇairyavānāmamlasaṁyutaiḥ।\nsasnēhakiṇvalavaṇairupanāhaḥ praśasyatē॥35॥\ngandhaiḥ surāyāḥ kiṇvēna jīvantyā śatapuṣpayā।\numayā kuṣṭhatailābhyāṁ yuktayā cōpanāhayēt॥36॥\ncarmabhiścōpanaddhavyaḥ salōmabhirapūtibhiḥ।\nuṣṇavīryairalābhē tu kauśēyāvikaśāṭakaiḥ॥37॥",
+      "transliteration_generated": false,
+      "english": "Non-putrefied hairy leather of hot potency animals should be used as a bandage when using poultice. In case of non availability, silk or woolen blanket can also be used.\nPoultice for fomentation can be prepared with wheat powder and/or barley flour mixed with sour preparations, oily substances, yeast, and salt. Poultice can also be logically prepared with aromatic drugs, jivanti (Leptandenia reticulata), shatapushpa (Foeniculum vulgare), uma (Linum usitatissimum), and kushta (Saussurea lappa) mixed with oil.",
+      "english_source": "carakaonline",
+      "english_alt": "Broken wheat, barley flour mixed with sour drugs, oleous articles, yeast and salt are recommended in poultice sudation.\n\nFragrant articles, Sura-yeast, cork swallow wort, dill seeds, linseed, and costus, combined with oil, should be used in poultice sudation.\n\nThe poultice should be covered with a hide, containing hair and free from bad smell and of a hot potency. If such is not available, silk or woollen cloth may be used instead.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35-37"
+        ],
+        "wisdomlib": [
+          "35",
+          "36",
+          "37"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 75
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v038-038",
+      "pada": null,
+      "verse_start": 38,
+      "verse_end": 38,
+      "verse_label": "38",
+      "section": "Material for upanaha sweda (poultice fomentation)",
+      "sanskrit": "रात्रौ बद्धं दिवा मुञ्चेन्मुञ्चेद्रात्रौ दिवा कृतम्।\nविदाहपरिहारार्थं, स्यात् प्रकर्षस्तु शीतले॥३८॥",
+      "transliteration": "rātrau baddhaṁ divā muñcēnmuñcēdrātrau divā kr̥tam।\nvidāhaparihārārthaṁ, syāt prakarṣastu śītalē॥38॥",
+      "transliteration_generated": false,
+      "english": "To prevent burning sensations, the bandage applied at night should be removed in the morning and the one applied during the day should be removed at night. The duration of bandage application may be prolonged in cold weather.",
+      "english_source": "carakaonline",
+      "english_alt": "If poultice is applied in the night it should be removed the next day, and if applied in the day, it should be removed the same night for preventing the irritation of the skin. The period of application of the poultice may be prolonged in the cold season.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "38"
+        ],
+        "wisdomlib": [
+          "38"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v039-040",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 40,
+      "verse_label": "39-40",
+      "section": "Thirteen types of sweda",
+      "sanskrit": "सङ्करः प्रस्तरो नाडी परिषेकोऽवगाहनम्।\nजेन्ताकोऽश्मघनः कर्षूः कुटी भूः कुम्भिकैव च॥३९॥\nकूपो होलाक इत्येते स्वेदयन्ति त्रयोदश।\nतान् यथावत् प्रवक्ष्यामि सर्वानेवानुपूर्वशः॥४०॥",
+      "transliteration": "saṅkaraḥ prastarō nāḍī pariṣēkō'vagāhanam।\njēntākō'śmaghanaḥ karṣūḥ kuṭī bhūḥ kumbhikaiva ca॥39॥\nkūpō hōlāka ityētē svēdayanti trayōdaśa।\ntān yathāvat pravakṣyāmi sarvānēvānupūrvaśaḥ॥40॥",
+      "transliteration_generated": false,
+      "english": "Thirteen varieties of fomentation are sankara, prastara, nadi, parisheka, avagahana, jentaka, ashmaghna, karshu, kuti, bhu, kumbhika, kupa, and holaka. They are further detailed accordingly in the same sequence.",
+      "english_source": "carakaonline",
+      "english_alt": "Mixed fomentation, hotbed sudation, steam-kettle sudation, affusion-sudation, bath-sudation, Jentaka or hot house sudation, stone bed sudation, trench sudation, cabin sudation, ground-bed sudation, pitcher-bed sudation, pit-sudation and under-bed sudation-these are the thirteen varieties of sudation procedure. I shall describe all of them in detail in due order.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39-40"
+        ],
+        "wisdomlib": [
+          "39-40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v041-041",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 41,
+      "verse_label": "41",
+      "section": "Sankara sweda (bolus fomentation)",
+      "sanskrit": "तत्र वस्त्रान्तरितैरवस्त्रान्तरितैर्वा पिण्डैर्यथोक्तैरुपस्वेदनं सङ्करस्वेद इति विद्यात्॥४१॥",
+      "transliteration": "tatra vastrāntaritairavastrāntaritairvā piṇḍairyathōktairupasvēdanaṁ saṅkarasvēda iti vidyāt॥41॥",
+      "transliteration_generated": false,
+      "english": "Fomentation by means of bolus containing prescribed drugs with or without being wrapped with clothes is termed as sankarasweda.",
+      "english_source": "carakaonline",
+      "english_alt": "That should be known as the mixed (dry-cum-unctuous) local sudation which is carried out with the lumps prepared of articles mentioned above, either wrapped in a cloth or unwrapped.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41"
+        ],
+        "wisdomlib": [
+          "41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.08,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v042-042",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 42,
+      "verse_label": "42",
+      "section": "Prastara sweda (lying on a medicinal mattress)",
+      "sanskrit": "शूकशमीधान्यपुलाकानां वेशवारपायसकृशरोत्कारिकादीनां वा प्रस्तरे कौशेयाविकोत्तरप्रच्छदेपञ्चाङ्गुलोरुबूकार्कपत्रप्रच्छदे वास्वभ्यक्तसर्वगात्रस्य शयानस्योपस्वेदनं प्रस्तरस्वेद इति विद्यात्॥४२॥",
+      "transliteration": "śūkaśamīdhānyapulākānāṁ vēśavārapāyasakr̥śarōtkārikādīnāṁ vā prastarēkauśēyāvikōttarapracchadēpañcāṅgulōrubūkārkapatrapracchadē vā svabhyaktasarvagātrasyaśayānasyōpasvēdanaṁ prastarasvēda iti vidyāt॥42॥",
+      "transliteration_generated": false,
+      "english": "The fomentation technique involving an individual with oil properly applied all over his/her body, lying down on a mattress prepared with corn, pulse and pulaka (type of grain), or steamed boneless meat (vesavara), sweet porridge, boiled mixture of pulses and cereals (krishara), and pudding cake (utkarika), covered with silk, woolen pieces or leaves of panchangula (Ricinus communis), urubuka (variety of the same plant) and arka (Calotropis gigantean, is termed as prastara sweda.",
+      "english_source": "carakaonline",
+      "english_alt": "The bed should be spread either with corn, pulse and Pulaka grain or Veshavara pudding, milk-pudding, kedgeree and pancake and covered with either a silk or woollen cloth or leaves of castor-oil plant or red castor-plant and mudar. Sudation carried out on the person well inuncted over the whole of his. body and made to lie on such a bed, is called the hot-bed sudation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42"
+        ],
+        "wisdomlib": [
+          "42"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 72
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v043-043",
+      "pada": null,
+      "verse_start": 43,
+      "verse_end": 43,
+      "verse_label": "43",
+      "section": "Nadi sweda (tubular steam sudation)",
+      "sanskrit": "स्वेदनद्रव्याणां पुनर्मूलफलपत्रशुङ्गादीनां मृगशकुनपिशितशिरस्पदादीनामुष्णस्वभावानां वायथार्हमम्ललवणस्नेहोपसंहितानां मूत्रक्षीरादीनां वा कुम्भ्यां बाष्पमनुद्वमन्त्यामुत्क्वथितानां नाड्याशरेषीकावंशदलकरञ्जार्कपत्रान्यतमकृतया गजाग्रहस्तसंस्थानया व्यामदीर्घया व्यामार्धदीर्घया वाव्यामचतुर्भागाष्टभागमूलाग्रपरिणाहस्रोतसा सर्वतो वातहरपत्रसंवृतच्छिद्रया द्विस्त्रिर्वा विनामितयावातहरसिद्धस्नेहाभ्यक्तगात्रो बाष्पमुपहरेत्; बाष्पो ह्यनृजुगामी विहतचण्डवेगस्त्वचमविदहन् सुखं स्वेदयतीतिनाडीस्वेदः॥४३॥",
+      "transliteration": "svēdanadravyāṇāṁ punarmūlaphalapatraśuṅgādīnāṁmr̥gaśakunapiśitaśiraspadādīnāmuṣṇasvabhāvānāṁ vā yathārhamamlalavaṇasnēhōpasaṁhitānāṁmūtrakṣīrādīnāṁ vā kumbhyāṁ bāṣpamanudvamantyāmutkvathitānāṁ nāḍyāśarēṣīkāvaṁśadalakarañjārkapatrānyatamakr̥tayā gajāgrahastasaṁsthānayā vyāmadīrghayāvyāmārdhadīrghayā vā vyāmacaturbhāgāṣṭabhāgamūlāgrapariṇāhasrōtasā sarvatōvātaharapatrasaṁvr̥tacchidrayā dvistrirvā vināmitayā vātaharasiddhasnēhābhyaktagātrōbāṣpamupaharēt; bāṣpō hyanr̥jugāmī vihatacaṇḍavēgastvacamavidahan sukhaṁ svēdayatītināḍīsvēdaḥ॥43॥",
+      "transliteration_generated": false,
+      "english": "Drugs for fomentation like plant-based articles (roots, fruits, leaves, buds etc.) or animal-based articles (flesh and heads of animals and birds) are mixed up with sour, salt or unctuous substances and urine, milk, etc. and decocted in a pitcher in such a way that the vapor does not leak out. Then, a pipe made up of leaves of vamsha (Bambusa arundinacea Retz.), karanja (Pongamia pinnata Merr.) or arka (Calotropis gigantea) with its fore part having the shape of the trunk of an elephant is inserted into the pitcher. The pipe required should be of one vyama (91.44cm) or half a vyama (45.72 cm) length, with its circumference being one-fourth of a vyama (22.86 cm) in its proximal end, one-eighth of a vyama in the distal end, and curved twice or thrice. All the clefts in the pipe should be well covered with leaves that alleviate vata. The well-massaged patient should then get this steam through the curved pipe. Curvatures of the pipe help in lessening the intensity of steam and thus help in providing a comfortable fomentation experience. This fomentation technique is called nadi sweda.",
+      "english_source": "carakaonline",
+      "english_alt": "Take the articles indicated in sudation viz., the root, fruit, leaves, buds etc., of the vegetable group or the carved flesh and the head of birds and beasts of hot potency or of the animal group, and mixing them with sour, salt and unctuous articles as are necessary or with urine, milk and similar other articles, decoct them in a pot closing the lid tightly so as not to allow the steam to escape. Make a tube of the shape of the elephant's trunk with the leaves of either bamboo or leaves of indian beech or mudar. Its length should be one Vyama (6 feet) or half a Vyama (3 feet). Its circumference at the proximal end should be a fourth part of Vyama, while at the distal end an eighth part of Vyama; and throughout the entire length, it should be covered with leaves possessed of Vata-curing properties The tube should have two or three bends. The patient, having anointed himself with the unction prepared of Vata curing articles should inhale the steam from this apparatus. The steam, passing through the bends in a tortuous course, is deprived of its violence and without irritating the skin, it sweats the patient with ease. This inhalation is called the steam kettle sudation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "43"
+        ],
+        "wisdomlib": [
+          "43"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 185
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v044-044",
+      "pada": null,
+      "verse_start": 44,
+      "verse_end": 44,
+      "verse_label": "44",
+      "section": "Parisheka sweda (shower technique for fomentation)",
+      "sanskrit": "वातिकोत्तरवातिकानां पुनर्मूलादीनामुत्क्वाथैः सुखोष्णैः कुम्भीर्वर्षणिकाः प्रनाडीर्वा पूरयित्वा यथार्हसिद्धस्नेहाभ्यक्तगात्रंवस्त्रावच्छन्नं परिषेचयेदिति परिषेकः॥४४॥",
+      "transliteration": "vātikōttaravātikānāṁ punarmūlādīnāmutkvāthaiḥ sukhōṣṇaiḥ kumbhīrvarṣaṇikāḥ pranāḍīrvā pūrayitvāyathārhasiddhasnēhābhyaktagātraṁ vastrāvacchannaṁ pariṣēcayēditi pariṣēkaḥ॥44॥",
+      "transliteration_generated": false,
+      "english": "A fomentation technique that involves taking shower, using pitchers or vessels with holes at the bottom (varshanika) or pipes, filled with lukewarm decoctions of roots of drugs that alleviate isolated vata or vata-predominant disorders, after suitable application of oil over body parts covered with cloth, is termed as parisheka.",
+      "english_source": "carakaonline",
+      "english_alt": "The above-mentioned drugs, which are curative of Vata and which are beneficial in conditions where Vata is predominant, decocted to a degree of genial warmth, should be filled in and affused from a pot or a shower or a douche-can over a person anointed with properly medicated unctuous substances ar:d covered with a cloth. This is called the affusion sudation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "44"
+        ],
+        "wisdomlib": [
+          "44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v045-045",
+      "pada": null,
+      "verse_start": 45,
+      "verse_end": 45,
+      "verse_label": "45",
+      "section": "Avagaha sweda (tub fomentation)",
+      "sanskrit": "वातहरोत्क्वाथक्षीरतैलघृतपिशितरसोष्णसलिलकोष्ठकावगाहस्तु यथोक्त एवावगाहः॥४५॥",
+      "transliteration": "vātaharōtkvāthakṣīratailaghr̥tapiśitarasōṣṇasalilakōṣṭhakāvagāhastu yathōkta ēvāvagāhaḥ॥45।",
+      "transliteration_generated": false,
+      "english": "Fomentation by immersion in a tub filled up with vata alleviating decoctions, milk, oil, ghee, meat juices or hot water is termed as avagaha.",
+      "english_source": "carakaonline",
+      "english_alt": "Immersion in the decoction of substances curative of Vata, milk, oil, ghee, meat-juice and warm water is called the immersion or tub-bath sudation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "45"
+        ],
+        "wisdomlib": [
+          "45"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v046-046",
+      "pada": null,
+      "verse_start": 46,
+      "verse_end": 46,
+      "verse_label": "46",
+      "section": "Jentaka sweda (sudation therapy in room)",
+      "sanskrit": "अथ जेन्ताकं चिकीर्षुर्भूमिं परीक्षेत- तत्र पूर्वस्यां दिश्युत्तरस्यां वा गुणवति प्रशस्ते भूमिभागे कृष्णमधुरमृत्तिके सुवर्णमृत्तिकेवा परीवापपुष्करिण्यादीनां जलाशयानामन्यतमस्य कूले दक्षिणे पश्चिमे वा सूपतीर्थे समसुविभक्तभूमिभागे सप्ताष्टौवाऽरत्नीरुपक्रम्योदकात् प्राङ्मुखमुदङ्मुखं वाऽभिमुखतीर्थं कूटागारं कारयेत्, उत्सेधविस्तारतः परमरत्नीः षोडश, समन्तात्सुवृत्तं मृत्कर्मसम्पन्नमनेकवातायनम्; अस्य कूटागारस्यान्तः समन्ततो भित्तिमरत्निविस्तारोत्सेधां पिण्डिकांकारयेदाकपाटात्, मध्ये चास्य कूटागारस्य चतुष्किष्कुमात्रं पुरुषप्रमाणं मृन्मयं कन्दुसंस्थानंबहुसूक्ष्मच्छिद्रमङ्गारकोष्ठकस्तम्भं सपिधानं कारयेत्; तं च खादिराणामाश्वकर्णादीनां वा काष्ठानां पूरयित्वा प्रदीपयेत्; सयदा जानीयात् साधु दग्धानि काष्ठानि गतधूमान्यवतप्तं च केवलमग्निना तदग्निगृहं स्वेदयोग्येन चोष्मणा युक्तमिति,तत्रैनं पुरुषं वातहराभ्यक्तगात्रं वस्त्रावच्छन्नं प्रवेशयेत्, प्रवेशयंश्चैनमनुशिष्यात्- सौम्य! प्रविश कल्याणायारोग्याय चेति,प्रविश्य चैनां पिण्डिकामधिरुह्य पार्श्वापरपार्श्वाभ्यां यथासुखं शयीथाः, न च त्वया स्वेदमूर्च्छापरीतेनापि सता पिण्डिकैषाविमोक्तव्याऽऽप्राणोच्छ्वासात्, भ्रश्यमानो ह्यतः पिण्डिवकावकाशाद्द्वारमनधिगच्छन् स्वेदमूर्च्छापरीततया सद्यःप्राणाञ्जह्याः, तस्मात् पिण्डिकामेनां न कथञ्चन मुञ्चेथाः; त्वं यदा जानीयाः- विगताभिष्यन्दमात्मानंसम्यक्प्रस्रुतस्वेदपिच्छं सर्वस्रोतोविमुक्तं लघूभूतमपगतविबन्धस्तम्भसुप्तिवेदनागौरवमिति, ततस्तां पिण्डिकामनुसरन्द्वारं प्रपद्येथाः, निष्क्रम्य च न सहसा चक्षुषोः परिपालनार्थं शीतोदकमुपस्पृशेथाः, अपगतसन्तापक्लमस्तु मुहूर्तात् सुखोष्णेनवारिणा यथान्यायं परिषिक्तोऽश्नीयाः; इति जेन्ताकस्वेदः॥४६॥",
+      "transliteration": "atha jēntākaṁ cikīrṣurbhūmiṁ parīkṣēta- tatra pūrvasyāṁ diśyuttarasyāṁ vā guṇavati praśastēbhūmibhāgē kr̥ṣṇamadhuramr̥ttikē suvarṇamr̥ttikē vā parīvāpapuṣkariṇyādīnāṁ jalāśayānāmanyatamasyakūlē dakṣiṇē paścimē vā sūpatīrthē samasuvibhaktabhūmibhāgē saptāṣṭau vā'ratnīrupakramyōdakātprāṅmukhamudaṅmukhaṁ vā'bhimukhatīrthaṁ kūṭāgāraṁ kārayēt, utsēdhavistārataḥ paramaratnīḥṣōḍaśa, samantāt suvr̥ttaṁ mr̥tkarmasampannamanēkavātāyanam; asya kūṭāgārasyāntaḥ samantatōbhittimaratnivistārōtsēdhāṁ piṇḍikāṁ kārayēdākapāṭāt, madhyē cāsya kūṭāgārasya catuṣkiṣkumātraṁpuruṣapramāṇaṁ mr̥nmayaṁ kandusaṁsthānaṁ bahusūkṣmacchidramaṅgārakōṣṭhakastambhaṁsapidhānaṁ kārayēt; taṁ ca khādirāṇāmāśvakarṇādīnāṁ vā kāṣṭhānāṁ pūrayitvā pradīpayēt; sa yadājānīyāt sādhu dagdhāni kāṣṭhāni gatadhūmānyavataptaṁ ca kēvalamagninā tadagnigr̥haṁ svēdayōgyēnacōṣmaṇā yuktamiti, tatrainaṁ puruṣaṁ vātaharābhyaktagātraṁ vastrāvacchannaṁ pravēśayēt,pravēśayaṁścainamanuśiṣyāt- saumya! praviśa kalyāṇāyārōgyāya cēti, praviśya caināṁpiṇḍikāmadhiruhya pārśvāparapārśvābhyāṁ yathāsukhaṁ śayīthāḥ, na ca tvayā svēdamūrcchāparītēnāpisatā piṇḍikaiṣā vimōktavyāprāṇōcchvāsāt, bhraśyamānō hyataḥ piṇḍivakāvakāśāddvāramanadhigacchansvēdamūrcchāparītatayā sadyaḥ prāṇāñjahyāḥ, tasmāt piṇḍikāmēnāṁ na kathañcana muñcēthāḥ; tvaṁyadā jānīyāḥ- vigatābhiṣyandamātmānaṁ samyakprasrutasvēdapicchaṁ sarvasrōtōvimuktaṁlaghūbhūtamapagatavibandhastambhasuptivēdanāgauravamiti, tatastāṁ piṇḍikāmanusaran dvāraṁprapadyēthāḥ, niṣkramya ca na sahasā cakṣuṣōḥ paripālanārthaṁ śītōdakamupaspr̥śēthāḥ,apagatasantāpaklamastu muhūrtāt sukhōṣṇēna vāriṇā yathānyāyaṁ pariṣiktō'śnīyāḥ; itijēntākasvēdaḥ॥46॥",
+      "transliteration_generated": false,
+      "english": "Examine the land thoroughly before resorting to the jentaka type of fomentation. Construct a circular building facing east or north, with a pond in front and ensuring that the site is in the eastern or northern side of the village. The building should be situated at a distance of 7- 8 aratnis (320-365 cm) from the pond. The land should be fertile, plain, and black or golden in colour. The height and diameter of the building should be 16 aratni each. (731 cm) and should be circular (as mentioned earlier), well plastered with mud and with many windows. A bench having 1 aratni (approximately 45 cm) width and height should be prepared all around the wall up to the door. An oven of clay, with a lid and with many holes, of four hasta diameter, and of height equal to that of the individual should be prepared in the center of the room. This oven should be filled up with fuel of khadira (acacia catechu) and aswakarna (dipterocarpus alatus) and ignited. As the wooden fuel is properly burned and the room is wellheated with fire alone (i.e., devoid of any smoke), it should be understood as fit for sudation with heat. Then you request the patient,who is well massaged with oil prepared with vata alleviating drugs and covered with a cloth, to enter the room by saying \"Oh gentleman! Enter the room for the sake of your auspicious health. Go to the bench and lie down thereon, alternately changing sides comfortably, you should not leave the bench even if you feel fainting by severe sweating until you feel suffocated, otherwise on leaving you may not be able to reach the door and it may be fatal, do not leave the bench. As you feel yourself free from all clogging, with sticky sweat drained and all channels open, light and devoid of obstructions, stiffness, numbness, pain, and heaviness, you should then leave the bench and exit through the door. After coming out of that room, do not immediately apply cold water for the sake of your eyes. After one muhurta, as the heat and exertion subsides, you should bathe in lukewarm water and then eat a meal\". This is jentaka sweda.",
+      "english_source": "carakaonline",
+      "english_alt": "If one desires to administer the hot-house sudation, the place should be well selected, either on the eastern or the northern side. A pleasant and fertile piece of laud with black. sweet earth or golden colored soil should be selected. It must be on the bank of a pool, tank or reservoir of water having near to it a flight of steps on the southern or western side. A round chamber should be built on an even and well laid out plot with the frontage on its eastern or northern side, facing the water and about seven or eight cubits distant. Its height should be sixteen cubits at the most and the diameter also the same. It should be circular in shape. The walls and roof should be of earth and should be well plastered, leaving a number of air-holes.\n\nWithin this chamber, there must be built all around, excepting at the entrance, a platform one cubit in height and in breadth. In this chamber, must be constructed with earth, an oven of four spans' breadth and of a man's height, with a multiple of small holes and a lid on its top. It should then be filled with the sticks of catechu, sal and other similar kinds of wood, and ignited.\n\nWhen it is known that the wood is fully burnt away, and the smoke is gone and the hot house has been heated to the degree of right temperature required for the sudation (sveda), then, the person, anointed with Vata-curative substances and covered with a cloth, should be made to enter it.\n46-(4) While he enters, he should be told, \"Gentle one, enter for gaining well-being and health. Having entered and getting on to the platform, lie down either on your right or the left side as is comfortable to you. Though overcome by sweating and fainting, you must not leave the platform. You must cling to it as long as life's breath is in you. If once you let go your hold of the platform, being overpowered by perspiration and faintness you will be unable to find the doorway and immediately lose your life. So you should, on no account, leave the platform.\n\nWhen you feel yourself cleansed of inspissated impurities, well drained of viscid perspiration, well and copiously sweated, and your bodychannels have been well dilated and you have been rendered light, and you have known that all obstruction, stiffness, numbness, pain and heaviness have left you, then, should you, following the platform, reach the entrance.\n\nHaving emerged, do not rush straight to touch cold water, as it will harm your eyes. When you have got over the heat and fatigue, after the lapse of a muhurta (¾ hour), you must have suitable affusion in genially warm water and then, you may take your meal.\" This is the procedure to be followed in the hot house-sudation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "46"
+        ],
+        "wisdomlib": [
+          "46-1",
+          "46-2",
+          "46-3",
+          "46-5",
+          "46"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 370
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v047-049",
+      "pada": null,
+      "verse_start": 47,
+      "verse_end": 49,
+      "verse_label": "47-49",
+      "section": "Ashmaghana sweda (sudation on heated slab of stone)",
+      "sanskrit": "शयानस्य प्रमाणेन घनामश्ममयीं शिलाम्।\nतापयित्वा मारुतघ्नैर्दारुभिः सम्प्रदीपितैः॥४७॥\nव्यपोज्झ्य सर्वानङ्गारान् प्रोक्ष्य चैवोष्णवारिणा।\nतां शिलामथ कुर्वीत कौषेयाविकसंस्तराम्॥४८॥\nतस्यां स्वभ्यक्तसर्वाङ्गः स्वपन् स्विद्यति ना सुखम्।\nकौरवाजिनकौषेयप्रावाराद्यैः सुसंवृतः ॥४९॥ इत्यक्तोऽश्मघनस्वेदः,...।५०।",
+      "transliteration": "śayānasya pramāṇēna ghanāmaśmamayīṁ śilām।\ntāpayitvā mārutaghnairdārubhiḥ sampradīpitaiḥ॥47॥\nvyapōjjhya sarvānaṅgārān prōkṣya caivōṣṇavāriṇā।\ntāṁ śilāmatha kurvīta kauṣēyāvikasaṁstarām॥48॥\ntasyāṁ svabhyaktasarvāṅgaḥ svapan svidyati nā sukham।\nkauravājinakauṣēyaprāvārādyaiḥ susaṁvr̥taḥ ॥49॥\nityaktō'śmaghanasvēdaḥ,...।50। ।",
+      "transliteration_generated": false,
+      "english": "A compact slab of stone, of the length of an average human body, is heated with vata alleviating wooden fuel. Then all the firebrands are removed and the slab sprinkled with hot water and covered with silk or woolen sheets. The person, well massaged with oil all over his body and covered with garments is made to lie down on the slab for sudation. This fomentation technique is called ashmaghna sweda.",
+      "english_source": "carakaonline",
+      "english_alt": "Heat well a thick stone slab which is of the size of a bed with the fire of wood that is curative of Vata. Then, removing all the coals and cleaning the stone-slab with hot water, cover it with a silk or woollen cloth.\n\nThen, the person should be inuncted over his entire body and covered with cotton cloth, deer-skin, silk-cloth or blanket and other kind of covering and should be made to lie on it. Thus, he will sweat happily. This is called the stone-bed sudation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "47-49"
+        ],
+        "wisdomlib": [
+          "47-48",
+          "49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 71
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v050-051",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 51,
+      "verse_label": "50-51",
+      "section": "Karshu sweda (sudation by using heat in a trench under bed)",
+      "sanskrit": "...कर्षूस्वेदः प्रवक्ष्यते। खानयेच्छयनस्याधः कर्षूं स्थानविभागवित्॥५०॥\nदीप्तैरधूमैरङ्गारैस्तां कर्षूं पूरयेत्ततः।\nतस्यामुपरि शय्यायां स्वपन् स्विद्यति ना सुखम्॥५१॥",
+      "transliteration": "...karṣūsvēdaḥ pravakṣyatē।\nkhānayēcchayanasyādhaḥ karṣūṁ sthānavibhāgavit॥50॥\ndīptairadhūmairaṅgāraistāṁ karṣūṁ pūrayēttataḥ।\ntasyāmupari śayyāyāṁ svapan svidyati nā sukham॥51॥",
+      "transliteration_generated": false,
+      "english": "A physician well versed in location should get dug a flask-shaped trench right below the bed-stead (this technique assumes earthen/mud-thatched houses), fill it up with smokeless firebrands and lay the patient on the bed over this. This fomentation technique is termed as karshu sweda.",
+      "english_source": "carakaonline",
+      "english_alt": "The trench sudation will now be described. The man, who is well versed in the classification of land, should get a trench dug under the bedstead and fill it with smokeless live coal. The person lying over this bedstead gets well sweated. This is called the Trench Sudation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50-51"
+        ],
+        "wisdomlib": [
+          "50-51"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v052-055",
+      "pada": null,
+      "verse_start": 52,
+      "verse_end": 55,
+      "verse_label": "52-55",
+      "section": "Kuti sweda (sudation in a cottage) and bhu sweda (sudation on floor)",
+      "sanskrit": "अनत्युत्सेधविस्तारां वृत्ताकारामलोचनाम्।\nघनभित्तिं कुटीं कृत्वा कुष्ठाद्यैः सम्प्रलेपयेत्॥५२॥\nकुटीमध्ये भिषक् शय्यां स्वास्तीर्णामुपकल्पयेत्।\nप्रावाराजिनकौशेयकुथकम्बलगोलकैः॥५३॥\nहसन्तिकाभिरङ्गारपूर्णाभिस्तां च सर्वशः।\nपरिवार्यान्तरारोहेदभ्यक्तः स्विद्यते सुखम्॥५४॥\nय एवाश्मघनस्वेदविधिर्भूमौ स एव तु।\nप्रशस्तायां निवातायां समायामुपदिश्यते॥५५॥",
+      "transliteration": "anatyutsēdhavistārāṁ vr̥ttākārāmalōcanām।\nghanabhittiṁ kuṭīṁ kr̥tvā kuṣṭhādyaiḥ sampralēpayēt॥52॥\nkuṭīmadhyē bhiṣak śayyāṁ svāstīrṇāmupakalpayēt।\nprāvārājinakauśēyakuthakambalagōlakaiḥ॥53॥\nhasantikābhiraṅgārapūrṇābhistāṁ ca sarvaśaḥ।\nparivāryāntarārōhēdabhyaktaḥ svidyatē sukham॥54॥\nya ēvāśmaghanasvēdavidhirbhūmau sa ēva tu।\npraśastāyāṁ nivātāyāṁ samāyāmupadiśyatē॥55॥",
+      "transliteration_generated": false,
+      "english": "A thick - walled, round cottage that is neither too high, nor too wide, and without any windows should be constructed with its inner walls plastered with drugs like kushtha (Saussurea lappa). There should be a bed at the center of this cottage covered with sheets prepared from cotton, silk, animal skin, a variety of grass (kuttha), woolen blanket, or a variety of woolen cloth / wooden ball (golaka). The bed should be surrounded with furnaces filled up with firebrands. The person, with oil applied all over his body, would lie on this bed for fomentation. This fomentation technique is termed as kuti sweda.\nBhusweda is done on floor with the same methods as asmaghna sweda and is administered in well chosen, leveled sites free from excessive wind.",
+      "english_source": "carakaonline",
+      "english_alt": "Prepare a thick-walled hut which is not of very great dimensions, which is round in shape and without any holes or windows, and smear its inner walls with costus and Mother fragrant articles.\n\nIn the middle of this hut, the physician should prepare a bed covered with cotton or silk sheet, deer skin or woollen rug and sack-cloth.\n\nThen, stoves full of live and smokeless charcoal, should be placed all around the bed and the patient well inuncted, should be subjected to sudation (sveda).\n\nThe ground-bed sudation also should be done in the manner prescribed for the stone-bed sudation. The site, it is advised, should be clean, even and free from draught.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "52-55"
+        ],
+        "wisdomlib": [
+          "52",
+          "53",
+          "54",
+          "55"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 128
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v056-058",
+      "pada": null,
+      "verse_start": 56,
+      "verse_end": 58,
+      "verse_label": "56-58",
+      "section": "Kumbhi sweda (sudation with a pitcher)",
+      "sanskrit": "कुम्भीं वातहरक्वाथपूर्णां भूमौ निखानयेत्।\nअर्धभागं त्रिभागं वा शयनं तत्र चोपरि॥५६॥\nस्थापयेदासनं वाऽपि नातिसान्द्रपरिच्छदम्।\nअथ कुम्भ्यां सुसन्तप्तान् प्रक्षिपेदयसो गुडान्॥५७॥\nपाषाणान् वोष्मणा तेन तत्स्थः स्विद्यति ना सुखम्।\nसुसंवृताङ्गः स्वभ्यक्तः स्नेहैरनिलनाशनैः॥५८॥",
+      "transliteration": "kumbhīṁ vātaharakvāthapūrṇāṁ bhūmau nikhānayēt।\nardhabhāgaṁ tribhāgaṁ vā śayanaṁ tatra cōpari॥56॥\nsthāpayēdāsanaṁ vā'pi nātisāndraparicchadam।\natha kumbhyāṁ susantaptān prakṣipēdayasō guḍān॥57॥\npāṣāṇān vōṣmaṇā tēna tatsthaḥ svidyati nā sukham।\nsusaṁvr̥tāṅgaḥ svabhyaktaḥ snēhairanilanāśanaiḥ॥58॥",
+      "transliteration_generated": false,
+      "english": "A pitcher, filled up with decoction of vata alleviating drugs should be buried in earth upto one-fourth or one-fourth of it and a bed covered with a thin sheet kept over it. The patient, well massaged with oil alleviating vata and covered with a cloth, should either lie down or sit on the bed. Thereafter hot iron balls or stones should be put into the pitcher. The heat coming out of the pitcher helps in fomentation and this is termed as kumbhisweda.",
+      "english_source": "carakaonline",
+      "english_alt": "Bury, to one third or half part, a pitcher filled with decoction curative of Vata, in the earth. A seat or bed not very thickly covered is to be placed over it.\n\nThen, red hot balls of iron or stones must be put into the pot and by the heat emanating therefrom, the person, who is well anointed with unctuous substances curative of Vata and well covered, sweats comfortably lying on this bed.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "56-58"
+        ],
+        "wisdomlib": [
+          "56-56½",
+          "57-58"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 82
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v059-060",
+      "pada": null,
+      "verse_start": 59,
+      "verse_end": 60,
+      "verse_label": "59-60",
+      "section": "Kupa sweda (sudation in a pit)",
+      "sanskrit": "कूपं शयनविस्तारं द्विगुणं चापि वेधतः।\nदेशे निवाते शस्ते च कुर्यादन्तःसुमार्जितम्॥५९॥\nहस्त्यश्वगोखरोष्ट्राणां करीषैर्दग्धपूरिते।\nस्ववच्छन्नः सुसंस्तीर्णेऽभ्यक्तः स्विद्यति ना सुखम्॥६०॥",
+      "transliteration": "kūpaṁ śayanavistāraṁ dviguṇaṁ cāpi vēdhataḥ।\ndēśē nivātē śastē ca kuryādantaḥsumārjitam॥59॥\nhastyaśvagōkharōṣṭrāṇāṁ karīṣairdagdhapūritē।\nsvavacchannaḥ susaṁstīrṇē'bhyaktaḥ svidyati nā sukham॥60॥",
+      "transliteration_generated": false,
+      "english": "In a location free from excessive wind, a pit of the width of a bed and twice as deep as wide should be dug. Its inner portion should be well cleaned and filled with dried dung of elephant, horse, cows, ass, or camel and then ignited. A bed or sheet covered with a thin sheet should be kept over it. The patient, well massaged with oil and covered with cloth, should either lie down or sit over the bed till proper fomentation. This technique is called as kupasweda.",
+      "english_source": "carakaonline",
+      "english_alt": "A pit, of the size of the bed and double thereof in depth, should be made in a windless and pleasant place and the inside of it well cleansed.\n\nThe dry dungs of the elephant, horse, cow, ass and camel are to be burnt in it; and the patient, well anointed and well covered, if subjected to this method of sudation (sveda), sweats comfortably.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "59-60"
+        ],
+        "wisdomlib": [
+          "59",
+          "60"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 88
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v061-063",
+      "pada": null,
+      "verse_start": 61,
+      "verse_end": 63,
+      "verse_label": "61-63",
+      "section": "Holaka sweda (sudation using a heap of dung)",
+      "sanskrit": "धीतीकां तु करीषाणां यथोक्तानां प्रदीपयेत्।\nशयनान्तःप्रमाणेन शय्यामुपरि तत्र च॥६१॥\nसुदग्धायां विधूमायां यथोक्तामुपकल्पयेत्।\nस्ववच्छन्नः स्वपंस्तत्राभ्यक्तः स्विद्यति ना सुखम्॥६२॥\nहोलाकस्वेद इत्येष सुखः प्रोक्तो महर्षिणा।\nइति त्रयोदशविधः स्वेदोऽग्निगुणसंश्रयः॥६३॥",
+      "transliteration": "dhītīkāṁ tu karīṣāṇāṁ yathōktānāṁ pradīpayēt।\nśayanāntaḥpramāṇēna śayyāmupari tatra ca॥61॥\nsudagdhāyāṁ vidhūmāyāṁ yathōktāmupakalpayēt।\nsvavacchannaḥ svapaṁstatrābhyaktaḥ svidyati nā sukham॥62॥\nhōlākasvēda ityēṣa sukhaḥ prōktō maharṣiṇā।\niti trayōdaśavidhaḥ svēdō'gniguṇasaṁśrayaḥ॥63॥",
+      "transliteration_generated": false,
+      "english": "A heap of dung (of similar description as above) of the size of a bed is ignited. After it is completely burnt and becomes smokeless, a bed covered with a thin sheet is kept over it. The patient, well massaged with oil and covered with cloth, is made to lie down over the bed for comfortable fomentation. This is called holaka sweda and is considered healthy by sages.\nThus ends the description of the thirteen types of fire-induced sudation.",
+      "english_source": "carakaonline",
+      "english_alt": "Set fire to a heap of the dungs of the above mentioned animals heaped up to the size of the bed and place a bedstead over it, after the heap is burnt and has become smokeless.\n\nThen, the person well anointed and well covered and made to lie on it, sweats happily. It is called the happy \"Holaka\" or happy under-bed sudation by the great sage. Thus the thermal methods have been described.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "61-63"
+        ],
+        "wisdomlib": [
+          "61-61½",
+          "62-63"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 79
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v064-066",
+      "pada": null,
+      "verse_start": 64,
+      "verse_end": 66,
+      "verse_label": "64-66",
+      "section": "Ten sudation methods without using fire",
+      "sanskrit": "व्यायाम उष्णसदनं गुरुप्रावरणं क्षुधा।\nबहुपानं भयक्रोधावुपनाहाहवातपाः॥६४॥\nस्वेदयन्ति दशैतानि नरमग्निगुणादृते।६५।\nइत्युक्तो द्विविधः स्वेदः संयुक्तोऽग्निगुणैर्न च॥६५॥\nएकाङ्गसर्वाङ्गगतः स्निग्धो रूक्षस्तथैव च।\nइत्येतत्त्रिविधं द्वन्द्वं स्वेदमुद्दिश्य कीर्तितम्॥६६॥",
+      "transliteration": "vyāyāma uṣṇasadanaṁ guruprāvaraṇaṁ kṣudhā।\nbahupānaṁ bhayakrōdhāvupanāhāhavātapāḥ॥64॥\nsvēdayanti daśaitāni naramagniguṇādr̥tē।65।\nityuktō dvividhaḥ svēdaḥ saṁyuktō'gniguṇairna ca॥65॥\nēkāṅgasarvāṅgagataḥ snigdhō rūkṣastathaiva ca।\nityētattrividhaṁ dvandvaṁ svēdamuddiśya kīrtitam॥66॥",
+      "transliteration_generated": false,
+      "english": "Ten methods of sudation without fire include exercises, residing in a warm chamber, wearing heavy clothing, restraining hunger, consuming excess liquid (specially alcoholic beverages), fear, anger, poultice, wrestling and exposure to sunlight.\n\nAs described earlier, fomentation can be categorized into two types- using fire and not using fire. Again, there could be two types of fomentation based on whether the whole body is exposed or only parts of it. Another categorization is based on whether it is wet or dry fomentation. These three pairs of fomentation types are well known forms of sudation.",
+      "english_source": "carakaonline",
+      "english_alt": "Exercise, warm rooms, heavy clothing, hunger, excessive drinking, fear, wrath, plasters, war and sun-shine-these ten induce perspiration in a man without the agency of external fire.\n\nThus have been described the two varieties of sudation (sveda), the one thermal and the other non-thermal. Sudation-local or general, moist or dry-and thus the three dyads have been fully expatiated upon.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "64-65",
+          "65-66"
+        ],
+        "wisdomlib": [
+          "64-64½",
+          "65-66"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 93
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v067-067",
+      "pada": null,
+      "verse_start": 67,
+      "verse_end": 67,
+      "verse_label": "67",
+      "section": "Ten sudation methods without using fire",
+      "sanskrit": "स्निग्धः स्वेदैरुपक्रम्यः स्विन्नः पथ्याशनो भवेत्।\nतदहः स्विन्नगात्रस्तु व्यायामं वर्जयेन्नरः॥६७॥",
+      "transliteration": "snigdhaḥ svēdairupakramyaḥ svinnaḥ pathyāśanō bhavēt।\ntadahaḥ svinnagātrastu vyāyāmaṁ varjayēnnaraḥ॥67॥",
+      "transliteration_generated": false,
+      "english": "A well oleated person should be subjected to sudation and on proper sweating, should take a wholesome diet. After fomentation, the patient should abstain from exercise that day.",
+      "english_source": "carakaonline",
+      "english_alt": "The person that has been subjected to sudation (sveda) after preliminary oleation and who has sweated well, must observe dietetic regimen. He that has undergone sudation must abstain from exercise that day.\nHere are the recapitulatory verses:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "67"
+        ],
+        "wisdomlib": [
+          "67"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sutrasthana_ch14_v068-071",
+      "pada": null,
+      "verse_start": 68,
+      "verse_end": 71,
+      "verse_label": "68-71",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nस्वेदो यथा कार्यकरो हितो येभ्यश्च यद्विधः।\nयत्र देशे यथा योग्यो देशो रक्ष्यश्च यो यथा॥६८॥\nस्विन्नातिस्विन्नरूपाणि तथाऽतिस्विन्नभेषजम्।\nअस्वेद्याः स्वेदयोग्याश्च स्वेदद्रव्याणि कल्पना॥६९॥\nत्रयोदशविधः स्वेदो विना दशविधोऽग्निना।\nसङ्ग्रहेण च षट् स्वेदाः स्वेदाध्याये निदर्शिताः॥७०॥\nस्वेदाधिकारे यद्वाच्यमुक्तमेतन्महर्षिणा ।\nशिष्यैस्तु प्रतिपत्तव्यमुपदेष्टा पुनर्वसुः॥७१॥",
+      "transliteration": "tatra ślōkāḥ-\nsvēdō yathā kāryakarō hitō yēbhyaśca yadvidhaḥ।\nyatra dēśē yathā yōgyō dēśō rakṣyaśca yō yathā॥68॥\nsvinnātisvinnarūpāṇi tathā'tisvinnabhēṣajam।\nasvēdyāḥ svēdayōgyāśca svēdadravyāṇi kalpanā॥69॥\ntrayōdaśavidhaḥ svēdō vinā daśavidhō'gninā।\nsaṅgrahēṇa ca ṣaṭ svēdāḥ svēdādhyāyē nidarśitāḥ॥70॥\nsvēdādhikārē yadvācyamuktamētanmaharṣiṇā ।\nśiṣyaistu pratipattavyamupadēṣṭā punarvasuḥ॥71॥",
+      "transliteration_generated": false,
+      "english": "In summary, the mode of action of sudation, safety, types, suitability to various body parts, recommended protection measures for specific regions of the body, symptoms of optimum and oversudation, medicaments for oversudation, contraindications and indications of sudation, materials used for sudation, preparations, thirteen types of fire-induced fomentation, ten types of fomentation without fire, and six concise types of sudation have been explained in this chapter on sudation.",
+      "english_source": "carakaonline",
+      "english_alt": "How sudation (sveda) becomes efficacious, unto whom and in what way it is so, what parts are to be protected and how the signs of successful sedation and of over-sudation, medications for over-sudation; those in whom sudation is not indicated; those iu whom it is indicated; the drugs used in sudation and their combination.\n\nThe thirteen modes of thermal and the ten modes of non-thermal sudation and the six fold grouping of sudation in brief, have all been described in the chapter on sudation (sveda).\n\nAll that has to be said in the matter of administering sudation procedure has been declared by the great sage. It is worthy of practice by the disciples as the teacher is none other than Punarvasu himself.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "68-71"
+        ],
+        "wisdomlib": [
+          "68-69",
+          "70",
+          "71"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 67
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "14",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने स्वेदाध्यायो नाम चतुर्दशोऽध्यायः॥१४॥",
+      "english": "Thus ends the fourteenth chapter on sudation in the Sutra Sthana of treatise written by Agnivesha and redacted by Charak."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "14",
+      "sanskrit": null,
+      "english": "Thus, in the Section on General Principles, in the treatise compiled by Aguivesha and revised by Caraka, the fourteenth chapter entitled, \"The Sudation Procedure (sveda)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 34,
+    "verses": 71,
+    "both_english": 34,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 33,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 2363,
+    "words_english_alt": 2586
+  }
+}

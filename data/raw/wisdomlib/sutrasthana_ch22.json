@@ -5,7 +5,7 @@
   "chapter_number": 22,
   "chapter_title": "Lightening (langhana) and Roborant (brimhana) Therapies",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627532.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -189,7 +189,7 @@
     },
     {
       "verse_number": "20",
-      "text": "The wise physician should generally treat with digestives, in the beginning, those who suffer from diseases of moderate intensity due to Kapha and Pitta, such as vomiting, diarrhea, heart-disease, acute intestinal irritation, intestinal torpor, fever, obstipation, heaviness, eructation, nausea, anorexia and similar conditions.\n22 In cases where the above mentioned diseases occur in a mild intensity, their alleviation may be brought about by a recourse to abstention from food and drink.",
+      "text": "The wise physician should generally treat with digestives, in the beginning, those who suffer from diseases of moderate intensity due to Kapha and Pitta, such as vomiting, diarrhea, heart-disease, acute intestinal irritation, intestinal torpor, fever, obstipation, heaviness, eructation, nausea, anorexia and similar conditions.",
       "section": "Various Methods of Lightening",
       "verse_start": 20,
       "verse_end": 20,
@@ -198,11 +198,31 @@
       "verse_uncertain": false
     },
     {
+      "verse_number": "22",
+      "text": "In cases where the above mentioned diseases occur in a mild intensity, their alleviation may be brought about by a recourse to abstention from food and drink.",
+      "section": "Various Methods of Lightening",
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
       "verse_number": "23",
-      "text": "The diseases in strong persons marked with moderate intensity may be subdued by a recourse to exercise and exposure to sun and air. What need, then, is their to say that these diseases, when they are only of a mild intensity can be subdued in the same manner!\n24 Those who suffer from skin diseases, urinary anomalies, and who are bulky with excess of unctuous and fluid matter in the body and also those who suffer from disorders of Vata, should be administered the lightening therapy (langhana) in winter.",
+      "text": "The diseases in strong persons marked with moderate intensity may be subdued by a recourse to exercise and exposure to sun and air. What need, then, is their to say that these diseases, when they are only of a mild intensity can be subdued in the same manner!",
       "section": "Various Methods of Lightening",
       "verse_start": 23,
       "verse_end": 23,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "24",
+      "text": "Those who suffer from skin diseases, urinary anomalies, and who are bulky with excess of unctuous and fluid matter in the body and also those who suffer from disorders of Vata, should be administered the lightening therapy (langhana) in winter.",
+      "section": "Various Methods of Lightening",
+      "verse_start": 24,
+      "verse_end": 24,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -378,14 +398,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 37,
-  "word_count": 1304,
+  "total_verses": 39,
+  "word_count": 1302,
   "pages": [
     {
       "page": "-",
       "title": "Lightening (langhana) and Roborant (brimhana) Therapies",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627532.html",
-      "verses": 37
+      "verses": 39
     }
   ]
 }

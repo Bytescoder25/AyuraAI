@@ -1,0 +1,1236 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 13,
+  "chapter_slug": "sutrasthana_ch13",
+  "chapter_title_english": "Oleation therapies",
+  "chapter_title_english_alt": "Oleation Therapy (Sneha)",
+  "chapter_title_sanskrit": "Sneha Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Sneha_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627523.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "Oleation Therapy (Sneha)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627523.html",
+        "verses": 88
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch13_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः स्नेहाध्यायं व्याख्यास्यामः॥१॥ इति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ snēhādhyāyaṁ vyākhyāsyāmaḥ॥1॥ iti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Sneha\" (Oleation therapies). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall, now expound the chapter entitled \"Oleation Procedure (sneha)\".\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 13
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Questions asked by Agnivesha",
+      "sanskrit": "साङ्ख्यैः सङ्ख्यातसङ्ख्येयैः सहासीनं पुनर्वसुम्।\nजगद्धितार्थं पप्रच्छ वह्निवेशः स्वसंशयम्॥३॥",
+      "transliteration": "sāṅkhyaiḥ saṅkhyātasaṅkhyēyaiḥ sahāsīnaṁ punarvasum।\njagaddhitārthaṁ papraccha vahnivēśaḥ svasaṁśayam॥3॥",
+      "transliteration_generated": false,
+      "english": "Noticing Punarvasu sitting among learned sages, Agnivesha shared his doubts for the wellbeing of world by asking the following questions.",
+      "english_source": "carakaonline",
+      "english_alt": "Unto Punarvasu, seated in the company of the masters of the numerical metaphysics, known as the Sankhya, who had counted all the existing categories of truth, Agnivesha made the following inquiry having in his view the world's welfare.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v004-008",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 8,
+      "verse_label": "4-8",
+      "section": "Questions asked by Agnivesha",
+      "sanskrit": "किंयोनयः कति स्नेहाः के च स्नेहगुणाः पृथक्।\nकालानुपाने के कस्य कति काश्च विचारणाः॥४॥\nकति मात्राः कथम्मानाः का च केषूपदिश्यते।\nकश्च केभ्यो हितः स्नेहः प्रकर्षः स्नेहने च कः॥५॥\nस्नेह्याः के के न च स्निग्धास्निग्धातिस्निग्धलक्षणम्।\nकिं पानात् प्रथमं पीते जीर्णे किञ्च हिताहितम्॥६॥\nके मृदुक्रूरकोष्ठाः का व्यापदः सिद्धयश्च काः।\nअच्छे संशोधने चैव स्नेहे का वृत्तिरिष्यते॥७॥\nविचारणाः केषु योज्या विधिना केन तत् प्रभो!।\nस्नेहस्यामितविज्ञान ज्ञानमिच्छामि वेदितुम्॥८॥",
+      "transliteration": "kiṁyōnayaḥ kati snēhāḥ kē ca snēhaguṇāḥ pr̥thak।\nkālānupānē kē kasya kati kāśca vicāraṇāḥ॥4॥\nkati mātrāḥ kathammānāḥ kā ca kēṣūpadiśyatē।\nkaśca kēbhyō hitaḥ snēhaḥ prakarṣaḥ snēhanē ca kaḥ॥5॥\nsnēhyāḥ kē kē na ca snigdhāsnigdhātiSnigdhalakṣaṇam।\nkiṁ pānāt prathamaṁ pītē jīrṇē kiñca hitāhitam॥6॥\nkē mr̥dukrūrakōṣṭhāḥ kā vyāpadaḥ siddhayaśca kāḥ।\nacchē saṁśōdhanē caiva snēhē kā vr̥ttiriṣyatē॥7॥\nvicāraṇāḥ kēṣu yōjyā vidhinā kēna tat prabhō!।\nsnēhasyāmitavijñāna jñānamicchāmi vēditum॥8॥",
+      "transliteration_generated": false,
+      "english": "What are the sources of sneha (fats)?\nHow many kinds are there?\nWhat are the qualities of each sneha?\nAt what time should it be ingested?\nWhat are the anupana (food articles to consume after ingesting sneha)?\nHow many and which preparations or alternative methods are for administration of sneha?\nWhat are the acceptable forms of consumption of sneha?\nWhat dose is recommended of sneha?\nWhich are the manam (measurement) of sneha in preparations?\nWhich sneha is better for whom?\nWhat is the end point of oleation therapy?\nWho are suitable for oleation?\nWhat is the prakarsha (duration) of therapy?\nIn whom is oleation contraindicated?\nWhat are the visible signs of proper, inadequate and excessive oleation?\nWhat is the regimen to be followed prior to, during and after oleation therapy?\nWhat kind of people have mridu (soft) or krura (rough and/or hard) koshtha (bowel habit)?\nWhat are the complications of oleation therapy?\nWhat are the courses of treatment, if complications arise?\nWhat measures should be followed after acchapana (drinking fats), for samshodhana (purification) purposes or otherwise?\nTo whom should vicharana (alternative forms or recipes of sneha) be given and in what manner?\nThrough these questions, I want to know all details of snehana (oleation therapy), revered Sir.",
+      "english_source": "carakaonline",
+      "english_alt": "What are the sources of unctuous substances? How many groups of unctuous substances are there? What are the properties of each group of unctuous substance? What is the season and what are the corrigents of each of them? How many and what are their preparations?\n\nHow many kinds are there of dosage and how are they measured? Which lose is recommenced in which case? Which group of unctuous substance is beneficial to whom? What is the maximum period of administration?\n\nWho are fit subjects for oleation (sneha) and who are not? What are the signs of successful oleation, under-oleation and over-oleation? What is wholesome and what is unwholesome before, after and on full digestion of the potion of unctuous substance?\n\nWho are soft-bowelled and who are hard-bowelled? What are the complications likely to arise and what are their remedies? What is the regimen to be observed in simple and in purificatory oleation?\n\nWho should be given the preparations of unctuous substances? What is the method? O, Master, possessed of immeasurable knowledge! I desire to know the entire science of oleation (sneha).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4-8"
+        ],
+        "wisdomlib": [
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 207
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v009-011",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 11,
+      "verse_label": "9-11",
+      "section": "Sources of lipids",
+      "sanskrit": "अथ तत्संशयच्छेत्ता प्रत्युवाच पुनर्वसुः।\nस्नेहानां द्विविधा सौम्य योनिः स्थावरजङ्गमा॥९॥\nतिलः प्रियालाभिषुकौ बिभीतकश्चित्राभयैरण्डमधूकसर्षपाः।\nकुसुम्भबिल्वारुकमूलकातसीनिकोचकाक्षोडकरञ्जशिग्रुकाः॥१०॥\nस्नेहाशयाः स्थावरसञ्ज्ञितास्तथा स्युर्जङ्गमा मत्स्यमृगाः सपक्षिणः।\nतेषां दधिक्षीरघृतामिषं वसा स्नेहेषु मज्जा च तथोपदिश्यते॥११॥",
+      "transliteration": "atha tatsaṁśayacchēttā pratyuvāca punarvasuḥ।\nsnēhānāṁ dvividhā saumya yōniḥ sthāvarajaṅgamā॥9॥\ntilaḥ priyālābhiṣukau bibhītakaścitrābhayairaṇḍamadhūkasarṣapāḥ।\nkusumbhabilvārukamūlakātasīnikōcakākṣōḍakarañjaśigrukāḥ॥10॥\nsnēhāśayāḥ sthāvarasañjñitāstathā syurjaṅgamā matsyamr̥gāḥ sapakṣiṇaḥ।\ntēṣāṁ dadhikṣīraghr̥tāmiṣaṁ vasā snēhēṣu majjā ca tathōpadiśyatē॥11॥",
+      "transliteration_generated": false,
+      "english": "To remove all doubts (of Agnivesha), Punarvasu replied, \"Dear (Agnivesha) snehayoni (sources of fats) are of two types: Sthavara (Vegetable origin) and Jangama (Animal origin).\nAmong sthavara (plant fats), tila (sesame), priyala (Buchanania lanzan), abhishuka (pistacia vera Linn), vibhitaka (belliric myrobalan), chitra (Baliospermum montanum, or red physic nut), abhaya (chebulic myrobalan), eranda (Ricinus communis), madhuka (madhuka indica), sarshapa (mustard), kusumbha (Brassica nigra Koch), bilva (Aegle marmelos Corr, or bael fruit), aruka (Prunus persica Linn), mulaka (Raphanus sativas Linn, or radish), atasi- Linseed (Linum usitatissimum Linn), nikochaka(pistachio), akshoda (Aleurites moluccana, or wild walnut), karanja (Indian beech-Pongamia pinnata Merr), shigruka (Moringa oleifera Lam, or drumstick) contains fat suitable for consumption.\nAmong jangama (animal fats), matsya (fish), mriga (antelopes) and pakshi (birds), curd, milk, ghee, meat, muscle fat and bone marrow are the animal sources of fat.",
+      "english_source": "carakaonline",
+      "english_alt": "Then Punarvasu, the dispeller of doubts, replied, \"O, gentle one! the sources of unctuous substances are two: vegetable and animal.\n\nTil, buchanan's mango, Abhishuka, beleric mvrobalan, red physic nut, chebulic myrobalan, castor seeds, mahwa, rape seeds, safflower, bael, peach, garden radish, linseed, pistachio, wal-nut, Indian beech and drumstick.\n\nAll these oil-yielding substances belong to the vegetable group while the animal sources of unctuous substances are fish, beasts and birds. Their milk and cures, ghee, flesh, fat and marrow are prescribed in oleation procedure (sneha).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9-11"
+        ],
+        "wisdomlib": [
+          "9",
+          "10",
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 134
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Oils",
+      "sanskrit": "सर्वेषां तैलजातानां तिलतैलं विशिष्यते।\nबलार्थे स्नेहने चाग्र्यमैरण्डं तु विरेचने॥१२॥\n(कटूष्णं तैलमैरण्डं वातश्लेष्महरं गुरु ।\nकषायस्वादुतिक्तैश्च योजितं पित्तहन्त्रपि ॥१॥)।",
+      "transliteration": "sarvēṣāṁ tailajātānāṁ tilatailaṁ viśiṣyatē।\nbalārthē snēhanē cāgryamairaṇḍaṁ tu virēcanē॥12॥\n(kaṭūṣṇaṁ tailamairaṇḍaṁ vātaślēṣmaharaṁ guru ।\nkaṣāyasvādutiktaiśca yōjitaṁ Pittahantrapi ॥1॥)।",
+      "transliteration_generated": false,
+      "english": "Among all varieties of oils, sesame oil is considered the best and is ideal for giving strength and unctuousness. Castor oil is the best for virechana (purgation). It is pungent, ushna virya (hot potency), alleviates vitiated vata and kapha, guru (dense, viscous or heavy) in nature and when used with astringent, sweet, bitter drugs it also helps mitigate aggravated pitta.",
+      "english_source": "carakaonline",
+      "english_alt": "Of all the kinds of vegetable oils, the til oil is considered the best for imparting strength and for oleation purposes; the castor oil is the best of purgatives.\n\nThe castor oil is pungent; hot, heavy and curative of vata and kapha. In combination with astringent, sweet and bitter substances, it also, cures pitta.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12",
+          "13-1"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "13-1",
+          "note": "edition difference: WisdomLib verse 13-1 matches CarakaSamhitaOnline verse 12 (similarity 0.43 against 0.06); placed with it"
+        }
+      ],
+      "word_count": 60
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Four major lipids",
+      "sanskrit": "सर्पिस्तैलं वसा मज्जा सर्वस्नेहोत्तमा मताः।\nएषु चैवोत्तमं सर्पिः संस्कारस्यानुवर्तनात्॥१३॥",
+      "transliteration": "sarpistailaṁ vasā majjā sarvasnēhōttamā matāḥ।\nēṣu caivōttamaṁ sarpiḥ saṁskārasyānuvartanāt॥13॥",
+      "transliteration_generated": false,
+      "english": "Ghrita (clarified butter), oil (of sesame), vasa (muscle fat) and majja (bone marrow) are considered the best sneha. Among these, ghrita is superior as it possesses the qualities of samskara i.e. blending with other substances having different properties without losing its own properties.",
+      "english_source": "carakaonline",
+      "english_alt": "Ghee, oil, fat and marrow are considered the best amongst all the unctuous substances; amongst these again, owing to its peculiar adaptability in pharmaceutic preparations, ghee is the best.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v014-017",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 17,
+      "verse_label": "14-17",
+      "section": "Benefits of lipids",
+      "sanskrit": "घृतं पित्तानिलहरं रसशुक्रौजसां हितम्।\nनिर्वापणं मृदुकरं स्वरवर्णप्रसादनम्॥१४॥\nमारुतघ्नं न च श्लेष्मवर्धनं बलवर्धनम्।\nत्वच्यमुष्णं स्थिरकरं तैलं योनिविशोधनम्॥१५॥\nविद्धभग्नाहतभ्रष्टयोनिकर्णशिरोरुजि।\nपौरुषोपचये स्नेहे व्यायामे चेष्यते वसा॥१६॥\nबलशुक्ररसश्लेष्ममेदोमज्जविवर्धनः।\nमज्जा विशेषतोऽस्थ्नां च बलकृत् स्नेहने हितः॥१७॥",
+      "transliteration": "ghr̥taṁ pittānilaharaṁ rasaśukraujasāṁ hitam।\nnirvāpaṇaṁ mr̥dukaraṁ svaravarṇaprasādanam॥14॥\nmārutaghnaṁ na ca ślēṣmavardhanaṁ balavardhanam।\ntvacyamuṣṇaṁ sthirakaraṁ tailaṁ yōniviśōdhanam॥15॥\nviddhabhagnāhatabhraṣṭayōnikarṇaśirōruji।\npauruṣōpacayē snēhē vyāyāmē cēṣyatē vasā॥16॥\nbalaśukrarasaślēṣmamēdōMajjavivardhanaḥ।\nmajjā viśēṣatō'sthnāṁ ca balakr̥t snēhanē hitaḥ॥17॥",
+      "transliteration_generated": false,
+      "english": "Ghrita alleviates pitta and vata, and is beneficial for rasa, shukra and ojas. Provides relief from burning sensation, softens the tissues, improves voice and complexion.\nSesame oil alleviates vitiated vata, does not aggravate kapha (rather, it improves strength). It is very beneficial for the skin, ushna virya, increases stability, and purifies or cleanses the vagina/ uterus.\nVasa (muscle fat) is useful in healing punctured wounds, fractures, accidental trauma, prolapsed vagina, pain in ear and head, enhancing virility, oleation and for those doing physical exertion.\nMajja (bone marrow) improves strength, semen, rasa, kapha, meda and majja. It especially strengthens bones and useful for oleation.",
+      "english_source": "carakaonline",
+      "english_alt": "Ghee is curative of pitta and vata, is beneficial to the nutrient bodyfluid, semen and vital essence; it is refrigerant and emollient, and clarifies the voice and complexion.\n\nVegetable oil is curative of vata, does not increase kapha, improves strength, is a dermic tonic, hot, stabilizing and a vaginal depurative.\n\nAnimal fat is indicated in wounds, fractures, trauma, prolapse of uterus, ear-ache and head-ache; it is Used for increasing virility, as also in oleation procedures (sneha) and after exercise.\n\nMarrow increases strength, semen, nutrient body-fluid, kapha, fat and marrow. It is especially good for increasing the strength of the bones and in oleation procedure (sneha).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14-17"
+        ],
+        "wisdomlib": [
+          "14",
+          "15",
+          "16",
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "14-17",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 103
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Time of administration",
+      "sanskrit": "सर्पिः शरदि पातव्यं वसा मज्जा च माधवे।\nतैलं प्रावृषि नात्युष्णशीते स्नेहं पिबेन्नरः॥१८॥",
+      "transliteration": "sarpiḥ śaradi pātavyaṁ vasā majjā ca mādhavē।\ntailaṁ prāvr̥ṣi nātyuṣṇaśītē snēhaṁ pibēnnaraḥ॥18॥",
+      "transliteration_generated": false,
+      "english": "Ghrita (ghee) should be consumed in sharada (autumn) season, while vasa (muscle fat) and majja (bone marrow) in madhava (spring) season, and taila (oil) during pravrita (early monsoon). Sneha should be consumed at a time when it is neither very hot nor cold.",
+      "english_source": "carakaonline",
+      "english_alt": "Ghee should be quaffed in the autumn, fat and marrow in the spring and oil in the first rains. A man should not take oleation during the very hot and the very cold seasons",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Time of administration",
+      "sanskrit": "वातपित्ताधिको रात्रावुष्णे चापि पिबेन्नरः।\nश्लेष्माधिको दिवा शीते पिबेच्चामलभास्करे॥१९॥",
+      "transliteration": "vAtaPittadhiko rAtrAvuShNe cApi pibennaraH।\nshleShmAdhiko divA shIte pibeccAmalabhAskare॥19॥",
+      "transliteration_generated": false,
+      "english": "In case of aggravation of vata - pitta dosha, and in hot (summer) season, sneha should be consumed at night (evening time). In aggravation of kapha and in cold season, it should be consumed at day time.",
+      "english_source": "carakaonline",
+      "english_alt": "A man who has excess of vata and pitta may take the oleation (sneha) dose at night even in very hot weather, and a man who has excess of kapha, may take it by day even during the cold season, when the sun is clear and bright.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v020-021",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 21,
+      "verse_label": "20-21",
+      "section": "Time of administration",
+      "sanskrit": "अत्युष्णे वा दिवा पीतो वातपित्ताधिकेन वा।\nमूर्च्छां पिपासामुन्मादं कामलां वा समीरयेत्॥२०॥\nशीते रात्रौ पिबन् स्नेहं नरः श्लेष्माधिकोऽपि वा।\nआनाहमरुचिं शूलं पाण्डुतां वा समृच्छति॥२१॥",
+      "transliteration": "atyuṣṇē vā divā pītō vātapittādhikēna vā।\nmūrcchāṁ pipāsāmunmādaṁ kāmalāṁ vā samīrayēt॥20॥\nśītē rātrau piban snēhaṁ naraḥ ślēṣmādhikō'pi vā।\nānāhamaruciṁ śūlaṁ pāṇḍutāṁ vā samr̥cchati॥21॥",
+      "transliteration_generated": false,
+      "english": "Sneha consumed at day time during hot season or by person who has great aggravation of vata-pitta, can lead to diseases such as fainting, severe thirst, insanity and jaundice.\nSneha consumed at night during cold season or by person who has great aggravation of kapha, can causes diseases such as flatulence, loss of taste, pain in abdomen, or anemia.",
+      "english_source": "carakaonline",
+      "english_alt": "But if the oleation (sneha) is taken in the day, either in the excessively hot season or by a person suffering from excess of vata and pitta, it causes fainting, thirst, insanity or jaundice.\n\nAnd if oleation (sneha) is taken at night, either in the excessively cold season or by one suffering from excess of kapha, it causes obstipation, anorexia, colic or anemia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20-21"
+        ],
+        "wisdomlib": [
+          "20",
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.56,
+      "notes": [],
+      "word_count": 59
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Vehicle for lipids",
+      "sanskrit": "जलमुष्णं घृते पेयं यूषस्तैलेऽनु शस्यते।\nवसामज्ज्ञोस्तु मण्डः स्यात् सर्वेषूष्णमथाम्बु वा॥२२॥",
+      "transliteration": "jalamuṣṇaṁ ghr̥tē pēyaṁ yūṣastailē'nu śasyatē।\nvasāmajjñōstu maṇḍaḥ syāt sarvēṣūṣṇamathāmbu vā॥22॥",
+      "transliteration_generated": false,
+      "english": "After consuming ghrita, hot water should be taken as anupana (after drink), and after oil yusha (pulses soup), and after consuming vasa and majja, consumption of manda (scum of gruel) is advised.",
+      "english_source": "carakaonline",
+      "english_alt": "Warm water should be drunk after the potion of ghee; soup is recommended after oil; rice-water after fat and marrow; and warm water after all kinds of oleation doses.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v023-025",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 25,
+      "verse_label": "23-25",
+      "section": "Various recipes of lipids",
+      "sanskrit": "ओदनश्च विलेपी च रसो मांसं पयो दधि।\nयवागूः सूपशाकौ च यूषः काम्बलिकः खडः॥२३॥\nसक्तवस्तिलपिष्टं च मद्यं लेहास्तथैव च।\nभक्ष्यमभ्यञ्जनं बस्तिस्तथा चोत्तरबस्तयः॥२४॥\nगण्डूषः कर्णतैलं च नस्तःकर्णाक्षितर्पणम्।\nचतुर्विंशतिरित्येताः स्नेहस्य प्रविचारणाः ॥२५॥",
+      "transliteration": "ōdanaśca vilēpī ca rasō māṁsaṁ payō dadhi।\nyavāgūḥ sūpaśākau ca yūṣaḥ kāmbalikaḥ khaḍaḥ॥23॥\nsaktavastilapiṣṭaṁ ca madyaṁ lēhāstathaiva ca।\nbhakṣyamabhyañjanaṁ Bastistathā cōttarabastayaḥ॥24॥\ngaṇḍūṣaḥ karṇatailaṁ ca nastaḥkarṇākṣitarpaṇam।\ncaturviṁśatirityētāḥ snēhasya pravicāraṇāḥ ॥25॥",
+      "transliteration_generated": false,
+      "english": "Odana (boiled rice), vilepi (thick gruel), mamsa rasa (meat soup), paya (milk), dadhi (curd), yavagu (thick gruel), soup shaka (soup of green leafy vegetables), yusha (pulses soup), kambalika (Preparation of sesame with curd, oil, salt etc.), khada (cooked buttermilk), saktu (roasted flour of barli, horse gram etc.), madya (wine), leha (confections), bhakshya (snacks), abhyanjana (oil massage), basti (enema), Uttara basti (urethral and vaginal enema), gandusha (gargles), karnataila (filling ear with oil), nastakarma (nasal drops), akshitarpana (filling eye with sneha) are twenty four types of pravicharana (mode of administration of sneha).",
+      "english_source": "carakaonline",
+      "english_alt": "Cooked rice, thick gruel, meat-juice, flesh, milk, curds, gruel, pulse-soup, vegetables, simple soup, curd-soup, curry-soup;\n\nroasted grain flour, til-paste, wine, linctus, confections, inunction, enemata and vaginal douches;\n\ngargles, ear-fill and nasal, aural and ocular medications-these twenty-four are the preparations used in oleation procedure (sneha).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23-25"
+        ],
+        "wisdomlib": [
+          "23",
+          "24",
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 90
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Preferred form of lipid",
+      "sanskrit": "अच्छपेयस्तु यः स्नेहो न तामाहुर्विचारणाम्।\nस्नेहस्य स भिषग्दृष्टः कल्पः प्राथमकल्पिकः॥२६॥",
+      "transliteration": "acchapēyastu yaḥ snēhō na tāmāhurvicāraṇām।\nsnēhasya sa bhiṣagdr̥ṣṭaḥ kalpaḥ prāthamakalpikaḥ॥26॥",
+      "transliteration_generated": false,
+      "english": "Acchapeya(drinking sneha alone) is not considered as vicharana (alternate form or recipe of administration of sneha), since physicians recommend it as the first preferred method of snehana therapy.",
+      "english_source": "carakaonline",
+      "english_alt": "An unctuous substance taken purely by itself is not called a 'preparation'. It is the basis of all the preparations made of unctuous substances.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v027-028",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 28,
+      "verse_label": "27-28",
+      "section": "Preferred form of lipid",
+      "sanskrit": "रसैश्चोपहितः स्नेहः समासव्यासयोगिभिः।\nषड्भिस्त्रिषष्टिधा सङ्ख्यां प्राप्नोत्येकश्च केवलः॥२७॥\nएवमेताश्चतुःषष्टिः स्नेहानां प्रविचारणा ।\nओकर्तुव्याधिपुरुषान् प्रयोज्या जानता भवेत्॥२८॥",
+      "transliteration": "Rasaiścōpahitaḥ snēhaḥ samāsavyāsayōgibhiḥ।\nṣaḍbhistriṣaṣṭidhā saṅkhyāṁ prāpnōtyēkaśca kēvalaḥ॥27॥\nēvamētāścatuḥṣaṣṭiḥ snēhānāṁ pravicāraṇā ।\nōkartuvyādhipuruṣān prayōjyā jānatā bhavēt॥28॥",
+      "transliteration_generated": false,
+      "english": "Sneha though is only one, depending upon permutations and combinations based on six tastes, could be of sixty three types. Thus, vicharana could be of sixty four kinds. These should be administered according to the habits, season, diseases and the constitution of the person.",
+      "english_source": "carakaonline",
+      "english_alt": "By a process of permutation and combination of the six categories of taste, oleation preparations are of sixty-three varieties while the pure draught of the unctuous substance added to it makes one more. Thus they make sixty-four preparations of oleation in all. They should be prescribed by the physician who is expert in recognising habitus, season, disease and vitality of the patient.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27-28"
+        ],
+        "wisdomlib": [
+          "27-28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v029-030",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 30,
+      "verse_label": "29-30",
+      "section": "Doses of lipids and their indications",
+      "sanskrit": "अहोरात्रमहः कृत्स्नमर्धाहं च प्रतीक्षते।\nप्रधाना मध्यमा ह्रस्वा स्नेहमात्रा जरां प्रति॥२९॥\nइति तिस्रः समुद्दिष्टा मात्राः स्नेहस्य मानतः।\nतासां प्रयोगान् वक्ष्यामि पुरुषं पुरुषं प्रति॥३०॥",
+      "transliteration": "ahōrātramahaḥ kr̥tsnamardhāhaṁ ca pratīkṣatē।\npradhānā madhyamā hrasvā snēhamātrā jarāṁ prati॥29॥\niti tisraḥ samuddiṣṭā mātrāḥ snēhasya mānataḥ।\ntāsāṁ prayōgān vakṣyāmi puruṣaṁ puruṣaṁ prati॥30॥",
+      "transliteration_generated": false,
+      "english": "Dose of sneha: Dose is divided into maximum, moderate and minimum based upon the time taken for it to get digested as follows:\nPradhana (maximum): Dose that digests in one day and night (24 hours).\nMadhyama (moderate): Dose that digests in one day (12 hours).\nHrasva (minimum): Dose that digests in half day (6 hours).\nThus, these three doses of sneha are administered by size (or quantity) of the dose, keeping in mind their ability to get digested.\nFurther I will explain to you their usage depending upon individual patient.",
+      "english_source": "carakaonline",
+      "english_alt": "The maximum, moderate and minimum doses of oleation (Snehamatra-snehamātrā) are the quantities which take for their digestion twenty-four hours, twelve hours and six hours respectively.\n\nThus have been described the three kinds of doses according to the time they take in digestion. Now I shall explain to you the method of using them in various types of individuals.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29-30"
+        ],
+        "wisdomlib": [
+          "29",
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 90
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v031-034",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 34,
+      "verse_label": "31-34",
+      "section": "Persons suitable for maximum dose and its benefits",
+      "sanskrit": "प्रभूतस्नेहनित्या ये क्षुत्पिपासासहा नराः।\nपावकश्चोत्तमबलो येषां ये चोत्तमा बले॥३१॥\nगुल्मिनः सर्पदष्टाश्च विसर्पोपहताश्च ये।\nउन्मत्ताः कृच्छ्रमूत्राश्च गाढवर्चस एव च॥३२॥\nपिबेयुरुत्तमां मात्रां तस्याः पाने गुणाञ्छृणु।\nविकाराञ्छमयत्येषां शीघ्रं सम्यक्प्रयोजिता॥३३॥\nदोषानुकर्षिणी मात्रा सर्वमार्गानुसारिणी।\nबल्या पुनर्नवकरी शरीरेन्द्रियचेतसाम्॥३४॥",
+      "transliteration": "prabhūtasnēhanityā yē kṣutpipāsāsahā narāḥ।\npāvakaścōttamabalō yēṣāṁ yē cōttamā balē॥31॥\ngulminaḥ sarpadaṣṭāśca visarpōpahatāśca yē।\nunmattāḥ kr̥cchramūtrāśca gāḍhavarcasa ēva ca॥32॥\npibēyuruttamāṁ mātrāṁ tasyāḥ pānē guṇāñchr̥ṇu।\nvikārāñchamayatyēṣāṁ śīghraṁ samyakprayōjitā॥33॥\ndōṣānukarṣiṇī mātrā sarvamārgānusāriṇī।\nbalyā punarnavakarī śarīrēndriyacētasām॥34॥",
+      "transliteration_generated": false,
+      "english": "Those persons who consumes large quantity of sneha daily, those who can tolerate hunger and thirst, whose digestive and bodily strength is strong, who suffer from gulma (inflammation in digestive tract), snakebite cases, patients of visarpa (erysipelas), unmada (insanity), mutrakrichchra (dysuria) and constipation are advised to consume maximum dose of sneha.\nMaximum dose when used correctly quickly cures diseases. It removes excess of vitiated dosha out of the body, reaches all body channels, improves strength and rejuvenates the body, sense organs, and the mind.",
+      "english_source": "carakaonline",
+      "english_alt": "Persons who are habituated to heavy oleation or hardened to hunger and thirst, who have very strong digestive power, who are very vigorous and who are suffering from gulma, snake-bite, actue spreading affections, insanity, dysuria and scybalous stools, should take the maximum dose of oleation (sneha).\n\nNow, listen to the benefits of the maximum dose. This dose, if properly administered, soon quells the above-mentioned disorders. This maximum dose is able to pervade every part of the body and draw out all the morbid matter. It is invigorating and revitalizing to the body, senses and mind.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31-34"
+        ],
+        "wisdomlib": [
+          "31-32",
+          "33-34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 84
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v035-037",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 37,
+      "verse_label": "35-37",
+      "section": "Persons suitable for moderate dose and its benefits",
+      "sanskrit": "अरुष्कस्फोटपिडकाकण्डूपामाभिरर्दिताः।\nकुष्ठिनश्च प्रमीढाश्च वातशोणितिकाश्च ये॥३५॥\nनातिबह्वाशिनश्चैव मृदुकोष्ठास्तथैव च।\nपिबेयुर्मध्यमां मात्रां मध्यमाश्चापि ये बले॥३६॥\nमात्रैषा मन्दविभ्रंशा न चातिबलहारिणी।\nसुखेन च स्नेहयति शोधनार्थे च युज्यते॥३७॥",
+      "transliteration": "aruṣkasphōṭapiḍakākaṇḍūpāmābhirarditāḥ।\nkuṣṭhinaśca pramīḍhāśca vātaśōṇitikāśca yē॥35॥\nnātibahvāśinaścaiva mr̥dukōṣṭhāstathaiva ca।\npibēyurmadhyamāṁ mātrāṁ madhyamāścāpi yē balē॥36॥\nmātraiṣā Mandavibhraṁśā na cātibalahāriṇī।\nsukhēna ca snēhayati śōdhanārthē ca yujyatē॥37॥",
+      "transliteration_generated": false,
+      "english": "Patients of arushka (eruptions on scalp), sphota (vesicles), pidaka (big eruptions), itching, pama (scabies), kushtha (skin disorders), prameha (diabetics), vatashonita (gout), those who never consume large quantities of food, those with mridukoshtha (soft bowel habit),and those having moderate strength are advised to consume moderate dose of sneha.\nA moderate dose never causes any serious complication. It never reduces strength, provides oleation with ease, and can be used for shodhana (body purification).",
+      "english_source": "carakaonline",
+      "english_alt": "Persons afflicted with boils, vescicles, pimples, pruritus, papules and similar eruptions, as also persons suffering from dermatosis, anomalies of urinary secretion, rheumatic conditions, and those who are not heavy eaters, who are soft-bowelled, and those possessing average vitality, should take the moderate dose.\n\nThis dose is not attended with severe complications. It does not reduce the strength very much, conduces to oleation (sneha) with ease and is prescribed for purification.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35-37"
+        ],
+        "wisdomlib": [
+          "35-36",
+          "37"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 71
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v038-040",
+      "pada": null,
+      "verse_start": 38,
+      "verse_end": 40,
+      "verse_label": "38-40",
+      "section": "Persons suitable for lowest dose and its benefits",
+      "sanskrit": "ये तु वृद्धाश्च बालाश्च सुकुमाराः सुखोचिताः।\nरिक्तकोष्ठत्वमहितं येषां मन्दाग्नयश्च ये॥३८॥\nज्वरातीसारकासाश्च येषां चिरसमुत्थिताः।\nस्नेहमात्रां पिबेयुस्ते ह्रस्वां ये चावरा बले॥३९॥\nपरिहारे सुखा चैषा मात्रा स्नेहनबृंहणी।\nवृष्या बल्या निराबाधा चिरं चाप्यनुवर्तते॥४०॥",
+      "transliteration": "yē tu vr̥ddhāśca bālāśca sukumārāḥ sukhōcitāḥ।\nriktakōṣṭhatvamahitaṁ yēṣāṁ mandāgnayaśca yē॥38॥\njvarātīsārakāsāśca yēṣāṁ ciRasamutthitāḥ।\nsnēhamātrāṁ pibēyustē hrasvāṁ yē cāvarā balē॥39॥\nparihārē sukhā caiṣā mātrā snēhanabr̥ṁhaṇī।\nvr̥ṣyā balyā nirābādhā ciraṁ cāpyanuvartatē॥40॥",
+      "transliteration_generated": false,
+      "english": "Those who are old, young (children), those with tender physique, living luxurious life, those who cannot tolerate hunger or have difficulty with empty stomach, those suffering from poor digestion, patients suffering from fever, diarrhea and cough, those having poor body strength are advised to consume the smallest dose of sneha.\nThe lowest dose of sneha has minimal restrictions for its consumption. It does oleation and produces stoutness in the body, acts as an aphrodisiac, gives strength to the body, never causes any complication and can be used for longer duration.",
+      "english_source": "carakaonline",
+      "english_alt": "Those who are old, young, and delicate, given to easeful life, to whom the emptiness of bowels is unwholesome, whose digestive fire is low, who suffer from chronic fever, diarrhea or cough and are of low vitality, should take the minimum dose.\n\nThis dose needs little aftercare, conduces to oleation, is roborant, virilific, invigorating and harmless and can be used for a long time.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "38-40"
+        ],
+        "wisdomlib": [
+          "38-39",
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 90
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v041-043",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 43,
+      "verse_label": "41-43",
+      "section": "Persons suitable for consumption of ghee",
+      "sanskrit": "वातपित्तप्रकृत यो वातपित्तविकारिणः।\nचक्षुःकामाः क्षताः क्षीणा वृद्धा बालास्तथाऽबलाः॥४१॥\nआयुःप्रकर्षकामाश्च बलवर्णस्वरार्थिनः।\nपुष्टिकामाः प्रजाकामाः सौकुमार्यार्थिनश्च ये॥४२॥\nदीप्त्योजःस्मृतिमेधाग्निबुद्धीन्द्रियबलार्थिनः।\nपिबेयुः सर्पिरार्ताश्च दाहशस्त्रविषाग्निभिः॥४३॥",
+      "transliteration": "vātaPittaprakr̥tayō vātaPittavikāriṇaḥ।\ncakṣuḥkāmāḥ kṣatāḥ kṣīṇā vr̥ddhā bālāstathā'balāḥ॥41॥\nāyuḥprakarṣakāmāśca balavarṇasvarārthinaḥ।\npuṣṭikāmāḥ prajākāmāḥ saukumāryārthinaśca yē॥42॥\ndīptyōjaḥsmr̥timēdhāgnibuddhīndriyabalārthinaḥ।\npibēyuḥ sarpirārtāśca dāhaśastraviṣāgnibhiḥ॥43॥",
+      "transliteration_generated": false,
+      "english": "Persons having vata-pitta prakriti, those suffering from vata- pitta disorders, those desiring good eyesight, those who are wounded, emaciated, old and infirm, children and women, those willing to live long, those willing to have good strength, complexion, voice, nourishment, healthy progeny, luxurious lifestyle, good vitality, memory, intelligence, digestive strength, strength of sense organs, and those suffering from burning sensation, injury by weapon, poison and fire should drink ghrita.",
+      "english_source": "carakaonline",
+      "english_alt": "Those who are of vata and pitta habitus or suffering from vata and pitta disorders, those who are keen on preserving their eye-sight, those who are injured, wasted, old, young or weak, who are desirous of longevity, improvement in strength, complexion, voice, plumpness, progeny, and youthfulness and increase of brightness, lustre, memory, talent vital, heat, understanding and power of the senses, those afflicted with heat and those that are injured by weapons, poison and fire should resort to potion of ghee.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41-43"
+        ],
+        "wisdomlib": [
+          "41-43"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 68
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v044-046",
+      "pada": null,
+      "verse_start": 44,
+      "verse_end": 46,
+      "verse_label": "44-46",
+      "section": "Persons suitable for consuming oil",
+      "sanskrit": "प्रवृद्धश्लेष्ममेदस्काश्चलस्थूलगलोदराः।\nवातव्याधिभिराविष्टा वातप्रकृतयश्च ये॥४४॥\nबलं तनुत्वं लघुतां दृढतां स्थिरगात्रताम् ।\nस्निग्धश्लक्ष्णतनुत्वक्तां ये च काङ्क्षन्ति देहिनः॥४५॥\nकृमिकोष्ठाः क्रूरकोष्ठास्तथा नाडीभिरर्दिताः।\nपिबेयुः शीतले काले तैलं तैलोचिताश्च ये॥४६॥",
+      "transliteration": "pravr̥ddhaślēṣmamēdaskāścalasthūlagalōdarāḥ।\nvātavyādhibhirāviṣṭā vātaprakr̥tayaśca yē॥44॥\nbalaṁ tanutvaṁ laghutāṁ dr̥ḍhatāṁ sthiragātratām ।\nSnigdhaślakṣṇatanutvaktāṁ yē ca kāṅkṣanti dēhinaḥ॥45॥\nkr̥mikōṣṭhāḥ krūrakōṣṭhāstathā nāḍībhirarditāḥ।\npibēyuḥ śītalē kālē tailaṁ tailōcitāśca yē॥46॥",
+      "transliteration_generated": false,
+      "english": "Those having aggravated kapha dosha, excess meda dhatu (fat tissue), those having thick neck and abdomen (excess flabbiness with deposition of fat in the neck and abdominal region), those suffering from vata disorders, individuals with vata prakriti (predisposition), those who desire strength, slim and lean physique, dexterity and agility, sturdiness and stability of body, unctuous, smooth and silky skin, those who have worms in their abdomen, have hard bowel, those suffering sinus ulcers, and those used to consuming oils, should drink oils especially during cold season.",
+      "english_source": "carakaonline",
+      "english_alt": "Those who have kapha and fat in excess, who have pendulous and fatty neck and belly, who are overcome by vata disorders; who are of vata habitus,\n\nwho desire strength, lean; ness, lightness, firmness, stability of limbs and elastic, smooth and thin skin, who are infected with intestinal worms, who are hard-bowelled and, suffer from sinuses or fistulas and are accustomed to oils, should quaff oil in the cold season.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "44-46"
+        ],
+        "wisdomlib": [
+          "44",
+          "45-46"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 86
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v047-049",
+      "pada": null,
+      "verse_start": 47,
+      "verse_end": 49,
+      "verse_label": "47-49",
+      "section": "Persons suitable for consumption of muscle fat",
+      "sanskrit": "वातातपसहा ये च रूक्षा भाराध्वकर्शिताः।\nसंशुष्करेतोरुधिरा निष्पीतकफमेदसः॥४७॥\nअस्थिसन्धिसिरास्नायुमर्मकोष्ठमहारुजः।\nबलवान्मारुतो येषां खानि चावृत्य तिष्ठति॥४८॥\nमहच्चाग्निबलं येषां वसासात्म्याश्च ये नराः।\nतेषां स्नेहयितव्यानां वसापानं विधीयते॥४९॥",
+      "transliteration": "vātātapasahā yē ca rūkṣā bhārādhvakarśitāḥ।\nsaṁśuṣkarētōrudhirā niṣpītaKaphamēdasaḥ॥47॥\nasthisandhisirāsnāyumarmakōṣṭhamahārujaḥ।\nbalavānmārutō yēṣāṁ khāni cāvr̥tya tiṣṭhati॥48॥\nmahaccāgnibalaṁ yēṣāṁ vasāsātmyāśca yē narāḥ।\ntēṣāṁ snēhayitavyānāṁ vasāpānaṁ vidhīyatē॥49॥",
+      "transliteration_generated": false,
+      "english": "Those who can tolerate breeze and sunlight, who have dryness in body, those who are emaciated due to excessive weightlifting and walking, those who have depleted semen and blood, decreased levels of kapha and meda, those who suffer from severe pain in bones, joints, veins, ligaments, vital spots and alimentary tract, those in whom highly aggravated vata remains covered in blocked channels of the body, those who have strong digestive power and are used to drinking or consuming muscle fat should drink vasa (muscle fat).",
+      "english_source": "carakaonline",
+      "english_alt": "Those who are inured to severe wind and sun and who are dry, emaciated by load-carrying and way-faring, whose semen, blood, kapha and fat have decreased, who have severe pain in the bones, joints, vessels, muscles, vital parts, and alimentary tract, and in whom the highly provoked vata, becoming localized, has obstructed the various orifices of the body, those whose digestive power is very great and to whom animal-fat is hpmologatory-in all these cases, where oleation (sneha) is indicated, animal fat is prescribed.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "47-49"
+        ],
+        "wisdomlib": [
+          "47-49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 85
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v050-051",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 51,
+      "verse_label": "50-51",
+      "section": "Persons suitable for consumption of bone marrow",
+      "sanskrit": "यःदीप्ताग्न क्लेशसहा घस्मराः स्नेहसेविनः।\nवातार्ताः क्रूरकोष्ठाश्च स्नेह्या मज्जानमाप्नुयुः॥५०॥\nयेभ्यो येभ्यो हितो यो यः स्नेहः स परिकीर्तितः।५१।\nस्नेहनस्य प्रकर्षौ तु सप्तरात्रत्रिरात्रकौ॥५१॥",
+      "transliteration": "dīptāgnayaḥ klēśasahā ghasmarāḥ snēhasēvinaḥ।\nvātārtāḥ krūrakōṣṭhāśca snēhyā majjānamāpnuyuḥ॥50॥\nyēbhyō yēbhyō hitō yō yaḥ snēhaḥ sa parikīrtitaḥ।51।\nsnēhanasya prakarṣau tu saptarātratrirātrakau॥51॥",
+      "transliteration_generated": false,
+      "english": "Those having strong digestive power, are capable of tolerating excessive physical exertion, who eat large quantities of food often, who consume sneha often, those suffering from vata disorders, and those suffering from hard bowel movement are advised to consume bone marrow.\n\nThe recommended maximum duration for snehapana is either seven nights or three nights.",
+      "english_source": "carakaonline",
+      "english_alt": "Those whose digestive fire is very active, who are inured to hardships, who are gluttonous, and habitual takers of oleation (sneha), afflicted with vata, hard-bowelled and who need oleation, should use marrow for oleation. Thus has been described each group of oleation, as also which group is useful to which sort of patient.\n\nThere are two courses of oleation: one of seven days and the other of three days.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50-51",
+          "51"
+        ],
+        "wisdomlib": [
+          "50-50½",
+          "51"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 54
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v052-052",
+      "pada": null,
+      "verse_start": 52,
+      "verse_end": 52,
+      "verse_label": "52",
+      "section": "Persons suitable for snehana (oleation)",
+      "sanskrit": "स्वेद्याः शोधयितव्याश्च रूक्षा वातविकारिणः।\nव्यायाममद्यस्त्रीनित्याः स्नेह्याः स्युर्ये च चिन्तकाः॥५२॥",
+      "transliteration": "svēdyāḥ śōdhayitavyāśca rūkṣā vātavikāriṇaḥ।\nvyāyāmamadyastrīnityāḥ snēhyāḥ syuryē ca cintakāḥ॥52॥",
+      "transliteration_generated": false,
+      "english": "Those who are scheduled for sudation or purification therapies, those having dryness in body, those suffering for vata disorders, those doing exercise regularly, those drinking alcohol often, those indulged in sexual activities often and those suffering from mental stress are advised to undergo oleation therapy.",
+      "english_source": "carakaonline",
+      "english_alt": "Oleation (sneha) is indicated in those who are to undergo sudation or purification procedures those who are dehydrated, suffering from vata disordors; those who are addicted to exercise, wine and women, and those who are given to mental exertion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "52"
+        ],
+        "wisdomlib": [
+          "52"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v053-056",
+      "pada": null,
+      "verse_start": 53,
+      "verse_end": 56,
+      "verse_label": "53-56",
+      "section": "Contraindications of oleation",
+      "sanskrit": "संशोधनादृते येषां रूक्षणं सम्प्रवक्ष्यते।\nन तेषां स्नेहनं शस्तमुत्सन्नकफमेदसाम्॥५३॥\nअभिष्यण्णाननगुदा नित्यमन्दाग्नयश्च ये।\nतृष्णामूर्च्छापरीताश्च गर्भिण्यस्तालुशोषिणः॥५४॥\nअन्नद्विषश्छर्दयन्तो जठरामगरार्दिताः।\nदुर्बलाश्च प्रतान्ताश्च स्नेहग्लाना मदातुराः॥५५॥\nन स्नेह्या वर्तमानेषु न नस्तो बस्तिकर्मसु।\nस्नेहपानात् प्रजायन्ते तेषां रोगाः सुदारुणाः॥५६॥",
+      "transliteration": "saṁśōdhanādr̥tē yēṣāṁ rūkṣaṇaṁ sampravakṣyatē।\nna tēṣāṁ snēhanaṁ śastamutsannaKaphamēdasām॥53॥\nabhiṣyaṇṇānanagudā nityamandāgnayaśca yē।\ntr̥ṣṇāmūrcchāparītāśca garbhiṇyastāluśōṣiṇaḥ॥54॥\nannadviṣaśchardayantō jaṭharāmagarārditāḥ।\ndurbalāśca pratāntāśca snēhaglānā madāturāḥ॥55॥\nna snēhyā vartamānēṣu na nastō Bastikarmasu।\nsnēhapānāt prajāyantē tēṣāṁ rōgāḥ sudāruṇāḥ॥56॥",
+      "transliteration_generated": false,
+      "english": "Those advised for therapy without undergoing body purifications and those having excessively increased kapha and meda are not advised to undergo oleation. Those having excessive secretions from their mouth and rectum, suffering from frequent bouts of indigestion, those suffering from thirst and fainting, pregnant women, those having dryness of throat, who have aversion to food, who are sick or suffer from vomiting sensation, accumulation of ama in jathara (stomach), those who have been exposed to artificial poisons, those who are weak, those in whom body tissues have depleted, those who are exhausted by the use of sneha, those having alcohol intoxication, those undergoing nasya therapy (nasal administration of drugs) or basti (medicated enema) should not consume sneha. Oleation in such patients may cause serious ailments.",
+      "english_source": "carakaonline",
+      "english_alt": "Oleation (sneha) is contra-indicated in those who have been advised, dehydration therapy without the purificatory procedure, and in those in whom kapha and fat have increased.\n\nTo those who have profuse mucus-discharge from the mouth or rectum, who have constantly low digestive fire, who are overcome by thirst, and fainting to a gravida, to those who have parched palate,\n\nto those who have repulsion for food, vomit, to those who are afflicted with the diseases of the stomach, chyme disorders and chronic poisonings, to those who are weak and excessively attenuated, to those who have disgust for oleation who are suffering from chronic alcoholism and to those who are undergoing the procedure of nasal medication or enema, oleation (sneha) should not be given, for otherwise, the patient is liable to contract dreadful diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "53-56"
+        ],
+        "wisdomlib": [
+          "53",
+          "54",
+          "55-56"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 125
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v057-059",
+      "pada": null,
+      "verse_start": 57,
+      "verse_end": 59,
+      "verse_label": "57-59",
+      "section": "Signs of inadequate, proper and excess oleation",
+      "sanskrit": "पुरीषं ग्रथितं रूक्षं वायुरप्रगुणो मृदुः।\nपक्ता खरत्वं रौक्ष्यं च गात्रस्यास्निग्धलक्षणम्॥५७॥\nवातानुलोम्यं दीप्तोऽग्निर्वर्चः स्निग्धमसंहतम्।\nमार्दवं स्निग्धता चाङ्गे स्निग्धानामुपजायते॥५८॥\nपाण्डुता गौरवं जाड्यं पुरीषस्याविपक्वता।\nतन्द्रीररुचिरुत्केशः स्यादतिस्निग्धलक्षणम्॥५९॥",
+      "transliteration": "purīṣaṁ grathitaṁ rūkṣaṁ vāyurapraguṇō mr̥duḥ।\npaktā kharatvaṁ raukṣyaṁ ca gātrasyāSnigdhalakṣaṇam॥57॥\nvātānulōmyaṁ dīptō'gnirvarcaḥ Snigdhamasaṁhatam।\nmārdavaṁ Snigdhatā cāṅgē snigdhānāmupajāyatē॥58॥\npāṇḍutā gauravaṁ jāḍyaṁ purīṣasyāvipakvatā।\ntandrīrarucirutkēśaḥ syādatiSnigdhalakṣaṇam॥59॥",
+      "transliteration_generated": false,
+      "english": "Indication oleation | Proper oleation | Excess oleation\nHard faeces | Proper movement of vata downwards | Pallor\nDry faeces | Increased digestive power | Heaviness in body\nFlatus not moving easily and softly | Lubricated faeces which are soft and not well formed | Lassitude\nReduced digestive power | Softness and oleation of body | Improperly formed faeces\nRoughness and dryness in the body | | Stupor, Tastelessness, Nausea",
+      "english_source": "carakaonline",
+      "english_alt": "Stools remaining scybalous and dry, the Vata not becoming regulated, the digestive power remaining weak, and roughness and dryness of limbs persisting-all these, are the signs of under-oleation.\n\nThe Vata becoming regulated, the gastric fire becoming activated, the stools being unctuous and loose, and the body becoming soft and smooth-these are the signs of successful oleation.\n\nPallor, heaviness, dullness, undigested condition of stools, torpor, anorexia and retching are the signs of over-oleation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "57-59"
+        ],
+        "wisdomlib": [
+          "57",
+          "58",
+          "59"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 70
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v060-061",
+      "pada": null,
+      "verse_start": 60,
+      "verse_end": 61,
+      "verse_label": "60-61",
+      "section": "Regimen before sneha consumption",
+      "sanskrit": "द्रवोष्णमनभिष्यन्दि भोज्यमन्नं प्रमाणतः।\nनातिस्निग्धमसङ्कीर्णं श्वः स्नेहं पातुमिच्छता॥६०॥\nपिबेत् संशमनं स्नेहमन्नकाले प्रकाङ्क्षितः।\nशुद्ध्यर्थं पुनराहारे नैशे जीर्णे पिबेन्नरः॥६१॥",
+      "transliteration": "dravōṣṇamanabhiṣyandi bhōjyamannaṁ pramāṇataḥ।\nnātiSnigdhamasaṅkīrṇaṁ śvaḥ snēhaṁ pātumicchatā॥60॥\npibēt saṁśamanaṁ snēhamannakālē prakāṅkṣitaḥ।\nśuddhyarthaṁ punarāhārē naiśē jīrṇē pibēnnaraḥ॥61॥",
+      "transliteration_generated": false,
+      "english": "On the day before administration of sneha, one should take warm, liquid diet in proper quantity. The food should not increase secretions, possess unctuousness or material with opposing properties.\nIf sneha is for the purpose of samshamana (pacification of dosha internally), it should be taken at the time of meals and if meant for shuddhi (purification) it should be given when food consumed in the previous night has been digested.",
+      "english_source": "carakaonline",
+      "english_alt": "A person desirous of taking oleation (sneha) the next morning, should take, in due measure, diet which is liquid, hot, not provocative of Kapha, not very unctuous and not promiscuous.\n\nThe sedative dose of oleation (sneha) may be taken at the usual time of meals if a person is hungry; while the purificatory dose should be taken after the night-meal has been completely digested.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "60-61"
+        ],
+        "wisdomlib": [
+          "60",
+          "61"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 70
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v062-064",
+      "pada": null,
+      "verse_start": 62,
+      "verse_end": 64,
+      "verse_label": "62-64",
+      "section": "Do's and don'ts after sneha consumption",
+      "sanskrit": "उष्णोदकोपचारी स्याद्ब्रह्मचारी क्षपाशयः ।\nशकृन्मूत्रानिलोद्गारानुदीर्णांश्च न धारयेत्॥६२॥\nव्यायाममुच्चैर्वचनं क्रोधशोकौ हिमातपौ।\nवर्जयेदप्रवातं च सेवेत शयनासनम्॥६३॥\nस्नेहं पीत्वा नरः स्नेहं प्रतिभुञ्जान एव च।\nस्नेहमिथ्योपचाराद्धि जायन्ते दारुणा गदाः॥६४॥",
+      "transliteration": "uṣṇōdakōpacārī syādbrahmacārī kṣapāśayaḥ ।\nśakr̥nmūtrānilōdgārānudīrṇāṁśca na dhārayēt॥62॥\nvyāyāmamuccairvacanaṁ krōdhaśōkau himātapau।\nvarjayēdapravātaṁ ca sēvēta śayanāsanam॥63॥\nsnēhaṁ pītvā naraḥ snēhaṁ pratibhuñjāna ēva ca।\nsnēhamithyōpacārāddhi jāyantē dāruṇā gadāḥ॥64॥",
+      "transliteration_generated": false,
+      "english": "Use warm water for all purposes\nObserve abstinence\nSleep only at night\nDo not suppress the urge to pass feces, urine, flatus and belching\nDo not engage in physical exercises and rein in emotions, talking loudly, getting angry, or becoming upset, etc\nDo not get sleep or sit while exposed to snow, sunlight and breeze\nOne who after consuming sneha takes oily food and does not follow the aforementioned guidelines gets affected by severe diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "He should use only warm water, observe celibacy, sleep only at night, refrain from suppressing the urges of feces, urine, flatus and eructation, avoid physical exercise, loud speaking, anger, grief, severe cold and sunshine, and should sleep and sit in a place free from draughts. Such is the regimen to be observed after and during the oleation course. Severe disorders ensue from wrongful regimen during oleation procedures (sneha).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "62-64"
+        ],
+        "wisdomlib": [
+          "62-64"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 75
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v065-069",
+      "pada": null,
+      "verse_start": 65,
+      "verse_end": 69,
+      "verse_label": "65-69",
+      "section": "Features according to bowel habits",
+      "sanskrit": "मृदुकोष्ठस्त्रिरात्रेण स्निह्यत्यच्छोपसेवया।\nस्निह्यति क्रूरक्रोष्ठस्तु सप्तरात्रेण मानवः॥६५॥\nगुडमिक्षुरसं मस्तु क्षीरमुल्लोडितं दधि।\nपायसं कृशरां सर्पिः काश्मर्यत्रिफलारसम्॥६६॥\nद्राक्षारसं पीलुरसं जलमुष्णमथापि वा।\nमद्यं वा तरुणं पीत्वा मृदुकोष्ठो विरिच्यते॥६७॥\nविरेचयन्ति नैतानि क्रूरकोष्ठं कदाचन।\nभवति क्रूरकोष्ठस्य ग्रहण्यत्युल्बणानिला॥६८॥\nउदीर्णपित्ताऽल्पकफा ग्रहणी मन्दमारुता।\nमृदुकोष्ठस्य तस्मात् स सुविरेच्यो नरः स्मृतः॥६९॥",
+      "transliteration": "mr̥dukōṣṭhastrirātrēṇa snihyatyacchōpasēvayā।\nsnihyati krūrakrōṣṭhastu saptarātrēṇa mānavaḥ॥65॥\nguḍamikṣuRasaṁ mastu kṣīramullōḍitaṁ dadhi।\npāyasaṁ kr̥śarāṁ sarpiḥ kāśmaryatriphalāRasam॥66॥\ndrākṣāRasaṁ pīluRasaṁ jalamuṣṇamathāpi vā।\nmadyaṁ vā taruṇaṁ pītvā mr̥dukōṣṭhō viricyatē॥67॥\nvirēcayanti naitāni krūrakōṣṭhaṁ kadācana।\nbhavati krūrakōṣṭhasya grahaṇyatyulbaṇānilā॥68॥\nudīrṇapittā'lpakaphā grahaṇī Mandamārutā।\nmr̥dukōṣṭhasya tasmāt sa suvirēcyō naraḥ smr̥taḥ॥69॥",
+      "transliteration_generated": false,
+      "english": "Individuals with soft bowel movement require a maximum dose of three days of acchapana (sneha alone) while those suffering from krura koshtha (hard bowel) require the seven-day long (maximum) dose regimen.\nIndividuals with soft bowel movement require the following as purgatives: jaggery, sugarcane juice, whey of curd, milk, water of curd, milk pudding, krishara (rice cooked with black gram), ghee, juice (decoction) of kashmari (Gmelina arborea), triphala (combination of Terminalia chebula, Terminalia bellirica and Emblica officinalis), pilu (Salvadora persica Linn.), draksha (Vitis vinifera Linn), warm water or fresh wine.\nThese do not help an individual suffering from hard bowel movement because of the prominence of vata in their grahani (duodenum). \"Soft bowel individuals\" have predominance of pitta and less kapha and vata in their duodenum, and hence gets purgation easily.",
+      "english_source": "carakaonline",
+      "english_alt": "A soft-bowelled person gets oleated in three days by using pure oleation substances while a hard-bowelled person takes seven days to get oleated.\n\nGur, sugar-cane juice, curds, water, milk, churned curds, pudding, kedgeree, ghee, juices of white teak and the three myrobalans, grape-juice, juice of toothbrush tree, warm water and fresh wine-a soft-bowelled person is purged by a draught of any one of these.\n\nThese will however fail to purge the hard-bowelled person. The assimilative organs of a hard-bowelled person are affected by excess of Vata.\n\nThe assimilative organs of a soft-bowelled person are affected by excess of Pitta, meagreness of Kapha and mildness of Vata; hence such a man is said to be easilu purgeable.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "65-69"
+        ],
+        "wisdomlib": [
+          "65",
+          "66-67",
+          "68",
+          "69"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 130
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v070-078",
+      "pada": null,
+      "verse_start": 70,
+      "verse_end": 78,
+      "verse_label": "70-78",
+      "section": "Complications of improper sneha consumption and its treatment",
+      "sanskrit": "उदीर्णपित्ता ग्रहणी यस्य चाग्निबलं महत्।\nभस्मीभवति तस्याशु स्नेहः पीतोऽग्नितेजसा॥७०॥\nस जग्ध्वा स्नेहमात्रां तामोजः प्रक्षारयन् बली।\nस्नेहाग्निरुत्तमां तृष्णां सोपसर्गामुदीरयेत्॥७१॥\nनालं स्नेहसमृद्धस्य शमायान्नं सुगुर्वपि।\nस चेत् सुशीतं सलिलं नासादयति दह्यते।\nयथैवाशीविषः कक्षमध्यगः स्वविषाग्निना॥७२॥\nअजीर्णे यदि तु स्नेहे तृष्णा स्याच्छर्दयेद्भिषक्।\nशीतोदकं पुनः पीत्वा भुक्त्वा रूक्षान्नमुल्लिखेत्॥७३॥\nन सर्पिः केवलं पित्ते पेयं सामे विशेषतः।\nसर्वं ह्यनुरजेद्देहं हत्वा सञ्ज्ञां च मारयेत्॥७४॥\nतन्द्रा सोत्क्लेश आनाहो ज्वरः स्तम्भो विसञ्ज्ञता।\nकुष्ठानि कण्डूः पाण्डुत्वं शोफार्शांस्यरुचिस्तृषा॥७५॥\nजठरं ग्रहणीदोषाः स्तैमित्यं वाक्यनिग्रहः।\nशूलमामप्रदोषाश्च जायन्ते स्नेहविभ्रमात्॥७६॥\nतत्राप्युल्लेखनं शस्तं स्वेदः कालप्रतीक्षणम्।\nप्रति प्रति व्याधिबलं बुद्ध्वा स्रंसनमेव च॥७७॥\nतक्रारिष्टप्रयोगश्च रूक्षपानान्नसेवनम्।\nमूत्राणां त्रिफलायाश्च स्नेहव्यापत्तिभेषजम्॥७८॥",
+      "transliteration": "udīrṇapittā grahaṇī yasya cāgnibalaṁ mahat।\nbhasmībhavati tasyāśu snēhaḥ pītō'gnitējasā॥70॥\nsa jagdhvā snēhamātrāṁ tāmōjaḥ prakṣārayan balī।\nsnēhāgniruttamāṁ tr̥ṣṇāṁ sōpasargāmudīrayēt॥71॥\nnālaṁ snēhasamr̥ddhasya śamāyānnaṁ sugurvapi।\nsa cēt suśītaṁ salilaṁ nāsādayati dahyatē।\nyathaivāśīviṣaḥ kakṣamadhyagaḥ svaviṣāgninā॥72॥\najīrṇē yadi tu snēhē tr̥ṣṇā syācchardayēdbhiṣak।\nśītōdakaṁ punaḥ pītvā bhuktvā rūkṣānnamullikhēt॥73॥\nna sarpiḥ kēvalaṁ pittē pēyaṁ sāmē viśēṣataḥ।\nsarvaṁ hyanurajēddēhaṁ hatvā sañjñāṁ ca mārayēt॥74॥\ntandrā sōtklēśa ānāhō jvaraḥ stambhō visañjñatā।\nkuṣṭhāni kaṇḍūḥ pāṇḍutvaṁ śōphārśāṁsyarucistr̥ṣā॥75॥\njaṭharaṁ grahaṇīdōṣāḥ staimityaṁ vākyanigrahaḥ।\nśūlamāmapradōṣāśca jāyantē snēhavibhramāt॥76॥\ntatrāpyullēkhanaṁ śastaṁ svēdaḥ kālapratīkṣaṇam।\nprati prati vyādhibalaṁ buddhvā sraṁsanamēva ca॥77॥\ntakrāriṣṭaprayōgaśca rūkṣapānānnasēvanam।\nmūtrāṇāṁ triphalāyāśca snēhavyāpattibhēṣajam॥78॥",
+      "transliteration_generated": false,
+      "english": "Individuals with highly aggravated pitta in duodenum have excessive digestive strength, and therefore are able to digest or metabolize fat easily. Since their ojas gets displaced and their digestive power produces thirst, even great quantities of solid food consumption does not quench the fire stimulated by drinking fat, and therefore they do not find relief even with cold water. They suffer from the burning sensation of agni in them as if they have ingested snake venom.\nWhen the sneha consumed does not undergo digestion and there is thirst then the physician should get it out through emesis, make the patient drink copious amounts of cold water, eat dry food items, and then make him vomit again.\nGhrita should not be taken when only pitta is increased and especially when there is ama in the body. Consuming ghrita in such cases could change the physical complexion of the person to that of pitta, lead to loss of consciousness or even death.\nStupor, nausea, flatulence, fever, rigidity of the body, skin diseases, itching, pallor, edema, hemorrhoids, tastelessness, diseases of stomach and duodenum, feeling of numbness, loss of speech, abdominal pain, and various diseases related with ama could be caused by improper administration of sneha. In these conditions, oleates should be ejected out of one's system using emesis or sudation. The physician should then give mild purgation, after an interval of time, and also factoring in the severity of the disease and the condition and predisposition of the patient. Administering takrarishta, using dry food items, drinking cow urine and consuming triphala are some of the medicines recommended for cure of complications caused by the consumption of sneha.",
+      "english_source": "carakaonline",
+      "english_alt": "The oleation draught, quaffed by him whose assimilative region has an excess of Pitta and whose digestive fire is very powerful, is soon consumed to nothing by the heat of the digestive fire.\n\nThe strong gastric fire fuelled by oleation (sneha), having consumed the quantum of oleation and attenuating the vitality, creates acute thirst with many other complications.\n\nEven a very heavy meal is not able to quench the digestive fire grown inordinate with oleation draughts. If this person does not get his thirst quenched with very cooling water, he gets very much heated, just as a serpent gets afflicted by the heat of its own venom when it is caught up in a closed hole.\n\nA physician should give the patient emesis if the complication of thirst has arisen while the oleation draught is not digested. The patient may then drink cold water and take dry food; and he may be given emesis once again.\n\nSimple ghee should not be taken in conditions of Pitta and especially when it is associated with chymedisorder. It will give icteric tinge to the entire body (jaundice), and destroying consciousness, may even kill the patient.\n\nTorpor, nausea, constipation, fever, stiffness, unconsciousness, dermatosis, pruritus, pallor, edema, piles, anorexia, thirst, stomach disorders and assimilation-disorders, rigidity, suppression of speech, colic and chyme-disorders are produced as the result of wrongful oleation procedure (sneha).\n\nIn these cases, emesis, sudation and expectant treatment and laxatives are to be administered, after ascertaining the degree of severity of each complication. A course of butter-milk, wine, use of dry eats and drinks, various urines and the three myrobalans are the remedies for the complications arising from the wrongful procedure of oleation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "70-78"
+        ],
+        "wisdomlib": [
+          "70",
+          "71",
+          "72",
+          "73",
+          "74",
+          "75-76",
+          "77-78"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 274
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v079-079",
+      "pada": null,
+      "verse_start": 79,
+      "verse_end": 79,
+      "verse_label": "79",
+      "section": "Complications of improper sneha consumption and its treatment",
+      "sanskrit": "अकाले चाहितश्चैव मात्रया न च योजितः।\nस्नेहो मिथ्योपचाराच्च व्यापद्येतातिसेवितः॥७९॥",
+      "transliteration": "akālē cāhitaścaiva mātrayā na ca yōjitaḥ।\nsnēhō mithyōpacārācca vyāpadyētātisēvitaḥ॥79॥",
+      "transliteration_generated": false,
+      "english": "Sneha given at improper time, to those it does not suit, without considering proper dose, not following guidelines, and for extended duration causes complications.",
+      "english_source": "carakaonline",
+      "english_alt": "The oleation (sneha) taken at the wrong time, in contra-indicated conditions, in wrong dose, with wrong regimen or for too long a time, gives rise to complications",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "79"
+        ],
+        "wisdomlib": [
+          "79"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v080-081",
+      "pada": null,
+      "verse_start": 80,
+      "verse_end": 81,
+      "verse_label": "80-81",
+      "section": "Prescription for therapeutic purgation and emesis after oleation",
+      "sanskrit": "स्नेहात् प्रस्कन्दनं जन्तुस्त्रिरात्रोपरतः पिबेत्।\nस्नेहवद्द्रवमुष्णं च त्र्यहं भुक्त्वा रसौदनम्॥८०॥\nएकाहोपरतस्तद्वद्भुक्त्वा प्रच्छर्दनं पिबेत्।\nस्यात्त्वसंशोधनार्थीये वृत्तिः स्नेहे विरिक्तवत्॥८१॥",
+      "transliteration": "snēhāt praskandanaṁ jantustrirātrōparataḥ pibēt।\nsnēhavaddravamuṣṇaṁ ca tryahaṁ bhuktvā Rasaudanam॥80॥\nēkāhōparatastadvadbhuktvā pracchardanaṁ pibēt।\nsyāttVasaṁśōdhanārthīyē vr̥ttiḥ snēhē viriktavat॥81॥",
+      "transliteration_generated": false,
+      "english": "Therapeutic purgatives should be given three days after sneha consumption and during these three days warm and creamy (unctuous) mamsa rasa (mutton soup) and rice should be consumed. Therapeutic emesis should be administered a day after stopping sneha, and guidelines for purgation should be followed.",
+      "english_source": "carakaonline",
+      "english_alt": "After taking the oleation dose and resting for three nights, and subsisting during these three days upon unctuous, liquid and hot meat-juice together with rice, the patient should take the purgative dose.\n\nThe emetic dose may be taken after resting for one day in this manner.\n\nThe regimen in oleation (sneha) which is not to be followed by purificatory procedure, is the same as that laid down for the purificatory procedure.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "80-81"
+        ],
+        "wisdomlib": [
+          "80",
+          "81-1",
+          "81"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v082-090",
+      "pada": null,
+      "verse_start": 82,
+      "verse_end": 90,
+      "verse_label": "82-90",
+      "section": "Alternative recipes for persons averse to lipids",
+      "sanskrit": "स्नेहद्विषः स्नेहनित्या मृदुकोष्ठाश्च ये नराः।\nक्लेशासहा मद्यनित्यास्तेषामिष्टा विचारणा॥८२॥\nलावतैत्तिरमायूरहांसवाराहकौक्कुटाः।\nगव्याजौरभ्रमात्स्याश्च रसाः स्युः स्नेहने हिताः॥८३॥\nयवकोलकुलत्थाश्च स्नेहाः सगुडशर्कराः।\nदाडिमं दधि सव्योषं रससंयोगसङ्ग्रहः॥८४॥\nस्नेहयन्ति तिलाः पूर्वं जग्धाः सस्नेहफाणिताः।\nकृशराश्च बहुस्नेहास्तिलकाम्बलिकास्तथा॥८५॥\nफाणितं शृङ्गवेरं च तैलं च सुरया सह।\nपिबेद्रूक्षो भृतैर्मांसैर्जीर्णेऽश्नीयाच्च भोजनम्॥८६॥\nतैलं सुराया मण्डेन वसां मज्जानमेव वा।\nपिबन् सफाणितं क्षीरं नरः स्निह्यति वातिकः॥८७॥\nधारोष्णं स्नेहसंयुक्तं पीत्वा सशर्करं पयः।\nनरः स्निह्यति पीत्वा वा सरं दध्नः सफाणितम्॥८८॥\nपाञ्चप्रसृतिकी पेया पायसो माषमिश्रकः।\nक्षीरसिद्धो बहुस्नेहः स्नेहयेदचिरान्नरम्॥८९॥\nसर्पिस्तैलवसामज्जातण्डुलप्रसृतैः शृ(कृ)ता।\nपाञ्चप्रसृतिकी पेया पेया स्नेहनमिच्छता॥९०॥\n(शौकरो वा रसः स्निग्धः सर्पिर्लवणसंयुतः ।\nपीतो द्विर्वासरे यत्नात् स्नेहयेदचिरान्नरम् ॥१॥)।",
+      "transliteration": "snēhadviṣaḥ snēhanityā mr̥dukōṣṭhāśca yē narāḥ।\nklēśāsahā madyanityāstēṣāmiṣṭā vicāraṇā॥82॥\nlāvataittiramāyūrahāṁsavārāhakaukkuṭāḥ।\ngavyājaurabhramātsyāśca rasāḥ syuḥ snēhanē hitāḥ॥83॥\nyavakōlakulatthāśca snēhāḥ saguḍaśarkarāḥ।\ndāḍimaṁ dadhi savyōṣaṁ Rasasaṁyōgasaṅgrahaḥ॥84॥\nsnēhayanti tilāḥ pūrvaṁ jagdhāḥ sasnēhaphāṇitāḥ।\nkr̥śarāśca bahusnēhāstilakāmbalikāstathā॥85॥\nphāṇitaṁ śr̥ṅgavēraṁ ca tailaṁ ca surayā saha।\npibēdrūkṣō bhr̥tairmāṁsairjīrṇē'śnīyācca bhōjanam॥86॥\ntailaṁ surāyā maṇḍēna vasāṁ majjānamēva vā।\npiban saphāṇitaṁ kṣīraṁ naraḥ snihyati vātikaḥ॥87॥\ndhārōṣṇaṁ snēhasaṁyuktaṁ pītvā saśarkaraṁ payaḥ।\nnaraḥ snihyati pītvā vā saraṁ dadhnaḥ saphāṇitam॥88॥\npāñcaprasr̥tikī pēyā pāyasō māṣamiśrakaḥ।\nkṣīrasiddhō bahusnēhaḥ snēhayēdacirānnaram॥89॥\nsarpistailavasāmajjātaṇḍulaprasr̥taiḥ śr̥(kr̥)tā।\npāñcaprasr̥tikī pēyā pēyā snēhanamicchatā॥90॥\n(śaukarō vā Rasaḥ Snigdhaḥ sarpirlavaṇasaṁyutaḥ ।\npītō dvirvāsarē yatnāt snēhayēdacirānnaram ॥1॥)।",
+      "transliteration_generated": false,
+      "english": "Persons who dislike sneha, use fats daily, have soft bowel, can withstand strain, and who consume alcohol often are suitable for vicharana (therapy involving administration of fats mixed with other food items or preparations). Soup of meat of lava (common quail), taittira (black partridge), peacock, swan, boar, fowl, cow, goat, urabhra (wild sheep) and fish help in oleation.\nA person with excessive dryness in body should consume the following: yava (barley), kola (Bengal gram), kulattha (two flowered dolichos) mixed with fats, jaggery and sugar, juice of dadima (pomegranate), curd added with vyosha ( combination of black pepper, ginger and long pepper), sesame consumed before food, phanita (molasses) added with fats, krishara (rice cooked along with sesame, mutton etc.) added with more fats, tila kambalika (buttermilk cooked with more of tila), phanita (molasses) and sringavera (ginger) or oil of sesame added to sura (beer), roasted meat of animals. He should take meals after this is digested.\nSesame oil mixed with scum of sura (beer) or muscle fat or bone marrow or milk added with phanita (molasses) brings about oleation of the persons of vata prakriti.\nWarm milk directly from the udder of the cow added with fat, or milk added with sugar, or dadhisara (precipitate of curd) mixed with phanita (molasses), or panchaprasrita peya, or payasa (milk pudding) mixed with powders of masha (black gram) or many fats cooked with milk acts as an effective preparation for oleation.\nPeya (gruel) prepared with one prasrita (96 gram) each of ghrita, oil, muscle fat, bone marrow and rice is known as panchaprasritiki peya. This peya, or drink, may be consumed by the person desirous of oleation.",
+      "english_source": "carakaonline",
+      "english_alt": "Oleation (sneha) in the form of preparation should be given to those persons who have a disgust for oleation, who are addicted to unctuous articles, who are soft-bo welled, not inured to hardship and who are habitual drinkers.\n\nMeat-juices of common quail, partridge, peacock, swan, boar, cock, ox,goat,wild sheep and fish are wholesome for administering in the oleation procedure (sneha).\n\nBarley, small jujube, horsegram, unctuous substances, gur,crystal sugar, pomegranate, curds and the three spices are the group of articles to be used with meat-juices.\n\nTil, taken before meal together with unctuous articles and treacle will serve as oleation (sneha); and similarly will sumptuously unctuated kedgeree and curd-soup act, mixed with plenty of til.\n\nThe dehydrated man should take treacle, ginger and oil together with Sura wine; and, on this being digested, he should take a meal along with spit-roasted flesh.\n\nThe man of Vata-habitus gets oleated by taking oil together with the skim of Sura wine or animal fat or marrow, or milk mixed with treacle.\n\nA man is oleated by taking udder warm milk mixed with unctuous articles and crystal sugar, or by taking cream of curds with treacle.\n\nThe thin gruel of Pancaprasriti and milk-pudding, containing black gram and generously mixed with unctuous articles, will quickly oleate a man.\n\nThe thin gruel of Pancaprasriti articles prepared with eight tolas each of ghee, oil, fat, marrow and rice should be taken by a person desiring oleation (sneha).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "82-90"
+        ],
+        "wisdomlib": [
+          "82",
+          "83",
+          "84",
+          "85",
+          "86",
+          "87",
+          "88",
+          "89",
+          "90"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 273
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v091-094",
+      "pada": null,
+      "verse_start": 91,
+      "verse_end": 94,
+      "verse_label": "91-94",
+      "section": "Special precautions in skin disease, urinary diseases and swellings",
+      "sanskrit": "ग्राम्यानूपौदकं मांसं गुडं दधि पयस्तिलान्।\nकुष्ठी शोथी प्रमेही च स्नेहने न प्रयोजयेत्॥९१॥\nस्नेहैर्यथार्हं तान् सिद्धैः स्नेहयेदविकारिभिः।\nपिप्पलीभिर्हरीतक्या सिद्धैस्त्रिफलयाऽपि वा॥९२॥\nद्राक्षामलकयूषाभ्यां दध्ना चाम्लेन साधयेत्।\nव्योषगर्भं भिषक् स्नेहं पीत्वा स्निह्यति तं नरः॥९३॥\nयवकोलकुलत्थानां रसाः क्षारः सुरा दधि।\nक्षीरसर्पिश्च तत् सिद्धं स्नेहनीयं घृतोत्तमम्॥९४॥",
+      "transliteration": "grāmyānūpaudakaṁ māṁsaṁ guḍaṁ dadhi payastilān।\nkuṣṭhī śōthī pramēhī ca snēhanē na prayōjayēt॥91॥\nsnēhairyathārhaṁ tān siddhaiḥ snēhayēdavikāribhiḥ।\npippalībhirharītakyā siddhaistriphalayā'pi vā॥92॥\ndrākṣāmalakayūṣābhyāṁ dadhnā cāmlēna sādhayēt।\nvyōṣagarbhaṁ bhiṣak snēhaṁ pītvā snihyati taṁ naraḥ॥93॥\nyavakōlakulatthānāṁ rasāḥ kṣāraḥ surā dadhi।\nkṣīRasarpiśca tat siddhaṁ snēhanīyaṁ ghr̥tōttamam॥94॥",
+      "transliteration_generated": false,
+      "english": "For oleation of patients suffering from skin diseases, edema and diabetes, one should not use meat of animals either domesticated, or of marshy regions or those living in water. Jaggery, curd, milk and sesame seeds are also to be avoided. They should be given suitable fat boiled with pippali, haritaki or triphala. The physician may prepare sneha by boiling it with draksha (grape), amalaki (emblica officinalis) or with sour curd added with vyosha (combination of black pepper, ginger and long pepper). The sneha processesd with decoction of yava (barley), kola (Bengal gram), kulattha (two flowered dolichos), yava kshara (alakali prepared from yava), sura(beer), curd, milk and ghee is best in these cases.",
+      "english_source": "carakaonline",
+      "english_alt": "The pork-juice mixed with unctuous substances and combined with ghee and salt, taken twice a day diligently oleates a man soon.\n\nPersons suffering from dermatosis, edema and anomalies of urinary secretion should not use for oleation (sneha), the flesh of domestic, wet-land and aquatic animals, gur, curds, milk and til.\n\nThey should be oleated as indicated, with oleation preparation made of articles preventive of all complications, as for instance, preparations made with long pepper, chebulic myrobalan or the three myrobalans.\n\nThe physician should prepare the oleation (sneha) with the decoction of grapes and emblic myrobalan mixed with sour curds and the pulp of the three spices; by taking this potion, a man gets oleated.\n\nGhee extracted direct from milk and prepared with the soup of barley, indian jujube and horse-gram, alkali, Sura wine and curds is the best of all ghees to be used in oleation (sneha).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "91-94"
+        ],
+        "wisdomlib": [
+          "91-1",
+          "91",
+          "92",
+          "93",
+          "94"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 112
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v095-095",
+      "pada": null,
+      "verse_start": 95,
+      "verse_end": 95,
+      "verse_label": "95",
+      "section": "Special precautions in diseases of reproductive system",
+      "sanskrit": "तैलमज्जवसासर्पिर्बदरत्रिफलारसैः।\nयोनिशुक्रप्रदोषेषु साधयित्वा प्रयोजयेत्॥९५॥",
+      "transliteration": "tailaMajjavasāsarpirbadaratriphalāRasaiḥ।\nyōniśukrapradōṣēṣu sādhayitvā prayōjayēt॥95॥",
+      "transliteration_generated": false,
+      "english": "Oil, bone marrow, muscle fat, ghrita boiled with a decoction of badara and triphala (combination of terminalia chebula, terminalia bellirica and emblica officinalis) should be used in diseases of female and male reproductive system.",
+      "english_source": "carakaonline",
+      "english_alt": "Oil, marrow, animal fat and ghee prepared with the decoction of jujube and the three myrobalans should be prescribed in gynecic and seminal disorders.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "95"
+        ],
+        "wisdomlib": [
+          "95"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v096-097",
+      "pada": null,
+      "verse_start": 96,
+      "verse_end": 97,
+      "verse_label": "96-97",
+      "section": "Role of digestive power (agni) in oleation",
+      "sanskrit": "गृह्णात्यम्बु यथा वस्त्रं प्रस्रवत्यधिकं यथा।\nयथाग्नि जीर्यति स्नेहस्तथा स्रवति चाधिकः॥९६॥\nयथा वाऽऽक्लेद्य मृत्पिण्डमासिक्तं त्वरया जलम्।\nस्रवति स्रंसते स्नेहस्तथा त्वरितसेवितः॥९७॥",
+      "transliteration": "gr̥hṇātyambu yathā vastraṁ prasravatyadhikaṁ yathā।\nyathāgni jīryati snēhastathā sravati cādhikaḥ॥96॥\nyathā vāklēdya mr̥tpiṇḍamāsiktaṁ tvarayā jalam।\nsravati sraṁsatē snēhastathā tvaritasēvitaḥ॥97॥",
+      "transliteration_generated": false,
+      "english": "Just as a piece of cloth only absorbs water as much as it can and leaves off the excess, similarly agni (digestive power) digests fat as much as it can and expels the excess from the body. Just as a mud ball expels excess water without getting over-moistened when water is poured over it quickly, similarly the body expels fat that has been consumed very quickly.",
+      "english_source": "carakaonline",
+      "english_alt": "Just as water saturates the cloth to its capacity and then drains off, so does the unctuous dose get digested according to the strength of the gastric fire and drain off when in excess.\n\nOr, just as the water hurriedly poured over the lump of clay flows away without saturating it, so also does the hurriedly taken unctuous potion pass out without fully oleating the body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "96-97"
+        ],
+        "wisdomlib": [
+          "96",
+          "97"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 66
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v098-098",
+      "pada": null,
+      "verse_start": 98,
+      "verse_end": 98,
+      "verse_label": "98",
+      "section": "Use of salt to expedite oleation",
+      "sanskrit": "लवणोपहिताः स्नेहाः स्नेहयन्त्यचिरान्नरम्।\nतद्ध्यभिष्यन्द्यरूक्षं च सूक्ष्ममुष्णं व्यवायि च॥९८॥",
+      "transliteration": "lavaṇōpahitāḥ snēhāḥ snēhayantyacirānnaram।\ntaddhyabhiṣyandyarūkṣaṁ ca sūkṣmamuṣṇaṁ vyavāyi ca॥98॥",
+      "transliteration_generated": false,
+      "english": "Sneha added with salt produces oleation quickly since salt is abhishyandi (produces more moisture in the tissues), not dry, subtle (enters minute pores), hot in potency and vyavayi (spreads to all parts quickly and then undergoes digestion).",
+      "english_source": "carakaonline",
+      "english_alt": "The unctuous substance mixed with salt hastens the process of oleation (sneha), as salt has liquefacient, non-dry, subtle, hot and diffusive properties.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "98"
+        ],
+        "wisdomlib": [
+          "98"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v099-099",
+      "pada": null,
+      "verse_start": 99,
+      "verse_end": 99,
+      "verse_label": "99",
+      "section": "Sequence for oleation and sudation",
+      "sanskrit": "स्नेहमग्रे प्रयुञ्जीत ततः स्वेदमनन्तरम्।\nस्नेहस्वेदोपपन्नस्य संशोधनमथेतरत् ॥९९॥",
+      "transliteration": "snēhamagrē prayuñjīta tataḥ svēdamanantaram।\nsnēhasvēdōpapanNasya saṁśōdhanamathētarat ॥99॥",
+      "transliteration_generated": false,
+      "english": "Oleation should be used first, then sudation. Only after oleation and sudation should the person undergo purification and other therapies.",
+      "english_source": "carakaonline",
+      "english_alt": "Oleation (sneha) should be done first; then sudation should be given, and when oleation (sneha) and sudation have been accomplished, the purificatory procedure or the sedative procedure should be given.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "99"
+        ],
+        "wisdomlib": [
+          "99"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "sutrasthana_ch13_v100-100",
+      "pada": null,
+      "verse_start": 100,
+      "verse_end": 100,
+      "verse_label": "100",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nस्नेहाः स्नेहविधिः कृत्स्नव्यापत्सिद्धिः सभेषजा।\nयथाप्रश्नं भगवता व्याहृतं चान्द्रभागिना॥१००॥",
+      "transliteration": "tatra shlokaH-\nSnehaH SnehavidhiH kRutsnavyApatsiddhiH sabheShajA।\nyathAprashnaM bhagavatA vyAhRutaM cAndrabhAginA॥100॥",
+      "transliteration_generated": false,
+      "english": "Sneha, procedures of oleation, complications, their treatments all have been described by Chandrabhagi (Atreya) as was questioned (by Agnivesha).",
+      "english_source": "carakaonline",
+      "english_alt": "Here is a recapitulatory verse-\nUnctuous articles, the full procedure of oleation (sneha), the likely complications and their remedies together with drugs required-all these, have been described by the worshipful son of Candrabhaga, in accordance with the questions asked.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "100"
+        ],
+        "wisdomlib": [
+          "100"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 19
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "13",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने स्नेहाध्यायो नाम त्रयोदशोऽध्यायः समाप्तः॥१३॥",
+      "english": "Thus ends the thirteenth chapter by name Snehadhyaya in the Sutra Sthana of Agniveshatantra redacted by Charak."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "13",
+      "sanskrit": null,
+      "english": "Thus, in the Section on General Principles, in the treatise complied by Agnivesha and revised by Caraka, the thirteenth chapter entitled \"The Oleation Procedure (sneha)\" is completed."
+    }
+  ],
+  "realigned": [
+    {
+      "wisdomlib": "13-1",
+      "moved_to": "12",
+      "pada": null,
+      "similarity_own": 0.06,
+      "similarity_new": 0.43,
+      "text": "The castor oil is pungent; hot, heavy and curative of vata and kapha. In combination with astringent"
+    }
+  ],
+  "merge_stats": {
+    "passages": 38,
+    "verses": 100,
+    "both_english": 38,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 37,
+    "alignment_doubtful": 0,
+    "realigned": 1,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 2960,
+    "words_english_alt": 2834
+  }
+}

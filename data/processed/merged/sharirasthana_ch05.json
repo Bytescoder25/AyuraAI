@@ -1,0 +1,685 @@
+{
+  "sthana": "Sharirasthana",
+  "sthana_number": 4,
+  "chapter_number": 5,
+  "chapter_slug": "sharirasthana_ch05",
+  "chapter_title_english": "Detailed Study of holistic human being",
+  "chapter_title_english_alt": "The Analysis of Man (purusha-vicaya)",
+  "chapter_title_sanskrit": "Purusha Vichaya Sharira Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Purusha_Vichaya_Sharira_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083006.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Analysis of Man (purusha-vicaya)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083006.html",
+        "verses": 28
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sharirasthana_ch05_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः पुरुषविचयं शारीरं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ puruṣavicayaṁ śārīraṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Purusha Vichaya Sharira\" (Detailed Study of holistic human being). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Analysis of Man [i.e., purusha-vicaya]\" in the Section on the Human Embodiment.\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "The purusha (man/individual)-an epitome/ miniature of the loka (universe)",
+      "sanskrit": "'पुरुषोऽयं लोकसम्मितः' इत्युवाच भगवान् पुनर्वसुरात्रेयः।\nयावन्तो हि लोके (मूर्तिमन्तो) भावविशेषास्तावन्तः पुरुषे, यावन्तः पुरुषे तावन्तो लोके; इत्येवंवादिनंभगवन्तमात्रेयमग्निवेश उवाच- नैतावता वाक्येनोक्तं वाक्यार्थमवगाहामहे, भगवता बुद्ध्या भूयस्तरमतोऽनुव्याख्यायमानंशुश्रूषामह इति॥३॥",
+      "transliteration": "'puruṣō'yaṁ lōkasammitaḥ' ityuvāca bhagavān punarvasurātrēyaḥ।\nyāvantō hi lōkē (mūrtimantō) bhāvaviśēṣāstāvantaḥ puruṣē, yāvantaḥ puruṣē tāvantō lōkē;ityēvaṁvādinaṁ bhagavantamātrēyamagnivēśa uvāca- naitāvatā vākyēnōktaṁ vākyārthamavagāhāmahē,bhagavatā buddhyā bhūyastaramatō'nuvyākhyāyamānaṁ śuśrūṣāmaha iti॥3॥",
+      "transliteration_generated": false,
+      "english": "Lord Punarvasu Atreya said that the purusha is similar to the loka. Whatever specific murtimantabhava (embodiments) are present in the loka, the same are in the purusha. Similarly, whatever is in purusha, is also in the loka.\nHaving listened thus to Lord Atreya, Agnivesha said, \"We are unable to grasp the idea contained in this aphoristic statement, hence we want to hear a more detailed exposition from you, O Lord!\"",
+      "english_source": "carakaonline",
+      "english_alt": "Man is the epitome of the universe (microcosm). There is in man as much diversity as in the world outside; and there is in the world as much diversity as in man.\n\nTo the worshipful Atreya propounding this doctrine, Agnivesha made this request. 'We fail to understand the full import of this cryptic utterance. Therefore we desire to hear further clarification of this by your reverenc.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3-1",
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.12,
+      "notes": [],
+      "word_count": 70
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "The purusha (man/individual)-an epitome/ miniature of the loka (universe)",
+      "sanskrit": "तमुवाच भगवानात्रेयः- अपरिसङ्ख्येया लोकावयवविशेषाः, पुरुषावयवविशेषा अप्यपरिसङ्ख्येयाः; तेषां यथास्थूलंकतिचिद्भावान् सामान्यमभिप्रेत्योदाहरिष्यामः, तानेकमना निबोध सम्यगुपवर्ण्यमानानग्निवेश!।\nषड्धातवः समुदिताः 'लोक' इति शब्दं लभन्ते; तद्यथा- पृथिव्यापस्तेजो वायुराकाशं ब्रह्म चाव्यक्तमिति, एत एव चषड्धातवः समुदिताः 'पुरुष' इति शब्दं लभन्ते॥४॥",
+      "transliteration": "tamuvāca bhagavānātrēyaḥ- aparisaṅkhyēyā lōkāvayavaviśēṣāḥ, puruṣāvayavaviśēṣāapyaparisaṅkhyēyāḥ; tēṣāṁ yathāsthūlaṁ katicidbhāvān sāmānyamabhiprētyōdāhariṣyāmaḥ,tānēkamanā nibōdha Sāmyagupavarṇyamānānagnivēśa!।\nṣaḍdhātavaḥ samuditāḥ 'loka' iti śabdaṁ labhantē; tadyathā- pr̥thivyāpastējō vāyurākāśaṁ brahmacāvyaktamiti, ēta ēva ca ṣaḍdhātavaḥ samuditāḥ 'puruṣa' iti śabdaṁ labhantē॥4॥",
+      "transliteration_generated": false,
+      "english": "Lord Atreya replied, \"Innumerable are the specific parts (different unit constituents) of the loka and so are innumerable the specific parts (unit constituents) of a purusha. I will explain (to you) some of the gross entities common (to the loka and purusha) because it is very difficult to mention all of them, but the rest you understand yourself by inference.\nAttentively, listen to me O Agnivesha!, The aggregate (collective combination) of the six dhatus, viz. prithvi, apa, tejas, vayu, akasha and unmanifested Brahman is termed as loka (universe) and (similarly these) six constituents also make the purusha.",
+      "english_source": "carakaonline",
+      "english_alt": "To him replied the worshipful Atreya, 'The different members composing the universe are too many to count and so are the different members composing man; of them, therefore we shall instance a few outstanding examples with a view to showing their mutual similarity. O, Agnivesha! follow attentively the examples which shall be cited with exactitude.\n\nThe assemblage of the six elements go to make man receive the appellation of man: these elements are the earth, water, light, air, ether aud the immaterial self These six elements considered together receive the name of 'man'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4-1",
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "4",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 97
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Identity of avayava /parts/ factors of samyatva (similarity) in purusha (man) with those of loka (universe)",
+      "sanskrit": "तस्य पुरुषस्य पृथिवी मूर्तिः, आपः क्लेदः, तेजोऽभिसन्तापः, वायुः प्राणः, वियत् सुषिराणि, ब्रह्म अन्तरात्मा।\nयथा खलु ब्राह्मी विभूतिर्लोके तथा पुरुषेऽप्यान्तरात्मिकी विभूतिः, ब्रह्मणो विभूतिर्लोके प्रजापतिरन्तरात्मनो विभूतिः पुरुषेसत्त्वं, यस्त्विन्द्रो लोके स पुरुषेऽहङ्कारः, आदित्यस्त्वादानं, रुद्रो रोषः, सोमः प्रसादः, वसवः सुखम्, अश्विनौ कान्तिः,मरुदुत्साहः, विश्वेदेवाः सर्वेन्द्रियाणि सर्वेन्द्रियार्थाश्च, तमो मोहः, ज्योतिर्ज्ञानं, यथा लोकस्य सर्गादिस्तथा पुरुषस्य गर्भाधानं,यथा कृतयुगमेवं बाल्यं, यथा त्रेता तथा यौवनं, यथा द्वापरस्तथा स्थाविर्यं, यथा कलिरेवमातुर्यं, यथा युगान्तस्तथामरणमिति।\nएवमेतेनानुमानेनानुक्तानामपि लोकपुरुषयोरवयवविशेषाणामग्निवेश! सामान्यं विद्यादिति॥५॥",
+      "transliteration": "tasya puruṣasya pr̥thivī mūrtiḥ, āpaḥ klēdaḥ, tējō'bhisantāpaḥ, vāyuḥ prāṇaḥ, viyat suṣirāṇi, brahmaantarātmā।\nyathā khalu brāhmī vibhūtirlōkē tathā puruṣē'pyāntarātmikī vibhūtiḥ, brahmaṇō vibhūtirlōkēprajāpatirantarātmanō vibhūtiḥ puruṣē sattvaṁ, yastvindrō lōkē sa puruṣē'haṅkāraḥ, ādityastvādānaṁ,rudrō rōṣaḥ, sōmaḥ prasādaḥ, vasavaḥ sukham, aśvinau kāntiḥ, marudutsāhaḥ, viśvēdēvāḥ sarvēndriyāṇisarvēndriyārthāśca, tamō mōhaḥ, jyōtirjñānaṁ, yathā lōkasya sargādistathā puruṣasya garbhādhānaṁ,yathā kr̥tayugamēvaṁ bālyaṁ, yathā trētā tathā yauvanaṁ, yathā dvāparastathā sthāviryaṁ, yathākalirēvamāturyaṁ, yathā yugāntastathā maraṇamiti।\nēvamētēnānumānēnānuktānāmapi lōkapuruṣayōravayavaviśēṣāṇāmagnivēśa! sāmānyaṁ vidyāditi॥5॥",
+      "transliteration_generated": false,
+      "english": "In the person, prithvi, apa, tejas, vayu, akasha and Brahman are represented in the form of embodiments, moisture, heat, vital breath, space and the Self (atman) respectively. As is the magnificence of the Brahman, the super-consciousness, in the universe so is that of the atman in the person. While in the universe, the splendor of the Brahman is personified by Prajapati, the atman in the purusha is represented by the mind. Similarly, Indra in the universe is represented by ego in the person, Aditya (the sun) is represented in the processes that consume nutrients, Rudra in agitation, Soma (the moon) in cheerfulness, Vasu in happiness, Marut (the air) in enthusiasm, Ashwin in luster, Vishvadeva in all sense organs and their objects, darkness in ignorance, light in knowledge. just as there is act of creation in the universe, so also in man there is conception. Corresponding to krita yuga( the first age of universe), there is childhood. Corresponding to treta yuga (the second age), is youth. Corresponding to dwapara yuga (the third age), there is old age. Corresponding to kali yuga(the last age), is infirmity or diseases. Thus corresponding to the end of world cycle, is death in man. Thus, O Agnivesha, analogies between various features and phenomena could be drawn from the macrocosm to understand the microcosm (and vice versa).",
+      "english_source": "carakaonline",
+      "english_alt": "The earth is represented in man by hardness, water by moisture, fire by heat, air by the vital breath, the ether by the interstices and the self by the indwelling spirit. Similar to the office of God in the world is the might of the individual soul in man. God's greatness in the universe is seen as creator; in the body the soul's greatness is seen as the mind. What Indra is in the universe the ego is in man: the Sun corresponds to the power of seizing, Rudra to anger, the Moon to beneficence, the Vasus to pleasures, the two Ashvins to lustre, the Maruts (winds) to enthusiasm, the Vishvedevas (a group Gods) to the sense-organs and the sense-objects, darkness to delusion, light to knowledge; just as there is the act of creation in the universe, so also in man there is fertilization or the act of impregnation. Corresponding to Kritayuga the first age, is the period of childhood; corresponding to Treta the second age, is youth; corresponding to Dvapara the third age, is old age; corresponding to Kali the fourth and the last age, is infirmity and corresponding to the end of a word-cycle is death in man. In this manner, by pursuing this analogy, O, Agnivesha! you are to understand, the unity of all those different members in the world and in man which we have left unmentioned here.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 220
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Applied aspect of the knowledge of the purusha (man/individual) -an epitome / miniture of the loka (universe)",
+      "sanskrit": "एवंवादिनं भगवन्तमात्रेयमग्निवेश उवाच- एवमेतत् सर्वमनपवादं यथोक्तं भगवता लोकपुरुषयोः सामान्यम्।\nकिन्न्वस्य सामान्योपदेशस्य प्रयोजनमिति॥६॥",
+      "transliteration": "ēvaṁvādinaṁ bhagavantamātrēyamagnivēśa uvāca- ēvamētat sarvamanapavādaṁ yathōktaṁ bhagavatālōkapuruṣayōḥ sāmānyam।\nkinnvasya sāmānyōpadēśasya prayōjanamiti॥6॥",
+      "transliteration_generated": false,
+      "english": "When Lord Atreya finished his talk, Agnivesha said, \"The similarity between purusha and the universe is undoubtedly logical. What is the purpose of this discourse in the context of medicine?\"",
+      "english_source": "carakaonline",
+      "english_alt": "To the worshipful Atreya propounding this argument, Agniyesha. said, 'All this that your reverence has observed concerning the similarity of man and universe is unexceptionable. But the question remains-what actually is the utility of this doctrine of similarity in Ayurveda?'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Applied aspect of the knowledge of the purusha (man/individual) -an epitome / miniture of the loka (universe)",
+      "sanskrit": "भगवानुवाच-शृण्वग्निवेश! सर्वलोकमात्मन्यात्मानं च सर्वलोके सममनुपश्यतः सत्या बुद्धिः समुत्पद्यते।\nसर्वलोकं ह्यात्मनि पश्यतो भवत्यात्मैव सुखदुःखयोः कर्ता नान्य इति।कर्मात्मकत्वाच्च हेत्वादिभिर्युक्तः सर्वलोकोऽहमिति विदित्वा ज्ञानं पूर्वमुत्थाप्यतेऽपवर्गायेति।तत्र संयोगापेक्षीलोकशब्दः। षड्धातुसमुदायो हि सामान्यतः सर्वलोकः॥७॥",
+      "transliteration": "bhagavānuvāca-śr̥ṇvagnivēśa! sarvalōkamātmanyātmānaṁ ca sarvalōkē samamanupaśyataḥ satyā buddhiḥ samutpadyatē।\nsarvalōkaṁ hyātmani paśyatō Bhāvatyātmaiva sukhaduḥkhayōḥ kartā nānya iti।\nkarmātmakatvācca hētvādibhiryuktaḥ sarvalōkō'hamiti viditvā jñānaṁ pūrvamutthāpyatē'pavargāyēti।\ntatra saṁyōgāpēkṣīlōkaśabdaḥ।\nṣaḍdhātusamudāyō hi sāmānyataḥ sarvalōkaḥ॥7॥",
+      "transliteration_generated": false,
+      "english": "Lord Atreya replied that seeing the universe in the purusha, and vice-versa, gives rise to true knowledge. With such (true) knowledge, one would realize that the atman, or the Self, alone is responsible for bliss and sorrow and no one else. With this knowledge, one realizes that the whole world, being of the nature of activity and yoked to motivating factors etc. is as own self, one awakens the primary knowledge leading to salvation. The word loka here denotes aggregation. Generally, the entire universe (and the purusha) is made up of six constituents.",
+      "english_source": "carakaonline",
+      "english_alt": "The worshipful Atreya replied, 'Listen O, Agnivesha! to one who contemplates the whole world as being in himself and himself in the whole world with equanimity, there is born the true understanding. In as much as he regards the world as being in himself, he realises that the self, and none else, is the agent of pleasure and pain; and in as much as he realises that the whole world, being of the nature of activity and yoked to motivating factors etc., is as his own self, he awakens the primary knowledge leading to final emancipation. The word 'world' always implies aggregation; for speaking in general, eyerything in the world is made up of the six elements.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 93
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Dukha (miseries) and sukha (happiness) of the purusha (man / individual)",
+      "sanskrit": "तस्य हेतुः, उत्पत्तिः, वृद्धिः, उपप्लवः, वियोगश्च।\nतत्र हेतुरुत्पत्तिकारणं, उत्पत्तिर्जन्म, वृद्धिराप्यायनम्, उपप्लवो दुःखागमः, षड्धातुविभागो वियोगः सजीवापगमः सप्राणनिरोधः स भङ्गः स लोकस्वभावः।\nतस्य मूलं सर्वोपप्लवानां च प्रवृत्तिः, निवृत्तिरुपरमः।\nप्रवृत्तिर्दुःखं, निवृत्तिः सुखमिति यज्ज्ञानमुत्पद्यते तत् सत्यम्।\nतस्य हेतुः सर्वलोकसामान्यज्ञानम्।\nएतत्प्रयोजनं सामान्योपदेशस्येति॥८॥",
+      "transliteration": "tasya hētuḥ, utpattiḥ, vr̥ddhiḥ, upaplavaḥ, viyōgaśca।\ntatra hēturutpattikāraṇaṁ, utpattirjanma, vr̥ddhirāpyāyanam, upaplavō duḥkhāgamaḥ, ṣaḍdhātuvibhāgōviyōgaḥ sajīvāpagamaḥ sa prāṇanirōdhaḥ sa bhaṅgaḥ sa lōkasvabhāvaḥ।tasya mUlaM sarvopaplavAnAM ca pravRuttiH, nivRuttiruparamaH।",
+      "transliteration_generated": false,
+      "english": "There are hetu, utpatti, vriddhi, upaplava and viyoga for purusha (man) and loka (universe). Hetu is the cause of manifestation, utpatti is germination or birth, vriddhi is growth, upaplava is advent of miseries. Viyoga is departure of soul, cessation of vital breath, disruption, dissolution of the six constituents and the reverting to the primordial state. The root cause of universe and all upaplava(advent of miseries) is pravritti (action/attachment). Nivritti (inaction/detachment from worldly affairs) leads to its destruction (of all miseries). Attachment leads to miseries and detachment to bliss. Realization of this fact is truth (pure knowledge). Imparting this knowledge is the purpose of describing this principle.",
+      "english_source": "carakaonline",
+      "english_alt": "Now the world has causation, birth, growth, affliction and disruption. In other words, causation is that which brings about; birth is germination; growth is increase; affliction; is the influx of pain, and the dispersal of. the six basic elements is disruption. This last is called variously the 'departure of the spirit', the 'cessation of life,' the 'dissolution' and 'the way of all flesh'. The source of the world and of all affliction is action, while quietus conies from inaction. True understanding is that which arises from the judgement that action is pain and inaction is happiness. The causation of this understanding is the knowledge of the similarity of all living things in the world. This indeed is the utility of this teaching of similarity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 106
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Cause of pravritti (attachment) and method of nivritti (detachment)",
+      "sanskrit": "अथाग्निवेश उवाच- किम्मूला भगवन्! प्रवृत्तिः, निवृत्तौ च क उपाय इति॥९॥",
+      "transliteration": "athāgnivēśa uvāca- kimmūlā bhagavan! pravr̥ttiḥ, nivr̥ttau ca ka upāya iti॥9॥",
+      "transliteration_generated": false,
+      "english": "Agnivesha then asks, \"What is cause of pravritti (attachment) and methods of nivritti (detachment)?\".",
+      "english_source": "carakaonline",
+      "english_alt": "Then Agnivesha said, 'O, revered Sir! what are the springs of action aud what is the means towards inaction?'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 14
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Cause of pravritti (attachment) and method of nivritti (detachment)",
+      "sanskrit": "भगवानुवाच- मोहेच्छाद्वेषकर्ममूला प्रवृत्तिः।\nतज्जा ह्यहङ्कारसङ्गसंशयाभिसम्प्लवाभ्यवपातविप्रत्ययाविशेषानुपायास्तरुणमिव द्रुममतिविपुलशाखास्तरवोऽभिभूयपुरुषमवतत्यैवोत्तिष्ठन्ते; यैरभिभूतो न सत्तामतिवर्तते।\nतत्रैवञ्जातिरूपवित्तवृत्तबुद्धिशीलविद्याभिजनवयोवीर्यप्रभावसम्पन्नोऽहमित्यहङ्कारः,\nयन्मनोवाक्कायकर्म नापवर्गाय ससङ्गः,\nकर्मफलमोक्षपुरुषप्रेत्यभावादयः सन्ति वा नेति संशयः,\nसर्वावस्थास्वनन्योऽहमहं स्रष्टा स्वभावसंसिद्धोऽहमहंशरीरेन्द्रियबुद्धिस्मृतिविशेषराशिरिति ग्रहणमभिसम्प्लवः,\nमम मातृपितृभ्रातृदारापत्यबन्धुमित्रभृत्यगणो गणस्यचाहमित्यभ्यवपातः,\nकार्याकार्यहिताहितशुभाशुभेषु विपरीताभिनिवेशो विप्रत्ययः,\nज्ञाज्ञयोः प्रकृतिविकारयोः प्रवृत्तिनिवृत्त्योश्चसामान्यदर्शनमविशेषः,\nप्रोक्षणानशनाग्निहोत्रत्रिषवणाभ्युक्षणावाहनयाजनयजनयाचनसलिलहुताशनप्रवेशादयः समारम्भाःप्रोच्यन्ते ह्यनुपायाः।\nएवमयमधीधृतिस्मृतिरहङ्काराभिनिविष्टः सक्तः ससंशयोऽभिसम्प्लुतबुद्धिरभ्यवपतितोऽन्यथादृष्टिरविशेषग्राहीविमार्गगतिर्निवासवृक्षः सत्त्वशरीरदोषमूलानां सर्वदुःखानां भवति।\nएवमहङ्कारादिभिर्दोषैर्भ्राम्यमाणो नातिवर्तते प्रवृत्तिं, सा च मूलमघस्य॥१०॥",
+      "transliteration": "bhagavānuvāca- mōhēcchādvēṣakarmamūlā pravr̥ttiḥ।\ntajjā hyahaṅkārasaṅgasaṁśayābhisamplavābhyavapātavipratyayāviśēṣānupāyāstaruṇamivadrumamativipulaśākhāstaravō'bhibhūya puruṣamavatatyaivōttiṣṭhantē; yairabhibhūtō na sattāmativartatē।\ntatraivañjātirūpavittavr̥ttabuddhiśīlavidyābhijanavayōvīryaprabhāvasampannō'hamityahaṅkāraḥ,yanmanōvākkāyakarma nāpavargāya sa saṅgaḥ, karmaphalamōkṣapuruṣaprētyabhāvādayaḥ santi vā nētisaṁśayaḥ, sarvāvasthāsvananyō'hamahaṁ sraṣṭā svabhāvasaṁsiddhō'hamahaṁśarīrēndriyabuddhismr̥tiviśēṣarāśiriti grahaṇamabhisamplavaḥ, mamamātr̥pitr̥bhrātr̥dārāpatyabandhumitrabhr̥tyagaṇō gaṇasya cāhamityabhyavapātaḥ,kāryākāryahitāhitaśubhāśubhēṣu viparītābhinivēśō vipratyayaḥ, jñājñayōḥ prakr̥tivikārayōḥpravr̥ttinivr̥ttyōśca sāmānyadarśanamaviśēṣaḥ,prōkṣaṇānaśanāgnihōtratriṣavaṇābhyukṣaṇāvāhanayājanayajanayācanasalilahutāśanapravēśādayaḥsamārambhāḥ prōcyantē hyanupāyāḥ।\nēvamayamadhīdhr̥tismr̥tirahaṅkārābhiniviṣṭaḥ saktaḥsasaṁśayō'bhisamplutabuddhirabhyavapatitō'nyathādr̥ṣṭiraviśēṣagrāhī vimārgagatirnivāsavr̥kṣaḥsattvaśarīradōṣamūlānāṁ sarvaduḥkhānāṁ Bhāvati।\nēvamahaṅkārādibhirdōṣairbhrāmyamāṇō nātivartatē pravr̥ttiṁ, sā ca mūlamaghasya॥10॥",
+      "transliteration_generated": false,
+      "english": "Lord Atreya replied, \"The source of attachment are ignorance, desire, hatred and purposeful action. This in turns give rise to ahamkara (ego), sanga (attachment), samshaya (skepticism), abhisamplava (mistaken self-identity), abhyavapata (false sense of ownership), vipratyaya (sensing opposite of reality), avishesha (inability to distinguish between consciousness/unconsciousness) and anupaya (inappropriate means) that engulf an individual just like the very long branches of a big tree smother a sapling. A person overwhelmed by these emotions stays trapped in the affairs of the world.\nAhamkara means egoism. E.g., \"I belong to a high descent and possess beauty, wealth, conduct, intelligence, character, modesty, learning, fame, age, power and influence.\"\nSanga, or attachment, includes the mental, vocal, or physical deeds associated with attachment that are not conducive to the attainment of emancipation or salvation.\nSamshaya, or skepticism regarding the existence of the result of the past action, salvation, soul, life after death, etc.\nAbhisamplava is the mistaken perception of identifying one's atman with one's body, such as \"I am second to none in any situation; I am the creator; I am an accomplished person by nature and I am the aggregate of body, sense organs, intelligence and memory.\"\nAbhyavapata is the sense of ownership, such as \" mother, father, brother, wife, progeny, keen, friend and servants belong to me and I am theirs.\"\nVipratyaya, or considering a desirable act as undesirable, a beneficial thing as harmful and an auspicious act/thing as inauspicious (and vice versa).\nAvishesha, or the lack of distinction between a consciousness and unconsciousness, nature and its modifications, attachment and detachment.\nAnupaya, or inefficient religious rituals such as prokshana (consecration), anashana (fasting), agnihotra (oblation to the fire), trishavana (worship with soma thrice a day while performing sacrifice), abhyukshana (wetting), aavahana (invocation), yajana (leading or guiding sacrificial rituals), yajna (sacrificial rituals), yachana (begging) and entering into water and fire. (Though these means are listed in good code of conduct, these can create attachments to life and desires. Therefore these means are inefficient in attaining liberation.)\nThus, if a person is devoid of intellect, restraint and memory, but is egoistic, skeptic, self-centered, is attached (to objects or actions), and is unable to discern between good or bad, self and the physical body, etc. he is an abode of all miseries. Such feelings are the root cause of vitiation of doshas relating to the mind and body. Such a person is trapped in the cycle of life and death and cannot attain salvation (from miseries). The ultimate goal of Ayurveda is salvation from all sorts of miseries which depends upon the wellbeing of the purusha - individually as well as socially.",
+      "english_source": "carakaonline",
+      "english_alt": "The worshipful one said, \"ction springs from behaviour impelled by delusion, desire and hate. Born of it are egoism, attachment, doubt, vain-glory, wrong identification, wrong judgement, absence of discrimination and the wrong means As trees with wide sweeping branches smother a tender sapling, so these raise themselves at the expense of man, who being overpowered by them, is unable to transcend action.\n\nNow, 'I am endowed with such race, looks, wealth, conduct, intelligence, character, learning, lineage, period of life, vigor and capability'-this notion is egoism. Whatever action-mental, vocal or bodily, which is not conducive to final emancipation, is called attachment; questioning such facts as the results of action, liberation and human survival after death is called 'doubt'. The notion, 'I am a unitary personality through all vissicitudes, I am the creator, I am perfect by nature I am the unique conglomeration of the body, the senses, intelligence and recollection'-this is vainglory 'The mother, father, brother, wife, child, kinsman, friend, servant etc, are mine and I am theirs'-this is wrong identification. Erroneous conception of what is enjoined and prohibited, the beneficial and the harmful, and the good and the evil, is wrong judgement. The confounding of the knower with the non-knower, the original with its modifications, and action with inaction, is absence of discrimination. And lastly, the wrong means are said to be such undertakings as the ceremonial sprinkling of water etc., in sacrifices, fasting, the keeping of the sacred fire, the three diurnal baths, ceremonial spraying, invocation, officiating at another's sacrifice, sacrificing for oneself, mendicancy and entering the waters or fire etc.\n\nThus man, dispossessed of right understanding, resolution and recollection and taken possession of by the ego and attached to action and given to doubt, his understanding clouded with conceit, and merging himself in his environment with distorted vision, lacking discrimination and going astray, becomes the dwelling tree of all afflictions which have for their root-cause debits of the body and the mind. In this manner, being borne about hither and thither by the evil forces of egoism etc., man is unable to transcend the vicious chain of causation, which indeed is the mainspring of all evil.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10-1",
+          "10-2",
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 434
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Moksha (Salvation) and ways and means of attaining it",
+      "sanskrit": "निवृत्तिरपवर्गः; तत् परं प्रशान्तं तत्तदक्षरं तद्ब्रह्म स मोक्षः॥११॥",
+      "transliteration": "nivr̥ttirapavargaḥ; tat paraṁ praśāntaṁ tattadakṣaraṁ tadbrahma sa mōkṣaḥ॥11॥",
+      "transliteration_generated": false,
+      "english": "Disinclination/detachment from worldly affairs is apavarga (salvation). It is the para (the supreme), prashanta (the serene), akshara (the immutable), the Brahman (the super-consciousness), and the moksha (emancipation).",
+      "english_source": "carakaonline",
+      "english_alt": "Non-action which breaks the chain of causation, is the ultimate dissolution. That is the highest, the final peace; that is the indestructible, that is Brahma, and that is liberation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Moksha (Salvation) and ways and means of attaining it",
+      "sanskrit": "तत्र मुमुक्षूणामुदयनानि व्याख्यास्यामः।\nतत्र लोकदोषदर्शिनो मुमुक्षोरादित एवाचार्याभिगमनं, तस्योपदेशानुष्ठानम्, अग्नेरेवोपचर्या, धर्मशास्त्रानुगमनं, तदार्थावबोधः,तेनावष्टम्भः, तत्र यथोक्ताः क्रियाः, सतामुपासनम्, असतां परिवर्जनम्, असङ्गतिर्दुर्जनेन, सत्यंसर्वभूतहितमपरुषमनतिकाले परीक्ष्य वचनं, सर्वप्राणिषु चात्मनीवावेक्षा, सर्वासामस्मरणमसङ्कल्पनमप्रार्थनमनभिभाषणं चस्त्रीणां, सर्वपरिग्रहत्यागः, कौपीनं प्रच्छादनार्थं, धातुरागनिवसनं, कन्थासीवनहेतोः सूचीपिप्पलकं, शौचाधानतोर्जलकुण्डिका,दण्डधारणं, भैक्षचर्यार्थं पात्रं, प्राणधारणार्थमेककालमग्राम्यो यथोपपन्नोऽभ्यवहारः, श्रमापनयनार्थंशीर्णशुष्कपर्णतृणास्तरणोपधानं, ध्यानहेतोः कायनिबन्धनं, वनेष्वनिकेतवासः, तन्द्रानिन्द्रालस्यादिकर्मवर्जनं,इन्द्रियार्थेष्वनुरागोपतापनिग्रहः, सुप्तस्थितगतप्रेक्षिता हारविहारप्रत्यङ्गचेष्टादिकेष्वारम्भेषु स्मृतिपूर्विका प्रवृत्तिः,सत्कारस्तुतिगर्हावमानक्षमत्वं, क्षुत्पिपासायासश्रमशीतोष्णवातवर्षासुखदुःखसंस्पर्शसहत्वं,शोकदैन्यमानोद्वेगमदलोभरागेर्ष्याभयक्रोधादिभिरसञ्चलनम्, अहङ्कारादिषूपसर्गसञ्ज्ञा, लोकपुरुषयोःसर्गादिसामान्यावेक्षणं, कार्यकालात्ययभयं, योगारम्भे सततमनिर्वेदः, सत्त्वोत्साहः, अपवर्गाय धीधृतिस्मृतिबलाधानं;नियमनमिन्द्रियाणां चेतसि, चेतस आत्मनि, आत्मनश्च; धातुभेदेन शरीरावयवसङ्ख्यानमभीक्ष्णं, सर्वंकारणवद्दुःखमस्वमनित्यमित्यभ्युपगमः, सर्वप्रवृत्तिष्वघसञ्ज्ञा, सर्वसन्न्यासे सुखमित्यभिनिवेशः; एष मार्गोऽपवर्गाय,अतोऽन्यथा बध्यते; इत्युदयनानि व्याख्यातानि॥१२॥",
+      "transliteration": "tatra mumukṣūṇāmudayanāni vyākhyāsyāmaḥ।\ntatra lōkadōṣadarśinō mumukṣōrādita ēvācāryābhigamanaṁ, tasyōpadēśānuṣṭhānam, agnērēvōpacaryā,dharmaśāstrānugamanaṁ, tadārthāvabōdhaḥ, tēnāvaṣṭambhaḥ, tatra yathōktāḥ kriyāḥ, satāmupāsanam,asatāṁ parivarjanam, asaṅgatirdurjanēna, satyaṁ sarvabhūtahitamaparuṣamanatikālē parīkṣya vacanaṁ,sarvaprāṇiṣu cātmanīvāvēkṣā, sarvāsāmasmaraṇamasaṅkalpanamaprārthanamanabhibhāṣaṇaṁ castrīṇāṁ, sarvaparigrahatyāgaḥ, kaupīnaṁ pracchādanārthaṁ, dhāturāganivasanaṁ, kanthāsīvanahētōḥsūcīpippalakaṁ, śaucādhānatōrjalakuṇḍikā, daṇḍadhāraṇaṁ, bhaikṣacaryārthaṁ pātraṁ,prāṇadhāraṇārthamēkakālamagrāmyō yathōpapannō'bhyavahāraḥ, śramāpanayanārthaṁśīrṇaśuṣkaparṇatr̥ṇāstaraṇōpadhānaṁ, dhyānahētōḥ kāyanibandhanaṁ, vanēṣvanikētavāsaḥ,tandrānindrālasyādikarmavarjanaṁ, indriyārthēṣvanurāgōpatāpanigrahaḥ, suptasthitagataprēkṣitāhāravihārapratyaṅgacēṣṭādikēṣvārambhēṣu smr̥tipūrvikā pravr̥ttiḥ, satkārastutigarhāvamānakṣamatvaṁ,kṣutpipāsāyāsaśramaśītōṣṇavātavarṣāsukhaduḥkhasaṁsparśasahatvaṁ,śōkadainyamānōdvēgamadalōbharāgērṣyābhayakrōdhādibhirasañcalanam, ahaṅkārādiṣūpasargasañjñā,lōkapuruṣayōḥ sargādisāmānyāvēkṣaṇaṁ, kāryakālātyayabhayaṁ, yōgārambhē satatamanirvēdaḥ,sattvōtsāhaḥ, apavargāya dhīdhr̥tismr̥tibalādhānaṁ; niyamanamindriyāṇāṁ cētasi, cētasa ātmani,ātmanaśca; dhātubhēdēna śarīrāvayavasaṅkhyānamabhīkṣṇaṁ, sarvaṁkāraṇavadduḥkhamasvamanityamityabhyupagamaḥ, sarvapravr̥ttiṣvaghasañjñā, sarvasannyāsēsukhamityabhinivēśaḥ; ēṣa mārgō'pavargāya, atō'nyathā badhyatē; ityudayanāni vyākhyātāni॥12॥",
+      "transliteration_generated": false,
+      "english": "We shall now describe the path and means for attaining emancipation. One who sees defects of the world (and therefore is disenchanted with it) and is desirous of attaining salvation should do the following:\nSubmit to a teacher/ preceptor (who can impart instructions for attaining salvation)\nPut those instructions to practice\nTend to exclusive service to the ceremonial fire;\nStudy the sacred religious scriptures;\nUnderstand the meaning of such scriptures;\nImbibe the teachings in those scriptures;\nMould one's conduct as prescribed therein;\nSeek the company of like-minded individuals and saints;\nEschew the company of wicked;\nSpeak statements that are true, useful for all creatures and gentle; such statements should be made after pro¬per examination at appropriate time;\nView all creatures as if they are like him;\nLead life as a celibate, avoiding all contacts - including remembering, thinking, questing and discourse with the opposite sex;\nRenounce all worldly acquisitions;\nRetain only the following to sustain one's life as a seeker of salvation:\nKaupina ( loin-cloth);\nOchre/Saffron coloured dress;\nA needle-case for mending the clothing;\nA water pot for cleansing;\nA medicant's staff;\nA bowl to collect alms;\nMeal only once-a-day, consisting of wild grains if possible, to sustain one's life;\nIn case of fatigue, shall take rest on bed made of dry leaves, grass, etc.;\nKayanibandhana (wooden resting plank/arm rest) for aid in meditation;\nStaying lonely in the forest;\nAvoid drowsiness, lassitude, sleep, etc.;\nAvoiding attachment or hatred towards sensory objects (animate or inanimate);\nIntrospect (thinking of the nature of one's Self) while sleeping, seeing, eating, moving one's limbs, etc.;\nMaintain equanimity and serenity when being praised or insulted, honoured or criticised;\nTolerate hunger, thirst, physical stress, cold, heat, wind, rains, happiness, misery, and sensory contacts;\nBe unaffected by sorrow, dejection, ego, vanity, greed, attachment, envy, fear, anger, etc.;\nRegard ego as the root cause of all sufferings;\nObserve the similarity between manifestation, etc. of man and the universe\nBe afraid of procrastinations in performing these duties to attain salvation;\nNever lose one's inclination to performing yogic practices;\nBe in enthusiastic frame of mind;\nIntellect, restraint and memory should be empowered to attain emancipation;\nRestrain sense organs by means of the mind, the mind by the soul and the soul by itself;\nConstantly (try to know) the body constituents by knowing basic elements and think it is just a matter\nRealise that all worldly objects are painful, transient and not eternal.\nRegard all activities as cause of evil and renunciation of all things is true happiness\nThis is the path to attaining salvation else one finds himself in bondage.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now describe the upward-leading path of those who seek liberation. The seeker after final emancipation, who has seen the vanity of the world, should first make his approach to a teacher whose teaching he should then put into practice. Thus, he should tend the ceremonial fire, study the sacred law-books, understand their meaning and taking them for his guide should mould his conduct thereby. He should seek the good and avoid the evil; he should eschew the companion of the wicked; he should speak only that which is true, conducive, to the good of all creatures, gentle, season-able and well-considered. He should regard all creatures as himself. He should avoid all reminiscence, desire, entreaty and discourse with women aud renounce all possessions retaining only the following appurtenance: a loincloth for cover and an ochre colored garment, and for mending it a case of sewing needles. For the sake of cleanliness, he may carry a water-pot and as a mark of his order a mendicant's staff and a bowl for collecting alms. He may substitute alms by such natural food as is easily available in the woods and just enough to maintain life. If he is fatigued, he may take his rest on a bed improvised with dry fallen leaves and weeds, but he should not do this habitually. He may keen an arm-rest as an aid in meditation. He should dwell in the woods and have no roof over his head, avoiding drowsiness, sleep laziness etc He should check desire and aversion to sense-objects. He should exercise circumspection in sleeping, staying, moving, seeing, eating, recreation and in fact in the movement of every individual limb. He should be indulgent alike to honorable treatment, adulation, contempt and humiliation, and should be able to put up with hunger, thirst, fatigue, strain, cold, heat, wind, fain, pleasure and pain. He should be unmoved by grief, depression, self-conceit, affliction, arrogance, greed, attachment, envy, fear, anger etc. He should look on egoism etc., as causative of suffering, and on the macrocosm and microcosm in the matter of creation etc., as being identical. He should [dread?] procrastination and should never feel disinclined to practise yoga. He should be of an enthusiastic frame of mind. He should bend all his powers of understanding, resolution and recollection towards final emancipation; he should restrain the senses by means of the mind, and the mind by means of the Spirit and the Spirit by itself. He should constantly revolve in mind the categories giving rise to the body and its members and should resolve that every thing that has causation is not the self, is fraught with pain and is transient. He should regard all activity as tainted with evil, and hold the conviction that in the renunciation of all things is true happiness. This is the path leading to final emancipation; straying from this, one is bound. Thus have we described the upward leading steps.\nHere are verses again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "12",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 429
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Moksha (Salvation) and ways and means of attaining it",
+      "sanskrit": "भवन्ति चात्र-\nएतैरविमलं सत्त्वं शुद्ध्युपायैर्विशुध्यति।\nमृज्यमान इवादर्शस्तैलचेलकचादिभिः॥१३॥",
+      "transliteration": "Bhāvanti cātra-\nētairavimalaṁ sattvaṁ śuddhyupāyairviśudhyati।\nmr̥jyamāna ivādarśastailacēlakacādibhiḥ॥13॥",
+      "transliteration_generated": false,
+      "english": "Thus, it is said:\nBy these purifying factors, the vitiated mind gets purified like a mirror is cleansed with the help of brush and cleansing solutions, etc.",
+      "english_source": "carakaonline",
+      "english_alt": "By these purifying means, the impure mind is cleansed, just as a looking-glass is cleansed by being rubbed with such things as oil, cloth and brush.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Moksha (Salvation) and ways and means of attaining it",
+      "sanskrit": "ग्रहाम्बुदरजोधूमनीहारैरसमावृतम्।\nयथाऽर्कमण्डलं भाति भाति सत्त्वं तथाऽमलम्॥१४॥",
+      "transliteration": "grahāmbudarajōdhūmanīhārairasamāvr̥tam।\nyathā'rkamaṇḍalaṁ bhāti bhāti sattvaṁ tathā'malam॥14॥",
+      "transliteration_generated": false,
+      "english": "Thus, the purified mind shines like the sun's orb that has emerged out of an eclipse, clouds, dust, smoke and fog.",
+      "english_source": "carakaonline",
+      "english_alt": "The purified mind, thereafter, shines like the sun's orb that has come out of an eclipse, water-vapour, dust-cloud, smoke-cloud or fog.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.64,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Moksha (Salvation) and ways and means of attaining it",
+      "sanskrit": "ज्वलत्यात्मनि संरुद्धं तत् सत्त्वं संवृतायने।\nशुद्धः स्थिरः प्रसन्नार्चिर्दीपो दीपाशये यथा॥१५॥",
+      "transliteration": "jvalatyātmani saṁruddhaṁ tat sattvaṁ saṁvr̥tāyanē।\nśuddhaḥ sthiraḥ prasannārcirdīpō dīpāśayē yathā॥15॥",
+      "transliteration_generated": false,
+      "english": "The mind, focused on the soul with its movement obscured, pure and stable, shines as the lamp shines with steady and luminous bright flame in a lamp case.",
+      "english_source": "carakaonline",
+      "english_alt": "That mind, stabilized in the self, shines like the pure, steady and luminous flame of a lamp kept in a closed lantern.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.54,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v016-019",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 19,
+      "verse_label": "16-19",
+      "section": "Moksha (Salvation) and ways and means of attaining it",
+      "sanskrit": "शुद्धसत्त्वस्य या शुद्धा सत्या बुद्धिः प्रवर्तते।\nयया भिनत्त्यतिबलं महामोहमयं तमः॥१६॥\nसर्वभावस्वभावज्ञो यया भवति निःस्पृहः।\nयोगं यया साधयते साङ्ख्यः सम्पद्यते यया॥१७॥\nयया नोपैत्यहङ्कारं नोपास्ते कारणं यया।\nयया नालम्बते किञ्चित् सर्वं सन्न्यस्यते यया॥१८॥\nयाति ब्रह्म यया नित्यमजरं शान्तमव्ययम् ।\nविद्या सिद्धिर्मतिर्मेधा प्रज्ञा ज्ञानं च सा मता॥१९॥",
+      "transliteration": "śuddhasattvasya yā śuddhā satyā buddhiḥ pravartatē।\nyayā bhinattyatibalaṁ mahāmōhamayaṁ tamaḥ॥16॥\nsarvabhāvasvabhāvajñō yayā Bhāvati niḥspr̥haḥ।\nyōgaṁ yayā sādhayatē sāṅkhyaḥ sampadyatē yayā॥17॥\nyayā nōpaityahaṅkāraṁ nōpāstē kāraṇaṁ yayā।\nyayā nālambatē kiñcit sarvaṁ sannyasyatē yayā॥18॥\nyāti brahma yayā nityamajaraṁ śāntamavyayam ।\nvidyā siddhirmatirmēdhā prajñā jñānaṁ ca sā matā॥19॥",
+      "transliteration_generated": false,
+      "english": "The pure and true wisdom that originates from a pure mind dispels the excessively thick darkness of illusion caused by ignorance.\n\nAfter this, one realizes the true nature of all beings which brings about detachment to things i.e., one becomes desire less leading to attainment of yogic power and accomplishment of samkhya (knowledge of all categories).\n\nThese realizations make the individual wise freeing him from ego, leading to freedom from vanity and detachment from the causes of misery. Such a person does not hold anything but renounces everything.\n\nThe Brahman, the Eternal, Immutable, Tranquil and Indestructible, is, thus, attained and is the ultimate wisdom, also known as vidya (learning), siddhi (accomplishment), mati (wisdom), medha (power of retention), prajna (intellect) and jnana (knowledge).",
+      "english_source": "carakaonline",
+      "english_alt": "That pure and true understanding, which accrues to the man of purified intellect, is variously understood as learning, achievement judgement, genius, comprehension and knowledge. By this, he breaks open the exceedingly strong citadel of the darkness of the great illusion. By this, realizing the true nature of all things, he becomes desireless; by this, he masters yoga; by this, he attains the knowledge of the categories; by this he stands clear of egoism; by this, he does not come under the power of causation; by this, he gives up taking refuge in anything; by this, he renounces all; by this, he finally attains Brahma, the eternal, the undecaying, the unagitated and the imperishable. That is regarded as the true science, attainment, psychic state, intelligence, knowledge and wisdom.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16",
+          "17",
+          "18",
+          "19"
+        ],
+        "wisdomlib": [
+          "16-19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 122
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Identification of the purusha (man/individual) with the loka (universe) -the effect",
+      "sanskrit": "लोके विततमात्मानं लोकं चात्मनि पश्यतः।\nपरावरदृशः शान्तिर्ज्ञानमूला न नश्यति॥२०॥",
+      "transliteration": "lōkē vitatamātmānaṁ lōkaṁ cātmani paśyataḥ।\nparāvaradr̥śaḥ śāntirjñānamūlā na naśyati॥20॥",
+      "transliteration_generated": false,
+      "english": "If one perceives himself as extended across entire universe and vice versa (i.e., identifies his true Self with the Brahman), he is said to possess transcendental and worldly vision and his serenity of mind based on this wisdom never fades away.",
+      "english_source": "carakaonline",
+      "english_alt": "He who sees himself as extended in all the world and all the world in himself, the peace of that surveyor of this (i.e. Spirit and matter) and the yonder, being rooted in knowledge, does not perish.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.12,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Identification of the purusha (man/individual) with the loka (universe) -the effect",
+      "sanskrit": "पश्यतः सर्वभावान् हि सर्वावस्थासु सर्वदा।\nब्रह्मभूतस्य संयोगो न शुद्धस्योपपद्यते॥२१॥",
+      "transliteration": "paśyataḥ sarvabhāvān hi sarvāvasthāsu sarvadā।\nbrahmabhūtasya saṁyōgō na śuddhasyōpapadyatē॥21॥",
+      "transliteration_generated": false,
+      "english": "When a person realizes the presence of everything in all situations, he becomes one with Brahman, the pure. He no longer has any connection with the forces of attachment, which are the cause of misery.",
+      "english_source": "carakaonline",
+      "english_alt": "Witnessing all existences in all their conditions and at all times, he who has become Brahma, the pure one, cannot come into contact with any thing.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.08,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Liberation from bondage",
+      "sanskrit": "नात्मनः करणाभावाल्लिङ्गमप्युपलभ्यते।\nस सर्वकरणायोगान्मुक्त इत्यभिधीयते॥२२॥",
+      "transliteration": "nātmanaḥ karaṇābhāvālliṅgamapyupalabhyatē।\nsa sarvakaraṇāyōgānmukta ityabhidhīyatē॥22॥",
+      "transliteration_generated": false,
+      "english": "At this stage, even the signs of Self cannot be found because once there is detachment from all sensory organs, one is said to be emancipated.",
+      "english_source": "carakaonline",
+      "english_alt": "In the absence of the cognising instruments, no characteristics can be observed in the self. Hence, by the disjunction of all instruments, he is said to be liberated",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Synonyms of Shanti (Liberation)",
+      "sanskrit": "विपापं विरजः शान्तं परमक्षरमव्ययम्।\nअमृतं ब्रह्म निर्वाणं पर्यायैः शान्तिरुच्यते॥२३॥",
+      "transliteration": "vipāpaṁ virajaḥ śāntaṁ paramakṣaramavyayam।\namr̥taṁ brahma nirvāṇaṁ paryāyaiḥ śāntirucyatē॥23॥",
+      "transliteration_generated": false,
+      "english": "Shanti or Moksha is synonymous with the following -\nVipapa (free from sins),\nViraja (free from attachments),\nShanta (serene),\nPara (absolute),\nAkshara (indestructible),\nAvyaya (immutable)\nAmritam (immortal),\nBrahman (supreme consciousness), and\nNirvana (the state at extinction of all miseries).",
+      "english_source": "carakaonline",
+      "english_alt": "The peace of the liberated is spoken of by such synonyms as sinlessness, passionlessness, tranquility, the supreme, the imperishable, the changeless, immortality, Brahma aud the final rest.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.05,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Synonyms of Shanti (Liberation)",
+      "sanskrit": "एतत्तत् सौम्य! विज्ञानं यज्ज्ञात्वा मुक्तसंशयाः।\nमुनयः प्रशमं जग्मुर्वीतमोहरजःस्पृहाः॥२४॥",
+      "transliteration": "ētattat saumya! vijñānaṁ yajjñātvā muktasaṁśayāḥ।\nmunayaḥ praśamaṁ jagmurvītamōharajaḥspr̥hāḥ॥24॥",
+      "transliteration_generated": false,
+      "english": "O Gentle One! This is the knowledge that, when acquired by the sages, frees them from all skepticism while liberating them from moha (endearment), rajas (ignorance/ passion), leading them to the state of prashama (absolute tranquility) i.e., salvation.",
+      "english_source": "carakaonline",
+      "english_alt": "O, gentle one! this is that unique knowledge, having known which, the sages, freed from doubt, entered the great peace, having cast off delusion, passion and desire.\nHere are the two recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "sharirasthana_ch05_v025-026",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 26,
+      "verse_label": "25-26",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकौ-\nसप्रयोजनमुद्दिष्टं लोकस्य पुरुषस्य च।\nसामान्यं मूलमुत्पत्तौ निवृत्तौ मार्ग एव च॥२५॥\nशुद्धसत्त्वसमाधानं सत्या बुद्धिश्च नैष्ठिकी।\nविचये पुरुषस्योक्ता निष्ठा च परमर्षिणा॥२६॥",
+      "transliteration": "tatra ślōkau-\nsaprayōjanamuddiṣṭaṁ lōkasya puruṣasya ca।\nsāmānyaṁ mūlamutpattau nivr̥ttau mārga ēva ca॥25॥\nśuddhasattvasamādhānaṁ satyā buddhiśca naiṣṭhikī।\nvicayē puruṣasyōktā niṣṭhā ca paramarṣiṇā॥26॥",
+      "transliteration_generated": false,
+      "english": "To summarize, in this chapter Purusha Vichaya Sharira (The analytical study/search of purusha) the sage has explained:\nThe similarities between the universe and the individual along with the purpose of such knowledge, and\nThe cause of utapatti (soul's bondage) and the means for release of the soul.\nConcentration of pure mind and true knowledge leading to final goal (salvation)\nThe concept of nishtha (salvation)\nAll these concepts have been elaborated by the great sage in this chapter",
+      "english_source": "carakaonline",
+      "english_alt": "The similarity of man and the universe, together with the utility of such knowledge, the origin of the soul's bondage and the means for release therefrom, have been described.\n\nThe concentration of the pure mind, the true and absolute understanding, and the goal-all this, has been taught by the great sage in this chapter on the \"Analysis of Man.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25-26"
+        ],
+        "wisdomlib": [
+          "25",
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 77
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "5",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Human Embodiment in the treatise compiled by Agnivesha and revised by Caraka, the fifth chapter entitled \"The Analysis of Man [i.e., purusha-vicaya]\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 21,
+    "verses": 26,
+    "both_english": 21,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 20,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 1993,
+    "words_english_alt": 2001
+  }
+}

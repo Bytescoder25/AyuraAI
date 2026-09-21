@@ -5,7 +5,7 @@
   "chapter_number": 1,
   "chapter_title": "The Pathology of Fever (jvara-nidana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629255.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -19,10 +19,20 @@
     },
     {
       "verse_number": "2",
-      "text": "Thus declared the worshipful Atreya.\n3 In this science the terms Hetu (cause), Nimitta (instrumental cause), Ayatana [āyatana] (source), Karta [kartā] (agent), Karana [kāraṇa] (cause), Pratyaya (factor), Samutthana [samutthāna] (origin), and Nidana [nidāna] (primary cause), are used as synonyms. That (Nidāna or the cause) is of three kinds:-viz., (1) unwholesome inter-action between the senses and sense-objects, (2) volitional transgression, and (3) time-effect.",
+      "text": "Thus declared the worshipful Atreya.",
       "section": "",
       "verse_start": 2,
       "verse_end": 2,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "3",
+      "text": "In this science the terms Hetu (cause), Nimitta (instrumental cause), Ayatana [āyatana] (source), Karta [kartā] (agent), Karana [kāraṇa] (cause), Pratyaya (factor), Samutthana [samutthāna] (origin), and Nidana [nidāna] (primary cause), are used as synonyms. That (Nidāna or the cause) is of three kinds:-viz., (1) unwholesome inter-action between the senses and sense-objects, (2) volitional transgression, and (3) time-effect.",
+      "section": "Synonyms for Etiology and The threefold nature of Etiology",
+      "verse_start": 3,
+      "verse_end": 3,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -179,12 +189,22 @@
     },
     {
       "verse_number": "14",
-      "text": "Thus a summary of the object of the Section on Pathology has been stated. We shall now once again expound the same subject in full detail\n15 At the very outset we shall expound in due order, the pathology (nidana) of the eight diseases bora primarily of greed, intense malice and anger, and only a brief account of therapeutics shall be given here. Later on in the Section on Therapeutics we shall describe all the diseases in their fully developed form.",
+      "text": "Thus a summary of the object of the Section on Pathology has been stated. We shall now once again expound the same subject in full detail",
       "section": "The Peculiar nature of each of them",
       "verse_start": 14,
       "verse_end": 14,
       "verse_part": null,
       "is_colophon": true,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "15",
+      "text": "At the very outset we shall expound in due order, the pathology (nidana) of the eight diseases bora primarily of greed, intense malice and anger, and only a brief account of therapeutics shall be given here. Later on in the Section on Therapeutics we shall describe all the diseases in their fully developed form.",
+      "section": "The Diseases to be described in this Section",
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_part": null,
+      "is_colophon": false,
       "verse_uncertain": false
     },
     {
@@ -500,14 +520,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 49,
-  "word_count": 2405,
+  "total_verses": 51,
+  "word_count": 2403,
   "pages": [
     {
       "page": "-",
       "title": "The Pathology of Fever (jvara-nidana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629255.html",
-      "verses": 49
+      "verses": 51
     }
   ]
 }

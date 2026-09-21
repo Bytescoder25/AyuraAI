@@ -5,7 +5,7 @@
   "chapter_number": 8,
   "chapter_title": "'The Continuation of one's Lineage (jatisutriya)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083009.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -199,10 +199,20 @@
     },
     {
       "verse_number": "11",
-      "text": "On the completion of the rite, she should, placing her right foot first, walk round the fire keeping it to her right and accompanied by her husband. Then, having obtained the blessing of the Brahman as, the couple should partake of the remains of the sacrificial ghee, first the husband and afterwards the wife, taking care to leave no part uneaten After this the two shall co-habit for a period of eight nights, wearing the cress etc., as prescribed above Tn this manner they will be able to procreate the longed for son\n12 As regards the woman who wishes for a son, dark-hued, red-eyed, broad-chested and mighty armed, or as regards a woman who seeks a son, black of hue, with black, soft and long tresses, gleaming of eye and teeth, radiant and high-souled. for both these, too, the sacrificial procedure is the same as described above. The paraphernalia, however, will not be of the same color but it shall be made, in either case, to match the color of the sought-for son, agreeably to the prospective mother's desire.",
+      "text": "On the completion of the rite, she should, placing her right foot first, walk round the fire keeping it to her right and accompanied by her husband. Then, having obtained the blessing of the Brahman as, the couple should partake of the remains of the sacrificial ghee, first the husband and afterwards the wife, taking care to leave no part uneaten After this the two shall co-habit for a period of eight nights, wearing the cress etc., as prescribed above Tn this manner they will be able to procreate the longed for son",
       "section": "The method of procreating offspring of the desired sex",
       "verse_start": 11,
       "verse_end": 11,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "12",
+      "text": "As regards the woman who wishes for a son, dark-hued, red-eyed, broad-chested and mighty armed, or as regards a woman who seeks a son, black of hue, with black, soft and long tresses, gleaming of eye and teeth, radiant and high-souled. for both these, too, the sacrificial procedure is the same as described above. The paraphernalia, however, will not be of the same color but it shall be made, in either case, to match the color of the sought-for son, agreeably to the prospective mother's desire.",
+      "section": "The method of procreating offspring of the desired sex",
+      "verse_start": 12,
+      "verse_end": 12,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -289,11 +299,21 @@
     },
     {
       "verse_number": "18",
-      "text": "Just as an unvitiated seed, when sown, reproduces its kind-the paddy-seed reproducing paddy and the barley-seed barley, in the same manner, men and women, too, reproduce the causative [divergences][?].\n19-(l). We shall now teach the reversal of sex before its manifestation by means of the correct application of the procedure laid down in the medical scriptures. For observances that are well favored, as regards place and time, bear the desired fruit invariably; and contrary observances, contrary results Therefore, inspecting a woman who has newly conceived, the physician should, before the signs of gestation become apparent, administer to her the rite of \"Pumsavana,\" the rite of fixing the male-sex.",
+      "text": "Just as an unvitiated seed, when sown, reproduces its kind-the paddy-seed reproducing paddy and the barley-seed barley, in the same manner, men and women, too, reproduce the causative [divergences][?].",
       "section": "The Causes leading to the determination of Sex",
       "verse_start": 18,
       "verse_end": 18,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "19-1",
+      "text": "We shall now teach the reversal of sex before its manifestation by means of the correct application of the procedure laid down in the medical scriptures. For observances that are well favored, as regards place and time, bear the desired fruit invariably; and contrary observances, contrary results Therefore, inspecting a woman who has newly conceived, the physician should, before the signs of gestation become apparent, administer to her the rite of \"Pumsavana,\" the rite of fixing the male-sex.",
+      "section": "The Vedic ritual for the fixation of the male-sex",
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -419,11 +439,21 @@
     },
     {
       "verse_number": "23",
-      "text": "If, as the result of wrongful behaviour, menstruation occurs in a pregnant woman either in the second or the third month, one should conclude that the conception will not stand, for <he embryo, during this period, is still immature.\n24-(1) As regards the menstruation that occurs in the fourth month or after, in consequence of an excessive measure of anger, grief, intolerance, envy, fear, sex-act, exercise, agitation, suppression of body urges, faulty eating, lying down and standing, excessive hunger and thirst or as the result of mal nutrition, we shall declare the method of safe-guarding the conception against mishap",
+      "text": "If, as the result of wrongful behaviour, menstruation occurs in a pregnant woman either in the second or the third month, one should conclude that the conception will not stand, for <he embryo, during this period, is still immature.",
       "section": "Care of the Gravida",
       "verse_start": 23,
       "verse_end": 23,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "24-1",
+      "text": "As regards the menstruation that occurs in the fourth month or after, in consequence of an excessive measure of anger, grief, intolerance, envy, fear, sex-act, exercise, agitation, suppression of body urges, faulty eating, lying down and standing, excessive hunger and thirst or as the result of mal nutrition, we shall declare the method of safe-guarding the conception against mishap",
+      "section": "Care of the Gravida",
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -480,7 +510,7 @@
       "is_colophon": false,
       "verse_uncertain": false,
       "source_label": "24-27",
-      "label_note": "fixed by hand (manual_fixes.json item 004)",
+      "label_note": "fixed by hand (manual_fixes.json item 006)",
       "verse_inferred": false,
       "number_source": "manual"
     },
@@ -1135,14 +1165,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 112,
-  "word_count": 9262,
+  "total_verses": 115,
+  "word_count": 9259,
   "pages": [
     {
       "page": "-",
       "title": "'The Continuation of one's Lineage (jatisutriya)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083009.html",
-      "verses": 112
+      "verses": 115
     }
   ]
 }

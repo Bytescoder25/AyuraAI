@@ -1,0 +1,778 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 28,
+  "chapter_slug": "sutrasthana_ch28",
+  "chapter_title_english": "Sequential effects of food and beverages",
+  "chapter_title_english_alt": "The Various kinds of Food and Drink (Ashita-Pita)",
+  "chapter_title_sanskrit": "Vividhashitapitiya Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Vividhashitapitiya_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627550.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Various kinds of Food and Drink (Ashita-Pita)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627550.html",
+        "verses": 55
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch28_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो विविधाशितपीतीयमध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō vividhāśitapītīyamadhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Vividhashitapitiya\" (Sequential effects of food and beverages). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The various kinds of Food and Drink (Ashita-Pita-vividha-āśita-pīta).\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "1-2",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 17
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Digestion process and its effects",
+      "sanskrit": "विविधमशितं पीतं लीढं खादितं जन्तोर्हितमन्तरग्निसन्धुक्षितबलेन यथास्वेनोष्मणा सम्यग्विपच्यमानंकालवदनवस्थितसर्वधातुपाकमनुपहतसर्वधातूष्ममारुतस्रोतः केवलं शरीरमुपचयबलवर्णसुखायुषा योजयति शरीरधातूनूर्जयतिच।\nधातवो हि धात्वाहाराः प्रकृतिमनुवर्तन्ते॥३॥",
+      "transliteration": "vividhamaśitaṁ pītaṁ līḍhaṁ khāditaṁ jantōrhitamantaragnisandhukṣitabalēna yathāsvēnōṣmaṇāsamyagvipacyamānaṁ kālavadanavasthitasarvadhātupākamanupahatasarvadhātūṣmamārutasrōtaḥkēvalaṁ śarīramupacayabalavarṇasukhāyuṣā yōjayati śarīradhātūnūrjayati ca।\ndhātavō hi dhātvāhārāḥ prakr̥timanuvartantē॥3॥",
+      "transliteration_generated": false,
+      "english": "Different types of wholesome foods ingested in the form of eatables, drinkables, lickables and masticables stimulate the antaragni (digestive process) and get properly digested by respective bhutagni (specific digestion as per basic constituent or element). Further in due course of time food gets transformed into different dhatu in presence of dhatvagni (tissue specific digestion and metabolism) and vata (vyana vayu) by the process of dhatvagnipaka or metabolism, nourishes the tissues through the channels of circulation without any interruption, and produces plumpness, strength, complexion, health and longevity. The tissues are sustained by getting fed by various nourishing factors (poshaka dhatu).",
+      "english_source": "carakaonline",
+      "english_alt": "The various kinds of wholesome nourishment taken by man, viz., eatables (ashita), drinks (pita), electuaries (Lidha-līḍha) and masticables (Khadita-khādita), on being well digested by the heat of the particular body-element concerned, whose strength is kept active by the inner gastric fire, imbue the entire body wherein the metabolic processes of all the body-elements are constantly going on like the process of time and wherein the circulation of the body-elements and the body-channels is unimpeded-with growth, strength, complexion, happiness and life, as well as replenish the body-elements. It is by being nourished with corresponding elements that the body elements are able to maintain the body in the normal condition.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 99
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v004-005",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 5,
+      "verse_label": "4-5",
+      "section": "Metabolism, excretion, and homeostasis",
+      "sanskrit": "तत्राहारप्रसादाख्यो रसः किट्टं च मलाख्यमभिनिर्वर्तते।\nकिट्टात् स्वेदमूत्रपुरीषवातपित्तश्लेष्माणः कर्णाक्षिनासिकास्यलोमकूपप्रजननमलाः केशश्मश्रुलोमनखादयश्चावयवाःपुष्यन्ति।\nपुष्यन्ति त्वाहाररसाद्रसरुधिरमांसमेदोस्थिमज्जशुक्रौजांसि पञ्चेन्द्रियद्रव्याणि धातुप्रसादसञ्ज्ञकानिशरीरसन्धिबन्धपिच्छादयश्चावयवाः।\nते सर्व एव धातवो मलाख्याः प्रसादाख्याश्च रसमलाभ्यां पुष्यन्तः स्वं मानमनुवर्तन्ते यथावयःशरीरम्।\nएवं रसमलौ स्वप्रमाणावस्थितावाश्रयस्य समधातोर्धातुसाम्यमनुवर्तयतः।\nनिमित्ततस्तु क्षीणवृद्धानां प्रसादाख्यानां धातूनां वृद्धिक्षयाभ्यामाहारमूलाभ्यां रसः साम्यमुत्पादयत्यारोग्याय, किट्टं चमलानामेवमेव।\nस्वमानातिरिक्ताः पुनरुत्सर्गिणः शीतोष्णपर्यायगुणैश्चोपचर्यमाणा मलाः शरीर धातुसाम्यकराः समुपलभ्यन्ते॥४॥\nतेषां तु मलप्रसादाख्यानां धातूनां स्रोतांस्ययनमुखानि।\nतानि यथाविभागेन यथास्वं धातूनापूरयन्ति।\nएवमिदं शरीरमशितपीतलीढखादितप्रभवम्।\nअशितपीतलीढखादितप्रभवाश्चास्मिञ् शरीरे व्याधयो भवन्ति।\nहिताहितोपयोगविशेषास्त्वत्र शुभाशुभविशेषकरा भवन्तीति॥५॥",
+      "transliteration": "tatrāhāraprasādākhyō Rasaḥ kiṭṭaṁ ca malākhyamabhinirvartatē।\nkiṭṭāt svēdamūtrapurīṣavātaPittaślēṣmāṇaḥ karṇākṣināsikāsyalōmakūpaprajananamalāḥkēśaśmaśrulōmanakhādayaścāvayavāḥ puṣyanti।\npuṣyanti tvāhārarasādRasarudhiramāṁsamēdōsthiMajjāśukraujāṁsi pañcēndriyadravyāṇidhātuprasādasañjñakāni śarīRasandhibandhapicchādayaścāvayavāḥ।\ntē sarva ēva dhātavō malākhyāḥ prasādākhyāśca Rasamalābhyāṁ puṣyantaḥ svaṁ mānamanuvartantēyathāvayaḥśarīram।\nēvaṁ Rasamalau svapramāṇāvasthitāvāśrayasya samadhātōrDhātusāmyamanuvartayataḥ।\nnimittatastu kṣīṇavr̥ddhānāṁ prasādākhyānāṁ dhātūnāṁ vr̥ddhikṣayābhyāmāhāramūlābhyāṁ Rasaḥsāmyamutpādayatyārōgyāya, kiṭṭaṁ ca malānāmēvamēva।\nsvamānātiriktāḥ punarutsargiṇaḥ śītōṣṇaparyāyaguṇaiścōpacaryamāṇā malāḥ śarīra Dhātusāmyakarāḥsamupalabhyantē॥4॥\ntēṣāṁ tu malaprasādākhyānāṁ dhātūnāṁ srōtāṁsyayanamukhāni।\ntāni yathāvibhāgēna yathāsvaṁ dhātūnāpūrayanti।\nēvamidaṁ śarīramaśitapītalīḍhakhāditaprabhavam।\naśitapītalīḍhakhāditaprabhavāścāsmiñ śarīrē vyādhayō bhavanti।\nhitāhitōpayōgaviśēṣāstvatra śubhāśubhaviśēṣakarā bhavantīti॥5॥",
+      "transliteration_generated": false,
+      "english": "The food gets transformed into two forms i.e. prasada or essence form (ahara rasa) and kitta (the waste form).\nThe kitta part nourishes mala or excretory products like sweat, urine, stool, vata, pitta, kapha, excreta of the ear, nose, mouth, hair follicle, excreta of genital organs, scalp hair, beard, body hair, nails, etc.\nThe essence part or ahara rasa nourishes body components (dhatu) like rasa dhatu (body fluids), rakta dhatu (blood), mamsa dhatu (flesh), meda dhatu (fat), asthi dhatu (bone), majja dhatu (bone marrow), shukra dhatu (reproductive elements like semen and ovum), oja (essence of the seven fundamental tissue elements), basic components of five sense organs, joints, ligaments, tendons and mucilage part in the body.\nAll the mala (wastes) and dhatu (tissue elements) of the body are nourished by the waste part of food and essence of food or ahara rasa respectively.\nThe rasadi dhatu and mala or waste products are nourished so that the quality is maintained according to the size and age of the body.\nThus, after digestion, the essence and waste of food in their normal quantity maintain the equilibrium of tissues.\nThe tissue elements may increase or decrease due to some etiology, which can be normalized by the essence part of digested food in decreased or increased quantity. Similarly, mala can be transformed into the waste part of ahara rasa. The waste products, when in excess, can be excreted and the status of the body can be brought to equilibrium through treatments with the therapies having opposite qualities like hot, cold, etc.\n\nThe nourishing as well as excretory products enter different channels of circulation and nourish the respective dhatu. Thus, this body is maintained by the nourishment drawn from eatables, drinkables, linctuses, and chewable (food).\nThe diseases could also be caused by these sources (i.e., eatables, etc.).\nIntake of wholesome and unwholesome food results in positive health and diseases respectively.",
+      "english_source": "carakaonline",
+      "english_alt": "From the food ingested, there are formed assimilable nutritionfluid called the essential fluid and the excretory matter called the waste product. From this waste part are produced and fed sweat, urine, feces, the three excretory humors Vata, Pitta and Kapha, the excretions of the ear, eye, nose, mouth, hair-follicles and generative organs as well as the hairs of the head and beard, hairs of the body, and nails etc\n\nBut from the essential fluid of food are produced and fed the body-nutrient fluid, blood, flesh, fat, bone, marrow semen and the vital essence, the material of the five sensory organs known as the essence of the body elements, as also such parts as body-joints, ligaments, mucin etc.\n\nAll these body elements, both those known as effete products and those known as essential products being formed by the effete and the essential parts of body-juices according to the size and age of the body, maintain their normal proportions.\n4-(4) In this way the essential and the waste fluids retaining their proper proportions keep up the balance of the elements in the normally constituted body which is their resort.\n\nWhen for some reason the body-elements belonging to the essential category have suffered decrease or increase, then the essential nutri-ent fluid by undergoing the required increase or decrease as the result of the food ingested, restores the balance of this group of elements, thus making for health. The waste fluid operates in the same manner on the body-elements belonging to the 'waste' category.\n\nWhen the waste elements in the body have exceeded their normal proportions and require to be depleted, then being treated by the opposite qualities of cold or heat etc., they are found to return to normal, thus restoring the body balance\n\nOf these body-elements known as essential and waste products the body-channels constitute the means of passage. These channels feed the various body elements in the requisite measure and with the appropriate constituents.\n\nIn this manner, this body is the result of nourishment ingested in the four fold manner-eaten, drunk, licked up and masticated, and similarly the diseases that afflict this body are equally the result of food that is eaten drunk, licked up and masticated. It is the distinction between the use of wholesome diet and that of un-wholesome diet that is responsible for the distinction between health and disease in the body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4",
+          "5"
+        ],
+        "wisdomlib": [
+          "4-1",
+          "4-2",
+          "4-3",
+          "4-5",
+          "4",
+          "5-1",
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 314
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Query of Agnivesha",
+      "sanskrit": "एवंवादिनं भगवन्तमात्रेयमग्निवेश उवाच-दृश्यन्ते हि भगवन्! हितसमाख्यातमप्याहारमुपयुञ्जाना व्याधिमन्तश्चागदाश्च,तथैवाहितसमाख्यातम्; एवं दुष्टे कथं हिताहितोपयोगविशेषात्मकं शुभाशुभविशेषमुपलभामह इति॥६॥",
+      "transliteration": "ēvaṁvādinaṁ bhagavantamātrēyamagnivēśa uvāca- dr̥śyantē hi bhagavan!hitasamākhyātamapyāhāramupayuñjānā vyādhimantaścāgadāśca, tathaivāhitasamākhyātam; ēvaṁ duṣṭēkathaṁ hitāhitōpayōgaviśēṣātmakaṁ śubhāśubhaviśēṣamupalabhāmaha iti॥6॥",
+      "transliteration_generated": false,
+      "english": "After hearing an explanation of Lord Atreya, Agnivesha said \"Oh Lord, some individuals consuming wholesome food get afflicted with diseases, while some individuals consuming unwholesome food remain healthy. In this regard, how does one infer that health and disease are influenced by wholesome and unwholesome foods respectively?\".",
+      "english_source": "carakaonline",
+      "english_alt": "The worshipful Atreya having thus observed, Agnivesha said to him, \"But O Worshipful One! we see that among those who make use of what is called the wholesome diet, there are the diseased and the healthy alike; so also among those who make use of what is called the unwholesome diet\n\nSuch being our observation how can we conclude that the difference of health and disease proceeds from the difference of wholesome and unwholesome dietary observance?\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6-1",
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 47
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Answer by Atreya about causative factors of disease and immunity",
+      "sanskrit": "तमुवाच भगवानात्रेयः- न हिताहारोपयोगिनामग्निवेश! तन्निमित्ता व्याधयो जायन्ते, न च केवलं हिताहारोपयोगादेवसर्वव्याधिभयमतिक्रान्तं भवति, सन्ति ह्यृतेऽप्यहिताहारोपयोगादन्या रोगप्रकृतयः, तद्यथा- कालविपर्ययः, प्रज्ञापराधः,शब्दस्पर्शरूपरसगन्धाश्चासात्म्या इति।\nताश्च रोगप्रकृतयो रसान् सम्यगुपयुञ्जानमपि पुरुषमशुभेनोपपादयन्ति; तस्माद्धिताहारोपयोगिनोऽपि दृश्यन्तेव्याधिमन्तः।\nअहिताहारोपयोगिनां पुनः कारणतो न सद्यो दोषवान् भवत्यपचारः।\nन हि सर्वाण्यपथ्यानि तुल्यदोषाणि, न च सर्वे दोषास्तुल्यबलाः, न च सर्वाणि शरीराणि व्याधिक्षमत्वे समर्थानि भवन्ति।\nतदेव ह्यपथ्यं देशकालसंयोगवीर्यप्रमाणातियोगाद्भूयस्तरमपथ्यं सम्पद्यते।\nस एव दोषः संसृष्टयोनिर्विरुद्धोपक्रमो गम्भीरानुगतश्चिरस्थितः प्राणायतनसमुत्थो मर्मोपघाती कष्टतमः क्षिप्रकारितमश्चसम्पद्यते।\nशरीराणि चातिस्थूलान्यतिकृशान्यनिविष्टमांसशोणितास्थीनि दुर्बलान्यसात्म्याहारोपचितान्यल्पाहाराण्यल्पसत्त्वानि चभवन्त्यव्याधिसहानि, विपरीतानि पुनर्व्याधिसहानि।\nएभ्यश्चैवापथ्याहारदोषशरीरविशेषेभ्यो व्याधयो मृदवो दारुणाः क्षिप्रसमुत्थाश्चिरकारिणश्च भवन्ति।\nत एव वातपित्तश्लेष्माणः स्थानविशेषे प्रकुपिता व्याधिविशेषानभिनिर्वर्तयन्त्यग्निवेश!॥७॥",
+      "transliteration": "tamuvāca bhagavānātrēyaḥ- na hitāhārōpayōgināmagnivēśa! tannimittā vyādhayō jāyantē, na ca kēvalaṁhitāhārōpayōgādēva sarvavyādhibhayamatikrāntaṁ bhavati, santi hyr̥tē'pyahitāhārōpayōgādanyārōgaprakr̥tayaḥ, tadyathā- kālaviparyayaḥ, prajñāparādhaḥ, śabdasparśarūpaRasagandhāścāsātmyā iti।\ntāśca rōgaprakr̥tayō rasān samyagupayuñjānamapi puruṣamaśubhēnōpapādayanti;tasmāddhitāhārōpayōginō'pi dr̥śyantē vyādhimantaḥ।\nahitāhārōpayōgināṁ punaḥ kāraṇatō na sadyō dōṣavān bhavatyapacāraḥ।\nna hi sarvāṇyapathyāni tulyadōṣāṇi, na ca sarvē dōṣāstulyabalāḥ, na ca sarvāṇi śarīrāṇi vyādhikṣamatvēsamarthāni bhavanti।\ntadēva hyapathyaṁ dēśakālasaṁyōgavīryapramāṇātiyōgādbhūyastaramapathyaṁ sampadyatē।\nsa ēva dōṣaḥ saṁsr̥ṣṭayōnirviruddhōpakramō gambhīrānugataścirasthitaḥ prāṇāyatanasamutthōmarmōpaghātī kaṣṭatamaḥ kṣiprakāritamaśca sampadyatē।\nśarīrāṇi cātisthūlānyatikr̥śānyaniviṣṭamāṁsaśōṇitāsthīnidurbalānyasātmyāhārōpacitānyalpāhārāṇyalpasattvāni ca bhavantyavyādhisahāni, viparītānipunarvyādhisahāni।\nēbhyaścaivāpathyāhāradōṣaśarīraviśēṣēbhyō vyādhayō mr̥davō dāruṇāḥ kṣipRasamutthāścirakāriṇaścabhavanti।\nta ēva vātaPittaślēṣmāṇaḥ sthānaviśēṣē prakupitā vyādhiviśēṣānabhinirvartayantyagnivēśa!॥7॥",
+      "transliteration_generated": false,
+      "english": "Lord Atreya replied:\nAn individual consuming wholesome food will not get afflicted with disease due to the food. Intake of wholesome food alone is not the causative factor for a disease or can prevent diseases. Apart from unwholesome food, there are many other etiological factors that lead to a disease, such as changes in season, intellectual errors, unwholesome contacts, excessive, wrong and over-utilization of senses of sound, touch, vision, taste and smell.\nThese etiological factors can cause diseases in an individual despite wholesome intake of tastes (rasa) and diet. Hence, an individual taking wholesome food has also been observed to have taken ill.\nSimilarly, consuming unwholesome diet does not immediately produce untoward effects. All unwholesome food articles are not equally harmful, all the dosha are not of equal strength, and all the bodies are not capable of preventing disease.\nUnwholesome food can be more harmful depending upon the habitat, season, combination, potency, and intake in excessive quantity.\nThe dosha become acute and extremely difficult to manage when they get associated with multiple factors, treated with wrong therapies, become deep rooted, chronic, get vitiated in one of the ten seats of prana, and when they afflict vital centers within the body known as marma.\nIndividuals, who are excessively obese, emaciated, whose muscles, blood, bones are depleted, who are physically very weak, who are habituated to consuming unwholesome food, who take in inadequate quantities of food, and who have very weak mind cannot withstand diseases. Contrary to this, individuals having opposite qualities to the ones mentioned above are capable of resisting diseases. Thus, unwholesome diet, dosha, and body constitution factors produce diseases of mild, severe, acute and chronic nature.",
+      "english_source": "carakaonline",
+      "english_alt": "The worshipful Atreya answered, \"O Agnivesha, among those who observe a wholesome diet no diseases arise which may be ascribed to such observance; but at the same time by the use of wholesome diet alone, all fear of diseases is not obviated since there are disease-inducing factors other than the use of the unwholesome diet. These are-seasonal abnormality, volitional transgression and the non-homologatory contact of sound, touch, sight, taste and smell.\n\nThese three pathogenic factors serve to bring down disease even on a person who avails himself of nutrition in the right manner. Hence is it that even among the ranks of wholesome eaters there are persons afflicted with disease.\n\nSimilarly if among the unwholesome eaters the dietetic offences do not produce immediate ill consequences, it is on account of certain other factors For not all dietetic errors are equally generative of morbidity nor is all morbidity of equal intensity nor yet again, are all constitutions equally capable of resisting disease. Thus for instance the same dietetic indiscretion when linked to aggravating factors of clime, season, combination, potency and dosage, becomes a much more serious offence.\n\nSimilarly, the same morbidity if arising from a multiplicity of factors if entailing mutually contradictory processes. if deep-seated if long-standing, if sprung from one of the ten resorts of life, or if affecting a vital part becomes the more formidable or the more fulminating.\n\nConstitutions that are very corpulent or very emaciated or composed of ill-formed flesh, blood and bone or debilitated or nourished on unwholesome diet, or of persons given to spare diet, or of feeble-minded persons are incapable of resisting disease. Constitutions of a contrary description are conversely capable of resisting disease.\n\nIt is from these diverse and varied factors of unwholesome diet and the nature of humoral morbidity and constitution that the diverse kinds of disease-mild, severe, of rapid or slow incubation-take their rise. It is again, O Agnivesha! in consequence of these etiological factors that the morbid humors Vata, Pitta and Kapha getting provoked in different sites of the body give rise to different kinds of disease",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7-1",
+          "7-2",
+          "7-3",
+          "7-4",
+          "7-5",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 277
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Description of diseases affecting various dhatu (tissue)",
+      "sanskrit": "तत्र रसादिषु स्थानेषु प्रकुपितानां दोषाणां यस्मिन् स्थाने ये ये व्याधयः सम्भवन्ति तांस्तान् यथावदनुव्याख्यास्यामः॥८॥",
+      "transliteration": "tatra rasādiṣu sthānēṣu prakupitānāṁ dōṣāṇāṁ yasmin sthānē yē yē vyādhayaḥ sambhavanti tāṁstānyathāvadanuvyākhyāsyāmaḥ॥8॥",
+      "transliteration_generated": false,
+      "english": "The specific diseases caused due to vitiated dosha in the seats of rasa dhatu, rakta, etc. dhatu will be explained further.",
+      "english_source": "carakaonline",
+      "english_alt": "Now we shall delineate precisely in what particular sites what particular diseases arise as the result of the three humors getting vitiated in the different systems such as that of nutrient fluid etc.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v009-015",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 15,
+      "verse_label": "9-15",
+      "section": "Diseases due to vitiation of rasa dhatu",
+      "sanskrit": "अश्रद्धा चारुचिश्चास्यवैरस्यमरसज्ञता।\nहृल्लासो गौरवं तन्द्रा साङ्गमर्दो ज्वरस्तमः ॥९॥\nपाण्डुत्वं स्रोतसां रोधः क्लैब्यं सादः कृशाङ्गता।\nनाशोऽग्नेरयथाकालं वलयः पलितानि च॥१०॥\nरसप्रदोषजा रोगा,...।११।\n...वक्ष्यन्ते रक्तदोषजाः।\nकुष्ठवीसर्पपिडका रक्तपित्तमसृग्दरः॥११॥\nगुदमेढ्रास्यपाकश्च प्लीहा गुल्मोऽथ विद्रधिः।\nनीलिका कामला व्यङ्गः पिप्प्लवस्तिलकालकाः॥१२॥\nदद्रुश्चर्मदलं श्वित्रं पामा कोठास्रमण्डलम्।\nरक्तप्रदोषाज्जायन्ते,...।१3।\n...शृणु मांसप्रदोषजान्॥१३॥\nअधिमांसार्बुदं कीलं गलशालूकशुण्डिके।\nपूतिमांसालजीगण्डगण्डमालोपजिह्विकाः॥१४॥\nविद्यान्मांसाश्रयान्,...।१५।\n.. मेदःसंश्रयांस्तु प्रचक्ष्महे।\nनिन्दितानि प्रमेहाणां पूर्वरूपाणि यानि च॥१५॥",
+      "transliteration": "aśraddhā cāruciścāsyavairasyamaRasajñatā।\nhr̥llāsō gauravaṁ tandrā sāṅgamardō jvarastamaḥ ॥9॥\npāṇḍutvaṁ srōtasāṁ rōdhaḥ klaibyaṁ sādaḥ kr̥śāṅgatā।\nnāśō'gnērayathākālaṁ valayaḥ palitāni ca॥10॥\nRasapradōṣajā rōgā,...।11।\n...vakṣyantē Rakta dōṣajāḥ।\nkuṣṭhavīsarpapiḍakā Rakta Pittamasr̥gdaraḥ॥11॥\ngudamēḍhrāsyapākaśca plīhā gulmō'tha vidradhiḥ।\nnīlikā kāmalā vyaṅgaḥ pipplavastilakālakāḥ॥12॥\ndadruścarmadalaṁ śvitraṁ pāmā kōṭhāsramaṇḍalam।\nRakta pradōṣājjāyantē,...।13।\n...śr̥ṇu māṁsapradōṣajān॥13॥\nadhimāṁsārbudaṁ kīlaṁ galaśālūkaśuṇḍikē।\npūtimāṁsālajīgaṇḍagaṇḍamālōpajihvikāḥ॥14॥\nvidyānmāṁsāśrayān,...।15।\n.. mēdaḥsaṁśrayāṁstu pracakṣmahē।\nninditāni pramēhāṇāṁ pūrvarūpāṇi yāni ca॥15॥",
+      "transliteration_generated": false,
+      "english": "Aversion towards food, anorexia, altered sense of taste, inability to identify tastes, nausea, heaviness in the body, drowsiness, body ache, fever, blackouts, anemia, obstruction of channels, impotence, tiredness (angavasada), emaciation, diminished agni, and premature aging (wrinkling of skin and graying of hair) are some of the disorders caused due to vitiation of rasa.\n\nThe following diseases are caused due to vitiation of rakta: Skin disorders including kushtha, erysipelas (visarpa), furuncles (pidaka), raktapitta (a kind of bleeding disorder), menorrhagia (asrugdara), inflammation of anus, penis, oral cavity, splenic disorders (pliha), abdominal lump (gulma), abscess (vidradhi), blue mole (nilika), jaundice (kamala), freckles/blemish (vyanga), portwine mark (piplu), black mole of the size of sesame seed (tilakalaka), ringworm (dadru), dermatitis (charmadala), leucoderma (svitra), scabies (pama), urticaria (kotha), and circular erythema (asra mandala).\n\nFollowing diseases are caused due to vitiation of mamsa dhatu: adhimamsa (granuloma), arbuda (myoma), kila (piles), galashaluka (uvulitis), galashundika (tonsillitis), putimamsa (gangrene), alaji (boils), ganda (goiter), gandamala (cervical lymphadenitis) and upajihvika (inflammation of epiglottis).\n\nPremonitory symptoms of persistent urinary disorders including diabetes mellitus and eight undesirable types of physical constitutions, which are not appreciable in the society (to be avoided, described earlier in chapter 21 of ashta nindita) are produced due to vitiation of meda dhatu.",
+      "english_source": "carakaonline",
+      "english_alt": "Disinclination for food, anorexia, disgeusia [dysguesia?], ageusia, nausea, heaviness, torpor, fever with bodyache, faintness, pallor, obstruction in the channels, impotency, asthenia, wasting of the body, loss of the gastric fire and premature formation of wrinkles and greying of hair-these are the diseases arising from the morbidity of the body-nutrient fluid.\n\nNow will be described the diseases arising from morbidity in the blood. Dermatosis acute spreading affections, pimples, hemothermia, menorrhagia, inflammation of the rectum, phallus and the mouth, splenic disorders gulma, abscess, bluish black moles, jaundice, freckles, portwine marks, moles, ring-worm, abrasion of skin, leucoderma, papules, wheals and red circular patches these arise from the morbidity of the blood.\n\nNow listen to an enumeration of the diseases which arise from the morbidity of the flesh: granuloma, malignant tumor, piles warts, sloughing of the flesh, dry gangrene, adenoncus and deradenoncus-these are the diseases arising from morbid flesh.\n\nWe shall now describe the diseases arising from the morbidity of the fat. Their number is limited to the censurable conditions out of the premonitory symptoms of the anomalies of the urinary secretion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9-11",
+          "11-13",
+          "13-15",
+          "15"
+        ],
+        "wisdomlib": [
+          "9-10½",
+          "11-12",
+          "13-14½",
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "11-12",
+          "note": "unnumbered paragraph on the website, printed under verse 9-10½; numbered from CarakaSamhitaOnline verse 11-13 (word overlap 0.38, lead 0.29)"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "11-12",
+          "note": "verse number set by carakaonline"
+        }
+      ],
+      "word_count": 203
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Diseases due to vitiation of asthi dhatu",
+      "sanskrit": "अध्यस्थिदन्तौ दन्तास्थिभेदशूलं विवर्णता।\nकेशलोमनखश्मश्रुदोषाश्चास्थिप्रदोषजाः॥१६॥",
+      "transliteration": "adhyasthidantau dantāsthibhēdaśūlaṁ vivarṇatā।\nkēśalōmanakhaśmaśrudōṣāścāsthipradōṣajāḥ॥16॥",
+      "transliteration_generated": false,
+      "english": "Hypertrophy of bones and teeth, splitting and severe pain in teeth and bone, discoloration, abnormality of body hair, nail and beard are the diseases caused due to vitiation of asthi dhatu.",
+      "english_source": "carakaonline",
+      "english_alt": "Hypertrophy of the bones and teeth, atrophy and pain in the teeth and bones, discoloration and pathological conditions of the hair of the head, body and face, and, of nails are the diseases arising from the morbidity of the bones.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.47,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v017-019",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 19,
+      "verse_label": "17-19",
+      "section": "Diseases due to vitiation of majja dhatu",
+      "sanskrit": "रुक् पर्वणां भ्रमो मूर्च्छा दर्शनं तमसस्तथा।\nअरुषां स्थूलमूलानां पर्वजानां च दर्शनम्॥१७॥\nमज्जप्रदोषात्,...।१८।\n...शुक्रस्य दोषात् क्लैब्यमहर्षणम्।\nरोगि वा क्लीबमल्पायुर्विरूपं वा प्रजायते॥१८॥\nन चास्य जायते गर्भः पतति प्रस्रवत्यपि।\nशुक्रं हि दुष्टं सापत्यं सदारं बाधते नरम्॥१९॥",
+      "transliteration": "ruk parvaṇāṁ bhramō mūrcchā darśanaṁ tamasastathā।\naruṣāṁ sthūlamūlānāṁ parvajānāṁ ca darśanam॥17॥\nMajjāpradōṣāt,...।18।\n...śukrasya dōṣāt klaibyamaharṣaṇam।\nrōgi vā klībamalpāyurvirūpaṁ vā prajāyatē॥18॥\nna cāsya jāyatē garbhaḥ patati prasravatyapi।\nśukraṁ hi duṣṭaṁ sāpatyaṁ sadāraṁ bādhatē naram॥19॥",
+      "transliteration_generated": false,
+      "english": "Pain in the joints, giddiness, unconsciousness, blackouts and deep rooted abscess in joints are caused due to vitiation of majja dhatu.\n\nDue to vitiation of shukra dhatu, the person becomes sexually impotent, suffers from aharshana (inability to penetrate despite erection), and may have sick, impotent, and short-lived children with congenital abnormalities. There could be cases of no conception, or there will be spontaneous abortion. Thus, abnormalities of shukra dhatu result in misery for the individual as well as his family.",
+      "english_source": "carakaonline",
+      "english_alt": "Pain in the joints, giddiness, fainting, faintness, and development of deep-seated wounds in the joints-these arise from the morbidity of the marrow.\n\nFrom the morbidity affecting the seminal secretion a man becomes sterile or impotent; or else he begets diseased, impotent, short lived or deformed offspring. There is no likelihood of conception, or if conception takes place, it is soon aborted or miscarried. The vitiated condition of semen not only affects the man but extends to the woman and offspring.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17-18",
+          "18-19"
+        ],
+        "wisdomlib": [
+          "17",
+          "18-19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 80
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Disease of sense organs",
+      "sanskrit": "इन्द्रियाणि समाश्रित्य प्रकुप्यन्ति यदा मलाः।\nउपघातोपतापाभ्यां योजयन्तीन्द्रियाणि ते॥२०॥",
+      "transliteration": "indriyāṇi samāśritya prakupyanti yadā malāḥ।\nupaghātōpatāpābhyāṁ yōjayantīndriyāṇi tē॥20॥",
+      "transliteration_generated": false,
+      "english": "When the dosha get vitiated in sense organs, they either cause impairment or deformity of the respective sense organ.",
+      "english_source": "carakaonline",
+      "english_alt": "When the humors get provoked in the seats of the sense-organs, they cause either the impairment or the irritation of the senses concerned.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Diseases of ligaments, vessels, and tendons",
+      "sanskrit": "स्नायौ सिराकण्डराभ्यो दुष्टाः क्लिश्नन्ति मानवम्।\nस्तम्भसङ्कोचखल्लीभिर्ग्रन्थिस्फुरणसुप्तिभिः॥२१॥",
+      "transliteration": "snāyau sirākaṇḍarābhyō duṣṭāḥ kliśnanti mānavam।\nstambhasaṅkōcakhallībhirgranthisphuraṇasuptibhiḥ॥21॥",
+      "transliteration_generated": false,
+      "english": "Stiffness, contraction, and neuralgia of upper and lower extremities, tumor, throbbing sensation and numbness are produced by the vitiated dosha in ligaments, blood vessels and tendons.",
+      "english_source": "carakaonline",
+      "english_alt": "The humors, when they become provoked in the muscles, vessels and tendons, afflict the man with stiffness, contraction, trachiocrural neuralgia, tumors, tremors or numbness.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Vitiation of mala by dosha",
+      "sanskrit": "मलानाश्रित्य कुपिता भेदशोषप्रदूषणम्।\nदोषा मलानां कुर्वन्ति सङ्गोत्सर्गावतीव च॥२२॥",
+      "transliteration": "malānāśritya kupitā bhēdaśōṣapradūṣaṇam।\ndōṣā malānāṁ kurvanti saṅgōtsargāvatīva ca॥22॥",
+      "transliteration_generated": false,
+      "english": "The aggravation of dosha in the mala of the body causes excess discharge (bheda) of mala(as in diarrhea), decrease or dryness of mala, and abnormalities on normal color, smell, etc. leading to their retention or excessive elimination.",
+      "english_source": "carakaonline",
+      "english_alt": "When the humors get provoked in the excretory matter, they cause disruption, desiccation, vitiation as well as excessive retention or excessive discharge.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v023-030",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 30,
+      "verse_label": "23-30",
+      "section": "Management principles",
+      "sanskrit": "विविधादशितात् पीतादहिताल्लीढखादितात्।\nभवन्त्येते मनुष्याणां विकारा य उदाहृताः॥२३॥\nतेषामिच्छन्ननुत्पत्तिं सेवेत मतिमान् सदा।\nहितान्येवाशितादीनि न स्युस्तज्जास्तथाऽऽमयाः॥२४॥\nरसजानां विकाराणां सर्वं लङ्घनमौषधम्।\nविधिशोणितिकेऽध्याये रक्तजानां भिषग्जितम्॥२५॥\nमांसजानां तु संशुद्धिः शस्त्रक्षाराग्निकर्म च।\nअष्टौनिन्दितिकेऽध्याये मेदोजानां चिकित्सितम्॥२६॥\nअस्थ्याश्रयाणां व्याधीनां पञ्चकर्माणि भेषजम्।\nबस्त्यः क्षीरसर्पींषि तिक्तकोपहितानि च॥२७॥\nमज्जशुक्रसमुत्थानामौषधं स्वादुतिक्तकम्।\nअन्नं व्यवायव्यायामौ शुद्धिः काले च मात्रया॥२८॥\nशान्तिरिन्द्रियजानां तु त्रिमर्मीये प्रवक्ष्यते।\nस्नाय्वादिजानां प्रशमो वक्ष्यते वातरोगिके॥२९॥\nनवेगान्धारणेऽध्याये चिकित्सासङ्ग्रहः कृतः।\nमलजानां विकाराणां सिद्धिश्चोक्ता क्वचित्क्वचित्॥३०॥",
+      "transliteration": "vividhādaśitāt pītādahitāllīḍhakhāditāt।\nbhavantyētē manuṣyāṇāṁ vikārā ya udāhr̥tāḥ॥23॥\ntēṣāmicchannanutpattiṁ sēvēta matimān sadā।\nhitānyēvāśitādīni na syustajjāstathāmayāḥ॥24॥\nRasajānāṁ vikārāṇāṁ sarvaṁ laṅghanamauṣadham।\nvidhiśōṇitikē'dhyāyē Rakta jānāṁ bhiṣagjitam॥25॥\nmāṁsajānāṁ tu saṁśuddhiḥ śastrakṣārāgnikarma ca।\naṣṭauninditikē'dhyāyē mēdōjānāṁ cikitsitam॥26॥\nasthyāśrayāṇāṁ vyādhīnāṁ pañcakarmāṇi bhēṣajam।\nbastyaḥ kṣīRasarpīṁṣi tiktakōpahitāni ca॥27॥\nMajjāśukRasamutthānāmauṣadhaṁ svādutiktakam।\nannaṁ vyavāyavyāyāmau śuddhiḥ kālē ca mātrayā॥28॥\nśāntirindriyajānāṁ tu trimarmīyē pravakṣyatē।\nsnāyvādijānāṁ praśamō vakṣyatē vātarōgikē॥29॥\nnavēgāndhāraṇē'dhyāyē cikitsāsaṅgrahaḥ kr̥taḥ।\nmalajānāṁ vikārāṇāṁ siddhiścōktā kvacitkvacit॥30॥",
+      "transliteration_generated": false,
+      "english": "Various diseases produced due to the intake of unwholesome eatables, drinkables, linctuses, and chewables have been illustrated.\nAn intelligent individual desirous of preventing such disease should take wholesome food.\nLanghana(lightening) is the line of treatment for all the rasa dhatuja disorders.\nTreatment of raktaja disorders is mentioned in Vidhishonitiya Adhyaya (Charak Samhita Sutra Sthana 24th chapter).\nThe mamsa dhatuja disorders should be treated with purification, surgery, utilizing alkali and agnikarma (cauterization).\nThe treatment of meda dhatu disorders is mentioned in Ashtauninditiya Adhyaya (Charak Samhita, Sutra Sthana 21st chapter).\nThe asthi dhatugata disorders should be treated with Panchakarma, especially basti (enema) prepared with bitter drugs, milk, and ghee.\nMajja dhatu and shukra dhatugata disorders should be treated with diet having sweet and bitter taste, coitus, exercise and timely purification as required.\nThe treatment of disorders of sense organs is mentioned in Trimarmiya Chikitsa (Charak Samhita, Chikitsa Sthana, 26th chapter).\nThe treatment of disorders of ligaments, blood vessels, and tendons is mentioned in Vatavyadhi Chikitsa (Charak Samhita, Chikitsa Sthana, 28th chapter).\nThe treatment of disorders of waste products is mentioned in Naveganadharaniya Adhyaya (Charak Samhita, Sutra Sthana, 7th chapter) and few aspects in other sections.",
+      "english_source": "carakaonline",
+      "english_alt": "It is from the unwholesome nourishment imbibed variously by eating, drinking, licking and masticating, that the above-mentioned diseases arise in man.\n\nAccordingly, in order to ensure the non-emergence of these diseases, the intelligent man should adhere to a strictly wholesome diet. Thus there will be no diseases that are due to dietetic error.\n\nFor diseases due to morbidity in the nutrient fluid, the lightening therapy in all its forms constitutes the remedy. As regards those diseases which are due to morbidity in the blood the cure has been set forth in the chapter on the blood-born diseases.\n\nWith reference to diseases arising from morbidity in the flesh, the treatment consists of purification, operative measures and cauterization by caustics and fire. As regards the treatment of diseases due to morbidity of the fat, the treatment has been laid down in the chapter on \"The Eight Censured Persons\".\n\nFor diseases arising from morbidity located in the bones, the treat meat comprises of the quinary purificatory procedure and enemata, milks and ghees medicated with bitter drugs.\n\nFor diseases due to morbidity in the bonemarrow and semen, the treatment consists of diet which is predominantly sweet and bitter in taste, sexual congress, exercise and seasonal purgation in due dose.\n\nThe curative measures for diseases due to morbidity in the sense-organs will be laid down in the chapter on \"The Vital Centres\": while the treatment for diseases due to morbicity in the tendons etc., will be set out in the chapter on \"Diseases of Vata\".\n\nIn the chapter on \"The non-suppression of natural urges\", a brief compendium of all therapeutic measures for diseases due to morbidity in the excretory substances of the body has been set forth. Treatment for the same diseases has also been indicated here and there.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23-30"
+        ],
+        "wisdomlib": [
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "33",
+          "note": "number out of sequence on the website; fitted between its neighbours"
+        }
+      ],
+      "word_count": 193
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v031-032",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 32,
+      "verse_label": "31-32",
+      "section": "Movement of dosha from koshtha (gut) to shakha (periphery)",
+      "sanskrit": "व्यायामादूष्मणस्तैक्ष्ण्याद्धितस्यानवचारणात्।\nकोष्ठाच्छाखा मला यान्ति द्रुतत्वान्मारुतस्य च॥३१॥\nतत्रस्थाश्च विलम्बन्ते कदाचिन्न समीरिताः।\nनादेशकाले कुप्यन्ति भूयो हेतुप्रतीक्षिणः॥३२॥",
+      "transliteration": "vyāyāmādūṣmaṇastaikṣṇyāddhitasyānavacāraṇāt।\nkōṣṭhācchākhā malā yānti drutatvānmārutasya ca॥31॥\ntatrasthāśca vilambantē kadācinna samīritāḥ।\nnādēśakālē kupyanti bhūyō hētupratīkṣiṇaḥ॥32॥",
+      "transliteration_generated": false,
+      "english": "As mentioned earlier, the vitiated doshas move from the alimentary tract region (koshtha) to the periphery (shakha) i.e. raktadi dhatu and skin - due to several reasons such as excessive exercise, excessive heat, intake of unwholesome diet and regimen, and an excess pressure of fast-moving vata. These vitiated dosha stay in the peripheral regions in a dormant state and do not cause any disease till the season or environment is conducive for them to act. The dosha wait for other favorable provocative factors in the form of the region, season, etc. to cause diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "By the use of physical exercise and by the acuteness of gastric fire or by failing to observe healthy regimen, the morbid elements spread from the alimentary tract to the peripheral region by the force of Vata.\n\nThey lie there quiescent as long as they are not actuated. As they are awaiting exciting causes, they do not manifest their morbid effects till they find the right place and time",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31-32"
+        ],
+        "wisdomlib": [
+          "31",
+          "32"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 94
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v033-033",
+      "pada": null,
+      "verse_start": 33,
+      "verse_end": 33,
+      "verse_label": "33",
+      "section": "Movement of dosha from shakha to koshtha",
+      "sanskrit": "वृद्ध्या विष्यन्दनात् पाकात् स्रोतोमुखविशोधनात्।\nशाखा मुक्त्वा मलाः कोष्ठं यान्ति वायोश्च निग्रहात्॥३३॥",
+      "transliteration": "vr̥ddhyā viṣyandanāt pākāt srōtōmukhaviśōdhanāt।\nśākhā muktvā malāḥ kōṣṭhaṁ yānti vāyōśca nigrahāt॥33॥",
+      "transliteration_generated": false,
+      "english": "The dosha leave the shakha (extremities or peripheral regions) and come to koshtha (alimentary tract) due to aggravation, liquefaction, suppuration, clearing of the obstacle at the opening of the channels, or pacification of vata.",
+      "english_source": "carakaonline",
+      "english_alt": "By increase, by liquefaction or suppuration, by the opening up of the entrances of the circulatory channels and by retardation of Vata, the morbid elements leaving the peripheral region settle down in the central region.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "33"
+        ],
+        "wisdomlib": [
+          "33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v034-035",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 35,
+      "verse_label": "34-35",
+      "section": "Prevention of diseases",
+      "sanskrit": "अजातानामनुत्पत्तौ जातानां विनिवृत्तये।\nरोगाणां यो विधिर्दृष्टः सुखार्थी तं समाचरेत्॥३४॥\nसुखार्थाः सर्वभूतानां मताः सर्वाः प्रवृत्तयः।\nज्ञानाज्ञानविशेषात्तु मार्गामार्गप्रवृत्तयः॥३५॥",
+      "transliteration": "ajātānāmanutpattau jātānāṁ vinivr̥ttayē।\nrōgāṇāṁ yō vidhirdr̥ṣṭaḥ sukhārthī taṁ samācarēt॥34॥\nsukhārthāḥ sarvabhūtānāṁ matāḥ sarvāḥ pravr̥ttayaḥ।\njñānājñānaviśēṣāttu mārgāmārgapravr̥ttayaḥ॥35॥",
+      "transliteration_generated": false,
+      "english": "An individual desirous of happiness should follow the regimen advocated in this scripture for prevention and management of the manifested diseases. All living beings strive in this direction to attain the goal of staying happy, and they follow the right and wrong path depending on their awareness and ignorance.",
+      "english_source": "carakaonline",
+      "english_alt": "With the double objective of the prevention of unborn diseases and the cure of those which have already arisen, the man desirous of happiness should observe the rules relating to the disease and its manifestation.\n\nIt is towards the goal of happiness that the entire activity of every creature is held to be directed. On account, however, of the divergent conditions of knowledge and ignorance there is seen divergence of the right and the wrong approaches to the goal of happiness.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34-35"
+        ],
+        "wisdomlib": [
+          "34",
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v036-038",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 38,
+      "verse_label": "36-38",
+      "section": "Benefits and harms of observing and non-observance of regimen",
+      "sanskrit": "हितमेवानुरुध्यन्ते प्रपरीक्ष्य परीक्षकाः।\nरजोमोहावृतात्मानः प्रियमेव तु लौकिकाः॥३६॥\nश्रुतं बुद्धिः स्मृतिर्दाक्ष्यं धृतिर्हितनिषेवणम्।\nवाग्विशुद्धिः शमो धैर्यमाश्रयन्ति परीक्षकम्॥३७॥\nलौकिकं नाश्रयन्त्येते गुणा मोहरजःश्रितम् ।\nतन्मूला बहवो यन्ति रोगाः शारीरमानसाः॥३८॥",
+      "transliteration": "hitamēvānurudhyantē praparīkṣya parīkṣakāḥ।\nrajōmōhāvr̥tātmānaḥ priyamēva tu laukikāḥ॥36॥\nśrutaṁ buddhiḥ smr̥tirdākṣyaṁ dhr̥tirhitaniṣēvaṇam।\nvāgviśuddhiḥ śamō dhairyamāśrayanti parīkṣakam॥37॥\nlaukikaṁ nāśrayantyētē guṇā mōharajaḥśritam ।\ntanmūlā bahavō yanti rōgāḥ śārīramānasāḥ॥38॥",
+      "transliteration_generated": false,
+      "english": "An intelligent individual follows an effective regimen after a thorough evaluation of the disease and its etiological factors as well as his prakriti. An individual dominated by Rajas and Tamas mental faculty, on the other hand, follows a regimen that could be pleasant to his senses, without any consideration or evaluation of his condition, the treatment, and his constitution. An intelligent person possesses the qualities of obedience, intelligence, memory, stable, able, purity of speech, tranquility, courage, and follows a wholesome regimen. Ignorant individuals do not possess these qualities as their mind is enveloped in moha (attachments to possessions) and rajas. Hence they suffer from various physical and mental disorders.",
+      "english_source": "carakaonline",
+      "english_alt": "The discerning, after full investigation, seek only what is wholesome, while the worldlings, their vision being obscured by passion and ignorance, run after anything that is pleasing.\n\nTo the discerning cleave lear ning, understanding, memory, skill resolution, wholesome living, purity of speech, tranquility and courage.\n\nThese qualities do not abide in the worldling, obscured in soul as he is with passion and ignorance. In consequence, many are the diseases both somatic and psychic that afflict such a man.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36-38"
+        ],
+        "wisdomlib": [
+          "36",
+          "37",
+          "38"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 109
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v039-040",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 40,
+      "verse_label": "39-40",
+      "section": "Benefits and harms of observing and non-observance of regimen",
+      "sanskrit": "प्रज्ञापराधाद्ध्यहितानर्थान् पञ्च निषेवते।\nसन्धारयति वेगांश्च सेवते साहसानि च॥३९॥\nतदात्वसुखसञ्ज्ञेषु भावेष्वज्ञोऽनुरज्यते।\nरज्यते न तु विज्ञाता विज्ञाने ह्यमलीकृते॥४०॥",
+      "transliteration": "prajñāparādhāddhyahitānarthān pañca niṣēvatē।\nsandhārayati vēgāṁśca sēvatē sāhasāni ca॥39॥\ntadātvasukhasañjñēṣu bhāvēṣvajñō'nurajyatē।\nrajyatē na tu vijñātā vijñānē hyamalīkr̥tē॥40॥",
+      "transliteration_generated": false,
+      "english": "An ignorant individual, due to intellectual errors, indulges in unwholesome behavior with respect to the five sense organs, withholds the natural urges, and indulges in rash behavior which could be pleasant temporarily, but lead to misery in due course of time. A wise person due to his clarity of mind and awareness does not indulge in such activities and remains happy.",
+      "english_source": "carakaonline",
+      "english_alt": "By reason of his defective judgement he is prone to indulge in unwholesome gratification of the five senses, to suppress the natural urges of the body and to commit rash acts. The ignorant man is attached to things that are pleasurable for the time being. The wise man being unobscured in his understanding takes no delight in such things.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39-40"
+        ],
+        "wisdomlib": [
+          "39-40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 61
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v041-041",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 41,
+      "verse_label": "41",
+      "section": "The importance of food",
+      "sanskrit": "न रागान्नाप्यविज्ञानादाहारानुपयोजयेत्।\nपरीक्ष्य हितमश्नीयाद्देहो ह्याहारसम्भवः॥४१॥",
+      "transliteration": "na rāgānnāpyavijñānādāhārānupayōjayēt।\nparīkṣya hitamaśnīyāddēhō hyāhāRasambhavaḥ॥41॥",
+      "transliteration_generated": false,
+      "english": "One should not take food with greed and ignorance. One should consume wholesome food after evaluation as the body is formed from food.",
+      "english_source": "carakaonline",
+      "english_alt": "Neither out of greed nor out of ignorance should one resort to dietary. Only after careful investigation should one eat what is wholesome, for the body is verily the product of the food one eats.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41"
+        ],
+        "wisdomlib": [
+          "41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v042-042",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 42,
+      "verse_label": "42",
+      "section": "The importance of food",
+      "sanskrit": "आहारस्य विधावष्टौ विशेषा हेतुसञ्ज्ञकाः।\nशुभाशुभसमुत्पत्तौ तान् परीक्ष्य प्रयोजयेत्॥४२॥",
+      "transliteration": "āhārasya vidhāvaṣṭau viśēṣā hētusañjñakāḥ।\nśubhāśubhasamutpattau tān parīkṣya prayōjayēt॥42॥",
+      "transliteration_generated": false,
+      "english": "Eight special factors are to be considered while consuming food. These factors should be evaluated before consuming food, as they are responsible for good and bad effects on the body.",
+      "english_source": "carakaonline",
+      "english_alt": "In the matter of diet there are eight factors which are regarded as being responsible for the healthy or diseased condition of the body. After carefully assessing these factors one should partake of food.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42"
+        ],
+        "wisdomlib": [
+          "42"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "42",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 30
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v043-044",
+      "pada": null,
+      "verse_start": 43,
+      "verse_end": 44,
+      "verse_label": "43-44",
+      "section": "The importance of food",
+      "sanskrit": "परिहार्याण्यपथ्यानि सदा परिहरन्नरः।\nभवत्यनृणतां प्राप्तः साधूनामिह पण्डितः॥४३॥\nयत्तु रोगसमुत्थानमशक्यमिह केनचित्।\nपरिहर्तुं न तत् प्राप्य शोचितव्यं मनीषिभिः॥४४॥",
+      "transliteration": "parihāryāṇyapathyāni sadā pariharannaraḥ।\nbhavatyanr̥ṇatāṁ prāptaḥ sādhūnāmiha paṇḍitaḥ॥43॥\nyattu rōgasamutthānamaśakyamiha kēnacit।\nparihartuṁ na tat prāpya śōcitavyaṁ manīṣibhiḥ॥44॥",
+      "transliteration_generated": false,
+      "english": "One should always avoid unwholesome food. If one gets afflicted with a disease despite leading a healthy lifestyle, then he is not at fault as it could be the effect of previous birth.",
+      "english_source": "carakaonline",
+      "english_alt": "The wise man, by constantly avoiding all avoidable causes of diseases in the matter of diet, escapes blame at the hands of good people.\n\nAs regards those pathogenic factors which it is not possible for any one to avoid, it behoves the wise man not to lament on falling a victim to them.\nHere are the recapitulatory verses:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "43-44"
+        ],
+        "wisdomlib": [
+          "43",
+          "44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.05,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "sutrasthana_ch28_v045-048",
+      "pada": null,
+      "verse_start": 45,
+      "verse_end": 48,
+      "verse_label": "45-48",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nआहारसम्भवं वस्तु रोगाश्चाहारसम्भवाः।\nहिताहितविशेषाच्च विशेषः सुखदुःखयोः॥४५॥\nसहत्वे चासहत्वे च दुःखानां देहसत्त्वयोः ।\nविशेषो रोगसङ्घाश्च धातुजा ये पृथक्पृथक्॥४६॥\nतेषां चैव प्रशमनं कोष्ठाच्छाखा उपेत्य च।\nदोषा यथा प्रकुप्यन्ति शाखाभ्यः कोष्ठमेत्य च॥४७॥\nप्राज्ञाज्ञयोर्विशेषश्च स्वस्थातुरहितं च यत्।\nविविधाशितपीतीये तत् सर्वं सम्प्रकाशितम्॥४८॥",
+      "transliteration": "tatra ślōkāḥ-\nāhāRasambhavaṁ vastu rōgāścāhāRasambhavāḥ।\nhitāhitaviśēṣācca viśēṣaḥ sukhaduḥkhayōḥ॥45॥\nsahatvē cāsahatvē ca duḥkhānāṁ dēhasattvayōḥ।\nviśēṣō rōgasaṅghāśca dhātujā yē pr̥thakpr̥thak॥46॥\ntēṣāṁ caiva praśamanaṁ kōṣṭhācchākhā upētya ca।\ndōṣā yathā prakupyanti śākhābhyaḥ kōṣṭhamētya ca॥47॥\nprājñājñayōrviśēṣaśca svasthāturahitaṁ ca yat।\nvividhāśitapītīyē tat sarvaṁ samprakāśitam॥48॥",
+      "transliteration_generated": false,
+      "english": "The origin of life- and diseases - is food. Wholesome and unwholesome food articles are responsible for happiness and sorrow respectively. Food decides whether the human being can or can not sustain the diseases of body and mind.\nVarious diseases of each dhatu, and their treatment, the mode of movement of dosha from alimentary tract (koshtha) to periphery, i.e, rakta dhatu etc. dhatus and skin (shakha) and vice versa, features of intelligent and ignorant individuals, wholesome regimens for healthy and patients are highlighted in Vividhashitapitiya Adhyaya.",
+      "english_source": "carakaonline",
+      "english_alt": "The body as the product of food, the disease born of food, the distinction of happiness and sorrow resulting from the distinction of wholesome and unwholesome diet;\n\nthe disparity in somatic and psychic resistance and want of resistance to diseases; the various groups of diseases. classified according to the morbidity in the various body-elements;\n\nthe remedial measures for these diseases; how the morbid humors get provoked, spreading from the central to the peripheral region or vice versa;\n\nthe difference between the wise and the ignorant man; what is wholesome for both the healthy and the ailing-all this has has been set forth in this chapter on \"The Various kinds of food (ashita) and drink (pita)\".",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "45-48"
+        ],
+        "wisdomlib": [
+          "45",
+          "46",
+          "47",
+          "48"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "43",
+          "note": "fixed by hand (manual_fixes.json item 008)"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "43",
+          "note": "verse number set by manual"
+        }
+      ],
+      "word_count": 86
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "28",
+      "sanskrit": null,
+      "english": "Thus in the Section on General Principles in the treatise compiled by Agnivesha and revised by Caraka, the twentyeighth chapter entitled \"The various kinds of Food and Drink (Ashita-Pita-vividha-āśita-pīta)\" is completed."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "7",
+      "sanskrit": null,
+      "english": "Thus the quartet of chapters dealing with diet and dietetics is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 22,
+    "verses": 48,
+    "both_english": 22,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 22,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 1883,
+    "words_english_alt": 2203
+  }
+}

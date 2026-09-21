@@ -1,0 +1,1368 @@
+{
+  "sthana": "Sharirasthana",
+  "sthana_number": 4,
+  "chapter_number": 4,
+  "chapter_slug": "sharirasthana_ch04",
+  "chapter_title_english": "Detail description on embryonic development",
+  "chapter_title_english_alt": "The major chapter on the Formation of the Fetus (garbha-avakranti)",
+  "chapter_title_sanskrit": "Mahatigarbhavakranti Sharira Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083005.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The major chapter on the Formation of the Fetus (garbha-avakranti)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083005.html",
+        "verses": 74
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sharirasthana_ch04_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो महतीं गर्भावक्रान्तिं शारीरं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō mahatīṁ garbhāvakrāntiṁ śārīraṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Mahatigarbhavakranti Sharira\" (Detail description on embryonic development). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound 'The major chapter on the Formation of the Fetus [i.e., garbha-avakranti]' in the 'Section on Human Embodiment.'\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 17
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Queries on embryology",
+      "sanskrit": "यतश्च गर्भः सम्भवति, यस्मिंश्च गर्भसञ्ज्ञा, यद्विकारश्च गर्भः, यया चानुपूर्व्याऽभिनिर्वर्तते कुक्षौ, यश्चास्य वृद्धिहेतुः,यतश्चास्याजन्म भवति, यतश्च जायमानः कुक्षौ विनाशं प्राप्नोति, यतश्च कार्त्स्न्येनाविनश्यन्\nविकृतिमापद्यते,तदनुव्याख्यास्यामः॥३॥",
+      "transliteration": "yataśca garbhaḥ sambhavati, yasmiṁśca garbhasañjñā, yadvikāraśca garbhaḥ, yayācānupūrvyā'bhinirvartatē kukṣau, yaścāsya vr̥ddhihētuḥ, yataścāsyājanma bhavati, yataśca jāyamānaḥkukṣau vināśaṁ prāpnōti, yataśca kārtsnyēnāvinaśyan vikr̥timāpadyatē, tadanuvyākhyāsyāmaḥ॥3॥",
+      "transliteration_generated": false,
+      "english": "Now I shall describe about the factors responsible for the origin of the embryo, its definition, composition, consecutive development in the womb, causes of growth, causes of the delayed/late birth, causes of demolition of the embryo in the womb and the causes of the morbidity without absolute demolition.",
+      "english_source": "carakaonline",
+      "english_alt": "Whence the conception arises, to which the name of 'embryo' is given, whose modification the embryo is, in what order the various stages of the embryo develop in the womb [garbha], what makes the embryo wax, by what agency it is prevented from forming in the womb, and by what agency, having formed, it perishes in the womb, and why again, while hot completely destroyed, it gets deformed, all this, we shall explain in due order.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [],
+      "word_count": 48
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Factors responsible for origin of embryo",
+      "sanskrit": "मातृतः पितृत आत्मतः सात्म्यतो रसतः सत्त्वत इत्येतेभ्यो भावेभ्यः समुदितेभ्यो गर्भः सम्भवति।\nतस्य ये येऽवयवा यतो यतः सम्भवतः सम्भवन्ति तान् विभज्य मातृजादीनवयवान् पृथक् पृथगुक्तमग्रे॥४॥",
+      "transliteration": "mātr̥taḥ pitr̥ta ātmataḥ sātmyatō rasataḥ sattvata ityētēbhyō bhāvēbhyaḥ samuditēbhyō garbhaḥsambhavati।\ntasya yē yē'vayavā yatō yataḥ sambhavataḥ sambhavanti tān vibhajya mātr̥jādīnavayavān pr̥thakpr̥thaguktamagrē॥4॥",
+      "transliteration_generated": false,
+      "english": "The embryo is formed out of the aggregation of factors coming from mother, father, the soul, wholesome regimen, rasa (nutritive fluid) and the mind. The sources of the respective organs like maternal, paternal etc. have already been described in detail.",
+      "english_source": "carakaonline",
+      "english_alt": "The conception arises from the sum of causative factors emanating from the mother, the father, the spirit, the concordance, the nourishment and the mind. As to which of embryonic parts are derived from which of these six coefficient causes at the time of conception and there-after, we have already described them having classified them under different heads.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Definition of garbha (embryo)",
+      "sanskrit": "शुक्रशोणितजीवसंयोगे तु खलु कुक्षिगते गर्भसञ्ज्ञा भवति॥५॥",
+      "transliteration": "śukraśōṇitajīvasaṁyōgē tu khalu kukṣigatē garbhasañjñā bhavati॥5॥",
+      "transliteration_generated": false,
+      "english": "The unification of sperm, ovum and the soul in the womb is designated as garbha (embryo).",
+      "english_source": "carakaonline",
+      "english_alt": "The appellation, of conception is given to that union of semen, ovum and the spirit, which takes place in the womb.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Composition of embryo",
+      "sanskrit": "गर्भस्तु खल्वन्तरिक्षवाय्वग्नितोयभूमिविकारश्चेतनाधिष्ठानभूतः।\nएवमनया युक्त्या पञ्चमहाभूतविकारसमुदायात्मको गर्भश्चेतनाधिष्ठानभूतः; स ह्यस्य षष्ठो धातुरुक्तः॥६।",
+      "transliteration": "garbhastu khalvantarikṣavāyvagnitōyabhūmivikāraścētanādhiṣṭhānabhūtaḥ।\nēvamanayā yuktyā pañcamahābhūtavikārasamudāyātmakō garbhaścētanādhiṣṭhānabhūtaḥ; sa hyasyaṣaṣṭhō dhāturuktaḥ॥6॥",
+      "transliteration_generated": false,
+      "english": "Garbha (embryo) is produced by the five mahabhutas, i.e. akasha,vayu, agni, jala and prithvi and associated with the consciousness (chetana). It represents the combination of five mahabhutas and is also a holder of consciousness. Thus, the chetana constitutes the sixth dhatu and is responsible also for the formation of garbha (embryo).",
+      "english_source": "carakaonline",
+      "english_alt": "The embryo is a compound product of the ether, air, fire, water and earth and is the dwelling place of the spirit.\n\nLooked at from this standpoint' the embryo is the sum of the modifications occasioned in the proto-elements and is the resort of the spirit; thus the spirit has been said to be the sixth element of the embryo.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6-1",
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.1,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Development of embryo in the womb",
+      "sanskrit": "यया चानुपूर्व्याऽभिनिर्वर्तते कुक्षौ तां व्याख्यास्यामः-\nगते पुराणे रजसि नवे चावस्थिते शुद्धस्नातांस्त्रियमव्यापन्नयोनिशोणितगर्भाशयामृतुमतीमाचक्ष्महे।\nतया सह तथाभूतया यदा पुमानव्यापन्नबीजो मिश्रीभावं गच्छति, तदा तस्य हर्षोदीरितः परः शरीरधात्वात्माशुक्रभूतोऽङ्गादङ्गात् सम्भवति।\nस तथा हर्षभूतेनात्मनोदीरितश्चाधिष्ठितश्च बीजरूपो धातुः पुरुषशरीरादभिनिष्पत्त्योचितेन पथा गर्भाशयमनुप्रविश्यार्तवेनाभिसंसर्गमेति॥७॥",
+      "transliteration": "yayā cānupūrvyā'bhinirvartatē kukṣau tāṁ vyākhyāsyāmaḥ-\ngatē purāṇē rajasi navē cāvasthitēśuddhasnātāṁ\nstriyamavyāpannayōniśōṇitagarbhāśayāmr̥tumatīmācakṣmahē।\ntayā saha tathābhūtayā yadā pumānavyāpannabījō miśrībhāvaṁ gacchati, tadā tasya harṣōdīritaḥ paraḥśarīradhātvātmā\nśukrabhūtō'ṅgādaṅgāt sambhavati।\nsa tathā harṣabhūtēnātmanōdīritaścādhiṣṭhitaśca bījarūpō dhātuḥ puruṣaśarīrādabhiniṣpattyōcitēnapathā\ngarbhāśayamanupraviśyārtavēnābhisaṁsargamēti॥7॥",
+      "transliteration_generated": false,
+      "english": "Now, the order in which the embryo develops in the womb is being explained. After the discharge of menstrual blood and the formation of fresh blood begins, a woman attains the ritumati (state of fertility) provided she has had bath and her genital tract, ovum and uterus are in normal condition. When a man with his unimpaired sperms cohabits with such a woman, his semen which constitutes the essence of the body tissues, comes out driven by orgasm. The semen consisting of sperms motivated by the orgasm is ejaculated from the body of the man and reaches the uterus through the genital tract. Finally, the sperm unites with the ovum.",
+      "english_source": "carakaonline",
+      "english_alt": "(1). Now we shall explain by what stages the embryo develops in the womb [garbha].\n\nNow we have in mind the woman of child-bearing stage whose generative organs, ova and uterus are normal and who has gone through the purificatory bath on the completion of the last menstrual period with the fresh blood having replaced the lost blood. When, with a woman of this description, a man of unvitiated sperm unites in the sex-union, then, impelled by orgasm, there flows from every cell and tissue that quintessence of bodily secretions, the semen.\n\nThat semen having thus been set into motion by the ecstatic self and informed by it, emerging from the man's body mixes with the secretion of the woman after entering the womb through the proper channel.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7",
+          "7-2",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 110
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Development of embryo in the womb",
+      "sanskrit": "तत्र पूर्वं चेतनाधातुः सत्त्वकरणो गुणग्रहणाय प्रवर्तते; स हि हेतुः कारणं निमित्तमक्षरं कर्ता मन्ता वेदिता बोद्धा द्रष्टा धाताब्रह्मा विश्वकर्मा विश्वरूपः पुरुषः प्रभवोऽव्ययो नित्यो गुणी ग्रहणं\nप्रधानमव्यक्तं जीवो ज्ञः पुद्गलश्चेतनावान् विभुर्भूतात्माचेन्द्रियात्मा चान्तरात्मा चेति।\nस गुणोपादानकालेऽन्तरिक्षं पूर्वतरमन्येभ्यो गुणेभ्य उपादत्ते, यथा- प्रलयात्यये सिसृक्षुर्भूतान्यक्षरभूत आत्मा सत्त्वोपादानःपूर्वतरमाकाशं सृजति, ततः क्रमेण व्यक्ततरगुणान् धातून् वाय्वादिकांश्चतुरः; तथा\nदेहग्रहणेऽपि प्रवर्तमानःपूर्वतरमाकाशमेवोपादत्ते, ततः क्रमेण व्यक्ततरगुणान् धातून् वाय्वादिकांश्चतुरः।\nसर्वमपि तु खल्वेतद्गुणोपादानमणुना कालेन भवति॥८॥",
+      "transliteration": "tatra pūrvaṁ cētanādhātuḥ sattvakaraṇō guṇagrahaṇāya pravartatē; sa hi hētuḥ kāraṇaṁnimittamakṣaraṁ kartā mantā vēditā bōddhā draṣṭā dhātā brahmā viśvakarmā viśvarūpaḥ puruṣaḥprabhavō'vyayō nityō guṇī grahaṇaṁ pradhānamavyaktaṁ jīvō jñaḥ pudgalaścētanāvān vibhurbhūtātmācēndriyātmā cāntarātmā cēti।\nsa guṇōpādānakālē'ntarikṣaṁ pūrvataramanyēbhyō guṇēbhya upādattē, yathā- pralayātyayēsisr̥kṣurbhūtānyakṣarabhūta ātmā sattvōpādānaḥ pūrvataramākāśaṁ sr̥jati, tataḥ kramēṇavyaktataraguṇān dhātūn vāyvādikāṁścaturaḥ; tathā dēhagrahaṇē'pi pravartamānaḥpūrvataramākāśamēvōpādattē, tataḥ kramēṇa vyaktataraguṇān dhātūn vāyvādikāṁścaturaḥ।\nsarvamapi tu khalvētadguṇōpādānamaṇunā kālēna bhavati॥8॥",
+      "transliteration_generated": false,
+      "english": "First of all the chetana dhatu (consciousness) i.e. the soul endowed with mind proceeds for taking hold of qualities. This chetana (consciousness) is known as hetu (associated cause), karana (non-constituent cause), nimitta (competent cause), akshara (the everlasting one), karta (the means), manta (the thinker), vedita (the knower), boddha (the intelligent one), drashta (the prophet), dhata (the supporter), brahma (the creator), vishwakarma (the builder of the universe/fetus), vishvarupa (taking universal form), purusha (lying in the body), prabhava (the source of origin), avyaya (the immutable) nitya (the eternal) guni (the receptacle of mahabhutas), grahana (receiver), pradhana (the foremost), avyakta (the unmanifested one), jeeva (the lively one), jna (the mindful one), pudgala (the ego), chetnavan (one having consciousness), vibhu (omnipresent), bhutatma (pragmatic soul), indriyatma (essence of sense organs) and antaratma (inner soul). Thus, the soul, at the time of beholding the qualities first of all, creates akasha in the same way as after complete obliteration of entire universe, the God of creation, Brahma created akasha with the support of mind followed by creation of other four elements vayu etc. which have higher degrees of materialistic qualities sequentially. In the same way, the soul, desirous of creating same events in the body, first of all, unites with the akasha and then with other four bhutas whose attributes are more and more manifested sequentially. All these actions take place in a very short time. (anu kala).",
+      "english_source": "carakaonline",
+      "english_alt": "There in the womb [garbha], the conscious element (the spirit) which has the mind for the instrument, proceeds first of all to gravitate to itself the needed ingredients. This conscious element is, accordingly, said to be variously the cause, the region, the instrument, the imperishable, the agent, the thinking one, the knower, the understanding one, the seer, the dispenser, the great one, the universal architect, the omniform, the supreme person, the creative source, the unchanging, the eternal, the substratum of qualities, the seizer, the chief the unmanifest, the individual soul, the knower, the ego, the conscious one, the infinite, the soul of creatures, the soul of the senses and the inner soul.\n8 This one, at the time of gravitating the elements to itself, draws the ether before the other elements. Just as at the close of the period of dissolution, the creative self, desirous of creating the world anew having the mind for his base first creates the ether; then, in due order, the remaining four elements, namely, the air and the other proto-elements, of more and more pronounced characteristics, even so, in procuring together to itself an individual body, it (the self) first takes the ether alone, and then in due order the other elements, having more and more pronounced characteristics, beginning with air. All this gravitating of elements takes place in an infinitesimal fraction of time..",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8-1"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 231
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Development in first month",
+      "sanskrit": "स सर्वगुणवान् गर्भत्वमापन्नः प्रथमे मासि सम्मूर्च्छितः सर्वधातुकलुषीकृतः खेटभूतो भवत्यव्यक्तविग्रहःसदसद्भूताङ्गावयवः॥९॥",
+      "transliteration": "sa sarvaguṇavān garbhatvamāpannaḥ prathamē māsi sammūrcchitaḥ sarvadhātukaluṣīkr̥taḥ khēṭabhūtō bhavatyavyaktavigrahaḥ sadasadbhūtāṅgāvayavaḥ॥9॥",
+      "transliteration_generated": false,
+      "english": "In the first month of gestation, the soul possessing all the qualities gets amalgamated with all the dhatus to form khetabhuta (semisolid, sticky substance) in which all the body parts are not manifested in spite of their presence in explicated or non-explicated form.",
+      "english_source": "carakaonline",
+      "english_alt": "The spirit having now become the embryo in the first month after conception being well compounded and tinged with all the elements, appears as a jelly-like mass of no particular shape and with, limbs emergent and latent",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.1,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Features in second month",
+      "sanskrit": "द्वितीये मासि घनः सम्पद्यते पिण्डः पेश्यर्बुदं वा।\nतत्र घनः पुरुषः, पेशी स्त्री, अर्बुदं नपुंसकम्॥१०॥",
+      "transliteration": "dvitīyē māsi ghanaḥ sampadyatē piṇḍaḥ pēśyarbudaṁ vā।\ntatra ghanaḥ puruṣaḥ, pēśī strī, arbudaṁ napuṁsakam॥10॥",
+      "transliteration_generated": false,
+      "english": "During the second month of gestation, the embryo takes the form of solid mass. If it takes oval shape, then the born child would be a male, if it takes elongated shape, the female child will be born, and in the case of tumor shaped (round and elevated) mass, the hermaphrodite.",
+      "english_source": "carakaonline",
+      "english_alt": "In the second month, this mass hardens into the form either of a knot or a tendon or an egg. Of these the knot-shaped is male, the tendon-shaped female, and the egg-shaped eunuch.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Features in third month",
+      "sanskrit": "तृतीये मासि सर्वेन्द्रियाणि सर्वाङ्गावयवाश्च यौगपद्येनाभिनिर्वर्तन्ते॥११॥",
+      "transliteration": "tr̥tīyē māsi sarvēndriyāṇi sarvāṅgāvayavāśca yaugapadyēnābhinirvartantē॥11॥",
+      "transliteration_generated": false,
+      "english": "In third month, all the sense organs along with all the body parts are manifested simultaneously.",
+      "english_source": "carakaonline",
+      "english_alt": "In the third month, all the sense-organs and all the limbs emerge together.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Mahabhuta-specific features",
+      "sanskrit": "तत्रास्य केचिदङ्गावयवा मातृजादीनवयवान् विभज्य पूर्वमुक्ता यथावत्।\nमहाभूतविकारप्रविभागेन त्विदानीमस्य तांश्चैवाङ्गावयवान् कांश्चित् पर्यायान्तरेणापरांश्चानुव्याख्यास्यामः।\nमातृजादयोऽप्यस्य महाभूतविकारा एव।\nतत्रास्याकाशात्मकं शब्दः श्रोत्रं लाघवं सौक्ष्म्यं विवेकश्च, वाय्वात्मकं स्पर्शः स्पर्शनं रौक्ष्यं प्रेरणं धातुव्यूहनं चेष्टाश्च शारीर्यः, अग्न्यात्मकं रूपं दर्शनं प्रकाशः पक्तिरौष्ण्यं च, अबात्मकं रसो रसनं शैत्यं मार्दवं स्नेहःक्लेदश्च, पृथिव्यात्मकं गन्धो घ्राणं गौरवं स्थैर्यं मूर्तिश्चेति॥१२॥",
+      "transliteration": "tatrāsya kēcidaṅgāvayavā mātr̥jādīnavayavān vibhajya pūrvamuktā yathāvat।\nmahābhūtavikārapravibhāgēna tvidānīmasya tāṁścaivāṅgāvayavān kāṁścit paryāyāntarēṇāparāṁścānuvyākhyāsyāmaḥ।\nmātr̥jādayō'pyasya mahābhūtavikārā ēva।\ntatrāsyākāśātmakaṁ śabdaḥ śrōtraṁ lāghavaṁ saukṣmyaṁ vivēkaśca, vāyvātmakaṁ sparśaḥ sparśanaṁ raukṣyaṁ prēraṇaṁ dhātuvyūhanaṁ cēṣṭāśca śārīryaḥ,agnyātmakaṁ rūpaṁ darśanaṁ prakāśaḥ paktirauṣṇyaṁ ca, abātmakaṁ rasō rasanaṁ śaityaṁ mārdavaṁ snēhaḥ klēdaśca, pr̥thivyātmakaṁ gandhō ghrāṇaṁgauravaṁ sthairyaṁ mūrtiścēti॥12॥",
+      "transliteration_generated": false,
+      "english": "Some of the body parts of fetus like those having origin in mother etc. have already been enumerated earlier. Now we will enlist them according to the category based on modifications of the panchamahabhuta (five elements) with some additional ones.\nEven those parts originated from mother etc. are also due to modifications on panchamahabhuta.\nIn the fetus, the parts originated from akasha mahabhuta are- sound, auditory sensation, lightness, fineness and space; the parts from vayu mahabhuta are - tangibility, sense of touch, roughness, impulsion, structuring of body tissues and maintaining of movements of the body and dosha; the parts belonging to agni mahabhuta are visible form, vision, brightness, digestion and heat; those belonging to apa mahabhuta are taste, sense of taste, coldness, softness, unctuousness and moisture; those belonging to prithvi mahabhuta are odor, sensation of smell, heaviness, steadiness and material form.",
+      "english_source": "carakaonline",
+      "english_alt": "Some of the body-parts of the fetus have already been enumerated under various heads, such as those derived from the mother etc.. Now, we shall enumerate under different names with reference to the modifications of the five elements, the selfsame body parts as also some additional ones.\n\nEven those parts derived from the mother etc., are in fact only modifications of their five basic elements, In the fetus the constituents of the ether are-sound, audition, lightness, fineness and space; those belonging to air are tangibility, sense of touch, roughness, impulsion, the marshalling and maintaining of the humors of the body and its movements; those belonging to light are form, vision, brightness, digestion and heat; those belonging to water are taste, the sense of taste, coldness, softness, unctuousness and wetness; those belonging to earth are odor, the sense of smell, weight, steadfastness and hardness.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12-1",
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.59,
+      "notes": [],
+      "word_count": 141
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Loka purusha theory",
+      "sanskrit": "एवमयं लोकसम्मितः पुरुषः।\nयावन्तो हि लोके मूर्तिमन्तो भावविशेषास्तावन्तः पुरुषे, यावन्तः पुरुषे तावन्तो लोके इति; बुधास्त्वेवं द्रष्टुमिच्छन्ति॥१३॥",
+      "transliteration": "ēvamayaṁ lōkasammitaḥ puruṣaḥ।\nyāvantō hi lōkē mūrtimantō bhāvaviśēṣāstāvantaḥ puruṣē, yāvantaḥ puruṣē tāvantō lōkē iti; budhāstvēvaṁdraṣṭumicchanti॥13॥",
+      "transliteration_generated": false,
+      "english": "Therefore the individual is an embodiment of the universe. All the material and spiritual phenomena of the universe are present in the individual and vice versa. This is how the wise desires to perceive.",
+      "english_source": "carakaonline",
+      "english_alt": "Thus, the individual man is an epitome of the universe. As much diversity of substance and quality as is found in the world outside, even so much exists in man; and as much in man, so much in the world outside. Thus the wise like to regard the nature of existence.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Gender specific features in development of fetus",
+      "sanskrit": "एवमस्येन्द्रियाण्यङ्गावयवाश्च यौगपद्येनाभिनिर्वर्तन्तेऽन्यत्र तेभ्यो भावेभ्यो येऽस्य जातस्योत्तरकालं जायन्ते; तद्यथा-दन्ता व्यञ्जनानि व्यक्तीभावस्तथायुक्तानि चापराणि।\nएषा प्रकृतिः, विकृतिः पुनरतोऽन्यथा।\nसन्ति खल्वस्मिन् गर्भे केचिन्नित्या भावाः, सन्ति चानित्याः केचित्।\nतस्य य एवाङ्गावयवाः सन्तिष्ठन्ते, त एव स्त्रीलिङ्गं पुरुषलिङ्गं नपुंसकलिङ्गं वा बिभ्रति।\nतत्र स्त्रीपुरुषयोर्ये वैशेषिका भावाः प्रधानसंश्रया गुणसंश्रयाश्च, तेषां यतो भूयस्त्वं ततोऽन्यतरभावः।\nतद्यथा- क्लैब्यं भीरुत्वमवैशारद्यं मोहोऽनवस्थानमधोगुरुत्वमसहनं शैथिल्यं मार्दवं गर्भाशयबीजभागस्तथायुक्तानिचापराणि स्त्रीकराणि, अतो विपरीतानि पुरुषकराणि, उभयभागावयवा नपुंसककराणि भवन्ति॥१४॥",
+      "transliteration": "ēvamasyēndriyāṇyaṅgāvayavāśca yaugapadyēnābhinirvartantē'nyatra tēbhyō bhāvēbhyō yē'syajātasyōttarakālaṁ jāyantē; tadyathā- dantā vyañjanāni vyaktībhāvastathāyuktāni cāparāṇi।\nēṣā prakr̥tiḥ, vikr̥tiḥ punaratō'nyathā।\nsanti khalvasmin garbhē kēcinnityā bhāvāḥ, santi cānityāḥ kēcit।\ntasya ya ēvāṅgāvayavāḥ santiṣṭhantē, ta ēva strīliṅgaṁ puruṣaliṅgaṁ napuṁsakaliṅgaṁ vā bibhrati।\ntatra strīpuruṣayōryē vaiśēṣikā bhāvāḥ pradhānasaṁśrayā guṇasaṁśrayāśca, tēṣāṁ yatō bhūyastvaṁtatō'nyatarabhāvaḥ।\ntadyathā- klaibyaṁ bhīrutvamavaiśāradyaṁ mōhō'navasthānamadhōgurutvamasahanaṁ śaithilyaṁmārdavaṁ garbhāśayabījabhāgastathāyuktāni cāparāṇi strīkarāṇi, atō viparītāni puruṣakarāṇi,ubhayabhāgāvayavā napuṁsakakarāṇi bhavanti॥14॥",
+      "transliteration_generated": false,
+      "english": "Therefore, the senses and organs of the fetus are simultaneously manifested except the ones which are manifested only after birth such as teeth, secondary sexual characteristics like beard and breasts, signs of puberty like production of semen and ovum and alike traits are developed later. This is the normalcy and otherwise abnormal. In the fetus, there are certain characteristics, which are permanent whereas certain others are temporary. The permanent characteristics distinguish the male, female or hermaphrodite sex of the fetus. The characteristic features which determine its male or female sex depend on the self or the mahabhutas and determined as per the dominance of one or the other of these factors such as cowardice, timidity, lack of skills, confusion, wavering nature, heaviness in lower body, intolerance, flabbiness, softness, presence of uterus and ovum and other such characters determine the female sex, opposite characters determine the male sex and mixture of both denote the hermaphrodite.",
+      "english_source": "carakaonline",
+      "english_alt": "Thus the sense-organs and the limbs of the fetus manifest themselves simultaneously. Apart from these phenomena there are some which appear after the birth of the infant; these are the teeth, secondary sexual signs, and signs of puberty and such other traits. This is the natural order; contrary to this is unnatural.\nNow, in the fetus there are some characteristics which are permanent and some which are temporary. Those parts alone of the fetus which persist throughout life are called the primary signs of sex, whether male, female or neuter. Those distinctive (mutually exclusive) characteristics of man and woman are partly dependent on the self and partly on the material element; the sex differentiation is due to the preponderance of one or the other of these factors.\n\nThus weakness, timidity, artlessness, confusion, fickleness, heaviness of the nether limbs, want of forbearance, frailty, softness, the uterine part occupied by the embryo and such other feminine traits determine the female sex; traits opposite to these determine the male sex. When there is an equal distribution of both these traits there is the neuter sex.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14-1",
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 154
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Gender specific features in development of fetus",
+      "sanskrit": "तस्य यत्कालमेवेन्द्रियाणि सन्तिष्ठन्ते, तत्कालमेव चेतसि वेदना निर्बन्धं प्राप्नोति; तस्मात्तदा प्रभृति गर्भः स्पन्दते, प्रार्थयतेच जन्मान्तरानुभूतं यत् किञ्चित्, तद्द्वैहृदय्यमाचक्षते वृद्धाः।\nमातृजं चास्य हृदयं मातृहृदयेनाभिसम्बद्धं भवति रसवाहिनीभिः संवाहिनीभिः; तस्मात्तयोस्ताभिर्भक्तिः संस्पन्दते ।\nतच्चैव कारणमवेक्षमाणा न द्वैहृदय्यस्य विमानितं गर्भमिच्छन्ति कर्तुम्।\nविमानने ह्यस्य दृश्यते विनाशो विकृतिर्वा।\nसमानयोगक्षेमा हि तदा भवति गर्भेण केषुचिदर्थेषु माता।\nतस्मात् प्रियहिताभ्यां गर्भिणीं विशेषेणोपचरन्ति कुशलाः॥१५॥",
+      "transliteration": "tasya yatkālamēvēndriyāṇi santiṣṭhantē, tatkālamēva cētasi vēdanā nirbandhaṁ prāpnōti; tasmāttadāprabhr̥ti garbhaḥ spandatē, prārthayatē ca janmāntarānubhūtaṁ yat kiñcit, taddvaihr̥dayyamācakṣatēvr̥ddhāḥ।\nmātr̥jaṁ cāsya hr̥dayaṁ mātr̥hr̥dayēnābhisambaddhaṁ bhavati rasavāhinībhiḥ saṁvāhinībhiḥ;tasmāttayōstābhirbhaktiḥ saṁspandatē ।\ntaccaiva kāraṇamavēkṣamāṇā na dvaihr̥dayyasya vimānitaṁ garbhamicchanti kartum।\nvimānanē hyasya dr̥śyatē vināśō vikr̥tirvā।\nsamānayōgakṣēmā hi tadā bhavati garbhēṇa kēṣucidarthēṣu mātā।\ntasmāt priyahitābhyāṁ garbhiṇīṁ viśēṣēṇōpacaranti kuśalāḥ॥15॥",
+      "transliteration_generated": false,
+      "english": "When senses of the fetus get manifested, its mind gets associated with feelings and due to this the fetus starts shuddering and expresses the wishes based on the experiences of prior life of the individual. According to elder persons, this condition is known as dauhrida (bi-cardiac condition). The heart of the fetus formed from the maternal component is linked to the mother's heart through the rasavahi (nutrient material carrying channels) and through these channels fetus expresses its wishes through the mother.\nDue to this view people, do not want to overlook the wishes of the fetus as reflected through the desires of the pregnant mother. If these wishes are overlooked, the fetus may either be damaged or get distorted. The appropriate protection and defense of the pregnant mother is as good as the protection and defense of the fetus itself. So, the intelligent individuals concentrate upon a pregnant mother with particular care to accomplish her beloved and beneficial requirements.",
+      "english_source": "carakaonline",
+      "english_alt": "When the sense-organs appear in the fetus, at that very time, sentience lays hold of the mind. Consequently, from that time the embryo is seen to throb and yearn for this or that thing, experienced in the past existence; this condition is called the 'bicardiac state' by the experienced.\n\nThe heart of the fetus, taking its rise from the mother, is connected with the mother's own heart by the channels that carry nourishment; incidentally, inclinations are also conveyed by these channels. Having this fact in view, the wise do not wish to see the fetus baulked of its desires originating either in its own heart or in that of the mother.\n\nFor, from such thwartings, it is seen that the fetus is either destroyed or deformed. At this time the mother's well-being in some respects is identical with that of the fetus; because of this the skilled physicians minister exceedingly to the pregnant women with endearing and wholesome things.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15-1",
+          "15-2",
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 159
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Signs of pregnancy",
+      "sanskrit": "तस्या गर्भापत्तेर्द्वैहृदय्यस्य च विज्ञानार्थं लिङ्गानि समासेनोपदेक्ष्यामः।\nउपचारसाधनं ह्यस्य ज्ञाने, ज्ञानं च लिङ्गतः, तस्मादिष्टो लिङ्गोपदेशः।\nतद्यथा- आर्तवादर्शनमास्यसंस्रवणमनन्नाभिलाषश्छर्दिररोचकोऽम्लकामता च विशेषेण श्रद्धाप्रणयनमुच्चावचेषु भावेषुगुरुगात्रत्वं चक्षुषोर्ग्लानिः स्तनयोः स्तन्यमोष्ठयोः स्तनमण्डलयोश्च कार्ष्ण्यमत्यर्थं श्वयथुः पादयोरीषल्लोमराज्युद्गमोयोन्याश्चाटालत्वमिति गर्भे पर्यागते रूपाणि भवन्ति॥१६॥",
+      "transliteration": "tasyā garbhāpattērdvaihr̥dayyasya ca vijñānārthaṁ liṅgāni samāsēnōpadēkṣyāmaḥ।\nupacārasādhanaṁ hyasya jñānē, jñānaṁ ca liṅgataḥ, tasmādiṣṭō liṅgōpadēśaḥ।\ntadyathā- ārtavādarśanamāsyasaṁsravaṇamanannābhilāṣaśchardirarōcakō'mlakāmatā ca viśēṣēṇaśraddhāpraṇayanamuccāvacēṣu bhāvēṣu gurugātratvaṁ cakṣuṣōrglāniḥ stanayōḥ stanyamōṣṭhayōḥstanamaṇḍalayōśca kārṣṇyamatyarthaṁ śvayathuḥ pādayōrīṣallōmarājyudgamō yōnyāścāṭālatvamitigarbhē paryāgatē rūpāṇi bhavanti॥16॥",
+      "transliteration_generated": false,
+      "english": "Now I shall explain in brief the signs and symptoms that are indicative of pregnancy as well as the bi-cardiac condition. The knowledge of signs and symptoms facilitate the management of these conditions. Therefore, it is necessary to explain their signs and symptoms such as- amenorrhoea, excessive salivation, lack of desire to take food, vomiting, loss of appetite, liking for sour things, liking for all types of food- both wholesome and unwholesome, heaviness of the body, feeling of heaviness in the eyes, appearance of milk in breasts, appearance of excessive darkness in the lips and the areola of breasts, mild edema on feet, appearance of small hairs and dilatation of vagina.",
+      "english_source": "carakaonline",
+      "english_alt": "Now with a view to ascertain pregnancy and the bicardiac condition, we shall describe the symptoms in brief. Knowledge is essential for treatment; and knowledge comes from a study of the symptoms; therefore, the exposition of the symptoms is a desideratum.\n\nThese symptoms are:-the stoppage of menstruation, excessive salivation, dislike for food, vomiting, anorexia, excessive hankering for sour things, the exhibition of relish for all sorts of things, heaviness of the limbs, lack-lustre eyes, lactation, deep pigmentation of the lips and breasts, slight edema of the feet, growth of down on the abdomen, extension of the vagina-these are the indications of a growing conception.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16-1",
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 111
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Signs of pregnancy",
+      "sanskrit": "सा यद्यदिच्छेत्तत्तदस्यै दद्यादन्यत्र गर्भोपघातकरेभ्यो भावेभ्यः॥१७॥",
+      "transliteration": "sā yadyadicchēttattadasyai dadyādanyatra garbhōpaghātakarēbhyō bhāvēbhyaḥ॥17॥",
+      "transliteration_generated": false,
+      "english": "As the wishes of the fetus are expressed through the mother, all wishes of mother should be fulfilled. What-so-ever she desires during this period should be provided except the substances likely to injure the fetus.",
+      "english_source": "carakaonline",
+      "english_alt": "The pregnant woman should be given whatever she desires with the exception of such things as would injure the fetus.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Harmful factors in pregnancy",
+      "sanskrit": "गर्भोपघातकरास्त्विमे भावा भवन्तिः; तद्यथासर्वमतिगुरूष्णतीक्ष्णं दारुणाश्च चेष्टाः; इमांश्चान्यानुपदिशन्ति वृद्धाः-देवतारक्षोऽनुचरपरिरक्षणार्थं न रक्तानि वासांसि बिभृयान्न मदकराणि मद्यान्यभ्यवहरेन्न यानमधिरोहेन्न मांसमश्नीयात्सर्वेन्द्रियप्रतिकूलांश्च भावान् दूरतः परिवर्जयेत्, यच्चान्यदपि किञ्चित् स्त्रियो विद्युः॥१८॥",
+      "transliteration": "garbhōpaghātakarāstvimē bhāvā bhavantiḥ; tadyathā- sarvamatigurūṣṇatīkṣṇaṁ dāruṇāśca cēṣṭāḥ;imāṁścānyānupadiśanti vr̥ddhāḥ- dēvatārakṣō'nucaraparirakṣaṇārthaṁ na raktāni vāsāṁsi bibhr̥yānnamadakarāṇi madyānyabhyavaharēnna yānamadhirōhēnna māṁsamaśnīyāt sarvēndriyapratikūlāṁścabhāvān dūrataḥ parivarjayēt, yaccānyadapi kiñcit striyō vidyuḥ॥18॥",
+      "transliteration_generated": false,
+      "english": "The following factors are harmful for the fetus for example-excessive use of heavy, hot and pungent substances, exertion activities, and others as instructed by elder persons. For the protection from the effect of gods, devils and their followers like she should not wear red apparel, she should not take intoxicating substances and wine, ride over rough riding vehicle, take meat and she should be far away from substances which are unwholesome to the senses and all other unwholesome substances should be avoided as advised by experienced ladies.",
+      "english_source": "carakaonline",
+      "english_alt": "These things will tend to injure the fetus, namely, all those that are very heavy, heat-producing or pungent, and all violent movements.\n\nThe elderly people prescribe these other measures too; in order to shield the fetus from angelic and demoniac powers and their followers, the expectant mother should not wear red habiliments nor indulge in intoxicating wines, nor ascend nor travel in a carriage, nor eat meat; in short, she should never come near anything that might injure her senses. She should also keep away from whatever else that experienced women declare to be harmful.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18-1",
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 87
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Harmful factors in pregnancy",
+      "sanskrit": "तीव्रायां तु खलु प्रार्थनायां काममहितमप्यस्यै हितेनोपहितं दद्यात् प्रार्थनाविनयनार्थम्।\nप्रार्थनासन्धारणाद्धि वायुः प्रकुपितोऽन्तःशरीरमनुचरन् गर्भस्यापद्यमानस्य विनाशं वैरूप्यं वा कुर्यात्॥१९॥",
+      "transliteration": "tīvrāyāṁ tu khalu prārthanāyāṁ kāmamahitamapyasyai hitēnōpahitaṁ dadyāt prārthanāvinayanārtham।\nprārthanāsandhāraṇāddhi vāyuḥ prakupitō'ntaḥśarīramanucaran garbhasyāpadyamānasya vināśaṁvairūpyaṁ vā kuryāt॥19॥",
+      "transliteration_generated": false,
+      "english": "If the desire of the mother to use the substances likely to cause harm to the fetus is very acute, then even these substances can be given by addition of beneficial substances having capability to counteract the harmful effects. By the suppression of the desires, the vata gets vitiated, moves in the body of fetus produces different diseases, morphological abnormalities (dysmorphism) or even death.",
+      "english_source": "carakaonline",
+      "english_alt": "But if the longing becomes intolerable, it is better to give the pregnant woman in the desired object, be it injurious, havig [having?] neutralized it to whatever extent possible by the addition of a wholesome ingredient, so that the longing is removed. For, if the longing is completely repressed, the irritated Vata moving inside the body will either destroy or deform the fetus.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 64
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Features in fourth month",
+      "sanskrit": "चतुर्थे मासि स्थिरत्वमापद्यते गर्भः, तस्मात्तदा गर्भिणी गुरुगात्रत्वमधिकमापद्यते विशेषेण॥२०॥",
+      "transliteration": "caturthē māsi sthiratvamāpadyatē garbhaḥ, tasmāttadā garbhiṇī gurugātratvamadhikamāpadyatēviśēṣēṇa॥20॥",
+      "transliteration_generated": false,
+      "english": "During fourth month of gestation, the fetus attains stability due to which, the pregnant woman feels more heaviness in her body.",
+      "english_source": "carakaonline",
+      "english_alt": "In the fourth month the fetus becomes stabilised; consequently, the pregnant woman shows a pronounced increase in the body-weight.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Features in fifth month",
+      "sanskrit": "पञ्चमे मासि गर्भस्य मांसशोणितोपचयो भवत्यधिकमन्येभ्यो मासेभ्यः, तस्मात्तदा गर्भिणी कार्श्यमापद्यते विशेषेण॥२१॥",
+      "transliteration": "pañcamē māsi garbhasya māṁsaśōṇitōpacayō bhavatyadhikamanyēbhyō māsēbhyaḥ\ntasmāttadā garbhiṇīkārśyamāpadyatē viśēṣēṇa॥21॥",
+      "transliteration_generated": false,
+      "english": "Due to increased anabolism of muscle tissue and blood of the fetus during the fifth month of gestation, the pregnant woman becomes emaciated.",
+      "english_source": "carakaonline",
+      "english_alt": "In the fifth month there is a greater increase, to the fetus, in the accession of flesh and blood than during other mouths. Therefore, at this time, the pregnant woman becomes exceedingly emaciated.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.6,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Features in sixth month",
+      "sanskrit": "षष्ठे मासि गर्भस्य बलवर्णोपचयो भवत्यधिकमन्येभ्यो मासेभ्यः, तस्मात्तदा गर्भिणी बलवर्णहानिमापद्यते विशेषेण॥२२॥",
+      "transliteration": "ṣaṣṭhē māsi garbhasya balavarṇōpacayō bhavatyadhikamanyēbhyō māsēbhyaḥ, tasmāttadā garbhiṇībalavarṇahānimāpadyatē viśēṣēṇa॥22॥",
+      "transliteration_generated": false,
+      "english": "During sixth month, fetus derives more strength and complexion, therefore the pregnant woman loses her strength and complexion significantly.",
+      "english_source": "carakaonline",
+      "english_alt": "In the sixth month there is a greater increase in the accession of strength and pigmentation to the fetus than during the other months; consequently, at this time, the pregnant woman loses strength and color exceedingly.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.59,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Features in seventh month",
+      "sanskrit": "सप्तमे मासि गर्भः सर्वैर्भावैराप्याय्यते, तस्मात्तदा गर्भिणी सर्वाकारैः क्लान्ततमा भवति॥२३॥",
+      "transliteration": "saptamē māsi garbhaḥ sarvairbhāvairāpyāyyatē, tasmāttadā garbhiṇī sarvākāraiḥ klāntatamābhavati॥23॥",
+      "transliteration_generated": false,
+      "english": "As during the seventh month of gestation the fetus attains over-all fulfillment of all elements. Therefore, a pregnant woman becomes excessively exhausted.",
+      "english_source": "carakaonline",
+      "english_alt": "In the seventh month the fetus develops in all ways; therefore, at this time, the pregnant woman becomes exceedingly restless i.e. tired.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Features in eighth month",
+      "sanskrit": "अष्टमे मासि गर्भश्च मातृतो गर्भतश्च माता रसहारिणीभिः संवाहिनीभिर्मुहुर्मुहुरोजः परस्परत आददातेगर्भस्यासम्पूर्णत्वात् ।\nतस्मात्तदा गर्भिणीमुहुर्महुर्मुदा युक्ता भवति मुहुर्मुहुश्च म्लाना, तथा गर्भः; तस्मात्तदा गर्भस्य जन्मव्यापत्तिमद्भवत्योजसोऽनवस्थितत्वात् ।\nतं चैवार्थमभिसमीक्ष्याष्टमं मासमगण्यमित्याचक्षते कुशलाः॥२४॥",
+      "transliteration": "aṣṭamē māsi garbhaśca mātr̥tō garbhataśca mātā rasahāriṇībhiḥ saṁvāhinībhirmuhurmuhurōjaḥparasparata ādadātē garbhasyāsampūrṇatvāt ।\ntasmāttadā garbhiṇīmuhurmahurmudā yuktā bhavati muhurmuhuśca mlānā, tathā garbhaḥ; tasmāttadāgarbhasya janma vyāpattimadbhavatyōjasō'navasthitatvāt ।\ntaṁ caivārthamabhisamīkṣyāṣṭamaṁ māsamagaṇyamityācakṣatē kuśalāḥ॥24॥",
+      "transliteration_generated": false,
+      "english": "During the eighth month of gestation due to immaturity of the fetus, the ojas moves from the mother to fetus and from fetus to mother through the channels carrying rasa (nutritive fluid). As a result, at that time, the pregnant woman frequently becomes happy or dull (exhausted) parallel is the condition of the fetus. It is because of the instability of the ojas, the delivery of the fetus during this month is prone to danger. In view of this, experts do not consider this month fit for labor.",
+      "english_source": "carakaonline",
+      "english_alt": "In the eighth month, on account of the yet incomplete formation of the fetus, there is a continuous transmission of vitality from the mother to the fetus and vice versa by means of the channels that carry the body-nutrient fluid.\n\nTherefore at this time the pregnant, woman becomes momentarily joyful and momentarily distressed; in the same manner, also the fetus. Hence at this time the birth of the fetus is attended with risk because of the instability of the vital essence It is on account of this consideration that the learned say that the eighth month is not to be reckoned upon.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24-1",
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 88
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Time of delivery",
+      "sanskrit": "तस्मिन्नेकदिवसातिक्रान्तेऽपि नवमं मासमुपादाय प्रसवकालमित्याहुरादशमान्मासात्।\nएतावान् प्रसवकालः, वैकारिकमतः परं कुक्षाववस्थानं गर्भस्य॥२५॥",
+      "transliteration": "tasminnēkadivasātikrāntē'pi navamaṁ māsamupādāya prasavakālamityāhurādaśamānmāsāt।\nētāvān prasavakālaḥ, vaikārikamataḥ paraṁ kukṣāvavasthānaṁ garbhasya॥25॥",
+      "transliteration_generated": false,
+      "english": "Even the first day after this eighth month i.e. from the first day of the ninth month till the tenth month is known as the period of parturition. Normally delivery takes place during this period. After this period, if there is retention of fetus in the uterus, it is considered abnormal.",
+      "english_source": "carakaonline",
+      "english_alt": "If the eighth month is passed even by a day, the ninth month having come in, thence till the tenth month is the period of delivery. This is the normal period of delivery. If the fetus stays longer in the womb [garbha], it is abnormal.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Time of delivery",
+      "sanskrit": "एवमनयाऽऽनुपूर्व्याऽभिनिर्वर्तते कुक्षौ॥२६॥",
+      "transliteration": "ēvamanayā nupūrvyā'bhinirvartatē kukṣau॥26॥",
+      "transliteration_generated": false,
+      "english": "In this way the fetus grows and develops sequentially in the womb.",
+      "english_source": "carakaonline",
+      "english_alt": "Thus, by these stages, the fetus develops in the womb.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 12
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Time of delivery",
+      "sanskrit": "मात्रादीनां खलु गर्भकराणां भावानां सम्पदस्तथा वृत्तsस्य सौष्ठवान्मातृतश्चैवोपस्नेहोपस्वेदाभ्यां कालपरिणामात्स्वभावसंसिद्धेश्च कुक्षौ वृद्धिं प्राप्नोति॥२७॥",
+      "transliteration": "mātrādīnāṁ khalu garbhakarāṇāṁ bhāvānāṁ sampadastathā vr̥ttasyasauṣṭhavānmātr̥taścaivōpasnēhōpasvēdābhyāṁ kālapariṇāmāt svabhāvasaṁsiddhēśca kukṣau vr̥ddhiṁprāpnōti॥27॥",
+      "transliteration_generated": false,
+      "english": "With the normalcy of the matrijadi (maternal etc.) six factors responsible for the production of the fetus viz. mother (ovum) father (sperm), satmya (adaptability), rasa (nutritive fluid) and sattva (mind) along with compliance to the code and conduct of dos and don'ts in the pregnancy by the mother, the fetus obtains its nourishment through upasneha (perfusion, osmosis, active and passive transport) and upasveda (warmth) from the mother as a result of passage of time and own nature fetus obtains growth and development in uterus.",
+      "english_source": "carakaonline",
+      "english_alt": "The fetus waxes in the womb by the excellence of the parts derived from the excellence of the expectant mother's regimen and the Upasveda and Upasneha procedures, the passage, of time and finally from the course of nature.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 84
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v028-028",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_label": "28",
+      "section": "Time of delivery",
+      "sanskrit": "मात्रादीनामेव तु खलु गर्भकराणां भावानां व्यापत्तिनिमित्तमस्याजन्म भवति॥२८॥",
+      "transliteration": "mātrādīnāmēva tu khalu garbhakarāṇāṁ bhāvānāṁ vyāpattinimittamasyājanma bhavati॥28॥",
+      "transliteration_generated": false,
+      "english": "Due to the abnormality in the mother (ovum), father (sperm) etc. factors accountable for the creation of the fetus leads no birth of the child.",
+      "english_source": "carakaonline",
+      "english_alt": "It is exclusively on account of some defects in the embryo-formings elements like the mother etc., that the fetus fails to get born.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28"
+        ],
+        "wisdomlib": [
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v029-029",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 29,
+      "verse_label": "29",
+      "section": "Causes of premature delivery and ante-natal death",
+      "sanskrit": "ये ह्यस्य कुक्षौ वृद्धिहेतुसमाख्याता भावास्तेषां विपर्ययादुदरे विनाशमापद्यते, अथवाऽप्यचिरजातः स्यात्॥२९॥",
+      "transliteration": "yē hyasya kukṣau vr̥ddhihētusamākhyātā bhāvāstēṣāṁ viparyayādudarē vināśamāpadyatē,athavā'pyacirajātaḥ syāt॥29॥",
+      "transliteration_generated": false,
+      "english": "The fetus gets destroyed in the womb of the mother or there is premature delivery if factors opposing to those described for its growth, are present.",
+      "english_source": "carakaonline",
+      "english_alt": "It. is on account of the retardation of the processes which we have, described as helping the growth of the fetus in the womb, that the fetus gets destroyed or, in the alternative, is prematurely delivered.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29"
+        ],
+        "wisdomlib": [
+          "29"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v030-030",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 30,
+      "verse_label": "30",
+      "section": "Causes of congenital abnormalities",
+      "sanskrit": "यतस्तु कार्त्स्न्येनाविनश्यन् विकृतिमापद्यते, तदनुव्याख्यास्यामः- यदा स्त्रिया दोषप्रकोपणोक्तान्यासेवमानाया दोषाःप्रकुपिताः शरीरमुपसर्पन्तः शोणितगर्भाशयावुपपद्यन्ते, न च कार्त्स्न्येन शोणितगर्भाशयौ दूषयन्ति, तदेयं गर्भं लभतेस्त्री; तदा तस्य गर्भस्य मातृजानामवयवानामन्यतमोऽवयवो विकृतिमापद्यत एकोऽथवाऽनेके, यस्य यस्य ह्यवयवस्य बीजेबीजभागे वा दोषाः प्रकोपमापद्यन्ते, तं तमवयवं विकृतिराविशति।\nयदा ह्यस्याः शोणिते गर्भाशयबीजभागः प्रदोषमापद्यते, तदा वन्ध्यां जनयति; यदा पुनरस्याः शोणितेगर्भाशयबीजभागावयवः प्रदोषमापद्यते, तदा पूतिप्रजां जनयति; यदा त्वस्याः शोणिते गर्भाशयबीजभागावयवः स्त्रीकराणां चशरीरबीजभागानामेकदेशः प्रदोषमापद्यते, तदा स्त्र्याकृतिभूयिष्ठामस्त्रियं वार्तां नाम जनयति, तां स्त्रीव्यापदमाचक्षते॥३०॥",
+      "transliteration": "yatastu kārtsnyēnāvinaśyan vikr̥timāpadyatē, tadanuvyākhyāsyāmaḥ- yadā striyādōṣaprakōpaṇōktānyāsēvamānāyā dōṣāḥ prakupitāḥ śarīramupasarpantaḥśōṇitagarbhāśayāvupapadyantē, na ca kārtsnyēna śōṇitagarbhāśayau dūṣayanti, tadēyaṁ garbhaṁlabhatē strī; tadā tasya garbhasya mātr̥jānāmavayavānāmanyatamō'vayavō vikr̥timāpadyataēkō'thavā'nēkē, yasya yasya hyavayavasya bījē bījabhāgē vā dōṣāḥ prakōpamāpadyantē, taṁtamavayavaṁ vikr̥tirāviśati।\nyadā hyasyāḥ śōṇitē garbhāśayabījabhāgaḥ pradōṣamāpadyatē, tadā vandhyāṁ janayati; yadāpunarasyāḥ śōṇitē garbhāśayabījabhāgāvayavaḥ pradōṣamāpadyatē, tadā pūtiprajāṁ janayati; yadātvasyāḥ śōṇitē garbhāśayabījabhāgāvayavaḥ strīkarāṇāṁ ca śarīrabījabhāgānāmēkadēśaḥpradōṣamāpadyatē, tadā stryākr̥tibhūyiṣṭhāmastriyaṁ vārtāṁ nāma janayati, tāṁstrīvyāpadamācakṣatē॥30॥",
+      "transliteration_generated": false,
+      "english": "In this verse, Lord Atreya said that I will explain, how the fetus does not get destroyed completely, but gets abnormalities/anomalies with the exposure of causative factors. When a woman gets indulged in dosha aggravating factors (diet/activities), it results in spread of these dosha in her body. When they reach shonita (ovum) and garbhashaya (uterus including fallopian tubes) and do not cause complete vitiation of shonita and garbhashaya, in this situation when the woman is conceived with partially vitiated shonita and garbhashaya, then abnormality of one or more organs occur due to vitiation of maternally derived organs of that garbha. Whatever the beeja forming organs or part of beeja gets vitiated, corresponding organ gets abnormality (vikriti).\nWhen the garbhashayabijabhaga (gene related to uterus) in the ovum of the mother gets vitiated, then she produces an infertile or vandhya female child and when the garbhashayabijabhagavayava (chromosome) in the ovum of a woman gets vitiated, then she produces a putipraja ((whose child dies before delivery). When the garbhashayabijabhagavayava as well as a part of female body producing beejabhaga of ovum in a woman gets vitiated, birth of a child takes place called varta (birth with female appearance but actually is not a female).These deformities are caused by the vitiation of the ovum. These are the morbidities due to involvement of the female chromosomes.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now explain how the fetus not being wholly destroyed, is, however, deformed.\n\nIf a woman who is habituated to things that are apt to irritate the three humors, which being thus irritated, spread through the body and reach the generative organs, without, however, completely vitiating them, if such a woman conceives, then of that conception, one or more of the parts deriving from the mother will be rendered defective, the defect being limited to those limbs whose parent parts in the germo-plasm are vitiated by reason of the (irritated) humors.\n\nThus for instance, if the uterine parent part of the embryo is vitiated, then the. mother gives birth to a barren female. If again only a part of the germo-plasm is vitiated, then she gives birth to a Putipraja. If again the uterine part of the fertitized ovum and that part of the fertilized ovum which is responsible for the differentiation of female characteristics get partially vitiated, then she gives birth to a non-female having however abundance of female characteristicsand named 'Varta [Vārtā]' Such a person is spoken of as a female deformity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30"
+        ],
+        "wisdomlib": [
+          "30-1",
+          "30-2",
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 221
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v031-031",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_label": "31",
+      "section": "Causes of congenital abnormalities",
+      "sanskrit": "एवमेव पुरुषस्य यदा बीजे बीजभागः प्रदोषमापद्यते, तदा वन्ध्यं जनयति; यदा पुनरस्य बीजे बीजभागावयवःप्रदोषमापद्यते, तदा पूतिप्रजं जनयति; यदा त्वस्य बीजे बीजभागावयवः पुरुषकराणां च शरीरबीजभागानामेकदेशःप्रदोषमापद्यते, तदा पुरुषाकृतिभूयिष्ठमपुरुषं तृणपुत्रिकं नाम जनयति; तां पुरुषव्यापदमाचक्षते॥३१॥",
+      "transliteration": "ēvamēva puruṣasya yadā bījē bījabhāgaḥ pradōṣamāpadyatē, tadā vandhyaṁ janayati; yadāpunarasya bījē bījabhāgāvayavaḥ pradōṣamāpadyatē, tadā pūtiprajaṁ janayati; yadā tvasya bījēbījabhāgāvayavaḥ puruṣakarāṇāṁ ca śarīrabījabhāgānāmēkadēśaḥ pradōṣamāpadyatē, tadāpuruṣākr̥tibhūyiṣṭhamapuruṣaṁ tr̥ṇaputrikaṁ nāma janayati; tāṁ puruṣavyāpadamācakṣatē॥31॥",
+      "transliteration_generated": false,
+      "english": "In the same way, when the part of the beeja (gene of a sperm) is markedly vitiated, then this gives birth to a vandhya (sterile) child. When the beejabhagavayava (chromosome) is extremely vitiated, then this gives birth to a putipraja (whose child dies before delivery). When the beejabhagavayava of sperm and also portions of the beejabhaga, which are responsible for the production of organs that differentiate a male, are greatly vitiated, then this gives birth to a child who is not a male but only having masculine distinctiveness in abundance. Such a type of child is known as trinaputrika. These deformities are caused by the vitiation of the sperm (male genes and chromosomes).",
+      "english_source": "carakaonline",
+      "english_alt": "Similarly, if the male-procreating element of the semen is vitiated there results a sterile male; if again the male-procreating part of the semen of a man is partially vitiated, then there results a male called 'Putipraja [Pūtipraja]'. If the male-procreating part of the semen and those parts of the semen which give rise to the differentiation of the male characteristics are partially vitiated, there results a non-man having a number of male characteristics, and named 'Trinaputrika [Tṛṇaputrika].' He is spoken of as a male deformity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31"
+        ],
+        "wisdomlib": [
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 113
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v032-032",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 32,
+      "verse_label": "32",
+      "section": "Causes of congenital abnormalities",
+      "sanskrit": "एतेन मातृजानां पितृजानां चावयवानां विकृतिव्याख्यानेन सात्म्यजानां रसजानां सत्त्वजानां चावयवानां विकृतिर्व्याख्याताभवति॥३२॥",
+      "transliteration": "ētēna mātr̥jānāṁ pitr̥jānāṁ cāvayavānāṁ vikr̥tivyākhyānēna sātmyajānāṁ rasajānāṁ sattvajānāṁcāvayavānāṁ vikr̥tirvyākhyātā bhavati॥32॥",
+      "transliteration_generated": false,
+      "english": "Thus, the abnormalities of organs derived from the mother (ovum) and father (sperm) has been explained. On the same line, the abnormalities of the organs resulting from satmya (adaptability), rasa (digestive product of the mother's food) and sattva (mind) should be considered.",
+      "english_source": "carakaonline",
+      "english_alt": "Thus, the conditions we have shown, concerning the defects originating from either the father or the mother, are also to be applied in the case of defects originating from the other factors such as concordance, nutrition and also the psychic factor.\nThe changeless Nature of the Spirit",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32"
+        ],
+        "wisdomlib": [
+          "32"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 42
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v033-033",
+      "pada": null,
+      "verse_start": 33,
+      "verse_end": 33,
+      "verse_label": "33",
+      "section": "Causes of congenital abnormalities",
+      "sanskrit": "निर्विकारः परस्त्वात्मा सर्वभूतानां निर्विशेषः; सत्त्वशरीरयोस्तु विशेषाद्विशेषोपलब्धिः॥३३॥",
+      "transliteration": "nirvikāraḥ parastvātmā sarvabhūtānāṁ nirviśēṣaḥ; sattvaśarīrayōstu viśēṣādviśēṣōpalabdhiḥ॥33॥",
+      "transliteration_generated": false,
+      "english": "The soul is devoid of disorders and beholds supreme position. The soul in different living beings is not different (it is same or part of the same consciousness). The difference in its presence/existence is felt only due to diverse features of the body and mind of different living beings.",
+      "english_source": "carakaonline",
+      "english_alt": "The supreme spirit is ever defectless and is the same in all living beings; but on account of the difference in mind and body, it appears to be different.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "33"
+        ],
+        "wisdomlib": [
+          "33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v034-034",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 34,
+      "verse_label": "34",
+      "section": "Causes of psychic and somatic abnormalities",
+      "sanskrit": "तत्र त्रयः शरीरदोषा वातपित्तश्लेष्माणः, ते शरीरं दूषयन्ति; द्वौ पुनः सत्त्वदोषौ रजस्तमश्च, तौ सत्त्वं दूषयतः।\nताभ्यां च सत्त्वशरीराभ्यां दुष्टाभ्यां विकृतिरुपजायते, नोपजायते चाप्रदुष्टाभ्याम्॥३४॥",
+      "transliteration": "tatra trayaḥ śarīradōṣā vātapittaślēṣmāṇaḥ, tē śarīraṁ dūṣayanti; dvau punaḥ sattvadōṣau rajastamaśca,tau sattvaṁ dūṣayataḥ।\ntābhyāṁ ca sattvaśarīrābhyāṁ duṣṭābhyāṁ vikr̥tirupajāyatē, nōpajāyatē cāpraduṣṭābhyām॥34॥",
+      "transliteration_generated": false,
+      "english": "There are three bodily doshas i.e. vata, pitta and kapha- they vitiate the body. Again, there are two doshas of mind i. e. rajas and tamas- they vitiate the mind. Vitiation of the body and the mind causes the expression of diseases and no disease is caused without vitiation of doshas.",
+      "english_source": "carakaonline",
+      "english_alt": "Now, there are three vitiating elements in the body, namely, Vata, Pitta and Kapha; these vitiate the body. As regards the mind, there are two vitiating, elements, namely, passion and ignorance. Disease takes its rise as the result of the vitiation of the two-the body and the mind; it cannot manifest if they remain unvitiated.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34"
+        ],
+        "wisdomlib": [
+          "34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v035-035",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 35,
+      "verse_label": "35",
+      "section": "Four types of body types",
+      "sanskrit": "तत्र शरीरं योनिविशेषाच्चतुर्विधमुक्तमग्रे॥३५॥",
+      "transliteration": "tatra śarīraṁ yōniviśēṣāccaturvidhamuktamagrē॥35॥",
+      "transliteration_generated": false,
+      "english": "Based upon the yoni (origin), the body of living beings is of four types, which has been mentioned earlier.",
+      "english_source": "carakaonline",
+      "english_alt": "Of these two, the body is of four kinds, on account of the manner of propagation as shown previously.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35"
+        ],
+        "wisdomlib": [
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v036-036",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 36,
+      "verse_label": "36",
+      "section": "Three types of psyche",
+      "sanskrit": "त्रिविधं खलु सत्त्वं- शुद्धं, राजसं, तामसमिति।\nतत्र शुद्धमदोषमाख्यातं कल्याणांशत्वात्, राजसं सदोषमाख्यातं रोषांशत्वात्, तामसमपि सदोषमाख्यातं मोहांशत्वात्।\nतेषां तु त्रयाणामपि सत्त्वानामेकैकस्य भेदाग्रमपरिसङ्ख्येयं तरतमयोगाच्छरीरयोनिविशेषेभ्यश्चान्योन्यानुविधानत्वाच्च।\nशरीरं ह्यपि सत्त्वमनुविधीयते, सत्त्वं च शरीरम्। तस्मात् कतिचित्सत्त्वभेदाननूकाभिनिर्देशेन निदर्शनार्थमनुव्याख्यास्यामः॥३६॥",
+      "transliteration": "trividhaṁ khalu sattvaṁ- śuddhaṁ, rājasaṁ, tāmasamiti।\ntatra śuddhamadōṣamākhyātaṁ kalyāṇāṁśatvāt, rājasaṁ sadōṣamākhyātaṁ rōṣāṁśatvāt, tāmasamapisadōṣamākhyātaṁ mōhāṁśatvāt।\ntēṣāṁ tu trayāṇāmapi sattvānāmēkaikasya bhēdāgramaparisaṅkhyēyaṁtaratamayōgāccharīrayōniviśēṣēbhyaścānyōnyānuvidhānatvācca।\nśarīraṁ hyapi sattvamanuvidhīyatē, sattvaṁ ca śarīram।\ntasmāt katicitsattvabhēdānanūkābhinirdēśēna nidarśanārthamanuvyākhyāsyāmaḥ॥36॥",
+      "transliteration_generated": false,
+      "english": "The mind is of three types - pure sattvika, rajasika and tamasika. The pure sattvika one is free from causing abnormalities as it is gifted with auspiciousness; whereas the rajasika type is impure because it promotes furious temperament. In the same way, the tamasika one is similarly impure because of bewilderment. Each of these three types of mind can be sub-divided into innumerable forms owing to comparative proportions and type of body and origin of the body it resides into. The body influences the mind and vice versa. Therefore, some of the varieties of mind have been described briefly depicting their resemblance with recognized symbols.",
+      "english_source": "carakaonline",
+      "english_alt": "The mind is of three kinds-pure, passionate and ignorant. The pure mind is considered to be without any taint as it represents the beneficient aspect of the intelligence; the passionate mind is tainted as it represents the violent aspect: the ignorant mind. is also tainted on account of its representing the deluded aspect.\n\nEach of these three types of mind reveals an infinite number of variations on account of the differentiating factors of degree, origin and body, and the mutual concomitance of body and mind. Thus a particular type of body goes with a particular type of mind; and conversely a particular type of mind with a particular type of body. In order to illustrate, this, we shall now enumerate, by way of examples, several different intellectual types.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36"
+        ],
+        "wisdomlib": [
+          "36-1",
+          "36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 105
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v037-037",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 37,
+      "verse_label": "37",
+      "section": "Seven types of sattva dominant psychic constitution",
+      "sanskrit": "तद्यथा-\nशुचिं सत्याभिसन्धं जितात्मानं संविभागिनं ज्ञानविज्ञानवचनप्रतिवचनसम्पन्नं स्मृतिमन्तंकामक्रोधलोभमानमोहेर्ष्याहर्षामर्षापेतं समं सर्वभूतेषु ब्राह्मं विद्यात् (१)।\nइज्याध्ययनव्रतहोमब्रह्मचर्यपरमतिथिव्रतमुपशान्तमदमानरागद्वेषमोहलोभरोषंप्रतिभावचनविज्ञानोपधारणशक्तिसम्पन्नमार्षं विद्यात् (२)।\nऐश्वर्यवन्तमादेयवाक्यं यज्वानं शूरमोजस्विनं तेजसोपेतमक्लिष्टकर्माणं दीर्घदर्शिनं धर्मार्थकामाभिरतमैन्द्रं विद्यात् (३)।\nलेखास्थवृत्तं प्राप्तकारिणमसम्प्रहार्यमुत्थानवन्तं स्मृतिमन्तमैश्वर्यलम्भिनं व्यपगतरागेर्ष्याद्वेषमोहं याम्यं विद्यात् (४))।\nशूरं धीरं शुचिमशुचिद्वेषिणं यज्वानमम्भोविहाररतिमक्लिष्टकर्माणं स्थानकोपप्रसादं वारुणं विद्यात् (५)।\nस्थानमानोपभोगपरिवारसम्पन्नं धर्मार्थकामनित्यं शुचिं सुखविहारं व्यक्तकोपप्रसादं कौबेरं विद्यात् (६)।\nप्रियनृत्यगीतवादित्रोल्लापकश्लोकाख्यायिकेतिहासपुराणेषु कुशलं गन्धमाल्यानुलेपनवसनस्त्रीविहारकामनित्यमनसूयकंगान्धर्वं विद्यात् (७)।\nइत्येवं शुद्धस्य सत्त्वस्य सप्तविधं भेदांशं विद्यात् कल्याणांशत्वात्; तत्संयोगात्तु ब्राह्ममत्यन्तशुद्धं व्यवस्येत्॥३७॥",
+      "transliteration": "tadyathā-\nśuciṁ satyābhisandhaṁ jitātmānaṁ saṁvibhāginaṁjñānavijñānavacanaprativacanasampannaṁ\nsmr̥timantaṁkāmakrōdhalōbhamānamōhērṣyāharṣāmarṣāpētaṁ samaṁ sarvabhūtēṣu brāhmaṁ vidyāt (1)।\nijyādhyayanavratahōmabrahmacaryaparamatithivratamupaśāntamadamānarāgadvēṣamōhalōbharōṣaṁpratibhāvacanavijñānōpadhāraṇaśaktisampannamārṣaṁ vidyāt (2)।\naiśvaryavantamādēyavākyaṁ yajvānaṁ śūramōjasvinaṁ tējasōpētamakliṣṭakarmāṇaṁ dīrghadarśinaṁdharmārthakāmābhiratamaindraṁ vidyāt (3)।\nlēkhāsthavr̥ttaṁ prāptakāriṇamasamprahāryamutthānavantaṁ smr̥timantamaiśvaryalambhinaṁ vyapagatarāgērṣyādvēṣamōhaṁ yāmyaṁ vidyāt (4)।\nśūraṁ dhīraṁ śucimaśucidvēṣiṇaṁ yajvānamambhōvihāraratimakliṣṭakarmāṇaṁ sthānakōpaprasādaṁvāruṇaṁ vidyāt (5)।\nsthānamānōpabhōgaparivārasampannaṁ dharmārthakāmanityaṁ śuciṁ sukhavihāraṁvyaktakōpaprasādaṁ kaubēraṁ vidyāt (6)।\npriyanr̥tyagītavāditrōllāpakaślōkākhyāyikētihāsapurāṇēṣu kuśalaṁgandhamālyānulēpanavasanastrīvihārakāmanityamanasūyakaṁ gāndharvaṁ vidyāt (7)।\nityēvaṁ śuddhasya sattvasya saptavidhaṁ bhēdāṁśaṁ vidyāt kalyāṇāṁśatvāt; tatsaṁyōgāttubrāhmamatyantaśuddhaṁ vyavasyēt॥37॥",
+      "transliteration_generated": false,
+      "english": "The pure sattvika type of mind is positive and is of seven categories. Their distinguishing features are furnished in the statement given below:\nBrahma (giving out the qualities of Brahma): Clean, love for truth, having control over self, power of eliminating bias, capable of learning, perceptive, power of description, reply and memory. Freedom from overenthusiasm, anger, greediness, self-esteem, lack of knowledge, envy, misery and narrow-mindedness and favorable outlook equally for all the individuals. The individuals having such qualities should be known as Brahma in mind.\nArsha (giving out the qualities of rishis): Dedication to holy rituals, study, sacred vows, oblations and celibacy, welcoming nature to the guest. Has freedom from self-importance, self-esteem, affection, detestation, lack of knowledge, greed and annoyance. The person is capable of intellectual excellence and eloquence, power of understanding and retention. The individuals having such qualities should be known as Arsha in mind.\nAindra (giving out the qualities of Indra): Supremacy and trustworthy words, involved in holy rituals, endowed with bravery, strength and splendor, involved in good acts, far sightedness, always engaged in achievement of virtue, wealth, devotion to virtuous acts, earning of wealth and pleasure. The individuals having such qualities should be known as Indra in mind.\nYamya (giving out the qualities of Yama): Observance of the humility of actions, timely instigation of dealings, non- aggressive, accomplished with promptness and memory, attaining supremacy, free from affection, jealousy, detestation and ignorance. The individuals having such qualities should be known as Yama in mind.\nVaruna (giving out the qualities of Varuna): Bravery, patience, clean and disliking for uncleanliness, engaged in holy rituals, affection for enjoyment in water, hatred for mean-actions, expression of anger and happiness in proper time and place. The individuals having such qualities should be known as Varuna in mind.\nKaubera (giving out the qualities of Kubera): Capable of position, honor, luxuries and having family members (attendants), constantly involved in virtuous acts, wealth and satisfaction of desires, clean, comfortable movement, obvious annoyance and happiness. The individuals having such qualities should be known as Kaubera in mind.\nGandharva (giving out the qualities of Gandharva): Fond of dancing, singing, music and praise, expert in poetry, stories, historical narrations and epics, constantly use scents, garlands, pastes, clothing, engaged with women and passion. The individuals having such qualities should be known as Gandharva in mind.\nAs a result, the pure mind has been divided in to seven types because of advantageous character. Brahma is considered as purest due to predominance of pure mind.",
+      "english_source": "carakaonline",
+      "english_alt": "One who is pure, devoted to truth, self-controlled, of right discrimination, endowed with knowledge, understanding and power of exposition and reply, possessed of memory, free from desire, anger, greed, conceit, infatuation, envy, dejection and intolerance and equally well disposed to all creatures is to be known as belonging to the Brahma type.\n37-(2) One who is devoted to sacrifice, study, vows, burnt-offerings, celibacy, who is hospitable, devoid of pride, conceit, attachment, hate, infatuation, greed and anger, and is endowed with genius, eloquence, understanding and retentive power is to be known as belonging to the Rishi [Ṛṣi] type.\n\nOne who is endowed with lordship, is of authoritative speech, given to the performance of sacrifices, brave, energetic, endowed with splendour, given to blameless actions possessed of foresight and devoted to the pursuits of virtue, wealth and sense-pleasures, is to be known as belonging to the Indra type.\n\nOne whose conduct is governed by considerations of propriety, who does the right thing, is unassailable, who is constantly up and about, who is endowed with good memory, who sets store by authority and power, and who is free from the passions of attachment, envy, hate and infatuation. is to be known as belonging to the Yama type.\n\nOne who is valiant, courageous, clean, intolerant of uncleanliness, devoted to the performance of sacrifices, fond of aquatic sports and given to pursuits which are not blame-worthy, and whose anger and favour are well-placed, is to be known as belonging to the Varuna type.\n\nOne who commands status, honor, luxuries and attendants, who is devoted to the constant pursuit of virtue, wealth and pleasure, who is clean, and given to the pleasures of recreation, and whose modes of auger and favor are patent, is to be known as belonging to the Kubera type.\n\nOne who is fond of dancing, song, music, and praise, and is well-versed in poetry, stories, history and legends, who is constanty [constantly?] addicted to the pleasures of fragrant unguents, garlands, ointments, fine rament [raiment?], women and recreation and is free from envy, is to be known as belonging to the Gandharva type.\n\nThus, the Sattvic type is of seven varieties; they are all of the beneficent kind The first variety-the Brahma, is to be considered the purest, for, the benificent aspect of the mind is perfectly represented in it.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37"
+        ],
+        "wisdomlib": [
+          "37-1",
+          "37-3",
+          "37-4",
+          "37-5",
+          "37-6",
+          "37-7",
+          "37"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 413
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v038-038",
+      "pada": null,
+      "verse_start": 38,
+      "verse_end": 38,
+      "verse_label": "38",
+      "section": "Six types of rajas dominant psychic constitution",
+      "sanskrit": "शूरं चण्डमसूयकमैश्वर्यवन्तमौपधिकं रौद्रमननुक्रोशमात्मपूजकमासुरं विद्यात् (१)।\nअमर्षिणमनुबन्धकोपं छिद्रप्रहारिणं क्रूरमाहारातिमात्ररुचिमामिषप्रियतमं स्वप्नायासबहुलमीर्ष्युं राक्षसं विद्यात् (२)।\nमहाशनं स्त्रैणं स्त्रीरहस्काममशुचिं शुचिद्वेषिणं भीरुं भीषयितारं विकृतविहाराहारशीलं पैशाचं विद्यात् (३)।\nक्रुद्धशूरमक्रुद्धभीरुं तीक्ष्णमायासबहुलं सन्त्रस्तगोचरमाहारविहारपरं सार्पं विद्यात् (४)।\nआहारकाममतिदुःखशीलाचारोपचारमसूयकमसंविभागिनमतिलोलुपमकर्मशीलं प्रैतं विद्यात् (५)।\nअनुषक्तकाममजस्रमाहारविहारपरमनवस्थितममर्षणमसञ्चयं शाकुनं विद्यात् (६)।\nइत्येवं खलु राजसस्य सत्त्वस्य षङ्विधं भेदांशं विद्यात्, रोषांशत्वात्॥३८॥",
+      "transliteration": "śūraṁ caṇḍamasūyakamaiśvaryavantamaupadhikaṁ raudramananukrōśamātmapūjakamāsuraṁvidyāt (1)।\namarṣiṇamanubandhakōpaṁ chidraprahāriṇaṁ krūramāhārātimātrarucimāmiṣapriyatamaṁsvapnāyāsabahulamīrṣyuṁ rākṣasaṁ vidyāt (2)।\nmahāśanaṁ straiṇaṁ strīrahaskāmamaśuciṁ śucidvēṣiṇaṁ bhīruṁ bhīṣayitāraṁ vikr̥tavihārāhāraśīlaṁpaiśācaṁ vidyāt (3)।\nkruddhaśūramakruddhabhīruṁ tīkṣṇamāyāsabahulaṁ santrastagōcaramāhāravihāraparaṁ sārpaṁvidyāt (4)।\nāhārakāmamatiduḥkhaśīlācārōpacāramasūyakamasaṁvibhāginamatilōlupamakarmaśīlaṁ praitaṁ vidyāt(5)।\nanuṣaktakāmamajasramāhāravihāraparamanavasthitamamarṣaṇamasañcayaṁ śākunaṁ vidyāt (6)।\nityēvaṁ khalu rājasasya sattvasya ṣaṅvidhaṁ bhēdāṁśaṁ vidyāt, rōṣāṁśatvāt॥38॥",
+      "transliteration_generated": false,
+      "english": "The rajasika type of mind represents wrathful disposition and is of six types:\nAsura: Brave, cruel, jealousy, supremacy, fraudulent, violent, lack of kindness, self praising individuals should be designated as asura mind.\nRakshasa: Intolerant with annoyance, attacking at weak points, cruel, fond of overeating, most desirous for meat, indulged more in sleep and hard work and jealous individuals should be designated as rakshasa mind.\nPaishacha (sharing the traits of pishacha): Voracious habit, fond of women, desire for staying with women in secluded place, unclean, have an aversion for cleanliness, fearfulness and terrifying disposition, and habitual user of abnormal diet and regimens individuals should be designated as paishacha mind.\nSarpa (sharing the traits of sarpa or snake): Bravery when in furious disposition and cowardice when not in furious disposition, sharp reaction, excessive hard worker, terrorizing, indulged in food and regimens with a fearful temperament.\nPraita (sharing the traits of a praita): Extreme craving for food, extremely painful disposition in character, jealousness, actions with prejudice, extreme meanness and inactive individuals should be designated as praita mind.\nShakuna (sharing the traits of a shakuni or bird): Passionate, excessively indulged in food and regimen, unstable, intolerant, and un-acquisitiveness. Such individuals should be designated as shakuna mind.\nIn this way, six types of rajas sattva are described, all of them having agitation quality in common.",
+      "english_source": "carakaonline",
+      "english_alt": "One who is valiant, despotic, of an envious disposition, possessed of authority, given to poses, terrifying. pitiless, and fond of self-adulation is to be known as representing the Asura type.\n\nOne who is intolerant, of implacable hate, bides his time and then strikes, is cruel, gluttonous, inordinately fond of flesh-foods, of an excessively somnolent and indolent dis position and envious, should be known as representing the Rakshasa [Rākṣasa] type.\n\nOue who is a great eater, uxorious, fond of keeping company of women in secret, unclean, a hater of cleanliness, a coward, a bully, given to abnormal recreations and diet is to be known as representing the Pishaca [Piṣāca=Piśāca?] type.\n\nOne who is brave when excited, touchy, of an indolent disposition, who arouses fear in the beholder and is devoted to food and pleasures of recreation is to be known as representing the Sarpa (serpent-type.\n\nOne who is fond of food, whose character, conduct and pastimes are of a very painful description, who is envious, who is without discrimination, who is very covetous and who is disinclined to work should be known as representing the Preta (ghost) type.\n\nOne who is of strong attachments, who is constantly devoted to the delights of eating and recreation, is fickle, intolerant and unacquisitive is to be known as representing the Shakuna [Śakuna] (bird) type.\n\nThus the Rajasa type is to be known as comprising six varieties; they are all tinged with passion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "38"
+        ],
+        "wisdomlib": [
+          "38-1",
+          "38-2",
+          "38-3",
+          "38-4",
+          "38-5",
+          "38-6",
+          "38"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 220
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v039-039",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 39,
+      "verse_label": "39",
+      "section": "Three types of tamas dominant psychic constitution",
+      "sanskrit": "निराकरिष्णुममेधसं जुगुप्सिताचाराहरं मैथुनपरं स्वप्नशीलं पाशवं विद्यात् (१)।\nभीरुमबुधमाहारलुब्धमनवस्थितमनुषक्तकामक्रोधं सरणशीलं तोयकामं मात्स्यं विद्यात् (२)।\nअलसं केवलमभिनिविष्टमाहारे सर्वबुद्ध्यङ्गहीनं वानस्पत्यं विद्यात् (३)।\nइत्येवं तामसस्य सत्त्वस्य त्रिविधं भेदांशं विद्यान्मोहांशत्वात्॥३९॥",
+      "transliteration": "nirākariṣṇumamēdhasaṁ jugupsitācārāharaṁ maithunaparaṁ svapnaśīlaṁ pāśavaṁ vidyāt (1)।\nbhīrumabudhamāhāralubdhamanavasthitamanuṣaktakāmakrōdhaṁ saraṇaśīlaṁ tōyakāmaṁ mātsyaṁvidyāt (2)।\nalasaṁ kēvalamabhiniviṣṭamāhārē sarvabuddhyaṅgahīnaṁ vānaspatyaṁ vidyāt (3)।\nityēvaṁ tāmasasya sattvasya trividhaṁ bhēdāṁśaṁ vidyānmōhāṁśatvāt॥39॥",
+      "transliteration_generated": false,
+      "english": "The tamasika type of mental faculty represents ignorant disposition and is of three types. Their characteristic features are:\nPashava (sharing the traits of animal) Has forbidding disposition, lack of intelligence, terrible conduct and food habit, excessive sexual indulgence and sleep.\nMatsya (sharing the traits of fish) personality possess timid, lack of intelligence, greediness for food, unsteadiness, constantly passionate and wrathful disposition, fondness for constant movement and desire for water.\nVanaspataya (sharing the traits of vegetable life) Sluggishness, indulgence in food, and deficiency of all the intellectual faculties.",
+      "english_source": "carakaonline",
+      "english_alt": "One who is of a forbidding disposition, unintellectual, disgusting in his behaviour and dietetic habits, abandoned to sex pleasures, and given to somnolent habits is to be known as belonging to the Animal type.\n\nOne who is pussilanimous, unintelligent, greedy for food, unstable, of persistent likes and dislikes, of itinerant habits and fond of water is to be known as belonging to the Fish type.\n\nOne who is lazy, exclusively devoted to the business of eating and devoid of mental faculties is to be known as belonging to the Vegetable (plant) type.\n\nThus, the Tamasa type should be known to comprise three varieties; they represent the inert aspect of the mind.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39"
+        ],
+        "wisdomlib": [
+          "39-1",
+          "39-2",
+          "39-3",
+          "39"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 87
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v040-040",
+      "pada": null,
+      "verse_start": 40,
+      "verse_end": 40,
+      "verse_label": "40",
+      "section": "Innumerable types of mind based on combinations",
+      "sanskrit": "इत्यपरिसङ्ख्येयभेदानां त्रयाणामपि सत्त्वानां भेदैकदेशो व्याख्यातः; शुद्धस्य सत्त्वस्य सप्तविधोब्रह्मर्षिशक्रयमवरुणकुबेरगन्धर्वसत्त्वानुकारेण, राजसस्य षड्विधो दैत्यपिशाचराक्षससर्पप्रेतशकुनिसत्त्वानुकारेण, तामसस्यत्रिविधः पशुमत्स्यवनस्पतिसत्त्वानुकारेण, कथं च यथासत्त्वमुपचारः स्यादिति॥४०॥",
+      "transliteration": "ityaparisaṅkhyēyabhēdānāṁ trayāṇāmapi sattvānāṁ bhēdaikadēśō vyākhyātaḥ; śuddhasya sattvasyasaptavidhō brahmarṣiśakrayamavaruṇakubēragandharvasattvānukārēṇa, rājasasya ṣaḍvidhōdaityapiśācarākṣasasarpaprētaśakunisattvānukārēṇa, tāmasasya trividhaḥpaśumatsyavanaspatisattvānukārēṇa, kathaṁ ca yathāsattvamupacāraḥ syāditi॥40॥",
+      "transliteration_generated": false,
+      "english": "In this way, three types of mind have innumerable varieties. The sattvika type of mental faculty is of seven types depending upon the disposition of Brahma, Rishi, Indra, Yama, Varuna, Kubera and Gandharva. The rajasa type of mind is of six types depending upon the dispositions of asura, rakshasa, paishacha, sarpa, preta and shakuni. The tamasa type of mind faculty is of three types depending upon the dispositions of pashu (animal), matsya (fish) and vanaspati (vegetable life). All these descriptions are made with a view to indicate the general mode of mind treatment that should be provided.",
+      "english_source": "carakaonline",
+      "english_alt": "In this manner, we have described a few of the innumerable varieties to be met with in the three types of mind with a view to indicating the general nature of the treatment to be given in each type. Thus, we have classified the Sattvic type under seven heads according as they correspond to the psychic types of Brahma, Rishi, Indra, Yama, Varuna, Kubera and Gandharva; the Rajasic type under six heads according as they correspond to the psychic types of Daitya, Pishaca, Rakshasa, Sarpa, Preta and Shakuni; and finally the Tamasic type under three heads according as they correspond to the psychic types of Animal, Fish and Vegetable life.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "40"
+        ],
+        "wisdomlib": [
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.6,
+      "notes": [],
+      "word_count": 97
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v041-041",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 41,
+      "verse_label": "41",
+      "section": "Innumerable types of mind based on combinations",
+      "sanskrit": "केवलश्चायमुद्देशो यथोद्देशमभिनिर्दिष्टो भवति गर्भावक्रान्तिसम्प्रयुक्तः; तस्य चार्थस्य विज्ञाने सामर्थ्यं गर्भकराणां चभावानामनुसमाधिः, विधातश्च विघातकराणां भावानामिति॥४१॥",
+      "transliteration": "kēvalaścāyamuddēśō yathōddēśamabhinirdiṣṭō bhavati garbhāvakrāntisamprayuktaḥ; tasya cārthasyavijñānē sāmarthyaṁ garbhakarāṇāṁ ca bhāvānāmanusamādhiḥ, vidhātaśca vighātakarāṇāṁbhāvānāmiti॥41॥",
+      "transliteration_generated": false,
+      "english": "In this way, the entire description of descent into embryo is explained in keeping with the purpose with which the chapter was initiated i.e. to provide knowledge regarding the formation of embryo. By obtaining this knowledge one can help to way out to the factors which are responsible for the proper growth of the fetus and avoiding the factors which come in the way of its proper development.",
+      "english_source": "carakaonline",
+      "english_alt": "Thus, the intention with which this topic of the formation of the fetus was begun, has been achieved in full and agreeably to the purpose set out. By understanding what has been laid down here, one is enabled to promote those influences which are conducive to the rise and growth of conception and to inhibit those which are inhibitive of conception and its subsequent development.\nHere are the recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41"
+        ],
+        "wisdomlib": [
+          "41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 68
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v042-042",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 42,
+      "verse_label": "42",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nनिमित्तमात्मा प्रकृतिर्वृद्धिः कुक्षौ क्रमेण च।\nवृद्धिहेतुश्च गर्भस्य पञ्चार्थाः शुभसञ्ज्ञिताः॥४२॥",
+      "transliteration": "tatra ślōkāḥ-\nnimittamātmā prakr̥tirvr̥ddhiḥ kukṣau kramēṇa ca।\nvr̥ddhihētuśca garbhasya pañcārthāḥ śubhasañjñitāḥ॥42॥",
+      "transliteration_generated": false,
+      "english": "Competent cause (nimitta), soul, prakriti, gradual development of the fetus in uterus and the factors responsible for the growth are the five auspicious things for the conception.",
+      "english_source": "carakaonline",
+      "english_alt": "The instrumental cause, the embryonic self, the material cause, the gradual development in the womb [garbha] and the factors promoting the growth; these five, in relation to the fetus, are declared to be the auspicious topics in embryology.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42"
+        ],
+        "wisdomlib": [
+          "42"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v043-043",
+      "pada": null,
+      "verse_start": 43,
+      "verse_end": 43,
+      "verse_label": "43",
+      "section": "Summary",
+      "sanskrit": "अजन्मनि च यो हेतुर्विनाशे विकृतावपि।\nइमांस्त्रीनशुभान् भावानाहुर्गर्भविघातकान्॥४३॥",
+      "transliteration": "ajanmani ca yō hēturvināśē vikr̥tāvapi।\nimāṁstrīnaśubhān bhāvānāhurgarbhavighātakān॥43॥",
+      "transliteration_generated": false,
+      "english": "The factors which are responsible for the prevention of conception, damaging the fetus and teratological abnormalities are three inauspicious factors responsible for garbhavighataka or destructors of fetus.",
+      "english_source": "carakaonline",
+      "english_alt": "The factors which tend to inhibit conception or to destroy it after it has taken place or to render it defective-these three factors, inimical to the formation and growth of the fetus, are said to be the inauspicious topics.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "43"
+        ],
+        "wisdomlib": [
+          "43"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v044-044",
+      "pada": null,
+      "verse_start": 44,
+      "verse_end": 44,
+      "verse_label": "44",
+      "section": "Summary",
+      "sanskrit": "शुभाशुभसमाख्यातानष्टौ भावानिमान् भिषक्।\nसर्वथा वेद यः सर्वान् स राज्ञः कर्तुमर्हति॥४४॥",
+      "transliteration": "śubhāśubhasamākhyātānaṣṭau bhāvānimān bhiṣak।\nsarvathā vēda yaḥ sarvān sa rājñaḥ kartumarhati॥44॥",
+      "transliteration_generated": false,
+      "english": "The individual who knows all these eight factors which are auspicious and inauspicious for the fetus is capable to be a physician of king.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician who is fully conversant with all these eight topics divided into the auspicious and the inauspicious is entitled to wait on the king.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "44"
+        ],
+        "wisdomlib": [
+          "44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "sharirasthana_ch04_v045-045",
+      "pada": null,
+      "verse_start": 45,
+      "verse_end": 45,
+      "verse_label": "45",
+      "section": "Summary",
+      "sanskrit": "अवाप्त्युपायान् गर्भस्य स एवं ज्ञातुमर्हति।\nये च गर्भविघातोक्ता भावास्तांश्चाप्युदारधीः॥४५॥",
+      "transliteration": "avāptyupāyān garbhasya sa ēvaṁ jñātumarhati।\nyē ca garbhavighātōktā bhāvāstāṁścāpyudāradhīḥ॥45॥",
+      "transliteration_generated": false,
+      "english": "The physician having intelligence, kindness should know those factors which help in the formation and growth of the fetus and also those which are responsible for the destruction of the fetus.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician of large understanding requires to know both these sets of factors, viz., those which are helpful in the formation and development of the fetus and those which are inhibitive of such formation and growth.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "45"
+        ],
+        "wisdomlib": [
+          "45"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 31
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "4",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते शारीरस्थाने\nमहतीगर्भावक्रान्तिशारीरं नाम चतुर्थोऽध्यायः॥४॥",
+      "english": "Thus, ends the fourth chapter on \"The chapter on the major information of the embryo as conducive to the understanding of the body.\" of Sharira Sthana in the treatise by Agnivesha and redacted by Charak."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "4",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Human Embodiment in the treatise compiled by Agnivesha and revised by Caraka, the fourth chapter entitled \"The Major chapter on the Formation of the Fetus [i.e., garbha-avakranti]\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 44,
+    "verses": 45,
+    "both_english": 44,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 42,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 3373,
+    "words_english_alt": 3462
+  }
+}

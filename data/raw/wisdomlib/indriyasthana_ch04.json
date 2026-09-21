@@ -5,7 +5,7 @@
   "chapter_number": 4,
   "chapter_title": "Prognostics pertaining to senses (indriya)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083014.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -79,10 +79,20 @@
     },
     {
       "verse_number": "8",
-      "text": "If a person is able to visualize the invisible wind in the sky or is unable to see the blazing fire, he should be known to have his days numbered\n9 One who sees clear crystalline waters which are either standing or moving, as if they are covered, over with a net where there is no such net, will soon depart from life.",
+      "text": "If a person is able to visualize the invisible wind in the sky or is unable to see the blazing fire, he should be known to have his days numbered",
       "section": "Fatal sensorial prognosis",
       "verse_start": 8,
       "verse_end": 8,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "9",
+      "text": "One who sees clear crystalline waters which are either standing or moving, as if they are covered, over with a net where there is no such net, will soon depart from life.",
+      "section": "Fatal sensorial prognosis",
+      "verse_start": 9,
+      "verse_end": 9,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -179,10 +189,20 @@
     },
     {
       "verse_number": "19",
-      "text": "He who hears voices where none exist (acousma) and he who does not hear what is said to him (acousmatagnosis), both of them, are to be regarded as already dead by the wise man.\n20 If an ailing man, closing his ears with the fingers does not hear the internal (jvālā) sound as of a burning fire, him should the wise man give up as one from whom life has fled.",
+      "text": "He who hears voices where none exist (acousma) and he who does not hear what is said to him (acousmatagnosis), both of them, are to be regarded as already dead by the wise man.",
       "section": "Fatal sensorial prognosis",
       "verse_start": 19,
       "verse_end": 19,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "20",
+      "text": "If an ailing man, closing his ears with the fingers does not hear the internal (jvālā) sound as of a burning fire, him should the wise man give up as one from whom life has fled.",
+      "section": "Fatal sensorial prognosis",
+      "verse_start": 20,
+      "verse_end": 20,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -199,10 +219,20 @@
     },
     {
       "verse_number": "22",
-      "text": "He who does not perceive the tastes at all or fails to perceive their true nature, in the absence of any disease of the mouth, is to be regarded by the wise as ripe for death.\n23 He who feels hot things to be cold, rough things to be smooth and soft things to be hard, or, having touched things feels them to be other than what they are, is to be regarded as approaching his death.",
+      "text": "He who does not perceive the tastes at all or fails to perceive their true nature, in the absence of any disease of the mouth, is to be regarded by the wise as ripe for death.",
       "section": "Fatal sensorial prognosis",
       "verse_start": 22,
       "verse_end": 22,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "23",
+      "text": "He who feels hot things to be cold, rough things to be smooth and soft things to be hard, or, having touched things feels them to be other than what they are, is to be regarded as approaching his death.",
+      "section": "Fatal sensorial prognosis",
+      "verse_start": 23,
+      "verse_end": 23,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -258,14 +288,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 25,
-  "word_count": 797,
+  "total_verses": 28,
+  "word_count": 794,
   "pages": [
     {
       "page": "-",
       "title": "Prognostics pertaining to senses (indriya)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083014.html",
-      "verses": 25
+      "verses": 28
     }
   ]
 }

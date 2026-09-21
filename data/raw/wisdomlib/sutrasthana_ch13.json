@@ -5,7 +5,7 @@
   "chapter_number": 13,
   "chapter_title": "Oleation Therapy (Sneha)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627523.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -128,12 +128,12 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "13",
-      "text": "-(1) The castor oil is pungent; hot, heavy and curative of vata and kapha. In combination with astringent, sweet and bitter substances, it also, cures pitta.",
+      "verse_number": "13-1",
+      "text": "The castor oil is pungent; hot, heavy and curative of vata and kapha. In combination with astringent, sweet and bitter substances, it also, cures pitta.",
       "section": "The Virtues of the Castor Oil",
       "verse_start": 13,
       "verse_end": 13,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -658,12 +658,12 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "81",
-      "text": "-(1). The emetic dose may be taken after resting for one day in this manner.",
+      "verse_number": "81-1",
+      "text": "The emetic dose may be taken after resting for one day in this manner.",
       "section": "The Regimen in Sedative Oleation",
       "verse_start": 81,
       "verse_end": 81,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -768,12 +768,12 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "91",
-      "text": "-(1). The pork-juice mixed with unctuous substances and combined with ghee and salt, taken twice a day diligently oleates a man soon.",
+      "verse_number": "91-1",
+      "text": "The pork-juice mixed with unctuous substances and combined with ghee and salt, taken twice a day diligently oleates a man soon.",
       "section": "The Regimen in Sedative Oleation",
       "verse_start": 91,
       "verse_end": 91,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -889,7 +889,7 @@
     }
   ],
   "total_verses": 88,
-  "word_count": 2864,
+  "word_count": 2861,
   "pages": [
     {
       "page": "-",

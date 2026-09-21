@@ -5,7 +5,7 @@
   "chapter_number": 3,
   "chapter_title": "The Measure of Depopulation through Epidemics (uddhvamsa-vimana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730010.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -19,10 +19,20 @@
     },
     {
       "verse_number": "2",
-      "text": "Thus declared the worshipful Atreya.\n3 The worshipful Punarvasu Atreya while on a peripatetic tour during the latter month of the hot season, attended by his entourage of disciples, through the wood lands skirting the Ganges near the capital city of Kampilya, in the populous zone of the country of Pancala, wherein resided the elite of the twice born communities, thus observed, addressing the disciple Agnivesha.",
+      "text": "Thus declared the worshipful Atreya.",
       "section": "",
       "verse_start": 2,
       "verse_end": 2,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "3",
+      "text": "The worshipful Punarvasu Atreya while on a peripatetic tour during the latter month of the hot season, attended by his entourage of disciples, through the wood lands skirting the Ganges near the capital city of Kampilya, in the populous zone of the country of Pancala, wherein resided the elite of the twice born communities, thus observed, addressing the disciple Agnivesha.",
+      "section": "",
+      "verse_start": 3,
+      "verse_end": 3,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -237,7 +247,7 @@
       "is_colophon": false,
       "verse_uncertain": false,
       "source_label": "29-1",
-      "label_note": "fixed by hand (manual_fixes.json item 007)",
+      "label_note": "fixed by hand (manual_fixes.json item 009)",
       "verse_inferred": false,
       "number_source": "manual"
     },
@@ -264,7 +274,7 @@
       "is_colophon": false,
       "verse_uncertain": false,
       "source_label": "29",
-      "label_note": "fixed by hand (manual_fixes.json item 008)",
+      "label_note": "fixed by hand (manual_fixes.json item 010)",
       "verse_inferred": false,
       "number_source": "manual"
     },
@@ -353,10 +363,20 @@
     },
     {
       "verse_number": "24",
-      "text": "Thereafter, the bodies of human beings failing to receive sustenance as before from the progressively deteriorating quality of food and exercise and afflicted by heat and wind, soon succumbed to the attacks of fevers and other diseases. Thus, there was a gradual decline in the life span enjoyed by successive generations Thereafter, in the second or Silver Age greed brought malice in its wake; malice led to falsehood; falsehood let loose lust, anger, vanity, hatred, cruelty, aggression, fear, affliction, grief, anxiety, distress and the like. Consequently in the second age, virtue found itself deprived of a quarter of its plenitude. From this quarterly loss in virtue, there followed a similar deterioration in the duration of the succeeding age and in the beneficent power of the Earth and the other elements. It is in consequence of this deterioration that there took place a corresponding deterioration in the sap, purity taste, potency, post-digestive effects, specific action and quality of herbs.\nHere are two verses again-\n25 In this manner righteousness dwindles in each succeeding age by one quarter and the proto-elements too suffer similar deterioration till eventually the world comes to dissolution.",
+      "text": "Thereafter, the bodies of human beings failing to receive sustenance as before from the progressively deteriorating quality of food and exercise and afflicted by heat and wind, soon succumbed to the attacks of fevers and other diseases. Thus, there was a gradual decline in the life span enjoyed by successive generations Thereafter, in the second or Silver Age greed brought malice in its wake; malice led to falsehood; falsehood let loose lust, anger, vanity, hatred, cruelty, aggression, fear, affliction, grief, anxiety, distress and the like. Consequently in the second age, virtue found itself deprived of a quarter of its plenitude. From this quarterly loss in virtue, there followed a similar deterioration in the duration of the succeeding age and in the beneficent power of the Earth and the other elements. It is in consequence of this deterioration that there took place a corresponding deterioration in the sap, purity taste, potency, post-digestive effects, specific action and quality of herbs.\nHere are two verses again-",
       "section": "The Decrease of virtue and life-span by a Quarter in each age",
       "verse_start": 24,
       "verse_end": 24,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "25",
+      "text": "In this manner righteousness dwindles in each succeeding age by one quarter and the proto-elements too suffer similar deterioration till eventually the world comes to dissolution.",
+      "section": "The Decrease of virtue and life-span by a Quarter in each age",
+      "verse_start": 25,
+      "verse_end": 25,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -423,10 +443,20 @@
     },
     {
       "verse_number": "32-32½",
-      "text": "When both types of action (destiny and effort) are of the best character then they make for long, happy and certain life; the reverse is the ease when both types of action are of the reverse character; when they are moderate, then the life too is moderate. Now listen to a further consideration.\n33-34 Thus, if destiny is weak, it admits of being overcome by effort; conversely, destiny that is powerful will render weak effort nugatory. Some people, observing only this last, rush to the conclusion that all life is predetermined.",
+      "text": "When both types of action (destiny and effort) are of the best character then they make for long, happy and certain life; the reverse is the ease when both types of action are of the reverse character; when they are moderate, then the life too is moderate. Now listen to a further consideration.",
       "section": "Determinate and indeterminate life-span",
       "verse_start": 32,
       "verse_end": 32,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "33-34",
+      "text": "Thus, if destiny is weak, it admits of being overcome by effort; conversely, destiny that is powerful will render weak effort nugatory. Some people, observing only this last, rush to the conclusion that all life is predetermined.",
+      "section": "Determinate and indeterminate life-span",
+      "verse_start": 33,
+      "verse_end": 34,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -662,14 +692,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 64,
-  "word_count": 3809,
+  "total_verses": 67,
+  "word_count": 3806,
   "pages": [
     {
       "page": "-",
       "title": "The Measure of Depopulation through Epidemics (uddhvamsa-vimana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730010.html",
-      "verses": 64
+      "verses": 67
     }
   ]
 }

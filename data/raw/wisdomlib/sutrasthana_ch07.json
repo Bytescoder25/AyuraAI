@@ -5,7 +5,7 @@
   "chapter_number": 7,
   "chapter_title": "Natural urges (vega) should not be suppressed",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627517.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -491,10 +491,20 @@
     },
     {
       "verse_number": "49",
-      "text": "Thus, the body-elements being restored to the normal state, susceptibility to disease disappears, the body-elements get aggrandized and the pace of age is slackened.\n50 Such is the procedure laid down for the prevention of the endogenous diseases. As regards the prevention of other types of diseases, we shall instruct separately.",
+      "text": "Thus, the body-elements being restored to the normal state, susceptibility to disease disappears, the body-elements get aggrandized and the pace of age is slackened.",
       "section": "The Method of Warding off Endogenous Diseases",
       "verse_start": 49,
       "verse_end": 49,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "50",
+      "text": "Such is the procedure laid down for the prevention of the endogenous diseases. As regards the prevention of other types of diseases, we shall instruct separately.",
+      "section": "The Method of Warding off Endogenous Diseases",
+      "verse_start": 50,
+      "verse_end": 50,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -650,14 +660,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 64,
-  "word_count": 1866,
+  "total_verses": 65,
+  "word_count": 1865,
   "pages": [
     {
       "page": "-",
       "title": "Natural urges (vega) should not be suppressed",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627517.html",
-      "verses": 64
+      "verses": 65
     }
   ]
 }

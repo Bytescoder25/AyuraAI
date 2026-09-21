@@ -5,7 +5,7 @@
   "chapter_number": 14,
   "chapter_title": "The Sudation Therapy (sveda)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627524.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -269,10 +269,20 @@
     },
     {
       "verse_number": "38",
-      "text": "If poultice is applied in the night it should be removed the next day, and if applied in the day, it should be removed the same night for preventing the irritation of the skin. The period of application of the poultice may be prolonged in the cold season.\n39 40. Mixed fomentation, hotbed sudation, steam-kettle sudation, affusion-sudation, bath-sudation, Jentaka or hot house sudation, stone bed sudation, trench sudation, cabin sudation, ground-bed sudation, pitcher-bed sudation, pit-sudation and under-bed sudation-these are the thirteen varieties of sudation procedure. I shall describe all of them in detail in due order.",
+      "text": "If poultice is applied in the night it should be removed the next day, and if applied in the day, it should be removed the same night for preventing the irritation of the skin. The period of application of the poultice may be prolonged in the cold season.",
       "section": "The Procedures of the Application and Removal of the Poultices",
       "verse_start": 38,
       "verse_end": 38,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "39-40",
+      "text": "Mixed fomentation, hotbed sudation, steam-kettle sudation, affusion-sudation, bath-sudation, Jentaka or hot house sudation, stone bed sudation, trench sudation, cabin sudation, ground-bed sudation, pitcher-bed sudation, pit-sudation and under-bed sudation-these are the thirteen varieties of sudation procedure. I shall describe all of them in detail in due order.",
+      "section": "The Thirteen Modes of Sudation Procedure (sveda)",
+      "verse_start": 39,
+      "verse_end": 40,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -509,10 +519,20 @@
     },
     {
       "verse_number": "64-64½",
-      "text": "Exercise, warm rooms, heavy clothing, hunger, excessive drinking, fear, wrath, plasters, war and sun-shine-these ten induce perspiration in a man without the agency of external fire.\n65 66. Thus have been described the two varieties of sudation (sveda), the one thermal and the other non-thermal. Sudation-local or general, moist or dry-and thus the three dyads have been fully expatiated upon.",
+      "text": "Exercise, warm rooms, heavy clothing, hunger, excessive drinking, fear, wrath, plasters, war and sun-shine-these ten induce perspiration in a man without the agency of external fire.",
       "section": "The Non-thermal Sudation",
       "verse_start": 64,
       "verse_end": 64,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "65-66",
+      "text": "Thus have been described the two varieties of sudation (sveda), the one thermal and the other non-thermal. Sudation-local or general, moist or dry-and thus the three dyads have been fully expatiated upon.",
+      "section": "The Regimen after Sudation (sveda)",
+      "verse_start": 65,
+      "verse_end": 66,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -568,14 +588,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 56,
-  "word_count": 2617,
+  "total_verses": 58,
+  "word_count": 2613,
   "pages": [
     {
       "page": "-",
       "title": "The Sudation Therapy (sveda)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627524.html",
-      "verses": 56
+      "verses": 58
     }
   ]
 }

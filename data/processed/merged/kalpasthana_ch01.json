@@ -1,0 +1,907 @@
+{
+  "sthana": "Kalpasthana",
+  "sthana_number": 7,
+  "chapter_number": 1,
+  "chapter_slug": "kalpasthana_ch01",
+  "chapter_title_english": "Pharmaceutical preparations of Madanaphala",
+  "chapter_title_english_alt": "The Pharmaceutics of the Emetic nut (madana-kalpa)",
+  "chapter_title_sanskrit": "Madana Kalpa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Madana_Kalpa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083062.html",
+    "wisdomlib_pages": [
+      {
+        "page": "a",
+        "title": "Introduction to the Kalpasthana",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083061.html",
+        "verses": 14
+      },
+      {
+        "page": "b",
+        "title": "The Pharmaceutics of the Emetic nut (madana-kalpa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083062.html",
+        "verses": 23
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "kalpasthana_ch01_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो मदनकल्पं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō madanakalpaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Madana Kalpa\" (Pharmaceutical preparations of Madana(phala)). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Pharmaceutics of the Emetic nut [madana-kalpa]'.\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Objective of Kalpa Sthana",
+      "sanskrit": "अथ खलु वमनविरेचनार्थं वमनविरेचनद्रव्याणां सुखोपभोगतमैः सहान्यैर्द्रव्यैर्विविधैः कल्पनार्थं भेदार्थं विभागार्थं चेत्यर्थः,तद्योगानां च क्रियाविधेः सुखोपायस्य सम्यगुपकल्पनार्थं कल्पस्थानमुपदेक्ष्यामोऽग्निवेश!॥३॥",
+      "transliteration": "atha khalu vamanavirēcanārthaṁ vamanavirēcanadravyāṇāṁ sukhōpabhōgatamaiḥsahānyairdravyairvividhaiḥ kalpanārthaṁ bhēdārthaṁ vibhāgārthaṁ cētyarthaḥ, tadyōgānāṁ cakriyāvidhēḥ sukhōpāyasya samyagupakalpanārthaṁ kalpasthānamupadēkṣyāmō'gnivēśa!॥3॥",
+      "transliteration_generated": false,
+      "english": "Now I shall expound the section on pharmaceuticals that deals with preparations of emetic and purgative drugs, describing combinations and administration of these formulations and simple methods for the purpose of emesis and purgation, Oh Agnivesha!",
+      "english_source": "carakaonline",
+      "english_alt": "It is indeed, O Agnivesha! for the following reasons that we expound the Section on Pharmaceutics [kalpa-sthana] namely, to describe the combination with various drags that render the preparation most pleasant to take for the purpose of emesis and purgation; to describe the classifications and dosage of these emetic and purgative drugs, as also to describe the easy and proper pharmaceutical procedures of these preparations.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Vamana (therapeutic emesis) and Virechana (therapeutic purgation)",
+      "sanskrit": "तत्र दोषहरणमूर्ध्वभागं वमनसञ्ज्ञकम्, अधोभागं विरेचनसञ्ज्ञकम्; उभयं वा शरीरमलविरेचनाद्विरेचनसञ्ज्ञां लभते॥४॥",
+      "transliteration": "tatra dōṣaharaṇamūrdhvabhāgaṁ Vamanasañjñakam, adhōbhāgaṁ virēcanasañjñakam; ubhayaṁ vāśarīramalavirēcanādvirēcanasañjñāṁ labhatē॥4॥",
+      "transliteration_generated": false,
+      "english": "Of all drugs, those that eliminate impurities from the upper part are known as emetics while those that act via the lower part are called purgatives. Or (broadly), both are collectively termed as evacuatives (or purgatives) because of their purging out excrement from the body.",
+      "english_source": "carakaonline",
+      "english_alt": "Of these the act or action of expelling the impurities through the upper channel is known as Emesis, while that of expelling the impurities through the lower channel is known as Purgation. Both being processes of cleansing the bodily impurities, they are known by the common term purgation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Pharmacodynamics of Vamana",
+      "sanskrit": "तत्रोष्ण-तीक्ष्ण-सूक्ष्म-व्यवायि-विकाशीन्यौषधानि स्ववीर्येण हृदयमुपेत्य धमनीरनुसृत्य स्थूलाणुस्रोतोभ्यः केवलं शरीरगतंदोषसङ्घातमाग्नेयत्वाद् विष्यन्दयन्ति, तैक्ष्ण्याद् विच्छिन्दन्ति, स विच्छिन्नः परिप्लवन् स्नेहभाविते कायेस्नेहाक्तभाजनस्थमिवक्षौद्रमसज्जन्नणुप्रवणभावादामाशयमागम्योदानप्रणुन्नोऽग्निवाय्वात्मकत्वादूर्ध्वभागप्रभावादौषधस्योर्ध्वमुत्क्षिप्यते,सलिलपृथिव्यात्मकत्वादधोभागप्रभावाच्चौषधस्याधः प्रवर्तते, उभयतश्चोभयगुणत्वात्।\nइति लक्षणोद्देशः॥५॥",
+      "transliteration": "tatrōṣṇa-tīkṣṇa-sūkṣma-vyavāyi-vikāśīnyauṣadhāni svavīryēṇa hr̥dayamupētya dhamanīranusr̥tya sthūlāṇusrōtōbhyaḥ kēvalaṁ śarīragataṁdōṣasaṅghātamāgnēyatvād viṣyandayanti, taikṣṇyād vicchindanti, sa vicchinnaḥ pariplavan snēhabhāvitē kāyē snēhāktabhājanasthamivakṣaudramasajjannaṇupravaṇabhāvādāmāśayamāgamyōdānapraṇunnō'\ngnivāyvātmakatvādūrdhvabhāgaprabhāvādauṣadhasyōrdhvamutkṣipyatē,salilapr̥thivyātmakatvādadhōbhāgaprabhāvāccauṣadhasyādhaḥ pravartatē, ubhayataścōbhayaguṇatvāt। iti lakṣaṇōddēśaḥ॥5॥",
+      "transliteration_generated": false,
+      "english": "The ushna, tikshna, sukshma, vyavayi and vikashi drugs, because of their vigorous ability in reaching the heart and circulating through the vessels, affect masses of impurity within the entire body, liquefying them and making them pass through large and small ducts (due to the fiery nature of such drugs) and detach them due to their sharpness. Consequently the detached masses left floating get ejected by udana (vayu). They get thrown upwards because of the natural composition of the drug with agni and vayu (Mahabhuta) and the specific potency (for emesis). When the natural composition of the drug predominates in jala and prithvi and there is specific potency (for purgation), it goes down. When both the above characters are combined it moves both ways. Thus the definition is said in brief.",
+      "english_source": "carakaonline",
+      "english_alt": "The drugs that are hot, acute, subtle, diffusive and anti spasmodic, reaching the heart by virtue of their potency, and circulating through the large and small blood vessels, pervade the entire body. They liquefy the accumulated, morbid matter therein by virtue of their fiery quality and break it up by their acuteness.\n\nThis morbid matter being thus broken up and floating in the body, that has undergone oleation procedure, remains detached in the body like honey kept in a pot smeared with ghee; and being drawn by its atomic affinity, it flows towards the gastrointestinal tract and getting propelled upwards by the Udana Vata, the morbid matter gets thrown upwards as a result of the fiery and the airy quality as well as by the upward flowing tendency of the drugs. Owing to the watery and earthy qualities and the downward flowing tendency of drugs, it purges downwards. Where both the qualities are combined, it purges both ways. Thus have been described 'The characteristics of the purgative drugs'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5-1",
+          "5"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 130
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "List of Drugs for Vamana and Virechana",
+      "sanskrit": "तत्र फल-जीमूतकेक्ष्वाकु-धामार्गव-कुटज-कृतवेधनानां, श्यामा-त्रिवृच्चतुरङ्गुल-तिल्वक-महावृक्ष-सप्तला-शङ्खिनी-दन्ती-द्रवन्तीनां च, नानाविधदेशकालसम्भवास्वाद-रस-वीर्य-विपाक-प्रभावग्रहणाद् देह-दोष-प्रकृति-वयो-बलाग्नि-भक्ति-सात्म्य-रोगावस्थादीनां नानाप्रभाववत्त्वाच्च, विचित्रगन्ध-वर्ण-रस-स्पर्शानामुपयोगसुखार्थमसङ्ख्येयसंयोगानामपि चसतां द्रव्याणां विकल्पमार्गोपदर्शनार्थं षड्विरेचनयोगशतानि व्याख्यास्यामः॥६॥",
+      "transliteration": "tatra phala-jīmūtakēkṣvāku-dhāmārgava-kuṭaja-kr̥tavēdhanānāṁ, śyāmā-trivr̥ccaturaṅgula-tilvaka-mahāvr̥kṣa-saptalā-śaṅkhinī-dantī-dravantīnāṁ ca, nānāvidhadēśakālasambhavāsvāda-rasa-vīrya-vipāka-prabhāvagrahaṇād dēha-dōṣa-prakr̥ti-vayō-balāgni-bhakti-sātmya-rōgāvasthādīnāṁnānāprabhāvavattvācca, vicitragandha-varṇa-rasa-sparśānāmupayōgasukhārthamasaṅkhyēyasaṁyōgānāmapi ca satāṁ dravyāṇāṁvikalpamārgōpadarśanārthaṁ ṣaḍvirēcanayōgaśatāni vyākhyāsyāmaḥ॥6॥",
+      "transliteration_generated": false,
+      "english": "Here I will describe six hundred evacuative formulations involving Madanaphala, jimuta, ikshvaku, dhamargava, kutaja and kritvedhana (all emetics); shyama, trivrita, chaturangula, tilvaka, mahavriksha, saptala, shankhini, danti - there are innumerable combinations of drugs due to variations in habitat, place and time; taste, Rasa, Virya, Vipaka and Prabhava (of drugs); in body, morbidity, constitution, age, strength, agni, inclination, suitability, states of disease etc. (of the patient) and in smell, color, taste and touch (of vehicles and subsidiary drugs) for easy administration.",
+      "english_source": "carakaonline",
+      "english_alt": "Taking into consideration that drugs differ with respect to land, season, source, flavor, taste, potency, post-digestive effect and specification, and also that men differ with respect to their body, morbid tendency, constitution, age, vitality, gastric fire, proclivities, homologation and stage of disease, we shall here describe Six hundred purgative preparations that are pleasant in their variety of smell, color, taste and touch; of drugs such as emetic nut, Bristly luffa, Bottle gourd, sponge gourd, kurchi, bitter luffa, black turpeth, turpeth, purging cassia, tilwaka, thorny milk-hedge plant, soap pod, clenolipis, red physic nut and physic nut, although the extent of the possible preparations from these drugs is innumerable.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 80
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "List of Drugs for Vamana and Virechana",
+      "sanskrit": "तानि तु द्रव्याणि देश-काल-गुण-भाजन-सम्पद्वीर्यबलाधानात् क्रियासमर्थतमानि भवन्ति॥७॥",
+      "transliteration": "tāni tu dravyāṇi dēśa-kāla-guṇa-bhājana-sampadvīryabalādhānāt kriyāsamarthatamāni bhavanti॥7॥",
+      "transliteration_generated": false,
+      "english": "These drugs are the most potent when they are exposed to the most suitable of place, time, properties and containers.",
+      "english_source": "carakaonline",
+      "english_alt": "These drugs become most effective in action by the richness of the factors of favourable place, season, quality of storage-vessels and the process of cynamization.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Three Types of Desha (regions or habitats)",
+      "sanskrit": "त्रिविधः खलु देशः- जाङ्गलः, आनूपः, साधारणश्चेति।\nतत्र जाङ्गलः पर्याकाशभूयिष्ठः, तरुभिरपि च कदर-खदिरासनाश्वकर्ण-धव-तिनिश-शल्लकी-साल-सोमवल्क-बदरी-तिन्दुकाश्वत्थ-वटामलकीवनगहनः, अनेकशमी-ककुभ-शिंशपाप्रायः, स्थिरशुष्कपवनबलविधूयमानप्रनृत्यत्तरुणविटपः,प्रततमृगतृष्णिकोपगूढतनुखरपरुषसिकताशर्कराबहुलः, लावतित्तिरिचकोरानुचरितभूमिभागः, वातपित्तबहुलः,स्थिरकठिनमनुष्यप्रायो ज्ञेयः, अथानूपो हिन्तालतमालनारिकेलकदलीवनगहनः, सरित्समुद्रपर्यन्तप्रायः, शिशिरपवनबहुलः,वञ्जुलवानीरोपशोभिततीराभिः सरिद्भिरुपगतभूमिभागः, क्षितिधरनिकुञ्जोपशोभितः, मन्दपवनानुवीजितक्षितिरुहगहनः,अनेकवनराजीपुष्पितवनगहनभूमिभागः, स्निग्धतरुप्रतानोपगूढः, हंस-चक्रवाक-बलाका-नन्दीमुख-पुण्डरीक-कादम्ब-मद्गु -भृङ्गराज-शतपत्र-मत्तकोकिलानुनादिततरुविटपः, सुकुमारपुरुषः, पवनकफप्रायो ज्ञेयः; अनयोरेवद्वयोर्देशयोर्वीरुद्वनस्पतिवानस्पत्यशकुनिमृगगणयुतः स्थिरसुकुमारबलवर्णसंहननोपपन्नसाधारणगुणयुक्तपुरुषःसाधारणो ज्ञेयः॥८॥",
+      "transliteration": "trividhaḥ khalu dēśaḥ- jāṅgalaḥ, ānūpaḥ, sādhāraṇaścēti।\ntatra jāṅgalaḥ paryākāśabhūyiṣṭhaḥ, tarubhirapi ca kadara-khadirāsanāśvakarṇa-dhava-tiniśa-śallakī-sāla-sōmavalka-badarī-tindukāśvattha-vaṭāmalakīvanagahanaḥ, anēkaśamī-kakubha-śiṁśapāprāyaḥ,sthiraśuṣkapavanabalavidhūyamānapranr̥tyattaruṇaviṭapaḥ, pratatamr̥gatr̥ṣṇikōpagūḍhatanukharaparuṣasikatāśarkarābahulaḥ, lāvatittiricakōrānucaritabhūmibhāgaḥ,vātapittabahulaḥ, sthirakaṭhinamanuṣyaprāyō jñēyaḥ, athānūpō hintālatamālanārikēlakadalīvanagahanaḥ,saritsamudraparyantaprāyaḥ, śiśirapavanabahulaḥ, vañjulavānīrōpaśōbhitatīrābhiḥsaridbhirupagatabhūmibhāgaḥ, kṣitidharanikuñjōpaśōbhitaḥ, mandapavanānuvījitakṣitiruhagahanaḥ,anēkavanarājīpuṣpitavanagahanabhūmibhāgaḥ, snigdhatarupratānōpagūḍhaḥ, haṁsa-cakravāka-balākā-nandīmukha-puṇḍarīka-kādamba-madgu -bhr̥ṅgarāja-śatapatra-mattakōkilānunāditataruviṭapaḥ, sukumārapuruṣaḥ, pavanakaphaprāyō jñēyaḥ; anayōrēvadvayōrdēśayōrvīrudvanaspativānaspatyaśakunimr̥gagaṇayutaḥsthirasukumārabalavarṇasaṁhananōpapannasādhāraṇaguṇayuktapuruṣaḥ sādhāraṇō jñēyaḥ॥8॥",
+      "transliteration_generated": false,
+      "english": "A region could be of three types - arid, marshy and medium/normal. Of these, the arid zone is primarily sparse. As regards plants, there are dense fruits of Kadara, Khadira, Asana, Aswakarna, Dhava, Tinisa, Sallaki, Sala, Somavalka, Badari, Tinduka, Asvaittha, Vata and Amalaki, predominance of Sami, Kakubha and Shimshipa, young (immature) plants that are firm, dry and those that, when shaken with severe winds, sway vigorously as if dancing. The land abounds in mirages, is thin, coarse, rough and abounds in sand and gravels. The region is inhabited by birds such as the common quail, partridge, chakora. The place abounds in vata and pitta and is inhabited mostly by firm and hard people.\nMarshy regions have dense forests of Hintala, Tamala,, coconut trees, and banana plants. These lands adjoin coasts of sea and rivers, abounding in cold breeze. The land is intercepted by water streams having Vanjula and Vanira (willow) plants on banks, adorned with hills and bowers, abounding in trees attended by mild breeze. The region is full of rows of flowered plants in abundance, embraced with amorous branches of trees resounding with coos of swan, Chakravaka, crane, Nandimukha, Pundanka, Kadamba, Madgu, Bhringaraja, Sataparna and the intoxicatingly sweet koyal. The region is typically inhabited by delicate people and is dominated by vata and kapha.\nA region is considered to be of medium or normal kind that has the combined characters of the above two in respect of plants, birds and animals and is inhabited by people firm, delicate, endowed with strength, complexion and compactness and other medium qualities.",
+      "english_source": "carakaonline",
+      "english_alt": "'Place or clime' is of three kinds-Jangala (arid) land, wet-land and ordinary laud. Of them the Jangala land is that which is abounding in open space. It contains dense forests of gum arabic tree, catechu tree, spinous kino tree, sal, crane tree, oojein tree, Indian olibenum [olibanum?], Indian sal, small jujube, false mangosteen, holy fig, banyan and emblic myrobalan. There grow the Shami, Arjuna and rose wood trees in large number. There, the young branches dance swayed by the force of continuous dry winds; it abounds in thin, rough and hard hand and gravel hidden often by the sight of mirages. It is inhabited by quails, partridges and Cakora birds. There the Vata and Pitta humors are in predominance and people are well-knit and hardy.\n\nThe wet-land is that which contains dense forests and marshes, date plants, Tamala, coconuts and plantain trees, which is generally bounded by rivers or the sea, where cold winds blow greatly, which is in the neighbourhood of rivers whose banks are rendered beautiful by reeds and rush, which is abounding in hills covered with creeping shrubs, where clusters of trees wave to gentle breezes, which contains many forests of blooming rows of trees, which is covered with densely grown trees and creepers, where the branches of trees are echoing to the cries of birds like the swan, the Cakravaka, the crane, the Nandimukha, the Pundarika, the Kadamba, the Madgu, the Bhringaraja, the Shatapatra and the inebriate cukoo, and where the people are delicate in looks and of Vata and Kapha constitutions generally.\n\nThat place should be known as ordinary country which contains the trees, herbs and shrubs, birds and hearts of both the aforesaid types of land, which is inhabited by people endowed with firmness, delicacy, strength, color, well-knit frames and average qualities.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8-1",
+          "8-2",
+          "8"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 259
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Characteristics of a Suitable Desha for Medicinal Plants",
+      "sanskrit": "तत्र देशे साधारणे जाङ्गले वा यथाकालं शिशिरातपपवनसलिलसेविते समे शुचौ प्रदक्षिणोदके श्मशान-चैत्य-देवयजनागार-सभा-श्वभ्राराम-वल्मीकोषरविरहिते कुशरोहिषास्तीर्णे स्निग्धकृष्णमधुरमृत्तिके सुवर्णवर्णमधुरमृत्तिके वामृदावफालकृष्टेऽनुपहतेऽन्यैर्बलवत्तरैर्द्रुमैरौषधानि जातानि प्रशस्यन्ते॥९॥",
+      "transliteration": "tatra dēśē sādhāraṇē jāṅgalē vā yathākālaṁ śiśirātapapavanasalilasēvitē samē śucau pradakṣiṇōdakēśmaśāna-caitya-dēvayajanāgāra-sabhā-śvabhrārāma-valmīkōṣaravirahitē kuśarōhiṣāstīrṇēsnigdhakr̥ṣṇamadhuramr̥ttikē suvarṇavarṇamadhuramr̥ttikē vāmr̥dāvaphālakr̥ṣṭē'nupahatē'nyairbalavattarairdrumairauṣadhāni jātāni praśasyantē॥9।",
+      "transliteration_generated": false,
+      "english": "Medicinal plants grown in medium or arid zones, nourished timely with cold, sun (heat), air and water, even, clean, with facilities of water, except cremation ground, sacred place, temple, meeting place, ditch, orchard, ant-hills and barren land, covered with kusha and rohisha plants, having unctuous, black, sweet or golden sweet soil, soft, unploughed,and unaffected by other stronger plants are recommended (for us).",
+      "english_source": "carakaonline",
+      "english_alt": "Of them the herbs that grow in the ordinary or Jangala land, which are subject to normal seasonal cold, sun, wind and rain, which have grown on level and clean ground with water on its right side, where the burial ground, sacred tombs, places of sacrifice to gods, place of assembly, pits, pleasure gar dens, and ant-hills and saline soils are not in the neighbourhood, where the sacred and the ginger grasses grow, whose earth is black and sweet or golden and sweet, which has not been ploughed up or in any way damaged or devastated by strong trees growing over it, the drugs growing in such land are commended as good.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 62
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Method of Collection of Medicinal Plants",
+      "sanskrit": "तत्र यानि कालजातान्युपागतसम्पूर्णप्रमाण-रसवीर्य-गन्धानि कालातपाग्निसलिलपवनजन्तुभिरनुपहतगन्ध-वर्ण-रस-स्पर्श-प्रभावाणि प्रत्यग्राण्युदीच्यां दिशि स्थितानि; तेषां शाखापलाशमचिरप्ररूढं वर्षावसन्तयोर्ग्राह्यं, ग्रीष्मे मूलानि शिशिरे वाशीर्णप्ररूढपर्णानां, शरदि त्वक्कन्दक्षीराणि, हेमन्ते साराणि, यथर्तु पुष्पफलमिति; मङ्गलाचारः कल्याणवृत्तः शुचिःशुक्लवासाः सम्पूज्य देवता अश्विनौ गोब्राह्मणांश्च कृतोपवासः प्राङ्मुख उदङ्मुखो वा गृह्णीयात्॥१०॥",
+      "transliteration": "tatra yāni kālajātānyupāgatasampūrṇapramāṇa-rasavīrya-gandhāni kālātapāgnisalilapavanajantubhiranupahatagandha-varṇa-rasa-sparśa-prabhāvāṇi pratyagrāṇyudīcyāṁdiśi sthitāni; tēṣāṁ śākhāpalāśamaciraprarūḍhaṁ varṣāvasantayōrgrāhyaṁ, grīṣmē mūlāni śiśirē vāśīrṇaprarūḍhaparṇānāṁ, śaradi tvakkandakṣīrāṇi, hēmantē sārāṇ,yathartu puṣpaphalamiti;maṅgalācāraḥ kalyāṇavr̥ttaḥ śuciḥ śuklavāsāḥ sampūjya dēvatā aśvinau gōbrāhmaṇāṁśca kr̥tōpavāsaḥprāṅmukha udaṅmukhō vā gr̥hṇīyāt॥10॥",
+      "transliteration_generated": false,
+      "english": "Of all medicinal plants, those that are grown in time (proper season), grow mature with taste, potency and smell; have smell, color, taste, touch and efficacy unaffected by time, sun, fire, water, air and organisms, are fresh and situated in northern direction (should be collected). Their branches and leaves should be collected in rainy seasons and when those plants are fully matured; bark, tubers and latex should be collected in autumn; heartwood in early winter and flowers and fruits according to their season. These should be collected by one with auspicious behavior, benevolent conduct, cleanliness and white dress after worshiping, observing fast and facing toward east or north.",
+      "english_source": "carakaonline",
+      "english_alt": "Of them, such drugs should be culled as were put forth in their proper season and have attained their fullness of growth, taste, potency and smell, whose smell, color, taste, touch aud specific action have not been impaired by season, sun-heat, fire, water, wind or insects and which are fully mature and growing on the northern side. Of them again the branches and leaves which have recently grown should be gathered between the rainy seasoned the spring. The roots should be gathered in the summer or in the winter, from trees whose ripened leaves have been shed; the bark, bulb and milk of plants in the autumn and the pith at the end of autumn (Hemanta), and the flowers and fruit in their proper season. After performing auspicious rites, living a pure life, having performed the purificatory bath, wearing white raiment, having worshipped the gods, the Ashwin twins, the cows and Brahmanas, having observed a fast and facing the east or the north, one should cull these drugs.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 108
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Method of Storage",
+      "sanskrit": "गृहीत्वा चानुरूपगुणवद्भाजनस्थान्यागारेषू प्रागुदग्द्वारेषु निवातप्रवातैकदेशेषु नित्यपुष्पोपहारबलिकर्मवत्सु, अग्नि-सलिलोपस्वेद-धूम-रजो-मूषक-चतुष्पदामनभिगमनीयानि स्ववच्छन्नानि शिक्येष्वासज्य स्थापयेत्॥११॥",
+      "transliteration": "gr̥hītvā cānurūpaguṇavadbhājanasthānyāgārēṣū prāgudagdvārēṣu nivātapravātaikadēśēṣunityapuṣpōpahārabalikarmavatsu, agni-salilōpasvēda-dhūma-rajō-mūṣaka-catuṣpadāmanabhigamanīyānisvavacchannāni śikyēṣvāsajya sthāpayēt॥11॥",
+      "transliteration_generated": false,
+      "english": "After collecting the plant extracts, they should be kept in suitable containers and stored in rooms facing eastward or northward, devoid of wind but well ventilated, and daily ritualized with offering of flower and other things, holding them up in a swing of rope well-covered and making them unapproachable for fire, water, humidity, smoke, dust, rats and quadrupeds.",
+      "english_source": "carakaonline",
+      "english_alt": "Having thus been culled and placed in suitable vessels, they should be stored in houses with doors opening to the east or the north, in a room which is windless except for one window, in a house where every day flower-offering and sacrifice are observed and which is proof against fire, water, moisture, smoke, dust, mice and quadrupeds. The vessel should be well covered and kept securely tied in swings.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 58
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Administration per Dosha Dominance",
+      "sanskrit": "तानि च यथादोषं प्रयुञ्जीत सुरा-सौवीरक-तुषोदक-मैरेय-मेदक-धान्याम्ल -फलाम्ल-दध्यम्लादिभिर्वाते, मृद्वीकामलक -मधु-मधुक-परूषक-फाणितक्षीरादिभिः पित्ते, श्लेष्मणि तु मधु-मूत्र-कषायादिभिर्भावितान्यालोडितानि च; इत्युद्देशः।\nतं विस्तरेण द्रव्य-देह-दोष-सात्म्यादीनि प्रविभज्य व्याख्यास्यामः॥१२॥",
+      "transliteration": "tāni ca yathādōṣaṁ prayuñjīta surā-sauvīraka-tuṣōdaka-mairēya-mēdaka-dhānyāmla -phalāmla-dadhyamlādibhirvātē, mr̥dvīkāmalaka -madhu-madhuka-parūṣaka-phāṇitakṣīrādibhiḥ pittē, ślēṣmaṇi tumadhu-mūtra- kaṣāyādibhirbhāvitānyālōḍitāni ca; ityuddēśaḥ। taṁ vistarēṇa dravya-dēha-dōṣa-sātmyādīni pravibhajya vyākhyāsyāmaḥ॥12॥",
+      "transliteration_generated": false,
+      "english": "These (drugs) should be administered according to the relevant dosha, with an appropriate vehicle/medium such as wine, Sauviraka, Tusodaka, Maireya, Medaka, Dhanyamla, Phalamla, sour curd, etc. in vata; grapes, Amalaka, honey, Madhuka, Parusaka, Phanita, milk etc. in pitta and in kapha impregnated with or dissolved in honey, urine and decoction etc. This is in a nutshell. This will be explained further in details according to drugs, body, morbidity, suitability etc.",
+      "english_source": "carakaonline",
+      "english_alt": "These should be administered according to the morbid humor. They should be given with Sura, Sauviraka, Tushodaka, Maireya and Medaka wines, sour-gruel, sour fruit-juice, sour curds etc., in condition of Vata; in condition of Pitta with grape, emblic myrobalans, honey, liquorice, sweet falsah, liquid gur, milk etc.; and in condition of Kapha, they should be impregnated and mixed with honey, cow's urine and decoctions curative of Kapha etc. Thus, has the subject been described in brief.\n\nThe same, shall we now describe in extenso, under the divisions of drugs, constitution, morbidity homologation etc.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12-1",
+          "12"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 70
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Administration of Madanaphala",
+      "sanskrit": "वमनद्रव्याणां मदनफलानि श्रेष्ठतमान्याचक्षते, अनपायित्वात्।\nतानि वसन्तग्रीष्मयोरन्तरे [पुष्याश्वयुग्भ्यां मृगशिरसा वा गृह्णीयान्मैत्रे मुहूर्ते।\nयानि पक्वान्यकाणान्यहरितानि पाण्डून्यक्रिमीण्यपूतीन्यजन्तुजग्धान्यह्रस्वानि; तानि प्रमृज्य, कुशपुटे बद्ध्वा,गोमयेनालिप्य, यवतु(बु)षमाषशालिकुलत्थमुद्गपलानामन्यतमे निदध्यादष्टरात्रम्।\nअत ऊर्ध्वं मृदूभूतानि मध्विष्टगन्धान्युद्धृत्य शोषयेत्।\nसुशुष्काणां फलपिप्पलीरुद्धरेत् ।\nतासां घृतदधिमधुपललविमृदितानां पुनः शुष्काणां नवं कलशं सुप्रमृष्टवालुकमरजस्कमाकण्ठं पूरयित्वा स्ववच्छन्नं स्वनुगुप्तंशिक्येष्वासज्य सम्यक् स्थापयेत्॥१३॥",
+      "transliteration": "vamanadravyāṇāṁ madanaphalāni śrēṣṭhatamānyācakṣatē, anapāyitvāt।\ntāni vasantagrīṣmayōrantarē puṣyāśvayugbhyāṁ mr̥gaśirasā vā gr̥hṇīyānmaitrē muhūrtē।\nyāni pakvānyakāṇānyaharitāni pāṇḍūnyakrimīṇyapūtīnyajantujagdhānyahrasvāni; tāni pramr̥jya,kuśapuṭē baddhvā, gōmayēnālipya, yavatu(bu)ṣamāṣaśālikulatthamudgapalānāmanyatamē nidadhyādaṣṭarātram। ata ūrdhvaṁ mr̥dūbhūtāni madhviṣṭagandhānyuddhr̥tya śōṣayēt।\nsuśuṣkāṇāṁ phalapippalīruddharēt ।\ntāsāṁ ghr̥tadadhimadhupalalavimr̥ditānāṁ punaḥ śuṣkāṇāṁ navaṁ kalaśaṁsupramr̥ṣṭavālukamarajaskamākaṇṭhaṁ pūrayitvā svavacchannaṁ svanuguptaṁ śikyēṣvāsajya samyaksthāpayēt॥13॥",
+      "transliteration_generated": false,
+      "english": "Of all the emetic drugs, Madana fruits are regarded as the best ones because they are free from complications. These should be collected during the period of transition between spring and summer in Pusya, Aswini or Mrigasiras constellation and Maitra Muhurta. Those which are ripe, undamaged, non-green, of pale color, free organisms, under-composed, uneaten by animals, not too small (immature) should be taken. Having been washed, wrapped within Kusa grass and pasted with fresh cow-dung they should be stored for eight days in the heap of one of the following-barley husk, black gram, Sali rice, horse gram and green gram. Thereafter when they are softened and develop good honey-like aroma they should be taken out and dried (in the sun). When they are well-dried, their pepper-like seeds should be mixed gently with ghee, curd, honey and sesamum paste and again dried. Finally they should be filled up in a new earthen pitcher, well-cleaned and dustless, up to neck and placed well on a swing of rope well-covered and well-protected.\nMadanaphala Fruits | Madanaphala Randia\nMadanaphala Fruits | Madanaphala covered with hay\nMadanaphala covered with cow-dung | Processed for eight nights\nProcessed for eight nights | Processed for eight nights",
+      "english_source": "carakaonline",
+      "english_alt": "The emetic nut [madana] is regarded as the best of emetic drugs as its administration is attended with no risks. It should be culled between the spring and the summer under the constellation of Pushya, Ashvini twins, or the Mrgashirsha during the auspicious hour of the Maitra Muhurta.\n\nSuch of the fruits as are ripe, as are not perforated, as are not green but are yellowish, as are neither touched by worms, nor rotten nor bitten by insects, nor small in size should be gathered, cleansed and bundled up in sacred grass, smeared with cow-dung and kept for eight nights in a heap of barley husk, black gram, rice, horse gram or green gram.\n\nAfterwards, when they have become soft, sweet and pleasant-smelling, they should be taken and dried. When they are well dried, their seeds should be taken out. They should be crushed with ghee, curds, honey and til-paste and dried again. Then they should be filled to the neck in a new pot which is clean and free from sand or dust, well closed with a lid, well protected and placed securely in a swing.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13-1",
+          "13-2",
+          "13"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 199
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Procedure of Vamana",
+      "sanskrit": "अथ च्छर्दनीयमातुरं द्व्यहं त्र्यहं वा स्नेहस्वेदोपपन्नं श्वश्छर्दयितव्यमिति ग्राम्यानूपौदकमांसरस-क्षीर-दधि-माष-तिल-शाकादिभिः समुत्क्लेशितश्लेष्माणं व्युषितं जीर्णाहारं पूर्वाह्णे कृतबलिहोममङ्गलप्रायश्चित्तं निरन्नमनतिस्निग्धं यवाग्वाघृतमात्रां पीतवन्तं, तासां फलपिप्पलीनामन्तर्नखमुष्टिं यावद्वा साधु मन्येत जर्जरीकृत्य यष्टिमधुकषायेण कोविदार-कर्बुदार-नीप-विदुल-बिम्बी-शणपुष्पी-सदापुष्पी-प्रत्यक्पुष्पीकषायाणामन्यतमेन वा रात्रिमुषितं विमृद्य पूतं मधुसैन्धवयुक्तंसुखोष्णं कृत्वा पूर्णं शरावं मन्त्रेणानेनाभिमन्त्रयेत्- 'ॐ ब्रह्मदक्षाश्विरुद्रेन्द्रभूचन्द्रार्कानिलानलाः। ऋषयः सौषधिग्रामा भूतसङ्घाश्च पान्तु ते।\nरसायनमिवर्षीणां देवानाममृतं यथा। सुधेवोत्तमनागानां भैषज्यमिदमस्तु ते'।\nइत्येवमभिमन्त्र्योदङ्मुखं प्राङ्मुखं वाऽऽतुरं पाययेच्छ्लेष्मज्वरगुल्मप्रतिश्यायार्तं विशेषेण पुनः पुनरापित्तागमनात्, तेन साधुवमति; हीनवेगं तु पिप्पल्यामलक-सर्षप-वचाकल्कलवणोष्णोदकैः पुनः पुनः प्रवर्तयेदापित्तदर्शनात्।\nइत्येष सर्वश्छर्दनयोगविधिः॥१४॥",
+      "transliteration": "atha cchardanīyamāturaṁ dvyahaṁ tryahaṁ vā snēhasvēdōpapannaṁ śvaśchardayitavyamitigrāmyānūpaudakamāṁsarasa-kṣīra-dadhi-māṣa-tila-śākādibhiḥ samutklēśitaślēṣmāṇaṁ vyuṣitaṁjīrṇāhāraṁ pūrvāhṇē kr̥tabalihōmamaṅgalaprāyaścittaṁ nirannamanatisnigdhaṁ yavāgvā ghr̥tamātrāṁpītavantaṁ, tāsāṁ phalapippalīnāmantarnakhamuṣṭiṁ yāvadvā sādhu manyēta jarjarīkr̥tyayaṣṭimadhukaṣāyēṇa kōvidāra-karbudāra-nīpa-vidula-bimbī-śaṇapuṣpī-sadāpuṣpī-pratyakpuṣpī-kaṣāyāṇāmanyatamēna vā rātrimuṣitaṁ vimr̥dya pūtaṁ madhusaindhavayuktaṁ sukhōṣṇaṁ kr̥tvā pūrṇaṁśarāvaṁ mantrēṇānēnābhimantrayēt-\n'ōṁ brahmadakṣāśvirudrēndrabhūcandrārkānilānalāḥ।\nr̥ṣayaḥ sauṣadhigrāmā bhūtasaṅghāśca pāntu tē।\nrasāyanamivarṣīṇāṁ dēvānāmamr̥taṁ yathā।\nsudhēvōttamanāgānāṁ bhaiṣajyamidamastu tē'।\nityēvamabhimantryōdaṅmukhaṁ prāṅmukhaṁ vāturaṁ pāyayēcchlēṣmajvaragulmapratiśyāyārtaṁviśēṣēṇa punaḥ punarāpittāgamanāt, tēna sādhu vamati; hīnavēgaṁ tu pippalyāmalaka-sarṣapa-vacākalkalavaṇōṣṇōdakaiḥ punaḥ punaḥ pravartayēdāpittadarśanāt।\nityēṣa sarvaśchardanayōgavidhiḥ॥14॥",
+      "transliteration_generated": false,
+      "english": "The patient, the subject of emesis, having been administered with unction and sudation for two or three days, should be fed with meat soups of domestic, marshy and aquatic animals, milk, curd, black gram, sesamum, vegetable etc. in the night prior to emesis, in order to excite kapha. Next day when the previous food is digested, in the forenoon, after performing offering, oblations, auspicious and expiatory rites, he should take a dose of ghee along with gruel (on an empty stomach) that may not be very smooth or greasy. The physician should take one closed fist sized dosage of seeds of Madanaphala, pound them and impregnate them with a decoction of Yastimadhu or one of these-Kovidara, Karbudara, Nipa, Vidula, Bimbi, Sanapuspi and Prayakpuspi-for the whole (previous) night. In the morning, this mix should be pressed and filtered, added with honey and rock salt and heated slightly. The cup filled with the drug should be enchanted with the following hymn:-\n\"Brahma, Daksa, Asvina, Rudra, Indra, Earth, Moon, Sun, Air, Fire, Sages, medicinal plants and multitude of creatures may protect you.This drug may prove for you as Rasayana for the sages, nectar for the gods and ambrosia for the best among serpents.\"\nAfter enchanting thus, the physician should administer the drug to the patient facing northward or eastward particularly suffering from kaphaja fever, gulma and coryza time and again until bile begins to come out. Thus he vomits well. If the urges are deficient, they should be moved by administering paste of Pippali, Amalaka, Sarsapa, Vacha and salt dissolved in hot water frequently till bile is seen. This is the entire method of administration of emetic drugs.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient to whom emesis is to be administered should be subjected to to the oleation and sudation procedures for two or three days. His Kapha should then be roused up the day previous to the administration of emesis, by a diet of the meat-juice of domestic wet-land and aquatic creatures, milk, curds, black gram, til, vegetables etc. In the morning, when the food taken in the previous night has been fully digested and the Kapha has been well precipitated, after he has performed sacrifice, poured libation of ghee into the fire, done auspicious and purificatory rites and has taken a potion of barley soup mixed slightly with unctuous articles along with a dose of ghee and without taking any solid diet, he should be given the emetic potion in the following manner. Take a fistful of the emetic nut seeds and crushing them as much as is necessary for the purpose, soak them in the decoction of liquorice, variegated mountain ebony, white mountain ebony, cadamba, hijjal tree, scarlet-fruit gourd flax hemp, mudar, or rough chaff tree. It should be kept overnight; it should then be rubbed and strained, mixed with honey and rock salt, warmed to a genial degree and filled in a measure pot with the following holy verse chanted over it: \"Om, may Brahma, Daksha, Ashvins, Rudra, Indra, the Earth, the Moon, the Sun, the gods of the wind, the fire, the sages, the host of drugs and all living creat [? beings?] protect thee. Even as the vitalizers are to the sages, and ambrosia to the gods, as nectar is to the best of the Nagas, so may this medicine be unto thee'. Having thus sanctified the potion, the patient with his face turned to the east or the north must be made to drink again and again and vomit until the bile is seen to come out especially in persons afflicted with fever of the Kapha type, Gulma or coryza. This is the proper method of the procedure of Emesis.\n\nIf the urge be weak in the patient, it should be augmented by repeated administration of the paste of long pepper, emblic myrobalan, rape-seed and sweet flag as also rock salt and hot water until the appearance of bile in the vomit. This is the method of administration of all kinds of emetic preparations.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14-1",
+          "14"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 275
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Procedure of Vamana",
+      "sanskrit": "सर्वेषु तु मधुसैन्धवं कफविलयनच्छेदार्थं वमनेषु विदध्यात्।\nन चोष्णविरोधो मधुनश्छर्दनयोगयुक्तस्य, अविपक्वप्रत्यागमनाद्दोषनिर्हरणाच्च॥१५॥",
+      "transliteration": "sarvēṣu tu madhusaindhavaṁ kaphavilayanacchēdārthaṁ vamanēṣu vidadhyāt।\nna cōṣṇavirōdhō madhunaśchardanayōgayuktasya, avipakvapratyāgamanāddōṣanirharaṇācca॥15॥",
+      "transliteration_generated": false,
+      "english": "In all emetic formulations, honey and rock salt should be added for liquefying kapha (mucus). There is no adverse reaction of honey to heat when added to an emetic formulation as it returns back without digestion and helps in the elimination of impurity.",
+      "english_source": "carakaonline",
+      "english_alt": "In all emetic preparations, honey and rock-salt must be added in order to liquefy and segregate the Kapha in the body. The honey used in emetic preparations does not become incompatible with heat, as it is thrown out undigested and as it helps the elimination of the morbid matter,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Various Pharmaceutical Preparations of Madanaphala",
+      "sanskrit": "फलपिप्पलीनां द्वौ द्वौ भागौ कोविदारादिकषायेण त्रिःसप्तकृत्वः स्रावयेत्, तेन रसेन तृतीयं भागं पिष्ट्वा मात्रांहरीतकीभिर्बिभीतकैरामलैर्वा तुल्यां वर्तयेत्, तासामेकां द्वे वा पूर्वोक्तानां कषायाणामन्यतमस्याञ्जलिमात्रेण विमृद्यबलवच्छ्लेष्मप्रसेकग्रन्थिज्वरोदरारुचिषु पाययेदिति समानं पूर्वेण॥१६॥",
+      "transliteration": "phalapippalīnāṁ dvau dvau bhāgau kōvidārādikaṣāyēṇa triḥsaptakr̥tvaḥ srāvayēt, tēna rasēna tr̥tīyaṁbhāgaṁ piṣṭvā mātrāṁ harītakībhirbibhītakairāmalairvā tulyāṁ vartayēt, tāsāmēkāṁ dvē vā pūrvōktānāṁkaṣāyāṇāmanyatamasyāñjalimātrēṇa vimr̥dya balavacchlēṣmaprasēkagranthijvarōdarāruciṣu pāyayēditisamānaṁ pūrvēṇa॥16॥",
+      "transliteration_generated": false,
+      "english": "Two parts of the seeds of Madanphala should be washed with the decoction of Kovidara etc. twenty one times. With this liquid the third part of the same (seeds) should be pounded and made into doses equal to (the fruits) of Haritaki, Bibhitaka or Amalaka. Of them one or two doses after having been impregnated with one of the above decoctions in quantity of 160 ml. should be administered in cases of severe salivation, glands, fever, Udara and anorexia. Other things as above.",
+      "english_source": "carakaonline",
+      "english_alt": "Take two out of three parts of emetic nut seeds and six times the quantity of the decoction of the variegated mountain ebony and other drugs. and soak it and strain twenty-one times. Then take the remaining one part of the emetic nut seeds and reducing it to paste with the above decoction, make boluses of it of the size of the chebulic, beleric or emblic myrobalan. One or two of these pills rubbed well with 16 tolas of the decoction of any of the drugs of the variegated mountain ebony group, should be administered as potion in severe condition of excessive discharge of mucus from the mouth, tumors, fever, abdominal disease and anorexia. The rest of the procedure is as described before.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 83
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Various Pharmaceutical Preparations of Madanaphala",
+      "sanskrit": "फलपिप्पलीक्षीरं, तेन वा क्षीरयवागूमधोभागे रक्तपित्ते हृद्दाहे च; तज्जस्य वा दध्न उत्तरकं कफच्छर्दितमकप्रसेकेषु; तस्यवा पयसः शीतस्य सन्तानिकाञ्जलिं पित्ते प्रकुपिते उरःकण्ठहृदये च तनुकफोपदिग्धे, इति समानं पूर्वेण॥१७॥",
+      "transliteration": "phalapippalīkṣīraṁ, tēna vā kṣīrayavāgūmadhōbhāgē raktapittē hr̥ddāhē ca; tajjasya vā dadhna uttarakaṁkaphaccharditamakaprasēkēṣu; tasya vā payasaḥ śītasya santānikāñjaliṁ pittē prakupitēuraḥkaṇṭhahr̥dayē ca tanukaphōpadigdhē, iti samānaṁ pūrvēṇa॥17॥",
+      "transliteration_generated": false,
+      "english": "Milk boiled with Madanaphala seeds and gruel prepared with this milk are given in cases of downward internal haemorrhage and burning sensation in cardiac region.\nThe supernatant fatty layer of curd prepared from the above milk is useful in kaphaja vomiting, bronchial asthma and salivation.\nThe supernatant fatty layer of the above milk when cold is given in the dose of 160 gm. in vitiation of pitta in chest, throat and cardiac region along with coating of thin kapha. Other things as above.",
+      "english_source": "carakaonline",
+      "english_alt": "The milk prepared with the emetic nut seeds or the milk-gruel prepared with that milk is beneficial in hemothermia affecting the lower region of the body, and heart-burn. The supernatant part of the curds made from that milk is beneficial in vomiting due to Kapha, asthma and ptyalism. The top part of the milk prepared with emetic nut and cooled, is beneficial in the provocation of Pitta wherein the chest, throat and the stomach are coated with a thin layer of mucus. The rest of the procedure is as described before.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 83
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Various Pharmaceutical Preparations of Madanaphala",
+      "sanskrit": "फलपिप्पलीशृतक्षीरान्नवनीतमुत्पन्नं फलादिकल्ककषायसिद्धं कफाभिभूताग्निं विशुष्यद्देहं च मात्रया पाययेदिति समानंपूर्वेण॥१८॥",
+      "transliteration": "phalapippalīśr̥takṣīrānnavanītamutpannaṁ phalādikalkakaṣāyasiddhaṁ kaphābhibhūtāgniṁviśuṣyaddēhaṁ\nca mātrayā pāyayēditi samānaṁ pūrvēṇa॥18॥",
+      "transliteration_generated": false,
+      "english": "Butter formed from the milk boiled with Madanaphala seeds and processed with the paste and the decoction of Madanaphala etc. should be administered in proper dose to the patients whose agni is subdued by kapha and body is being dried up. Other things are as above.",
+      "english_source": "carakaonline",
+      "english_alt": "The fresh butter formed from milk prepared with emetic nut seeds, should be prepared with the decoction and paste of the drugs of the emetic nut group, and be given as potion in conditions of the gastric fire being over-powered by Kapha, and in dehydrated condition of the body. The rest of the procedure is as described before.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Various Pharmaceutical Preparations of Madanaphala",
+      "sanskrit": "फलपिप्पलीनां फलादिकषायेण त्रिःसप्तकृत्वः सुपरिभावितेन पुष्परजःप्रकाशेन चूर्णेन सरसि सञ्जातं बृहत्सरोरुहंसायाह्नेऽवचूर्णयेत्, तद्रात्रिव्युषितं प्रभाते पुनरवचूर्णितमुद्धृत्य हरिद्राकृसरक्षीरयवागूनामन्यतमंसैन्धवगुडफाणितयुक्तमाकण्ठं पीतवन्तमाघ्रापयेत् सुकुमारमुत्क्लिष्टपित्तकफमौषधद्वेषिणमिति समानं पूर्वेण॥१९॥",
+      "transliteration": "phalapippalīnāṁ phalādikaṣāyēṇa triḥsaptakr̥tvaḥ suparibhāvitēna puṣparajaḥprakāśēna cūrṇēna sarasisañjātaṁ br̥hatsarōruhaṁ sāyāhnē'vacūrṇayēt, tadrātrivyuṣitaṁ prabhātē punaravacūrṇitamuddhr̥tyaharidrākr̥sarakṣīrayavāgūnāmanyatamaṁ saindhavaguḍaphāṇitayuktamākaṇṭhaṁ pītavantamāghrāpayētsukumāramutkliṣṭapittakaphamauṣadhadvēṣiṇamiti samānaṁ pūrvēṇa॥19॥",
+      "transliteration_generated": false,
+      "english": "Pollen- like powder of Madanaphala seeds made after impregnating it twenty one times with decoction of Madanaphala etc. should be cast on a big lotus flower in evening. In the next morning the flower should be plucked and then powdered with the drug. It should be given for inhalation to the patient who is delicate and averse to drugs and has excited pitta and kapha after he has taken meal of Haridrakrsara or Ksira-Yavagu (gruel prepared with milk) added with rock salt, jaggery and treacle till satiation. Other things are as above.",
+      "english_source": "carakaonline",
+      "english_alt": "The emetic nut should be impregnated twenty-one times in the decoction of the drugs of the emetic nut group and then reduced to a fins powder resembling the pollen of flowers. This powder should be sprinkled on a large lotus growing in a lake in the evening; next morning this powder should be gathered and given as snuff to a delicate person who is afflicted with the provocation of Pitta and Kapha and who is averse to taking medicines orally, after he has been glutted to the peck on a diet of either turmeric, kedgeree or milk-gruel mixed with rock-salt, gur and treacle. The rest of the procedure is as described-before.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 92
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Various Pharmaceutical Preparations of Madanaphala",
+      "sanskrit": "फलपिप्पलीनां भल्लातकविधिपरिस्रुतं स्वरसं पक्त्वा फाणितीभूतमातन्तुलीभावाल्लेहयेत्; आतपशुष्कं वा चूर्णीकृतंजीमूतकादिकषायेण पित्ते कफस्थानगते पाययेदिति समानं पूर्वेण॥२०॥",
+      "transliteration": "phalapippalīnāṁ bhallātakavidhiparisrutaṁ svarasaṁ paktvā phāṇitībhūtamātantulībhāvāllēhayēt;ātapaśuṣkaṁ vā cūrṇīkr̥taṁ jīmūtakādikaṣāyēṇa pittē kaphasthānagatē pāyayēditi samānaṁ pūrvēṇa॥20॥",
+      "transliteration_generated": false,
+      "english": "The extract of Madanaphala seeds prepared per the Bhallataka method should be heated till it becomes thready and treacle-like.\nThe powder of the seeds dried in the sun should be given with decoction of Jimuta etc. in (condition of) pitta located in the seat of kapha. Other things as above.",
+      "english_source": "carakaonline",
+      "english_alt": "Prepare the expressed juice of the emetic nut seeds in the manner described with regard to the marking nut; cook it till it is reduced to the consistency of treacle when it can form threads, and prepare a linctus out of it.\n\nThe emetic nut seeds dried in the sun and triturated, should be given as potion mixed with the decoction of bristly luffa and other drugs of that group, in condition of morbid Pitta lodged in the habitat of Kapha. The rest of the procedure is as described before.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20-1",
+          "20"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 50
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Various Pharmaceutical Preparations of Madanaphala",
+      "sanskrit": "फलपिप्पलीचूर्णानि पूर्ववत् फलादीनां षण्णामन्यतमकषायस्रुतानि वर्तिक्रियाः फलादिकषायोपसर्जनाः पेया इति समानंपूर्वेण॥२१॥",
+      "transliteration": "phalapippalīcūrṇāni pūrvavat phalādīnāṁ ṣaṇṇāmanyatamakaṣāyasrutāni vartikriyāḥphalādikaṣāyōpasarjanāḥ pēyā iti samānaṁ pūrvēṇa॥21॥",
+      "transliteration_generated": false,
+      "english": "The powder of the Madanaphala can be made into Vartti (caplets) by impregnating it with a decoction of one of the six Phaladi (Madana etc.) drugs and taken with the above decoction. Other things are as above.",
+      "english_source": "carakaonline",
+      "english_alt": "The powder of the emetic nut seeds prepared as already described with the decoction of any one of the six drags of the emetic nut group, should be rolled into pills. They should be taken as potion mixed with the decoction of the drugs of the emetic nut groups The rest of the procedure is as described before.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Various Pharmaceutical Preparations of Madanaphala",
+      "sanskrit": "फलपिप्पलीनामारग्वध -वृक्षक-स्वादुकण्टक-पाठा-पाटला-शार्ङ्गेष्टा-मूर्वा-सप्तपर्ण-नक्तमाल-पिचुमर्द-पटोल-सुषवी-गुडूची-सोमवल्क-द्वीपिकानां पिप्पली-पिप्पलीमूल-हस्तिपिप्पली-चित्रक-शृङ्गवेराणां चान्यतमकषायेण सिद्धो लेह इतिसमानं पूर्वेण॥२२॥",
+      "transliteration": "phalapippalīnāmāragvadha -vr̥kṣaka-svādukaṇṭaka-pāṭhā-pāṭalā-śārṅgēṣṭā-mūrvā-saptaparṇa-naktamāla-picumarda-paṭōla-suṣavī-guḍūcī-sōmavalka-dvīpikānāṁ pippalī-pippalīmūla-hastipippalī-citraka-śr̥ṅgavērāṇāṁ cānyatamakaṣāyēṇa siddhō lēha iti samānaṁ pūrvēṇa॥22॥",
+      "transliteration_generated": false,
+      "english": "Linctus is prepared of Madanaphala seeds with the decoction of one of the following drugs - Aragvadha, Kutaja, Vikankata, Patha, Patala, Sarngesta, Murva, Saptaparana, Naktamala, Nimba, Patola, Susavi, Guduci, Somavalka, Dvipika, Pippali, Pippalimula, Gajapippali, Chitraka and Sunthi. This is an effective preparation. Other things are as above.",
+      "english_source": "carakaonline",
+      "english_alt": "The seeds of emetic nut may be made into a linctus with the decoction of any of these drugs, viz., purging cassia, kurchi, thorny staff tree, false pareira brava, trumpet flower, black nightshade, trilobed virgin's bower, dita bark tree, Indian beech, neem, bitter gourd, black cumin, guduch, gum arabic tree, yellow-berried night-shade, long pepper, roots of long pepper, elephant pepper, white flowered leadwort and dry ginger. The rest of the procedure is as described before.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 47
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Various Pharmaceutical Preparations of Madanaphala",
+      "sanskrit": "फलपिप्पलीष्वेला-हरेणुका-शतपुष्पा-कुस्तुम्बुरु-तगर-कुष्ठ-त्वक्-चोरक-मरुबकागुरु-गुग्गुल्वेलवालुक-श्रीवेष्टक-परिपेलव-मांसी-शैलेयक-स्थौणेयक-सरल-पारावतपद्यशोकरोहिणीनां विंशतेरन्यतमस्य कषायेण साधितोत्कारिका उत्कारिकाकल्पेन,मोदका वा मोदककल्पेन, यथादोषरोगभक्ति प्रयोज्या इति समानं पूर्वेण॥२३॥",
+      "transliteration": "phalapippalīṣvēlā-harēṇukā-śatapuṣpā-kustumburu-tagara-kuṣṭha-tvak-cōraka-marubakāguru-guggulvēlavāluka-śrīvēṣṭaka-paripēlava-māṁsī-śailēyaka-sthauṇēyaka-sarala-pārāvatapadyaśōkarōhiṇīnāṁ viṁśatēranyatamasya kaṣāyēṇa sādhitōtkārikā utkārikākalpēna, mōdakā vāmōdakakalpēna, yathādōṣarōgabhakti prayōjyā iti samānaṁ pūrvēṇa॥23॥",
+      "transliteration_generated": false,
+      "english": "Preparations of Utkarika (a semisolid preparation) or Modaka (balls) may be made of Madanaphala seeds with one of the following twenty drugs - Ela, Harenuka, Satapuspa, Kustumburu, Tagara, Kustha, Twak, Coraka, Marubaka, Aguru, Guggulu, Elavaluka, Srivestaka, Paripelava, Mamsi, Salicyaka, Sthauneyaka, Sarala, Paravatapdi and Asokarohini. These should be used according to dosha, disease and inclination. Other things are as above.",
+      "english_source": "carakaonline",
+      "english_alt": "The Utkarika pancake can be made in the pharmaceutical method of making the pan-cake, with the emetic nut seeds and the decoction of any one of the following drugs namely-cardamom, fragrant piper, dill seed, coriander, Indian valerian, costus, cinnamon bark, angelica, sweet marjoran, eagle-wood, guggul, cherry tree, pine resin, rush nut, nardus, lichen, glory tree, long leaved pine, staff plant and kurroa. Similarly, sweetmeat may be prepared according to the pharmaceutical method of making it. These should be administered to suit the degree of morbidity, disease and proclivities of the patient. The rest of the procedure is as described before.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 59
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Various Pharmaceutical Preparations of Madanaphala",
+      "sanskrit": "फलपिप्पलीस्वरसकषायपरिभावितानि तिलशालितण्डुलपिष्टानि तत्कषायोपसर्जनानि शष्कुलीकल्पेन वा शष्कुल्यः,पूपकल्पेन वा पूपाः इति समानं पूर्वेण॥२४॥",
+      "transliteration": "phalapippalīsvarasakaṣāyaparibhāvitāni tilaśālitaṇḍulapiṣṭāni tatkaṣāyōpasarjanāni śaṣkulīkalpēna vāśaṣkulyaḥ, pūpakalpēna vā pūpāḥ iti samānaṁ pūrvēṇa॥24॥",
+      "transliteration_generated": false,
+      "english": "Saskuli or Pupa (dietary preparations) may be made of sesamum and Sali rice flour impregnated with decoction of Madanaphala seeds and be taken with the same decoction. Other things are as above.",
+      "english_source": "carakaonline",
+      "english_alt": "The paste of til and Shali rice impregnated with the expressed juice aud decoction of the seeds of emetic nut and mixed with the same decoction may be made into coils or pancakes according to the pharmaceutical method of preparing them. The rest of the procedure is as described before.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Various Pharmaceutical Preparations of Madanaphala",
+      "sanskrit": "एतेनैव च कल्पेन सुमुख-सुरस-कुठेरक-काण्डीर-कालमालक-पर्णासक-क्षवक-फणिज्झक-गृञ्जन-कासमर्द-भृङ्गराजानांपोटेक्षुवालिका-कालङ्कतक-दण्डैरकाणां चान्यतमस्य कषायेण कारयेत्॥२५॥",
+      "transliteration": "ētēnaiva ca kalpēna sumukha-surasa-kuṭhēraka-kāṇḍīra-kālamālaka-parṇāsaka-kṣavaka-phaṇijjhaka-gr̥ñjana-kāsamarda-bhr̥ṅgarājānāṁ pōṭēkṣuvālikā-kālaṅkataka-daṇḍairakāṇāṁ cānyatamasya kaṣāyēṇakārayēt॥25॥",
+      "transliteration_generated": false,
+      "english": "The above preparation may also be made with the decoction of any one of the following drugs - Sumukha, Surasa, Kutheraka Kandira, Kalamalaka, Parnasaka, Ksavaka, Phanijjhaka, Ganjana, Kasamarda, Bhrngaraja, Pota, Iksuvalika, Kalankataka and Dandairaka.",
+      "english_source": "carakaonline",
+      "english_alt": "In the same manner, they may be prepared using the decoction of any of the following drugs-shrubby basil, holy basil, black basil, Kandira, Kalamalaka, Parnasaka, sneeze-wort, sweet marjoran, turnip, negro coffee, railing eclipta, great reed, Ikshuvalika, round podded cassia and elephant grass.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Various Pharmaceutical Preparations of Madanaphala",
+      "sanskrit": "तथा बदरषाडव-राग-लेह-मोदकोत्कारिका-तर्पण-पानक-मांसरस-यूष-मद्यानां मदनफलान्यन्यतमेनोपसृज्ययथादोषरोगभक्ति दद्यात्; तैः साधु वमतीति॥२६॥",
+      "transliteration": "tathā badaraṣāḍava-rāga-lēha-mōdakōtkārikā-tarpaṇa-pānaka-māṁsarasa-yūṣa-madyānāṁ madanaphalānyanyatamēnōpasr̥jya yathādōṣarōgabhakti dadyāt; taiḥ sādhu vamatīti॥26॥",
+      "transliteration_generated": false,
+      "english": "Besides, Madanaphala should be administered combining it with preparations such as Badarasadava, Raga, Leha, Modaka, Utkarika, Tarpana, Panaka, meat soup, vegetable soup and wine according to dosha, disease and inclination. Thus the patient vomits well.",
+      "english_source": "carakaonline",
+      "english_alt": "In the same manner, preparation of jujube, Shadava, Raga, linctus, sweetmeat, Utkarika pancake, demulcent drink, syrup, meat-juice, gruel and wine should be made by mixing the emetic nut with any of the above preparations and administered to suit the morbidity, disease and proclivities of the patient. By the help of these preparations, the patient is made to vomit well.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Synonyms of Madanaphala",
+      "sanskrit": "मदनः करहाटश्च राठः पिण्डीतकः फलम्।\nश्वसनश्चेति पर्यायैरुच्यते तस्य कल्पना॥२७॥",
+      "transliteration": "madanaḥ karahāṭaśca rāṭhaḥ piṇḍītakaḥ phalam।\nśvasanaścēti paryāyairucyatē tasya kalpanā॥27॥",
+      "transliteration_generated": false,
+      "english": "Pharmaceutical preparations of Madana are also known by the synonyms Karahata, Ratha, Pinditaka, Phala and Svasana.",
+      "english_source": "carakaonline",
+      "english_alt": "In the various preparations of the emetic nut, it is referred to by its synonyms such as Madana, Karahata, Ratha, Pinditaka, Phala and Shvasana.\nHere are the recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.59,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "kalpasthana_ch01_v028-030",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 30,
+      "verse_label": "28-30",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nनव योगाः कषायेषु, मात्रास्वष्टौ, पयोघृते।\nपञ्च, फाणितचूर्णे द्वौ घ्रेये, वर्तिक्रियासु षट्॥२८॥\nविंशतिर्विंशतिर्लेहमोदकोत्कारिकासु च।\nशष्कुलीपूपयोश्चोक्ता योगाः षोडश षोडश॥२९॥\nदशान्ये षाडवाद्येषु त्रयस्त्रिंशदिदं शतम्।\nयोगानां विधिवद्दिष्टं फलकल्पे महर्षिणा॥३०॥",
+      "transliteration": "tatra ślōkāḥ-\nnava yōgāḥ kaṣāyēṣu, mātrāsvaṣṭau, payōghr̥tē।\npañca, phāṇitacūrṇē dvau ghrēyē, vartikriyāsu ṣaṭ॥28॥\nviṁśatirviṁśatirlēhamōdakōtkārikāsu ca।\nśaṣkulīpūpayōścōktā yōgāḥ ṣōḍaśa ṣōḍaśa॥29॥\ndaśānyē ṣāḍavādyēṣu trayastriṁśadidaṁ śatam।\nyōgānāṁ vidhivaddiṣṭaṁ phalakalpē maharṣiṇā॥30॥",
+      "transliteration_generated": false,
+      "english": "Now the summing up verses -\nNine formulations in decoctions, eight in Matra (like Haritaki fruit etc.) five in milk and ghee, two in Phanita and Churna, one in inhalation, six in caplets, twenty each in Leha, Modaka and Utkarika, sixteen each in Saskuli and Pupa and ten others in Sadava etc. Thus total 133 formulations are described by the great sage in the chapter on pharmaceuticals of Madanaphala.",
+      "english_source": "carakaonline",
+      "english_alt": "Nine preparations in the form of decoction, eight of bolus, five of milk and ghee, one of treacle and one of powder, one of snuff, and six of pills, twenty each of linctus, sweetmeat and Utkarika pancake, sixteen each of coils and Pupa pancake, ten other of Shadava preparation etc., in all, one hundred and thirty-three preparations of the emetic nut have been systematically expounded in this chapter.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28-30"
+        ],
+        "wisdomlib": [
+          "28-30"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 69
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "1",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Pharmaceutics in the treatise compiled by Agnivesha and revised by Caraka, the first chapter entitled 'The Pharmaceutics of the Emetic-nut [madana-kalpa]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 27,
+    "verses": 30,
+    "both_english": 27,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 27,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 2084,
+    "words_english_alt": 2752
+  }
+}

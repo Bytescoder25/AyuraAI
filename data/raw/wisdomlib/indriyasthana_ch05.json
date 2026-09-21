@@ -5,7 +5,7 @@
   "chapter_number": 5,
   "chapter_title": "Prognosis from premonitory symptoms (purvarupa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083015.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -199,13 +199,26 @@
     },
     {
       "verse_number": "20",
-      "text": "The man who suffers from extreme irritability, great terror or sudden\nsmiles, and who often faints and feels great thirst, him docs insanity seize and destroy.\n2L He who dancing in his dreams with crowds of demons, gets drowned in water, will be affected with violent insanity and die.",
+      "text": "The man who suffers from extreme irritability, great terror or sudden",
       "section": "Fatal prognosis of insanity",
       "verse_start": 20,
       "verse_end": 20,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
+    },
+    {
+      "verse_number": "21",
+      "text": "smiles, and who often faints and feels great thirst, him docs insanity seize and destroy.\n2L He who dancing in his dreams with crowds of demons, gets drowned in water, will be affected with violent insanity and die.",
+      "section": "Fatal prognosis of insanity",
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "split_from": "20",
+      "number_source": "carakaonline",
+      "label_note": "unnumbered paragraph on the website, printed under verse 20; numbered from CarakaSamhitaOnline verse 18-23 (word overlap 0.4, lead 0.3)"
     },
     {
       "verse_number": "22",
@@ -369,13 +382,26 @@
     },
     {
       "verse_number": "38",
-      "text": "or the man who sees, in his dream, people wearing brown clothes or cruel-looking men, naked men or those carrying staves, black men or men with blood shot eyes, all of which are undesirable sights,\n39 or the min, that sees, in his dreams, a woman who is black, sinful and unclean, with long hair, nails, and breasts, wearing very red garlands and clothes and who is like the very night of destruction;",
+      "text": "or the man who sees, in his dream, people wearing brown clothes or cruel-looking men, naked men or those carrying staves, black men or men with blood shot eyes, all of which are undesirable sights,",
       "section": "Fatal prognosis of Dreams",
       "verse_start": 38,
       "verse_end": 38,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
+    },
+    {
+      "verse_number": "39",
+      "text": "39 or the min, that sees, in his dreams, a woman who is black, sinful and unclean, with long hair, nails, and breasts, wearing very red garlands and clothes and who is like the very night of destruction;",
+      "section": "Fatal prognosis of Dreams",
+      "verse_start": 39,
+      "verse_end": 39,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "split_from": "38",
+      "number_source": "carakaonline",
+      "label_note": "unnumbered paragraph on the website, printed under verse 38; numbered from CarakaSamhitaOnline verse 27-40 (word overlap 0.73, lead 0.47)"
     },
     {
       "verse_number": "40",
@@ -409,10 +435,20 @@
     },
     {
       "verse_number": "43",
-      "text": "Dreams are known to be of seven kinds:-those pertaining to things that are seen, heard, experienced, pictured from inner desires, created by the fancy and things that presage the coming good or evil, and lastly dreams that are born of morbid humors.\n44 The wise physician should regard the first five of them as fruitless as also those born of day-sleep, and those that are either too short or too long",
+      "text": "Dreams are known to be of seven kinds:-those pertaining to things that are seen, heard, experienced, pictured from inner desires, created by the fancy and things that presage the coming good or evil, and lastly dreams that are born of morbid humors.",
       "section": "Seven kinds of Dreams",
       "verse_start": 43,
       "verse_end": 43,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "44",
+      "text": "The wise physician should regard the first five of them as fruitless as also those born of day-sleep, and those that are either too short or too long",
+      "section": "Seven kinds of Dreams",
+      "verse_start": 44,
+      "verse_end": 44,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -458,14 +494,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 45,
-  "word_count": 1362,
+  "total_verses": 48,
+  "word_count": 1361,
   "pages": [
     {
       "page": "-",
       "title": "Prognosis from premonitory symptoms (purvarupa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083015.html",
-      "verses": 45
+      "verses": 46
     }
   ]
 }

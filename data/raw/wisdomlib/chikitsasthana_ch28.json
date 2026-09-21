@@ -5,7 +5,7 @@
   "chapter_number": 28,
   "chapter_title": "The therapeutics of Vata Diseases (vatavyadhi-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083057.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -29,13 +29,26 @@
     },
     {
       "verse_number": "3",
-      "text": "Vayu is life and vitality; Vayu is the supporter of all embodied beings; Vayu is verily the whole universe, and Vayu is the Lord of all. Thus is Vayu extolled.\nThe man in whose body the Vata is unimpeded in its course and lies in its normal habitat and is in its normal condition, lives longer than even a hundred years, fully free from disease.",
+      "text": "Vayu is life and vitality; Vayu is the supporter of all embodied beings; Vayu is verily the whole universe, and Vayu is the Lord of all. Thus is Vayu extolled.",
       "section": "",
       "verse_start": 3,
       "verse_end": 3,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
+    },
+    {
+      "verse_number": "4",
+      "text": "The man in whose body the Vata is unimpeded in its course and lies in its normal habitat and is in its normal condition, lives longer than even a hundred years, fully free from disease.",
+      "section": "",
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "split_from": "3",
+      "number_source": "carakaonline",
+      "label_note": "unnumbered paragraph on the website, printed under verse 3; numbered from CarakaSamhitaOnline verse 4 (word overlap 0.29, lead 0.29)"
     },
     {
       "verse_number": "5",
@@ -169,10 +182,20 @@
     },
     {
       "verse_number": "25-25½",
-      "text": "If the Vata pervading the entire body is provoked, there occur body tremors and breaking pain and the patient will be afflicted with all sorts of pains and with a feeling as if his joints are falling asunder.\n26 26½, If the Vata located in the rectal region is provoked, there occur the retention of feces, urine and flatus, colic, flatulence, formation of sand and stone, pain and atrophy in the region of the calves, thighs, pelvis and the back.",
+      "text": "If the Vata pervading the entire body is provoked, there occur body tremors and breaking pain and the patient will be afflicted with all sorts of pains and with a feeling as if his joints are falling asunder.",
       "section": "Signs and Symptoms",
       "verse_start": 25,
       "verse_end": 25,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "26-26½",
+      "text": "If the Vata located in the rectal region is provoked, there occur the retention of feces, urine and flatus, colic, flatulence, formation of sand and stone, pain and atrophy in the region of the calves, thighs, pelvis and the back.",
+      "section": "Signs and Symptoms",
+      "verse_start": 26,
+      "verse_end": 26,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -299,10 +322,20 @@
     },
     {
       "verse_number": "43",
-      "text": "If that Vata, getting localised in the side of the neck, spreads into the internal channels, it will cause spasticity of the neck. It is called Antarayama (emprosthotonous condition).\n44-44¾. The upper and lower part of the neck becomes flexed and very stiff, the teeth become clenched, there is salivation, contraction of the back-muscles and spasm of the muscles of the head, pendiculation and lock-jaw; these are the symptoms of 'Antarayama [antarāyāma]' (emprosthotonous condition).",
+      "text": "If that Vata, getting localised in the side of the neck, spreads into the internal channels, it will cause spasticity of the neck. It is called Antarayama (emprosthotonous condition).",
       "section": "Antarayama",
       "verse_start": 43,
       "verse_end": 43,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "44-44¾",
+      "text": "The upper and lower part of the neck becomes flexed and very stiff, the teeth become clenched, there is salivation, contraction of the back-muscles and spasm of the muscles of the head, pendiculation and lock-jaw; these are the symptoms of 'Antarayama [antarāyāma]' (emprosthotonous condition).",
+      "section": "Antarayama",
+      "verse_start": 44,
+      "verse_end": 44,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -389,10 +422,20 @@
     },
     {
       "verse_number": "57",
-      "text": "That condition is known as Khalli where there is kneading (neuralgic) pain referable to feet, calf, thigh and shoulder.\n58- The rest of the disorders should be diagnosed according to the symptoms characteristic of the seat of affection. In all these disorders, one should diagnose the condition of the association of Pitta and other morbid elements",
+      "text": "That condition is known as Khalli where there is kneading (neuralgic) pain referable to feet, calf, thigh and shoulder.",
       "section": "Khalli",
       "verse_start": 57,
       "verse_end": 57,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "58",
+      "text": "The rest of the disorders should be diagnosed according to the symptoms characteristic of the seat of affection. In all these disorders, one should diagnose the condition of the association of Pitta and other morbid elements",
+      "section": "Khalli",
+      "verse_start": 58,
+      "verse_end": 58,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -521,10 +564,20 @@
     },
     {
       "verse_number": "72-74",
-      "text": "Dislocation, lock-jaw, contracture, hunch-back, facial paralysis, hemiplegia, atrophy of a part, paraplegia, arthritis, stiffness, rheumatic conditions and disorders due to occlusion of Vata in the marrow; these, on account of their deep-seated nature, may or may not be cured even after careful treatment. The physician should endeavour to cure such of these conditions as occur in strong persons and as are of recent origin and unassociated with any complications.\n75-77¼. Now listen to the exposition of the line of treatment of the diseases due to the provocation of Vata. If there is a simple provocation of Vata without any kind of occlusion, it should be treated at first with oral administration of unctuous preparations such as ghee, fat, oil and marrow. The person, when over-strained by the oleation therapy, should be comforted by rest for a while and should again be oleated with milk or thin gruels and meat-juices of domestic, wet-land and aquatic animals, mixed with unctuous articles or with milkpudding, or kedgeree mixed with acid and salt articles and then should be given unctuous enemata, nasal medications and demulcent food,",
+      "text": "Dislocation, lock-jaw, contracture, hunch-back, facial paralysis, hemiplegia, atrophy of a part, paraplegia, arthritis, stiffness, rheumatic conditions and disorders due to occlusion of Vata in the marrow; these, on account of their deep-seated nature, may or may not be cured even after careful treatment. The physician should endeavour to cure such of these conditions as occur in strong persons and as are of recent origin and unassociated with any complications.",
       "section": "Occlusion",
       "verse_start": 72,
       "verse_end": 74,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "75-77¼",
+      "text": "Now listen to the exposition of the line of treatment of the diseases due to the provocation of Vata. If there is a simple provocation of Vata without any kind of occlusion, it should be treated at first with oral administration of unctuous preparations such as ghee, fat, oil and marrow. The person, when over-strained by the oleation therapy, should be comforted by rest for a while and should again be oleated with milk or thin gruels and meat-juices of domestic, wet-land and aquatic animals, mixed with unctuous articles or with milkpudding, or kedgeree mixed with acid and salt articles and then should be given unctuous enemata, nasal medications and demulcent food,",
+      "section": "Treatment",
+      "verse_start": 75,
+      "verse_end": 77,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -801,7 +854,17 @@
     },
     {
       "verse_number": "100",
-      "text": "In hemiplegia, sudation with unctuous preparations and purgation are beneficial.\n100-100¾. In sciatica, venesection of the vein situated between Kandara [kaṇḍarā] (tendo-calcaneus) and Gulpha (Malleolus), enemata and cauterization should be resorted to.",
+      "text": "In hemiplegia, sudation with unctuous preparations and purgation are beneficial.",
+      "section": "Enema",
+      "verse_start": 100,
+      "verse_end": 100,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "100-100¾",
+      "text": "In sciatica, venesection of the vein situated between Kandara [kaṇḍarā] (tendo-calcaneus) and Gulpha (Malleolus), enemata and cauterization should be resorted to.",
       "section": "Enema",
       "verse_start": 100,
       "verse_end": 100,
@@ -1291,11 +1354,23 @@
     },
     {
       "verse_number": "186",
-      "text": "He should be given affusion with the medicated oil or ghee or milk prepared with liquorice and sida, or with the decoction of pentaradices, or with cold water.\n187-1874 In condition of occlusion by Kapha, he should be given as diet, articles made of barley and the flesh of Jangala beasts and birds. He should be given a strong dose of sudation, evacuative enema and emesis along with purgation. Cold ghee, til oil and rape seed oil are beneficial.",
+      "text": "He should be given affusion with the medicated oil or ghee or milk prepared with liquorice and sida, or with the decoction of pentaradices, or with cold water.",
       "section": "Treatment in occasions",
       "verse_start": 186,
       "verse_end": 186,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "187",
+      "text": "In condition of occlusion by Kapha, he should be given as diet, articles made of barley and the flesh of Jangala beasts and birds. He should be given a strong dose of sudation, evacuative enema and emesis along with purgation. Cold ghee, til oil and rape seed oil are beneficial.",
+      "section": "Treatment in occasions",
+      "verse_start": 187,
+      "verse_end": 187,
+      "verse_part": null,
+      "source_label": "187-1874",
+      "label_note": "range ran past the next verse on the website; ended it before the next verse",
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -1882,14 +1957,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 187,
-  "word_count": 7838,
+  "total_verses": 194,
+  "word_count": 7831,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Vata Diseases (vatavyadhi-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083057.html",
-      "verses": 187
+      "verses": 193
     }
   ]
 }

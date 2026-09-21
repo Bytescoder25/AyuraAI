@@ -5,7 +5,7 @@
   "chapter_number": 6,
   "chapter_title": "The therapeutics of Urinary disorders (prameha-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083035.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -79,10 +79,20 @@
     },
     {
       "verse_number": "8",
-      "text": "The Kapha, the Pitta and the Vata are the three, vitiating factors. The adipose tissue, blood, semen, body fluid, fat, lymph, marrow, nutri ent fluid, vital essence and muscular tissue are the body-elements susceptible to vitiation in those suffering from urinary anomalies. There are precisely twenty varieties of urinary anomalies.\n9-9¼. The following are the ten varieties caused by Kapha-(1) that wherein the urine resembles water, (2) that wherein the urine resembles sugarcane juice, (3) that wherein the urine is dense, (4) that wherein the-urine is dense and clear in the upper half, (5) that wherein the urine is white, (6) that wherein the urine is mixed with semen, (7) that wherein the urine is cold, (8) that wherein the urine is excreted slowly, (9) that wherein the urine is like the saliva, and (10) that wherein the urine contains sand.",
+      "text": "The Kapha, the Pitta and the Vata are the three, vitiating factors. The adipose tissue, blood, semen, body fluid, fat, lymph, marrow, nutri ent fluid, vital essence and muscular tissue are the body-elements susceptible to vitiation in those suffering from urinary anomalies. There are precisely twenty varieties of urinary anomalies.",
       "section": "Morbid factors and susceptible elements",
       "verse_start": 8,
       "verse_end": 8,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "9-9¼",
+      "text": "The following are the ten varieties caused by Kapha-(1) that wherein the urine resembles water, (2) that wherein the urine resembles sugarcane juice, (3) that wherein the urine is dense, (4) that wherein the-urine is dense and clear in the upper half, (5) that wherein the urine is white, (6) that wherein the urine is mixed with semen, (7) that wherein the urine is cold, (8) that wherein the urine is excreted slowly, (9) that wherein the urine is like the saliva, and (10) that wherein the urine contains sand.",
+      "section": "Kapha type",
+      "verse_start": 9,
+      "verse_end": 9,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -518,14 +528,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 51,
-  "word_count": 2543,
+  "total_verses": 52,
+  "word_count": 2542,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Urinary disorders (prameha-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083035.html",
-      "verses": 51
+      "verses": 52
     }
   ]
 }

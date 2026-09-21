@@ -1,0 +1,636 @@
+{
+  "sthana": "Indriyasthana",
+  "sthana_number": 5,
+  "chapter_number": 10,
+  "chapter_slug": "indriyasthana_ch10",
+  "chapter_title_english": "Signs of instant death and incurable complications of several diseases",
+  "chapter_title_english_alt": "Prognosis of Impending Death (sadyas-marana)",
+  "chapter_title_sanskrit": "Sadyomaraneeyam Indriyam Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Sadyomaraneeyam_Indriyam_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083020.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "Prognosis of Impending Death (sadyas-marana)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083020.html",
+        "verses": 22
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "indriyasthana_ch10_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः सद्योमरणीयमिन्द्रियं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ sadyōmaraṇīyamindriyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "We shall now expound the chapter \"Sadyomaraneeyam Indriyam Adhyaya\" (Signs of instant death and incurable complications of several diseases). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Sensorial prognosis from the observation of the symptoms of Imminent Death [i.e., sadyas-marana].\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": null,
+      "sanskrit": "सद्यस्तितिक्षतः प्राणाँल्लक्षणानि पृथक् पृथक्।\nअग्निवेश! प्रवक्ष्यामि संस्पृष्टो यैर्न जीवति॥३॥",
+      "transliteration": "sadyastitikṣataḥ prāṇāmँllakṣaṇāni pr̥thak pr̥thak।\nagnivēśa! pravakṣyāmi saṁspr̥ṣṭō yairna jīvati॥3॥",
+      "transliteration_generated": false,
+      "english": "Oh Agnivesha! I shall describe separately the ''signs and symptoms indicative of impending instantaneous death''. The patient afflicted with these signs and symptoms does not survive.",
+      "english_source": "carakaonline",
+      "english_alt": "O, Agnivesha! I shall describe one by one the symptoms which suddenly developing in a person, to whom life has become a burden to be endured due to disease, will hasten him to his end.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "वाताष्ठीला सुसंवृद्धा तिष्ठन्ती दारुणा हृदि।\nतृष्णयाऽभिपरीतस्य सद्यो मुष्णाति जीवितम्॥४॥",
+      "transliteration": "vātāṣṭhīlā susaṁvr̥ddhā tiṣṭhantī dāruṇā hr̥di।\ntr̥ṣṇayā'bhiparītasya sadyō muṣṇāti jīvitam॥4॥",
+      "transliteration_generated": false,
+      "english": "The patient of painful and fully manifested vatashthila (hard tumor caused by vitiated vata) in the cardiac region if, suffers from intense thirst, then he instantly dies.",
+      "english_source": "carakaonline",
+      "english_alt": "If the patient, suffering from a full grown malignant Vata-tumor in the cardiac region, develops intense thirst, he will be robbed of his life at once.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "पिण्डिके शिथिलीकृत्य जिह्मीकृत्य च नासिकाम्।\nवायुः शरीरे विचरन् सद्यो मुष्णाति जीवितम्॥५॥",
+      "transliteration": "piṇḍikē śithilīkr̥tya jihmīkr̥tya ca nāsikām।\nvāyuḥ śarīrē vicaran sadyō muṣṇāti jīvitam॥5॥",
+      "transliteration_generated": false,
+      "english": "If patient develops laxity in the calf muscles and irregularity in the structure of the nose due to the movement of abnormal vata all over the body, then he instantly dies.",
+      "english_source": "carakaonline",
+      "english_alt": "Rendering the calf-muscles flabby and the nose crooked the morbid Vata, moving about in the body in a provoked condition, robs the victim of his life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "भ्रुवौ यस्य च्युते स्थानादन्तर्दाहश्च दारुणः।\nतस्य हिक्काकरो रोगः सद्यो मुष्णाति जीवितम्॥६॥",
+      "transliteration": "bhruvau yasya cyutē sthānādantardāhaśca dāruṇaḥ।\ntasya hikkākarō rōgaḥ sadyō muṣṇāti jīvitam॥6॥",
+      "transliteration_generated": false,
+      "english": "If the eye brows of patient are dislocated (drooped) and severe burning sensation in the body develops, and patient suffers from hiccup, he instantly dies.",
+      "english_source": "carakaonline",
+      "english_alt": "If a man, who is suffering from a disease characterised by drooping of the eye-brows and severe internal burning pain, develops hiccup, it will rob him of his life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "क्षीणशोणितमांसस्य वायुरूर्ध्वगतिश्चरन्।\nउभे मन्ये समे यस्य सद्यो मुष्णाति जीवितम्॥७॥",
+      "transliteration": "kṣīṇaśōṇitamāṁsasya vāyurūrdhvagatiścaran।\nubhē manyē samē yasya sadyō muṣṇāti jīvitam॥7॥",
+      "transliteration_generated": false,
+      "english": "Diminution of blood and flesh in a patient, who is suffering from distension of both the manya (carotid regions of the neck) by the abnormal vata moving upwards leads to death.",
+      "english_source": "carakaonline",
+      "english_alt": "The provoked Vata, going astray i.e. in an upward direction in the body of the man who has suffered loss of blood and flesh and whose both the sides of the neck are distended, will take away his life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "अन्तरेण गुदं गच्छन् नाभिं च सहसाऽनिलः।\nकृशस्य वङ्क्षणौ गृह्णन् सद्यो मुष्णाति जीवितम्॥८॥",
+      "transliteration": "antarēṇa gudaṁ gacchan nābhiṁ ca sahasā'nilaḥ।\nkr̥śasya vaṅkṣaṇau gr̥hṇan sadyō muṣṇāti jīvitam॥8॥",
+      "transliteration_generated": false,
+      "english": "If a weak patient develops suffering in the groin region due to sudden aggravation of vata between the anus and the umbilicus, then he instantly dies.",
+      "english_source": "carakaonline",
+      "english_alt": "If, in an emaciated man, the morbid Vata, rushing between the pelvic region and the umbilical region, seizes the groins, it takes away his life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "वितत्य पर्शुकाग्राणि गृहीत्वोरश्च मारुतः।\nस्तिमितस्यायताक्षस्य सद्यो मुष्णाति जीवितम्॥९॥",
+      "transliteration": "vitatya parśukāgrāṇi gr̥hītvōraśca mārutaḥ।\nstimitasyāyatākṣasya sadyō muṣṇāti jīvitam॥9॥",
+      "transliteration_generated": false,
+      "english": "Stretching of the tip of ribs by the aggravated vata afflicting the chest of a patient, whose eyes are dilated and who feels staimitya (as if covered with a wet cloth) leads to instant death.",
+      "english_source": "carakaonline",
+      "english_alt": "If in a man whose eyes are rigid and dilated, the Vata, forcibly stretching out to the front ends of the ribs, seizes the region of the chest, it takes away his life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "हृदयं च गुदं चोभे गृहीत्वा मारुतो बली।\nदुर्बलस्य विशेषेण सद्यो मुष्णाति जीवितम्॥१०॥",
+      "transliteration": "hr̥dayaṁ ca gudaṁ cōbhē gr̥hītvā mārutō balī।\ndurbalasya viśēṣēṇa sadyō muṣṇāti jīvitam॥10॥",
+      "transliteration_generated": false,
+      "english": "Congestion/constriction of both heart and anus by strongly aggravated vata in a weak patient leads to instant death.",
+      "english_source": "carakaonline",
+      "english_alt": "In a weakened man particularly, if the highly provoked Vata seizes both the cardiac and pelvic regions, it takes away his life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 18
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "वङ्क्षणं च गुदं चोभे गृहीत्वा मारुतो बली।\nश्वासं सञ्जनयञ्जन्तोः सद्यो मुष्णाति जीवितम्॥११॥",
+      "transliteration": "vaṅkṣaṇaṁ ca gudaṁ cōbhē gr̥hītvā mārutō balī।\nśvāsaṁ sañjanayañjantōḥ sadyō muṣṇāti jīvitam॥11॥",
+      "transliteration_generated": false,
+      "english": "If a patient develops severe dyspnea due to congestion/constriction of both groins and anus by strongly aggravated vata, he dies instantly.",
+      "english_source": "carakaonline",
+      "english_alt": "If the strongly provoked Vata, seizing both the groins and the pelvic region of a man, causes dyspnea, it snatches away his life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "नाभिं मूत्रं बस्तिशीर्षं पुरीषं चापि मारुतः।\nप्रच्छिन्नं जनयञ्छूलं सद्यो मुष्णाति जीवितम्॥१२॥",
+      "transliteration": "nābhiṁ mūtraṁ bastiśīrṣaṁ purīṣaṁ cāpi mārutaḥ।\npracchinnaṁ janayañchūlaṁ sadyō muṣṇāti jīvitam॥12॥",
+      "transliteration_generated": false,
+      "english": "If a patient develops severe cutting pain in umbilicus, urination, top of urinary bladder, defecation caused by strongly aggravated vata, he dies instantly.",
+      "english_source": "carakaonline",
+      "english_alt": "The strongly provoked Vata breaking into the abdomen, urine top of the bladder and feces, and giving rise to piercing pains, carries away the man's life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "भिद्येते वङ्क्षणौ यस्य वातशूलैः समन्ततः।\nभिन्नं पुरीषं तृष्णा च सद्यः प्राणाञ्जहाति सः॥१३॥",
+      "transliteration": "bhidyētē vaṅkṣaṇau yasya vātaśūlaiḥ samantataḥ।\nbhinnaṁ purīṣaṁ tr̥ṣṇā ca sadyaḥ prāṇāñjahāti saḥ॥13॥",
+      "transliteration_generated": false,
+      "english": "If a patient suffering from pricking pain in the groin region caused by the vitiated vata develops diarrhea and thirst, he dies instantly.",
+      "english_source": "carakaonline",
+      "english_alt": "If a man's groins are affected all over with piercing pains due to morbid Vata, his feces are loose and he is also afflicted with thirst he gives up the ghost immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "आप्लुतं मारुतेनेह शरीरं यस्य केवलम्।\nभिन्नं पुरीषं तृष्णा च सद्यो जह्यात् स जीवितम्॥१४॥",
+      "transliteration": "āplutaṁ mārutēnēha śarīraṁ yasya kēvalam।\nbhinnaṁ purīṣaṁ tr̥ṣṇā ca sadyō jahyāt sa jīvitam॥14॥",
+      "transliteration_generated": false,
+      "english": "The patient whose entire body is already pervaded by aggravated vata, if suffers from diarrhea and thirst, dies instantly.",
+      "english_source": "carakaonline",
+      "english_alt": "The man, whose entire body is saturated with morbid Vata, whose feces is loose and who suffers from thirst, gives up his life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "शरीरं शोफितं यस्य वाताशोफेन देहिनः।\nभिन्नं पुरीषं तृष्णा च सद्यो जह्यात् स जीवितम्॥१५॥",
+      "transliteration": "śarīraṁ śōphitaṁ yasya vātāśōphēna dēhinaḥ।\nbhinnaṁ purīṣaṁ tr̥ṣṇā ca sadyō jahyāt sa jīvitam॥15॥",
+      "transliteration_generated": false,
+      "english": "The patient whose body is swollen because of vata dominant shotha and suffers from diarrhea and thirst, dies instantly",
+      "english_source": "carakaonline",
+      "english_alt": "The man, whose body is swollen with the edematous condition due to Vata, whose feces is loose and who is afflicted with thirst gives up his life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "आमाशयसमुत्थाना यस्य स्यात् परिकर्तिका।\nभिन्नं पुरीषं तृष्णा च सद्यः प्राणाञ्जहाति सः॥१६॥",
+      "transliteration": "āmāśayasamutthānā yasya syāt parikartikā।\nbhinnaṁ purīṣaṁ tr̥ṣṇā ca sadyaḥ prāṇāñjahāti saḥ॥16॥",
+      "transliteration_generated": false,
+      "english": "The patient having cutting pain originated from amashaya (stomach including the small-intestine) suffers from diarrhea and thirst, dies instantly.",
+      "english_source": "carakaonline",
+      "english_alt": "The man whose epigastric region is afflicted with shooting pain, whose feces is loose and who is afflicted with thirst, gives up his life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "पक्वाशयसमुत्थाना यस्य स्यात् परिकर्तिका।\nतृष्णा गुदग्रहश्चोग्रः सद्यो जह्यात् स जीवितम्॥१७॥",
+      "transliteration": "pakvāśayasamutthānā yasya syāt parikartikā।\ntr̥ṣṇā gudagrahaścōgraḥ sadyō jahyāt sa jīvitam॥17॥",
+      "transliteration_generated": false,
+      "english": "The patient having cutting pain originated from pakvashaya (large intestine) suffers from thirst and severe anal spasm, dies instantly.",
+      "english_source": "carakaonline",
+      "english_alt": "The man whose gastric region is afflicted with shooting pain and who suffers from thirst and severe spasm of the anus, gives up his life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "पक्वाशयमधिष्ठाय हत्वा सञ्ज्ञां च मारुतः।\nकण्ठे घुर्घुरकं कृत्वा सद्यो हरति जीवितम्॥१८॥",
+      "transliteration": "pakvāśayamadhiṣṭhāya hatvā sañjñāṁ ca mārutaḥ।\nkaṇṭhē ghurghurakaṁ kr̥tvā sadyō harati jīvitam॥18॥",
+      "transliteration_generated": false,
+      "english": "If abnormal vata having its site of manifestation in pakvashaya (large intestine) causes unconsciousness and develops stertorious breathing (obstruction of breathing by kapha) in the throat, the patient dies instantly.",
+      "english_source": "carakaonline",
+      "english_alt": "The morbid Vata, entrenching itself in the colon, destroys consciousness and causing a stertorous sound in the throat, carries away the man's life immediately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.12,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "दन्ताः कर्दमदिग्धाभा मुखं चूर्णकसन्निभम्।\nसिप्रायन्ते च गात्राणि लिङ्गं सद्यो मरिष्यतः॥१९॥",
+      "transliteration": "dantāḥ kardamadigdhābhā mukhaṁ cūrṇakasannibham।\nsiprāyantē ca gātrāṇi liṅgaṁ sadyō mariṣyataḥ॥19॥",
+      "transliteration_generated": false,
+      "english": "Appearance of teeth as if adhered with mud, face as if covered with ashes and excessive perspiration, are signs of the patient who will die soon.",
+      "english_source": "carakaonline",
+      "english_alt": "The teeth looking as if covered with slimy sordes, the face as if smeared with ashes, and all the limbs streaming with perspiration-these are the symptoms of one on the verge of death.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "List of signs of instantaneous death",
+      "sanskrit": "तृष्णाश्वासशिरोरोगमोहदौर्बल्यकूजनैः।\nस्पृष्टः प्राणाञ्जहात्याशु शकृद्भेदेन चातुरः॥२०॥",
+      "transliteration": "tr̥ṣṇāśvāsaśirōrōgamōhadaurbalyakūjanaiḥ।\nspr̥ṣṭaḥ prāṇāñjahātyāśu śakr̥dbhēdēna cāturaḥ॥20॥",
+      "transliteration_generated": false,
+      "english": "Appearance of diarrhea in a patient having thirst, dyspnea, shiroroga (headache), unconsciousness, debility and groaning sound from the throat are signs of the patient who will die soon.",
+      "english_source": "carakaonline",
+      "english_alt": "The ailing man that is afflicted at once with thirst, dyspnea, headache, stupor, debility, groans and loose stools, gives up his life quickly.\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "indriyasthana_ch10_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nएतानि खलु लिङ्गानि यः सम्यगवबुध्यते।\nस जीवितं च मर्त्यानां मरणं चावबुध्यते॥२१॥",
+      "transliteration": "tatra ślōkaḥ-\nētāni khalu liṅgāni yaḥ samyagavabudhyatē।\nsa jīvitaṁ ca martyānāṁ maraṇaṁ cāvabudhyatē॥21॥",
+      "transliteration_generated": false,
+      "english": "The physician who perfectly comprehends these signs can very well anticipate the survival or death of the patient.",
+      "english_source": "carakaonline",
+      "english_alt": "He who recognises correctly these characteristics, knows beforehand the survival or the death of patients.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 18
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "10",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Sensorial Prognosis in the treatise compiled by Agnivesha and revised by Caraka, the tenth chapter entitled \"The Sensorial prognosis from the observation of the symptoms of Imminent Death [i.e., sadyas-marana]\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 20,
+    "verses": 21,
+    "both_english": 20,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 20,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 487,
+    "words_english_alt": 553
+  }
+}

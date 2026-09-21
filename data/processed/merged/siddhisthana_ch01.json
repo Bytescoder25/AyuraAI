@@ -1,0 +1,1321 @@
+{
+  "sthana": "Siddhisthana",
+  "sthana_number": 8,
+  "chapter_number": 1,
+  "chapter_slug": "siddhisthana_ch01",
+  "chapter_title_english": "Standard administration of purification procedures",
+  "chapter_title_english_alt": "Successful line of Treatment (kalpana-siddhi)",
+  "chapter_title_sanskrit": "Kalpana Siddhi Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Kalpana_Siddhi_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083077.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "Successful line of Treatment (kalpana-siddhi)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083077.html",
+        "verses": 58
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "siddhisthana_ch01_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः कल्पनासिद्धिं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ kalpanāsiddhiṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter Kalpana Siddhi (Standard administration of purification procedures). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the Chapter entitled 'The Successful Application of Various Therapeutic Measures [kalpana-siddhi]'.\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 17
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v003-005",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 5,
+      "verse_label": "3-5",
+      "section": "Queries asked by Agnivesha",
+      "sanskrit": "का कल्पना पञ्चसु कर्मसूक्ता, क्रमश्च कः, किं च कृताकृतेषु।\nलिड्गं तथैवातिकृतेषु, सङ्ख्या का, किङ्गुणः, केषु च कश्च बस्तिः॥३॥\nकिं वर्जनीयं प्रतिकर्मकाले, कृते कियान् वा परिहारकालः।\nप्रणीयमानश्च न याति केन, केनैति शीघ्रं, सुचिराच्च बस्तिः॥४॥\nसाध्या गदाः स्वैः शमनैश्च केचित् कस्मात् प्रयुक्तैर्न शमं व्रजन्ति।\nप्रचोदितः शिष्यवरेण सम्यगित्यग्निवेशेन भिषग्वरिष्ठः॥५॥\nपुनर्वसुस्तन्त्रविदाह तस्मै सर्वप्रजानां हितकाम्ययेदम्।६।",
+      "transliteration": "kā kalpanā pañcasu karmasūktā, kramaśca kaḥ, kiṁ ca kr̥tākr̥tēṣu।\nliḍgaṁ tathaivātikr̥tēṣu, saṅkhyā kā, kiṅguṇaḥ, kēṣu ca kaśca bastiḥ॥3॥\nkiṁ varjanīyaṁ pratikarmakālē, kr̥tē kiyān vā parihārakālaḥ।\npraṇīyamānaśca na yāti kēna, kēnaiti śīghraṁ, sucirācca bastiḥ॥4॥\nsādhyā gadāḥ svaiḥ śamanaiśca kēcit kasmāt prayuktairna śamaṁ vrajanti।\npracōditaḥ śiṣyavarēṇa samyagityagnivēśēna bhiṣagvariṣṭhaḥ॥5॥\npunarvasustantravidāha tasmai sarvaprajānāṁ hitakāmyayēdam।6।",
+      "transliteration_generated": false,
+      "english": "Agnivesha, the foremost among the students of Punarvasu Atreya put forward some queries regarding Panchakarma therapies as follows:\nWhat are the procedures of Panchakarma therapies?\nWhat is the order of their administration?\nWhat are the signs of proper, improper and excess administration of these therapies?\nWhat is the number of basti (medicated enemas) to be given?\nWhat are the properties of basti?\nWhich basti is to be given and in whom?\nWhat are the restrictions during the course of treatment?\nWhat should be the interval between the administrations of different therapies?\nWhy during basti administration it does not enter rectum?\nWhy administered basti comes out earlier than the scheduled time?\nWhat is the cause of delay in evacuation of the administered basti?\nWhy some diseases though curable do not get cured with its proper medication? Thus, in the view of welfare of society, Punarvasu who is the foremost among the physicians and who is knowledgeable in his subject replied as follows.",
+      "english_source": "carakaonline",
+      "english_alt": "\"What is the method laid down in the five purificatory procedures? What is the order in which they are to be performed? What are the signs of successful and unsuccessful administration of the purificatory procedures, as also of over-administration? What is the number of enemata to be given? What is the therapeutic value of enema? What kind of enema should be given in which condition? What is to be avoided during the period of treatment? What is the period of interval to be observed between the administration of various purificatory procedures? What are the causes preventing the successful operation of an enema? What makes for the immediate return of the enema fluid? What again causes its delayed return? Why is it that some diseases, although curable, are not allayed in spite of being treated by appropriate measures?\"\nThus questioned fully by the foremost of his pupils-Agnivesha, Punarvasu, the foremost of physicians and highly learned in the Science moved by the desire of prompting the welfare of the whole of humanity, answered and said to him thus.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-5"
+        ],
+        "wisdomlib": [
+          "3-5½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 161
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Duration of oleation therapy",
+      "sanskrit": "त्र्यहावरं सप्तदिनं परं तु स्निग्धो नरः स्वेदयितव्य उक्तः ॥६॥\nनातः परं स्नेहनमादिशन्ति सात्म्यीभवेत् सप्तदिनात् परं तु।७।",
+      "transliteration": "tryahāvaraṁ saptadinaṁ paraṁ tu snigdhō naraḥ svēdayitavya uktaḥ ॥6॥\nnātaḥ paraṁ snēhanamādiśanti sātmyībhavēt saptadināt paraṁ tu।7।",
+      "transliteration_generated": false,
+      "english": "Minimum for three days and maximum for seven days the oleation therapy can be employed as after seven days sneha becomes satmya i.e. habituated.",
+      "english_source": "carakaonline",
+      "english_alt": "It is prescribed that the person should be subjected to sudation therapy after he has undergone oleation therapy for a minimum period of three days or a maximum period of seven days. Oleation therapy for longer than this period is not recommended, as the patient then gets habituated to it.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6-6½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.54,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Effect of oleation therapy",
+      "sanskrit": "स्नेहोऽनिलं हन्ति मृदूकरोति देहं मलानां विनिहन्ति सङ्गम्॥७॥\nस्निग्धस्य सूक्ष्मेष्वयनेषु लीनं स्वेदस्तु दोषं नयति द्रवत्वम्।८।",
+      "transliteration": "snēhō'nilaṁ hanti mr̥dūkarōti dēhaṁ malānāṁ vinihanti saṅgam॥7॥\nsnigdhasya sūkṣmēṣvayanēṣu līnaṁ svēdastu dōṣaṁ nayati dravatvam।8।",
+      "transliteration_generated": false,
+      "english": "Sneha attenuates vata, makes body soft and disintegrates the morbid material.\n\nIn the person who has undergone oleation therapy, fomentation liquefies the adhered morbid material in the fine channels of his body.",
+      "english_source": "carakaonline",
+      "english_alt": "Oleation cures the morbidity of Vata, makes the body soft and disintegrates the accumulation of morbid matter, while sudation liquefies the morbid matter which is stuck up in the minute channels of the body of the person who has undergone oleation therapy.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7-1",
+          "7-2"
+        ],
+        "wisdomlib": [
+          "7-7½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.65,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Measures to be adopted before vamana and virechana",
+      "sanskrit": "ग्राम्यौदकानूपरसैः समांसैरुत्क्लेशनीयः पयसा च वम्यः॥८॥\nरसैस्तथा जाङ्गलजैः सयूषैः स्निग्धैः कफावृद्धिकरैर्विरेच्यः।९।",
+      "transliteration": "grāmyaudakānūparasaiḥ samāṁsairutklēśanīyaḥ payasā ca vamyaḥ॥8॥\nrasaistathā jāṅgalajaiḥ sayūṣaiḥ snigdhaiḥ kaphāvr̥ddhikarairvirēcyaḥ।9।",
+      "transliteration_generated": false,
+      "english": "The persons who is about to undergo vamana should take milk and meat as well as meat-soup of domesticated aquatic and wet-land inhabiting animals as food for the excitation of kapha.\nThose who are about to undergo [virechana]] should be given the soup of meat of animals inhabiting in arid area and vegetables-soup added with fat which do not cause aggravation of kapha.",
+      "english_source": "carakaonline",
+      "english_alt": "The person who is to be subjected to emesis should have his Kapha in the stomach roused up by a diet of milk mixed with meat juice and the flesh of domestic, aquatic aud wet-land animals. The person who is to be administered purgation should be given the meat-juice of Jangala animals, soups mixed with unctuous articles and articles non-promotive of Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8-8¼"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 63
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Reasons for vamana and virechana working in opposite ways",
+      "sanskrit": "श्लेष्मोत्तरश्छर्दयति ह्यदुःखं विरिच्यते मन्दकफस्तु सम्यक्॥९॥\nअधः कफेऽल्पे वमनं विरेचयेद्विरेचनं वृद्धकफे तथोर्ध्वम्।१०।",
+      "transliteration": "ślēṣmōttaraśchardayati hyaduḥkhaṁ viricyatē mandakaphastu samyak॥9॥\nadhaḥ kaphē'lpē vamanaṁ virēcayēdvirēcanaṁ vr̥ddhakaphē tathōrdhvam।10।",
+      "transliteration_generated": false,
+      "english": "Person with aggravated kapha vomits without any difficulty and the person having less aggravated kapha purges well. If there is less kapha, then emetic drug causes purgation and in aggravation of kapha purgative drug leads to emesis.",
+      "english_source": "carakaonline",
+      "english_alt": "The person in whom the Kapha is in excess vomits easily and the person in whom it is low purges well. If the Kapha is meagre, the emetic drug acts as a purgative while in a condition of excess of Kapha, the purgative drug acts as an emetic.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9-9½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Order of administration of emesis and purgation",
+      "sanskrit": "स्निग्धाय देयं वमनं यथोक्तं वान्तस्य पेयादिरनुक्रमश्च॥१०॥\nस्निग्धस्य सुस्विन्नतनोर्यथावद्विरेचनं योग्यतमं प्रयोज्यम् ।११।",
+      "transliteration": "snigdhāya dēyaṁ vamanaṁ yathōktaṁ vāntasya pēyādiranukramaśca॥10॥\nsnigdhasya susvinnatanōryathāvadvirēcanaṁ yōgyatamaṁ prayōjyam ।11।",
+      "transliteration_generated": false,
+      "english": "Oleated person should be given emesis as per given protocol and after emesis systematic dietary regimen with peya (thin gruel) etc. has to be followed. Thereafter, the person who has undergone oleation and fomentation therapies should be administered the best suited purgation therapy appropriately.",
+      "english_source": "carakaonline",
+      "english_alt": "Emesis should be administered, in the manner laid down to one that has taken the oleation therapy, and when the emesis has been complete, the patient should be given the systematic dietetic regimen by means of gruels etc. The person who has undergone the oleation and sudation procedures should be administered the best suited purgative, as laid down.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10-10½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Post purificatory regimen (samsarjana krama)",
+      "sanskrit": "पेयां विलेपीमकृतं कृतं च यूषं रसं त्रिर्द्विरथैकशश्च॥११॥\nक्रमेण सेवेत विशुद्धकायः प्रधानमध्यावरशुद्धिशुद्धः।१२।",
+      "transliteration": "pēyāṁ vilēpīmakr̥taṁ kr̥taṁ ca yūṣaṁ rasaṁ trirdvirathaikaśaśca॥11॥\nkramēṇa sēvēta viśuddhakāyaḥ pradhānamadhyāvaraśuddhiśuddhaḥ।12।",
+      "transliteration_generated": false,
+      "english": "After the body is cleansed of the morbidities, the patient should be given as food peya (thin gruel), vilepi (thick gruel), akrita as well as krita yusha (plain and seasoned with fat vegetable juice) and akrita as well as krita rasa (plain meat soup seasoned with fat). Each of these dietary items should be given for three, two or one meal times to the persons whose body is cleansed in accordance with either pradhana (maximum), madhya (moderate) and avara (minimum) cleansing.",
+      "english_source": "carakaonline",
+      "english_alt": "The person who has been thus purged should take thin and thick gruel, unseasoned and seasoned soup and meatjuice, in the order mentioned. lie should take each of these at the three meal times or at two meals, or at one meal time according as the purificatory dose was maximum, moderate or minimum.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11-11½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 81
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Post purificatory regimen (samsarjana krama)",
+      "sanskrit": "यथाऽणुरग्निस्तृणगोमयाद्यैः सन्धुक्ष्यमाणो भवति क्रमेण॥१२॥\nमहान् स्थिरः सर्वपचस्तथैव शुद्धस्य पेयादिभिरन्तरग्निः।१३।",
+      "transliteration": "yathā'ṇuragnistr̥ṇagōmayādyaiḥ sandhukṣyamāṇō bhavati kramēṇa॥12॥\nmahān sthiraḥ sarvapacastathaiva śuddhasya pēyādibhirantaragniḥ।13।",
+      "transliteration_generated": false,
+      "english": "As a small spark of fire gets kindled into a big and stable flame when gradually provided with dry grass, cow dung etc. similarly agni i.e. digestive strength in a purified person becomes strong and stable, capable of digesting all types of food by sequential administration of peya (thin gruel) etc.",
+      "english_source": "carakaonline",
+      "english_alt": "Just as a spark of fire fed gradually by straw and cow-dung cakes etc., grows into a big and constant flame, similarly, the internal gastric fire in the person who has undergone the purificatory procedure, grows strong and constant and capable of digesting all foods, fed gradually by gruels etc.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12-12½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v013-014",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 14,
+      "verse_label": "13-14",
+      "section": "Characteristics of three types of emesis and purgation",
+      "sanskrit": "जघन्यमध्यप्रवरे तु वेगाश्चत्वार इष्टा वमने षडष्टौ॥१३॥\nदशैव ते द्वित्रिगुणा विरेके प्रस्थस्तथा द्वित्रिचतुर्गुणश्च।\nपित्तान्तमिष्टं वमनं विरेकादर्धं कफान्तं च विरेकमाहुः॥१४॥\nद्वित्रान् सविट्कानपनीय वेगान्मेयं विरेके वमने तु पीतम्।१५।",
+      "transliteration": "jaghanyamadhyapravarē tu vēgāścatvāra iṣṭā vamanē ṣaḍaṣṭau॥13॥\ndaśaiva tē dvitriguṇā virēkē prasthastathā dvitricaturguṇaśca।\npittāntamiṣṭaṁ vamanaṁ virēkādardhaṁ kaphāntaṁ ca virēkamāhuḥ॥14॥\ndvitrān saviṭkānapanīya vēgānmēyaṁ virēkē vamanē tu pītam।15।",
+      "transliteration_generated": false,
+      "english": "Regarding vamana and virechana, as per type of cleansing person gets vomiting or purgation as follows (while counting number of purges initial 2-3 purges having feces should be excluded)\nType of Cleansing | Maximum | Moderate | Minimum\nVamana (Emesis)\nNumbers of Emesis | 8 | 6 | 4\nQuantity of cleansing | 2 prastha (1280 ml approx.) | 1.5 prastha ( 960 ml approx.) | 1 prastha ( 640 ml approx.)\nEnd product of cleansing | pitta | pitta | pitta\nVirechana (Purgation)\nNumbers of Purges | 30 | 20 | 10\nQuantity of cleansing | 4 prastha (2560 ml approx.) | 3 prastha (1920 ml approx.) | 2 prastha (1280 ml approx.)\nEnd product of cleansing | kapha | kapha | kapha",
+      "english_source": "carakaonline",
+      "english_alt": "Four, six and eight times of vomiting are considered good as minimum, moderate and, maximum action respectively, and similarly are regarded in purgation, ten, twenty and thirty times. The quantity of fecal matter should be 128, 192 or 256 tolas.\n\nThe quantity of vomited matter should be half of this, and that vomit should be considered successful which is accompanied with bile in the last phase and likewise the purgation which is accompanied with mucus or Kapha in the last phase. In case of fecal matter, the quantity passed should be measured without taking Into account the quantity passed in the first two or three motions: and in the measurement of the quantity of vomitus the quantity of the drug in the vomitus should not be counted.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13-14"
+        ],
+        "wisdomlib": [
+          "13-13½",
+          "14-14½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 124
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Features of proper emesis",
+      "sanskrit": "क्रमात् कफः पित्तमथानिलश्च यस्यैति सम्यग्वमितः स इष्टः॥१५॥\nहृत्पार्श्वमूर्धेन्द्रियमार्गशुद्धौ तथा लघुत्वेऽपि च लक्ष्यमाणे।१६।",
+      "transliteration": "kramāt kaphaḥ pittamathānilaśca yasyaiti samyagvamitaḥ sa iṣṭaḥ॥15॥\nhr̥tpārśvamūrdhēndriyamārgaśuddhau tathā laghutvē'pi ca lakṣyamāṇē।16।",
+      "transliteration_generated": false,
+      "english": "In case of a person that gets kapha, pitta and vata in succession, who experiences clarity in epigastrium side of chest, head, sense organs and lightness in the body is considered to have undergone proper emesis.",
+      "english_source": "carakaonline",
+      "english_alt": "He is considered to have undergone emesis successfully who expels the mucus, bile and air in succession and who feels that his stomach, sides of the body, sense organs and body-channels have been cleansed and that his body has become light.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15-15½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Features of insufficient emesis",
+      "sanskrit": "दुश्छर्दिते स्फोटककोठकण्डूहृत्खाविशुद्धिर्गुरुगात्रतां च॥१६॥\nतृण्मोहमूर्च्छानिलकोपनिद्राबलादिहानिर्वमनेऽति च स्यात्।१७।",
+      "transliteration": "duścharditē sphōṭakakōṭhakaṇḍūhr̥tkhāviśuddhirgurugātratāṁ ca॥16॥\ntr̥ṇmōhamūrcchānilakōpanidrābalādihānirvamanē'ti ca syāt।17।",
+      "transliteration_generated": false,
+      "english": "If inappropriate emesis is administered then it gives rise to sphotaka (Vescicular eruptions), kotha (urticaria), kandu (itching), discomfort in epigastrium as well as in sense organs and heaviness of the body.\n\nIf excess emesis is administered then it gives rise to thirst, unconsciousness, fainting, aggravation of vata, insomnia, debility etc.",
+      "english_source": "carakaonline",
+      "english_alt": "If the emesis goes wrong, then there occur eruptions, wheals and itching on the body, imperfect cleansing of the stomach and body-channels and heaviness of the limbs. Thirst, stupor,Tainting, provocation bi Vata, loss of sleep and loss of strength etc, occur in case of over-action of emesis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16-1",
+          "16-2"
+        ],
+        "wisdomlib": [
+          "16-16½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 50
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Features of proper purgation",
+      "sanskrit": "स्रोतोविशुद्धीन्द्रियसम्प्रसादौ लघुत्वमूर्जोऽग्निरनामयत्वम्॥१७॥\nप्राप्तिश्च विट्पित्तकफानिलानां सम्यग्विरिक्तस्य भवेत् क्रमेण।१८।",
+      "transliteration": "srōtōviśuddhīndriyasamprasādau laghutvamūrjō'gniranāmayatvam॥17॥\nprāptiśca viṭpittakaphānilānāṁ samyagviriktasya bhavēt kramēṇa।18।",
+      "transliteration_generated": false,
+      "english": "In case of proper purgation, a person experiences clarity in all channels of body, freshness in sense organs, lightness in the body, improvement in digestive strength and attains disease free status. Feces, pitta, kapha and vata are expelled in succession.",
+      "english_source": "carakaonline",
+      "english_alt": "Purification of the alimentary tract, clarity of the senses, lightness of the body, stimulation of the gastric fire, a sense of well-being and passing of feces, bile, mucus and wind in succession in his motions are the signs of successful purgation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17-17½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Features of inadequate purgation",
+      "sanskrit": "स्याच्छ्लेष्मपित्तानिलसम्प्रकोपः सादस्तथाऽग्नेर्गुरुता प्रतिश्या॥१८॥\nतन्द्रा तथा च्छर्दिररोचकश्च वातानुलोम्यं न च दुर्विरिक्ते।१९।",
+      "transliteration": "syācchlēṣmapittānilasamprakōpaḥ sādastathā'gnērgurutā pratiśyā॥18॥\ntandrā tathā cchardirarōcakaśca vātānulōmyaṁ na ca durviriktē।19।",
+      "transliteration_generated": false,
+      "english": "When purgation is given improperly and inadequate then it causes vitiation of kapha, pitta, vata, suppression of digestive strength, heaviness in the body, coryza, drowsiness, vomiting, anorexia and absence of vatanulomana (reverse movement of vata).",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition where purgation has acted amiss, there will be great provocation of Kapha, Pitta and Vata, exhaustion, dullness of the gastric fire, heaviness of body, coryza, torpor, vomiting, anorexia and the absence of regular peristaltic movement of the Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18-18½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Features of excess purgation",
+      "sanskrit": "कफास्रपित्तक्षयजानिलोत्थाः सुप्त्यङ्गमर्दक्लमवेपनाद्याः॥१९॥\nनिद्राबलाभावतमःप्रवेशाः सोन्मादहिक्काश्च विरेचितेऽति।२०।",
+      "transliteration": "kaphāsrapittakṣayajānilōtthāḥ suptyaṅgamardaklamavēpanādyāḥ॥19॥\nnidrābalābhāvatamaḥpravēśāḥ sōnmādahikkāśca virēcitē'ti।20।",
+      "transliteration_generated": false,
+      "english": "Excess purgation leads to vata aggravation due to diminution of kapha and pitta that causes, numbness, body aches mental fatigue, tremor, insomnia, debility, black outs, insanity and hiccup.",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition of excessive action of purgation, there will occur numbness, body-ache, exhaustion, tremors and other symptoms born of Vata which becomes provoked owing to loss of mucus, blood and bile in the motions as also torpor, loss of vitality, faintness, mental disturbance and hiccup.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19-19½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v020-021",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 21,
+      "verse_label": "20-21",
+      "section": "Follow up after purification",
+      "sanskrit": "संसृष्टभक्तं नवमेऽह्नि सर्पिस्तं पाययेताप्यनुवासयेद्वा॥२०॥\nतैलाक्तगात्राय ततो निरूहं दद्यात्र्यहान्नातिबुभुक्षिताय।\nप्रस्यागते धन्वरसेन भोज्यः समीक्ष्य वा दोषबलं यथार्हम्॥२१॥\nनरस्ततो निश्यनुवासनार्हो नात्याशितः स्यादनुवासनीयः ।२२।",
+      "transliteration": "saṁsr̥ṣṭabhaktaṁ navamē'hni sarpistaṁ pāyayētāpyanuvāsayēdvā॥20॥\ntailāktagātrāya tatō nirūhaṁ dadyātryahānnātibubhukṣitāya।\nprasyāgatē dhanvarasēna bhōjyaḥ samīkṣya vā dōṣabalaṁ yathārham॥21॥\nnarastatō niśyanuvāsanārhō nātyāśitaḥ syādanuvāsanīyaḥ ।22।",
+      "transliteration_generated": false,
+      "english": "After finishing diet regulations on ninth day (of emesis) the person should be given ghee (if subsequently purgation is intended). Similarly, on ninth day of purgation therapy unctuous enema should be given (if medicated enema is intended to be given subsequently). For three days thereafter, the body should be massaged with medicated oil and then niruha i.e. medicated decoction enema should be given when person is not much hungry. After evacuation of enema person should be given meat soup of animals inhabiting arid forest zone or any other appropriate diet depending upon the nature of dosha and the strength of digestion. Then the person should be given unctuous enema if he has not taken heavy meal, the night before and if he is fit for the same.",
+      "english_source": "carakaonline",
+      "english_alt": "Then after the rehabilitation of the patient by means of diet, he should be given on the ninth day a potion of ghee or unctuous enema.\n\nThree days after that the patient who had his body well anointed with oil and is not very hungry should be given evacuative enema when the enema fluid has returned he should be given the meat-juice of Jangala animals or any other suitable diet according to his humoral constitution and the strength of the gastric fire.\n\nThen, the person who is to be administered the unctuous enema should be given the enema at night, care being taken to see that he has not eaten a heavy meat",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20-21"
+        ],
+        "wisdomlib": [
+          "20",
+          "21",
+          "21½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 127
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Time of anuvasana (unctuous enema)",
+      "sanskrit": "शीते वसन्ते च दिवाऽनुवास्यो रात्रौ शरद्ग्रीष्मघनागमेषु॥२२॥\nतानेव दोषान् परिरक्षता ये स्नेहस्य पाने परिकीर्तिताः प्राक्।२३।",
+      "transliteration": "śītē vasantē ca divā'nuvāsyō rātrau śaradgrīṣmaghanāgamēṣu॥22॥\ntānēva dōṣān parirakṣatā yē snēhasya pānē parikīrtitāḥ prāk।23।",
+      "transliteration_generated": false,
+      "english": "In the winter and spring seasons, unctuous enema should be given during the day time. In autumn, summer and rainy seasons, it should be administered during the night time. Care should be taken to avoid mistakes as described earlier [Cha.Sa.Sutra Sthana 13/19-21] in respect of administration of oleation therapy.",
+      "english_source": "carakaonline",
+      "english_alt": "In the winter and the spring, the unctuous enema should be given by day and in the autumn, summer and the rains, it should be given at night, with due care to prevent the wrongful effects of the oleation therapy, which have been already described. (Chap. XIII Sutra).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22-22½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.58,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v023-024",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 24,
+      "verse_label": "23-24",
+      "section": "Time of anuvasana (unctuous enema)",
+      "sanskrit": "प्रत्यागते चाप्यनुवासनीये दिवा प्रदेयं व्युषिताय भोज्यम्॥२३॥\nसायं च भोज्यं परतो द्व्यहे वा त्र्यहेऽनुवास्योऽहनि पञ्चमे वा ।\nत्र्यहे त्र्यहे वाऽप्यथ पञ्चमे वा दद्यान्निरूहादनुवासनं च॥२४॥",
+      "transliteration": "pratyāgatē cāpyanuvāsanīyē divā pradēyaṁ vyuṣitāya bhōjyam॥23॥\nsāyaṁ ca bhōjyaṁ paratō dvyahē vā tryahē'nuvāsyō'hani pañcamē vā ।\ntryahē tryahē vā'pyatha pañcamē vā dadyānnirūhādanuvāsanaṁ ca॥24॥",
+      "transliteration_generated": false,
+      "english": "After evacuation of unctuous enema, the person should not take any food in the night. On the next day, food should be given to him during the day time and in the evening. Thereafter, on the second, third or fifth day unctuous enema should be given followed by niruha. Thus on every third or fifth day unctuous enema should be given while giving niruha type of medicated enema.",
+      "english_source": "carakaonline",
+      "english_alt": "After the unctuous fluid has returned, the person who has taken the unctuous enema and has spent the night quietly should be given food during the day and also in the evening. Thereafter, he is to be given unctuous enema on the second, third or fifth day. After giving the evacuative enema on every third or fifth day, he should be given the unctuous enema.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23-24"
+        ],
+        "wisdomlib": [
+          "23-24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.67,
+      "notes": [],
+      "word_count": 68
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Number of basti as per dosha dominance",
+      "sanskrit": "एकं तथा त्रीन् कफजे विकारे पित्तात्मके पञ्च तु सप्त वाऽपि।\nवाते नवैकादश वा पुनर्वा बस्तीनयुग्मान् कुशलो विदध्यात्॥२५॥",
+      "transliteration": "ēkaṁ tathā trīn kaphajē vikārē pittātmakē pañca tu sapta vā'pi।\nvātē navaikādaśa vā punarvā bastīnayugmān kuśalō vidadhyāt॥25॥",
+      "transliteration_generated": false,
+      "english": "Unctuous enema should be given in odd set of numbers in following manner:\nType of Disorder | No. of Enema to be given\nKapha disorders | 1 - 3\nPitta disorders | 5 - 7\nVata disorders | 9 - 11\nNote: This number is related to anuvasana (unctuous enema).",
+      "english_source": "carakaonline",
+      "english_alt": "In disorders of Kapha, one enema or three enemata should be given; in disorders of Pitta, five, or while in disorders of Vata, nine or even eleven should be given. In this way the expert physician should give enemata in odd numbers.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 50
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Sequence of niruha (decoction enema) and purgation",
+      "sanskrit": "नरो विरिक्तस्तु निरूहदानं विवर्जयेत् सप्तदिनान्यवश्यम्।\nशुद्धो निरूहेण विरेचनं च तद्ध्यस्य शून्यं विकसेच्छरीरम्॥२६॥",
+      "transliteration": "narō viriktastu nirūhadānaṁ vivarjayēt saptadinānyavaśyam।\nśuddhō nirūhēṇa virēcanaṁ ca taddhyasya śūnyaṁ vikasēccharīram॥26॥",
+      "transliteration_generated": false,
+      "english": "A person who has undergone purgation should avoid niruha type of medicated enema for seven days and person who has taken niruha type of medicated enema should avoid purgation therapy for seven days because it will have deleterious effects on body which is evacuated (of dosha and nourishing material) by earlier cleansing process.",
+      "english_source": "carakaonline",
+      "english_alt": "The person who has undergone purgation should definitely avoid taking evacuative enema for a period of seven days. Similarly, the person who has been cleansed by evacuative enema should avoid purgation as it will have injurious effects on the system which has already been evacuated.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 53
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v027-028",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 28,
+      "verse_label": "27-28",
+      "section": "Beneficial effects of basti",
+      "sanskrit": "बस्तिर्वयःस्थापयिता सुखायुर्बलाग्निमेधास्वरवर्णकृच्च।\nसर्वार्थकारी शिशुवृद्धयूनां निरत्ययः सर्वगदापहश्च॥२७॥\nविट्श्लेष्मपित्तानिलमूत्रकर्षी दार्ढ्यावहः शुक्रबलप्रदश्च।\nविश्वक्स्थितं दोषचयं निरस्य सर्वान् विकारान् शमयेन्निरूहः॥२८॥",
+      "transliteration": "bastirvayaḥsthāpayitā sukhāyurbalāgnimēdhāsvaravarṇakr̥cca।\nsarvārthakārī śiśuvr̥ddhayūnāṁ niratyayaḥ sarvagadāpahaśca॥27॥\nviṭślēṣmapittānilamūtrakarṣī dārḍhyāvahaḥ śukrabalapradaśca।\nviśvaksthitaṁ dōṣacayaṁ nirasya sarvān vikārān śamayēnnirūhaḥ॥28॥",
+      "transliteration_generated": false,
+      "english": "Niruha type of medicated enema has following benefits:\nPrevents ageing\nPromotes happiness, longevity, strength, power of digestion, intellect, voice and complexion\nIt accomplishes all objects.\nIt is harmless for children, old persons and youth.\nCures all diseases\nEvacuates feces, kapha, pitta, vata and urine\nPromotes sturdiness of the body\nEnriches semen and promotes strength\nIt cures all the diseases by removing accumulated dosha from entire body.",
+      "english_source": "carakaonline",
+      "english_alt": "The enema is an agent, of rejuvenation, and promoter of happiness, life, strength, gastric fire, intelligence, voice and color. It is beneficial in every way for all, whether young, adult or aged. It is free from risks, and cures all diseases.\n\nIt draws out the feces, mucus, bile, flatus and urine, and imparts firmness and enriches the semen and body strength. The evacuative enema expelling the morbid accumulations lodged in the entire body alleviates all kinds of diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27-28"
+        ],
+        "wisdomlib": [
+          "27",
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 66
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v029-031",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 31,
+      "verse_label": "29-31",
+      "section": "Benefits of unctuous enema",
+      "sanskrit": "देहे निरूहेण विशुद्धमार्गे संस्नेहनं वर्णबलप्रदं च।\nन तैलदानात् परमस्ति किञ्चिद्द्रव्यं विशेषेण समीरणार्ते ॥२९॥\nस्नेहेन रौक्ष्यं लघुतां गुरुत्वादौष्ण्याच्च शैत्यं पवनस्य हत्वा।\nतैलं ददात्याशु मनःप्रसादं वीर्यं बलं वर्णमथाग्निपुष्टिम् ॥३०॥\nमूले निषिक्तो हि यथा द्रुमः स्यान्नीलच्छदः कोमलपल्लवाग्र्यः।\nकाले महान् पुष्पफलप्रदश्च तथा नरः स्यादनुवासनेन॥३१॥",
+      "transliteration": "dēhē nirūhēṇa viśuddhamārgē saṁsnēhanaṁ varṇabalapradaṁ ca।\nna tailadānāt paramasti kiñciddravyaṁ viśēṣēṇa samīraṇārtē ॥29॥\nsnēhēna raukṣyaṁ laghutāṁ gurutvādauṣṇyācca śaityaṁ pavanasya hatvā।\ntailaṁ dadātyāśu manaḥprasādaṁ vīryaṁ balaṁ varṇamathāgnipuṣṭim ॥30॥\nmūlē niṣiktō hi yathā drumaḥ syānnīlacchadaḥ kōmalapallavāgryaḥ।\nkālē mahān puṣpaphalapradaśca tathā naraḥ syādanuvāsanēna॥31॥",
+      "transliteration_generated": false,
+      "english": "Unctuous enema promotes complexion and strength in persons of whom all the channels of the body are cleansed by niruha type of medicated enema. There is no therapy better than the administration of oil (unctuous enema) which is specifically useful for the patients afflicted with diseases caused by vata. The oil by its unctuousness, heaviness and warm properties counteracts the dryness, lightness and coldness properties of vata respectively. Administration of oil instantaneously improves complexion and digestive strength. Just as a tree irrigated with water at the root changes old blue leaves into beautiful with tender leaves and during the course of time grows to produce flowers and fruits, similarly a person changes by the administration of unctuous type of medicated enema.",
+      "english_source": "carakaonline",
+      "english_alt": "When the body-channels have been cleansed by the evacuative enema, oleation imparts color and strength to the body. There is no remedy more beneficial than the administration of oil, particularly in afflictions, of Vata.\n\nOil by its unctuous counteracts the dryness, by its heaviness counteracts the lightness and by its heat the quality of coldness due to Vata and thus quickly imparts clarity of mind, virility, strength, color and the increase of the gastric fire.\n\nJust as a tree fed with water at its roots, puts forth green leaves and delicate sprouts, and in due time grows into a big tree full of blossom and fruit, similarly does a man grow strong by means of the unctuous enema.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29-31"
+        ],
+        "wisdomlib": [
+          "29",
+          "30",
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 121
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v032-034",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 34,
+      "verse_label": "32-34",
+      "section": "Specific indications and benefits of enema",
+      "sanskrit": "स्तब्धाश्च ये सङ्कुचिताश्च येऽपि ये पङ्गवो येऽपि च भग्नरुग्णाः।\nयेषां च शाखासु चरन्ति वाताः शस्तो विशेषेण हि तेषु बस्तिः॥३२॥\nआध्मापने विग्रथिते पुरीषे शूले च भक्तानभिनन्दने च।\nएवम्प्रकाराश्च भवन्ति कुक्षौ ये चामयास्तेषु च बस्तिरिष्टः॥३३॥\nयाश्च स्त्रियो वातकृतोपसर्गा गर्भं न गृह्णन्ति नृभिः समेताः।\nक्षीणेन्द्रिया ये च नराः कृशाश्च बस्तिः प्रशस्तः परमं च तेषु॥३४॥",
+      "transliteration": "stabdhāśca yē saṅkucitāśca yē'pi yē paṅgavō yē'pi ca bhagnarugṇāḥ।\nyēṣāṁ ca śākhāsu caranti vātāḥ śastō viśēṣēṇa hi tēṣu bastiḥ॥32॥\nādhmāpanē vigrathitē purīṣē śūlē ca bhaktānabhinandanē ca।\nēvamprakārāśca bhavanti kukṣau yē cāmayāstēṣu ca bastiriṣṭaḥ॥33॥\nyāśca striyō vātakr̥tōpasargā garbhaṁ na gr̥hṇanti nr̥bhiḥ samētāḥ।\nkṣīṇēndriyā yē ca narāḥ kr̥śāśca bastiḥ praśastaḥ paramaṁ ca tēṣu॥34॥",
+      "transliteration_generated": false,
+      "english": "Medicated enema in general is indicated in following cases,\nWhose limbs have become stiff with contractures\nWho suffer from lameness\nWho are afflicted with fractures and dislocations\nWhole limbs are afflicted by the movement of different types of aggravated vata\nIt is also effective in distension of abdomen by vata, hard stool, colic in abdomen, other such ailments affecting pelvic region.\nBasti is an excellent therapy for women who are affected with complications of vata and who are unable to conceive despite their mating with male partner.\nIt is also extremely useful for men having seminal debility and emaciation of the body.",
+      "english_source": "carakaonline",
+      "english_alt": "Enema is specially indicated in persons whose limbs have become •tiff or contracted, who are suffering from lameness in both legs, who have suffered from fractures and dislocation and who suffer from rheumatic lesions affecting the extremities.\n\nEnema is also indicated in distension of abdomen, scybalous stools, colic, inappetence and similar other disorders affecting the gastro-intestinal tract.\n\nThe enema is considered the sovereign remedy in cases of women who have been afflicted with complications due to Vata, who are not able to conceive despite mating with men, and in the case of persons whose semen is weak and who are emaciated.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32-34"
+        ],
+        "wisdomlib": [
+          "32",
+          "33",
+          "34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 102
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v035-035",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 35,
+      "verse_label": "35",
+      "section": "Selection of type of enema",
+      "sanskrit": "उष्णाभिभूतेषु वदन्ति शीताञ्छीताभिभूतेषु तथा सुखोष्णान्।\nतत्प्रत्यनीकौषधसम्प्रयुक्तान् सर्वत्र बस्तीन् प्रविभज्य युञ्ज्यात् ॥३५॥",
+      "transliteration": "uṣṇābhibhūtēṣu vadanti śītāñchītābhibhūtēṣu tathā sukhōṣṇān।\ntatpratyanīkauṣadhasamprayuktān sarvatra bastīn pravibhajya yuñjyāt ॥35॥",
+      "transliteration_generated": false,
+      "english": "In those patients suffering from diseases caused due to hotness, the cooling type of enema (i.e. prepared with drugs of cold nature and not much warm) should be given and in those affected with diseases caused due to increased coldness the warm enema (i.e. prepared with drugs of hot nature and slightly warm temperature) should be given. In all cases, different types of enema containing ingredients having attributes opposite to that of etiological factors of the disease should be administered.",
+      "english_source": "carakaonline",
+      "english_alt": "The wise are of opinion that a cold enema should be given to patients afflicted with excessive heat and a genially warm enema where the patient is afflicted with cold. In this manner, the nature of the enema should generally be determined in all conditions and mixed with drugs possessing the qualities contrary to the characteristics of the disease-condition.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35"
+        ],
+        "wisdomlib": [
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 80
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v036-036",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 36,
+      "verse_label": "36",
+      "section": "Contra-indications of unctuous enema",
+      "sanskrit": "न बृंहणीयान् विदधीत बस्तीन् विशोधनीयेषु गदेषु वैद्यः।\nकुष्ठप्रमेहादिषु मेदुरेषु नरेषु ये चापि विशोधनीयाः॥३६॥",
+      "transliteration": "na br̥ṁhaṇīyān vidadhīta bastīn viśōdhanīyēṣu gadēṣu vaidyaḥ।\nkuṣṭhapramēhādiṣu mēdurēṣu narēṣu yē cāpi viśōdhanīyāḥ॥36॥",
+      "transliteration_generated": false,
+      "english": "In diseases that are indicated for purification, kushtha (obstinate skin diseases), prameha (obstinate urinary diseases), sthaulya (obesity) etc. nourishing type of enema should not be given.",
+      "english_source": "carakaonline",
+      "english_alt": "The roborant enema should not be administered in disease-conditions indicating depletion therapy, such as dermatosis, urinary disorders etc., as also to men with excessive adiposity who need to be given the purificatory and the depletory treatment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36"
+        ],
+        "wisdomlib": [
+          "36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v037-037",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 37,
+      "verse_label": "37",
+      "section": "Contra-indications of decoction type of enema",
+      "sanskrit": "क्षीणक्षतानां न विशोधनीयान्न शोषिणां नो भृशदुर्बलानाम्।\nन मूर्च्छितानां न विशोधितानां येषां च दोषेषु निबद्धमायुः॥३७॥",
+      "transliteration": "kṣīṇakṣatānāṁ na viśōdhanīyānna śōṣiṇāṁ nō bhr̥śadurbalānām।\nna mūrcchitānāṁ na viśōdhitānāṁ yēṣāṁ ca dōṣēṣu nibaddhamāyuḥ॥37॥",
+      "transliteration_generated": false,
+      "english": "Evacuating type of enema should not be given to the patients suffering from weakness, severely wounded, emaciation, extreme debility, fainting, to those who have already undergone the process of purification, and to those whose life is dependent upon the holding up of dosha (morbid matter).",
+      "english_source": "carakaonline",
+      "english_alt": "And the evacuative enema should not be given to persons who are cachectic due to pectoral lesions, who are dehydrated, who are extremely debilitated, who are unconscious, and who are already purged as also in conditions where the excretory matter is the only hold for life.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37"
+        ],
+        "wisdomlib": [
+          "37"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v038-039",
+      "pada": null,
+      "verse_start": 38,
+      "verse_end": 39,
+      "verse_label": "38-39",
+      "section": "Importance of basti therapy",
+      "sanskrit": "शाखागताः कोष्ठगताश्च रोगा मर्मोर्ध्वसर्वावयवाङ्गजाश्च।\nये सन्ति तेषां न हि कश्चिदन्यो वायोः परं जन्मनि हेतुरस्ति॥३८॥\nविण्मूत्रपित्तादिमलाशयानां विक्षेपसङ्घातकरः स यस्मात्।\nतस्यातिवृद्धस्य शमाय नान्यद्बस्तिं विना भेषजमस्ति किञ्चित्॥३९॥\nतस्माच्चिकित्सार्धमिति ब्रुवन्ति सर्वां चिकित्सामपि बस्तिमेके।४०।",
+      "transliteration": "śākhāgatāḥ kōṣṭhagatāśca rōgā marmōrdhvasarvāvayavāṅgajāśca।\nyē santi tēṣāṁ na hi kaścidanyō vāyōḥ paraṁ janmani hēturasti॥38॥\nviṇmūtrapittādimalāśayānāṁ vikṣēpasaṅghātakaraḥ sa yasmāt।\ntasyātivr̥ddhasya śamāya nānyadbastiṁ vinā bhēṣajamasti kiñcit॥39॥\ntasmāccikitsārdhamiti bruvanti sarvāṁ cikitsāmapi bastimēkē।40।",
+      "transliteration_generated": false,
+      "english": "None other than vata is responsible for all diseases origination in shakha (peripheral tissues), koshtha (visceral organs), marma (vital points of the body), urdhva (upper part of body), sarvavaya (covering entire body) and anga (individual parts of the body). Vata is responsible for separation and combination of stool, urine, pitta etc. including other excreta and tissue elements. When it gets highly aggravated there is no remedy other than basti for its alleviation. Therefore, basti is considered by physicians to be the half of entire therapeutics. Some physicians even consider it as whole of the therapeutics.",
+      "english_source": "carakaonline",
+      "english_alt": "There is no cause greater than Vata in the manifestation of diseases affecting the peripheral regions or the alimentary tract or vital organs or the upper part of the body or the whole body or part of the body. Since the Vata is the motive force behind the function of elimination or retention of feces, urine, bile and other excreta in their respective emunctories, there is no remedy other than the enema in the alleviation of Vata that is excessively provoked. It is therefore that some physicians are of the opinion that enema constitutes, half of the treatment, while others hold it to be not half but the whole of treatment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "38-39"
+        ],
+        "wisdomlib": [
+          "38-39½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 95
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v040-040",
+      "pada": null,
+      "verse_start": 40,
+      "verse_end": 40,
+      "verse_label": "40",
+      "section": "Mode of action of basti",
+      "sanskrit": "नाभिप्रदेशं कटिपार्श्वकुक्षिं गत्वा शकृद्दोषचयं विलोड्य ॥४०॥\nसंस्नेह्य कायं सपुरीषदोषः सम्यक् सुखेनैति च यः स बस्तिः ।४१।",
+      "transliteration": "nābhipradēśaṁ kaṭipārśvakukṣiṁ gatvā śakr̥ddōṣacayaṁ vilōḍya ॥40॥\nsaṁsnēhya kāyaṁ sapurīṣadōṣaḥ samyak sukhēnaiti ca yaḥ sa bastiḥ ।41।",
+      "transliteration_generated": false,
+      "english": "The therapy that while moving in umbilical region, lumbar region, sides of the chest and pelvic regions churns up stool including all the other morbid matter located there and appropriately eliminates them with ease after oleating the body is called basti.",
+      "english_source": "carakaonline",
+      "english_alt": "Enema is that which reaching upto the umbilical, iliac, lumbar and hypochondriac regions and churning up the fecal and morbid matter and spreading the unctuous effect in the whole body, draws out the fecal and morbid matter with ease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "40"
+        ],
+        "wisdomlib": [
+          "40-40½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v041-041",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 41,
+      "verse_label": "41",
+      "section": "Signs of properly administered niruha basti",
+      "sanskrit": "प्रसृष्टविण्मूत्रसमीरणत्वं रुच्यग्निवृद्ध्याशयलाघवानि॥४१॥\nरोगोपशान्तिः प्रकृतिस्थता च बलं च तत् स्यात् सुनिरूढलिङ्गम्।४२।",
+      "transliteration": "prasr̥ṣṭaviṇmūtrasamīraṇatvaṁ rucyagnivr̥ddhyāśayalāghavāni॥41॥\nrōgōpaśāntiḥ prakr̥tisthatā ca balaṁ ca tat syāt sunirūḍhaliṅgam।42।",
+      "transliteration_generated": false,
+      "english": "When niruha i.e. evacuating type of enema is administered properly then it causes proper elimination of stool, urine and flatus; promotes appetite and power of digestion; gives lightness to the ashaya; attenuates disease and restores natural health and strength.",
+      "english_source": "carakaonline",
+      "english_alt": "Elimination of feces, urine and air, increase of the appetite and the gastric fire, lightness of the emunctories and alleviation of ailments and return to health and vitality, are the signs of the successful administration of the evacuative enema.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41"
+        ],
+        "wisdomlib": [
+          "41-41½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v042-042",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 42,
+      "verse_label": "42",
+      "section": "Signs of inadequately administered niruha basti",
+      "sanskrit": "स्याद्रुक्छिरोहृद्गुदबस्तिलिङ्गे शोफः प्रतिश्यायविकर्तिके च॥४२॥\nहृल्लासिका मारुतमूत्रसङ्गः श्वासो न सम्यक् च निरूहिते स्युः।४३।",
+      "transliteration": "syādrukchirōhr̥dgudabastiliṅgē śōphaḥ pratiśyāyavikartikē ca॥42॥\nhr̥llāsikā mārutamūtrasaṅgaḥ śvāsō na samyak ca nirūhitē syuḥ।43।",
+      "transliteration_generated": false,
+      "english": "When niruha i.e. evacuating type of enema is not administered properly then it causes pain in head, cardiac region, anal region, urinary bladder and genital organs; edema, coryza, griping pain and nausea; retention of flatus and urine and dyspnea.",
+      "english_source": "carakaonline",
+      "english_alt": "If the evacuative enema has not acted satisfactorily, there will be pain in the head, stomach, rectum, bladder and phallus, edema, coryza, griping pain, nausea, retention of flatus and urine, and dyspnea.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42"
+        ],
+        "wisdomlib": [
+          "42-42½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.58,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v043-043",
+      "pada": null,
+      "verse_start": 43,
+      "verse_end": 43,
+      "verse_label": "43",
+      "section": "Signs of excessively administered niruha basti",
+      "sanskrit": "लिङ्गं यदेवातिविरेचितस्य भवेत्तदेवातिनिरूहितस्य॥४३॥",
+      "transliteration": "liṅgaṁ yadēvātivirēcitasya bhavēttadēvātinirūhitasya॥43॥",
+      "transliteration_generated": false,
+      "english": "Symptoms of excessive outcome of evacuative enema are similar to the symptoms to that of excessive administration of purgation therapy (as mentioned earlier).",
+      "english_source": "carakaonline",
+      "english_alt": "The signs of the over-action of the evacuative enema are the same as those produced by the over-action of purgation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "43"
+        ],
+        "wisdomlib": [
+          "43"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v044-044",
+      "pada": null,
+      "verse_start": 44,
+      "verse_end": 44,
+      "verse_label": "44",
+      "section": "Signs of proper administration of unctuous enema",
+      "sanskrit": "प्रत्येत्यसक्तं सशकृच्च तैलं रक्तादिबुद्धीन्द्रियसम्प्रसादः ।\nस्वप्नानुवृत्तिर्लघुता बलं च सृष्टाश्च वेगाः स्वनुवासिते स्युः॥४४॥",
+      "transliteration": "pratyētyasaktaṁ saśakr̥cca tailaṁ raktādibuddhīndriyasamprasādaḥ ।\nsvapnānuvr̥ttirlaghutā balaṁ ca sr̥ṣṭāśca vēgāḥ svanuvāsitē syuḥ॥44॥",
+      "transliteration_generated": false,
+      "english": "Proper administration of anuvasana basti i.e. unctuous enema gives following symptoms,\nReturn of administered enema with fecal matter without any obstruction.\nPurifies body elements such as blood etc.\nClarifies intellect and senses\nImparts sound sleep\nCauses lightness and strength in the body\nProper manifestation of natural urges without any obstruction.",
+      "english_source": "carakaonline",
+      "english_alt": "The signs of the successful unctuous enema are the return of oil with the fecal matter without being stuck up anywhere, the clarity of blood and other body-elements and intellect and the sense organs, inclination to sleep, lightness of body, increase of vitality and regulation of the excretory urges.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "44"
+        ],
+        "wisdomlib": [
+          "44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.47,
+      "notes": [],
+      "word_count": 50
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v045-045",
+      "pada": null,
+      "verse_start": 45,
+      "verse_end": 45,
+      "verse_label": "45",
+      "section": "Signs of inadequate administration of unctuous enema",
+      "sanskrit": "अधःशरीरोदरबाहुपृष्ठपार्श्वेषु रुग्रूक्षखरं च गात्रम् ।\nग्रहश्च विण्मूत्रसमीरणानामसम्यगेतान्यनुवासितस्य ॥४५॥\nहृल्लासमोहक्लमसादमूर्च्छाविकर्तिका चात्यनुवासितस्य।४६।",
+      "transliteration": "adhaḥśarīrōdarabāhupr̥ṣṭhapārśvēṣu rugrūkṣakharaṁ ca gātram ।\ngrahaśca viṇmūtrasamīraṇānāmasamyagētānyanuvāsitasya ॥45॥\nhr̥llāsamōhaklamasādamūrcchāvikartikā cātyanuvāsitasya।46।",
+      "transliteration_generated": false,
+      "english": "Improperly administered unctuous enema causes pain in lower part of the body, abdomen, arms, back and sides of the chest; gives rise to dryness and roughness of the body and obstruction in the passage of stool, urine and flatus.\n\nWhereas excessively administered unctuous enema causes nausea, unconsciousness, mental fatigue, exhaustion, fainting and griping pain.",
+      "english_source": "carakaonline",
+      "english_alt": "The signs of the imperfect action of the unctuous enema are pain in the lower part of the body, abdomen, arms, back and sides of the body, dryness and roughness of the limbs and the retention of feces, urine and flatus.\n\nAnd the signs of the excessive action of the unctuous enema are nausea, stupor, fatigue, exhaustion, fainting and griping pain.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "45-1",
+          "45-2"
+        ],
+        "wisdomlib": [
+          "45",
+          "45½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.65,
+      "notes": [],
+      "word_count": 54
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v046-048",
+      "pada": null,
+      "verse_start": 46,
+      "verse_end": 48,
+      "verse_label": "46-48",
+      "section": "Duration of retaining unctuous enema",
+      "sanskrit": "यस्येह यामाननुवर्तते त्रीन् स्नेहो नरः स्यात् स विशुद्धदेहः॥४६॥\nआश्वागतेऽन्यस्तु पुनर्विधेयः स्नेहो न संस्नेहयति ह्यतिष्ठन्।४७।\nत्रिंशन्मताः कर्म नु बस्तयो हि कालस्ततोऽर्धेन ततश्च योगः॥४७॥\nसान्वासना द्वादश वै निरूहाः प्राक् स्नेह एकः परतश्च पञ्च।\nकाले त्रयोऽन्ते पुरतस्तथैकः स्नेहा निरूहान्तरिताश्च षट् स्युः॥४८॥\nयोगे निरूहास्त्रय एव देयाः स्नेहाश्च पञ्चैव परादिमध्याः।४९।",
+      "transliteration": "yasyēha yāmānanuvartatē trīn snēhō naraḥ syāt sa viśuddhadēhaḥ॥46॥\nāśvāgatē'nyastu punarvidhēyaḥ snēhō na saṁsnēhayati hyatiṣṭhan।47।\ntriṁśanmatāḥ karma nu bastayō hi kālastatō'rdhēna tataśca yōgaḥ॥47॥\nsānvāsanā dvādaśa vai nirūhāḥ prāk snēha ēkaḥ parataśca pañca।\nkālē trayō'ntē puratastathaikaḥ snēhā nirūhāntaritāśca ṣaṭ syuḥ॥48॥\nyōgē nirūhāstraya ēva dēyāḥ snēhāśca pañcaiva parādimadhyāḥ।49।",
+      "transliteration_generated": false,
+      "english": "If unctuous enema is retained for three yama (nine hours) then the body of the person gets cleansed of morbid matter. If it comes out quickly then another unctuous enema should be administered as the previous one did not produce unctuous effect in the body.\n\nIn karma basti, thirty enemas are to be administered. In kala basti the number of enema should be half of the former. In the yoga basti the number of enema should be half of the kala basti.\nIn karma basti twelve unctuous enemas and twelve evacuating enemas should be given alternately. Before this one unctuous enema in the beginning and at the end five unctuous enemas should be administered.\nIn kala basti six unctuous enemas and six evacuating enemas should be given alternately. Before this one unctuous enema in the beginning and at the end three unctuous enemas should be administered.\nIn yoga basti three evacuating enemas should be given. In the beginning, in the middle and at the end, total of five unctuous enemas should be administered.",
+      "english_source": "carakaonline",
+      "english_alt": "That person's body is well-purified in whom the unctuous fluid returns after three Yamas; if it returns much earlier, then another enema should be given. If the unctuous enema is not retained, it cannot produce the desired unctuous effect in the body.\n\nIn the Karma type of procedure, it is laid down that thirty enemata should be given; in the Kala type of procedure half this number should be given; and in the Yoga type procedure the half of the last. In the first procedure, twelve each of the unctuous and evacuative enemata should be given in the middle; one unctuous enema in the beginning and five at the end should he given. In Kala type of procedure, there will be one unctuous enema in the beginning, six each of unctuous and evacuative enemata in the middle, and three unctuous enemata in the end. In Yoga type, of procedures, only three evacuative enemata are to be given and five of unctuous enemata. These latter may be given at any time, that is, either in the beginning, the middle or the end.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "46",
+          "46-48"
+        ],
+        "wisdomlib": [
+          "46-46½",
+          "47-48½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.51,
+      "notes": [],
+      "word_count": 173
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v049-049",
+      "pada": null,
+      "verse_start": 49,
+      "verse_end": 49,
+      "verse_label": "49",
+      "section": "Duration and schedule of karma, kala and yoga basti",
+      "sanskrit": "त्रीन् पञ्च वाऽऽहुश्चतुरोऽथ षड्वा वातादिकानामनुवासनीयान् ॥४९॥\nस्नेहान् प्रदायाशु भिषग्विदध्यात् स्रोतोविशुद्यर्थमतो निरूहान्।५०।",
+      "transliteration": "trīn pañca vāhuścaturō'tha ṣaḍvā vātādikānāmanuvāsanīyān ॥49॥\nsnēhān pradāyāśu bhiṣagvidadhyāt srōtōviśudyarthamatō nirūhān।50।",
+      "transliteration_generated": false,
+      "english": "Physician should administer three, five, four or six unctuous enemas in patients suffering from disorders caused by vata (pitta and kapha) etc. and then for the cleansing of micro channels should administer evacuating type of enema.",
+      "english_source": "carakaonline",
+      "english_alt": "They say that after giving three, four, five or six unctuous enemata according to the degree of morbid humors i.e., Vata etc., the physician should give evacuative enemata for the purification, of the body-channels.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "49"
+        ],
+        "wisdomlib": [
+          "49-49½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v050-052",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 52,
+      "verse_label": "50-52",
+      "section": "Proper, inadequate and excess administration of shirovirechana",
+      "sanskrit": "विशुद्धदेहस्य ततः क्रमेण स्निग्धं तलस्वेदितमुत्तमाङ्गम्॥५०॥\nविरेचयेत्त्रिर्द्विरथैकशो वा बलं समीक्ष्य त्रिविधं मलानाम्।\nउरःशिरोलाघवमिन्द्रियाच्छ्यं स्रोतोविशुद्धिश्च भवेद्विशुद्धे॥५१॥\nगलोपलेपः शिरसो गुरुत्वं निष्ठीवनं चाप्यथ दुर्विरिक्ते।\nशिरोक्षिशङ्खश्रवणार्तितोदावत्यर्थशुद्धे तिमिरं च पश्येत्॥५२॥\nस्यात्तर्पणं तत्र मृदु द्रवं च स्निग्धस्य तीक्ष्णं तु पुनर्न योगे।५३।",
+      "transliteration": "viśuddhadēhasya tataḥ kramēṇa snigdhaṁ talasvēditamuttamāṅgam॥50॥\nvirēcayēttrirdvirathaikaśō vā balaṁ samīkṣya trividhaṁ malānām।\nuraḥśirōlāghavamindriyācchyaṁ srōtōviśuddhiśca bhavēdviśuddhē॥51॥\ngalōpalēpaḥ śirasō gurutvaṁ niṣṭhīvanaṁ cāpyatha durviriktē।\nśirōkṣiśaṅkhaśravaṇārtitōdāvatyarthaśuddhē timiraṁ ca paśyēt॥52॥\nsyāttarpaṇaṁ tatra mr̥du dravaṁ ca snigdhasya tīkṣṇaṁ tu punarna yōgē।53।",
+      "transliteration_generated": false,
+      "english": "After proper body cleansing/purification his head should be consecutively anointed and fomented with the help of the palm. After ascertaining the strength of the three types of dosha he should be given shirovirechana (errhine) therapy, once, twice or thrice.\nAppropriately administered shirovirechana gives rise to lightening of the chest and head, clarity of the senses and cleansing of the micro channels of the body. Inappropriate administration leads to adhesion of sticky material in the throat, heaviness of the head and ptyalism.\nExcessive administration of shirovirechana causes cutting and aching pain in head, eyes, temples, ears and leads to fainting.\nExcessive administration hazards should be treated with demulcent drinks and medications which are soft and liquid in nature.\nFor the management of conditions arising out of inappropriate administration of shirovirechana the patient should be given oleation therapy and thereafter strong shirovirechana should be administered.",
+      "english_source": "carakaonline",
+      "english_alt": "After the body has been purified, the person's head should be methodically anointed and sweated with the palm of the hand. The physician on ascertaining the degree of intensity of the morbid humors, should give errhine treatment, once, twice or thrice as required.\n\nIn case of successful errhine therapy, there will be lightness of the chest and head, clarity of the senses and purification of the body-channels. If the errhine therapy has acted amiss, there will be mucus-secretions in the throat, heaviness of the head and ptyalism. In over-action of the errhine therapy, there will be aching pain in the head, eyes temple and ear, and faintness. In case of over-action, the remedy consists in the administration of demulcent drinks and soft and fluid medications.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50-52"
+        ],
+        "wisdomlib": [
+          "50-50½",
+          "51-52"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 143
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v053-053",
+      "pada": null,
+      "verse_start": 53,
+      "verse_end": 53,
+      "verse_label": "53",
+      "section": "Proper, inadequate and excess administration of shirovirechana",
+      "sanskrit": "इत्यातुरस्वस्थसुखः प्रयोगो बलायुषोर्वृद्धिकृदामयघ्नः॥५३॥\nकालस्तु बस्त्यादिषु याति यावांस्तावान् भवेद्द्विः परिहारकालः।५४।",
+      "transliteration": "ityāturasvasthasukhaḥ prayōgō balāyuṣōrvr̥ddhikr̥dāmayaghnaḥ॥53॥\nkālastu bastyādiṣu yāti yāvāṁstāvān bhavēddviḥ parihārakālaḥ।54।",
+      "transliteration_generated": false,
+      "english": "In this manner the Panchakarma therapies are described to ensure happiness in both patient and healthy persons by promoting their strength and longevity and also curing the diseases.\n\nThe interval between two courses of any basti etc. (cleansing therapy) should be double the period required for administration of that therapy.",
+      "english_source": "carakaonline",
+      "english_alt": "In case of under-action, the subject should be given a stronger dose of errhines after preparation with fresh oleation. Thus we have described the courses of the purificatory therapy, which are conducive to the establishment of the health and happiness of the patient, and also which promote the vitality and length of life, and are curative of all diseaseconditions.\n\nThe period of post-purificatory regimen is double that of the time occupied by the purificatory therapy.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "53-1",
+          "53-2"
+        ],
+        "wisdomlib": [
+          "53",
+          "53½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 50
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v054-054",
+      "pada": null,
+      "verse_start": 54,
+      "verse_end": 54,
+      "verse_label": "54",
+      "section": "Factors to be avoided during Panchakarma",
+      "sanskrit": "अत्यासनस्थानवचांसि यानं स्वप्नं दिवा मैथुनवेगरोधान्॥५४॥\nशीतोपचारातपशोकरोषांस्त्यजेदकालाहितभोजनं च।५५।",
+      "transliteration": "atyāsanasthānavacāṁsi yānaṁ svapnaṁ divā maithunavēgarōdhān॥54॥\nśītōpacārātapaśōkarōṣāṁstyajēdakālāhitabhōjanaṁ ca।55।",
+      "transliteration_generated": false,
+      "english": "During cleansing therapies one should avoid excessive sitting, standing, speaking and riding, sleep during day time, sexual intercourse, suppression of natural urges, cooling regimens, exposure to sun, grief, anger and intake of untimely and unwholesome food.",
+      "english_source": "carakaonline",
+      "english_alt": "The post purificatory regimen is thus: One should avoid excessive sitting, standing or talking, riding or driving, sleeping by day, sexual intercourse, the suppression of natural urges, indulgence in cold things, sun-heat, worry, anger and untimely and unwholesome food",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "54"
+        ],
+        "wisdomlib": [
+          "54-54½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.56,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v055-055",
+      "pada": null,
+      "verse_start": 55,
+      "verse_end": 55,
+      "verse_label": "55",
+      "section": "Factors to be avoided during Panchakarma",
+      "sanskrit": "बद्धे प्रणीते विषमं च नेत्रे मार्गे तथाऽर्शःकफविड्विबद्धे ॥५५॥\nन याति बस्तिर्न सुखं निरेति दोषावृतोऽल्पो यदि वाऽल्पवीर्यः।५६।",
+      "transliteration": "baddhē praṇītē viṣamaṁ ca nētrē mārgē tathā'rśaḥkaphaviḍvibaddhē ॥55॥\nna yāti bastirna sukhaṁ nirēti dōṣāvr̥tō'lpō yadi vā'lpavīryaḥ।56।",
+      "transliteration_generated": false,
+      "english": "Factors responsible for inhibiting enema to enter smoothly:\nIf nozzle is clogged or inserted obliquely\nIf rectal passage is blocked by piles, mucus or hard stool\nFactors responsible for inappropriate evacuation enema:\nIf the path is obstructed by dosha\nIf enema is administered in less amount\nIf the enema is of low potency",
+      "english_source": "carakaonline",
+      "english_alt": "In cases where the enema tube is clogged or held obliquely, or where the rectal passage is blocked by piles, mucus or hard stools, or where the enema solution, owing to insufficiency of its quantity or strength is powerless to break through the obstruction of morbid matter, the enema does not succeed in reaching its destination or even if it does, it does not return in time or with ease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "55"
+        ],
+        "wisdomlib": [
+          "55-55½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 53
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v056-056",
+      "pada": null,
+      "verse_start": 56,
+      "verse_end": 56,
+      "verse_label": "56",
+      "section": "Factors to be avoided during Panchakarma",
+      "sanskrit": "प्राप्ते तु वर्चोनिलमूत्रवेगे वातेऽतिवृद्धेऽल्पबले गुदे वा॥५६॥\nअत्युष्णतीक्ष्णश्च मृदौ च कोष्ठे प्रणीतमात्रः पुनरेति बस्तिः।५७।",
+      "transliteration": "prāptē tu varcōnilamūtravēgē vātē'tivr̥ddhē'lpabalē gudē vā॥56॥\natyuṣṇatīkṣṇaśca mr̥dau ca kōṣṭhē praṇītamātraḥ punarēti bastiḥ।57।",
+      "transliteration_generated": false,
+      "english": "Factors responsible for immediate evacuation of enema:\nIf there is sudden urge for voiding feces, flatus or urine\nIf there is excessive aggravation of vata\nIf there is lack of strength in anal muscles to retain the enema\nIf the enema contains ingredients which are excessively hot and strong\nIf the person has laxed bowel.",
+      "english_source": "carakaonline",
+      "english_alt": "In conditions where there is sudden urge for voiding feces, flatus, or urine, or where there is excessive increase of Vata, or where the enema fluid is excessively hot and pungent, or the person is of the soft-bowelled type, the enema returns immediately after being injected.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "56"
+        ],
+        "wisdomlib": [
+          "56-56½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.47,
+      "notes": [],
+      "word_count": 55
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v057-058",
+      "pada": null,
+      "verse_start": 57,
+      "verse_end": 58,
+      "verse_label": "57-58",
+      "section": "Reason for failure of basti to cure curable diseases",
+      "sanskrit": "मेदःकफाभ्यामनिलो निरुद्धः शूलाङ्गसुप्तिश्वयथून् करोति॥५७॥\nस्नेहं तु युञ्जन्नबुधस्तु तस्मै संवर्धयत्येव हि तान् विकारान्।\nरोगास्तथाऽन्येऽप्यवितर्क्यमाणाः परस्परेणावगृहीतमार्गाः॥५८॥\nसन्दूषिता धातुभिरेव चान्यैः स्वैर्भेषजैर्नोपशमं व्रजन्ति।५९।",
+      "transliteration": "mēdaḥkaphābhyāmanilō niruddhaḥ śūlāṅgasuptiśvayathūn karōti॥57॥\nsnēhaṁ tu yuñjannabudhastu tasmai saṁvardhayatyēva hi tān vikārān।\nrōgāstathā'nyē'pyavitarkyamāṇāḥ parasparēṇāvagr̥hītamārgāḥ॥58॥\nsandūṣitā dhātubhirēva cānyaiḥ svairbhēṣajairnōpaśamaṁ vrajanti।59।",
+      "transliteration_generated": false,
+      "english": "If the vata gets occluded by meda (fats) and kapha then it gives rise to colic pain, numbness of the body and edema. When an ignorant physician administers sneha then they actually get aggravated. Similarly, other dosha overlap each other in their pathway and get afflicted with tissue elements of different nature. If not differentially diagnosed, these ailments do not get alleviated even though specific remedies are administered.",
+      "english_source": "carakaonline",
+      "english_alt": "The Vata being obstructed by accumulations of fat or of mucus, gives rise to colic, numbness of the limbs and edema. The ignorant physician giving an unctuous enema in such conditions, will only further aggravate those very conditions.\n\nSimilarly, other disorders which overlap each other in their courses and get mixed up with the morbidity of other body-elements and consequently prove difficult for diagnosis, fail to yield to the specific remedies.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "57-58"
+        ],
+        "wisdomlib": [
+          "57-57½",
+          "58-58½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 68
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v059-059",
+      "pada": null,
+      "verse_start": 59,
+      "verse_end": 59,
+      "verse_label": "59",
+      "section": "Reason for failure of basti to cure curable diseases",
+      "sanskrit": "सर्वं च रोगप्रशमाय कर्म हीनातिमात्रं विपरीतकालम्॥५९॥\nमिथ्योपचाराच्च न तं विकारं शान्तिं नयेत् पथ्यमपि प्रयुक्तम्।६०।",
+      "transliteration": "sarvaṁ ca rōgapraśamāya karma hīnātimātraṁ viparītakālam॥59॥\nmithyōpacārācca na taṁ vikāraṁ śāntiṁ nayēt pathyamapi prayuktam।60।",
+      "transliteration_generated": false,
+      "english": "When correct treatment is given but in low or excess doses, in inappropriate time or in wrong manner then it fails to cure diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "All therapeutic measures designed to alleviate disease, however wholesome and however skilfully given, fail to bring about the alleviation of disease, if they are used either in insufficient or excessive measure or at the wrong time or in the wrong manner.\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "59"
+        ],
+        "wisdomlib": [
+          "59-59½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "siddhisthana_ch01_v060-061",
+      "pada": null,
+      "verse_start": 60,
+      "verse_end": 61,
+      "verse_label": "60-61",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nप्रश्नानिमान् द्वादश पञ्चकर्माण्युद्दिश्य सिद्धाविह कल्पनायाम्॥६०॥\nप्रजाहितार्थं भगवान् महार्थान् सम्यग्जगादर्षिवरोऽत्रिपुत्रः॥६१॥",
+      "transliteration": "tatra ślōkaḥ-\npraśnānimān dvādaśa pañcakarmāṇyuddiśya siddhāviha kalpanāyām॥60॥\nprajāhitārthaṁ bhagavān mahārthān samyagjagādarṣivarō'triputraḥ॥61॥",
+      "transliteration_generated": false,
+      "english": "To sum up,\nLord Atreya the foremost among the sages described the successful administration of Panchakarma for the well being of the people in the form of answer to the twelve queries.",
+      "english_source": "carakaonline",
+      "english_alt": "The worshipful son of Atri, the foremost of sages, in this chapter on the successful application of various therapeutic measures, declared fully for the good of the people, the answers to twelve questions of great significance concerning the five purificatory procedures.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "60-61"
+        ],
+        "wisdomlib": [
+          "60-60½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 32
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "1",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Success in Treatment in the treatise compiled by Agnivesha and revised by Caraka, the first chapter entitled 'The Successful Application of the Various Therapeutic Measures[kalpana-siddhi]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 43,
+    "verses": 61,
+    "both_english": 43,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 42,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 2621,
+    "words_english_alt": 2732
+  }
+}

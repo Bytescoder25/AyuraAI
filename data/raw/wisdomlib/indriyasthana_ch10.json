@@ -5,7 +5,7 @@
   "chapter_number": 10,
   "chapter_title": "Prognosis of Impending Death (sadyas-marana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083020.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -39,7 +39,7 @@
     },
     {
       "verse_number": "4",
-      "text": "If the patient, suffering from a full grown malignant Vata-tumor in the cardiac region, develops intense thirst, he will be robbed of his life at once.\n5 Rendering the calf-muscles flabby and the nose crooked the morbid Vata, moving about in the body in a provoked condition, robs the victim of his life immediately.\n6 If a man, who is suffering from a disease characterised by drooping of the eye-brows and severe internal burning pain, develops hiccup, it will rob him of his life immediately.",
+      "text": "If the patient, suffering from a full grown malignant Vata-tumor in the cardiac region, develops intense thirst, he will be robbed of his life at once.",
       "section": "",
       "verse_start": 4,
       "verse_end": 4,
@@ -48,11 +48,51 @@
       "verse_uncertain": false
     },
     {
+      "verse_number": "5",
+      "text": "Rendering the calf-muscles flabby and the nose crooked the morbid Vata, moving about in the body in a provoked condition, robs the victim of his life immediately.",
+      "section": "",
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "6",
+      "text": "If a man, who is suffering from a disease characterised by drooping of the eye-brows and severe internal burning pain, develops hiccup, it will rob him of his life immediately.",
+      "section": "",
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
       "verse_number": "7",
-      "text": "The provoked Vata, going astray i.e. in an upward direction in the body of the man who has suffered loss of blood and flesh and whose both the sides of the neck are distended, will take away his life immediately.\n8 If, in an emaciated man, the morbid Vata, rushing between the pelvic region and the umbilical region, seizes the groins, it takes away his life immediately.\n9 If in a man whose eyes are rigid and dilated, the Vata, forcibly stretching out to the front ends of the ribs, seizes the region of the chest, it takes away his life immediately.",
+      "text": "The provoked Vata, going astray i.e. in an upward direction in the body of the man who has suffered loss of blood and flesh and whose both the sides of the neck are distended, will take away his life immediately.",
       "section": "",
       "verse_start": 7,
       "verse_end": 7,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "8",
+      "text": "If, in an emaciated man, the morbid Vata, rushing between the pelvic region and the umbilical region, seizes the groins, it takes away his life immediately.",
+      "section": "",
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "9",
+      "text": "If in a man whose eyes are rigid and dilated, the Vata, forcibly stretching out to the front ends of the ribs, seizes the region of the chest, it takes away his life immediately.",
+      "section": "",
+      "verse_start": 9,
+      "verse_end": 9,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -129,10 +169,20 @@
     },
     {
       "verse_number": "17",
-      "text": "The man whose gastric region is afflicted with shooting pain and who suffers from thirst and severe spasm of the anus, gives up his life immediately.\n18 The morbid Vata, entrenching itself in the colon, destroys consciousness and causing a stertorous sound in the throat, carries away the man's life immediately.",
+      "text": "The man whose gastric region is afflicted with shooting pain and who suffers from thirst and severe spasm of the anus, gives up his life immediately.",
       "section": "",
       "verse_start": 17,
       "verse_end": 17,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "18",
+      "text": "The morbid Vata, entrenching itself in the colon, destroys consciousness and causing a stertorous sound in the throat, carries away the man's life immediately.",
+      "section": "",
+      "verse_start": 18,
+      "verse_end": 18,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -178,14 +228,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 17,
-  "word_count": 595,
+  "total_verses": 22,
+  "word_count": 590,
   "pages": [
     {
       "page": "-",
       "title": "Prognosis of Impending Death (sadyas-marana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083020.html",
-      "verses": 17
+      "verses": 22
     }
   ]
 }

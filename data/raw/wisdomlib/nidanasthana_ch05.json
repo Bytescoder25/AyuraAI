@@ -5,7 +5,7 @@
   "chapter_number": 5,
   "chapter_title": "The Pathology of Dermatosis (kushtha-nidana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629259.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -79,10 +79,20 @@
     },
     {
       "verse_number": "5",
-      "text": "Thus these are the seven main types of dermatosisdermatosis (kushtha). When these combine in varying degrees, they cause various types of the disease.\n6 Here we explain in short the pathology of all types of dermatosis (kushtha). Sudden changes from cold to heat without observing the rules of gradual change, and similarly sudden change from fasting to diet without observing the rules of gradual change, and taking constantly and excessively honey, treacle fish, Lakucha, radish, and Kakamaci [kākamācī], taking predigestion meals; also eating the Cilicima fish with milk and taking food made mainly of Hayanaka [hāyanaka], wild barley, Cinaka [cīnaka], Uddalaka [uddalaka] and commonmillet grains along with milk, curds, butter-milk, indian jujube, horse^gram,. black gram, linseed, safflower and unctuous articles. If having indulged excessively in these a person is addicted to excessive, sexual intercourse, excercise or grief, plunges suddenly into cold water or if he eats irritant food without, vomiting out the misdigested food or suppresses the urge for vomiting or indulges in excessive oleation, all the three humors get simultaneously provoked. The four body-elements such as skin etc,, become flabby. The provoked humors settling themselves in these vitiated body-elements and getting localised will vitiate them further and generate skin lesions.",
+      "text": "Thus these are the seven main types of dermatosisdermatosis (kushtha). When these combine in varying degrees, they cause various types of the disease.",
       "section": "Classification into Seven groups",
       "verse_start": 5,
       "verse_end": 5,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "6",
+      "text": "Here we explain in short the pathology of all types of dermatosis (kushtha). Sudden changes from cold to heat without observing the rules of gradual change, and similarly sudden change from fasting to diet without observing the rules of gradual change, and taking constantly and excessively honey, treacle fish, Lakucha, radish, and Kakamaci [kākamācī], taking predigestion meals; also eating the Cilicima fish with milk and taking food made mainly of Hayanaka [hāyanaka], wild barley, Cinaka [cīnaka], Uddalaka [uddalaka] and commonmillet grains along with milk, curds, butter-milk, indian jujube, horse^gram,. black gram, linseed, safflower and unctuous articles. If having indulged excessively in these a person is addicted to excessive, sexual intercourse, excercise or grief, plunges suddenly into cold water or if he eats irritant food without, vomiting out the misdigested food or suppresses the urge for vomiting or indulges in excessive oleation, all the three humors get simultaneously provoked. The four body-elements such as skin etc,, become flabby. The provoked humors settling themselves in these vitiated body-elements and getting localised will vitiate them further and generate skin lesions.",
+      "section": "Classification into Seven groups",
+      "verse_start": 6,
+      "verse_end": 6,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -248,14 +258,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 24,
-  "word_count": 1386,
+  "total_verses": 25,
+  "word_count": 1385,
   "pages": [
     {
       "page": "-",
       "title": "The Pathology of Dermatosis (kushtha-nidana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629259.html",
-      "verses": 24
+      "verses": 25
     }
   ]
 }

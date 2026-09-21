@@ -1,0 +1,678 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 23,
+  "chapter_slug": "sutrasthana_ch23",
+  "chapter_title_english": "Over-nutrition, under-nutrition and its disorders",
+  "chapter_title_english_alt": "Impletion therapy (Santarpana)",
+  "chapter_title_sanskrit": "Santarpaniya Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Santarpaniya_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627533.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "Impletion therapy (Santarpana)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627533.html",
+        "verses": 26
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch23_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः सन्तर्पणीयमध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ santarpaṇīyamadhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Santarpaniya\" (Over-nutrition, under-nutrition and its disorders). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"Impletion Therapy (Santarpana-santarpaṇa).\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v003-007",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 7,
+      "verse_label": "3-7",
+      "section": "Causes of santarpana induced diseases",
+      "sanskrit": "सन्तर्पयति यः स्निग्धैर्मधुरैर्गुरुपिच्छिलैः।\nनवान्नैर्नवमद्यैश्च मांसैश्चानूपवारिजैः॥३॥\nगोरसैर्गौडिकैश्चान्नैः पैष्टिकैश्चातिमात्रशः।\nचेष्टाद्वेषी दिवास्वप्नशय्यासनसुखे रतः॥४॥\nरोगास्तस्योपजायन्ते सन्तर्पणनिमित्तजाः।५।\nप्रमेहपिडकाकोठकण्डूपाण्ड्वामयज्वराः॥५॥\nकुष्ठान्यामप्रदोषाश्च मूत्रकृच्छ्रमरोचकः।\nतन्द्रा क्लैब्यमतिस्थौल्यमालस्यं गुरुगात्रता॥६॥\nइन्द्रियस्रोतसां लेपो बुद्धेर्मोहः प्रमीलकः।\nशोफाश्चैवंविधाश्चान्ये शीघ्रमप्रतिकुर्वतः॥७॥",
+      "transliteration": "santarpayati yaḥ snigdhairmadhurairgurupicchilaiḥ।\nnavānnairnavamadyaiśca māṁsaiścānūpavārijaiḥ॥3॥\ngōrasairgauḍikaiścānnaiḥ paiṣṭikaiścātimātraśaḥ।\ncēṣṭādvēṣī divāsvapnaśayyāsanasukhē rataḥ॥4॥\nrōgāstasyōpajāyantē santarpaṇanimittajāḥ।5।\npramēhapiḍakākōṭhakaṇḍūpāṇḍvāmayajvarāḥ॥5॥\nkuṣṭhānyāmapradōṣāśca mūtrakr̥cchramarōcakaḥ।\ntandrā klaibyamatisthaulyamālasyaṁ gurugātratā॥6॥\nindriyasrōtasāṁ lēpō buddhērmōhaḥ pramīlakaḥ।\nśōphāścaivaṁvidhāścānyē śīghramapratikurvataḥ॥7॥",
+      "transliteration_generated": false,
+      "english": "Excessive consumption of unctuous, sweet, heavy to digest and slimy food, new grains (especially new rice), new wine, flesh of animals living in marshy area or born in water, cow's milk and its products, and those prepared with sugar or molasses, varieties of cakes lead to santarpana. Those who indulge in sedentary, inactive lifestyles and sleep during the day are prone to santarpaniya vyadhis (i.e. santarpana induced diseases).\n\nDue to above mentioned causative factors, if the effects of santarpana are not treated properly, one suffers from various diseases such as obstinate urinary disorders including diabetes, carbuncles, urticaria, itching, pandu (anaemia), amaja diseases (i.e., due to formation of ama), jwara,obstinate skin diseases, diseases secondary to vitiation of ama, dysuria, anorexia or appetite related complaints, tandra (drowsiness/sleepiness), klaibya (erectile and sexual dysfunctions), obesity, laziness, heaviness of the body, adhesion or blockages in the channels as well as sense organs, delusion, various types of edema, and such of other diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "He that impletes himself in excess with unctuous, sweet, heavy and viscous substances, with fresh foods and wines, with the flesh of wetland and acquatic [aquatic?] animals, with cow's milk aud its products, the products of gur and with articles prepared of flour, or he that dislikes movement and is given to daysleeping, to over-indulgence in lounging and lying in soft beds gets afflicted with the following diseases arising from excessive impletion, unless he is promptly treated with counter measures: anomalies of the urinary secretion, pimples, wheals, pruritus, anemia, fevers, dermatosis, chyme-disorders, dysuria, anorexia, torpor, impotency, obesity, indolence, excessive secretion in the channels of the sensory organs, delusion of intellect, sleepiness, edema and other similar disorders.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-4",
+          "5-7"
+        ],
+        "wisdomlib": [
+          "3-7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 157
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v008-009",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 9,
+      "verse_label": "8-9",
+      "section": "Management of santarpana-induced diseases",
+      "sanskrit": "शस्तमुल्लेखनं तत्र विरेको रक्तमोक्षणम्।\nव्यायामश्चोपवासश्च धूमाश्च स्वेदनानि च॥८॥\nसक्षौद्रश्चाभयाप्राशः प्रायो रूक्षान्नसेवनम्।\nचूर्णप्रदेहा ये चोक्ताः कण्डूकोठविनाशनाः॥९॥",
+      "transliteration": "śastamullēkhanaṁ tatra virēkō raktamōkṣaṇam।\nvyāyāmaścōpavāsaśca dhūmāśca svēdanāni ca॥8॥\nsakṣaudraścābhayāprāśaḥ prāyō rūkṣānnasēvanam।\ncūrṇapradēhā yē cōktāḥ kaṇḍūkōṭhavināśanāḥ॥9॥",
+      "transliteration_generated": false,
+      "english": "Santarpaniya vyadhis and their complications should be managed by ullekhana(therapeutic emesis), virechana (therapeutic purgation), raktamokshana(blood-letting), specific exercises, therapeutic fasting, dhooma (hot fomentation with smoke of medicinal plants), and swedana(sudation).\n\nFormulations made up of haritaki(Terminalia Chebula), such as agastyaharitaki mixed with honey, habituating with ruksha food (i.e., without using unctuous substances like oil, ghee etc.), those powders and poultice described in treatment of pruritus and urticaria (mentioned in the third chapter of this section) are advised.",
+      "english_source": "carakaonline",
+      "english_alt": "In such cases emesis, purgation, depletion of blood, exercise, fasting, smoking and sudation are beneficial, and likewise the use of the chebulic myrobalan with honey, a dietary consisting mostly of dry foods, and the use of powders and applications that are described as curative of pruritus and wheals are beneficial.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8",
+          "9"
+        ],
+        "wisdomlib": [
+          "8-9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 75
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v010-011",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 11,
+      "verse_label": "10-11",
+      "section": "Management of santarpana-induced diseases",
+      "sanskrit": "त्रिफलारग्वधं पाठां सप्तपर्णं सवत्सकम्।\nमुस्तं समदनं निम्बं जलेनोत्क्वथितं पिबेत्॥१०॥\nतेन मेहादयो यान्ति नाशमभ्यस्यतो ध्रुवम्।\nमात्राकालप्रयुक्तेन सन्तर्पणसमुत्थिताः॥११॥",
+      "transliteration": "triphalāragvadhaṁ pāṭhāṁ saptaparṇaṁ savatsakam।\nmustaṁ samadanaṁ nimbaṁ jalēnōtkvathitaṁ pibēt॥10॥\ntēna mēhādayō yānti nāśamabhyasyatō dhruvam।\nmātrākālaprayuktēna santarpaṇasamutthitāḥ॥11॥",
+      "transliteration_generated": false,
+      "english": "The decoction of triphala (amalaki (Emblica officinalis), bibhitaki (Terminalia bellirica), and haritaki (Terminalia chebula)), aragvadha (Cassia fistula), patha (Cissampelos pareira), saptaparna (Alstonia scholaris), vatsaka (Holarrhena antidysenterica), musta (Cyperus rotundus), madana (Randia dumetorum) and nimba (Azadirachta indica), mixed together and boiled in water, is advised for consumption regularly. By regular use of this decoction, in the right dose and at the right time, santarpaniya vyadhi like madhumeha and other diseases can be controlled properly.",
+      "english_source": "carakaonline",
+      "english_alt": "The decoction prepared by boiling, in water, the three myrobalans, purging cassia, Patha and dita bark, along with kurchi, nutgrass, emetic nut and neem is to be taken as potion.\n\nBy taking a regular course of it at the proper time and in the proper dose, urinary anaolies[?] and other disorders born of excessive impletion will certainly be eliminated.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10-11"
+        ],
+        "wisdomlib": [
+          "10",
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 73
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v012-014",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 14,
+      "verse_label": "12-14",
+      "section": "Management of santarpana-induced diseases",
+      "sanskrit": "मुस्तमारग्वधः पाठा त्रिफला देवदारु च।\nश्वदंष्ट्रा खदिरो निम्बो हरिद्रे त्वक्च वत्सकात्॥१२॥\nरसमेषां यथादोषं प्रातः प्रातः पिबन्नरः।\nसन्तर्पणकृतैः सर्वैर्व्याधिभिः सम्प्रमुच्यते॥१३॥\nएभिश्चोद्वर्तनोद्धर्षस्नानयोगोपयोजितैः।\nत्वग्दोषाः प्रशमं यान्ति तथा स्नेहोपसंहितैः॥१४॥",
+      "transliteration": "mustamāragvadhaḥ pāṭhā triphalā dēvadāru ca।\nśvadaṁṣṭrā khadirō nimbō haridrē tvakca vatsakāt॥12॥\nrasamēṣāṁ yathādōṣaṁ prātaḥ prātaḥ pibannaraḥ।\nsantarpaṇakr̥taiḥ sarvairvyādhibhiḥ sampramucyatē॥13॥\nēbhiścōdvartanōddharṣasnānayōgōpayōjitaiḥ।\ntvagdōṣāḥ praśamaṁ yānti tathā snēhōpasaṁhitaiḥ॥14॥",
+      "transliteration_generated": false,
+      "english": "All santarpaniya diseases can be cured, if the juices (decoction) of musta, aaragvadha, paatha, triphala, devadaru (Cedrus deodara), shvadamshtra (Trinbulus terrestris), khadira (Acacia catechu Wild), nimba, haridra (Curcuma longa), daruharidra (Berberis aristata) and the bark of vatsaka (Holarrhena anti-dysenterica) are consumed every morning (depending upon the dominant dosha in the disease).\nIf the above herbs are used in a powdered form for udvartana with or without massage or the decoction of the above herbs are used for medicinal bath or if the oil made up of above drugs is used for body application it relieves all the skin disorders caused due to santarpaniya vyadhis.",
+      "english_source": "carakaonline",
+      "english_alt": "Nut-grass, purging cassia, Patha, the three myrobolans, deodar, small caltrops, catechu, neem, turmeric:-drinking the infusion of these drugs every morning according to the nature of the morbid condition, one gets completely relieved of all disorders arising from excessive impletion.\n\nSkin lesions are cured by dry massage, friction massage, and bath medicated with the unctuous preperations made from the same drugs.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12-14"
+        ],
+        "wisdomlib": [
+          "12-13",
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 104
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v015-016",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 16,
+      "verse_label": "15-16",
+      "section": "Management of santarpana-induced diseases",
+      "sanskrit": "कुष्ठं गोमेदको हिङ्गु क्रौञ्चास्थि त्र्यूषणं वचा।\nवृषकैले श्वदंष्ट्रा च खराह्वा चाश्मभेदकः॥१५॥\nतक्रेण दधिमण्डेन बदराम्लरसेन वा।\nमूत्रकृच्छ्रं प्रमेहं च पीतमेतद्व्यपोहति॥१६॥",
+      "transliteration": "kuṣṭhaṁ gōmēdakō hiṅgu krauñcāsthi tryūṣaṇaṁ vacā।\nvr̥ṣakailē śvadaṁṣṭrā ca kharāhvā cāśmabhēdakaḥ॥15॥\ntakrēṇa dadhimaṇḍēna badarāmlarasēna vā।\nmūtrakr̥cchraṁ pramēhaṁ ca pītamētadvyapōhati॥16॥",
+      "transliteration_generated": false,
+      "english": "Kustha (Saussurea lappa), gomedaka (onyx), hingu (Ferula narthex), bones of the krauncha bird (Ardea Jaculator, demoiselle crane), sunthi (Zingiber officinalis), pippali (Piper longum), maricha (Piper nigrum), vacha (Acorus calamus), vasa (Adhatoda vasica Nees), ela (Elettaria cardamoum), gokshura (Tribulus terrestris), kharahva (Trachyspermum roxburghianum), and ashmabheda (Bergenia ligulata - crushed and mixed with buttermilk, whey and the juice of a sour variant of badara (Zizyphus jujuba) are used to treat mutrakruchchra (dysuria) and prameha (obstinate urinary disorders including diabetes mellitus characterized by excess frequency of micturition).",
+      "english_source": "carakaonline",
+      "english_alt": "Costus, onyx, asafoetida, the bones of demoiselle crane bird, the three spices, sweet flag, kurchi, cardamom, small caltrops, celery seeds, Indian rockfoil:-these if taken mixed with buttermilk or whey or with the acid juice of small jujube will cure dysuria and anomalies of urinary secretion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15-16"
+        ],
+        "wisdomlib": [
+          "15-16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 84
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Management of santarpana-induced diseases",
+      "sanskrit": "तक्राभयाप्रयोगैश्च त्रिफलायास्तथैव च।\nअरिष्टानां प्रयोगैश्च यान्ति मेहादयः शमम्॥१७॥",
+      "transliteration": "takrābhayāprayōgaiśca triphalāyāstathaiva ca।\nariṣṭānāṁ prayōgaiśca yānti mēhādayaḥ śamam॥17॥",
+      "transliteration_generated": false,
+      "english": "Haritaki (Terminalia chebula) with butter milk, triphala (Terminalia chebula, Terminalia belerica Roxb. And Emblica officinalis Gaertn.) and arishta (different types of medicinal alcoholic preparations) are prescribed for the treatment of obstinate urinary disorders including diabetes mellitus and such other diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "The anomalies of urinary secretion and other similar diseases are also cured by the systematic course of buttermilk and chebulic myrobalans or of the three myrobalans or of the medicated wines.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.1,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Management of santarpana-induced diseases",
+      "sanskrit": "त्र्यूषणं त्रिफला क्षौद्रं क्रिमिघ्नमजमोदकः।\nमन्थोऽयं सक्तवस्तैलं हितो लोहोदकाप्लुतः॥१८॥",
+      "transliteration": "tryūṣaṇaṁ triphalā kṣaudraṁ krimighnamajamōdakaḥ।\nmanthō'yaṁ saktavastailaṁ hitō lōhōdakāplutaḥ॥18॥",
+      "transliteration_generated": false,
+      "english": "Mantha (thin gruel) prepared of trikatu (Zingiber officinale, Piper longum, and Piper nigrum), triphala (Terminalia chebula, Terminalia belerica Roxb., and Emblica officinalis Gaertn.), honey, vidanga (Embelia ribes Burm f.), ajamoda (Trachy-spermum roxburghianum), roasted wheat flour or coarse ground meal, oil and the decoction of agaru (Aquilari agallocha Roxb.) help to cure the diseases due to over-nourishment.",
+      "english_source": "carakaonline",
+      "english_alt": "The demulcent drink prepared from the three spices, the three myrobalans, honey, embelia, celery seeds, roasted corn flour and oil and soaked in eagle-wood-water is beneficial.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 56
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v019-021",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 21,
+      "verse_label": "19-21",
+      "section": "Management of santarpana-induced diseases",
+      "sanskrit": "व्योषं विडङ्गं शिग्रूणि त्रिफलां कटुरोहिणीम्।\nबृहत्यौ द्वे हरिद्रे द्वे पाठामतिविषां स्थिराम्॥१९॥\nहिङ्गु केबुकमूलानि यवानीधान्यचित्रकान्।\nसौवर्चलमजाजीं च हपुषां चेति चूर्णयेत्॥२०॥\nचूर्णतैलघृतक्षौद्रभागाः स्युर्मानतः समाः।\nसक्तूनां षोडशगुणो भागः सन्तर्पणं पिबेत्॥२१॥",
+      "transliteration": "vyōṣaṁ viḍaṅgaṁ śigrūṇi triphalāṁ kaṭurōhiṇīm।\nbr̥hatyau dvē haridrē dvē pāṭhāmativiṣāṁ sthirām॥19॥\nhiṅgu kēbukamūlāni yavānīdhānyacitrakān।\nsauvarcalamajājīṁ ca hapuṣāṁ cēti cūrṇayēt॥20॥\ncūrṇatailaghr̥takṣaudrabhāgāḥ syurmānataḥ samāḥ।\nsaktūnāṁ ṣōḍaśaguṇō bhāgaḥ santarpaṇaṁ pibēt॥21॥",
+      "transliteration_generated": false,
+      "english": "Trikatu (Zingiber officianel,Piper langum and Piper nigrum), vidanga (Embelia ribes), varieties of shigru (Moringa olefera), triphala, katurohini (Picrorhiza kurroa), brihati (Solanum indicum), kantakari (Solanum xanthocarpum), haridra (Curcuma longa), daaruharidra (Berberis aristata D.C.), two varieties of patha (Cissampelos pareira), ativisha (Aconitum heterophyllum), shalaparni (Desmodium gangeticum), hingu (Ferula narthex), root of kebuka (Costus speciosus), yavani (Trachyspermum ammi), dhanya (Coriandrum sativum), citraka (Plumbago Zeylanica), sonchal salt, ajaji (Cuminum cyminum), and hapusha (Juniperus communis) - all the above herbs powdered and mixed with equal quantities of oil, ghee and honey, added with sixteen times its volume of sattu (roasted corn flour) and water are used to prepare a formulation for indications (mentioned in the following verse.)",
+      "english_source": "carakaonline",
+      "english_alt": "The three spices, embelia, drumstick, the three myrobalans, kurroa, yellow-berried and Indian night shades, turmeric and Indian berberry, Patha, atees, ticktrefoil, asafoetida, the roots of Kebuka, bishop's weed, coriander, white-flowered leadwort, sanchal salt, cumin and juniper: these are to be taken in equal parts and powdered. This powder should be mixed with equal quantities of ghee, oil and honey; and the whole mixed again with sixteen times its quantity of roasted corn flour; preparing a demulcent drink of this, it should be taken as potion for relief of over impletion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19-21"
+        ],
+        "wisdomlib": [
+          "19-21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 112
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v022-024",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 24,
+      "verse_label": "22-24",
+      "section": "Indications",
+      "sanskrit": "प्रयोगादस्य शाम्यन्ति रोगाः सन्तर्पणोत्थिताः।\nप्रमेहा मूढवाताश्च कुष्ठान्यर्शांसि कामलाः॥२२॥\nप्लीहा पाण्ड्वामयः शोफो मूत्रकृच्छ्रमरोचकः।\nहृद्रोगो राजयक्ष्मा च कासः श्वासो गलग्रहः॥२३॥\nक्रिमयो ग्रहणीदोषाः श्वैत्र्यं स्थौल्यमतीव च।\nनराणां दीप्यते चाग्निः स्मृतिर्बुद्धिश्च वर्धते॥२४॥",
+      "transliteration": "prayōgādasya śāmyanti rōgāḥ santarpaṇōtthitāḥ।\npramēhā mūḍhavātāśca kuṣṭhānyarśāṁsi kāmalāḥ॥22॥\nplīhā pāṇḍvāmayaḥ śōphō mūtrakr̥cchramarōcakaḥ।\nhr̥drōgō rājayakṣmā ca kāsaḥ śvāsō galagrahaḥ॥23॥\nkrimayō grahaṇīdōṣāḥ śvaitryaṁ sthaulyamatīva ca।\nnarāṇāṁ dīpyatē cāgniḥ smr̥tirbuddhiśca vardhatē॥24॥",
+      "transliteration_generated": false,
+      "english": "The above preparation is useful in the treatment of obstinate urinary disorders including diabetes mellitus, mudhavata (sluggishness of the bowels), obstinate skin diseases including leprosy, piles, jaundice-like hepatobiliary diseases, diseases of the spleen, anemia-like hematological disorders, edema, dysuria, anorexia, heart disease, tuberculosis-like immune-compromised conditions, cough, respiratory disorders, spasmodic obstruction of the throat, parasitic infestation, grahani (digestive disorders), vitiligo and morbid obesity caused by overnutrition. This also stimulates the power of digestion and enhances memory and intellect.",
+      "english_source": "carakaonline",
+      "english_alt": "Diseases born of excessive impletion, urinary disorders, claudication of Vata, dermatosis, pimples, jaundice, splenic disorders anemia, edema, dysuria, anorexia, cardiac disorders, consumption, cough, dyspnea, throat-spasm, helminthiasis, assimilation disorders, leucoderma and excessive corpulence:-all these diseases are cured by the administration of the above-mentioned beverage. It enkindles the digestive fire in man and enhances his memory and intelligence.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22-24"
+        ],
+        "wisdomlib": [
+          "22-24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 76
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v025-030",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 30,
+      "verse_label": "25-30",
+      "section": "Indications",
+      "sanskrit": "व्यायामनित्यो जीर्णाशी यवगोधूमभोजनः।\nसन्तर्पणकृतैर्दोषैः स्थौल्यं मुक्त्वा विमुच्यते॥२५॥\nउक्तं सन्तर्पणोत्थानामपतर्पणमौषधम्।२६।\nवक्ष्यन्ते सौषधाश्चोर्ध्वमपतर्पणजा गदाः॥२६॥\nदेहाग्निबलवर्णौजःशुक्रमांसपरिक्षयः।\nज्वरः कासानुबन्धश्च पार्श्वशूलमरोचकः॥२७॥\nश्रोत्रदौर्बल्यमुन्मादः प्रलापो हृदयव्यथा।\nविण्मूत्रसङ्ग्रहः शूलं जङ्घोरुत्रिकसंश्रयम्॥२८॥\nपर्वास्थिसन्धिभेदश्च ये चान्ये वातजा गदाः।\nऊर्ध्ववातादयः सर्वे जायन्ते तेऽपतर्पणात्॥२९॥\nतेषां सन्तर्पणं तज्ज्ञैः पुनराख्यातमौषधम्।\nयत्तदात्वे समर्थं स्यादभ्यासे वा तदिष्यते ॥३०॥",
+      "transliteration": "vyāyāmanityō jīrṇāśī yavagōdhūmabhōjanaḥ।\nsantarpaṇakr̥tairdōṣaiḥ sthaulyaṁ muktvā vimucyatē॥25॥\nuktaṁ santarpaṇōtthānāmapatarpaṇamauṣadham।26।\nvakṣyantē sauṣadhāścōrdhvamapatarpaṇajā gadāḥ॥26॥\ndēhāgnibalavarṇaujaḥśukramāṁsaparikṣayaḥ।\njvaraḥ kāsānubandhaśca pārśvaśūlamarōcakaḥ॥27॥\nśrōtradaurbalyamunmādaḥ pralāpō hr̥dayavyathā।\nviṇmūtrasaṅgrahaḥ śūlaṁ jaṅghōrutrikasaṁśrayam॥28॥\nparvāsthisandhibhēdaśca yē cānyē vātajā gadāḥ।\nūrdhvavātādayaḥ sarvē jāyantē tē'patarpaṇāt॥29॥\ntēṣāṁ santarpaṇaṁ tajjñaiḥ punarākhyātamauṣadham।\nyattadātvē samarthaṁ syādabhyāsē vā tadiṣyatē ॥30॥",
+      "transliteration_generated": false,
+      "english": "Regular exercise, intake of food only after complete digestion of the previous meal, and regular consumption of barley and wheat are some of the ways for management of obesity and diseases due to overnutrition. In the next verses, formulations and regimen required for the management of malnourishment has been described.\n\nEmaciation of the body, reduction in the power of digestion, strength, complexion, ojas (vital essence of body related with immunity and general strength), semen and muscle tissue, jwara (continuous fever and cough like condition), pain in chest and flanks, anorexia, weakness in the power of hearing sounds, psychosis, delirium, pain in cardiac region, accumulation of stool and urine, pain in calf, thigh and lumber regions, cracking pain in fingers, bones and joints, and such other diseases due to the vitiation of vata(such as urdhava vata upward movement of vata), etc. are caused due to improper nutrition and starvation.\n\nFor the treatment of such ailments, therapies that nourish instantly need to be administered regularly and for a long period of time.",
+      "english_source": "carakaonline",
+      "english_alt": "One given to daily exercise or eating only after the previous meal has been digested, or one who eats barley and wheat, is freed from excessive corpulence and gets cured of the diseases arising from excessive impletion. The disease arising from excessive impletion and the depletive remedies for them have thus been described.\n\nHereafter we shall describe the diseases arising from depletion along with their remedies. The diminution of the body-heat, strength, complexion, vital essence, semen and flesh; fever attended with cough, pleurodynia, anorexia, weakness of hearing, insanity, delirium, cardiac pain, suppression of urine and feces, aches in the calf, thigh and waist, breaking pains in knuckles, bones and joints and other diseases born of Vata and diseases, due to disorders of upward movement of Vata:-all these ailments are born of the excess of depletion. Impletion is stated to be the treatment of this condition, by specialists. It may act immediately or act after a long course of treatment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25-26",
+          "26-29",
+          "30"
+        ],
+        "wisdomlib": [
+          "25-25½",
+          "26-30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "26-29",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 170
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v031-031",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_label": "31",
+      "section": "Management of diseases due to undernutrition",
+      "sanskrit": "सद्यःक्षीणो हि सद्यो वै तर्पणेनोपचीयते।\nनर्ते सन्तर्पणाभ्यासाच्चिरक्षीणस्तु पुष्यति॥३१॥",
+      "transliteration": "sadyaḥkṣīṇō hi sadyō vai tarpaṇēnōpacīyatē।\nnartē santarpaṇābhyāsāccirakṣīṇastu puṣyati॥31॥",
+      "transliteration_generated": false,
+      "english": "A person suffering from acute and drastic weight-loss should be treated with a regimen that nourishes instantly, but one suffering from a chronic type of emaciation requires long term consumption of nourishments.",
+      "english_source": "carakaonline",
+      "english_alt": "It is only those that have rapidly lost weight that can as rapidly be restored by impletive measures. Cases of long-standing emaciation cannot thus be rehabilitated except by continued administration of the impletion-therapy (santarpana).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31"
+        ],
+        "wisdomlib": [
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v032-032",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 32,
+      "verse_label": "32",
+      "section": "Management of diseases due to undernutrition",
+      "sanskrit": "देहाग्निदोषभैषज्यमात्राकालानुवर्तिना।\nकार्यमत्वरमाणेन भेषजं चिरदुर्बले॥३२॥",
+      "transliteration": "dēhāgnidōṣabhaiṣajyamātrākālānuvartinā।\nkāryamatvaramāṇēna bhēṣajaṁ ciradurbalē॥32॥",
+      "transliteration_generated": false,
+      "english": "Some of the critical factors for deciding a course of treatment of emaciation in chronic patients include: body constitution, power of digestion, predominant dosha, form of medicine, dose, and season and time of administration (of the therapy).",
+      "english_source": "carakaonline",
+      "english_alt": "The person that has long been weak must be administered the treatment unhurriedly, with due consideration to the state of the body, the digestive fire, the morbidity of humors, the drug, the proper dosage and time,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32"
+        ],
+        "wisdomlib": [
+          "32"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v033-033",
+      "pada": null,
+      "verse_start": 33,
+      "verse_end": 33,
+      "verse_label": "33",
+      "section": "Management of diseases due to undernutrition",
+      "sanskrit": "हिता मांसरसास्तस्मै पयांसि च घृतानि च।\nस्नानानि बस्तयोऽभ्यङ्गास्तर्पणास्तर्पणाश्च ये॥३३॥",
+      "transliteration": "hitā māṁsarasāstasmai payāṁsi ca ghr̥tāni ca।\nsnānāni bastayō'bhyaṅgāstarpaṇāstarpaṇāśca yē॥33॥",
+      "transliteration_generated": false,
+      "english": "For this purpose, (of santarpana), soups made out of flesh, milk, various ghee preparations (clarified butter), along with activities such as bath, oil massage, and medicated enema (processed with santarpana medicines) are advocated for nourishment.",
+      "english_source": "carakaonline",
+      "english_alt": "For such a person meat-juices, the various kinds of milk and ghee, the different kinds of bath and enemata, inunctions and impletive demulcent beverages are beneficial.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "33"
+        ],
+        "wisdomlib": [
+          "33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v034-034",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 34,
+      "verse_label": "34",
+      "section": "Management of diseases due to undernutrition",
+      "sanskrit": "ज्वरकासप्रसक्तानां कृशानां मूत्रकृच्छ्रिणाम्।\nतृष्यतामूर्ध्ववातानां वक्ष्यन्ते तर्पणा हिताः॥३४॥",
+      "transliteration": "jvarakāsaprasaktānāṁ kr̥śānāṁ mūtrakr̥cchriṇām।\ntr̥ṣyatāmūrdhvavātānāṁ vakṣyantē tarpaṇā hitāḥ॥34॥",
+      "transliteration_generated": false,
+      "english": "For these patients suffering from continuous jwara (fever like conditions), cough, emaciation, dysuria, thirst and upward movement of vata, the following nourishing drinks are prescribed.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now describe the restoratives which are beneficial in persons afflicted with chronic fever, cough, emaciation, dysuria, excessive thirst and disorders of the upward movement of Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34"
+        ],
+        "wisdomlib": [
+          "34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v035-035",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 35,
+      "verse_label": "35",
+      "section": "Management of diseases due to undernutrition",
+      "sanskrit": "शर्करापिप्पलीतैलघृतक्षौद्रैः समांशकैः।\nसक्तुद्विगुणितो वृष्यस्तेषां मन्थः प्रशस्यते॥३५॥",
+      "transliteration": "śarkarāpippalītailaghr̥takṣaudraiḥ samāṁśakaiḥ।\nsaktudviguṇitō vr̥ṣyastēṣāṁ manthaḥ praśasyatē॥35॥",
+      "transliteration_generated": false,
+      "english": "Mantha (thin gruel) prepared from sugar, pippali (Pipper longum), oil, ghee, and honey - in equal quantities added with double the quantity of saktu (roasted corn flour) is considered an aphrodisiac and is useful in such conditions (as mentioned in above verse).",
+      "english_source": "carakaonline",
+      "english_alt": "Roasted corn flour of double the measure of the total quantity of sugar, long pepper, oil, ghee and honey, taken in equal parts, is virilific. A demulcent beverage made of these is highly recommended.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35"
+        ],
+        "wisdomlib": [
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 42
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v036-036",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 36,
+      "verse_label": "36",
+      "section": "Management of diseases due to undernutrition",
+      "sanskrit": "सक्तवो मदिरा क्षौद्रं शर्करा चेति तर्पणम्।\nपिबेन्मारुतविण्मूत्रकफपित्तानुलोमनम्॥३६॥",
+      "transliteration": "saktavō madirā kṣaudraṁ śarkarā cēti tarpaṇam।\npibēnmārutaviṇmūtrakaphapittānulōmanam॥36॥",
+      "transliteration_generated": false,
+      "english": "Saktu (roasted corn flour/ coarse ground meal) with madira (wine), honey and sugar are refreshing and shall be consumed for the elimination of flatus (obstructed vata), faeces, urine, kapha and pitta.",
+      "english_source": "carakaonline",
+      "english_alt": "Roasted coin flour, wine, honey and sugar make a nourishing beverage. This should be taken for inducing and regulating the downward course of flatus, urine, Kapha and Pitta.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36"
+        ],
+        "wisdomlib": [
+          "36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v037-037",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 37,
+      "verse_label": "37",
+      "section": "Management of diseases due to undernutrition",
+      "sanskrit": "फाणितं सक्तवः सर्पिर्दधिमण्डोऽम्लकाञ्जिकम्।\nतर्पणं मूत्रकृच्छ्रघ्नमुदावर्तहरं पिबेत्॥३७॥",
+      "transliteration": "phāṇitaṁ saktavaḥ sarpirdadhimaṇḍō'mlakāñjikam।\ntarpaṇaṁ mūtrakr̥cchraghnamudāvartaharaṁ pibēt॥37॥",
+      "transliteration_generated": false,
+      "english": "A nourishing drink prepared of phanita (inspissated juice of the sugar cane and other plants), saktu (coarse ground meal/ roased corn flour), ghee, whey, and sour gruel nourishes and should be consumed for the treatment of dysuria and udavarta.",
+      "english_source": "carakaonline",
+      "english_alt": "Treacle, roasted corn flour, ghee, whey and sour conjee combined to form a nourishing drink, should be taken for the alleviation of dysuria and the disorders of misperistalsis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37"
+        ],
+        "wisdomlib": [
+          "37"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v038-038",
+      "pada": null,
+      "verse_start": 38,
+      "verse_end": 38,
+      "verse_label": "38",
+      "section": "Management of diseases due to undernutrition",
+      "sanskrit": "मन्थः खर्जूरमृद्वीकावृक्षाम्लाम्लीकदाडिमैः।\nपरूषकैः सामलकैर्युक्तो मद्यविकारनुत्॥३८॥",
+      "transliteration": "manthaḥ kharjūramr̥dvīkāvr̥kṣāmlāmlīkadāḍimaiḥ।\nparūṣakaiḥ sāmalakairyuktō madyavikāranut॥38॥",
+      "transliteration_generated": false,
+      "english": "Mantha (thin guel) prepared from date-palm, dry grapes, vrikshamla (Garcinia indica Ehois), amlika (Tamarindus indica), dadima (Punica granatum), parushaka (Crewia asiatica), and amalaki (Emblica officinalis Gaertn.), are useful for management of disorders caused due to excess consumption of alcohol.",
+      "english_source": "carakaonline",
+      "english_alt": "Demulcent drink prepared from dates, grapes, kokum butter, fruits of tamarind, pomegranates, sweet-falsah aud emblic myrobalan is curative of disorders due to alcoholism.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "38"
+        ],
+        "wisdomlib": [
+          "38"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v039-039",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 39,
+      "verse_label": "39",
+      "section": "Management of diseases due to undernutrition",
+      "sanskrit": "स्वादुरम्लो जलकृतः सस्नेहो रूक्ष एव वा।\nसद्यः सन्तर्पणो मन्थः स्थैर्यवर्णबलप्रदः॥३९॥",
+      "transliteration": "svāduramlō jalakr̥taḥ sasnēhō rūkṣa ēva vā।\nsadyaḥ santarpaṇō manthaḥ sthairyavarṇabalapradaḥ॥39॥",
+      "transliteration_generated": false,
+      "english": "Sweet and sour mantha prepared from water with or without unctuous substances refreshes instantly and gives stability, good complexion and strength.",
+      "english_source": "carakaonline",
+      "english_alt": "Demulcent drink prepared from sweet or sour articles and water, whether with or without unctuous substance, is an immediate impletive, promoting firmness, complexion and strength of the body.\nHere is the recapitulatory verse:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39"
+        ],
+        "wisdomlib": [
+          "39"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "sutrasthana_ch23_v040-040",
+      "pada": null,
+      "verse_start": 40,
+      "verse_end": 40,
+      "verse_label": "40",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nसन्तर्पणोत्था ये रोगा रोगा ये चापतर्पणात्।\nसन्तर्पणीये तेऽध्याये सौषधाः परिकीर्तिताः॥४०॥",
+      "transliteration": "tatra ślōkaḥ-\nsantarpaṇōtthā yē rōgā rōgā yē cāpatarpaṇāt।\nsantarpaṇīyē tē'dhyāyē sauṣadhāḥ parikīrtitāḥ॥40॥",
+      "transliteration_generated": false,
+      "english": "Diseases caused due to overnutrition and undernutrition, along with their treatment, have been described in this chapter.",
+      "english_source": "carakaonline",
+      "english_alt": "The diseases born of excessive impletion and those born of depletion along with their remedies have been described in the chapter entitled \"Impletion Therapy.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "40"
+        ],
+        "wisdomlib": [
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 17
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "23",
+      "sanskrit": null,
+      "english": "Thus, in the section on General Principles in the treatise compiled by Agnivesa and revised by Caraka, the twenty third chapter entitled. \"Impletion Therapy (Santarpana-santarpaṇa)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 21,
+    "verses": 40,
+    "both_english": 21,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 20,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 1281,
+    "words_english_alt": 1001
+  }
+}

@@ -1,0 +1,595 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 9,
+  "chapter_slug": "sutrasthana_ch09",
+  "chapter_title_english": "The four fundamental components of Healthcare",
+  "chapter_title_english_alt": "The (minor) Four Basic Factors of Therapeusis (Cikitsa)",
+  "chapter_title_sanskrit": "Khuddakachatushpada Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Khuddakachatushpada_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627519.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The (minor) Four Basic Factors of Therapeusis (Cikitsa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627519.html",
+        "verses": 27
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch09_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः खुड्डाकचतुष्पादमध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ khuḍḍākacatuṣpādamadhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Khuddakachatushpada\" (Four fundamental components of healthcare). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the minor chapter entitled \"The four Basic Factors of Therapeusis (Cikitsa-cikitsā)\".\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Four components of Healthcare",
+      "sanskrit": "भिषग्द्रव्याण्युपस्थाता रोगी पादचतुष्टयम्।\nगुणवत् कारणं ज्ञेयं विकारव्युपशान्तये॥३॥",
+      "transliteration": "bhiṣagdravyāṇyupasthātā rōgī pādacatuṣṭayam।\nguṇavat kāraṇaṁ jñēyaṁ vikāravyupaśāntayē॥3॥",
+      "transliteration_generated": false,
+      "english": "Physician, medicine, attendant (nursing staff) and the patient, these are four components which, all in their best of qualities are responsible for the complete cure of disease.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician (Bhisaj-bhiṣaj), the drugs (dravya), the attendant (Upasthatri-upasthātṛ) and the patient (rogin) constitute the four basic factors of treatment (cikitsa). Possessed of the required qualities, these lead to the earliest cure of disease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Definitions of disease, health, happiness and unhappiness",
+      "sanskrit": "विकारो धातुवैषम्यं, साम्यं प्रकृतिरुच्यते।\nसुखसञ्ज्ञकमारोग्यं, विकारो दुःखमेव च॥४॥",
+      "transliteration": "vikārō dhātuvaiṣamyaṁ, sāmyaṁ prakr̥tirucyatē।\nsukhasañjñakamārōgyaṁ, vikārō duḥkhamēva ca॥4॥",
+      "transliteration_generated": false,
+      "english": "Disequilibrium of dhatus is disease and their equilibrium is health. Health is termed as happiness, while disorder as unhappiness.",
+      "english_source": "carakaonline",
+      "english_alt": "The discordance of body-elements is called disease, and their concordance is said to be normal health. Being characterised by a sense of 'ease' is the state of freedom from disease; while disease is always of the nature of pain.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Definition of chikitsa (therapeutics/management of disease)",
+      "sanskrit": "चतुर्णां भिषगादीनां शस्तानां धातुवैकृते।\nप्रवृत्तिर्धातुसाम्यार्था चिकित्सेत्यभिधीयते॥५॥",
+      "transliteration": "caturṇāṁ bhiṣagādīnāṁ śastānāṁ dhātuvaikr̥tē।\npravr̥ttirdhātusāmyārthā cikitsētyabhidhīyatē॥5॥",
+      "transliteration_generated": false,
+      "english": "Employment of all the excellent four - physician etc. - in case of disorder of dhatu with the objective of (re-establishing) their equilibrium is called \"Therapeutics\".",
+      "english_source": "carakaonline",
+      "english_alt": "Therapeusis is the name given to the combined operation of the four factors viz. the physician and the other three factors of commendable qualities with the object of bringing about the concordance of body-elements, when pathological changes have occurred in them.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Qualities of the best vaidya (knowledgeable physician)",
+      "sanskrit": "श्रुते पर्यवदातत्वं बहुशो दृष्टकर्मता।\nदाक्ष्यं शौचमिति ज्ञेयं वैद्ये गुणचतुष्टयम्॥६॥",
+      "transliteration": "śrutē paryavadātatvaṁ bahuśō dr̥ṣṭakarmatā।\ndākṣyaṁ śaucamiti jñēyaṁ vaidyē guṇacatuṣṭayam॥6॥",
+      "transliteration_generated": false,
+      "english": "A vaidya should possess the qualities such as proficiency in theoretical knowledge (that is learnt), extensive practical experience, dexterity and purity (of body and mind).",
+      "english_source": "carakaonline",
+      "english_alt": "Clear grasp of theoretical knowledge, wide practical experience, skill and purity of body and mind: these are to be known as the tetrad of desiderata in a physician.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Qualities of dravya (medicine)",
+      "sanskrit": "बहुता तत्रयोग्यत्वमनेकविधकल्पना।\nसम्पच्चेति चतुष्कोऽयं द्रव्याणां गुण उच्यते॥७॥",
+      "transliteration": "bahutā tatrayōgyatvamanēkavidhakalpanā।\nsampaccēti catuṣkō'yaṁ dravyāṇāṁ guṇa ucyatē॥7॥",
+      "transliteration_generated": false,
+      "english": "Abundance (in availability), efficacy (with good pharmacological properties), various pharmaceutical forms and intact qualities of drugs - these are four qualities of the ideal medicine.",
+      "english_source": "carakaonline",
+      "english_alt": "Abundance, applicability, usability in multifarious modes and richness of quality-these four are said to be the tetrad of cesiderata as regards drugs.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Qualities of best attendant (caretaker/nursing staff)",
+      "sanskrit": "उपचारज्ञता दाक्ष्यमनुरागश्च भर्तरि।\nशौचं चेति चतुष्कोऽयं गुणः परिचरे जने॥८॥",
+      "transliteration": "upacārajñatā dākṣyamanurāgaśca bhartari।\nśaucaṁ cēti catuṣkō'yaṁ guṇaḥ paricarē janē॥8॥",
+      "transliteration_generated": false,
+      "english": "Knowledge of taking care of patient (nursing) as well as preparation, dispensing and administration of medicines and healthy recipes, dexterity, affectionate towards patient and purity of body and mind - these are four qualities of attendant.",
+      "english_source": "carakaonline",
+      "english_alt": "Knowledge of nursing, skill, affection for the master (patient) and cleanliness-these four are the tetrad of desiderata in the attendant.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Qualities of best patient",
+      "sanskrit": "स्मृतिर्निर्देशकारित्वमभीरुत्वमथापि च।\nज्ञापकत्वं च रोगाणामातुरस्य गुणाः स्मृताः॥९॥",
+      "transliteration": "smr̥tirnirdēśakāritvamabhīrutvamathāpi ca।\njñāpakatvaṁ ca rōgāṇāmāturasya guṇāḥ smr̥tāḥ॥9॥",
+      "transliteration_generated": false,
+      "english": "Good memory (to remember treatment guidelines), obedience (to follow given instructions), fearlessness (courage to face adversities of disease) and ability to provide all information about the disease - these are the qualities of patient.",
+      "english_source": "carakaonline",
+      "english_alt": "Recollection, obedience to instructions, courage and ability to describe his ailments are considered the tetrad of desiderata in a patient.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Importance and role of physician",
+      "sanskrit": "कारणं षोडशगुणं सिद्धौ पादचतुष्टयम्।\nविज्ञाता शासिता योक्ता प्रधानं भिषगत्र तु॥१०॥",
+      "transliteration": "kāraṇaṁ ṣōḍaśaguṇaṁ siddhau pādacatuṣṭayam।\nvijñātā śāsitā yōktā pradhānaṁ bhiṣagatra tu॥10॥",
+      "transliteration_generated": false,
+      "english": "These four components consist of sixteen qualities, if ideally administered, lead to a successful outcome. But here the physician is most important because of his specific knowledge, administrative capacity and managerial skills.",
+      "english_source": "carakaonline",
+      "english_alt": "The four basic factors, endowed with the above-mentioned sixteen qualities (comprising the four tetrads of desiderata) are responsible for success in treatment. Of these four, the physician occupies the chief place, being at once the knower of disease and drugs, the instructor of the attendant and patient and prescriber of medicine and regimen.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v011-012",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 12,
+      "verse_label": "11-12",
+      "section": "Importance and role of physician",
+      "sanskrit": "पक्तौ हि कारणं पक्तुर्यथा पात्रेन्धनानलाः।\nविजेतुर्विजये भूमिश्चमूः प्रहरणानि च॥११॥\nआतुराद्यास्तथा सिद्धौ पादाः कारणसञ्ज्ञिताः।\nवैद्यस्यातश्चिकित्सायां प्रधानं कारणं भिषक्॥१२॥",
+      "transliteration": "paktau hi kāraṇaṁ pakturyathā pātrēndhanānalāḥ।\nvijēturvijayē bhūmiścamūḥ praharaṇāni ca॥11॥\nāturādyāstathā siddhau pādāḥ kāraṇasañjñitāḥ।\nvaidyasyātaścikitsāyāṁ pradhānaṁ kāraṇaṁ bhiṣak॥12॥",
+      "transliteration_generated": false,
+      "english": "As in cooking utensils, fuel and fire are complementary for the cook, the battlefield, soldiers and weapons are supporters to the conqueror, similarly for the healing capabilities of the physician, drugs, attendants and patients are the supporters.",
+      "english_source": "carakaonline",
+      "english_alt": "As the utensils, fuel and fire are to a cook in cooking, or as the terrain, army and weapon are to a conqueror in obtaining victory, so are the other three factors in relation to the physician in accomplishing the cure. Hence is the physician the foremost factor in treatment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11-12"
+        ],
+        "wisdomlib": [
+          "11-12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Importance and role of physician",
+      "sanskrit": "मृद्दण्डचक्रसूत्राद्याः कुम्भकारादृते यथा।\nनावहन्ति गुणं वैद्यादृते पादत्रयं तथा॥१३॥",
+      "transliteration": "mr̥ddaṇḍacakrasūtrādyāḥ kumbhakārādr̥tē yathā।\nnāvahanti guṇaṁ vaidyādr̥tē pādatrayaṁ tathā॥13॥",
+      "transliteration_generated": false,
+      "english": "As the soil, stick, wheel, thread etc. do not serve the purpose (of making pot) without the potter, the other three components are in the same position without the physician.",
+      "english_source": "carakaonline",
+      "english_alt": "As the clay, rod, string, wheel, etc, are ineffective in the absence of the potter, so do the three other factors of treatment, in the absence of the physician, fail to accomplish the cure.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Importance and role of physician",
+      "sanskrit": "गन्धर्वपुरवन्नाशं यद्विकाराः सुदारुणाः।\nयान्ति यच्चेतरे वृद्धिमाशूपायप्रतीक्षिणः॥१४॥\nसति पादत्रये ज्ञाज्ञौ भिषजावत्र कारणम्।१५।",
+      "transliteration": "gandharvapuravannāśaṁ yadvikārāḥ sudāruṇāḥ।\nyānti yaccētarē vr̥ddhimāśūpāyapratīkṣiṇaḥ॥14॥\nsati pādatrayē jñājñau bhiṣajāvatra kāraṇam।15।",
+      "transliteration_generated": false,
+      "english": "Very severe disorders vanish like the (imaginary) city of gandharvas (magician) while even the simplest of disorders aggravated, in spite of the other three components of treatment i.e. drugs, nurse, patient (with all their qualities). Learned and ignorant physicians are responsible for the above two consequences respectively.",
+      "english_source": "carakaonline",
+      "english_alt": "The other three factors being given, if serious diseases, demanding attention and treatment, are sometimes seen to vanish like \"a city of illusion\" and at other times to get aggravated, the cause is to be found in the physician who is wise in the first instance and ignorant in the second instance.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14-14½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 47
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v015-018",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 18,
+      "verse_label": "15-18",
+      "section": "Importance and role of physician",
+      "sanskrit": "वरमात्मा हुतोऽज्ञेन न चिकित्सा प्रवर्तिता॥१५॥\nपाणिचाराद्यथाऽचक्षुरज्ञानाद्भीतभीतवत्।\nनौर्मारुतवशेवाज्ञो भिषक् चरति कर्मसु॥१६॥\nयदृच्छया समापन्नमुत्तार्य नियतायुषम्।\nभिषङ्मानी निहन्त्याशु शतान्यनियतायुषाम्॥१७॥\nतस्माच्छास्त्रेऽर्थविज्ञाने प्रवृत्तौ कर्मदर्शने।\nभिषक् चतुष्टये युक्तः प्राणाभिसर उच्यते॥१८॥",
+      "transliteration": "varamātmā hutō'jñēna na cikitsā pravartitā॥15॥\npāṇicārādyathā'cakṣurajñānādbhītabhītavat।\nnaurmārutavaśēvājñō bhiṣak carati karmasu॥16॥\nyadr̥cchayā samāpannamuttārya niyatāyuṣam।\nbhiṣaṅmānī nihantyāśu śatānyaniyatāyuṣām॥17॥\ntasmācchāstrē'rthavijñānē pravr̥ttau karmadarśanē।\nbhiṣak catuṣṭayē yuktaḥ prāṇābhisara ucyatē॥18॥",
+      "transliteration_generated": false,
+      "english": "It is better to self-immolate than be treated by a quack, as a blind man moves groping with the help of the movement of his hand with fear, as a boat without sailors comes under the storm. The physician who has no knowledge of his area of medicine or science proceeds in the realm of therapeutic management with too much fear and lack of confidence.\nTherefore never take treatment from an unknowledgeable physician.\n\nSuch a person regarding himself as a physician cures by chance a patient whose lifespan is certain (who was destined to survive) but kills hundreds having uncertain lifespan.\n\nHence, a physician possessing four qualities - indulgence in scientific knowledge, clear understanding, right application, and practical experience - is known as the one who promotes life i.e. pranabhisara.",
+      "english_source": "carakaonline",
+      "english_alt": "It is better for the quack to offer himself up in the fire than enforce his treatment (cikitsa) on the patient. Like a blind man groping about with his hands in fearful uncertainty, or like a rudderless canoe left to the mercy of the winds, the ignorant physician proceeds in his work full of uncertainty and fear.\n\nEmboldened by meeting with providential success in his treatment of a patient destined to survive, the pretentious quack hastens to death a hundred others whose tenure of life is not so definite.\n\nHence, the physician who possesses the fourfold accomplishment consisting of theoretical knowledge, clear.interpretation, right application and practical experience, is to be regarded as the redeemer of life.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15-16",
+          "17",
+          "18"
+        ],
+        "wisdomlib": [
+          "15-18",
+          "17",
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 130
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Qualities of a royal physician",
+      "sanskrit": "हेतौ लिङ्गे प्रशमने रोगाणामपुनर्भवे।\nज्ञानं चतुर्विधं यस्य स राजार्हो भिषक्तमः॥१९॥",
+      "transliteration": "hētau liṅgē praśamanē rōgāṇāmapunarbhavē।\njñānaṁ caturvidhaṁ yasya sa rājārhō bhiṣaktamaḥ॥19॥",
+      "transliteration_generated": false,
+      "english": "The physician, who possesses knowledge of etiology, symptomatology, therapeutics and prevention of diseases, is the best among physicians and is fit for becoming a royal physician.",
+      "english_source": "carakaonline",
+      "english_alt": "He, who possesses the fourfold knowledge of etiology, symptomatology, therapeutics and prophylaxis of diseases, is the best of physicians and deserves to be honored by the king. He alone is fit for being the royal physician.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.72,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v020-023",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 23,
+      "verse_label": "20-23",
+      "section": "Qualities of ideal vaidya",
+      "sanskrit": "शस्त्रं शास्त्राणि सलिलं गुणदोषप्रवृत्तये।\nपात्रापेक्षीण्यतः प्रज्ञां चिकित्सार्थं विशोधयेत्॥२०॥\nविद्या वितर्को विज्ञानं स्मृतिस्तत्परता क्रिया।\nयस्यैते षड्गुणास्तस्य न साध्यमतिवर्तते॥२१॥\nविद्या मतिः कर्मदृष्टिरभ्यासः सिद्धिराश्रयः।\nवैद्यशब्दाभिनिष्पत्तावलमेकैकमप्यतः॥२२॥\nयस्य त्वेते गुणाः सर्वे सन्ति विद्यादयः शुभाः।\nस वैद्यशब्दं सद्भूतमर्हन् प्राणिसुखप्रदः॥२३॥",
+      "transliteration": "śastraṁ śāstrāṇi salilaṁ guṇadōṣapravr̥ttayē।\npātrāpēkṣīṇyataḥ prajñāṁ cikitsārthaṁ viśōdhayēt॥20॥\nvidyā vitarkō vijñānaṁ smr̥tistatparatā kriyā।\nyasyaitē ṣaḍguṇāstasya na sādhyamativartatē॥21॥\nvidyā matiḥ karmadr̥ṣṭirabhyāsaḥ siddhirāśrayaḥ।\nvaidyaśabdābhiniṣpattāvalamēkaikamapyataḥ॥22॥\nyasya tvētē guṇāḥ sarvē santi vidyādayaḥ śubhāḥ।\nsa vaidyaśabdaṁ sadbhūtamarhan prāṇisukhapradaḥ॥23॥",
+      "transliteration_generated": false,
+      "english": "The merits (good effect) and demerits (bad effects) of weapons, scriptures and water depend on their user. So, physician should purify his intellect (to remove the lacunae) before treating.\nLearning, rationality or capacity for innovative thinking, specific scientific knowledge, memory, devotion to performing timely duties and action (clinical practice) - one who possesses these six qualities, nothing remains unachievable for him.\nLearning, wisdom, practical knowledge, experience, accomplishments, and continual guidance from eminent mentors - of these, even one quality is sufficient to add significance to the degree of vaidya. The one, who possesses all the auspicious qualities like learning etc., deserves to hold the honourable degree of vaidya who showers happiness on all living beings.",
+      "english_source": "carakaonline",
+      "english_alt": "Weapons, learning and water are wholly dependent for their merits and demerits on their holder. Hence, it is the understanding that should first of all be rendered immaculate and worthy of holding the knowledge of medicine.\n\nKnowledge, imagination, comprehension, memory, promptness and action; for him who possesses these six qualities, there is no curable disease that cannot be cured.\n\nKnowledge, intelligence, experience, practice, accomplishment and guidance: any single one out of these suffices to give its possessor the name of. \"physician\".\n\nHence, one who has all these good qualities, knowledge etc., deserves the prefix of \"good\" before \"physician\" and he becomes a benefactor of humanity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20-23"
+        ],
+        "wisdomlib": [
+          "20",
+          "21",
+          "22",
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 115
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v024-025",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 25,
+      "verse_label": "24-25",
+      "section": "Importance of scientific studies",
+      "sanskrit": "शास्त्रं ज्योतिः प्रकाशार्थं दर्शनं बुद्धिरात्मनः।\nताभ्यां भिषक् सुयुक्ताभ्यां चिकित्सन्नापराध्यति॥२४॥\nचिकित्सिते त्रयः पादा यस्माद्वैद्यव्यपाश्रयः।\nतस्मात् प्रयत्नमातिष्ठेद्भिषक् स्वगुणसम्पदि॥२५॥",
+      "transliteration": "śāstraṁ jyōtiḥ prakāśārthaṁ darśanaṁ buddhirātmanaḥ।\ntābhyāṁ bhiṣak suyuktābhyāṁ cikitsannāparādhyati॥24॥\ncikitsitē trayaḥ pādā yasmādvaidyavyapāśrayaḥ।\ntasmāt prayatnamātiṣṭhēdbhiṣak svaguṇasampadi॥25॥",
+      "transliteration_generated": false,
+      "english": "Scientific scriptures provide light for illumination (to remove darkness of ignorance or to know things) and one's own intellect is like eyes. The physician who uses both (scientific knowledge and own intellect) properly, does not commit mistakes during treatment because in treatment, the other three components are dependent on the physician. Hence the physician should make all efforts to enrich his qualities.",
+      "english_source": "carakaonline",
+      "english_alt": "The science is the light for elucidation; the vision is one's own intellect. Thy physician, well endowed with both, errs not in treatment.\n\nIn as much as the other three factors in treatment are dependent on himself, the physician must ever strive to enrich his qualities.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24-25"
+        ],
+        "wisdomlib": [
+          "24",
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 62
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Ideal attitude of physician towards patients",
+      "sanskrit": "मैत्री कारुण्यमार्तेषु शक्ये प्रीतिरुपेक्षणम्।\nप्रकृतिस्थेषु भूतेषु वैद्यवृत्तिश्चतुर्विधेति॥२६॥",
+      "transliteration": "maitrī kāruṇyamārtēṣu śakyē prītirupēkṣaṇam।\nprakr̥tisthēṣu bhūtēṣu vaidyavr̥ttiścaturvidhēti॥26॥",
+      "transliteration_generated": false,
+      "english": "Friendliness, compassion towards the diseased, attachment to the remediable and indifference to those who are moving towards the end (death) - this is the fourfold attitude of an ideal physician.",
+      "english_source": "carakaonline",
+      "english_alt": "Friendship towards all, compassion for the ailing, devotion to curable patients, and sense of resignation towards the dying constitute the four-fold nature of the physician's profession.\nHere are a couple of recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "sutrasthana_ch09_v027-028",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 28,
+      "verse_label": "27-28",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकौ-\nभिषग्जितं चतुष्पादं पादः पादश्चतुर्गुणः।\nभिषक् प्रधानं पादेभ्यो यस्माद्वैद्यस्तु यद्गुणः॥२७॥\nज्ञानानि बुद्धिर्ब्राह्मी च भिषजां या चतुर्विधा।\nसर्वमेतच्चतुष्पादे खुड्डाके सम्प्रकाशितमिति॥२८॥",
+      "transliteration": "tatra ślōkau-\nbhiṣagjitaṁ catuṣpādaṁ pādaḥ pādaścaturguṇaḥ।\nbhiṣak pradhānaṁ pādēbhyō yasmādvaidyastu yadguṇaḥ॥27॥\njñānāni buddhirbrāhmī ca bhiṣajāṁ yā caturvidhā।\nsarvamētaccatuṣpādē khuḍḍākē samprakāśitamiti॥28॥",
+      "transliteration_generated": false,
+      "english": "Four components of therapeutics, four essential qualities of each component, the reason why the physician is the chief \"component\", the qualities of physician, the aspects of knowledge and fourfold attitude of the ideal physician - all this has been described in this chapter of four components of healthcare management.",
+      "english_source": "carakaonline",
+      "english_alt": "The fourfold basic factors of treatment, each again fourfold in itself; why the physician is the chief in the four factors; his qualities;\n\nHis various branches of learning or his fourfold spiritual disposition in professional work:-all this, is dealt with in this minor chapter of \"The Fourfold Basic Factors of Treatment\".",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27-28"
+        ],
+        "wisdomlib": [
+          "27",
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 49
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "9",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने खुड्डाकचतुष्पादो नाम नवमोऽध्यायः॥९॥",
+      "english": "Thus ends the ninth chapter on small quadruple in Shlokasthana (i.e., Sutra Sthana) in the treatise composed by Agnivesha and redacted by Charak."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "29",
+      "sanskrit": null,
+      "english": "Thus, in the Section on General Principles, in the treatise compiled by Agnivesha and revised by Caraka, the ninth minor chapter entitled \"The Fourfold Basic Factors of Treatment (Cikitsa-cikitsā)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 18,
+    "verses": 28,
+    "both_english": 18,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 18,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 766,
+    "words_english_alt": 800
+  }
+}

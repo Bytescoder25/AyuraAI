@@ -5,7 +5,7 @@
   "chapter_number": 11,
   "chapter_title": "The Pharmaceutics of the Soap-pod and Clenolepis",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083072.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -49,10 +49,20 @@
     },
     {
       "verse_number": "5",
-      "text": "The fruits of the clenolepis [shankhini] should be gathered before they are very dry, and excorticated. The roots of soap-pod [saptala] should be gathered and both these should be preserved in a pot.\n6-8- A measure of one tola of the paste of these drugs mixed with Prasanna wine and rock-salt should be administered in cardiac disorder caused by Kapha and Vata, and also in Gulma. This paste administered with the decoctions of Buchanan's mango, tooth brush tree, wild jujube, small jujube, Indian hog-plum, pomegranate, grape, jack fruit, date, sour jujube, sweet falsah or with Maireya wine, sour whey, Sauviraka wine, Tushodaka wine, or Sidhu wine, acts as a quick and easeful purgative.",
+      "text": "The fruits of the clenolepis [shankhini] should be gathered before they are very dry, and excorticated. The roots of soap-pod [saptala] should be gathered and both these should be preserved in a pot.",
       "section": "Synonyms and Qualities",
       "verse_start": 5,
       "verse_end": 5,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "6-8",
+      "text": "A measure of one tola of the paste of these drugs mixed with Prasanna wine and rock-salt should be administered in cardiac disorder caused by Kapha and Vata, and also in Gulma. This paste administered with the decoctions of Buchanan's mango, tooth brush tree, wild jujube, small jujube, Indian hog-plum, pomegranate, grape, jack fruit, date, sour jujube, sweet falsah or with Maireya wine, sour whey, Sauviraka wine, Tushodaka wine, or Sidhu wine, acts as a quick and easeful purgative.",
+      "section": "Various preparations",
+      "verse_start": 6,
+      "verse_end": 8,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -148,14 +158,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 14,
-  "word_count": 593,
+  "total_verses": 15,
+  "word_count": 592,
   "pages": [
     {
       "page": "-",
       "title": "The Pharmaceutics of the Soap-pod and Clenolepis",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083072.html",
-      "verses": 14
+      "verses": 15
     }
   ]
 }

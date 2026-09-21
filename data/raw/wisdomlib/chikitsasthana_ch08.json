@@ -5,7 +5,7 @@
   "chapter_number": 8,
   "chapter_title": "The therapeutics of Consumption (raja-yakshma-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083037.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -159,10 +159,20 @@
     },
     {
       "verse_number": "30-32",
-      "text": "Coryza, ptyalism, cough, vomiting and anorexia, fever, shoulder -ache and vomiting of blood (hemoptysis), pleurodynia, headache and change of voice-these are known as the respective symptoms caused by Kapha, Pitta and Vata. Thus have been described the eleven signs and symptoms of the syndrome of disease called the royal disease (i.e., consumption) resulting from its etiological factor which has been stated to be fourfold.\n33-37½ The premonitory symptoms are coryza, debility, inclination to find fault where there are none, morbid appearances in the body, disgust, loss of strength and flesh in spite of good feeding, craving for women wine and flesh, and fondness for good dress; falling often of flies, insects, hair and straw in food and drink and rapid growth of hair and nails being attacked in dreams by birds, wasps and beasts of prey, climbing up of heaps of hair, bones or of ashes in dreams; hallucinations of the drying up of reservoirs, the dwindling of hills and forest and the falling of stars and planets-these are to be known as the premonitory symptoms of consumption of various types",
+      "text": "Coryza, ptyalism, cough, vomiting and anorexia, fever, shoulder -ache and vomiting of blood (hemoptysis), pleurodynia, headache and change of voice-these are known as the respective symptoms caused by Kapha, Pitta and Vata. Thus have been described the eleven signs and symptoms of the syndrome of disease called the royal disease (i.e., consumption) resulting from its etiological factor which has been stated to be fourfold.",
       "section": "The Tetrad of Factors",
       "verse_start": 30,
       "verse_end": 32,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "33-37½",
+      "text": "The premonitory symptoms are coryza, debility, inclination to find fault where there are none, morbid appearances in the body, disgust, loss of strength and flesh in spite of good feeding, craving for women wine and flesh, and fondness for good dress; falling often of flies, insects, hair and straw in food and drink and rapid growth of hair and nails being attacked in dreams by birds, wasps and beasts of prey, climbing up of heaps of hair, bones or of ashes in dreams; hallucinations of the drying up of reservoirs, the dwindling of hills and forest and the falling of stars and planets-these are to be known as the premonitory symptoms of consumption of various types",
+      "section": "Premonitory Symptoms",
+      "verse_start": 33,
+      "verse_end": 37,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1078,10 +1088,20 @@
     },
     {
       "verse_number": "169-169½",
-      "text": "The medicated ghee prepared with the paste of long pepper, roots of long pepper, chaba pepper, white flowered lead wort, dry ginger, barley alkali and milk is a cleanser of the vascular system.\n170 170½. The medicated ghee prepared in the decoction of Indian groundsel, heart leaved sida, small caltrop, ticktrefoil hog weed and milk, along with the paste of cork swallow wort and long pepper, is curative of consumption [yakshma].",
+      "text": "The medicated ghee prepared with the paste of long pepper, roots of long pepper, chaba pepper, white flowered lead wort, dry ginger, barley alkali and milk is a cleanser of the vascular system.",
       "section": "Roborant Recipes",
       "verse_start": 169,
       "verse_end": 169,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "170-170½",
+      "text": "The medicated ghee prepared in the decoction of Indian groundsel, heart leaved sida, small caltrop, ticktrefoil hog weed and milk, along with the paste of cork swallow wort and long pepper, is curative of consumption [yakshma].",
+      "section": "Roborant Recipes",
+      "verse_start": 170,
+      "verse_end": 170,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1130,10 +1150,20 @@
     },
     {
       "verse_number": "174-174½",
-      "text": "On emerging from the tub-bath, the patient should be made to sit at his ease and once again treated to a pleasant oil massage with a light hand, using mixed unctions, and then given a pleasant dry massage.\n175-177¼. Take cork swallow wort scutch grass, mudar, hog-weed, winter cherry, rough chaff, wind killer, liquorice, heart-leaved sida, white yam, rape seed, costus, rice, linseed, black gram, til and yeast, and powder them all together. Mix this with thrice its quantity of barley powder and add cures and honey; this should be used for massage, for it promotes plumpness, complexion and vitality,",
+      "text": "On emerging from the tub-bath, the patient should be made to sit at his ease and once again treated to a pleasant oil massage with a light hand, using mixed unctions, and then given a pleasant dry massage.",
       "section": "Bath and Regimen",
       "verse_start": 174,
       "verse_end": 174,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "175-177¼",
+      "text": "Take cork swallow wort scutch grass, mudar, hog-weed, winter cherry, rough chaff, wind killer, liquorice, heart-leaved sida, white yam, rape seed, costus, rice, linseed, black gram, til and yeast, and powder them all together. Mix this with thrice its quantity of barley powder and add cures and honey; this should be used for massage, for it promotes plumpness, complexion and vitality,",
+      "section": "Bath and Regimen",
+      "verse_start": 175,
+      "verse_end": 177,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1231,14 +1261,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 121,
-  "word_count": 5193,
+  "total_verses": 124,
+  "word_count": 5189,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Consumption (raja-yakshma-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083037.html",
-      "verses": 121
+      "verses": 124
     }
   ]
 }

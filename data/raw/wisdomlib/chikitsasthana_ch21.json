@@ -5,7 +5,7 @@
   "chapter_number": 21,
   "chapter_title": "The therapeutics of Acute Spreading Affections (visarpa-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083050.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -179,10 +179,20 @@
     },
     {
       "verse_number": "26-27",
-      "text": "From the injury to vital parts, stupefaction, the forcible dilatation of the passages, excessive thirst and irregular discharge of the natural urges and the diminution of the gastric fire, the condition is readily recognised as affection of the internal type. From the contrary symptoms to these, the affection of the external type should be recognised and likewise other conditions by their characteristic symptoms.\n28 That condition, all of whose symptoms and etiological factors are severe, which is associated with formidable complications and which has affected a vital part, proves fatal.",
+      "text": "From the injury to vital parts, stupefaction, the forcible dilatation of the passages, excessive thirst and irregular discharge of the natural urges and the diminution of the gastric fire, the condition is readily recognised as affection of the internal type. From the contrary symptoms to these, the affection of the external type should be recognised and likewise other conditions by their characteristic symptoms.",
       "section": "Curability or otherwise",
       "verse_start": 26,
       "verse_end": 27,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "28",
+      "text": "That condition, all of whose symptoms and etiological factors are severe, which is associated with formidable complications and which has affected a vital part, proves fatal.",
+      "section": "Curability or otherwise",
+      "verse_start": 28,
+      "verse_end": 28,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -199,7 +209,7 @@
     },
     {
       "verse_number": "30",
-      "text": "Its signs and symptoms are-general giddiness, burning, thirst, pricking pain, colic, body-ache, cramps, tremors, fever, asthma, cough, breaking and splitting pains in the bones and joints, trembling, anorexia, indigestion, agitation of the eyes, lacrimation and formication; the region where the inflammation is spreading becomes dusky-red in color and edematous. The patient suffers from severe pricking, splitting or aching pain in the part affected, as also extension and contraction of the parts, hyper asthesia and twitching. If not properly treated, it becomes covered with thin dusky red or dark eruptions which quickly break open and are followed by thin, clear, dusky-reddish and scanty discharge There is retention of flatus, urine and feces; and the factors described as causative of affection of Vata-type are not homologatory to the patient while the opposite factors are homologatory. These are the signs and symptoms of acute spreading affections [visarpa] of Vata-type\n31 The Pitta accumulated by the use of hot things or by ingestion of irritant and acid foods, vitiates the susceptible body-elements, and filling the vessels, begins to spread.",
+      "text": "Its signs and symptoms are-general giddiness, burning, thirst, pricking pain, colic, body-ache, cramps, tremors, fever, asthma, cough, breaking and splitting pains in the bones and joints, trembling, anorexia, indigestion, agitation of the eyes, lacrimation and formication; the region where the inflammation is spreading becomes dusky-red in color and edematous. The patient suffers from severe pricking, splitting or aching pain in the part affected, as also extension and contraction of the parts, hyper asthesia and twitching. If not properly treated, it becomes covered with thin dusky red or dark eruptions which quickly break open and are followed by thin, clear, dusky-reddish and scanty discharge There is retention of flatus, urine and feces; and the factors described as causative of affection of Vata-type are not homologatory to the patient while the opposite factors are homologatory. These are the signs and symptoms of acute spreading affections [visarpa] of Vata-type",
       "section": "The Vata type",
       "verse_start": 30,
       "verse_end": 30,
@@ -208,11 +218,31 @@
       "verse_uncertain": false
     },
     {
+      "verse_number": "31",
+      "text": "The Pitta accumulated by the use of hot things or by ingestion of irritant and acid foods, vitiates the susceptible body-elements, and filling the vessels, begins to spread.",
+      "section": "The Pitta-type",
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
       "verse_number": "32",
-      "text": "Its signs and symptoms are-fever, thirst, fainting, stupefaction, vomiting, anorexia, body-ache, excessive perspiration, burning, delirium, headache, agitation of the eyes, insomnia, apathy, giddiness, excessive craving for cold air and water, greenish or yellowish coloration of eyes, urine and feces, greenish or yellowish appearance of the body. In the region where the inflammation spreads, the parts become swollen and acquire any of the following colors: coppery, greenish, yellowish, bluish, blackish or reddish. Then this swelling becomes affected with burning and splitting pain and covered with eruptions which break open soon and are followed by discharge of a similar coloration. The factors described as causative of Visarpa are not homologatory to the patient while the opposite kind of factors are homologatory. These are the signs and symptoms of acute spreading affection [visarpa] of the Pitta-type.\n33 The Kapha getting accumulated by the ingestion of sweet, acid, salt, unctuous and heavy foods, as also by excessive sleep, vitiates the susceptible body-elements and spreads slowly in the body.",
+      "text": "Its signs and symptoms are-fever, thirst, fainting, stupefaction, vomiting, anorexia, body-ache, excessive perspiration, burning, delirium, headache, agitation of the eyes, insomnia, apathy, giddiness, excessive craving for cold air and water, greenish or yellowish coloration of eyes, urine and feces, greenish or yellowish appearance of the body. In the region where the inflammation spreads, the parts become swollen and acquire any of the following colors: coppery, greenish, yellowish, bluish, blackish or reddish. Then this swelling becomes affected with burning and splitting pain and covered with eruptions which break open soon and are followed by discharge of a similar coloration. The factors described as causative of Visarpa are not homologatory to the patient while the opposite kind of factors are homologatory. These are the signs and symptoms of acute spreading affection [visarpa] of the Pitta-type.",
       "section": "The Pitta-type",
       "verse_start": 32,
       "verse_end": 32,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "33",
+      "text": "The Kapha getting accumulated by the ingestion of sweet, acid, salt, unctuous and heavy foods, as also by excessive sleep, vitiates the susceptible body-elements and spreads slowly in the body.",
+      "section": "The Kapha-type",
+      "verse_start": 33,
+      "verse_end": 33,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -329,10 +359,20 @@
     },
     {
       "verse_number": "44",
-      "text": "In the acute spreading affection [visarpa] that affects the habitat of Kapha and is accompanied with chyme-morbidity, fasting and emesis are recommended as also the use of bitter drugs and applications of drugs that are dehydrating and refrigerant.\n45 The same treatment holds good in acute spreading affection that affects the habitat of Pitta and is associated with chyme-morbidity. In addition, blood-letting and purgation are specially to be carried out.",
+      "text": "In the acute spreading affection [visarpa] that affects the habitat of Kapha and is accompanied with chyme-morbidity, fasting and emesis are recommended as also the use of bitter drugs and applications of drugs that are dehydrating and refrigerant.",
       "section": "General Treatment",
       "verse_start": 44,
       "verse_end": 44,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "45",
+      "text": "The same treatment holds good in acute spreading affection that affects the habitat of Pitta and is associated with chyme-morbidity. In addition, blood-letting and purgation are specially to be carried out.",
+      "section": "General Treatment",
+      "verse_start": 45,
+      "verse_end": 45,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -469,7 +509,7 @@
     },
     {
       "verse_number": "60",
-      "text": "The patient may also take the decoction of the wild snake-gourd etc. (mentioned above), with the pulvis of the three myrobalans, or he may also take a potion of the aforesaid decoction mixed with the soup of lentil pulse and with ghee.\n61 The patient afflicted with acute spreading affections should be given, as potion, the decoction of the leaves of the wild snake-gourd, green gram and emblic myrobalans, mixed with ghee.",
+      "text": "The patient may also take the decoction of the wild snake-gourd etc. (mentioned above), with the pulvis of the three myrobalans, or he may also take a potion of the aforesaid decoction mixed with the soup of lentil pulse and with ghee.",
       "section": "Tested Decoctions",
       "verse_start": 60,
       "verse_end": 60,
@@ -478,11 +518,41 @@
       "verse_uncertain": false
     },
     {
+      "verse_number": "61",
+      "text": "The patient afflicted with acute spreading affections should be given, as potion, the decoction of the leaves of the wild snake-gourd, green gram and emblic myrobalans, mixed with ghee.",
+      "section": "Tested Decoctions",
+      "verse_start": 61,
+      "verse_end": 61,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
       "verse_number": "62",
-      "text": "The intelligent physician may also give, for the alleviation of Visarpa, the ghee named Maha Tikta-the Great Bitter Ghee, which is laid down as curative of dermatosis of the Pitta-type.\n63 The wise physician may also give, for the alleviation of Visarpa, the ghee made of zalil, which has been described as a tested remedy, for Gulma.\n64-65 For the eradication of Visarpa, the physician may administer,- as a purgative, the pulvis of turpeth, mixing it well with ghee or milk, or the pulvis may be given in hot water or with the juice of grapes; or, milk in which zalil has been decocted may given to induce purgation.",
+      "text": "The intelligent physician may also give, for the alleviation of Visarpa, the ghee named Maha Tikta-the Great Bitter Ghee, which is laid down as curative of dermatosis of the Pitta-type.",
       "section": "Medicated Ghees",
       "verse_start": 62,
       "verse_end": 62,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "63",
+      "text": "The wise physician may also give, for the alleviation of Visarpa, the ghee made of zalil, which has been described as a tested remedy, for Gulma.",
+      "section": "Medicated Ghees",
+      "verse_start": 63,
+      "verse_end": 63,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "64-65",
+      "text": "For the eradication of Visarpa, the physician may administer,- as a purgative, the pulvis of turpeth, mixing it well with ghee or milk, or the pulvis may be given in hot water or with the juice of grapes; or, milk in which zalil has been decocted may given to induce purgation.",
+      "section": "Medicated Ghees",
+      "verse_start": 64,
+      "verse_end": 65,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -529,10 +599,20 @@
     },
     {
       "verse_number": "72",
-      "text": "An application of the paste of the bark of gular fig, liquorice, stamens of the red lotus and the blue water lily, fragrant poon and perfumed cherry, mixed with ghee is beneficial.\n73- The paste made of the tend er aerial roots of the banyan tree together with the pith of the plaintain and lotus nodes, mixed with the hundred times washed Ghee, makes a good unguent.",
+      "text": "An application of the paste of the bark of gular fig, liquorice, stamens of the red lotus and the blue water lily, fragrant poon and perfumed cherry, mixed with ghee is beneficial.",
       "section": "External Applications",
       "verse_start": 72,
       "verse_end": 72,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "73",
+      "text": "The paste made of the tend er aerial roots of the banyan tree together with the pith of the plaintain and lotus nodes, mixed with the hundred times washed Ghee, makes a good unguent.",
+      "section": "External Applications",
+      "verse_start": 73,
+      "verse_end": 73,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -579,10 +659,20 @@
     },
     {
       "verse_number": "78",
-      "text": "A good application may also be made of the paste of barley flour or roasted paddy flour, mixed with ghee, or of roasted barley flour mixed with liquorice, milky yam and ghee.\n79 The physician may prepare a good application from the paste of heart-leaved sida, blue water lily, lotus rhizome, milky yam, eagle-wood, sandal wood or lotus stalks, taken with their tubers.",
+      "text": "A good application may also be made of the paste of barley flour or roasted paddy flour, mixed with ghee, or of roasted barley flour mixed with liquorice, milky yam and ghee.",
       "section": "External Applications",
       "verse_start": 78,
       "verse_end": 78,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "79",
+      "text": "The physician may prepare a good application from the paste of heart-leaved sida, blue water lily, lotus rhizome, milky yam, eagle-wood, sandal wood or lotus stalks, taken with their tubers.",
+      "section": "External Applications",
+      "verse_start": 79,
+      "verse_end": 79,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -781,10 +871,20 @@
     },
     {
       "verse_number": "103-104",
-      "text": "And as a result, pimples due to the retention of perspiration and pruritus are induced. If applications are made one over the other, the same undesirable results are produced as those mentioned in the case of applications over the bandage.\n105 The application that is either too unctuous or too fluid does not adhere properly to the skin and cannot therefore alleviate the diseased condition.",
+      "text": "And as a result, pimples due to the retention of perspiration and pruritus are induced. If applications are made one over the other, the same undesirable results are produced as those mentioned in the case of applications over the bandage.",
       "section": "External Applications",
       "verse_start": 103,
       "verse_end": 104,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "105",
+      "text": "The application that is either too unctuous or too fluid does not adhere properly to the skin and cannot therefore alleviate the diseased condition.",
+      "section": "External Applications",
+      "verse_start": 105,
+      "verse_end": 105,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1110,14 +1210,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 110,
-  "word_count": 5693,
+  "total_verses": 120,
+  "word_count": 5683,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Acute Spreading Affections (visarpa-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083050.html",
-      "verses": 110
+      "verses": 120
     }
   ]
 }

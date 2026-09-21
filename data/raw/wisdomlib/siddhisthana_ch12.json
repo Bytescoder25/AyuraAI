@@ -5,7 +5,7 @@
   "chapter_number": 12,
   "chapter_title": "The remaining best kinds of Enema (uttara-basti-siddhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083088.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -739,10 +739,20 @@
     },
     {
       "verse_number": "45-45½",
-      "text": "These canons of exposition are observed in their entirety in treatises which make use of both the aphoristic and the expository style of expression, while in the treatises which make use of the aphoristic style alone, they are observed only partially.\n46 46½. What the sun is to the lotuses in a pond and what the lamp is to the house, the canons of exposition are to the treatise in subserving the double purpose of awakenment and illumination.",
+      "text": "These canons of exposition are observed in their entirety in treatises which make use of both the aphoristic and the expository style of expression, while in the treatises which make use of the aphoristic style alone, they are observed only partially.",
       "section": "Merits of knowing the Canons",
       "verse_start": 45,
       "verse_end": 45,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "46-46½",
+      "text": "What the sun is to the lotuses in a pond and what the lamp is to the house, the canons of exposition are to the treatise in subserving the double purpose of awakenment and illumination.",
+      "section": "Merits of knowing the Canons",
+      "verse_start": 46,
+      "verse_end": 46,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -838,14 +848,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 83,
-  "word_count": 5207,
+  "total_verses": 84,
+  "word_count": 5205,
   "pages": [
     {
       "page": "-",
       "title": "The remaining best kinds of Enema (uttara-basti-siddhi)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083088.html",
-      "verses": 83
+      "verses": 84
     }
   ]
 }

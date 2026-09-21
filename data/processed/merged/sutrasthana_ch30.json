@@ -1,0 +1,1071 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 30,
+  "chapter_slug": "sutrasthana_ch30",
+  "chapter_title_english": "The Ten great vessels arising from Heart and aspects of healthy life",
+  "chapter_title_english_alt": "The Ten Great-rooted Arteries (Dasha-mahamula) in the Heart (Artha)",
+  "chapter_title_sanskrit": "Arthedashmahamooliya Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Arthedashmahamooliya_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627552.html",
+    "wisdomlib_pages": [
+      {
+        "page": "a",
+        "title": "The Ten Great-rooted Arteries (Dasha-mahamula) in the Heart (Artha)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627552.html",
+        "verses": 11
+      },
+      {
+        "page": "b",
+        "title": "Definition of Ayurveda ('the science of life')",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627553.html",
+        "verses": 77
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch30_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अर्थेदशमहामूलीयाध्यायोपक्रमः\nअथातोऽर्थेदशमहामूलीयमध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō'rthēdaśamahāmūlīyamadhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Arthedashmahamooliya\" (Ten great vessels arising from Heart and aspects of healthy life). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Ten Great-rooted Arteries (Dasha-mahamula-daśa-mahāmūla) in the Heart (Mahat or Artha)\".\n\nThus declared the worshipful Atreya",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v003-004",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 4,
+      "verse_label": "3-4",
+      "section": "Importance of Hridaya (heart)",
+      "sanskrit": "अर्थे दश महामूलाः समासक्ता महाफलाः।\nमहच्चार्थश्च हृदयं पर्यायैरुच्यते बुधैः॥३॥\nषडङ्गमङ्गं विज्ञानमिन्द्रियाण्यर्थपञ्चकम्।\nआत्मा च सगुणश्चेतश्चिन्त्यं च हृदि संश्रितम्॥४॥",
+      "transliteration": "arthē daśa mahāmūlāḥ samāsaktā mahāphalāḥ।\nmahaccārthaśca hr̥dayaṁ paryāyairucyatē budhaiḥ॥3॥\nṣaḍaṅgamaṅgaṁ vijñānamindriyāṇyarthapañcakam।\nātmā ca saguṇaścētaścintyaṁ ca hr̥di saṁśritam॥4॥",
+      "transliteration_generated": false,
+      "english": "Ten great vessels originate in the heart and are considered very important. The synonyms of the 'heart' as given by the scholars are mahat, artha and hridaya. Shadanga (six divisions of the body, i.e., four limbs, head, and torso), internal organs, consciousness, motor and sensory organs, five objects of sensory perceptions, and the soul (along with its attributes such as joy, etc.), mind and objects of the mind - are all located in the heart (i.e., are dependent on the functioning of the heart).",
+      "english_source": "carakaonline",
+      "english_alt": "In the heart (artha) the ten great-rooted arteries (dasha-mahamula) bearing, great fruits (Mahaphala-mahāphala) are well-embedded. The great or Mahat and the Cardia or Artha are the two equivalent terms by which the heart is spoken of by the learned.\n\nThe body with its six limbs, the understanding, the senses, the five sense-objects, the spirit with its attributes, the mind and the mental concept, are all dependent on the heart",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-4"
+        ],
+        "wisdomlib": [
+          "3",
+          "4"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 84
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v005-007",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 7,
+      "verse_label": "5-7",
+      "section": "Importance of Hridaya (heart)",
+      "sanskrit": "प्रतिष्ठार्थं हि भावानामेषां हृदयमिष्यते।\nगोपानसीनामागारकर्णिकेवार्थचिन्तकैः॥५॥\nतस्योपघातान्मूर्च्छायं भेदान्मरणमृच्छति।६।\nयद्धि तत् स्पर्शविज्ञानं धारि तत्तत्र संश्रितम्॥६॥\nतत् परस्यौजसः स्थानं तत्र चैतन्यसङ्ग्रहः।\nहृदयं महदर्थश्च तस्मादुक्तं चिकित्सकैः ॥७॥",
+      "transliteration": "pratiṣṭhārthaṁ hi bhāvānāmēṣāṁ hr̥dayamiṣyatē।\ngōpānasīnāmāgārakarṇikēvārthacintakaiḥ॥5॥\ntasyōpaghātānmūrcchāyaṁ bhēdānmaraṇamr̥cchati।6।\nyaddhi tat sparśavijñānaṁ dhāri tattatra saṁśritam॥6॥\ntat parasyaujasaḥ sthānaṁ tatra caitanyasaṅgrahaḥ।\nhr̥dayaṁ mahadarthaśca tasmāduktaṁ cikitsakaiḥ ॥7॥",
+      "transliteration_generated": false,
+      "english": "The heart houses the entities mentioned above, just as a central beam supports the framework of a roof. An injury to the heart causes loss of consciousness and rupture causes death.\n\nThe heart sustains tactile perception, life, and body. That the heart is the supreme location of ojas and the locus of consciousness is the reason why physicians call it hridaya, mahat, or artha.",
+      "english_source": "carakaonline",
+      "english_alt": "The heart is regarded by the cardiologists as the support of all these above mentioned factors, even as the central pole is of the thatchwork of a wigwam.\n\nIf it is but slightly injured, one falls into a swoon; if seriously injured, death follows. This is so because sensation which is otherwise called animation is based on it.\n\nFurther, it is the seat of the supreme vital essence; in it, too, is the seat of the consciousness. Therefore is the heart called the Mahat and Artha by the physicians.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5-6",
+          "6-7"
+        ],
+        "wisdomlib": [
+          "5",
+          "6",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "6-7",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 64
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "The importance of ojas and its seat at heart",
+      "sanskrit": "तेन मूलेन महता महामूला मता दश।\nओजोवहाः शरीरेऽस्मिन् विधम्यन्ते समन्ततः॥८॥",
+      "transliteration": "tēna mūlēna mahatā mahāmūlā matā daśa।\nōjōvahāḥ śarīrē'smin vidhamyantē samantataḥ॥8॥",
+      "transliteration_generated": false,
+      "english": "Arising from the heart are the ten great vessels that carry ojas, pulsating in this body and suffusing thoroughly.",
+      "english_source": "carakaonline",
+      "english_alt": "By virtue of having this great organ as their root, the ten main arteries are spoken of as the great-rooted ones (mahamula). Carrying the vital essence, they spread through the whole length and breadth of the body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v009-012",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 12,
+      "verse_label": "9-12",
+      "section": "The importance of ojas and its seat at heart",
+      "sanskrit": "येनौजसा वर्तयन्ति प्रीणिताः सर्वदेहिनः ।\nयदृते सर्वभूतानां जीवितं नावतिष्ठते॥९॥\nयत् सारमादौ गर्भस्य यत्तद्गर्भरसाद्रसः ।\nसंवर्तमानं हृदयं समाविशति यत् पुरा ॥१०॥\nयस्य नाशात्तु नाशोऽस्ति धारि यद्धृदयाश्रितम् ।\nयच्छरीररसस्नेहः प्राणा यत्र प्रतिष्ठिताः॥११॥\nतत्फला बहुधा वा ताः फलन्तीव(ति) महाफलाः।१२।\nध्मानाद्धमन्यः स्रवणात् स्रोतांसि सरणात्सिराः॥१२॥",
+      "transliteration": "yēnaujasā vartayanti prīṇitāḥ sarvadēhinaḥ ।\nyadr̥tē sarvabhūtānāṁ jīvitaṁ nāvatiṣṭhatē॥9॥\nyat sāramādau garbhasya yattadgarbharasādrasaḥ ।\nsaṁvartamānaṁ hr̥dayaṁ samāviśati yat purā ॥10॥\nyasya nāśāttu nāśō'sti dhāri yaddhr̥dayāśritam ।\nyaccharīrarasasnēhaḥ prāṇā yatra pratiṣṭhitāḥ॥11॥\ntatphalā bahudhā vā tāḥ phalantīva(ti) mahāphalāḥ।12।\ndhmānāddhamanyaḥ sravaṇāt srōtāṁsi saraṇātsirāḥ॥12॥",
+      "transliteration_generated": false,
+      "english": "It is the ojas, located within the heart, that keeps all the beings content and alive. It is the essence in the fertilization and the essence of rasa in the embryo. It enters the heart during cardiogenesis, and its deficiency or loss leads to degeneration of the body. It is the seat of the essence of unctuous body fluids and vital life forces. Thus, the ojas is supremely important since it results in multiple benefits.\n\nBecause of pulsation (dhma), some of those (vessels) are called dhamani. Since fluids move out because of pulsation of the heart (Sravana, i.e., ebbing out) some of these vessels are called srotas. Some of the vessels carry the contents forward (sarana), are called sirah.",
+      "english_source": "carakaonline",
+      "english_alt": "They are styled the great fruiters because they have for their fruit as it were that vital essence (ojas) whereby all the embodied creatures subsist, being nourished; that in whose absence the life of all beings would cease to be; that which is the primary essence of the embryo,. that which is the quintessence of the fetal life, that which first enters the embryonic heart as it begins to develop; that on whose destruction the destruction of the organism ensues; that which is the support stationed in the heart; that which is the unctuous element of the body-fluid and that wherein the life-breaths are established, Or, it may be, the arteries are so styled, because they fruition in great many ways. They are called (Dhamanya) arteries because they pulsate, (srotānsi [srotāṃsi-srotas]) channels because they convey the essential juices and (sirāḥ [sirāḥ-sirā]) vessels because they conduct the blood etc., from one place to another.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9-12",
+          "12"
+        ],
+        "wisdomlib": [
+          "9-12"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 119
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v013-014",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 14,
+      "verse_label": "13-14",
+      "section": "Differentiation in vessels",
+      "sanskrit": "तन्महत् ता महामूलास्तच्चोजः परिरक्षता।\nपरिहार्या विशेषेण मनसो दुःखहेतवः॥१३॥\nहृद्यं यत् स्याद्यदौजस्यं स्रोतसां यत् प्रसादनम्।\nतत्तत् सेव्यं प्रयत्नेन प्रशमो ज्ञानमेव च॥१४॥",
+      "transliteration": "tanmahat tā mahāmūlāstaccōjaḥ parirakṣatā।\nparihāryā viśēṣēṇa manasō duḥkhahētavaḥ॥13॥\nhr̥dyaṁ yat syādyadaujasyaṁ srōtasāṁ yat prasādanam।\ntattat sēvyaṁ prayatnēna praśamō jñānamēva ca॥14॥",
+      "transliteration_generated": false,
+      "english": "The heart, the great vessels, and the ojas need to be protected and preserved. To achieve this, one has to avoid causes of mental suffering especially. Diet, drugs, and behavior that are beneficial for the heart, for the formation of ojas and for keeping the vessels clear (or unblocked) should be adopted, along with the pursuit of mental peace and wisdom.",
+      "english_source": "carakaonline",
+      "english_alt": "He who wishes to protect front harm that great organ, the heart, those great-rooted ones (mahamula), the channels, and the vital essence, should scrupulously avoid all that causes affliction to the mind.\n\nMoreover, he should have diligent recourse to whatever is good for the heart, good for the vital essence, and is purificatory of the vessels. Similarly, he should have recourse to quiet and wisdom.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13-14"
+        ],
+        "wisdomlib": [
+          "13",
+          "14"
+        ]
+      },
+      "wisdomlib_pages": [
+        "a"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 61
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Best factors for life",
+      "sanskrit": "अथ खल्वेकं प्राणवर्धनानामुत्कृष्टतममेकं बलवर्धनानामेकं बृंहणानामेकं नन्दनानामेकं हर्षणानामेकमयनानामिति ।\nतत्राहिंसा प्राणिनां प्राणवर्धनानामुत्कृष्टतमं, वीर्यं बलवर्धनानां, विद्या बृंहणानाम्, इन्द्रियजयो नन्दनानां, तत्त्वावबोधोहर्षणानां, ब्रह्मचर्यमयनानामिति; एवमायुर्वेदविदो मन्यन्ते॥१५॥",
+      "transliteration": "atha khalvēkaṁ prāṇavardhanānāmutkr̥ṣṭatamamēkaṁ balavardhanānāmēkaṁ br̥ṁhaṇānāmēkaṁnandanānāmēkaṁ harṣaṇānāmēkamayanānāmiti ।\ntatrāhiṁsā prāṇināṁ prāṇavardhanānāmutkr̥ṣṭatamaṁ, vīryaṁ balavardhanānāṁ, vidyā br̥ṁhaṇānām,indriyajayō nandanānāṁ, tattvāvabōdhō harṣaṇānāṁ, brahmacaryamayanānāmiti; ēvamāyurvēdavidōmanyantē॥15॥",
+      "transliteration_generated": false,
+      "english": "Isn't there one utmost factor (amongst others) for bestowing longevity, one for improving strength, one which is always to be increased, one among all happiness, one for exaltation/ecstasy and one as a path for self-realization? Yes, there are such factors. Non-violence is the utmost one to bestow longevity of living beings. Valor is the best among promoters of strength. Knowledge is the one which should always be increased. Self-control is the best factor for staying happy. Discovery/understanding/realization is the best one for feeling exalted/ecstatic. And finally, celibacy is the most effective factor in the path for self-realization, as per the view of Ayurvedic scholars.",
+      "english_source": "carakaonline",
+      "english_alt": "Now there is one that is the foremost among those that are promotive of life, one that is the foremost among those that are pro-motive of strength, one that is the foremost among those that are roborant, one among those that are joy-giving, one among those that are inspiriting and one among those that lead upwards.\n\nAmong these, non-violence is the foremost: among those that promote the life of creatures, virility amongst strength-givers, knowledge among roborants, the conquest of the senses among joy-givers, the understanding of truth among inspiritors, Brahmacarya among the ways that lead upwards. Thus do the knowers of the Science of Life (Ayurveda-āyurveda or Tantra) believe.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15-1",
+          "15"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 104
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v016-019",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 19,
+      "verse_label": "16-19",
+      "section": "The method of learning text of Ayurveda",
+      "sanskrit": "तत्रायुर्वेदविदस्तन्त्रस्थानाध्यायप्रश्नानां पृथक्त्वेन वाक्यशो वाक्यार्थशोऽर्थावयवशश्च प्रवक्तारो मन्तव्याः।\nतत्राह- कथं तन्त्रादीनि वाक्यशो वाक्यार्थशोऽर्थावयवशश्चोक्तानि भवन्तीति॥१६॥\nअत्रोच्यते- तन्त्रमार्षं कार्त्स्न्येन यथाम्नायमुच्यमानं वाक्यशो भवत्युक्तम्॥१७॥\nबुद्ध्या सम्यगनुप्रविश्यार्थतत्त्वंवाग्भिर्व्याससमासप्रतिज्ञाहेतूदाहरणोपनयनिगमनयुक्ताभिस्त्रिविधशिष्यबुद्धिगम्याभिरुच्यमानं वाक्यार्थशोभवत्युक्तम्॥१८॥\nतन्त्रनियतानामर्थदुर्गाणां पुनर्विभावनैरुक्तमर्थावयवशो भवत्युक्तम्॥१९॥",
+      "transliteration": "tatrāyurvēdavidastantrasthānādhyāyapraśnānāṁ pr̥thaktvēna vākyaśō vākyārthaśō'rthāvayavaśaścapravaktārō mantavyāḥ।\ntatrāha- kathaṁ tantrādīni vākyaśō vākyārthaśō'rthāvayavaśaścōktāni bhavantīti॥16॥\natrōcyatē- tantramārṣaṁ kārtsnyēna yathāmnāyamucyamānaṁ vākyaśō bhavatyuktam॥17॥\nbuddhyā samyaganupraviśyārthatattvaṁvāgbhirvyāsasamāsapratijñāhētūdāharaṇōpanayanigamanayuktābhistrividhaśiṣyabuddhigamyābhirucyamānaṁ vākyārthaśō bhavatyuktam॥18॥\ntantraniyatānāmarthadurgāṇāṁ punarvibhāvanairuktamarthāvayavaśō bhavatyuktam॥19॥",
+      "transliteration_generated": false,
+      "english": "He can be considered an Ayurveda scholar, who can answer queries regarding the classical text, its sections, chapters and specific topics, precisely. The scholar should be able to quote the lines of the text, interpret them and explain its aspects. So how should this quotation, interpretation, and explanation be done? It should be done as follows: the text of the sages, as expounded by them, should be reproduced as it is - in its full form. After thoroughly comprehending the text, one should be able to explain, elaborately and concisely, and supported by examples or anecdotes, its meaning, presumptions, reasonings, related concepts, and conclusions, in such a manner that it is comprehensible to the three types of students (above average, average and below-average). The text that is complicated to understand, its meaning and its various aspects should be repeated for the attainment of clarity in concepts.",
+      "english_source": "carakaonline",
+      "english_alt": "Now, the knowers of the Science of Life (ayurveda) are to be regarded as those who are able to give an exposition of the system the sections thereof, the chapters comprising each section and the topics occurring in each chapter, in all the three ways viz., verbatim, with comment and with detailed elucidations.\n\nThe question arises: how is the system and the rest expounded verbatim, or with comment or with detailed elucidation?\n\nTo this the answer is: when a system promulgated by a seer is recited in its entirety and in the order of its original enunciation, then it is said to be delivered verbatim.\n\nWhen, having penetrated into the truth of its meaning by means of the understanding, a system is propounded in words that are elaborate or succint as the occasion may demand by the method of proposition, reason, analogy, application and conclusion, and in manner that is intelligible and appealing to the three types of student-mind, then it constitutes an exposition of the system with comment\n\nWhen the difficult passages occurring in the treatise are elucidated by further glosses, then the exposition is called a detailed elucidation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16-19"
+        ],
+        "wisdomlib": [
+          "16-1",
+          "16",
+          "17",
+          "18",
+          "19"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 146
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Prashnashtak (eight questions)",
+      "sanskrit": "तत्र चेत् प्रष्टारः स्युः-चतुर्णामृक्सामयजुरथर्ववेदानां कं वेदमुपदिशन्त्यायुर्वेदविदः? किमायुः? कस्मादायुर्वेदः? किमर्थमायुर्वेदः? शाश्वतोऽशाश्वतो वा? कति कानि चास्याङ्गानि? कैश्चायमध्येतव्यः? किमर्थं च? इति॥२०॥",
+      "transliteration": "tatra cēt praṣṭāraḥ syuḥ-caturṇāmr̥ksāmayajuratharvavēdānāṁ kaṁ vēdamupadiśantyāyurvēdavidaḥ? kimāyuḥ? kasmādāyurvēdaḥ? kimarthamāyurvēdaḥ? śāśvatō'śāśvatō vā? kati kāni cāsyāṅgāni? kaiścāyamadhyētavyaḥ? kimarthaṁ ca? iti॥20॥",
+      "transliteration_generated": false,
+      "english": "Again, when the questions arise as to which among the four vedas- rk, sama, yajus and atharva, should scholars of Ayurveda follow? What is Ayu? Why is the body of knowledge called Ayurveda? What is the purpose of Ayurveda? Is it eternal or transient? What are its branches and how many are they? Who are eligible to study it and why should it be studied? (An ideal practitioner should be able to answer these questions in the manner mentioned in the following verse)",
+      "english_source": "carakaonline",
+      "english_alt": "If inquirers happen to be pre sent, they may ask the following question:-Of the four Vedas Rik, Yajus, Saman and Atharvan. which is the Veda that the knower of the Science of Life (ayurveda) should teach? What is meant by Life? Wherefore is this system named the Science of Life (ayurveda)? What is the purpose of the Science of Life (ayurveda)? Is it eternal or transitory? How many aud what are its branches? By whom should this science be studied and with what objective?",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 83
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Source of Ayurveda",
+      "sanskrit": "तत्र भिषजा पृष्टेनैवं चतुर्णामृक्सामयजुरथर्ववेदानामात्मनोऽथर्ववेदे भक्तिरादेश्या, वेदो ह्याथर्वणोदानस्वस्त्ययनबलिमङ्गलहोमनियमप्रायश्चित्तोपवासमन्त्रादिपरिग्रहाच्चिकित्सां प्राह; चिकित्सा चायुषो हितायोपदिश्यते॥२१॥",
+      "transliteration": "tatra bhiṣajā pr̥ṣṭēnaivaṁ caturṇāmr̥ksāmayajuratharvavēdānāmātmanō'tharvavēdē bhaktirādēśyā, vēdōhyātharvaṇō dānasvastyayanabalimaṅgalahōmaniyamaprāyaścittōpavāsamantrādiparigrahāccikitsāṁprāha; cikitsā cāyuṣō hitāyōpadiśyatē॥21॥",
+      "transliteration_generated": false,
+      "english": "Out of the four veda - The Rigveda, Yajurvedas, Samaveda, and Atharvaveda. The physicians owe their loyalty to the Atharva Veda because this deals with the treatment of diseases by resorting to various practices like sacrifices, prayers, and chants, charity, moral discipline, the atonement of sins, austere practices like fasts, etc. These are advocated for treatment as well as for living a healthy, long life.",
+      "english_source": "carakaonline",
+      "english_alt": "Having been thus questioned, the physician should declare his allegiance to the Atharvaveda from among the four-Rik, Saman, Yajus and Atharvan, because the Veda of the Atharvans stands for medical treatment by advocating such measures as almsgiving, propitiatory rites, oblations, auspicious observances, sacrifices, regimen, penances, fasts and incantation; and treatment, of course, is always laid down with a view to benefiting life.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 65
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "The meaning of Ayu",
+      "sanskrit": "वेदं चोपदिश्यायुर्वाच्यं; तत्रायुश्चेतनानुवृत्तिर्जीवितमनुबन्धो धारि चेत्येकोऽर्थः॥२२॥",
+      "transliteration": "vēdaṁ cōpadiśyāyurvācyaṁ; tatrāyuścētanānuvr̥ttirjīvitamanubandhō dhāri cētyēkō'rthaḥ॥22॥",
+      "transliteration_generated": false,
+      "english": "After answering question on Veda, Ayu is being described. Ayu means the anuvritti (continuity) of chetana (consciousness) i.e., chetananuvritti, being alive (jeevita), bonding with the body (anubandha) and preserving vitality (dhari).",
+      "english_source": "carakaonline",
+      "english_alt": "\"Science\" having been thus explained \"Life\" now conns up for definition. Here all such terms as \"Life\", \"The flow of consciousness\", \"Animation\" and \"Support\" have the same connotation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.07,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Scope of Ayurveda",
+      "sanskrit": "तदायुर्वेदयतीत्यायुर्वेदः; कथमिति चेत्? उच्यते-स्वलक्षणतः सुखासुखतो हिताहिततः प्रमाणाप्रमाणतश्च;यतश्चायुष्याण्यनायुष्याणि च द्रव्यगुणकर्माणि वेदयत्यतोऽप्यायुर्वेदः।\nतत्रायुष्याण्यनायुष्याणि च द्रव्यगुणकर्माणि केवलेनोपदेक्ष्यन्ते तन्त्रेण॥२३॥",
+      "transliteration": "tadāyurvēdayatītyāyurvēdah; kathamiti cēt? ucyatē-svalakṣaṇataḥ sukhāsukhatō hitāhitataḥpramāṇāpramāṇataśca; yataścāyuṣyāṇyanāyuṣyāṇi ca dravyaguṇakarmāṇi vēdayatyatō'pyāyurvēdaḥ।\ntatrāyuṣyāṇyanāyuṣyāṇi ca dravyaguṇakarmāṇi kēvalēnōpadēkṣyantē tantrēṇa॥23॥",
+      "transliteration_generated": false,
+      "english": "Ayurveda is that source of knowledge which teaches about or deals with Ayu. How so? By its characteristics, it imparts the knowledge of joy and suffering, benefit and harm, and authentic/authoritative and unauthentic/unreliable (sources of information). It is also that which informs us about the span of life and substances with properties and actions that result in the same. This will be dealt with in the entire text at various appropriate contexts.",
+      "english_source": "carakaonline",
+      "english_alt": "Now 'The Science of Life' (ayurveda) is that which makes life understood. How does it do this? It throws light on the following questions:-What is life as such? what is the happy life and What is not such! What constitutes the measure of life and what a departure from it? The science is so called because, in addition it imparts knowledge with regard to what substances, properties and actions are promotive of life and what are not so.\n\nAs regards these substances, properties and actions, some of which are promotive of life and some not the instruction is given throughout the entire treatise.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23-1",
+          "23"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 72
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Characteristics of happy and healthy life",
+      "sanskrit": "तत्रायुरुक्तं स्वलक्षणतो यथावदिहैव पूर्वाध्याये च।\nतत्र शारीरमानसाभ्यां रोगाभ्यामनभिद्रुतस्य विशेषेण यौवनवतः समर्थानुगतबलवीर्ययशःपौरुषपराक्रमस्यज्ञानविज्ञानेन्द्रियेन्द्रियार्थबलसमुदये वर्तमानस्य परमर्द्धिरुचिरविविधोपभोगस्य समृद्धसर्वारम्भस्य यथेष्टविचारिणःसुखमायुरुच्यते; असुखमतो विपर्ययेण; हितैषिणः पुनर्भूतानां परस्वादुपरतस्य सत्यवादिनः शमपरस्य परीक्ष्यकारिणोऽप्रमत्तस्य त्रिवर्गं परस्परेणानुपहतमुपसेवमानस्य पूजार्हसम्पूजकस्य ज्ञानविज्ञानोपशमशीलस्य वृद्धोपसेविनःसुनियतरागरोषेर्ष्यामदमानवेगस्य सततं विविधप्रदानपरस्य तपोज्ञानप्रशमनित्यस्याध्यात्मविदस्तत्परस्य लोकमिमं चामुंचावेक्षमाणस्य स्मृतिमतिमतो हितमायुरुच्यते; अहितमतो विपर्ययेण॥२४॥",
+      "transliteration": "tatrāyuruktaṁ svalakṣaṇatō yathāvadihaiva pūrvādhyāyē ca।\ntatra śārīramānasābhyāṁ rōgābhyāmanabhidrutasya viśēṣēṇa yauvanavataḥsamarthānugatabalavīryayaśaḥpauruṣaparākramasya jñānavijñānēndriyēndriyārthabalasamudayēvartamānasya paramarddhiruciravividhōpabhōgasya samr̥ddhasarvārambhasya yathēṣṭavicāriṇaḥsukhamāyurucyatē; asukhamatō viparyayēṇa; hitaiṣiṇaḥ punarbhūtānāṁ parasvāduparatasyasatyavādinaḥ śamaparasya parīkṣyakāriṇō'pramattasya trivargaṁparasparēṇānupahatamupasēvamānasya pūjārhasampūjakasya jñānavijñānōpaśamaśīlasyavr̥ddhōpasēvinaḥ suniyatarāgarōṣērṣyāmadamānavēgasya satataṁ vividhapradānaparasyatapōjñānapraśamanityasyādhyātmavidastatparasya lōkamimaṁ cāmuṁ cāvēkṣamāṇasya smr̥timatimatōhitamāyurucyatē; ahitamatō viparyayēṇa॥24॥",
+      "transliteration_generated": false,
+      "english": "In this chapter, as in the first chapter of Sutra Sthana, a definition of life has been given in the form of Ayu. People whose body and mind are disease-free, and those who are endowed with youth, enthusiasm, strength, virility, reputation, manliness, courage, knowledge of arts and sciences, healthy senses, objects of sensory perceptions, ability of the sensory organs, riches and various luxurious articles for enjoyment, and who can achieve whatever they want and roam as they please are said to lead a happy life. Those who are the well-wishers of all beings, who do not desire the wealth of others, who are truthful, peace loving, who are thoughtful before taking action, who are vigilant, who experience the three important objectives of life (righteousness, wealth and desire) without one affecting the other, who respect superiors, who are endowed with the knowledge of arts, sciences and tranquility, who serve the elders, who have full control over lust, anger, envy, arrogance and pride, who constantly indulge in various types of charity, meditation, acquisition of knowledge and quiet life (solitude), who have full spiritual knowledge and are devoted to it, who work both for the present as well as for the next life, and are endowed with memory and intelligence lead a useful rather beneficial life, while others don't.",
+      "english_source": "carakaonline",
+      "english_alt": "We have duly explained both here and in the first chapter as to what life is, judged by its characteristics.\n\nNow, the life of such a man is called happy as is not afflicted with either bodily or mental ailments, as is, in particular, endowed with youth, strength, virility, reputation, enterprise and boldness befitting his abilities, is actuated in his deeds by the combined urge of knowledge, science, the senses and the sense-objects, is possessed of multifarious and delightful amenities accruing from great wealth, all in which efforts are prosperous and who can plan as he likes. A life that is contrary to this is deemed unhappy.\n\nThe life of that man is said to be good who is a well-wisher of all creatures, who does not covet other peoples' goods, who is a teller of truth, who is peace loving, who acts with deliberation, is not negligent, is devoted to the three ends viz., virtue, wealth and enjoyment without letting anyone end come into conflict with the other two, who is reverential to those who are worthy of reverence, who is of a scholarly, scientific and retiring disposition, partial to the company of elders, of well curbed passion, desire, anger, envy, pride and conceit, constantly given to charitable acts, devoted always to austerity, knowledge and quietude, endowed with spiritual insight, and who is one-minded, contemplative of the good in this world and the next and endowed with memory and understanding. That life which is of the opposite nature to this is said to be \"not good\".",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24-1",
+          "24-2",
+          "24"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 216
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Signs of decreasing life span",
+      "sanskrit": "प्रमाणमायुषस्त्वर्थेन्द्रियमनोबुद्धिचेष्टादीनां विकृतिलक्षणैरुपलभ्यतेऽनिमित्तैः, अयमस्मात् क्षणान्मुहूर्ताद्दिवसात्त्रिपञ्चसप्तदशद्वादशाहात् पक्षान्मासात् षण्मासात् संवत्सराद्वा स्वभावमापत्स्यत इति;\nतत्र स्वभावः प्रवृत्तेरुपरमोमरणमनित्यता निरोध इत्येकोऽर्थः; इत्यायुषः प्रमाणम्;\nअतो विपरीतमप्रमाणमरिष्टाधिकारे;\nदेहप्रकृतिलक्षणमधिकृत्यचोपदिष्टमायुषः प्रमाणमायुर्वेदे ॥२५॥",
+      "transliteration": "pramāṇamāyuṣastvarthēndriyamanōbuddhicēṣṭādīnāṁ vikr̥tilakṣaṇairupalabhyatē'nimittaiḥ, ayamasmātkṣaṇānmuhūrtāddivasāt tripañcasaptadaśadvādaśāhāt pakṣānmāsāt ṣaṇmāsāt saṁvatsarādvāsvabhāvamāpatsyata iti; tatra svabhāvaḥ pravr̥ttēruparamō maraṇamanityatā nirōdha ityēkō'rthaḥ;ityāyuṣaḥ pramāṇam; atō viparītamapramāṇamariṣṭādhikārē; dēhaprakr̥tilakṣaṇamadhikr̥tyacōpadiṣṭamāyuṣaḥ pramāṇamāyurvēdē ॥25॥",
+      "transliteration_generated": false,
+      "english": "The decrease of lifespan is signaled by various abnormal changes in the sensory perception, in the objects of perception, in mind, in the intellect, and in movement. These signals help in predicting the death of an individual at a particular moment or time or day, after three days, five days, a week or ten days and after a fortnight, a month, six months or a year. Return to the natural state (svabhava), cessation of all activities(pravritti uparama), death(marana), temporary state(anityata), restriction in the continuation of life (nirodha)- all these are synonymous with death. In the absence of such signs and symptoms, the life span is to be determined as unlimited from the prognostic point of view. In Ayurveda, life span is determined by characteristics of natural constitution.",
+      "english_source": "carakaonline",
+      "english_alt": "The approaching end of a man's life is presaged by the inexplicable and abnormal changes in his sensual pursuits, sense-faculties, mind, understanding and general behaviour.\n\nFrom these it can be predicted that he will revert to the original condition of the elements during that moment or that hour, or that day, or the next three or five, seven, ten or twelve days or the fortnight or the month or six months or the year as the case may be. Herein, the 'original condition of elements the cessation of activity,' 'death,' 'transience' and 'stoppage' are all equivalent terms. Thus has been shown the measure of life,\n\nWhere no such abnormal changes are present, the span of life, so far as the subject of prognosis is concerned, is indeterminable. In the science of life (ayurveda) in general, however, instruction is given concerning the expectancy of life on the basis of the body, the humoral habitus and special signs.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25-1",
+          "25-2",
+          "25"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 127
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Objectives of Ayurveda",
+      "sanskrit": "प्रयोजनं चास्य स्वस्थस्य स्वास्थ्यरक्षणमातुरस्य विकारप्रशमनं च॥२६॥",
+      "transliteration": "prayōjanaṁ cāsya svasthasya svāsthyarakṣaṇamāturasya vikārapraśamanaṁ ca॥26॥",
+      "transliteration_generated": false,
+      "english": "The purpose of this science is to preserve the health of the healthy and cure the disease of the unhealthy.",
+      "english_source": "carakaonline",
+      "english_alt": "The utility of this science consists in the maintenance of health in the healthy and in the quieting of disorders in the ailing.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Eternal qualities of Ayurveda",
+      "sanskrit": "सोऽयमायुर्वेदः शाश्वतो निर्दिश्यते, अनादित्वात्, स्वभावसंसिद्धलक्षणत्वात्, भावस्वभावनित्यत्वाच्च।\nन हि नाभूत् कदाचिदायुषः सन्तानो बुद्धिसन्तानो वा, शाश्वतश्चायुषो वेदिता, अनादि च सुखदुःखंसद्रव्यहेतुलक्षणमपरापरयोगात्।\nएष चार्थसङ्ग्रहो विभाव्यते आयुर्वेदलक्षणमिति।\nगुरुलघुशीतोष्णस्निग्धरूक्षादीनां द्रव्याणां सामान्यविशेषाभ्यां वृद्धिह्रासौ, यथोक्तं- गुरुभिरभ्यस्यमानैर्गुरूणामुपचयोभवत्यपचयो लघूनां, एवमेवेतरेषामिति, एष भावस्वभावो नित्यः, स्वलक्षणं च द्रव्याणां पृथिव्यादीनां; सन्ति तु द्रव्याणिगुणाश्च नित्यानित्याः।\nन ह्यायुर्वेदस्याभूत्वोत्पत्तिरुपलभ्यते, अन्यत्रावबोधोपदेशाभ्याम्; एतद्वै द्वयमधिकृत्योत्पत्तिमुपदिशन्त्येके।\nस्वाभाविकं चास्य लक्षणमकृतकं, यदुक्तमिहाद्येऽध्याये च; यथा- अग्नेरौष्ण्यम्, अपां द्रवत्वम्।\nभावस्वभावनित्यत्वमपि चास्य, यथोक्तं- गुरुभिरभ्यस्यमानैर्गुरूणामुपचयो भवत्यपचयो लघूनामिति॥२७॥",
+      "transliteration": "sō'yamāyurvēdaḥ śāśvatō nirdiśyatē, anāditvāt, svabhāvasaṁsiddhalakṣaṇatvāt,bhāvasvabhāvanityatvācca।\nna hi nābhūt kadācidāyuṣaḥ santānō buddhisantānō vā, śāśvataścāyuṣō vēditā, anādi ca sukhaduḥkhaṁsadravyahētulakṣaṇamaparāparayōgāt।\nēṣa cārthasaṅgrahō vibhāvyatē āyurvēdalakṣaṇamiti।\nGurulaghuśītōṣṇasnigdharūkṣādīnāṁ dravyāṇāṁ sāmānyaviśēṣābhyāṁ vr̥ddhihrāsau, yathōktaṁ-gurubhirabhyasyamānairgurūṇāmupacayō bhavatyapacayō laghūnāṁ, ēvamēvētarēṣāmiti, ēṣabhāvasvabhāvō nityaḥ, svalakṣaṇaṁ ca dravyāṇāṁ pr̥thivyādīnāṁ; santi tu dravyāṇi guṇāśca nityānityāḥ।\nna hyāyurvēdasyābhūtvōtpattirupalabhyatē, anyatrāvabōdhōpadēśābhyām; ētadvaidvayamadhikr̥tyōtpattimupadiśantyēkē।\nsvābhāvikaṁ cāsya lakṣaṇamakr̥takaṁ, yaduktamihādyē'dhyāyē ca; yathā- agnērauṣṇyam, apāṁdravatvam।\nbhāvasvabhāvanityatvamapi cāsya, yathōktaṁ- gurubhirabhyasyamānairgurūṇāmupacayōbhavatyapacayō laghūnāmiti॥27॥",
+      "transliteration_generated": false,
+      "english": "Ayurveda is eternal because of the following: It has no beginning; its characteristics are self-evident, and those of things dealt with it are eternal. It has been seen that Ayu (the combination of body, its organs, mind, and soul) and intelligence about Ayu (knowledge about Ayu) are perpetual. Hence Ayu and its knowledge (i.e. Ayurveda) have been eternal. The knower becomes eternal after knowing Ayurveda. Concepts such as happiness and suffering (i.e., health and illness), therapeutics and pathogens, etc. - their causes, signs, and perpetuation are all eternal. This is what is described in Ayurveda. Substances, having properties such as heaviness, lightness, cold, heat, slimy, non-slimy, etc., when combined with other substances, tend to increase by similar properties and decrease by opposite properties. For example, habitual intake of heavy food/drugs increases heaviness and decreases lightness in the body. This is similar to others too. The characteristic of these substances or phenomena is eternal. The characteristics of prithvi etc. are eternal. However, matters and their attributes are both eternal and temporary. Theories that claim \"Ayurveda came into existence after its creation\" or \"Ayurveda was conceived by someone and taught to his students\" are false. But based on these statements, some scholars opine that Ayurveda had a beginning. (These characteristics, described in this chapter as well as in the first chapter of Sutra Sthana (i.e., Sutra Sthana 1:42, and 30:23) are innate to Ayurveda and are not fabrications.) Just like the heat of the fire and the liquidity of water, Ayurveda's phenomena are eternal, e.g. habitual intake of heavy things increases the heaviness and decreases the lightness in the body.",
+      "english_source": "carakaonline",
+      "english_alt": "This science of life (ayurveda) is declared to be eternal, because it has had no beginning, because it deals with tendencies that proceed innately from nature and because the nature of matter is eternal.\n\nFor at no time was there a break either in the continuity of life or in the continuity of intelligence. The experience of life is perennial; and pleasure and pain along with their respective causative factors are beginningless on account of their interdependent connection. This forms the group of subjects dealt with by the Science of Life (ayurveda).\n\nSubstances that are heavy or light, cold or hot, unctuous or dry etc., are increased and decreased by the use of like and unlike factors. Thus it has been stated that the heavy things are increased and the light decreased by the repeated use of heavy things and vice versa. This nature of things is eternal; so also is the innate property of substances like earth etc. There are, however, substances and properties of both kinds, eternal as well as non-eternal.\n\nFor, at no time can it be said that the science of life (ayurveda) sprang into existence having been non-existent before, unless the dissemination of knowledge by means of receiving and imparting instruction be considered as creation of such knowledge. It is, indeed, in view of such dissemination by the channel of instruction, that some authorities have spoken of the rise of the Science of Life (ayurveda) at this or that time.\n\nAs a matter of fact, however, the function of this science is innate in nature and owes nothing to artifice, as has been set out here and in the first chapter, being like heat in the fire or fluidity in the water.\n\nIt is also eternal by reason of the eternality of its laws, as for instance, the law that heavy things increase and light things decrease by the repeated use of heavy and light articles.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27-1",
+          "27-2",
+          "27-3",
+          "27-4",
+          "27-6",
+          "27"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 268
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v028-028",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_label": "28",
+      "section": "Eight branches of Ayurveda",
+      "sanskrit": "तस्यायुर्वेदस्याङ्गान्यष्टौ; तद्यथा- कायचिकित्सा, शालाक्यं, शल्यापहर्तृकं, विषगरवैरोधिकप्रशमनं, भूतविद्या,कौमारभृत्यकं, रसायनं, वाजीकरणमिति॥२८॥",
+      "transliteration": "tasyāyurvēdasyāṅgānyaṣṭau; tadyathā- kāyacikitsā, śālākyaṁ, śalyāpahartr̥kaṁ,viṣagaravairōdhikapraśamanaṁ, bhūtavidyā, kaumārabhr̥tyakaṁ, rasāyanaṁ, vājīkaraṇamiti॥28॥",
+      "transliteration_generated": false,
+      "english": "Ayurveda has eight branches viz., 1. Internal Medicine, 2. The science is of diseases specific to the supra-clavicular region, i.e., Otorhinolaryngology (ENT) + Ophthalmology 3. Surgery, 4. Toxicology, 5. Psychiatry 6. Pediatrics, 7. The science of rejuvenation and 8. The science of sexual medicine.",
+      "english_source": "carakaonline",
+      "english_alt": "The branches of this science are eight. They are: (1) Medicine, (2) The science of the special diseases of the upper supraclavicular parts of the body viz., eye, ear, nose, mouth, throat etc., (3) Surgery, (4) Toxicology, (5) Psycho-therapy, (6) Pediatrics, (7) Rejuvenation and (8) Virilification.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28"
+        ],
+        "wisdomlib": [
+          "28"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v029-029",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 29,
+      "verse_label": "29",
+      "section": "Learners of Ayurveda and their objectives",
+      "sanskrit": "स चाध्येतव्यो ब्राह्मणराजन्यवैश्यैः।\nतत्रानुग्रहार्थं प्राणिनां ब्राह्मणैः, आरक्षार्थं राजन्यैः, वृत्त्यर्थं वैश्यैः; सामान्यतो वा धर्मार्थकामपरिग्रहार्थं सर्वैः।\nतत्र यदध्यात्मविदां धर्मपथस्थानां धर्मप्रकाशकानां वा मातृपितृभ्रातृबन्धुगुरुजनस्य वा विकारप्रशमने प्रयत्नवान् भवति,यच्चायुर्वेदोक्तमध्यात्ममनुध्यायति वेदयत्यनुविधीयते वा, सोऽस्य परो धर्मः; या पुनरीश्वराणां वसुमतां वा सकाशात्सुखोपहारनिमित्ता भवत्यर्थावाप्तिरारक्षणं च, या च स्वपरिगृहीतानां प्राणिनामातुर्यादारक्षा, सोऽस्यार्थः; यत् पुनरस्यविद्वद्ग्रहणयशः शरण्यत्वं च, या च सम्मानशुश्रूषा, यच्चेष्टानां विषयाणामारोग्यमाधत्ते सोऽस्य कामः।\nइति यथाप्रश्नमुक्तमशेषेण॥२९॥",
+      "transliteration": "sa cādhyētavyō brāhmaṇarājanyavaiśyaiḥ।\ntatrānugrahārthaṁ prāṇināṁ brāhmaṇaiḥ, ārakṣārthaṁ rājanyaiḥ, vr̥ttyarthaṁ vaiśyaiḥ; sāmānyatō vādharmārthakāmaparigrahārthaṁ sarvaiḥ।\ntatra yadadhyātmavidāṁ dharmapathasthānāṁ dharmaprakāśakānāṁ vāmātr̥pitr̥bhrātr̥bandhugurujanasya vā vikārapraśamanē prayatnavān bhavati,yaccāyurvēdōktamadhyātmamanudhyāyati vēdayatyanuvidhīyatē vā, sō'sya parō dharmaḥ; yāpunarīśvarāṇāṁ vasumatāṁ vā sakāśāt sukhōpahāranimittā bhavatyarthāvāptirārakṣaṇaṁ ca, yā casvaparigr̥hītānāṁ prāṇināmāturyādārakṣā, sō'syārthaḥ; yat punarasya vidvadgrahaṇayaśaḥ śaraṇyatvaṁ ca, yā ca sammānaśuśrūṣā, yaccēṣṭānāṁ viṣayāṇāmārōgyamādhattē sō'sya kāmaḥ।\niti yathāpraśnamuktamaśēṣēṇa॥29॥",
+      "transliteration_generated": false,
+      "english": "Ayurveda should be studied by Brahmanas (for providing solace to all), Kings (for protecting his subjects), and Vaishyas or traders/business-people (for earning their livelihood). In general, Ayurveda can be studied by all for the attainment of righteousness, wealth, and desire. Righteousness can be attained by treating spiritual scholars who practice and propagate righteousness as a mother, father, a brother, a friend or as a superior. Righteousness can also be achieved by studying and practicing the spiritual knowledge contained in Ayurveda. One can earn wealth and protection by treating kings and other wealthy individuals. The practitioner of Ayurveda can also protect his subordinates and servants by his practice. He can fulfill his desires by gaining respect from the learned people for his abilities to protect others, by reputation, and by keeping his beloved ones like his spouse free from diseases. Thus, all the queries are answered in their entirety.",
+      "english_source": "carakaonline",
+      "english_alt": "This science is to be studied by the Brahmanas, the Kshatriyas and the Vaishyas. By the Brahmanas with a view to benefiting all creatures, by the Kshatriyas as subserving their role of protectors and by the Vaishyas as a means of livelihood; and, in general, by all, with the object of attaining virue [virtue?], wealth and pleasure.\n\nNow whatever endeavour a practitioner of this science makes towards the relief of the ailments affecting those who walk in the path of righteousness, or those who propagate righteousness, or of such persons as his mother, father, brothers, relations and seniors, or in whatever measure he meditates on, expounds, or practises the spiritual truths enshrined in this science of life (ayurveda)-all that constitutes the higher virtue of his life.\n\nAgain whatever store of wealth or patronage he is able to secure from his association with kings and merchant-princes with a view to ensuring for himself an easy and comfortable life or whatever relief from distress he himself is able to extend to those who have sought his protection-all this constitutes the wealth of his life.\n\nOnce again, whatever renown comes his way, acclaiming him as a sage, or as a saviour, or whatever honours and services he commands, or whatever measure of health he is able to confer on those whom he loves-all this constitutes the satisfaction of a medical man's life. Thus, we have dealt with all the points raised without omitting anything.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29"
+        ],
+        "wisdomlib": [
+          "29-1",
+          "29-2",
+          "29-3",
+          "29"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 148
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v030-030",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 30,
+      "verse_label": "30",
+      "section": "Eight segments to be learned in Ayurveda",
+      "sanskrit": "अथ भिषगादित एव भिषजा प्रष्टव्योऽष्टविधं भवति- तन्त्रं, तन्त्रार्थान्, स्थानं, स्थानार्थान्, अध्यायम्, अध्यायार्थान्, प्रश्नं,प्रश्नार्थांश्चेति; पृष्टेन चैतद्वक्तव्यमशेषेण वाक्यशो वाक्यार्थशोऽर्थावयवशश्चेति ॥३०॥",
+      "transliteration": "atha bhiṣagādita ēva bhiṣajā praṣṭavyō'ṣṭavidhaṁ bhavati-tantraṁ, tantrārthān, sthānaṁ, sthānārthān,adhyāyam, adhyāyārthān, praśnaṁ, praśnārthāṁścēti; pr̥ṣṭēna caitadvaktavyamaśēṣēṇa vākyaśōvākyārthaśō'rthāvayavaśaścēti ॥30॥",
+      "transliteration_generated": false,
+      "english": "A physician should ask other physicians eight questions (to learn Ayurveda):\nclassical text\nobject of text\nsection\nobject of section\nchapter\nobject of the chapter\nquestion/query\nobject of the query raised.\nAlong these lines the query should be dealt by quoting the text, interpreting it and explanation of its various aspects.",
+      "english_source": "carakaonline",
+      "english_alt": "Now a physician should be examined by another physician on eight topics viz., the system (tantra) and its interpretation, the main sections of the system and their interpretation, the chapters in each section and their interpretation, and the questions and their explanations; and thus, being examined, he should give his answers, leaving out nothing, by verbatim quotations, by explanations of the quotations, and by further elucidations of difficult parts of the explanations.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30"
+        ],
+        "wisdomlib": [
+          "30"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v031-032",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 32,
+      "verse_label": "31-32",
+      "section": "Classical text and its object",
+      "sanskrit": "तत्रायुर्वेदः शाखा विद्या सूत्रं ज्ञानं शास्त्रं लक्षणं तन्त्रमित्यनर्थान्तरम् ॥३१॥\nतन्त्रार्थः पुनः स्वलक्षणैरुपदिष्टः।\nस चार्थः प्रकरणैर्विभाव्यमानो भूय एव शरीरवृत्तिहेतुव्याधिकर्मकार्यकालकर्तृकरणविधिविनिश्चयाद्दशप्रकरणः, तानि चप्रकरणानि केवलेनोपदेक्ष्यन्ते तन्त्रेण॥३२॥",
+      "transliteration": "tatrāyurvēdaḥ śākhā vidyā sūtraṁ jñānaṁ śāstraṁ lakṣaṇaṁ tantramityanarthāntaram ॥31॥\ntantrārthaḥ punaḥ svalakṣaṇairupadiṣṭaḥ।\nsa cārthaḥ prakaraṇairvibhāvyamānō bhūya ēvaśarīravr̥ttihētuvyādhikarmakāryakālakartr̥karaṇavidhiviniścayāddaśaprakaraṇaḥ, tāni ca prakaraṇānikēvalēnōpadēkṣyantē tantrēṇa॥32॥",
+      "transliteration_generated": false,
+      "english": "Shakha, Vidya, Sutra, Jnana, Shastra, Lakshana, and Tantra are synonyms of Ayurveda. The purpose of this science has been explained in its definition. Various topics discussed in this science are Anatomy-Physiology, Dietetics, Etiology, Disease, Treatment for attainment of health, Chronobiology, Physicians, Therapies, and Procedures. These are ten aspects that will be explained in this treatise.",
+      "english_source": "carakaonline",
+      "english_alt": "Now the words \"Science of Life\" (ayurveda), \"The Medical Branch,\" \"The Lore,\" \"The Aphorisms,\" \"The Knowledge,\" \"The Scripture,\" \"The Semeiolgy\" and \"The System\" (tantra) are all connotative of the same meaning.\n\nThe scope of the system (tantra) has been explained by definition of it, already. This scope being divided with reference to topics, is distributed under ten different heads, viz., (1) Anatomy, (2) Physiology, (3) Etiology, (4) Pathology, (5) Therapeutics, 6) Objectives (7) Climatology, (8) Physicians, (9) Pharmacology, and (10) Procedures. These topics are dealt with in the course of the entire treatise",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31-32"
+        ],
+        "wisdomlib": [
+          "31",
+          "32"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 55
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v033-033",
+      "pada": null,
+      "verse_start": 33,
+      "verse_end": 33,
+      "verse_label": "33",
+      "section": "Sections and their objects",
+      "sanskrit": "तन्त्रस्यास्याष्टौ स्थानानि; तद्यथा- श्लोकनिदानविमानशारीरेन्द्रियचिकित्सितकल्पसिद्धिस्थानानि।\nतत्र त्रिंशदध्यायकं श्लोकस्थानम्, अष्टाष्टाध्यायकानि निदानविमानशारीरस्थानानि, द्वादशकमिन्द्रियाणां, त्रिंशकंचिकित्सितानां, द्वादशके कल्पसिद्धिस्थाने भवतः॥३३॥",
+      "transliteration": "tantrasyāsyāṣṭau sthānāni; tadyathā- ślōkanidānavimānaśārīrēndriyacikitsitakalpasiddhisthānāni।\ntatra triṁśadadhyāyakaṁ ślōkasthānam, aṣṭāṣṭādhyāyakāni nidānavimānaśārīrasthānāni,dvādaśakamindriyāṇāṁ, triṁśakaṁ cikitsitānāṁ, dvādaśakē kalpasiddhisthānē bhavataḥ॥33॥",
+      "transliteration_generated": false,
+      "english": "The following are the eight sections that form Charak Samhita:-\nShloka Sthana (or Sutra Sthana) or the section on general principles having thirty chapters;\nNidana Sthana or the section on diagnosis of diseases having eight chapters;\nVimana Sthana or the section on specific determination of drugs etc., having eight chapters;\nSharira Sthana or the section on anatomy including embryology having eight chapters;\nIndriya Sthana or the section on prognostic signs having twelve chapters;\nChikitsa Sthana or the section on therapeutics having thirty chapters;\nKalpa Sthana or the section on pharmaceuticals having twelve chapters; and;\nSiddhi Sthana or the section on the successful administration of Panchakarma (five elimination therapies) having twelve chapters;",
+      "english_source": "carakaonline",
+      "english_alt": "This system (tantra or ayurveda) has eight sections. They are the sections of (1) General Principles, (2) Pathology, (3) Specific Determination, (4) Human Embodiment, (5) Sensorial Prognosis, (6) Therapeutics, (7) Pharmaceutics and (8) Success in Treatment.\nHere is a verse again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "33"
+        ],
+        "wisdomlib": [
+          "33"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 111
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v034-034",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 34,
+      "verse_label": "34",
+      "section": "Sections and their objects",
+      "sanskrit": "भवति चात्र-\nद्वे त्रिंशके द्वादशकं त्रयं च त्रीण्यष्टकान्येषु समाप्तिरुक्ता।\nश्लोकौषधारिष्टविकल्पसिद्धिनिदानमानाश्रयसञ्ज्ञकेषु॥३४॥",
+      "transliteration": "bhavati cātra-\ndvē triṁśakē dvādaśakaṁ trayaṁ ca trīṇyaṣṭakānyēṣu samāptiruktā।\nślōkauṣadhāriṣṭavikalpasiddhinidānamānāśrayasañjñakēṣu॥34॥",
+      "transliteration_generated": false,
+      "english": "Thus it can be said that Sutra(shloka) and Chikitsa(aushadha) sections have thirty chapters each, Indriya(arishta), Kalpa(vikalpa) and Siddhi sections have twelve chapters each, and Nidana, Vimana, and Sharira(ashraya) sections have eight chapters each. This is the entire treatise.",
+      "english_source": "carakaonline",
+      "english_alt": "Two of thirty chapters each, three of twelve chapters each and three again of eight chapters each; thus in these dealing respectively with General Principles, Therapeutics, Success in Treatment, Pathology, Specific Deter ruination and Human Embodiment has been enshrined the whole of this treatise.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34"
+        ],
+        "wisdomlib": [
+          "34"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v035-035",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 35,
+      "verse_label": "35",
+      "section": "Names of Adhyaya(chapters)",
+      "sanskrit": "स्वे स्वे स्थाने यथास्वं च स्थानार्थ उपदेक्ष्यते।\nसविंशमध्यायशतं शृणु नामक्रमागतम्॥३५॥",
+      "transliteration": "svē svē sthānē yathāsvaṁ ca sthānārtha upadēkṣyatē।\nsaviṁśamadhyāyaśataṁ śr̥ṇu nāmakramāgatam॥35॥",
+      "transliteration_generated": false,
+      "english": "The objectives of the sequence of the various sections within the treatise, and the names of the one hundred twenty chapters shall be described as follows:",
+      "english_source": "carakaonline",
+      "english_alt": "The scope of each system of this section will be described in its proper place. Here listen to the enumeration of the names of 120 chapters in the order of their occurrence.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35"
+        ],
+        "wisdomlib": [
+          "35"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v036-068",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 68,
+      "verse_label": "36-68",
+      "section": "Names of Adhyaya(chapters)",
+      "sanskrit": "दीर्घञ्जीवोऽप्यपामार्गतण्डुलारग्वधादिकौ।\nषड्विरेकाश्रयश्चेति चतुष्को भेषजाश्रयः॥३६॥\nमात्रातस्याशितीयौ च नवेगान्धारणं तथा।\nइन्द्रियोपक्रमश्चेति चत्वारः स्वास्थ्यवृत्तिकाः ॥३७॥\nखुड्डाकश्च चतुष्पादो महांस्तिस्रैषणस्तथा।\nसह वातकलाख्येन विद्यान्नैर्देशिकान् बुधः॥३८॥\nस्नेहनस्वेदनाध्यायावुभौ यश्चोपकल्पनः।\nचिकित्साप्राभृतश्चैव सर्व एव प्रकल्पनाः॥३९॥\nकियन्तःशिरसीयश्च त्रिशोफाष्टोदरादिकौ।\nरोगाध्यायो महांश्चैव रोगाध्यायचतुष्टयम्॥४०॥\nअष्टौनिन्दितसङ्ख्यातस्तथा लङ्घनतर्पणे।\nविधिशोणितिकश्चैव व्याख्यातास्तत्र योजनाः॥४१॥\nयज्जःपुरुषसङ्ख्यातो भद्रकाप्यान्नपानिकौ।\nविविधाशितपीतीयश्चत्वारोऽन्नविनिश्चयाः॥४२॥\nदशप्राणायतनिकस्तथाऽर्थेदशमूलिकः।\nद्वावेतौ प्राणदेहार्थौ प्रोक्तौ वैद्यगुणाश्रयौ॥४३॥\nऔषधस्वस्थनिर्देशकल्पनारोगयोजनाः।\nचतुष्काः षट् क्रमेणोक्ताः सप्तमश्चान्नपानिकः॥४४॥\nद्वौ चान्त्यौ सङ्ग्रहाध्यायाविति त्रिंशकमर्थवत्।\nश्लोकस्थानं समुद्दिष्टं तन्त्रस्यास्य शिरः शुभम् ॥४५॥\nचतुष्काणां महार्थानां स्थानेऽस्मिन् सङ्ग्रहः कृतः।\nश्लोकार्थः सङ्ग्रहार्थश्च श्लोकस्थानमतः स्मृतम्॥४६॥\nज्वराणां रक्तपित्तस्य गुल्मानां मेहकुष्ठयोः।\nशोषोन्मादनिदाने च स्यादपस्मारिणां च यत्॥४७॥\nइत्यध्यायाष्टकमिदं निदानस्थानमुच्यते।\nरसेषु त्रिविधे कुक्षौ ध्वंसे जनपदस्य च॥४८॥\nत्रिविधे रोगविज्ञाने स्रोतःस्वपि च वर्तने।\nरोगानीके व्याधिरूपे रोगाणां च भिषग्जिते॥४९॥\nअष्टौ विमानान्युक्तानि मानार्थानि महर्षिणा।\nकतिधापुरुषीयं च गोत्रेणातुल्यमेव च॥५०॥\nखुड्डिका महती चैव गर्भावक्रान्तिरुच्यते।\nपुरुषस्य शरीरस्य विचयौ द्वौ विनिश्चितौ॥५१॥\nशरीरसङ्ख्या सूत्रं च जातेरष्टममुच्यते ।\nइत्युद्दिष्टानि मुनिना शारीराण्यत्रिसूनुना॥५२॥\nवर्णस्वरीयः पुष्पाख्यस्तृतीयः परिमर्शनः।\nचतुर्थ इन्द्रियानीकः पञ्चमः पूर्वरूपिकः॥५३॥\nकतमानिशरीरीयः पन्नरूपोऽप्यवाक्शिराः।\nयस्यश्यावनिमित्तश्च सद्योमरण एव च॥५४॥\nअणुज्योतिरिति ख्यातस्तथा गोमयचूर्णवान्।\nद्वादशाध्यायकं स्थानमिन्द्रियाणामिति स्मृतम् ॥५५॥\nअभयामलकीयं च प्राणकामीयमेव च।\nकरप्रचितकं वेदसमुत्थानं रसायनम्॥५६॥\nसंयोगशरमूलीयमासिक्तक्षीरकं तथा।\nमाषपर्णभृतीयं च पुमाञ्जातबलादिकम्॥५७॥\nचतुष्कद्वयमप्येतदध्यायद्वयमुच्यते।\nरसायनमिति ज्ञेयं वाजीकरणमेव च॥५८॥\nज्वराणां रक्तपित्तस्य गुल्मानां मेहकुष्ठयोः।\nशोषोन्मादेऽप्यपस्मारे क्षतशोथोदरार्शसाम्॥५९॥\nग्रहणीपाण्डुरोगाणां श्वासकासातिसारिणाम्।\nछर्दिवीसर्पतृष्णानां विषमद्यविकारयोः॥६०॥\nद्विव्रणीयं त्रिमर्मीयमूरुस्तम्भिकमेव च।\nवातरोगे वातरक्ते योनिव्यापत्सु चैव यत्॥६१॥\nत्रिंशच्चिकित्सितान्युक्तान्यतः कल्पान् प्रचक्ष्महे।\nफलजीमूतकेक्ष्वाकुकल्पो धामार्गवस्य च॥६२॥\nपञ्चमो वत्सकस्योक्तः षष्ठश्च कृतवेधने।\nश्यामात्रिवृतयोः कल्पस्तथैव चतुरङ्गुले॥६३॥\nतिल्वकस्य सुधायाश्च सप्तलाशङ्खिनीषु च।\nदन्तीद्रवन्त्योः कल्पश्च द्वादशोऽयं समाप्यते॥६४॥\nकल्पना पञ्चकर्माख्या बस्तिसूत्री तथैव च।\nस्नेहव्यापदिकी सिद्धिर्नेत्रव्यापदिकी तथा॥६५॥\nसिद्धिः शोधनयोश्चैव बस्तिसिद्धिस्तथैव च।\nप्रासृती मर्मसङ्ख्याता सिद्धिर्बस्त्याश्रया च या॥६६॥\nफलमात्रा तथा सिद्धिः सिद्धिश्चोत्तरसञ्ज्ञिता।\nसिद्धयो द्वादशैवैतास्तन्त्रं चासु समाप्यते॥६७॥\nस्वे स्वे स्थाने तथाऽध्याये चाध्यायार्थः प्रवक्ष्यते।\nतं ब्रूयात् सर्वतः सर्वं यथास्वं ह्यर्थसङ्ग्रहात्॥६८॥",
+      "transliteration": "dīrghañjīvō'pyapāmārgataṇḍulāragvadhādikau।\nṣaḍvirēkāśrayaścēti catuṣkō bhēṣajāśrayaḥ॥36॥\nmātrātasyāśitīyau ca navēgāndhāraṇaṁ tathā।\nindriyōpakramaścēti catvāraḥ svāsthyavr̥ttikāḥ ॥37॥\nkhuḍḍākaśca catuṣpādō mahāṁstisraiṣaṇastathā।\nsaha vātakalākhyēna vidyānnairdēśikān budhaḥ॥38॥\nsnēhanasvēdanādhyāyāvubhau yaścōpakalpanaḥ।\ncikitsāprābhr̥taścaiva sarva ēva prakalpanāḥ॥39॥\nkiyantaḥśirasīyaśca triśōphāṣṭōdarādikau।\nrōgādhyāyō mahāṁścaiva rōgādhyāyacatuṣṭayam॥40॥\naṣṭauninditasaṅkhyātastathā laṅghanatarpaṇē।\nvidhiśōṇitikaścaiva vyākhyātāstatra yōjanāḥ॥41॥\nyajjaḥpuruṣasaṅkhyātō bhadrakāpyānnapānikau।\nvividhāśitapītīyaścatvārō'nnaviniścayāḥ॥42॥\ndaśaprāṇāyatanikastathā'rthēdaśamūlikaḥ।\ndvāvētau prāṇadēhārthau prōktau vaidyaguṇāśrayau॥43॥\nauṣadhasvasthanirdēśakalpanārōgayōjanāḥ।\ncatuṣkāḥ ṣaṭ kramēṇōktāḥ saptamaścānnapānikaḥ॥44॥\ndvau cāntyau saṅgrahādhyāyāviti triṁśakamarthavat।\nślōkasthānaṁ samuddiṣṭaṁ tantrasyāsya śiraḥ śubham ॥45॥\ncatuṣkāṇāṁ mahārthānāṁ sthānē'smin saṅgrahaḥ kr̥taḥ।\nślōkārthaḥ saṅgrahārthaśca ślōkasthānamataḥ smr̥tam॥46॥\njvarāṇāṁ raktapittasya gulmānāṁ mēhakuṣṭhayōḥ।\nśōṣōnmādanidānē ca syādapasmāriṇāṁ ca yat॥47॥\nityadhyāyāṣṭakamidaṁ nidānasthānamucyatē।\nrasēṣu trividhē kukṣau dhvaṁsē janapadasya ca॥48॥\ntrividhē rōgavijñānē srōtaḥsvapi ca vartanē।\nrōgānīkē vyādhirūpē rōgāṇāṁ ca bhiṣagjitē॥49॥\naṣṭau vimānānyuktāni mānārthāni maharṣiṇā।\nkatidhāpuruṣīyaṁ ca gōtrēṇātulyamēva ca॥50॥\nkhuḍḍikā mahatī caiva garbhāvakrāntirucyatē।\npuruṣasya śarīrasya vicayau dvau viniścitau॥51॥\nśarīrasaṅkhyā sūtraṁ ca jātēraṣṭamamucyatē ।\nityuddiṣṭāni muninā śārīrāṇyatrisūnunā॥52॥\nvarṇasvarīyaḥ puṣpākhyastr̥tīyaḥ parimarśanaḥ।\ncaturtha indriyānīkaḥ pañcamaḥ pūrvarūpikaḥ॥53॥\nkatamāniśarīrīyaḥ pannarūpō'pyavākśirāḥ।\nyasyaśyāvanimittaśca sadyōmaraṇa ēva ca॥54॥\naṇujyōtiriti khyātastathā gōmayacūrṇavān।\ndvādaśādhyāyakaṁ sthānamindriyāṇāmiti smr̥tam ॥55॥\nabhayāmalakīyaṁ ca prāṇakāmīyamēva ca।\nkarapracitakaṁ vēdasamutthānaṁ rasāyanam॥56॥\nsaṁyōgaśaramūlīyamāsiktakṣīrakaṁ tathā।\nmāṣaparṇabhr̥tīyaṁ ca pumāñjātabalādikam॥57॥\ncatuṣkadvayamapyētadadhyāyadvayamucyatē।\nrasāyanamiti jñēyaṁ vājīkaraṇamēva ca॥58॥\njvarāṇāṁ raktapittasya gulmānāṁ mēhakuṣṭhayōḥ।\nśōṣōnmādē'pyapasmārē kṣataśōthōdarārśasām॥59॥\ngrahaṇīpāṇḍurōgāṇāṁ śvāsakāsātisāriṇām।\nchardivīsarpatr̥ṣṇānāṁ viṣamadyavikārayōḥ॥60॥\ndvivraṇīyaṁ trimarmīyamūrustambhikamēva ca।\nvātarōgē vātaraktē yōnivyāpatsu caiva yat॥61॥\ntriṁśaccikitsitānyuktānyataḥ kalpān pracakṣmahē।\nphalajīmūtakēkṣvākukalpō dhāmārgavasya ca॥62॥\npañcamō vatsakasyōktaḥ ṣaṣṭhaśca kr̥tavēdhanē।\nśyāmātrivr̥tayōḥ kalpastathaiva caturaṅgulē॥63॥\ntilvakasya sudhāyāśca saptalāśaṅkhinīṣu ca।\ndantīdravantyōḥ kalpaśca dvādaśō'yaṁ samāpyatē॥64॥\nkalpanā pañcakarmākhyā bastisūtrī tathaiva ca।\nsnēhavyāpadikī siddhirnētravyāpadikī tathā॥65॥\nsiddhiḥ śōdhanayōścaiva bastisiddhistathaiva ca।\nprāsr̥tī marmasaṅkhyātā siddhirbastyāśrayā ca yā॥66॥\nphalamātrā tathā siddhiḥ siddhiścōttarasañjñitā।\nsiddhayō dvādaśaivaitāstantraṁ cāsu samāpyatē॥67॥\nsvē svē sthānē tathā'dhyāyē cādhyāyārthaḥ pravakṣyatē।\ntaṁ brūyāt sarvataḥ sarvaṁ yathāsvaṁ hyarthasaṅgrahāt॥68॥",
+      "transliteration_generated": false,
+      "english": "The names of chapters are:\nThe quest for longevity;\nDehusked seed of Apamarga (Achyranthes aspera Linn);\nAragvadha (Cassia fistula Linn)\nSix hundred purgatives; This marks the end of the tetrad on drugs.\nMeasurement of eating;\nHuman dietetics;\nNon-suppression of natural urges;\nDescription of sense organs; The above mentioned four chapters constitute the quadrate on the maintenance of positive health.\nThe minor chapter on the four aspects of therapeutics;\nThe major chapter on the four aspects of therapeutics;\nThree basic desires of life;\nVata - its merits and demerits; the above mentioned four chapters constitute the tetrad on the physician, medicine, etc.;\nOleation;\nFomentation;\nRequirements of a physician;\nDuties of a physician; The above mentioned four chapters constitute the tetrad on therapeutic measures.\nEnumeration of diseases relating to the head;\nThree types of swelling;\nEight abdominal diseases;\nThe major chapter on the enumeration of diseases; The above mentioned four chapters constitute the tetrad on diseases.\nEight types of inappreciable persons;\nLightening and nourishing therapies;\nRefreshing regimen;\nBlood purification and the regimen, therefore; The above mentioned four chapters constitute the tetrad on therapeutics.\nOrigin of man and his diseases;\nDiscourse among Atreya, Bhadrakapya, etc.\nProperties of diets and drinks;\nVarious types of diets and drinks; The above mentioned four chapters constitute the tetrad on dietetics.\nFinally, the last two chapters deal with ten seats of life forces and the ten vital roots in the heart respectively. Thus, the Sutra Sthana constitutes of seven tetrads (each containing four chapters) on drugs, maintenance of positive health, physicians including medicines, etc., therapeutics measures, diseases, some of the fundamental pillars of health management - medicines, physicians, therapeutics, and dietetics are described consecutively. The first section, as well as the entire treatise, is summarized in the last two chapters. Thus, the first section of thirty chapters is very important. The Sutra Sthana, with its 30 chapters, can be regarded as the brain of the whole treatise and is also known as the shloka section.\nThe Nidana Sthana, or the section on the diagnosis of diseases, includes a detailed study of jwara (fever), raktapitta (a condition characterized by bleeding from various parts of the body), gulma (abdominal tumour), meha (obstinate urinary disorders including diabetes mellitus), kushtha (obstinate skin diseases including leprosy), shosha (consumption), unmada (insanity) and apasmara (epilepsy). The Nidana Sthana or the section on the diagnosis of diseases contains the above eight chapters providing for the diagnosis of the said ailments.\nThis forms the basis for the subsequent section of the Vimana Sthana that addresses specific topics of rasa or taste, trividhakuksiya (three factions of the stomach capacity), janapadodhvasma (epidemic diseases), trividharogavisesavijnana (three factors for the specific determination of diseases), strotas (channels of circulation), roganika (classification of diseases), vyadhitarupiya (classification of patients), and rogabhishagjitiya (treatment of diseases).\nVimana Sthana is followed by the Sharira Sthana (the section on anatomy including embryology) which includes katidhapurusiya (classification of constituents of the individuals), atulyagotriya (exogamy), khuddikagarbhavakranti (minor chapter on the formation of foetus), mahatigarbhavakranti (major chapter on the formation of foetus), purushavichaya (individual self as a replica of the universal self), shariravichaya (analysis of the body), sharirasamkhya (enumeration of the organs of the body), and jatisutriya (process of delivery).\nThe Sharira Sthana is followed by Indriya Sthana (prognosis of diseases) which includes the following 12 chapters: Vanasvariya (prognosis indicated by complexion and voice); Puspitaka (infallibility of prognostic signs and symptoms); Parimarsana (prognosis indicated by palpation); Indriyanika (prognosis indicated by the function of sense organs); Purvarupiya (prognosis indicated by premonitory symptoms); Katamanishaririya (prognosis indicated by the nature of diseases); Pannarupiti (prognosis indicated by the distorted images in the pupil); Avaksirasiya (prognosis indicated by symptoms like the inverted reflection of images in the pupil); Yasyasyavanimittiya (prognosis indicated by such signs as dark-blue colour of the eye etc.); Sadyomaraniya (prognostic signs of imminent death); Anujyotiya (prognosis indicated by signs like loss of the complexion of the body); and Gomayachurniya (prognosis indicated by signs like the appearance of powder like thing in the head resembling that of cow dung cake). Indriya Sthana or the section on the prognosis of diseases has twelve chapters dealing with the above topics.\nThe Chikitsa Sthana (section on therapeutics) follows Indriya Sthana with the following 30 chapters. The first two chapters deal with rejuvenation therapies and aphrodisiacs respectively and are the following:\nThe First Chapter:\nUse of Abhaya (Terminalia cbebula Linn) and Amalaki (Emblica Officinalis Gaertn) for rejuvenation;\nThe desire for longevity;\nUse of Amalaki (Emblica Officinalis Gaertn.) culled by hand;\nPropagation of the science of rejuvenation.\nThe Second Chapter:\nUse of the preparation of the root of sara (Saccbarum munja Roxb.)\nUse of the rice soaked in milk and such other preparations;\nUse of milk collected from a cow fed with mashaparna (Teramnus labialis);\nDuties of a man who has gained strength, among others.\nThe remaining 28 chapters of Chikitsa Sthana deal with therapeutics of the said conditions: jwara (fever); raktapitta ( a condition characterized by bleeding from various parts of the body); gulma ( a type of abdominal tumour); meha (obstinate urinary disorders including diabetes mellitus); kushtha (obstinate skin diseases including leprosy); sosha (consumption); unmada (insanity); apasmara (epilepsy); kshatha (phthisis); shotha (oedema), udara (obstinate abdominal diseases including ascitis); arshas (piles); grahani (sprue); pandu (anemia), shvasa (conditions causing dyspnoea including bronchial asthma); kasa (cough); atisara (diarrhoea); chhardi (vomiting); visarpa (acute spreading diseases of the skin including erysipelas); trishna (thirst); vishavikara (poisoning); madyavikara (alcoholism); dvivraniya (two types of ulcers); trimarmiya (diseases appearing in three vital organs of the body); urustambha (spastic paraplegia); vataroga (diseases specially caused by the vitiation of vata); vatarakta (gout); and yonivyapat (gynecological diseases). Chikitsa Sthana or the section on therapeutics has thirty chapters. (The first chapter deals with Rasayana or rejuvenation therapy. In consists of four sub-chapters dealing with the above topics; The remaining twenty-eight chapters of this section deal with the treatment of the said conditions.\nKalpa Sthana, the next section (on pharmaceuticals) has twelve chapters dealing with the preparations of the following drugs: Phala (Randia dumetorum Lam.); jimutaka (Luffa echinata Roxb); iksvaka (Ligenaria siceraria Standl.); dhamargava (Luffa cylindrical M. Roem); vatsaka (Holarrhena antidysenterica Wall.); krtavedhana (Luffa acutanula Roxb.); syamatrivrta (Operculina turpetbum R. B.); chaturangula (Cassia fistula Linn); tilvaka (Symplocos racemosa Roxb); sudha (Euphorbia nerifolia Linn); saptala (Acacia concinna D.C.); and sankhini (Canscora decussate Roem et. Sch.); danti (Baliospermum montanum Muell-Arg.), and dravanti (Jatropha glandulifera Roxb.).\nThe final section, Siddhi Sthana (on the successful administration of the five elimination therapies), has the following 12 chapters: Factors to be considered for the successful administration of elimination therapies; Persons fit and unfit for the administration of elimination therapies; Administration of enema therapy; Management of complications due to the administration of therapies (such as unctuous enema); Management of complications due to defects in the cannula and the other parts of the equipment used for enema; Management of complications in emesis and purgation therapies; Management of complications in enema therapy; Enema of one prastha (768 g) in quantity; Management of diseases occurring in the marma sthana or the three vital regions of the body;Enema for different types of diseases; Enema prepared of Phala (Randia dumetorum Lam) etc.; and Urethral and vaginal douches. These are, in brief, the sections and chapters that form the Siddhi Sthana or the section on the successful administration of five elimination therapies has twelve chapters dealing with the above topics; contents of each chapter will be described in the respective chapters and sections. All these, in brief, will be described in all the respective chapters and sections.",
+      "english_source": "carakaonline",
+      "english_alt": "They are the chapters entitled-(1) The Quest for longevity, (2) The Seeds of rough chaff, (3) Purging cassia and (4) Six hundred purgative preparations. This tetrad of chapters is concerned with drugs\n\nThen come the chapters entitled-(5) Measure in eating, (6) Seasonal dietary and regimen, (7) Natural urges should not be suppressed and (8) The discipline of the sense-organs. This tetrad is concerned with the rules of healthful living\n\nThen come the chapters entitled-(9) The Minor chapter on the four basic factors in therapeutics, (10) The Major chapter on the four basic factors in therapeutics, (11) The Three Pursuits of man and (12) The Salutary and the Unsalutary influences of Vata. The wise physician should know this tetrad of chapters which is concerned with specific instructions.\n\nThen come the chapters entitled-(13) Oleation, (14) Sudation, (15) The Armamentarium of the physician and (16) The Fully equipped physician. This tetrad deals with the methods of therapeusis.\n\nThen come the chapters entitled-(17) How many are the diseases of the head, (18) The three kinds of edema, (19) The Eight abdominal affections and (20) The Major list of diseases. This tetrad deals with nosology.\n\nThen come the chapters entitled-(21) The Eight censured persons, (22; The lightening and roborant therapies, (23) Impletion and, (24) The Blood derived through systematic regimen This tetrad deals with therapeutic application.\n\nThen come the chapters entitled-(25) The Origin of Man and Disease, (26) The Discussion between Atreya and Bhadrakapya, (27) Diet and dietetics and (28) The Various kinds of foods and drinks. This tetrad deals with diet and dietetics.\n\nLastly come the chapters entitled-(29) The Ten resorts of life and (30) The Ten great-rooted arteries in the heart. This dyad deals with the life-centres in the body and the qualifications of a physician.\n\nThe drugs, healthful living, specific instructions, procedures, nosology and therapeutic applications-these six tetrads have each been treated in four consecutive lessons. The seventh topic is that which relates to food and drink. This has been treated in the next tetrad of lessons.\n\nThe last dyad of synoptical chapters complete the tale of thirty chapters full of significance. This auspicious divison forms is it were the very head of the compilation\n\nIn this division has been collected together group of tetrads, each of weighty import. This division has been called Shloka-sthana [ślokasthāna] in consequence of its contents having been generally presented in shlokas [ślokas] or verses.\n\nThe Section on Pathology consists of an octad of chapters. They are the chapters entitled-(1) The Pathology of Fever, (2) The Pathology of Hemothermia, (3) The Pathology of Gulma, (4) The Pathology of the Anomalies of the Urinary Secretion, (5) The Pathology of Dermatosis, (6) The Pathology of Consumption, (7) The Pathology of Insanity and (8) The Pathology of Epilepsy.\n\nIn the Section on Specific Determination, the great sage has spoken of eight specific determinations of different kinds. They are the chapters entiled-(1) The specific deter ruination of Taste, (2) The specific determination of the Stomach-capacity, (3) The specific determination of Depopulation through Pestilence, (4) The specific determination of the special knowledge of the Three Methods of Diagnosis, (5) The specific determination of the system of Circulation, (6) The specific determination of Nosology, (?) The specific determination of the disease from the Appearance of the Patient. (8) The specific determination of the Science of Healing.\n\nThe following are the eight sub-divisions of lessons of the Section on the Embodiment of Man or Anatomy as indicated by the sage, the son of Atri. They are the chapters entitled-(1) Into how many categories is man divided. (2) The exogamous union. (3). Formation of the fetus. (4). The major chapter on the formation of the fetus. (5) The analysis of man. (6) The analysis of the body. (7) The enumeration of the parts of the body. (8) The continuation of one's lineage.\n\nThe division called the Section on Sensorial Prognosis, as expounded, consists of twelve lessons. They are the chapters entitled-(1) Sensorial prognosis by indications of complexion and voice, (2) Sensorial prognosis by observing the blooming of symptoms, (3) Senatorial prognosis by examination by palpation. (4) Sensorial prognosis by examination of the functions of all the senses, (5) Sensorial prognosis by, examination of premont-tory symptoms, (6) Sensorial prognosis with reference to certain types of patients, (7), Sensorial prognosis by the observation of the loss of the reflected image in the eye, (8) Sensorial prognosis by the observation of the inverted position of the reflection (9) Sensorial prognosis by the observation of the dark blue color of the eye of a man. (10) Sensorial prognosis by the observation of the symptoms of imminent death, (11) Sensorial prognosis by the observation of the loss of vital heat, (12) Sensorial prognosis by the observation of the powder resembling the cowdung ashes\n\nThe division called the Section on Therapeutics consists of thirty lessons. They are entitled-(1) The procedure of Vitalisatim: (a) Chebulic and Emblic myrobalaus, (b) The desire for longevity, (c) Called with the hand, and (d) The advent of the science of life; (2) The procedure of Virilification: (a) The preparation of the roots of penreed grass (b) Milk saturated rice, (c) Fed on the leaves of black gram, and (d) The man of enhanced virility. These two tetrads of sections comprise two chapters known as the chapters on Vitalization and Virilification.\n\n(3) The therapeutics of Fever, (4) The therapeutics of Hemothermia, (5) The therapeutics of Gulina, (6) The therapeutics of Anomalies of the Urinary Secretion (7) The therapeutics of Dermatosis, (8) The therapeutics of Consumption 9) The therapeutics of Insanity, (10) The therapeutics of Epilepsy, (11) The therapeutics of Pectoral Lesions (12) The therapeutics of Edema, (13) The therapeutics of Abdominal affections, (14) The therapeutics of Piles, (15) The therapeutics of Assimilation Disorders. (16) The therapeutics of Anemia (17) The therapeutics of Hiccup and Dyspnea. (18) The therapeutics of Cough, (19) The therapeutics of Diarrhea, (20) The therapeutics of Vomiting, (21) the therapeutics of Acute Spreading Affections, (22) The therapeutics of Dipsosis, (23) The therapeutics of Toxicosis, (24) The therapeutics of Alcoholism, (25) The therapeutics of two varieties of Wounds, (26) The therapeutics of Diseases affecting the Three Vital Regions, (27) The therapeutics of Spastic Paraplegia, (28) The therapeutics of Vata-diseases, (29) The therapeutics of Rheumatic Conditions and (30) The therapeutics of Gynecic Disorders, Thus, the tale of thirty chapters dealing with Therapeutics is complete. We shall now enumerate the chapters dealing with Pharmaceutics.\n\nThe division called the Section on Pharmaceutics consists of twelve different kinds of pharmaceutical preparations each treated in one lesson. These are the chapters entitled-(1) The preparations of the Emetic nut. (2) The preparations of Bitter luffa, (3) The preparations of the Bottle gourd (4) The preparations of Smooth luffa. (5) The preparations of Kurchi, (6) The preparations of Bristly luffa, (7 The preparations of Black turpeth. (8) The preparations of the Purging cassia (9) The preparations of Tilwaka (10) The preparations of the Thorny milk-hedge, (11) The preparations of the Soapnut and clenolepis and (12) The preparations of the Red Physic nut and Physic nut.\n\nThe division called the Section on Success in Treatment consists of twelve kinds of Siddhis each treated in one lesson. They are the chapters entitled-(1) Successful application of Preparations, (2) Successful application of Purificatory procedures, (3) Successful application of the Enema, (4) The complications caused by the. Unctuous enema, (5) The complications caused by Emesis and Purgations, (6) The complications of Enema, (7) The Enemata of the measure of 8 tolas, (9) The diseases of the Vital regions, (10) Enema, (11) Enema of the emetic nut and (12) The remaining kinds of Enema.\n\nIn the respective sections, as also in the respective chapters, the topic of each chapter will be described. All topics, in their entirety will be spoken of, in their respective places, together with a summary at the end of each chapter.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36-68"
+        ],
+        "wisdomlib": [
+          "36",
+          "37",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "47-47½",
+          "48-49½",
+          "50-52",
+          "53-55",
+          "56-58",
+          "59-61½",
+          "62-64",
+          "65-67",
+          "68"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 1243
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v069-071",
+      "pada": null,
+      "verse_start": 69,
+      "verse_end": 71,
+      "verse_label": "69-71",
+      "section": "Derivation of technical terms",
+      "sanskrit": "पृच्छा तन्त्राद्यथाम्नायं विधिना प्रश्न उच्यते।\nप्रश्नार्थो युक्तिमांस्तस्य तन्त्रेणैवार्थनिश्चयः ॥६९॥\nनिरुक्तं तन्त्रणात्तन्त्रं, स्थानमर्थप्रतिष्ठया।\nअधिकृत्यार्थमध्यायनामसञ्ज्ञा प्रतिष्ठिता ॥७०॥\nइति सर्वं यथाप्रश्नमष्टकं सम्प्रकाशितम्।\nकार्त्स्न्येन चोक्तस्तन्त्रस्य सङ्ग्रहः सुविनिश्चितः॥७१॥",
+      "transliteration": "pr̥cchā tantrādyathāmnāyaṁ vidhinā praśna ucyatē।\npraśnārthō yuktimāṁstasya tantrēṇaivārthaniścayaḥ ॥69॥\nNiruktaṁ tantraṇāttantraṁ, sthānamarthapratiṣṭhayā।\nadhikr̥tyārthamadhyāyanāmasañjñā pratiṣṭhitā ॥70॥\niti sarvaṁ yathāpraśnamaṣṭakaṁ samprakāśitam।\nkārtsnyēna cōktastantrasya saṅgrahaḥ suviniścitaḥ॥71॥",
+      "transliteration_generated": false,
+      "english": "A query on any topic within the classical texts, in accordance with Vedic tradition /manner, is called a prashna (question). The response to the prashna is known as prashnartha. Because the text protects the life of a person with its information, it is also called tantra (tantrana means to sustain the body or to observe the healthy rules). A sthana (section) is called so because the information relevant to the theme of the section have been \"placed\" within that section (pratistha = sthapana= placed). Adhyayas, or chapters, from the specific topics that address a particular aspect or dimension of the section. Thus, clarifications/answers to all the eight questions (raised in para 20 of this chapter) along with a clear summary of the entire text are given.",
+      "english_source": "carakaonline",
+      "english_alt": "A query which is taken verbatim from the treatise and is put in the conventional manner is called a formal question. To propound such a question by adducing reason and citation from the text is called the exposition of the question. A system (Tantra) is so called because it systematises, a section (Sthāna) because therein a particular thesis is established, a chapter because it deals predominantly with a given subject. Thus is the nomenclature derived. The octad (of system, subject matter of the system, thesis, subject matter of thesis, discourse, subject matter of the discourse, question and the exposition of the question) has been set out in entirety, agreeably to the question put. Likewise a complete and well-reasoned summary of this science has been given out here-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "69-71"
+        ],
+        "wisdomlib": [
+          "69-71"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 126
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v072-074",
+      "pada": null,
+      "verse_start": 72,
+      "verse_end": 74,
+      "verse_label": "72-74",
+      "section": "Consequences of incomplete knoweldge",
+      "sanskrit": "सन्ति पाल्लविकोत्पाताः सङ्क्षोभं जनयन्ति ये।\nवर्तकानामिवोत्पाताः सहसैवाविभाविताः॥७२॥\nतस्मात्तान् पूर्वसञ्जल्पे सर्वत्राष्टकमादिशेत्।\nपरावरपरीक्षार्थं तत्र शास्त्रविदां बलम्॥७३॥\nशब्दमात्रेण तन्त्रस्य केवलस्यैकदेशिकाः।\nभ्रमन्त्यल्पबलास्तन्त्रे ज्याशब्देनेव वर्तकाः॥७४॥",
+      "transliteration": "santi pāllavikōtpātāḥ saṅkṣōbhaṁ janayanti yē।\nvartakānāmivōtpātāḥ sahasaivāvibhāvitāḥ॥72॥\nTasmāttān pūrvasañjalpē sarvatrāṣṭakamādiśēt।\nparāvaraparīkṣārthaṁ tatra śāstravidāṁ balam॥73॥\nśabdamātrēṇa tantrasya kēvalasyaikadēśikāḥ।\nbhramantyalpabalāstantrē jyāśabdēnēva vartakāḥ॥74॥",
+      "transliteration_generated": false,
+      "english": "Some people (physicians) who have incomplete knowledge of this science, at times create difficulties for others just like the sudden flight of the bustard (a kind of bird) on seeing signs of danger. Therefore, to assess their knowledge in this science and their superiority or inferiority, one should put forward the eight kinds of questions (mentioned previously) to them before a formal discussion. Only persons well versed in the science can answer such questions. Those who do not know the science fully will panic by the very mention of the entire text just like bustards get frightened by the sound of a bowstring.",
+      "english_source": "carakaonline",
+      "english_alt": "The verbal fights of Sciolists [Scholists?] create commotion like the sudden and alarmist flights of quails\n\nAccordingly, before settling down to a discussion with them, they should be confronted with the eight-pointed questionnaire in order to gauge the extent of their learning; for therein is the forte of the learned.\n\nThe men of little learning-the weaklings-are put into a flutter by the very sounds of the medical scriptures, like a bevy of quails at the mere sound of the bow-string.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "72-74"
+        ],
+        "wisdomlib": [
+          "72",
+          "73",
+          "74"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 103
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v075-081",
+      "pada": null,
+      "verse_start": 75,
+      "verse_end": 81,
+      "verse_label": "75-81",
+      "section": "Consequences of incomplete knoweldge",
+      "sanskrit": "पशुः पशूनां दौर्बल्यात् कश्चिन्मध्ये वृकायते।\nस सत्यं वृकमासाद्य प्रकृतिं भजते पशुः॥७५॥\nतद्वदज्ञोऽज्ञमध्यस्थः कश्चिन्मौखर्यसाधनः।\nस्थापयत्याप्तमात्मानमाप्तं त्वासाद्य भिद्यते॥७६॥\nबभ्रुर्गूढ इवोर्णाभिरबुद्धिरबहुश्रुतः।\nकिं वै वक्ष्यति सञ्जल्पे कुण्डभेदी जडो यथा॥७७॥\nसद्वृत्तैर्न विगृह्णीयाद्भिषगल्पश्रुतैरपि।\nहन्यात् प्रश्नाष्टकेनादावितरांस्त्वाप्तमानिनः ॥७८॥\nदम्भिनो मुखरा ह्यज्ञाः प्रभूताबद्धभाषिणः।\nप्रायः, प्रायेण सुमुखाः सन्तो युक्ताल्पभाषिणः॥७९॥\nतत्त्वज्ञानप्रकाशार्थमहङ्कारमनाश्रितः।\nस्वल्पाधाराज्ञमुखरान्मर्षयेन्न विवादिनः॥८०॥\nपरो भूतेष्वनुक्रोशस्तत्त्वज्ञान(ने)परा दया।\nयेषां तेषामसद्वादनिग्रहे निरता मतिः॥८१॥",
+      "transliteration": "paśuḥ paśūnāṁ daurbalyāt kaścinmadhyē vr̥kāyatē।\nsa satyaṁ vr̥kamāsādya prakr̥tiṁ bhajatē paśuḥ॥75॥\ntadvadajñō'jñamadhyasthaḥ kaścinmaukharyasādhanaḥ।\nsthāpayatyāptamātmānamāptaṁ tvāsādya bhidyatē॥76॥\nbabhrurgūḍha ivōrṇābhirabuddhirabahuśrutaḥ।\nkiṁ vai vakṣyati sañjalpē kuṇḍabhēdī jaḍō yathā॥77॥\nsadvr̥ttairna vigr̥hṇīyādbhiṣagalpaśrutairapi।\nhanyāt praśnāṣṭakēnādāvitarāṁstvāptamāninaḥ ॥78॥\ndambhinō mukharā hyajñāḥ prabhūtābaddhabhāṣiṇaḥ।\nprāyaḥ, prāyēṇa sumukhāḥ santō yuktālpabhāṣiṇaḥ॥79॥\ntattvajñānaprakāśārthamahaṅkāramanāśritaḥ।\nsvalpādhārājñamukharānmarṣayēnna vivādinaḥ॥80॥\nparō bhūtēṣvanukrōśastattvajñāna(nē)parā dayā।\nyēṣāṁ tēṣāmasadvādanigrahē niratā matiḥ॥81॥",
+      "transliteration_generated": false,
+      "english": "Amongst weaker animals, any animal may act like a wolf ( or pretend to be very strong/superior). But when it comes across a real wolf, its true nature is revealed. Similarly, a talkative unknowledgeable person may pretend to be an apta- a trustworthy knowledgeable authority (in Ayurveda) - while among other ignorant people, but when he comes across a true apta, his facade is shattered. Just like a handicapped babru (large-brown mongoose) does not look like a normal babru and just like a dimwitted man cannot speak amongst scholars, a physician with incomplete knowledge (of Ayurveda) cannot speak amongst knowledgeable physicians. One should not challenge a righteous man even though he is not thoroughly versed in this science. But he who poses to be an expert must be challenged with the eight kinds of questions to break his facade. A fraud who is ignorant, excessively talkative, or gets into irrelevant conversations or arguments is a stupid/idiotic physician. Genuine physicians are pleasant, well behaved, humble, and speak less but are concise and terse. The frauds, who debate meaninglessly should not be forgiven/spared as they are detrimental to the society. Supreme physicians are those who are greatly compassionate towards all creatures, eager to teach and are adept in refuting false arguments.",
+      "english_source": "carakaonline",
+      "english_alt": "Sometimes an animal (which is not a wolf) taking advantage of the weakness of others of its kind plays the wolf; meeting, however, with a real wolf, the creature reverts to its true nature.\n\nIn the same manner an ignoramus given to blatant displays, establishes himself as an exponent in the midst of others who are equally ignorant; meeting, however, with a true exponent he is non-plussed.\n\nThe ignoramus possessed of little learning (but full of pretensions) is like a pole-cat hidden in its own bristles; what can such a one, comparable to a low born idiot, say in debate?\n\nThe physician should not engage in dispute with godly men, though they be of little learning, with a view to discomfit them; but one should not scruple to demolish by means of the eight-membered questionnaire, the others who pose as experts.\n\nThe pretentious and obstreperous wiseacres are generally given to much and loose talk. The godly are generally fair-spoken and are circumspect and. of few words.\n\nOne should not suffer disputants who are of little learning, foolish and blatant, not because of considerations to oneself, but with a view to keeping the light of knowledge unobscured.\n\nThose whose compassion to all creatures is great and who are devoted to truth are ever zealous in putting down false doctrines.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "75-81"
+        ],
+        "wisdomlib": [
+          "75",
+          "76",
+          "77",
+          "78",
+          "79",
+          "80",
+          "81"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 209
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v082-083",
+      "pada": null,
+      "verse_start": 82,
+      "verse_end": 83,
+      "verse_label": "82-83",
+      "section": "Consequences of incomplete knoweldge",
+      "sanskrit": "असत्पक्षाक्षणित्वार्तिदम्भपारुष्यसाधनाः।\nभवन्त्यनाप्ताः स्वे तन्त्रे प्रायः परविकत्थकाः॥८२॥\nतान् कालपाशसदृशान् वर्जयेच्छास्त्रदूषकान्।\nप्रशमज्ञानविज्ञानपूर्णाः सेव्या भिषक्तमाः॥८३॥",
+      "transliteration": "asatpakṣākṣaṇitvārtidambhapāruṣyasādhanāḥ।\nbhavantyanāptāḥ svē tantrē prāyaḥ paravikatthakāḥ॥82॥\ntān kālapāśasadr̥śān varjayēcchāstradūṣakān।\npraśamajñānavijñānapūrṇāḥ sēvyā bhiṣaktamāḥ॥83॥",
+      "transliteration_generated": false,
+      "english": "Those who are inefficient and lack proper knowledge of Ayurveda take refuge in fraudulent schools of thought, make many excuses for lack of time or sudden illness, are pretentious, use rude language and speak ill of others during debates. They are like the noose of Kala (God of death). They slander the scriptures and bring the science to disrepute. They should, therefore, be shunned. On the other hand, one should avail (services of) good physicians who are always calm and composed, fully knowledgeable in Ayurveda.",
+      "english_source": "carakaonline",
+      "english_alt": "Those who are adherents of false dogmas, in debate take recourse to such shifts as the inadequacy of time at their disposal, sudden indisposition, parading (of books and medical paraphernalia) and (in the last resort) to abusive speech; failing to gain credibility for their statements they tend generally to run down the opponent.\n\nOne should shun such revilers of the (true) scriptures as if they were the very snare of Time, the destroyer. On the other hand, one should sedulously resort to the best of physicians who are full of tranquility, understanding and scientific lore.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "82-83"
+        ],
+        "wisdomlib": [
+          "82",
+          "83"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 85
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v084-085",
+      "pada": null,
+      "verse_start": 84,
+      "verse_end": 85,
+      "verse_label": "84-85",
+      "section": "Importance of scientific knowledge",
+      "sanskrit": "समग्रं दुःखमायत्तमविज्ञाने द्वयाश्रयम्।\nसुखं समग्रं विज्ञाने विमले च प्रतिष्ठितम्॥८४॥\nइदमेवमुदारार्थमज्ञानां न प्रकाशकम्।\nशास्त्रं दृष्टिप्रणष्टानां यथैवादित्यमण्डलम्॥८५॥",
+      "transliteration": "samagraṁ duḥkhamāyattamavijñānē dvayāśrayam।\nsukhaṁ samagraṁ vijñānē vimalē ca pratiṣṭhitam॥84॥\nidamēvamudārārthamajñānāṁ na prakāśakam।\nśāstraṁ dr̥ṣṭipraṇaṣṭānāṁ yathaivādityamaṇḍalam॥85॥",
+      "transliteration_generated": false,
+      "english": "All the sufferings - diseases of both body and mind - are caused by ignorance. All happiness /health is due to the clear knowledge. Just as the Sun cannot help a blind man to see things even with all its light, similarly Ayurveda, which generously guides us through the path of dharma, artha, kama, and moksha, cannot guide someone devoid of its understanding or is a skeptic.",
+      "english_source": "carakaonline",
+      "english_alt": "The whole of suffering which cleaves to mind and body has ignorance for its basis and conversely all happiness is founded in clear scientific knowledge.\n\nHowever this very knowledge of mighty import is no illumination to those who are devoid of understanding, as is the orb of the sun to those who have lost their eye-sight.\nHere are the recapitulatory verses:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "84-85"
+        ],
+        "wisdomlib": [
+          "84",
+          "85"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 67
+    },
+    {
+      "passage_id": "sutrasthana_ch30_v086-089",
+      "pada": null,
+      "verse_start": 86,
+      "verse_end": 89,
+      "verse_label": "86-89",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nअर्थे दशमहामूलाः सञ्ज्ञा चासां यथा कृता।\nअयनान्ताः षडग्र्याश्च रूपं वेदविदां च यत्॥८६॥\nसप्तकश्चाष्टकश्चैव परिप्रश्नाः सनिर्णयाः।\nयथा वाच्यं यदर्थं च षड्विधाश्चैकदेशिकाः॥८७॥\nअर्थेदशमहामूले सर्वमेतत् प्रकाशितम्।\nसङ्ग्रहश्चायमध्यायस्तन्त्रस्यास्यैव केवलः॥८८॥\nयथा सुमनसां सूत्रं सङ्ग्रहार्थं विधीयते।\nसङ्ग्रहार्थं तथाऽर्थानामृषिणा सङ्ग्रहः कृतः॥८९॥",
+      "transliteration": "tatra ślōkāḥ-\narthē daśamahāmūlāḥ sañjñā cāsāṁ yathā kr̥tā।\nayanāntāḥ ṣaḍagryāśca rūpaṁ vēdavidāṁ ca yat॥86॥\nsaptakaścāṣṭakaścaiva paripraśnāḥ sanirṇayāḥ।\nyathā vācyaṁ yadarthaṁ ca ṣaḍvidhāścaikadēśikāḥ॥87॥\narthēdaśamahāmūlē sarvamētat prakāśitam।\nsaṅgrahaścāyamadhyāyastantrasyāsyaiva kēvalaḥ॥88॥\nyathā sumanasāṁ sūtraṁ saṅgrahārthaṁ vidhīyatē।\nsaṅgrahārthaṁ tathā'rthānāmr̥ṣiṇā saṅgrahaḥ kr̥taḥ॥89॥",
+      "transliteration_generated": false,
+      "english": "The nomenclature of the ten vessels attached to the heart (mahamula), the foremost ones among the six categories of regimen, the characteristic features of learned physicians, the eight kinds of questions along with their replies, methods for replying, their elaboration and six types of fraudulent physicians/quacks - all these have been described in this chapter on the \"Ten great vessels having their roots in the heart\". A summary of the entire treatise is given in this chapter. Just as flowers are strung into a garland with the help of a thread (sutra), so also are the topics/objects of the whole text are briefly woven here in the Sutra Sthana.",
+      "english_source": "carakaonline",
+      "english_alt": "The ten great-rooted vessels (dasha-mahamula) in the heart (artha); wherefore they are so designated; the six fore-most of their kind, ending with the path of salvation; the description of those who are learned in the science of medicine;\n\nthe seven-membered and the eight-membered catechisms together with their answers; how they are to be made use of and for what purpose; and the six kinds of pretenders\n\nAll this has been set forth in this chapter entitled \"The Ten Great-rooted Arteries.\" This chapter is in the nature of a brief compendium of the whole of this treatise.\n\nJust as a thread is used to string flowers together, so has this abstract been compiled by the sage for stringing together the various topics.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "86-89"
+        ],
+        "wisdomlib": [
+          "86",
+          "87",
+          "88",
+          "89"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 109
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "30",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थानेऽर्थेदशमहामूलीयो नाम त्रिंशोऽध्यायः॥३०॥\nअग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृतेइयताऽवधिना सर्वं सूत्रस्थानं समाप्यते",
+      "english": "Thus concludes the 30th chapter on the \"Ten Great Vessels having Their Roots in the Heart\" of the Sutra section of the work by Agnivesha as composed by Charak. Here ends the section on general principles of Ayurveda (Sutra Sthana) of Agnivesha's work as composed by Charak."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "90",
+      "sanskrit": null,
+      "english": "In the treatise compiled by Agnivesha and revised by Caraka, at this point ends the whole of the Section on General Principles."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "39",
+      "sanskrit": null,
+      "english": "Thus, in the Section on General Principles of the treatise compiled by Agnivesha and revised by Caraka, the thirtieth chapter entitled \"The Ten Great-rooted Arteries (Dasha-mahamula-daśa-mahāmūla)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 30,
+    "verses": 89,
+    "both_english": 30,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 30,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 3,
+    "words_english": 3916,
+    "words_english_alt": 4347
+  }
+}

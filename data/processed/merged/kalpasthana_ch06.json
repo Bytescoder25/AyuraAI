@@ -1,0 +1,293 @@
+{
+  "sthana": "Kalpasthana",
+  "sthana_number": 7,
+  "chapter_number": 6,
+  "chapter_slug": "kalpasthana_ch06",
+  "chapter_title_english": "Pharmaceutical preparations of Kritavedhana",
+  "chapter_title_english_alt": "The Pharmaceutics of Bitter Luffa (kritavedhana-kalpa)",
+  "chapter_title_sanskrit": "Kritavedhana Kalpa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Kritavedhana_Kalpa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083067.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Pharmaceutics of Bitter Luffa (kritavedhana-kalpa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083067.html",
+        "verses": 13
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "kalpasthana_ch06_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः कृतवेधनकल्पं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ kr̥tavēdhanakalpaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Kritavedhana Kalpa\" (Pharmaceutical preparations of kritavedhana). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Pharmaceutics of Bitter Luffa [kritavedhana-kalpa]'.\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "kalpasthana_ch06_v003-004",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 4,
+      "verse_label": "3-4",
+      "section": "Synonyms",
+      "sanskrit": "कृतवेधननामानि कल्पं चास्य निबोधत।\nक्ष्वेडः कोशातकी चोक्तं मृदङ्गफलमेव च॥३॥\nअत्यर्थकटुतीक्ष्णोष्णं गाढेष्विष्टं गदेषु च।\nकुष्ठपाण्ड्वामयप्लीहशोफगुल्मगरादिषु॥४॥",
+      "transliteration": "kr̥tavēdhananāmāni kalpaṁ cāsya nibōdhata।\nkṣvēḍaḥ kōśātakī cōktaṁ mr̥daṅgaphalamēva ca॥3॥\natyarthakaṭutīkṣṇōṣṇaṁ gāḍhēṣviṣṭaṁ gadēṣu ca।\nkuṣṭhapāṇḍvāmayaplīhaśōphagulmagarādiṣu॥4॥",
+      "transliteration_generated": false,
+      "english": "Now, listen about the synonyms and preparations of kritavedhana. Kshvetheda, koshataki and mridangaphala - these are the synonyms of kritavedhana.\n\nIt is intensely pungent, sharply acting and hot and is beneficial in deep seated diseases like kushtha, pandu (anemia), plihavriddhi (splenomegaly), shotha (swelling), gulma, visha (poisoning), etc.",
+      "english_source": "carakaonline",
+      "english_alt": "Learn the names and the pharmaceutics of bitter luffa [kritavedhana]. It is also called Kshveda [kṣveḍa], Koshataki [kośātakī] and Mridangaphala [mṛdaṅgaphala]. It is extremely pungent, acute and hot, and is recommended in deep-rooted conditions of dermatosis, anemia, splenic disorders, edema, Gulma and toxicosis\n\nPreparations of milk etc., as also of wine may be made of the flowers etc., of bitter luffa, as in the case of the drugs previously described.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3",
+          "4"
+        ],
+        "wisdomlib": [
+          "3-4",
+          "4½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 47
+    },
+    {
+      "passage_id": "kalpasthana_ch06_v005-007",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 7,
+      "verse_label": "5-7",
+      "section": "Various preparations",
+      "sanskrit": "क्षीरादि कुसुमादीनां सुरा चैतेषु पूर्ववत्।\nसुशुष्काणां तु जीर्णानामेकं द्वे वा यथाबलम्॥५॥\nकषायैर्मधुकादीनां नवभिः फलवत् पिबेत्।\nक्वाथयित्वा फलं तस्य पूत्वा लेहं निधापयेत्॥६॥\nकृतवेधनकल्कांशं फलाद्यर्धांशसंयुतम् ।\nपृथक् चारग्वधादीनां त्रयोदशभिरासुतम्॥७॥",
+      "transliteration": "kṣīrādi kusumādīnāṁ surā caitēṣu pūrvavat\nsuśuṣkāṇāṁ tu jīrṇānāmēkaṁ dvē vā yathābalam॥5॥\nkaṣāyairmadhukādīnāṁ navabhiḥ phalavat pibēt।\nkvāthayitvā phalaṁ tasya pūtvā lēhaṁ nidhāpayēt॥6॥\nkr̥tavēdhanakalkāṁśaṁ phalādyardhāṁśasaṁyutam ।\npr̥thak cāragvadhādīnāṁ trayōdaśabhirāsutam॥7॥",
+      "transliteration_generated": false,
+      "english": "Preparations of flower etc. in milk etc. and alcoholic extract should be made as before. One or two old and well dried fruit should be taken, according to strength, with decoction of nine madhukadi drugs as in context of madanphala (Catunaregum spinosa (Thunb.) Tiruv.).\n\nThe fruit after preparing its decoction should be strained and made into a linctus by adding paste of kritavedhana one part, phaladi drugs each one - half part and impregnated with decoction of thirteen aragvadhadi drugs separately.",
+      "english_source": "carakaonline",
+      "english_alt": "One or two of the dried aud crushed fruits of bitter luffa according to the strength of the patient, should he taken in any of the nine kinds of decoctions of liquorice and other drugs of its group as in the case of the emetic nut. Decocting the fruits of bitter luffa and straining the decoction, a linctus may be made by mixing in it one part of the paste of bitter luffa seeds and half part of the emetic nut and other drugs. Thirteen decoctions can be made by macerating the bitter luffa in each of the decoctions of the purging cassia and other drugs of its group.\n\nTen emulsions can be made by mixing bitter luffa [kritavedhana] with the powders of the roots of each of the ten milk-exuding trees of the silk cotton tree group.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5-6",
+          "7"
+        ],
+        "wisdomlib": [
+          "5-7",
+          "7½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 81
+    },
+    {
+      "passage_id": "kalpasthana_ch06_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Various preparations",
+      "sanskrit": "शाल्मलीमूलचूर्णानां पिच्छाभिर्दशभिस्तथा\nवर्तिक्रियाः षट् फलवत्, फलादीनां घृतं तथा॥८॥",
+      "transliteration": "śālmalīmūlacūrṇānāṁ picchābhirdaśabhistathā\nvartikriyāḥ ṣaṭ phalavat, phalādīnāṁ ghr̥taṁ tathā॥8॥",
+      "transliteration_generated": false,
+      "english": "Ten preparations are made with the slimy product obtained from the powder of shalmali (Salmalia malabarica Schott & Endl.) etc.\nSix caplets and ghrita (Clarified butter) with decoction of phaladi drugs should be prepared as in context of madanaphala (Catunaregum spinosa (Thunb.) Tiruv.).",
+      "english_source": "carakaonline",
+      "english_alt": "Six preparations of pills can be made as in the case of the emetic nut. A ghee-preparation can be made of its fruits etc., in the same manner.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.07,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "kalpasthana_ch06_v009-010",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 10,
+      "verse_label": "9-10",
+      "section": "Various preparations",
+      "sanskrit": "कोशातकानि पञ्चाशत् कोविदाररसे पचेत्।\nतं कषायं फलादीनां कल्कैर्लेहं पुनः पचेत्॥९॥\nक्ष्वेडस्य तत्र भागः स्याच्छेषाण्यर्धांशिकानि तु।\nकषायैः कोविदाराद्यैरेवं तत् कल्पयेत् पृथक्॥१०॥",
+      "transliteration": "kōśātakāni pañcāśat kōvidārarasē pacēt।\ntaṁ kaṣāyaṁ phalādīnāṁ kalkairlēhaṁ punaḥ pacēt॥9॥\nkṣvēḍasya tatra bhāgaḥ syācchēṣāṇyardhāṁśikāni tu।\nkaṣāyaiḥ kōvidārādyairēvaṁ tat kalpayēt pr̥thak॥10॥",
+      "transliteration_generated": false,
+      "english": "Fifty fruits of koshataki should be boiled in decoction of kovidara (Bauhinia purpurea Linn.). This decoction should be cooked again with the paste of phaladi drugs in order to make linctus. Koshataki one part and others each in one-half part should be there in.\nThis should be prepared separately with decoction of other kovidaradi drugs.",
+      "english_source": "carakaonline",
+      "english_alt": "Fifty fruits of bitter luffa should be cooked in the expressed juice of the variegated mountain ebony. That decoction should be cooked into a linctus with the paste of the emetic nut group of drugs in the ratio of one part of the paste of bitter luffa and half part of the other drugs. It may also be prepared separately with the decoctions of each of the drugs of the variegated mountain ebony group.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9-10"
+        ],
+        "wisdomlib": [
+          "9-10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 55
+    },
+    {
+      "passage_id": "kalpasthana_ch06_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Various preparations",
+      "sanskrit": "कषायेषु फलादीनामानूपं पिशितं पृथक्।\nकोशातक्या समं पक्त्वा रसं सलवणं पिबेत्॥११॥",
+      "transliteration": "kaṣāyēṣu phalādīnāmānūpaṁ piśitaṁ pr̥thak।\nkōśātakyā samaṁ paktvā rasaṁ salavaṇaṁ pibēt॥11॥",
+      "transliteration_generated": false,
+      "english": "In the decoction of phaladi drugs separately, meat of marshy animals should be cooked along with koshataki. This meat soup added with salt should be taken.",
+      "english_source": "carakaonline",
+      "english_alt": "The flesh of wet-land creatures along with equal part of bitter luffa, should be cooked in the decoction of each of the drugs of the emetic nut group and the juice of this fleshpreparation should be taken mixed with rock-salt.\n\nThe juice of bitter luffa cooked with the flesh of wet-land creatures equal in quantity to that of the emetic nut and other drugs and of long pepper may be taken as potion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11",
+          "11½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "kalpasthana_ch06_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Various preparations",
+      "sanskrit": "फलादिपिप्पलीतुल्यं तद्वत् क्ष्वेडरसं पिबेत्।१२।\nक्ष्वेडं कासी पिबेत् सिद्धं मिश्रमिक्षुरसेन च॥१२॥",
+      "transliteration": "phalādipippalītulyaṁ tadvat kṣvēḍarasaṁ pibēt ।\nkṣvēḍaṁ kāsī pibēt siddhaṁ miśramikṣurasēna ca॥12॥",
+      "transliteration_generated": false,
+      "english": "Similarly meat - soup prepared with koshataki and added with seeds of phaladi drugs may be taken. One suffering from cough should take koshataki mixed and cooked with sugarcane.",
+      "english_source": "carakaonline",
+      "english_alt": "A man afflicted with cough should take as potion, bitter luffa mixed and prepared with the juice of sugar-cane.\nHere are the two recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "kalpasthana_ch06_v013-014",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 14,
+      "verse_label": "13-14",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकौ-\nक्षीरे द्वौ द्वौ सुरा चैका क्वाथा द्वाविंशतिस्तथा।\nदश पिच्छा घृतं चैकं षट् च वर्तिक्रियाः शुभाः॥१३॥\nलेहेऽष्टौ सप्त मांसे च योग इक्षुरसेऽपरः।\nकृतवेधनकल्पेऽस्मिन् षष्टिर्योगाः प्रकीर्तिताः॥१४॥",
+      "transliteration": "tatra ślōkau-\nkṣīrē dvau dvau surā caikā kvāthā dvāviṁśatistathā।\ndaśa picchā ghr̥taṁ caikaṁ ṣaṭ ca vartikriyāḥ śubhāḥ॥13॥\nlēhē'ṣṭau sapta māṁsē ca yōga ikṣurasē'paraḥ।\nkr̥tavēdhanakalpē'smin ṣaṣṭiryōgāḥ prakīrtitāḥ॥14॥",
+      "transliteration_generated": false,
+      "english": "Now the summing up verses -\nFour preparations in milk, one in alcohol, twenty decoctions, ten slimy ones, one ghrita, six caplets, eight in linctus, seven in meat and one in sugarcane juice - thus total sixty formulations have been said in this chapter on pharmaceutical preparations of Kritavedhana.",
+      "english_source": "carakaonline",
+      "english_alt": "Four preparations in milk, one in wine, twenty-two preparations of decoctions, ten emulsion-preparations, one of ghee and six excellent preparations of pills, eight of linctus, seven of meat-juice and one preparation in sugar-cane juice-thus in all, sixty preparations of bitter luffa [kritavedhana] are described herein.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13-14"
+        ],
+        "wisdomlib": [
+          "13-14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 49
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "6",
+      "sanskrit": null,
+      "english": "Thus in the Section on Pharmaceutics in the treatise compiled by Agnivesha and revised by Caraka, the sixth chapter entitled 'The Pharmaceutics of the Bitter Luffa [kritavedhana-kalpa]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 8,
+    "verses": 14,
+    "both_english": 8,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 8,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 346,
+    "words_english_alt": 471
+  }
+}

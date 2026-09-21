@@ -1,0 +1,1372 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 6,
+  "chapter_slug": "sutrasthana_ch06",
+  "chapter_title_english": "Seasonal regimen of diet and lifestyle",
+  "chapter_title_english_alt": "The Seasonal Dietary and Regimen of Man (tasyashita)",
+  "chapter_title_sanskrit": "Tasyashiteeya Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Tasyashiteeya_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627516.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Seasonal Dietary and Regimen of Man (tasyashita)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627516.html",
+        "verses": 49
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch06_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": "The Regimen of Man",
+      "sanskrit": "अथातस्तस्याशितीयमध्यायं व्याख्यास्यामः॥१॥ इति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "Athātastasyāśitīyamadhyāyaṁ vyākhyāsyāmaḥ॥1॥ Iti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Tasyashiteeya\" (Seasonal regimen of diet and lifestyle). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"the Seasonal dietary and Regimen of Man (Tasyashita or Tasyashitiya-tasyāśita or tasyāśitīya).\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 17
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Benefits of following seasonal regimen",
+      "sanskrit": "तस्याशिताद्यादाहाराद्बलं वर्णश्च वर्धते।\nयस्यर्तुसात्म्यं विदितं चेष्टाहारव्यपाश्रयम्॥३॥",
+      "transliteration": "Tasyāśitādyādāhārādbalaṁ varṇaśca vardhatē।\nyasyartusātmyaṁ viditaṁ cēṣṭāhāravyapāśrayam॥3॥",
+      "transliteration_generated": false,
+      "english": "The vigor and complexion is promoted in a man who knows and follows seasonal dietary and lifestyle regimen. The dietary includes various types of food articles which are eatable(ashita), chewable (khadita), drinkable (pita) and lickable (lidha).",
+      "english_source": "carakaonline",
+      "english_alt": "The seasonal dietary and regimen (Tasyashita) practised by a man who knows the seasonal homologation with regard to behaviour and diet, promote his vigor and complexion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Six seasons according to (the position of the) Sun",
+      "sanskrit": "इह खलु संवत्सरं षडङ्गमृतुविभागेन विद्यात्।\nतत्रादित्यस्योदगयनमादानं च त्रीनृतूञ्छिशिरादीन् ग्रीष्मान्तान् व्यवस्येत्, वर्षादीन् पुनर्हेमन्तान्तान् दक्षिणायनं विसर्गं च॥४॥",
+      "transliteration": "Iha khalu saṁvatsaraṁ ṣaḍaṅgamr̥tuvibhāgēna vidyāt।\ntatrādityasyōdagayanamādānaṁ ca trīnr̥tūñchiśirādīn grīṣmāntān vyavasyēt, varṣādīn punarhēmantāntāndakṣiṇāyanaṁ visargaṁ ca॥4॥",
+      "transliteration_generated": false,
+      "english": "A year (samvatsara) is divided into six parts by seasons. Among them, when the Sun is in northward position to the Earth, that part of the year is called adana kala and includes three ritu starting from shishira, vasanta and grishma.\nWhen the Sun is in a position of southwards of the Earth, the period is called visarga kala and includes three ritu starting from varsha, sharad and hemanta. This segmentation of the year (by seasons) is for the purpose of swasthavritta (healthy regimen) in different seasons.",
+      "english_source": "carakaonline",
+      "english_alt": "Now the year, it should be known, consists of six parts when divided according to the seasons. From among these, the three seasons from the dewy season to the summer represent the suns northern course and his period of absorption; while the three seasons from the rains to the winter represent the sun's southern course and his period of liberation.\n\n(1) During the period of liberation, the prevailing winds are not marked by excessive dryness; it is otherwise with the period of absorption. During the former, the moon with unabated vigor aggrandizes the earth by surcharging it with her cool radiations and nourishes it constantly; therefore, the period of liberation is characterised by the predominance of the water element. On the other hand, the period of absorption is characterised by the predominance of the fire element.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4",
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 87
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Adana kala (the period with lesser strength) and visarga kala (the period with good strength)",
+      "sanskrit": "विसर्गे पुनर्वायवो नातिरूक्षाः प्रवान्ति, इतरे पुनरादाने; सोमश्चाव्याहतबलः शिशिराभिर्भाभिरापूरयञ्जगदाप्याययति शश्वत्, अतो विसर्गः सौम्यः।\nआदानं पुनराग्नेयं; तावेतावर्कवायू सोमश्च कालस्वभावमार्गपरिगृहीताः कालर्तुरसदोषदेहबलनिर्वृत्तिप्रत्ययभूताःसमुपदिश्यन्ते॥५॥",
+      "transliteration": "Visargē punarvāyavō nātirūkṣāḥ pravānti, itarē punarādānē; sōmaścāvyāhatabalaḥśiśirābhirbhābhirāpūrayañjagadāpyāyayati śaśvat, atō visargaḥ saumyaḥ।\nAdānaṁ punarāgnēyaṁ; tāvētāvarkavāyū sōmaśca kālasvabhāvamārgaparigr̥hītāḥkālarturasadōṣadēhabalanirvr̥ttipratyayabhūtāḥ samupadiśyantē॥5॥",
+      "transliteration_generated": false,
+      "english": "In visarga kala (period of emission) the wind is not as dry as it is in adana kala. In this visarga kala the power of moon is dominant (as it is nearer to the earth), and it continuously replenishes/delights the world with its cooling rays. Hence, visarga kala is inherently soothing (saumya).\nContrary to this, adana kala is inherently hot (agneya). The Sun, wind and the Moon all are governed by time, and the path they follow in a year is responsible for different variations of kala (time), ritu (seasons), rasa (tastes), dosha and deha bala (body strength).",
+      "english_source": "carakaonline",
+      "english_alt": "In this manner, the sun, the wind and the moon, governed by time as well as their own special natures and orbits, are spoken of as the causative factors of the manifestation of the periods, seasons, tastes, humors and bodily strength.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 98
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Effect of adana kala",
+      "sanskrit": "तत्र रविर्भाभिराददानो जगतः स्नेहं वायवस्तीव्ररूक्षाश्चोपशोषयन्तः शिशिरवसन्तग्रीष्मेषु\nयथाक्रमं रौक्ष्यमुत्पादयन्तो रूक्षान् रसांस्तिक्तकषायकटुकांश्चाभिवर्धयन्तो नृणां दौर्बल्यमावहन्ति॥६॥",
+      "transliteration": "Tatra ravirbhābhirādadānō jagataḥ snēhaṁ vāyavastīvrarūkṣāścōpaśōṣayantaḥ śiśiravasantagrīṣmēṣuyathākramaṁ raukṣyamutpādayantō rūkṣān rasāṁstiktakaṣāyakaṭukāṁścābhivardhayantō nr̥ṇāṁdaurbalyamāvahanti॥6॥",
+      "transliteration_generated": false,
+      "english": "In adana kala the Sun with its hot rays absorbs moisture from the environment. The excessively dry wind by virtue of its absorbing quality further causes dryness in shishira, vasanta, and grishma seasons progressively, leading to the predominance of tikta, kashaya, and katu rasa respectively and gradual increase of weakness in human beings during these three seasons.",
+      "english_source": "carakaonline",
+      "english_alt": "During the first period, the sun with his hot rays absorbs the moisture from the earth, and the piercing dry winds further dehydrate it; thus the sun and the winds, giving rise to progressive dryness and promoting the formation of the three dry tastes, bitter astringent and pungent respectively, lead to the gradual waning of strength in men.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 57
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Effect of visarga kala",
+      "sanskrit": "वर्षाशरद्धेमन्तेषु तु दक्षिणाभिमुखेऽर्के कालमार्गमेघवातवर्षाभिहतप्रतापे, शशिनि\nचाव्याहतबले, माहेन्द्रसलिलप्रशान्तसन्तापे जगति, अरूक्षा रसाः प्रवर्धन्तेऽम्ललवणमधुरा यथाक्रमं तत्र बलमुपचीयते नृणामिति॥७॥",
+      "transliteration": "Varṣāśaraddhēmantēṣu tu dakṣiṇābhimukhē'rkē kālamārgamēghavātavarṣābhihatapratāpē, śaśinicāvyāhatabalē, māhēndrasalilapraśāntasantāpē jagati, arūkṣā rasāḥ pravardhantē'mlalavaṇamadhurāyathākramaṁ tatra balamupacīyatē nr̥ṇāmiti॥7॥",
+      "transliteration_generated": false,
+      "english": "In varsha, sharad and hemanta ritu, the Sun is situated in southwards position and its heat slackens due to the effect of time, its position with respect to the Earth, clouds, wind and rain. The power of the Moon is predominant. Rainwater diminishes the heating effect of nature. All of these lead to the predominance of non-dry, amla (sour), lavana (salty), and madhura (sweet) rasa respectively and gradual increase of body strength in human beings during these three seasons.",
+      "english_source": "carakaonline",
+      "english_alt": "From the season of the rains to the autumn and the winter, however, the sun who has set his face to the south, being shorn of his glory by the cumulative influence of the period, orbit, clouds, winds and rains, the moon remaining undiminished in power, and the summer heat having been quenched with the descent of rain, the tastes sour, salt and sweet, increase in the given order. During this period, the strength of man waxes.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 79
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Seasonal variation in strength",
+      "sanskrit": "भवन्ति चात्र-\nआदावन्ते च दौर्बल्यं विसर्गादानयोर्नृणाम्।\nमध्ये मध्यबलं, त्वन्ते श्रेष्ठमग्रे च निर्दिशेत्॥८॥",
+      "transliteration": "Bhavanti cātra-\nādāvantē ca daurbalyaṁ visargādānayōrnr̥ṇām।\nmadhyē madhyabalaṁ, tvantē śrēṣṭhamagrē ca nirdiśēt॥8॥",
+      "transliteration_generated": false,
+      "english": "In the beginning of visarga kala and at the end of adana kala, human beings on the Earth experience weakness. In the middle of these two periods, humans possess medium strength. At the end of the visarga kala and at the beginning of adana kala the strength in human beings is maximum.",
+      "english_source": "carakaonline",
+      "english_alt": "In the beginning and the end of the sun's period of liberation and absorption respectively, the bodily vigor of men is at its lowest; in the middle of these periods, it is moderate; while, it should be known, that at the end of the former and the beginning of the latter period, the bodily vigor is at its highest,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 52
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Status of agni",
+      "sanskrit": "शीते शीतानिलस्पर्शसंरुद्धो बलिनां बली।\nपक्ता भवति हेमन्ते मात्राद्रव्यगुरुक्षमः॥९॥",
+      "transliteration": "śītē śītānilasparśasaṁruddhō balināṁ balī।\npaktā bhavati hēmantē mātrādravyagurukṣamaḥ॥9॥",
+      "transliteration_generated": false,
+      "english": "During sheeta kala (hemanta) due to the contact of cold wind, the agni (digestive power) of strong/healthy individuals gets trapped in the body (like in a closed chamber) and becomes strong or powerful enough to digest food that is inherently heavy and excess in quantity.",
+      "english_source": "carakaonline",
+      "english_alt": "In the cold season or winter, the gastric fire in strong men, hemmed in by the cold air. all rounds, becomes greatly enhanced and capable of digesting heavy food intake, both as regards measure and quality of the articles.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Status of agni",
+      "sanskrit": "स यदा नेन्धनं युक्तं लभते देहजं तदा।\nरसं हिनस्त्यतो वायुः शीतः शीते प्रकुप्यति॥१०॥",
+      "transliteration": "sa yadā nēndhanaṁ yuktaṁ labhatē dēhajaṁ tadā।\nrasaṁ hinastyatō vāyuḥ śītaḥ śītē prakupyati॥10॥",
+      "transliteration_generated": false,
+      "english": "If adequate food is not made available to the body, then this increased agni consumes/absorbs the rasa(the intrinsic fluids of the body). Vata having sheeta (cold) property gets vitiated in this cold season.",
+      "english_source": "carakaonline",
+      "english_alt": "If such a gastric fire does not get sufficient amount of fuel, then it consumes the bodyfluids and thus the vata, possessed of cold quality, is provoked in the cold season.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v011-012",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 12,
+      "verse_label": "11-12",
+      "section": "Diet and beverages in winter season",
+      "sanskrit": "तस्मात्तुषारसमये स्निग्धाम्ललवणान् रसान्।\nऔदकानूपमांसानां मेद्यानामुपयोजयेत्॥११॥\nबिलेशयानां मांसानि प्रसहानां भृतानि च।\nभक्षयेन्मदिरां शीधुं मधु चानुपिबेन्नरः॥१२॥",
+      "transliteration": "Tasmāttuṣārasamayē snigdhāmlalavaṇān rasān।\naudakānūpamāṁsānāṁ mēdyānāmupayōjayēt॥11॥\nbilēśayānāṁ māṁsāni prasahānāṁ bhr̥tāni ca।\nbhakṣayēnmadirāṁ śīdhuṁ madhu cānupibēnnaraḥ॥12॥",
+      "transliteration_generated": false,
+      "english": "In the period of snowfall, unctuous, sour and salty food items should be consumed predominantly. Meat of fatty, aquatic and marshy animals should be taken. Meat of burrowing animals and roasted meat of animals that eat by snatching the prey should be consumed and after that drinking of madira and sidhu type of wines and honey is advised.",
+      "english_source": "carakaonline",
+      "english_alt": "Hence in the season of the snows, i.e. winter, one should take unctuous, acid and salt juices of the flesh of fatty animals of the aquatic and wet land groups.\n\nOne should take the spit-roasted flesh of the burrowing and the tearer groups of animals, followed by a potion of madira and seedhu wines and honey.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11-12"
+        ],
+        "wisdomlib": [
+          "11",
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 58
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Diet and beverages in winter season",
+      "sanskrit": "गोरसानिक्षुविकृतीर्वसां तैलं नवौदनम्।\nहेमन्तेऽभ्यस्यतस्तोयमुष्णं चायुर्न हीयते॥१३॥",
+      "transliteration": "gōrasānikṣuvikr̥tīrvasāṁ tailaṁ navaudanam।\nhēmantē'bhyasyatastōyamuṣṇaṁ cāyurna hīyatē॥13॥",
+      "transliteration_generated": false,
+      "english": "A person who is habituated to consuming milk products, cane sugar products, fats and oils, new rice and warm water during hemanta ritu, never sees his lifespan decrease ( i.e. these help in prevention from early aging and diseases).",
+      "english_source": "carakaonline",
+      "english_alt": "One who uses habitually in winter milk, preparations. of sugarcane juice, animal fat, oil, new rice, and warm water, protects his life-span from diminution.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Lifestyle in winter season",
+      "sanskrit": "अभ्यङ्गोत्सादनं मूर्ध्नि तैलं जेन्ताकमातपम्।\nभजेद्भूमिगृहं चोष्णमुष्णं गर्भगृहं तथा॥१४॥",
+      "transliteration": "abhyaṅgōtsādanaṁ mūrdhni tailaṁ jēntākamātapam।\nbhajēdbhūmigr̥haṁ cōṣṇamuṣṇaṁ garbhagr̥haṁ tathā॥14॥",
+      "transliteration_generated": false,
+      "english": "In hemanta ritu,abhyanga (massage), utsadana (anointing), murdhni taila (applying oil on the head), fomentation by jentaka (a type of fomentation/sudation) method, sunbath, spending time in hot underground houses and warmer, inner rooms of the house is indicated.",
+      "english_source": "carakaonline",
+      "english_alt": "One should resort to inunction, oil massage, oil shampoo, hot house sudation, sun-baths, warm cellars and warm inner apartments in winter.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Lifestyle in winter season",
+      "sanskrit": "शीतेषु संवृतं सेव्यं यानं शयनमासनम्।\nप्रावाराजिनकौषेयप्रवेणीकुथकास्तृतम्॥१५॥",
+      "transliteration": "śītēṣu saṁvr̥taṁ sēvyaṁ yānaṁ śayanamāsanam।\nprāvārājinakauṣēyapravēṇīkuthakāstr̥tam॥15॥",
+      "transliteration_generated": false,
+      "english": "In winter season, vehicles, beds and seats should be well covered and spread over with thick quilts, deer or tiger skins, silken sheets, gunny-cloth sheets or blankets.",
+      "english_source": "carakaonline",
+      "english_alt": "In the cold season, one should have vehicles, beds and seats well covered, and seats with thick quilts and deer skin or tiger skin, silk sheet, gunny cloth sheets or with variegated blankets.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.76,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v016-017",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 17,
+      "verse_label": "16-17",
+      "section": "Guidelines for sexual health",
+      "sanskrit": "गुरूष्णवासा दिग्धाङ्गो गुरुणाऽगुरुणा सदा।\nशयने प्रमदां पीनां विशालोपचितस्तनीम्॥१६॥\nआलिङ्ग्यागुरुदिग्धाङ्गीं सुप्यात् समदमन्मथः।\nप्रकामं च निषेवेत मैथुनं शिशिरागमे॥१७॥",
+      "transliteration": "gurūṣṇavāsā digdhāṅgō guruṇā'guruṇā sadā।\nśayanē pramadāṁ pīnāṁ viśālōpacitastanīm॥16॥\nāliṅgyāgurudigdhāṅgīṁ supyāt samadamanmathaḥ।\nprakāmaṁ ca niṣēvēta maithunaṁ śiśirāgamē॥17॥",
+      "transliteration_generated": false,
+      "english": "In the winter season, one should always wear thick and warm clothes and the body should be anointed with thick paste of aguru (Aquilaria agallocha Roxb) (eagle-wood). A man who has strong passion should sleep in the bed at night embracing a healthy woman having well developed, plump breasts and herself anointed with the paste of aguru. One may indeed indulge in sexual intercourse up to full satisfaction.",
+      "english_source": "carakaonline",
+      "english_alt": "when winter begins, one should always wear warm and thick clothing and should have one's body anointed with thick paste of eagle wood. Lying in bed with a plump and passionate woman of broad and well-filled breasts, who has anointed herself with the paste of eagle-wood, one should, warmed up by aphrodisiac wines, spend the night in her embraces. In the season of winter, one may indeed indulge in sexual enjoyment to one's heart's content.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16-17"
+        ],
+        "wisdomlib": [
+          "16-17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.58,
+      "notes": [],
+      "word_count": 68
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Contra-indications in winter season",
+      "sanskrit": "वर्जयेदन्नपानानि वातलानि लघूनि च।\nप्रवातं प्रमिताहारमुदमन्थं हिमागमे॥१८॥",
+      "transliteration": "varjayēdannapānāni vātalāni laghūni ca।\npravātaṁ pramitāhāramudamanthaṁ himāgamē॥18॥",
+      "transliteration_generated": false,
+      "english": "At the advent of winter season intake of food and drinks that cause vata vitiation and inherently light to digest in property, (getting exposed to) strong winds, inadequate quantities of food, and intake of diluted gruel are contraindicated.",
+      "english_source": "carakaonline",
+      "english_alt": "On the advent of the cold season, one should give up eats and drinks that are light and provocative, of vata, and should avoid draughts, restricted diet and diluted demuilcent [demulcent?] drinks.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Characteristics of shishira ritu",
+      "sanskrit": "हेमन्तशिशिरौ तुल्यौ शिशिरेऽल्पं विशेषणम्।\nरौक्ष्यमादानजं शीतं मेघमारुतवर्षजम्॥१९॥",
+      "transliteration": "hēmantaśiśirau tulyau śiśirē'lpaṁ viśēṣaṇam।\nraukṣyamādānajaṁ śītaṁ mēghamārutavarṣajam॥19॥",
+      "transliteration_generated": false,
+      "english": "Hemanta and shishira seasons are almost similar in characteristics with some specific features in shishira ritu. In this season, due to the onset of adana kala, dryness increases and due to clouds, winds and rain, cold prevails.",
+      "english_source": "carakaonline",
+      "english_alt": "Winter and the dewy season are similar in nature; yet there is a slight distinguishing characteristic in the dewy season, namely, the dryness born of the sun's absorbing period and the cold born of clouds, wind and rain.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19-19½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v020-021",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 21,
+      "verse_label": "20-21",
+      "section": "Additional care in late winter season",
+      "sanskrit": "तस्माद्धैमन्तिकः सर्वः शिशिरे विधिरिष्यते।\nनिवातमुष्णं त्वधिकं शिशिरे गृहमाश्रयेत्॥२०॥\nकटुतिक्तकषायाणि वातलानि लघूनि च।\nवर्जयेदन्नपानानि शिशिरे शीतलानि च॥२१॥]",
+      "transliteration": "tasmāddhaimantikaḥ sarvaḥ śiśirē vidhiriṣyatē।\nnivātamuṣṇaṁ tvadhikaṁ śiśirē gr̥hamāśrayēt॥20॥\nkaṭutiktakaṣāyāṇi vātalāni laghūni ca।\nvarjayēdannapānāni śiśirē śītalāni ca॥21॥",
+      "transliteration_generated": false,
+      "english": "Therefore, the whole regimen advised for hemanta should also be followed in shishira ritu. In addition to that, one should specially stay in less windy and warm shelters (homes).\n\nIn the shishira season, food and drinks that are predominantly pungent, bitter and astringent in taste, vata vitiating, and inherently light to digest and cold in properties should be avoided.",
+      "english_source": "carakaonline",
+      "english_alt": "Therefore, the entire regimen prescribed in winter is to be observed in the dewy season as well. In fact, the rule as to residence in draughtless and warm apartments is to be observed even more stringently in the dewy season. One should avoid eats and drinks that are pungent, bitter, astringent, provocative of vata, light and cold.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20",
+          "21"
+        ],
+        "wisdomlib": [
+          "20-21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 59
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Status of agni in spring",
+      "sanskrit": "वसन्ते निचितः श्लेष्मा दिनकृद्भाभिरीरितः।\nकायाग्निं बाधते रोगांस्ततः प्रकुरुते बहून्॥२२॥",
+      "transliteration": "vasantē nicitaḥ ślēṣmā dinakr̥dbhābhirīritaḥ।\nkāyāgniṁ bādhatē rōgāṁstataḥ prakurutē bahūn॥22॥",
+      "transliteration_generated": false,
+      "english": "Shleshma accumulated in hemanta ritu gets liquefied by hot rays of the Sun in vasanta ritu, which in turn disturbs/decreases the digestive power and ultimately causes many diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "The accumulated kapha, getting liquefied by the hot rays of the sun in the spring, affects the body-heat and thus gives rise to many diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Indications and contra-indications in spring",
+      "sanskrit": "तस्माद्वसन्ते कर्माणि वमनादीनि कारयेत्।\nगुर्वम्लस्निग्धमधुरं दिवास्वप्नं च वर्जयेत्॥२३॥",
+      "transliteration": "tasmādvasantē karmāṇi vamanādīni kārayēt।\ngurvamlasnigdhamadhuraṁ divāsvapnaṁ ca varjayēt॥23॥",
+      "transliteration_generated": false,
+      "english": "Therefore in vasanta season the purification procedures like vamana ( therapeutic emesis) and others should be done. One should avoid heavy to digest, sour, unctuous and sweet food items and should not sleep during the daytime.",
+      "english_source": "carakaonline",
+      "english_alt": "Therefore, in the spring, purificatory procedures such as emesis ets., should be performed and one should avoid heavy, acid, unctuous and sweet articles, as also day sleep.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Indications and contra-indications in spring",
+      "sanskrit": "व्यायामोद्वर्तनं धूमं कवलग्रहमञ्जनम्।\nसुखाम्बुना शौचविधिं शीलयेत् कुसुमागमे॥२४॥",
+      "transliteration": "vyāyāmōdvartanaṁ dhūmaṁ kavalagrahamañjanam।\nsukhāmbunā śaucavidhiṁ śīlayēt kusumāgamē॥24॥",
+      "transliteration_generated": false,
+      "english": "In kusumagama kala (at the advent of spring) when flowers blossom (vasanta) one should regularly resort to physical exercise, dry massage, medicated smoking, gargling, and collyrium. Bathing and cleaning of excretory orifices should be done with lukewarm water.",
+      "english_source": "carakaonline",
+      "english_alt": "On the advent of the spring, one should resort to physical exercise, dry massage, smoking, gargles, collyrium and frequent ablutions with genially warm water.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.51,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Indications and contra-indications in spring",
+      "sanskrit": "चन्दनागुरुदिग्धाङ्गो यवगोधूमभोजनः।\nशारभं शाशमैणेयं मांसं लावकपिञ्जलम्॥२५॥",
+      "transliteration": "candanāgurudigdhāṅgō yavagōdhūmabhōjanaḥ।\nśārabhaṁ śāśamaiṇēyaṁ māṁsaṁ lāvakapiñjalam॥25॥",
+      "transliteration_generated": false,
+      "english": "A person should apply the paste of chandana (Santalum album Linn) and aguru (Aquilaria agallocha Roxb) (eagle-wood) on the body. One should take food made up of barley and wheat, meat of sharabha (wapiti), shasha (rabbit), ena (antelope), lava (common quail) and kapinjala (grey partridge).",
+      "english_source": "carakaonline",
+      "english_alt": "One should anoint one's body with sandal wood paste, eat a meal prepared of barley or wheat, flesh of wapiti, rabbit, Indian antelope, grey quail and grey partridge.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Indications and contra-indications in spring",
+      "sanskrit": "भक्षयेन्निर्गदं सीधुं पिबेन्माध्वीकमेव वा।\nवसन्तेऽनुभवेत् स्त्रीणां काननानां च यौवनम्॥२६॥",
+      "transliteration": "bhakṣayēnnirgadaṁ sīdhuṁ pibēnmādhvīkamēva vā।\nvasantē'nubhavēt strīṇāṁ kānanānāṁ ca yauvanam॥26॥",
+      "transliteration_generated": false,
+      "english": "One should drink clean alcoholic drinks like sidhu and madhvika (types of wine preparations) in vasanta and enjoy the youthfulness of women and of gardens.",
+      "english_source": "carakaonline",
+      "english_alt": "One should drink wholesome seedhu or honey wine and enjoy the youthful loveliness of women and the woods.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Effect of excess Sun-heat in summer",
+      "sanskrit": "मयूखैर्जगतः स्नेहं ग्रीष्मे पेपीयते रविः।\nस्वादु शीतं द्रवं स्निग्धमन्नपानं तदा हितम्॥२७॥",
+      "transliteration": "mayūkhairjagataḥ snēhaṁ grīṣmē pēpīyatē raviḥ।\nsvādu śītaṁ dravaṁ snigdhamannapānaṁ tadā hitam॥27॥",
+      "transliteration_generated": false,
+      "english": "In grishma ritu (summer season), the Sun, by its rays, excessively dries up the environment. So, in this season, food and drinks having sweet, cold, liquid and unctuous qualities are considered wholesome.",
+      "english_source": "carakaonline",
+      "english_alt": "In summer, the sun drinks up the unctuous element of the earth. During this season, therefore, foods and drinks that are sweet, cool, liquid, and unctuous are conducive to health.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v028-028",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_label": "28",
+      "section": "Diet and beverages in summer",
+      "sanskrit": "शीतं सशर्करं मन्थं जाङ्गलान्मृगपक्षिणः।\nघृतं पयः सशाल्यन्नं भजन् ग्रीष्मे न सीदति॥२८॥",
+      "transliteration": "śītaṁ saśarkaraṁ manthaṁ jāṅgalānmr̥gapakṣiṇaḥ।\nghr̥taṁ payaḥ saśālyannaṁ bhajan grīṣmē na sīdati॥28॥",
+      "transliteration_generated": false,
+      "english": "In summer season, any individual taking cold and sweet mantha (a type of liquid diet), meat of wild animals and birds, ghee and milk with shali rice (Oryza sativa Linn) does not become weak (i.e., does not suffer from diseases).",
+      "english_source": "carakaonline",
+      "english_alt": "By recourse to a diet of cold demulcent drink mixed with sugar, the flesh of animals and birds of the jangala group, ghee, milk and shali rice, one escapes the enervating effects of the season.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28"
+        ],
+        "wisdomlib": [
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v029-029",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 29,
+      "verse_label": "29",
+      "section": "Contra-indications in summer",
+      "sanskrit": "मद्यमल्पं न वा पेयमथवा सुबहूदकम्।\nलवणाम्लकटूष्णानि व्यायामं च विवर्जयेत् ॥२९॥",
+      "transliteration": "Madyamalpaṁ na vā pēyamathavā subahūdakam।\nlavaṇāmlakaṭūṣṇāni vyāyāmaṁ ca vivarjayēt ॥29॥",
+      "transliteration_generated": false,
+      "english": "Alcoholic beverages should be consumed in little quantities or should not be consumed at all, or if taken, should be diluted with plenty of water. One should not consume salty, sour, pungent and hot food, and physical exercise should be avoided.",
+      "english_source": "carakaonline",
+      "english_alt": "Little or.no wine should be drunk or it should be drunk diluted liberally-with water. One should, further, give up foods that are salt, sour pungent and hot, as also exercise.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29"
+        ],
+        "wisdomlib": [
+          "29"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v030-030",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 30,
+      "verse_label": "30",
+      "section": "Lifestyle in summer",
+      "sanskrit": "दिवा शीतगृहे निद्रां निशि चन्द्रांशुशीतले।\nभजेच्चन्दनदिग्धाङ्गः प्रवाते हर्म्यमस्तके॥३०॥",
+      "transliteration": "Divā śītagr̥hē nidrāṁ niśi candrāṁśuśītalē।\nbhajēccandanadigdhāṅgaḥ pravātē harmyamastakē॥30॥",
+      "transliteration_generated": false,
+      "english": "During daytime, one should sleep in a cool shelter and during night after applying the paste of chandana (Santalum album Linn) on the body sleep in the airy roof/terrace of the house which is cooled by the Moon-rays.",
+      "english_source": "carakaonline",
+      "english_alt": "Smearing oneself with sandal paste, one should court sleep by day in the cool apartment of the house, and, by night, on the terrace cooled by the rays of the moon and open to the breezes.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30"
+        ],
+        "wisdomlib": [
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v031-031",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_label": "31",
+      "section": "Lifestyle in summer",
+      "sanskrit": "व्यजनैः पाणिसंस्पर्शैश्चन्दनोदकशीतलैः।\nसेव्यमानो भजेदास्यां मुक्तामणिविभूषितः॥३१॥",
+      "transliteration": "Vyajanaiḥ pāṇisaṁsparśaiścandanōdakaśītalaiḥ।\nsēvyamānō bhajēdāsyāṁ muktāmaṇivibhūṣitaḥ॥31॥",
+      "transliteration_generated": false,
+      "english": "One should be seated on a surface decorated with pearl and gems and make use of a fan and touching by soft hands, both cooled with sandal water.",
+      "english_source": "carakaonline",
+      "english_alt": "Adorned with pearls and gems, one should seek the couch, being ministered to by the waving of fans and by the caresses of tender hands which are cool with sandal water.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31"
+        ],
+        "wisdomlib": [
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v032-032",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 32,
+      "verse_label": "32",
+      "section": "Lifestyle in summer",
+      "sanskrit": "काननानि च शीतानि जलानि कुसुमानि च।\nग्रीष्मकाले निषेवेत मैथुनाद्विरतो नरः॥३२॥",
+      "transliteration": "Kānanāni ca śītāni jalāni kusumāni ca।\ngrīṣmakālē niṣēvēta maithunādviratō naraḥ॥32॥",
+      "transliteration_generated": false,
+      "english": "In Summer, one should enjoy the coolness of gardens, cold water and flowers, and should abstain from sexual intercourse.",
+      "english_source": "carakaonline",
+      "english_alt": "In the summer season, one should abstain from sexual intercourse, and seek the coolness of the woods, waters and flowers.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32"
+        ],
+        "wisdomlib": [
+          "32"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.6,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v033-033",
+      "pada": null,
+      "verse_start": 33,
+      "verse_end": 33,
+      "verse_label": "33",
+      "section": "Status of agni in rainy season",
+      "sanskrit": "आदानदुर्बले देहे पक्ता भवति दुर्बलः।\nस वर्षास्वनिलादीनां दूषणैर्बाध्यते पुनः॥३३॥",
+      "transliteration": "ādānadurbalē dēhē paktā bhavati durbalaḥ।\nsa varṣāsvanilādīnāṁ dūṣaṇairbādhyatē punaḥ॥33॥",
+      "transliteration_generated": false,
+      "english": "In a weak body, during the period of dehydration, agni is also weak, and deteriorates further due to vitiated vata and other dosha during rainy season.",
+      "english_source": "carakaonline",
+      "english_alt": "In the body that has been impoverished, by. the effects of the sun during his period of absorption, the digestive power too grows weak. On the advent of the rainy season, the digestive power readily succumbs to the morbid effects of vata and other humors.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "33"
+        ],
+        "wisdomlib": [
+          "33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v034-034",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 34,
+      "verse_label": "34",
+      "section": "Status of agni in rainy season",
+      "sanskrit": "भूबाष्पान्मेघनिस्यन्दात् पाकादम्लाज्जलस्य च।\nवर्षास्वग्निबले क्षीणे कुप्यन्ति पवनादयः॥३४॥",
+      "transliteration": "bhūbāṣpānmēghanisyandāt pākādamlājjalasya ca।\nvarṣāsvagnibalē kṣīṇē kupyanti pavanādayaḥ॥34॥",
+      "transliteration_generated": false,
+      "english": "In this season, due to evaporating vapors from the Earth, rainfall and acidic transformation of water, the agni is weakened, thus leading to the further vitiation of vata and other dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "The humors in their turn, finding the strength of the gastric fire weakened, get provoked aided by the effects of moist-hot exhalations from the earth, the precipitation of the rains and the tendency to acidity in water that occurs in the rainy season. Accordingly, the general rule, that is. laid down for the rainy season is moderation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34"
+        ],
+        "wisdomlib": [
+          "34-34½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v035-036",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 36,
+      "verse_label": "35-36",
+      "section": "Indications and contra-indications in rainy season",
+      "sanskrit": "तस्मात् साधारणः सर्वो विधिर्वर्षासु शस्यते।\nउदमन्थं दिवास्वप्नमवश्यायं नदीजलम्॥३५॥\nव्यायाममातपं चैव व्यवायं चात्र वर्जयेत्।\nपानभोजनसंस्कारान् प्रायः क्षौद्रान्वितान् भजेत्॥३६॥",
+      "transliteration": "tasmāt sādhāraṇaḥ sarvō vidhirvarṣāsu śasyatē।\nudamanthaṁ divāsvapnamavaśyāyaṁ nadījalam॥35॥\nvyāyāmamātapaṁ caiva vyavāyaṁ cātra varjayēt।\npānabhōjanasaṁskārān prāyaḥ kṣaudrānvitān bhajēt॥36॥",
+      "transliteration_generated": false,
+      "english": "Hence, in rainy season all basic rules regarding diet and lifestyle are advised to balance all three dosha. One should avoid diluted mantha(excess liquid diet), sleeping during the day, exposure to dew, river water, physical exercise, sun rays and sexual intercourse in this season.\nOne should use food and drinks mostly added with honey in small quantity to pacify the kleda (moisture) of rainy season.",
+      "english_source": "carakaonline",
+      "english_alt": "One should, in particular, avoid watery demulcent drink, daysleep, frosts, river-water, exercise, sun and sexual intercourse during this season. One should, as a rule, take foods and drinks that are well seasoned, iu combination with honey.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35-36"
+        ],
+        "wisdomlib": [
+          "35-36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 65
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v037-037",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 37,
+      "verse_label": "37",
+      "section": "Specific diet in rainy season",
+      "sanskrit": "व्यक्ताम्ललवणस्नेहं वातवर्षाकुलेऽहनि।\nविशेषशीते भोक्तव्यं वर्षास्वनिलशान्तये॥३७॥",
+      "transliteration": "vyaktāmlalavaṇasnēhaṁ vātavarṣākulē'hani।\nviśēṣaśītē bhōktavyaṁ varṣāsvanilaśāntayē॥37॥",
+      "transliteration_generated": false,
+      "english": "In the rainy season when the days are cooler due to wind and rain, one should predominantly take sour, salty and unctuous food to alleviate vata.",
+      "english_source": "carakaonline",
+      "english_alt": "On very cold days marked by stormy winds and rain, one should, even in the rainy season, take unctuous articles with pronounced acid and salt tastes, for the sake of alleviating vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37"
+        ],
+        "wisdomlib": [
+          "37"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v038-038",
+      "pada": null,
+      "verse_start": 38,
+      "verse_end": 38,
+      "verse_label": "38",
+      "section": "Specific diet in rainy season",
+      "sanskrit": "अग्निसंरक्षणवता यवगोधूमशालयः।\nपुराणा जाङ्गलैर्मांसैर्भोज्या यूषैश्च संस्कृतैः॥३८॥",
+      "transliteration": "agnisaṁrakṣaṇavatā yavagōdhūmaśālayaḥ।\npurāṇā jāṅgalairmāṁsairbhōjyā yūṣaiśca saṁskr̥taiḥ॥38॥",
+      "transliteration_generated": false,
+      "english": "A person taking care of his agni should consume old barley; wheat and shali rice (Oryza sativa Linn) along with meat of wild animals and processed soup.",
+      "english_source": "carakaonline",
+      "english_alt": "Taking care to preserve one's gastric fire, one should take old barley, wheat and shali-rice together with the flesh and well-seasoned soups of the jangala-group of animals.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "38"
+        ],
+        "wisdomlib": [
+          "38"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v039-039",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 39,
+      "verse_label": "39",
+      "section": "Specific diet in rainy season",
+      "sanskrit": "पिबेत् क्षौद्रान्वितं चाल्पं माध्वीकारिष्टमम्बु वा।\nमाहेन्द्रं तप्तशीतं वा कौपं सारसमेव वा॥३९॥",
+      "transliteration": "pibēt kṣaudrānvitaṁ cālpaṁ mādhvīkāriṣṭamambu vā।\nmāhēndraṁ taptaśītaṁ vā kaupaṁ sārasamēva vā॥39॥",
+      "transliteration_generated": false,
+      "english": "Whenever madhvika or other fermented liquors and water are consumed, they should be mixed with a little amount of honey. Rain water or water from wells or ponds should be properly boiled and cooled.",
+      "english_source": "carakaonline",
+      "english_alt": "One should drink, mixed with honey, a small measure of decocted honey-wine or rain-water, well-water or lake-water that has been boiled and cooled.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39"
+        ],
+        "wisdomlib": [
+          "39"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v040-040",
+      "pada": null,
+      "verse_start": 40,
+      "verse_end": 40,
+      "verse_label": "40",
+      "section": "Lifestyle in rainy season",
+      "sanskrit": "प्रघर्षोद्वर्तनस्नानगन्धमाल्यपरो भवेत्।\nलघुशुद्धाम्बरः स्थानं भजेदक्लेदि वार्षिकम्॥४०॥",
+      "transliteration": "pragharṣōdvartanasnānagandhamālyaparō bhavēt।\nlaghuśuddhāmbaraḥ sthānaṁ bhajēdaklēdi vārṣikam॥40॥",
+      "transliteration_generated": false,
+      "english": "In the rainy season, one should practice pragharsha (friction massage), udwartana (dry massage), snana (bath), use of fragrance, garlands, wearing light and clean clothes and should reside in the place which is free from humidity.",
+      "english_source": "carakaonline",
+      "english_alt": "In the rains, one should have recourse to friction-massage, dry massage, bathing, wearing of perfumes and garlands, light and clean habiliments, residing in the rain-house i.e., house designed for residing in the rains free from damp.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "40"
+        ],
+        "wisdomlib": [
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v041-041",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 41,
+      "verse_label": "41",
+      "section": "Status of pitta dosha in autumn season",
+      "sanskrit": "वर्षाशीतोचिताङ्गानां सहसैवार्करश्मिभिः।\nतप्तानामाचितं पित्तं प्रायः शरदि कुप्यति॥४१॥",
+      "transliteration": "varṣāśītōcitāṅgānāṁ sahasaivārkaraśmibhiḥ।\ntaptānāmācitaṁ pittaṁ prāyaḥ śaradi kupyati॥41॥",
+      "transliteration_generated": false,
+      "english": "When a body habituated to cold and rain is suddenly subjected to the heat of sun-rays in the sharada (autumn) season, the accumulated pitta dosha in the body often gets aggravated.",
+      "english_source": "carakaonline",
+      "english_alt": "When the body which has become habituated to the cold of the rains, is suddenly heated by the rays of the sun in the autumn, the accumulated pitta in the body is generally provoked.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41"
+        ],
+        "wisdomlib": [
+          "41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.54,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v042-042",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 42,
+      "verse_label": "42",
+      "section": "Specific diet for pacification of pitta dosha",
+      "sanskrit": "तत्रान्नपानं मधुरं लघु शीतं सतिक्तकम्।\nपित्तप्रशमनं सेव्यं मात्रया सुप्रकाङ्क्षितैः॥४२॥",
+      "transliteration": "tatrānnapānaṁ madhuraṁ laghu śītaṁ satiktakam।\npittapraśamanaṁ sēvyaṁ mātrayā suprakāṅkṣitaiḥ॥42॥",
+      "transliteration_generated": false,
+      "english": "In this season food and drinks predominantly of sweet, light, cold and slightly bitter qualities and having pitta alleviating properties should be taken in proper quantity, only when there is good appetite.",
+      "english_source": "carakaonline",
+      "english_alt": "In this season one should partake of eats and drinks that are sweet, light, cooling, slightly bitter, and curative of pitta, in due dose and when really, hungry.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42"
+        ],
+        "wisdomlib": [
+          "42"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v043-043",
+      "pada": null,
+      "verse_start": 43,
+      "verse_end": 43,
+      "verse_label": "43",
+      "section": "Specific diet for pacification of pitta dosha",
+      "sanskrit": "लावान् कपिञ्जलानेणानुरभ्राञ्छरभान् शशान्।\nशालीन् सयवगोधूमान् सेव्यानाहुर्घनात्यये॥४३॥",
+      "transliteration": "lāvān kapiñjalānēṇānurabhrāñcharabhān śaśān।\nśālīn sayavagōdhūmān sēvyānāhurghanātyayē॥43॥",
+      "transliteration_generated": false,
+      "english": "In ghanatyaya (sharada ritu), the meat of lava (common quail), kapinjala (grey partridge), ena (antelope), urabhra (sheep), sharabha (wapiti) and shasha (rabbit), shali rice (Oryza sativa Linn), barley and wheat should be taken.",
+      "english_source": "carakaonline",
+      "english_alt": "In the beginning of the autumn, one should take the flesh of grey quail, grey partridge, black buck, wild sheep, wapiti and hare, shali rice, barley and wheat.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "43"
+        ],
+        "wisdomlib": [
+          "43"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v044-044",
+      "pada": null,
+      "verse_start": 44,
+      "verse_end": 44,
+      "verse_label": "44",
+      "section": "Specific diet for pacification of pitta dosha",
+      "sanskrit": "तिक्तस्य सर्पिषः पानं विरेको रक्तमोक्षणम्।\nधाराधरात्यये कार्यमातपस्य च वर्जनम्॥४४॥",
+      "transliteration": "tiktasya sarpiṣaḥ pānaṁ virēkō raktamōkṣaṇam।\ndhārādharātyayē kāryamātapasya ca varjanam॥44॥",
+      "transliteration_generated": false,
+      "english": "In sharada, whenever the rain clouds disappear, the intake of tikta ghee (ghee medicated with bitter items), use of purgatives, and blood-letting are indicated.",
+      "english_source": "carakaonline",
+      "english_alt": "When the rain clouds have disappeared, one should resort to a potion of ghee medicated with bitter articles, to purgation and to depletion of blood, and one should avoid exposure to the sun.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "44"
+        ],
+        "wisdomlib": [
+          "44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v045-045",
+      "pada": null,
+      "verse_start": 45,
+      "verse_end": 45,
+      "verse_label": "45",
+      "section": "Contra-indications in autumn season",
+      "sanskrit": "वसां तैलमवश्यायमौदकानूपमामिषम्।\nक्षारं दधि दिवास्वप्नं प्राग्वातं चात्र वर्जयेत्॥४५॥",
+      "transliteration": "vasāṁ tailamavaśyāyamaudakānūpamāmiṣam।\nkṣāraṁ dadhi divāsvapnaṁ prāgvātaṁ cātra varjayēt॥45॥",
+      "transliteration_generated": false,
+      "english": "In this season exposure to Sun, intake of muscle fats and oils, exposure to dew, meat of aquatic and marshy animals, alkaline preparations, and curd are contraindicated. One should not sleep during daytime and restrict exposure to easterly wind.",
+      "english_source": "carakaonline",
+      "english_alt": "One should avoid, in this season animal fats, oils, exposure to frosts, flesh of aquatic and wet land animals, alkalis, curds, day-sleep and easterly winds.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "45"
+        ],
+        "wisdomlib": [
+          "45"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v046-047",
+      "pada": null,
+      "verse_start": 46,
+      "verse_end": 47,
+      "verse_label": "46-47",
+      "section": "Hamsodaka (pure water)",
+      "sanskrit": "दिवा सूर्यांशुसन्तप्तं निशि चन्द्रांशुशीतलम्।\nकालेन पक्वं निर्दोषमगस्त्येनाविषीकृतम्॥४६॥\nहंसोदकमिति ख्यातं शारदं विमलं शुचि।\nस्नानपानावगाहेषु हितमम्बु यथाऽमृतम् ॥४७।",
+      "transliteration": "Divā sūryāṁśusantaptaṁ niśi candrāṁśuśītalam।\nkālēna pakvaṁ nirdōṣamagastyēnāviṣīkr̥tam॥46॥\nhaṁsōdakamiti khyātaṁ śāradaṁ vimalaṁ śuci।\nsnānapānāvagāhēṣu hitamambu yathā'mr̥tam ॥47॥",
+      "transliteration_generated": false,
+      "english": "Water naturally heated with sunrays during daytime and cooled with moon rays during night, well purified by the course of time and detoxified by the effects of Agastya (the star Canopus) is called Hamsodaka.This is available during sharada and is clean and clear. This water is beneficial as nectar when used for the purpose of bathing and drinking.",
+      "english_source": "carakaonline",
+      "english_alt": "The water of the autumn which is well heated by the rays of the sun during the day and well cooled by the rays of the moon by night, ripened and freed from impurities by the course of Time and detoxicated by the radiations of the star Agastya (Canopus), and which is clear and pure, is called Hamsodaka i.e. pure water which is beloved of the swans. This autumnal water is crystal clear and clean, and the use of this water for bathing, drinking or immersion is as beneficial to the body as ambrosia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "46-47"
+        ],
+        "wisdomlib": [
+          "46-47"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.62,
+      "notes": [],
+      "word_count": 58
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v048-048",
+      "pada": null,
+      "verse_start": 48,
+      "verse_end": 48,
+      "verse_label": "48",
+      "section": "Lifestyle during autumn season",
+      "sanskrit": "शारदानि च माल्यानि वासांसि विमलानि च।\nशरत्काले प्रशस्यन्ते प्रदोषे चेन्दुरश्मयः॥४८॥",
+      "transliteration": "śāradāni ca mālyāni vāsāṁsi vimalāni ca।\nśaratkālē praśasyantē pradōṣē cēnduraśmayaḥ॥48॥",
+      "transliteration_generated": false,
+      "english": "In sharada ritu, garlands of seasonal flowers, clean clothes (apparels), and exposure to moon-rays in early nights are very beneficial.",
+      "english_source": "carakaonline",
+      "english_alt": "Garlands of autumnal flowers, spotless garments and exposure to moonlight in the early part of the night are recommended in the autumnal season.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "48"
+        ],
+        "wisdomlib": [
+          "48"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v049-049",
+      "pada": null,
+      "verse_start": 49,
+      "verse_end": 49,
+      "verse_label": "49",
+      "section": "Okasatmya(acquired adaptation or habituation)",
+      "sanskrit": "इत्युक्तमृतुसात्म्यं यच्चेष्टाहारव्यपाश्रयम्।\nउपशेते यदौचित्यादोकःसात्म्यं तदुच्यते॥४९॥",
+      "transliteration": "ityuktamr̥tusātmyaṁ yaccēṣṭāhāravyapāśrayam।\nupaśētē yadaucityādōkaḥsātmyaṁtaducyatē॥49॥",
+      "transliteration_generated": false,
+      "english": "In this way, we discussed about seasonal adaptations with respect to activities and diet.\nIf any diet and lifestyle become suitable to the body by its regular/habitual use then it is called okasatmya (acquired adaptation or habituation).",
+      "english_source": "carakaonline",
+      "english_alt": "Thus has been described the seasonal homologation with reference to behaviour and diet. That which becomes homologatory by habitual use is said to be \"acquired homologation.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "49"
+        ],
+        "wisdomlib": [
+          "49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v050-050",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 50,
+      "verse_label": "50",
+      "section": "Okasatmya(acquired adaptation or habituation)",
+      "sanskrit": "देशानामामयानां च विपरीतगुणं गुणैः।\nसात्म्यमिच्छन्ति सात्म्यज्ञाश्चेष्टितं चाद्यमेव च॥५०॥",
+      "transliteration": "dēśānāmāmayānāṁ ca viparītaguṇaṁ guṇaiḥ।\nsātmyamicchanti sātmyajñāścēṣṭitaṁ cādyamēva ca॥50॥",
+      "transliteration_generated": false,
+      "english": "Experts of the principles of satmya (adaptation) consider that diet and lifestyle opposite to the qualities of the habitat of the individual and of the causative factors of the diseases prevalent in the location, can be adapted to (preserve health).",
+      "english_source": "carakaonline",
+      "english_alt": "The knowers of the principles of homologation consider it desirable to acquire homologation regarding food and behaviour to things which are antagonistic to the characteristics of the country and the causative factors of the diseases prevalent there.\nHere is the recapitulatory verse:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50"
+        ],
+        "wisdomlib": [
+          "50"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "sutrasthana_ch06_v051-051",
+      "pada": null,
+      "verse_start": 51,
+      "verse_end": 51,
+      "verse_label": "51",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nऋतावृतौ नृभिः सेव्यमसेव्यं यच्च किञ्चन।\nतस्याशितीये निर्दिष्टं हेतुमत् सात्म्यमेव च॥५१॥",
+      "transliteration": "tatra ślōkaḥ-\nRtāvr̥tau nr̥bhiḥ sēvyamasēvyaṁ yacca kiñcana।\ntasyāśitīyē nirdiṣṭaṁ hētumat sātmyamēva ca॥51॥",
+      "transliteration_generated": false,
+      "english": "There is the verse:\nIn this chapter of seasonal regimen of diet and lifestyle, general principles with respect to dietary habits and activities suitable to specific seasons, along with the principles of satmya (adaptation) have been described.",
+      "english_source": "carakaonline",
+      "english_alt": "In this chapter entitled \"The seasonal Dietary of Man,\" has been explained with reasons, what should be and what should not be used by a man in each season, as also the principle of homologation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "51"
+        ],
+        "wisdomlib": [
+          "51"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 37
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "6",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने तस्याशितीयो नाम षष्ठोऽध्यायः॥६॥",
+      "english": "Thus the sixth chapter entitled Tasyashiteeya (Seasonal regimen of diet and lifestyle) of Sutra Sthana is completed, in the treatise compiled by Agnivesha and revised by Charak."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "6",
+      "sanskrit": null,
+      "english": "Thus, in the section on General Principles in the treatise compiled by Agnivesha and revised by Caraka, the sixth chapter entitled \"The Seasonal Dietary and Regimen of Man (Tasyashitiya or Tasyashitiya-tasyāśita or tasyāśitīya)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 45,
+    "verses": 51,
+    "both_english": 45,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 45,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 1832,
+    "words_english_alt": 1755
+  }
+}

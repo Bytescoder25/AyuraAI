@@ -1,0 +1,2210 @@
+{
+  "sthana": "Chikitsasthana",
+  "sthana_number": 6,
+  "chapter_number": 29,
+  "chapter_slug": "chikitsasthana_ch29",
+  "chapter_title_english": "Management of diseases involving vata and rakta",
+  "chapter_title_english_alt": "The therapeutics of Rheumatic Conditions (vata-shonita-cikitsa)",
+  "chapter_title_sanskrit": "Vatarakta Chikitsa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Vatarakta_Chikitsa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083058.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The therapeutics of Rheumatic Conditions (vata-shonita-cikitsa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083058.html",
+        "verses": 103
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "chikitsasthana_ch29_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो वातशोणितचिकित्सितं व्याख्यास्यामः ॥१॥\nइति ह स्माह भगवानात्रेयः ॥२॥",
+      "transliteration": "athātō vātaśōṇitacikitsitaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Vatashonita (or vatarakta) Chikitsa\" (Management of diseases involving vata and rakta). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Therapeutics of Rheumatic Conditions [vātaśoṇita-vata-shonita-cikitsa]\".\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v003-004",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 4,
+      "verse_label": "3-4",
+      "section": "Agnivesha's query",
+      "sanskrit": "हुताग्निहोत्रमासीनमृषिमध्येपुनर्वसुम् ।\nपृष्टवान् गुरुमेकाग्रमग्निवेशोऽग्निवर्चसम् ॥३॥\nअग्निमारुततुल्यस्य संसर्गस्यानिलासृजोः ।\nहेतुलक्षणभैषज्यान्यथास्मै गुरुरब्रवीत् ॥४॥",
+      "transliteration": "hutāgnihōtramāsīnamr̥ṣimadhyē punarvasum।\npr̥ṣṭavān gurumēkāgramagnivēśō'gnivarcasam॥3॥\nagnimārutatulyasya saṁsargasyānilāsr̥jōḥ।\nhētulakṣaṇabhaiṣajyānyathāsmai gururabravīt॥4॥",
+      "transliteration_generated": false,
+      "english": "After finishing his daily worship and yagna (religious sacrifice), Punarvasu was sitting admidst the sages.\nThen with concentrated mind, looking like a flame of fire, Agnivesha asked him, \"Sir, please explain the etiology, symptomatology and treatment of disease (vatashonita) which is a combination of vata and rakta, and is like that of fire and wind. The teacher (Punarvasu) explained.",
+      "english_source": "carakaonline",
+      "english_alt": "Agnivesha addressed the master, Punarvasu, who was glowing like fire and was seated in an attentive mood amidst the sages, after completing his daily sacrificial rites, and requested him to explain the etiology, signs and symptoms and the therapeutics of the condition of pathological association of Vata with the blood, a combination like that of the fire and the wind. The master answering him spoke thus:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-4"
+        ],
+        "wisdomlib": [
+          "3-4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 59
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v005-011",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 11,
+      "verse_label": "5-11",
+      "section": "Etiological factors",
+      "sanskrit": "लवणाम्लकटुक्षारस्निग्धोष्णाजीर्णभोजनैः ।\nक्लिन्नशुष्काम्बुजानूपमांसपिण्याकमूलकैः ॥५॥\nकुलत्थमाषनिष्पावशाकादिपललेक्षुभिः ।\nदध्यारनालसौवीरशुक्ततक्रसुरासवैः ॥६॥\nविरुद्धाध्यशनक्रोधदिवास्वप्नप्रजागरैः ।\nप्रायशः सुकुमाराणां मिष्टान्नसुखभोजिनाम् ॥७॥\nअचङ्क्रमणशीलानां कुप्यते वातशोणितम् ।\nअभिघातादशुद्ध्या च प्रदुष्टे शोणिते नृणाम् ॥८॥\nकषायकटुतिक्ताल्परूक्षाहारादभोजनात् ।\nहयोष्ट्रयानयानाम्बुक्रीडाप्लवनलङ्घनैः ॥९॥\nउष्णे चात्यध्ववैषम्याद्व्यवायाद्वेगनिग्रहात् ।\nवायुर्विवृद्धो वृद्धेन रक्तेनावारितः पथि ॥१०॥\nकृत्स्नं सन्दूषयेद्रक्तं तज्ज्ञेयं वातशोणितम् ।\nखुडं वातबलासाख्यमाढ्यवातं च नामभिः ॥११॥",
+      "transliteration": "lavaṇāmlakaṭukṣārasnigdhōṣṇājīrṇabhōjanaiḥ।\nklinnaśuṣkāmbujānūpamāṁsapiṇyākamūlakaiḥ॥5॥\nkulatthamāṣaniṣpāvaśākādipalalēkṣubhiḥ।\ndadhyāranālasauvīraśuktatakrasurāsavaiḥ॥6॥\nviruddhādhyaśanakrōdhadivāsvapnaprajāgaraiḥ।\nprāyaśaḥ sukumārāṇāṁ miṣṭānnasukhabhōjinām ॥7॥\nacaṅkramaṇaśīlānāṁ kupyatē vātaśōṇitam।\nabhighātādaśuddhyā ca praduṣṭē śōṇitē nr̥ṇām॥8॥\nkaṣāyakaṭutiktālparūkṣāhārādabhōjanāt।\nhayōṣṭrayānayānāmbukrīḍāplavanalaṅghanaiḥ ॥9॥\nuṣṇē cātyadhvavaiṣamyādvyavāyādvēganigrahāt ।\nvāyurvivr̥ddhō vr̥ddhēna raktēnāvāritaḥ pathi॥10॥\nkr̥tsnaṁ sandūṣayēdraktaṁ tajjñēyaṁ vātaśōṇitam।\nkhuḍaṁ vātabalāsākhyamāḍhyavātaṁ ca nāmabhiḥ॥11॥",
+      "transliteration_generated": false,
+      "english": "Excess intake of salty, sour, pungent, alkalies and fatty substances, hot food, consumption of rotten and dried flesh, fleshes of aquatic animals like fish, animals living in the area where there are dense forest and heavy rainfall, cake of oil seeds after extraction of oil (pindyaka), radish (Raphanus sativus), red gram, black gram, green vegetables, palala (grated flesh), sugarcane, curd, sour gruel, sauvira and shukta (vinegar), butter milk, sura and asava (alcohol and medicinal preparations having high concentration of alcohol), intake of food inspite of indigestion (ajirna), incompatible food (viruddhahara), eating food before proper digestion of previous one (adhyashana), anger, sleeping in daytime and vigil during the night; in general the delicate persons who are indulged in sweet and delicious food substances and are not in habit of physical activities, the vata and shonita vitiates.\nDue to injuries, not purifying the body (by shodhana karma) and indulged in consuming astringent, pungent, bitter, ruksha food items (grains of low nutritional content), starvation, traveling by horses, camels and carts, sporting in water, jumping, leaping, excessive walking in hot season, excessive sexual intercourse and suppression of natural urges are responsible for vitiation of vata.\nDue to etiological factors described earlier and obstruction in passage by vitiated rakta the vata aggravates, which again vitiates the rakta and known as vatashonita, having synonyms as khuda, vatabalasa and adhyavata.",
+      "english_source": "carakaonline",
+      "english_alt": "By habitual use of salt, acid, pungent, alkaline, unctuous and hot articles of diet, by predigestion-meals, by excessive indulgence in stale or dry flesh of aquatic and wet-land animals, or in the use of til paste or radish, or by taking horse gram, black gram, Nishpava and other greens, oil-cakes and sugar-cane, and by the use of curds, sour conjee, Sauvira-wine, vinegar, butter-milk, Sura-wine and medicated wines, by antagonistic diet, by eating on a loaded stomach, by anger, by daysleep and waking at night-by all these factors, the Vata and the blood become provoked, specially in the body of delicate persons and of those who are accustomed to sumptuous and luxurious diet and who are given to sedentary habits.\n\nWhen the blood gets vitiated consequent upon trauma or the omission of seasonal purification, and the Vata gets provoked by astringent, pungent, bitter, scanty and dry articles of diet or by abstinence from food, or by constant riding on horses or camels or in vehicles drawn by them or by aquatic games, swimming and jumping, by excessive way-faring in summer, by sexual indulgence and in suppression of the natural urges, the Vata gets increased. Getting obstructed in its course by the increased state of the blood, it vitiates the whole of the blood. This condition is known by various names, namely Vata-shonita, Khuda, Vata-balasa and Adhya-vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5-11"
+        ],
+        "wisdomlib": [
+          "5-7½",
+          "8-11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 223
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Sites of affliction",
+      "sanskrit": "तस्य स्थानं करौ पादावङ्गुल्यः सर्वसन्धयः ।\nकृत्वाऽऽदौ हस्तपादे तु मूलं देहे विधावति ॥१२॥",
+      "transliteration": "tasya sthānaṁ karau pādāvaṅgulyaḥ sarvasandhayaḥ।\nkr̥tvādau hastapādē tu mūlaṁ dēhē vidhāvati॥12॥",
+      "transliteration_generated": false,
+      "english": "Its sites are hands, feet, fingers and all other joints. At first it settles its root (initial involvement) in hands and feet and then spread all over the body.",
+      "english_source": "carakaonline",
+      "english_alt": "The sites of its manifestation are hands, feet, fingers, toes and all the joints. It establishes its base first in the hands and feet, and then spreads in the entire body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.56,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v013-015",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 15,
+      "verse_label": "13-15",
+      "section": "Sites of affliction",
+      "sanskrit": "सौक्ष्म्यात् सर्वसरत्वाच्च पवनस्यासृजस्तथा ।\nतद्द्रवत्वात् सरत्वाच्च देहं गच्छन् सिरायनैः ॥१३॥\nपर्वस्वभिहतं क्षुब्धं वक्रत्वादवतिष्ठते ।\nस्थितं पित्तादिसंसृष्टं तास्ताः सृजति वेदनाः ॥१४॥\nकरोति दुःखं तेष्वेव तस्मात् प्रायेण सन्धिषु ।\nभवन्ति वेदनास्तास्ता अत्यर्थं दुःसहा नृणाम् ॥१५॥",
+      "transliteration": "saukṣmyāt sarvasaratvācca pavanasyāsr̥jastathā।\ntaddravatvāt saratvācca dēhaṁ gacchan sirāyanaiḥ॥13॥\nparvasvabhihataṁ kṣubdhaṁ vakratvādavatiṣṭhatē।\nsthitaṁ pittādisaṁsr̥ṣṭaṁ tāstāḥ sr̥jati vēdanāḥ॥14॥\nkarōti duḥkhaṁ tēṣvēva tasmāt prāyēṇa sandhiṣu।\nbhavanti vēdanāstāstā atyarthaṁ duḥsahā nr̥ṇām॥15॥",
+      "transliteration_generated": false,
+      "english": "Due to subtleness and pervasiveness of vata, and liquidity and flowing property of rakta, they travel all over the body through blood vessels.\nNear the parva sandhis (small joints of fingers), as blood vessels are in slanting pattern, the vitiated blood is stagnated there and thereafter the vitiated vata and rakta along with pitta etc. produce different types of vedana (unpleasant sensation like pain etc.) so that there are dukha (pain and other abnormal sensation) in the joints. The vedana (pain) is so severe, which is difficult to tolerate.",
+      "english_source": "carakaonline",
+      "english_alt": "By reason of the subtle and all-pervasive character of Vata, and of the liquid and flowing nature of the blood, the toxic element, spreading by means of the circulatory channels into the whole body, gets obstructed in the joints; and being agitated, it gets localized in the joints due to the tortuous nature of its course in the joints. Once localised, it becomes associated with Pitta or Vata and causes pains characteristic of each humor. Hence it generally causes pain in those joints only. The various kinds of pains thus caused are indeed exquisitely agonizing to their victims.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13-15"
+        ],
+        "wisdomlib": [
+          "13-15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 89
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v016-018",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 18,
+      "verse_label": "16-18",
+      "section": "Premonitory symptoms",
+      "sanskrit": "स्वेदोऽत्यर्थं न वा कार्ष्ण्यं स्पर्शाज्ञत्वं क्षतेऽतिरुक् ।\nसन्धिशैथिल्यमालस्यं सदनं पिडकोद्गमः ॥१६॥\nजानुजङ्घोरुकट्यंसहस्तपादाङ्गसन्धिषु ।\nनिस्तोदः स्फुरणं भेदो गुरुत्वं सुप्तिरेव च ॥१७॥\nकण्डूः सन्धिषु रुग्भूत्वा भूत्वा नश्यति चासकृत् ।\nवैवर्ण्यं मण्डलोत्पत्तिर्वातासृक्पूर्वलक्षणम् ॥१८॥",
+      "transliteration": "svēdō'tyarthaṁ na vā kārṣṇyaṁ sparśājñatvaṁ kṣatē'tiruk।\nsandhiśaithilyamālasyaṁ sadanaṁ piḍakōdgamaḥ॥16॥\njānujaṅghōrukaṭyaṁsahastapādāṅgasandhiṣu।\nnistōdaḥ sphuraṇaṁ bhēdō gurutvaṁ suptirēva ca॥17॥\nkaṇḍūḥ sandhiṣu rugbhūtvā bhūtvā naśyati cāsakr̥t।\nvaivarṇyaṁ maṇḍalōtpattirvātāsr̥kpūrvalakṣaṇam॥18॥",
+      "transliteration_generated": false,
+      "english": "There is excessive or absence of perspiration, blackishness of the body, poor or lack of tactile sensation, high intensity of pain on trauma, laxity of joints, lassitude, malaise, appearance of boils, feeling of heaviness, numbness and itching in knee, thigh, waist, shoulder, hands, legs and other joints of the body, appearance of pain in the joints and abatement (without treatment), discoloration of body, appearance of mandala (circular skin lesions) are the premonitory symptoms of vatashonita.",
+      "english_source": "carakaonline",
+      "english_alt": "Excess or absence of perspiration, swarthiness, anesthesia, undue severity of pain [? or?] injury, looseness of the joints, lethargy, asthenia, appearance of pimples, pricking pain, splitting pain, enlargement and numbness of the knee, calf, thighs, waist, shoulder, hands, feet, and other body-parts; pruritus, frequent appearance and disappearance of pain in the joints, discoloration and appearance of round eruptions on the body-these are the premonitory symptoms of (Vāta-śonita) rheumatic condition.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16-18"
+        ],
+        "wisdomlib": [
+          "16-18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 75
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Types of vatarakta",
+      "sanskrit": "उत्तानमथ गम्भीरं द्विविधं तत् प्रचक्षते ।\nत्वङ्मांसाश्रयमुत्तानं गम्भीरं त्वन्तराश्रयम् ॥१९॥",
+      "transliteration": "uttānamatha gambhīraṁ dvividhaṁ tat pracakṣatē।\ntvaṅmāṁsāśrayamuttānaṁ gambhīraṁ tvantarāśrayam॥19॥",
+      "transliteration_generated": false,
+      "english": "As this is said there are two types of vatashonita - uttana (superficial) and gambhira (deep). The uttana is located in twaka(skin) and mamsa dhatu (muscles) while the gambhira is located in the deep tissues.",
+      "english_source": "carakaonline",
+      "english_alt": "This condition is said to be of two kinds-superficial and deep. The superficial is the one affecting the skin and muscles; and the deep condition is the one affecting the deeper tissues of the body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Clinical features of uttana vatarakta (superficial type)",
+      "sanskrit": "कण्डूदाहरुगायामतोदस्फुरणकुञ्चनैः ।\nअन्विता श्यावरक्ता त्वग्बाह्ये ताम्रा तथेष्यते ॥२०॥",
+      "transliteration": "kaṇḍūdāharugāyāmatōdasphuraṇakuñcanaiḥ।\nanvitā śyāvaraktā tvagbāhyē tāmrā tathēṣyatē॥20॥",
+      "transliteration_generated": false,
+      "english": "Symptoms of uttana vatashonita are itching, burning sensation, pain, stretching sensation, piercing pain, fasciculation, feeling of constricting and the color of skin becomes blackish, red or coppery.",
+      "english_source": "carakaonline",
+      "english_alt": "Pruritus, burning, pain, extension, aching or throbbing pain and contraction, accompanied with the dusky red or coppery coloration of the skin are considered the symptoms in the superficial type of rheumatic condition.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v021-023",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 23,
+      "verse_label": "21-23",
+      "section": "Clinical features of gambhira vatarakta (deep type)",
+      "sanskrit": "गम्भीरे श्वयथुः स्तब्धः कठिनोऽन्तर्भृशार्तिमान्।\nश्यावस्ताम्रोऽथवा दाहतोदस्फुरणपाकवान् ॥२१॥\nरुग्विदाहान्वितोऽभीक्ष्णं वायुः सन्ध्यस्थिमज्जसु ।\nछिन्दन्निव चरत्यन्तर्वक्रीकुर्वंश्च वेगवान् ॥२२॥\nकरोति खञ्जं पङ्गुं वा शरीरे सर्वतश्चरन् ।\nसर्वैर्लिङ्गैश्च विज्ञेयं वातासृगुभयाश्रयम् ॥२३॥",
+      "transliteration": "gambhīrē śvayathuḥ stabdhaḥ kaṭhinō'ntarbhr̥śārtimān।\nśyāvastāmrō'thavā dāhatōdasphuraṇapākavān॥21॥\nrugvidāhānvitō'bhīkṣṇaṁ vāyuḥ sandhyasthimajjasu।\nchindanniva caratyantarvakrīkurvaṁśca vēgavān॥22॥\nkarōti khañjaṁ paṅguṁ vā śarīrē sarvātaścaran।\nsarvairliṅgaiśca vijñēyaṁ vātāsr̥gubhayāśrayam॥23॥",
+      "transliteration_generated": false,
+      "english": "Symptoms of gambhira vatashonita are - edema in the involved parts of the body, stiffness of joints, hardness of the part, severe pain inside, the color of the part involved becomes either blackish or coppery. There is burning sensation, pricking pain, fasciculation and finally the part become inflamed and ulcerated. When vata reaches sandhi, asthi dhatu and majja dhatu (joints, bones and bone marrow) it causes severe pain and burning sensation. The forcefully moving vayu having reached the joints causes cutting nature of pain whereby making them crooked, produces limping or lameness while moving all over the body. When the symptoms of both types - uttana and gambhira are present in a patient, it should be considered as ubhayashrita (superficial and deep both).",
+      "english_source": "carakaonline",
+      "english_alt": "In the deeper type, there occur swelling, rigidity, hardness, agonizing pain inside the joints, dusky-red or coppery coloration, burning, pricking and throbbing pain, and tendency to suppuration.\n\nThe morbid Vata, while causing pain and morbid changes in the joints, constantly rushes about in the joints, bone and marrow as if cutting away the tissues, and tends to deformity of the joints. While pervading the whole body, it produces lameness or paraplegia. If all these symptoms are observed together, then the condition should be known as a combined one, both of the superficial as well as the deep types.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21-23"
+        ],
+        "wisdomlib": [
+          "21",
+          "22-23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 123
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v024-029",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 29,
+      "verse_label": "24-29",
+      "section": "Differential features as per dosha dominance",
+      "sanskrit": "तत्र वातेऽधिके वा स्याद्रक्ते पित्ते कफेऽपि वा ।\nसंसृष्टेषु समस्तेषु यच्च तच्छृणु लक्षणम् ॥२४॥\nविशेषतः सिरायामशूलस्फुरणतोदनम् ।\nशोथस्य कार्ष्ण्यं रौक्ष्यं च श्यावतावृद्धिहानयः ॥२५॥\nधमन्यङ्गुलिसन्धीनां सङ्कोचोऽङ्गग्रहोऽतिरुक् ।\nकुञ्चनस्तम्भने शीतप्रद्वेषश्चानिलेऽधिके ॥२६॥\nश्वयथुर्भृशरुक् तोदस्ताम्रश्चिमिचिमायते ।\nस्निग्धरूक्षैः शमं नैति कण्डूक्लेदान्वितोऽसृजि ॥२७॥\nविदाहो वेदना मूर्च्छा स्वेदस्तृष्णा मदो भ्रमः ।\nरागः पाकश्च भेदश्च शोषश्चोक्तानि पैत्तिके ॥२८॥\nस्तैमित्यं गौरवं स्नेहः सुप्तिर्मन्दा च रुक् कफे ।\nहेतुलक्षणसंसर्गाद्विद्याद्द्वन्द्वत्रिदोषजम् ॥२९॥",
+      "transliteration": "tatra vātē'dhikē vā syādraktē pittē kaphē'pi vā।\nsaṁsr̥ṣṭēṣu samastēṣu yacca tacchr̥ṇu lakṣaṇam॥24॥\nviśēṣataḥ sirāyāmaśūlasphuraṇatōdanam ।\nśōthasya kārṣṇyaṁ raukṣyaṁ ca śyāvātavr̥ddhihānayaḥ॥25॥\ndhamanyaṅgulisandhīnāṁ saṅkōcō'ṅgagrahō'tiruk।\nkuñcanastambhanē śītapradvēṣaścānilē'dhikē॥26॥\nśvayathurbhr̥śaruk tōdastāmraścimicimāyatē।\nsnigdharūkṣaiḥ śamaṁ naiti kaṇḍūklēdānvitō'sr̥ji ॥27॥\nvidāhō vēdanā mūrcchā svēdastr̥ṣṇā madō bhramaḥ।\nrāgaḥ pākaśca bhēdaśca śōṣaścōktāni paittikē॥28॥\nstaimityaṁ gauravaṁ snēhaḥ suptirmandā ca ruk kaphē।\nhētulakṣaṇasaṁsargādvidyāddvandvatridōṣajam॥29॥",
+      "transliteration_generated": false,
+      "english": "Now listen the clinical features found in predominance of vata, rakta, pitta, kapha or in combination of two or all three dosha.\nIf vata is predominant, there is sirayama (stretching sensation in sira or veins), pain, fasciculation, pricking pain, swollen part becomes blackish, dry, increasing and decreasing grayish hue, constrictions of dhamani (arteries, ligaments) of fingers, stiffness of body parts and intense pain, constriction, stiffness and hatred to cold by the patient. These are the symptoms of vata predominance.\nIf rakta is predominant, there is swelling, severe pain of pricking nature, tingling sensation, colour of part of skin becomes coppery, not diminished by application of either unctuous or dry substances associated with itching and moistening over the part.\nIf pitta is predominant, there is burning sensation over the part, pain, fainting, perspiration, thirst, narcosis, giddiness, redness of the part affected, pain of tearing nature, inflammation and atrophy of the part.\nIf kapha is predominant there is feeling of wetness of the skin, heaviness, unctuousness, numbness and mild pain.\nWhen there is predominance of two dosha or all three dosha there will be combination of symptoms and etiological factors as well.",
+      "english_source": "carakaonline",
+      "english_alt": "Listen now to the symptoms of the conditions of predominant provocation of each of Vata, blood, Pitta and Kapha as well as of bidiscordances and the combined discordance of all four.\n\nExcessive distension of the veins, colic, throbbing, pricking pain, swarthiness and dryness, dark-red coloration increase and decrease of the swelling, contraction of the vessels, fingers and the joints, spasticity of the limbs, acute pain, contraction and stiffness and dislike for cold things-these are the symptoms in condition of increased Vata.\n\nSwelling, excessive pain, pricking pain, coppery coloration, tingling sensation, non-yielding to either unctuous or dry treatment and accompaniment of pruritus and softening, are the symptoms in a condition of vitiation of blood.\n\nMorbid change in the joints, pain, fainting, perspiration, thirst, intoxication, giddiness, redness, suppuration, breaking open and atrophy are the. symptoms of the condition of increased Pitta.\n\nFixity, heaviness, unctuousness, numbness and mild pain are the symptoms in condition of increased Kapha. Bidiscordance and tridiscordance of humors are to be recognised by the combinations of the etiological factors pr of the symptoms in each case.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24-29"
+        ],
+        "wisdomlib": [
+          "24",
+          "25-26",
+          "27",
+          "28",
+          "29"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 190
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v030-030",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 30,
+      "verse_label": "30",
+      "section": "Prognosis",
+      "sanskrit": "एकदोषानुगं साध्यं नवं, याप्यं द्विदोषजम् ।\nत्रिदोषजमसाध्यं स्याद्यस्य च स्युरुपद्रवाः ॥३०॥",
+      "transliteration": "ēkadōṣānugaṁ sādhyaṁ navaṁ, yāpyaṁ dvidōṣajam।\ntridōṣajamasādhyaṁ syādyasya ca syurupadravāḥ॥30॥",
+      "transliteration_generated": false,
+      "english": "When there is recent onset and predominance of single dosha, vatashonita is sadhya (curable). The disease arising from predominance of two dosha is yapya (palliable). The disease arising from predominance of all three dosha and has developed upadrava (complications) as well, is asadhya (incurable).",
+      "english_source": "carakaonline",
+      "english_alt": "That condition is curable which is of recent origin resulting from the provocation of a single humor. The condition resulting from bi-discordance is only palliable; and the condition born of tridiscordance as well as the one attended with complications, are incurable.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30"
+        ],
+        "wisdomlib": [
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v031-034",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 34,
+      "verse_label": "31-34",
+      "section": "Complications",
+      "sanskrit": "अस्वप्नारोचकश्वासमांसकोथशिरोग्रहाः ।\nमूर्च्छायमदरुक्तृष्णाज्वरमोहप्रवेपकाः ॥३१॥\nहिक्कापाङ्गुल्यवीसर्पपाकतोदभ्रमक्लमाः ।\nअङ्गुलीवक्रता स्फोटा दाहमर्मग्रहार्बुदाः ॥३२॥\nएतैरुपद्रवैर्वर्ज्यं मोहेनैकेन वाऽपि यत् ।\nसम्प्रस्रावि विवर्णं च स्तब्धमर्बुदकृच्च यत् ॥३३॥\nवर्जयेच्चैव सङ्कोचकरमिन्द्रियतापनम् ।\nअकृत्स्नोपद्रवं याप्यं साध्यं स्यान्निरुपद्रवम् ॥३४॥",
+      "transliteration": "asvapnārōcakaśvāsamāṁsakōthaśirōgrahāḥ।\nmūrcchāyamadaruktr̥ṣṇājvaramōhapravēpakāḥ॥31॥\nhikkāpāṅgulyavīsarpapākatōdabhramaklamāḥ।\naṅgulīvakratā sphōṭā dāhamarmagrahārbudāḥ॥32॥\nētairupadravairvarjyaṁ mōhēnaikēna vā'pi yat।\nsamprasrāvi vivarṇaṁ ca stabdhamarbudakr̥cca yat॥33॥\nvarjayēccaiva saṅkōcakaramindriyatāpanam।\nakr̥tsnōpadravaṁ yāpyaṁ sādhyaṁ syānnirupadravam॥34॥",
+      "transliteration_generated": false,
+      "english": "Insomnia, anorexia, dyspnea, gangrene, stiffness in the head, fainting, narcosis, pain, thirst, fever, mental confusion, shivering, hiccup, lameness, eryseplas, inflammation and ulceration, pricking pain, giddiness, exhaustion, crook like deformity of fingers, appearance of blisters, burning sensation, stiffness in marma (vital part of the body), appearance of tumors, if these symptoms have appeared the disease is incurable. Even if there is mental confusion alone, then also the disease is incurable. The patient should not be treated if there is profuse discharge from the ulcer, discoloration, stiffness, the lesion has become like tumor, constriction of the part and damage to the senses.\nIf all the above complications are not present, then the disease is yapya (palliable). If the complications are not present, then it is curable.",
+      "english_source": "carakaonline",
+      "english_alt": "The condition, associated with insomnia, anorexia, dyspnea, putrefaction of the flesh, spasticity of the head, fainting, intoxication, pain, thirst, fever, stupefaction, tremors, hiccup, lameness, acute spreading affection, suppuration, pricking pain, giddiness, exhaustion, deformity of fingers, moles, burning, affection of the vital parts and tumefaction (Arbuda) should not be taken up for treatment as also the condition attended with stupefaction only. Also, the condition associated with discharge, discoloration, stiffness, tumefaction, contraction and heating of the senses, should not be taken up for treatment.\n\nThat condition, which is attended with only some of the aforesaid complications, is palliable; and the one which is free from any complication is curable.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31-34"
+        ],
+        "wisdomlib": [
+          "31-33½",
+          "34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 124
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v035-035",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 35,
+      "verse_label": "35",
+      "section": "Complications",
+      "sanskrit": "रक्तमार्गं निहन्त्याशु शाखासन्धिषु मारुतः ।\nनिविश्यान्योन्यमावार्य वेदनाभिर्हरेदसून् ॥३५॥",
+      "transliteration": "raktamārgaṁ nihantyāśu śākhāsandhiṣu mārutaḥ।\nniviśyānyōnyamāvārya vēdanābhirharēdasūn॥35॥",
+      "transliteration_generated": false,
+      "english": "Vitiated vata having reached the joints of extremities obstruct the way of the rakta and vitiated rakta obstructs the way of vata, thus causes the unbearable pain and leads to death.",
+      "english_source": "carakaonline",
+      "english_alt": "The provoked Vata, located in the joints of the extremeties, block the channels of the blood. Then the blood and the Vata obstruct each other's course and may even cause death, by the severity of the pain occasioned.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35"
+        ],
+        "wisdomlib": [
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v036-036",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 36,
+      "verse_label": "36",
+      "section": "Treatment principles",
+      "sanskrit": "तत्र मुञ्चेदसृक् शृङ्गजलौकःसूच्यलाबुभिः ।\nप्रच्छनैर्वा सिराभिर्वा यथादोषं यथाबलम् ॥३६॥",
+      "transliteration": "tatra muñcēdasr̥k śr̥ṅgajalaukaḥsūcyalābubhiḥ।\npracchainairvā sirābhirvā yathādōṣaṁ yathābalam॥36॥",
+      "transliteration_generated": false,
+      "english": "In this condition, the blood should let out with shringa (horn), jalauka (leech application), suchi (needle), alabu (hollow bitter gourd), pracchana (scratching) or siravyadha (venesection) depending on morbidity and strength of the patient.",
+      "english_source": "carakaonline",
+      "english_alt": "In such a condition depletion of blood must be resorted by means of the horn or the leech or needle or by cupping with a gourd or by venesection, in keeping with the degree of morbidity and the strength of the patient,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36"
+        ],
+        "wisdomlib": [
+          "36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v037-037",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 37,
+      "verse_label": "37",
+      "section": "Modes of raktamokshana",
+      "sanskrit": "रुग्दाहशूलतोदार्तादसृक् स्राव्यं जलौकसा ।\nशृङ्गैस्तुम्बैर्हरेत् सुप्तिकण्डूचिमिचिमायनात् ॥३७॥",
+      "transliteration": "rugdāhaśūlatōdārtādasr̥k srāvyaṁ jalaukasā।\nśr̥ṅgaistumbairharēt suptikaṇḍūcimicimāyanāt॥37॥",
+      "transliteration_generated": false,
+      "english": "Bloodletting should be done by applying the leech if one is suffering from discomfort, burning sensation, pain and pricking sensation. If the patient is suffering from tactile dysfunction, itching and tingling, his blood should let out with either shringa (animal horn) or alabu (hollow gourd).",
+      "english_source": "carakaonline",
+      "english_alt": "Blood-letting by means of leach must be done where there is pain, burning, piercing and pricking pain. The horn and the gourd should be applied where there is numbness, pruritus and tingling sensation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37"
+        ],
+        "wisdomlib": [
+          "37"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v038-038",
+      "pada": null,
+      "verse_start": 38,
+      "verse_end": 38,
+      "verse_label": "38",
+      "section": "Modes of raktamokshana",
+      "sanskrit": "देशाद्देशं व्रजत् स्राव्यं सिराभिः प्रच्छनेन वा ।\nअङ्गग्लानौ न तु स्राव्यं रूक्षे वातोत्तरे च यत् ॥३८ ॥",
+      "transliteration": "dēśāddēśaṁ vrajat srāvyaṁ sirābhiḥ pracchanēna vā।\naṅgaglānau na tu srāvyaṁ rūkṣē vātōttarē ca yat ॥38॥",
+      "transliteration_generated": false,
+      "english": "If the symptoms and complications in vatashonita are not localised to a specific part rather are of fleeting nature, the blood should be let out with siravyadha (venesection) or by pracchana. In case if there are angaglani (anga shosha i.e.atrophy), dryness, and other symptoms of vata dominance, the bloodletting should not be done.",
+      "english_source": "carakaonline",
+      "english_alt": "Where the pain is moving from place to place, venesection or cupping should be done. In a condition of asthenia of limb, depletion of blood should not be done. Also in a condition where dryness is the dominant factor in Vata-provocation, depletion should not be done.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "38"
+        ],
+        "wisdomlib": [
+          "38"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 53
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v039-040",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 40,
+      "verse_label": "39-40",
+      "section": "Complications of blood letting in vata dominant condition",
+      "sanskrit": "गम्भीरं श्वयथुं स्तम्भं कम्पं स्नायुसिरामयान् ।\nग्लानिं चापि ससङ्कोचां कुर्याद्वायुरसृक्क्षयात् ॥३९॥\nखाञ्ज्यादीन् वातरोगांश्च मृत्युं चात्यवसेचनात् ।\nकुर्यात्तस्मात् प्रमाणेन स्निग्धाद्रक्तं विनिर्हरेत् ॥४०॥",
+      "transliteration": "gambhīraṁ śvayathuṁ stambhaṁ kampaṁ snāyusirāmayān।\nglāniṁ cāpi sasaṅkōcāṁ kuryādvāyurasr̥kkṣayāt॥39॥\nkhāñjyādīn vātarōgāṁśca mr̥tyuṁ cātyavasēcanāt।\nkuryāttasmāt pramāṇēna snigdhādraktaṁ vinirharēt॥40॥",
+      "transliteration_generated": false,
+      "english": "Blood loss due to blood letting may cause aggravation of vata dosha, leading to deep swelling, stiffness, tremors, disorders of sira and snayu (blood vessels and ligaments), debility and constriction of the part. If there is excessive blood loss, the complications like limping and other vāta disorders and even death will occur. Hence one should let the blood out in proper quantity, after proper oleation.",
+      "english_source": "carakaonline",
+      "english_alt": "For, as a result of the loss of blood, the Vata causes deep-seated edema, rigidity, tremors, disorders of the sinews and the vessels, asthenia and contractures.\n\nLameness and such other disorders of Vata or even death may result. Therefore, depletion in proper measure should be done, only in persons who are rich in the unctuous element.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39-40"
+        ],
+        "wisdomlib": [
+          "39",
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 65
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v041-046",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 46,
+      "verse_label": "41-46",
+      "section": "General principles of management",
+      "sanskrit": "विरेच्यः स्नेहयित्वाऽऽदौ स्नेहयुक्तैर्विरेचनैः ।\nरूक्षैर्वा मृदुभिः शस्तमसकृद्वस्तिकर्म च ॥४१॥\nसेकाभ्यङ्गप्रदेहान्नस्नेहाः प्रायोऽविदाहिनः ।\nवातरक्ते प्रशस्यन्त... ।४२।\n......विशेषं तु निबोध मे॥४२॥\nबाह्यमालेपनाभ्यङ्गपरिषेकोपनाहनैः। विरेकास्थापनस्नेहपानैर्गम्भीरमाचरेत् ॥४३॥\nसर्पिस्तैलवसामज्जापानाभ्यञ्जनबस्तिभिः ।\nसुखोष्णैरुपनाहैश्च वातोत्तरमुपाचरेत् ॥४४॥\nविरेचनैर्घृतक्षीरपानैः सेकैः सबस्तिभिः ।\nशीतैर्निर्वापणैश्चापि रक्तपित्तोत्तरं जयेत् ॥४५॥\nवमनं मृदु नात्यर्थं स्नेहसेकौ विलङ्घनम् ।\nकोष्णा लेपाश्च शस्यन्ते वातरक्ते कफोत्तरे ॥४६॥",
+      "transliteration": "virēcyaḥ snēhayitvādau snēhayuktairvirēcanaiḥ।\nrūkṣairvā mr̥dubhiḥ śastamasakr̥dbastikarma ca॥41॥\nsēkābhyaṅgapradēhānnasnēhāḥ prāyō'vidāhinaḥ।\nvātaraktē praśasyanta...।42।\n... viśēṣaṁ tu nibōdha mē॥42॥\nbāhyamālēpanābhyaṅgapariṣēkōpanāhanaiḥ।\nvirēkāsthāpanasnēhapānairgambhīramācarēt॥43॥\nsarpistailavasāmajjāpānābhyañjanabastibhiḥ।\nsukhōṣṇairupanāhaiśca vātōttaramupācarēt॥44॥\nvirēcanairghr̥takṣīrapānaiḥ sēkaiḥ sabastibhiḥ।\nśītairnirvāpaṇaiścāpi raktapittōttaraṁ jayēt॥45॥\nvamanaṁ mr̥du nātyarthaṁ snēhasēkau vilaṅghanam।\nkōṣṇā lēpāśca śasyantē vātaraktē kaphōttarē॥46॥\nkoShNA lepAshca shasyante vātarakte kaphottare ॥46॥",
+      "transliteration_generated": false,
+      "english": "After proper oleation, vatarakta patient shall be treated with mild therapeutic purgation with unctuous substances or with dry substances (in case of excess oleated patient). After purgation, the patient should be given frequent basti (enema of medicated substances) including anuvasana basti (unctuous enema) and niruha basti (enema made from decoction of medicinal herbs). Besides fomentation, massage, ointments, food and sneha (unctuous substances) be given to the patient which do not cause burning sensation. Now listen; specific remedies.\n\nIn case of uttana vatashonita affecting superficial tissues only, the patient should be treated with alepana (affected part is covered with medicinal paste), abhyanga (massage), parisheka (bathing in warm decoction or unctuous substances) and upanaha (application of poultice).\nIn the case of gambhira vatarakta the patient should be treated with purgation, asthapana basti (enema with decoction of medicinal plants) and snehapana(drinking medicated oil/ghee).\nIn the disease where the vata is predominant, one should over come the disease with medicated ghee, taila, vasa, majja (ghee, oil, fat, and bone marrow of animals) either by intake or massage or enema and the diseased part should be treated with warm upanaha (warm poultice).\nWhere the rakta and pitta both are predominant, patient should be treated by mild purgation, after ghrita pana (intake of medicated ghee), intake of milk, bathing in decoction made from medicinal plants and basti (enema). The rakta-pitta dominance should be treated with cold and refrigerant alepa (paste of herbs).\nWhere the kapha is predominant, in patient of vatarakta he should be treated with mild emesis and avoid excessive oleation, sudation and fasting. Lukewarm lepa (pastes of herbs) are useful.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient should first be oleated and then purged by means of unctuous purgative medications or by dry but mild purgative medications and then, frequent enemata should be administered-\n\nAffusion, inunction, applications, diet and unctuous substances that are non-irritant are recommended in rheumatic conditions\n\nListen hereafter to an elaborate description of the treatment therein.\n\nThe superficial type should be treated with unguents, inunction, affusions and poultices; while the deep type should be treated with purgation, corrective enema and unctuous potions.\n\nThe condition resulting from predominant provocation of Vata should be treated with potions, inunctions and enemata of ghee, oil, fat and marrow and with genially warm poultices.\n\nThe condition resulting from predominant provocation of blood and Pitta should be subdued by purgation, potions of ghee and milk, affusions, enemata, and cool and refrigerant applications.\n\nIn rheumatic condition resulting from predominant provocation of Kapha, mild emesis, a not excessive measure of oleation, affusion and fasting, and genially warm applications are recommended.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41-42",
+          "42-46"
+        ],
+        "wisdomlib": [
+          "41",
+          "41¾",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "42-46",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 266
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v047-048",
+      "pada": null,
+      "verse_start": 47,
+      "verse_end": 48,
+      "verse_label": "47-48",
+      "section": "Specific treatment",
+      "sanskrit": "कफवातोत्तरे शीतैः प्रलिप्ते वातशोणिते ।\nदाहशोथरुजाकण्डूविवृद्धिः स्तम्भनाद्भवेत् ॥४७॥\nरक्तपित्तोत्तरे चोष्णैर्दाहः क्लेदोऽवदारणम् ।\nभवेत्तस्माद्भिषग्दोषबलं बुद्ध्वाऽऽचरेत्क्रियाम् ॥४८॥",
+      "transliteration": "kaphavātōttarē śītaiḥ praliptē vātaśōṇitē।\ndāhaśōtharujākaṇḍūvivr̥ddhiḥ stambhanādbhavēt॥47॥\nraktapittōttarē cōṣṇairdāhaḥ klēdō'vadāraṇam।\nbhavēttasmādbhiṣagdōṣabalaṁ buddhvācarētkriyām॥48॥",
+      "transliteration_generated": false,
+      "english": "In the patients of vatarakta with vata-kapha predominance, if cold pralepa is applied then there will be complications like burning sensation, swelling of the part, pain and itching due to stasis of the dosha, like wise in the patients suffering from vatarakta with rakta and pitta predominance, if are applied with ushna dravya will cause daha (burning sensation), kleda (moistening) and tearing of the skin. Therefore, in cases of vatarakta, the physician should apply the treatment measures after well considering the bala (strength) of the dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "In a bidiscordant condition resulting from the predominant provocation of Kapha-cum-Vata, cold applications, by their astringent action, cause increase of burning, edema, pain and pruritus.\n\nIn a bidiscordant condition resulting from the predominant provocation of blood-cum-Pitta, hot applications cause burning, softening and bursting. Hence, the physician should first determine the relative strength of the morbid humors, and then begin the treatment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "47-48"
+        ],
+        "wisdomlib": [
+          "47",
+          "48"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 86
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v049-049",
+      "pada": null,
+      "verse_start": 49,
+      "verse_end": 49,
+      "verse_label": "49",
+      "section": "Contra-indications for vatarakta",
+      "sanskrit": "दिवास्वप्नं ससन्तापं व्यायामं मैथुनं तथा ।\nकटूष्णं गुर्वभिष्यन्दि लवणाम्लं च वर्जयेत् ॥४९॥",
+      "transliteration": "divāsvapnaṁ sasantāpaṁ vyāyāmaṁ maithunaṁ tathā।\nkaṭūṣṇaṁ gurvabhiṣyandi lavaṇāmlaṁ ca varjayēt॥49॥",
+      "transliteration_generated": false,
+      "english": "The patient of vatarakta should abstain from day sleep, exposure to heat, excessive physical exertion, coitus, eating of pungent, salty, sour, ushna, guru (difficult to digest) and abhishyandi food (food articles which after consumption are responsible for the excessive secretions in the body) substances.",
+      "english_source": "carakaonline",
+      "english_alt": "Day sleep, excessive heat, excercise, sex-act as well as articles of diet that are pungent, hot, heavy, viscid, salt and acid should be avoided.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "49"
+        ],
+        "wisdomlib": [
+          "49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v050-051",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 51,
+      "verse_label": "50-51",
+      "section": "Dietary regimen",
+      "sanskrit": "पुराणा यवगोधूमनीवाराः शालिषष्टिकाः ।\nभोजनार्थं रसार्थं वा विष्किरप्रतुदा हिताः ॥५०॥\nआढक्यश्चणका मुद्गा मसूराः समकुष्ठकाः ।\nयूषार्थं बहुसर्पिष्काः प्रशस्ता वातशोणिते ॥५१।",
+      "transliteration": "purāṇā yavagōdhūmanīvārāḥ śāliṣaṣṭikāḥ।\nbhōjanārthaṁ rasārthaṁ vā viṣkirapratudā hitāḥ॥50॥\nāḍhakyaścaṇakā mudgā masūrāḥ samakuṣṭhakāḥ।\nyūṣārthaṁ bahusarpiṣkāḥ praśastā vātaśōṇitē॥51॥",
+      "transliteration_generated": false,
+      "english": "Old barley, wheat, nevara, shali and shashtika dhanya (special qualities of red rice) are good to eat and soup of flesh of vishkira (birds which scratch the ground) and pratuda (birds which pick the food and eat like pigeon) or soup of pulses, pea, bengal gram, lentils and makushtha (motha) can be taken by adding plenty of ghee, by the patients of vatarakta.",
+      "english_source": "carakaonline",
+      "english_alt": "Barley, wheat and wild rice that are old or Shali and Shashtika rice are wholesome diet; and for meatjuices, the flesh of gallinaceous and pecker birds is wholesome.\n\nRed gram, bengal gram, green gram, lentils and kidney beans are recommended for use, mixed with plenty of ghee in the preparation of soups, in rheumatic conditions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50-51"
+        ],
+        "wisdomlib": [
+          "50",
+          "51"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 63
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v052-054",
+      "pada": null,
+      "verse_start": 52,
+      "verse_end": 54,
+      "verse_label": "52-54",
+      "section": "Dietary regimen",
+      "sanskrit": "सुनिषण्णकवेत्राग्रकाकमाचीशतावरी ।\nवास्तुकोपोदिकाशाकं शाकं सौवर्चलं तथा ॥५२॥\nघृतमांसरसैर्भृष्टं शाकसात्म्याय दापयेत् ।\nव्यञ्जनार्थं, तथा गव्यं माहिषाजं पयो हितम् ॥५३॥\nइति सङ्क्षेपतः प्रोक्तं वातरक्तचिकित्सितम् ।\nएतदेव पुनः सर्वं व्यासतः सम्प्रवक्ष्यते ॥५४॥",
+      "transliteration": "suniṣaṇṇakavētrāgrakākamācīśatāvarī।\nvāstukōpōdikāśākaṁ śākaṁ sauvarcalaṁ tathā॥52॥\nghr̥tamāṁsarasairbhr̥ṣṭaṁ śākasātmyāya dāpayēt।\nvyañjanārthaṁ, tathā gavyaṁ māhiṣājaṁ payō hitam॥53॥\niti saṅkṣēpataḥ prōktaṁ vātaraktacikitsitam।\nētadēva punaḥ sarvaṁ vyāsataḥ sampravakṣyatē॥54॥",
+      "transliteration_generated": false,
+      "english": "Green vegetables like sunishnaka (Marsilia minula), vetagra (new buddings of Salix caprea), kakmachi (Solanaum nigrum) buddings of shatavari (new buddings of Asparagus racesmosa), vastuka (Chemopodium album), upodika and sauvarchala (Gynandropis pentaphylla), cooked with either ghee or mamsa rasa (soup of fleshes) can be given to the patients who are suited for these and followed by intake of milk of cow, buffaloes, or goats is beneficial. Thus, the treatment of vatarakta is said to be in brief, the same will be said again in details.",
+      "english_source": "carakaonline",
+      "english_alt": "Marsilia plant, sprouts of country willow, black nightshade, climbing asparagus, white goose foot, Indian spinach and heliotrope should; be fried in ghee and meat juice, and given as sauce to patients who are habituated to vegetable diet.\n\nSimilarly, the milks of the cow, the buffalo and the goat are wholesome.\n\nThus has been described in a nut-shell, the therapeutics of rheumatic conditions. All this will now be described in greater detail",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "52-54"
+        ],
+        "wisdomlib": [
+          "52-52½",
+          "53",
+          "54"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 84
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v055-055",
+      "pada": null,
+      "verse_start": 55,
+      "verse_end": 55,
+      "verse_label": "55",
+      "section": "Various formulations",
+      "sanskrit": "श्रावणीक्षीरकाकोलीजीवकर्षभकैः समैः ।\nसिद्धं समधुकैः सर्पिः सक्षीरं वातरक्तनुत् ॥५५॥",
+      "transliteration": "śrāvaṇīkṣīrakākōlījīvakarṣabhakaiḥ samaiḥ।\nsiddhaṁ samadhukaiḥ sarpiḥ sakṣīraṁ vātaraktanut॥55॥",
+      "transliteration_generated": false,
+      "english": "Sravani (Gorakha mundi), kshirakakoli, jeevaka, rishabhaka and madhuka are to be taken in equal quantity, after crushing these all, the kalka (paste) to be cooked with cow's milk and ghee, this sravani ghrita alleviates vatarakta.",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated ghee prepared from equal quantities of east Indian globe thistle, Kshirakakoli, Jivaka, Rishabhaka and liquorice with milk and ghee, is curative of rheumatic condition.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "55"
+        ],
+        "wisdomlib": [
+          "55"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v056-057",
+      "pada": null,
+      "verse_start": 56,
+      "verse_end": 57,
+      "verse_label": "56-57",
+      "section": "Various formulations",
+      "sanskrit": "बलामतिबलां मेदामात्मगुप्तां शतावरीम् ।\nकाकोलीं क्षीरकाकोलीं रास्नामृद्धिं च पेषयेत् ॥५६॥\nघृतं चतुर्गुणक्षीरं तैः सिद्धं वातरक्तनुत् ।\nहृत्पाण्डुरोगवीसर्पकामलाज्वरनाशनम् ॥५७॥",
+      "transliteration": "balāmatibalāṁ mēdāmātmaguptāṁ śatāvarīm।\nkākōlīṁ kṣīrakākōlīṁ rāsnāmr̥ddhiṁ ca pēṣayēt॥56॥\nghr̥taṁ caturguṇakṣīraṁ taiḥ siddhaṁ vātaraktanut।\nhr̥tpāṇḍurōgavīsarpakāmalājvaranāśanam॥57॥",
+      "transliteration_generated": false,
+      "english": "Bala, atibala, meda, shatavari, atmagupta, kakoli, kshirakakoli, rasna, riddhima is to be taken in equal quantity and crushed then take one part kalka, four times ghee and milk and mix it and carryout snehasiddhi. This baladi ghrita alleviates vatarakta, hridroga (Cardiac disorders), pandu (anemia), visarpa (erysepales), kamala (jaundice) and jwara (fever).",
+      "english_source": "carakaonline",
+      "english_alt": "Make a paste of heart-leaved sida, evening mallow, Meda, cowage, climbing asparagus, Kakoli, Kshirakakoli, Indian groundsel and Riddhi; prepare a medicated ghee by taking ghee and four times its quantity of milk. This is curative of rheumatic condition, cardiac disorders, anemia, acute spreading affections, jaundice and fever.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "56-57"
+        ],
+        "wisdomlib": [
+          "56-57"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v058-060",
+      "pada": null,
+      "verse_start": 58,
+      "verse_end": 60,
+      "verse_label": "58-60",
+      "section": "Parushaka ghee",
+      "sanskrit": "त्रायन्तिकातामलकीद्विकाकोलीशतावरी ।\nकशेरुकाकषायेण कल्कैरेभिः पचेद्धृतम् ॥५८॥\nदत्त्वा परूषकाद्राक्षाकाश्मर्येक्षुरसान् समान् ।\n`पृथग्विदार्याः स्वरसं तथा क्षीरं चतुर्गुणम् ॥५९॥\nएतत् प्रायोगिकं सर्पिः पारूषकमिति स्मृतम् ।\nवातरक्ते क्षते क्षीणे वीसर्पे पैत्तिके ज्वरे ॥६०॥\nइति पारूषकम घृतं",
+      "transliteration": "trāyantikātāmalakīdvikākōlīśatāvarī।\nkaśērukākaṣāyēṇa kalkairēbhiḥ pacēddhr̥tam॥58॥\ndattvā parūṣakādrākṣākāśmaryēkṣurasān samān।\npr̥thagvidāryāḥ svarasaṁ tathā kṣīraṁ caturguṇam॥59॥\nētat prāyōgikaṁ sarpiḥ pārūṣakamiti smr̥tam।\nvātaraktē kṣatē kṣīṇē vīsarpē paittikē jvarē॥60॥\niti pārūṣakaṁ ghr̥tam",
+      "transliteration_generated": false,
+      "english": "Decoction of trayamana, tamalaki (Phyllinthus niruri), kakoli, kshirkakoli, shatavari and kasheru (Scirpus kysoor) is to be prepared by using paste of same drugs and decoction of all to be taken with juice of parushaka (Grewia asciatica), draksha (Vitis vinifera), kashmarya (Gmelina arboria), ikshu (Saccharum officinarium) and vidarikanda (Pueraria tuberose) are to be taken in equal quantity. Add one part of kalka, four times ghee, five times juice, and sixteen times cow's milk and then cook it till the liquid part is dried, the ghee is separated. This parushaka ghrita alleviates vātarakta, wasting due to injury or trauma, visarpa and paittika jwara.",
+      "english_source": "carakaonline",
+      "english_alt": "Prepare a medicated ghee by taking ghee and equal quantities of the juice of sweet falsah, grape, white teak, sugar-cane and white yam and four times the quantity of milk, adding the decoction and paste of zalil; featherfoil, two varieties of Kakoli, climbing asparagus and rushnut.\n\nThis is called the Compound Sweet-falsah Ghee, a full course of which is recommended in rheumatic conditions, pectoral lesions, cachexia, acute spreading affection and fever of the Pitta type. Thus has been described 'The Compound Sweet-falsah Ghee'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "58-60"
+        ],
+        "wisdomlib": [
+          "58-59",
+          "60"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 101
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v061-070",
+      "pada": null,
+      "verse_start": 61,
+      "verse_end": 70,
+      "verse_label": "61-70",
+      "section": "Jivaniya ghee",
+      "sanskrit": "द्वे पञ्चमूले वर्षाभूमेरण्डं सपुनर्नवम् ।\nमुद्गपर्णीं महामेदां माषपर्णीं शतावरीम् ॥६१॥\nशङ्खपुष्पीमवाक्पुष्पीं रास्नामतिबलां बलाम् ।\nपृथग्द्विपलिकं कृत्वा जलद्रोणे विपाचयेत् ॥६२॥\nपादशेषे समान् क्षीरधात्रीक्षुच्छागलान् रसान् ।\nघृताढकेन संयोज्य शनैर्मृद्वग्निना पचेत् ॥६३॥\nकल्कानावाप्य मेदे द्वे काश्मर्यफलमुत्पलम् ।\nत्वक्क्षीरीं पिप्पलीं द्राक्षां पद्मबीजं पुनर्नवाम् ॥६४॥\nनागरं क्षीरकाकोलीं पद्मकं बृहतीद्वयम् ।\nवीरां शृङ्गाटकं भव्यमुरुमाणं निकोचकम् ॥६५॥\nखर्जूराक्षोटवाताममुञ्जाताभिषुकांस्तथा ।\nएतैर्घृताढके सिद्धे क्षौद्रं शीते प्रदापयेत् ॥६६॥\nसम्यक् सिद्धं च विज्ञाय सुगुप्तं सन्निधापयेत् ।\nकृतरक्षाविधिं चौक्षे प्राशयेदक्षसम्मितम् ॥६७॥\nपाण्डुरोगं ज्वरं हिक्कां स्वरभेदं भगन्दरम् ।\nपार्श्वशूलं क्षयं कासं प्लीहानं वातशोणितम् ॥६८॥\nक्षतशोषमपस्मारमश्मरीं शर्करां तथा ।\nसर्वाङ्गैकाङ्गरोगांश्च मूत्रसङ्गं च नाशयेत् ॥६९॥\nबलवर्णकरं धन्यं वलीपलितनाशनम् ।\nजीवनीयमिदं सर्पिर्वृष्यं वन्ध्यासुतप्रदम् ॥७०॥",
+      "transliteration": "dvē pañcamūlē varṣābhūmēraṇḍaṁ sapunarnavam।\nmudgaparṇīṁ mahāmēdāṁ māṣaparṇīṁ śatāvarīm॥61॥\nśaṅkhapuṣpīmavākpuṣpīṁ rāsnāmatibalāṁ balām।\npr̥thagdvipalikaṁ kr̥tvā jaladrōṇē vipācayēt॥62॥\npādaśēṣē samān kṣīradhātrīkṣucchāgalān rasān।\nghr̥tāḍhakēna saṁyōjya śanairmr̥dvagninā pacēt॥63॥\nkalkānāvāpya mēdē dvē kāśmaryaphalamutpalam।\ntvakkṣīrīṁ pippalīṁ drākṣāṁ padmabījaṁ punarnavām॥64॥\nnāgaraṁ kṣīrakākōlīṁ padmakaṁ br̥hatīdvayam।\nvīrāṁ śr̥ṅgāṭakaṁ bhavyamurumāṇaṁ nikōcakam॥65॥\nkharjūrākṣōṭavātāmamuñjātābhiṣukāṁstathā।\nētairghr̥tāḍhakē siddhē kṣaudraṁ śītē pradāpayēt॥66॥\nsamyak siddhaṁ ca vijñāya suguptaṁ sannidhāpayēt।\nkr̥tarakṣāvidhiṁ caukṣē prāśayēdakṣasammitam॥67॥\npāṇḍurōgaṁ jvaraṁ hikkāṁ svarabhēdaṁ bhagandaram।\npārśvaśūlaṁ kṣayaṁ kāsaṁ plīhānaṁ vātaśōṇitam॥68॥\nkṣataśōṣamapasmāramaśmarīṁ śarkarāṁ tathā।\nsarvāṅgaikāṅgarōgāṁśca mūtrasaṅgaṁ ca nāśayēt॥69॥\nbalavarṇakaraṁ dhanyaṁ valīpalitanāśanam।\njīvanīyamidaṁ sarpirvr̥ṣyaṁ vandhyāsutapradam॥70॥",
+      "transliteration_generated": false,
+      "english": "Both laghu and brihad panchamula (dashmula), varshabhu (Trianthema portulacastrum), eranda, punarnava, mudgaparni (Phaseolus trilobus), mahameda, mashaparni (Teramnus labialis), shatavari, shankhapushpi, avakpushpi, rasna (Pluchea lanceolata), bala, atibala, are to be taken 80 gm each and crushed then boiled in one drone water (approximately 10.24 litre) when the water is reduced to one fourth then liquid portion is taken away. Cow's milk, amalaki (Phyllanthus emblica), sugarcane and soup of goat meat each to be taken in equal quantity of decoction. Milk, decoction, amalaki juice, sugarcane juice and meat soup are mixed and then added one adhaka (2.56 kg) ghee and then cooked in mild heat. Meda, mahameda, fruit of kashmarya, utpalam, tvakkshiri (Bambusa arundinacia), pippali (Piper longum), draksha (Vitis vinifera), padmabeeja (Nelumbium speciosum), punarnava, brihati (Solanum indicum), kantakari,(Solanum xanthocarpum), vidarikanda, shringataka (Trapa bispinosa), bhavya, urumana (Prunna armeniaca), nikocha (roots of Alangium lamarckii thwaites), kharjura (Phoenix dactylifera), akshothaka (Juglans regia), vatama (Prunus amygdalus), munjata (Pistacia vera), and abhishuka (Pinus gerardiana) are to be taken in equal quantity and crushed to powder and about 64 gm of the powder is added with them when the ghritasiddhi is observed then ghrita should be separated, allow to cool and then 640 gm honey should be added to it. The preparation should be stored well and protected in a clean container. After observing rituals the jeevaniya ghrita in the dose of one tola (about 10 gm) be given to the patient. This ghrita alleviates pandu (anemia), jwara (fever), hikka (hiccup), svarabheda (abnormality of voice), bhagandara (fistula in ano) parshvashula (chest pain), kshaya (tuberculosis), kasa (cough), pleeha (disorders of spleen), vatarakta, urakshata (internal injury of chest), shosha (wasting), apasmara (epilepsy), ashmari (urinary calculus), sharkara (urinary gravels), generalized or localized vātik disorders and mutra sanga (retention of urine). This ghrita promotes strength, complexion and is auspicious, it also removes wrinkles and graying of hairs, is aphrodisiac and may provide progeny even to a sterile woman.",
+      "english_source": "carakaonline",
+      "english_alt": "Decoct 8 tolas of each of the drugs of decaradices, white hog's weed, castor oil plant, red hog's weed, wild green gram, Mahameda, wild black gram, climbing asparagus, small-leaved convolvulus, Indian borage, Indian groundsel, evening mallow and heart-leaved sida, in 1024 tolas of water, till it is reduced to ¼ (l/4th) of its quantity; prepare a medicated ghee with this decoction mixed with 256 tolas of each of milk and the juices of emblic myrobalan and sugar cane, the meat-juice of goat's flesh and ghee, adding 256 tolas of the paste of the two Medas, fruit of white teak, blue water lily, bamboo manna, long pepper, grapes, lotus seed, hog weed, dry ginger, Kshirakakoli, Himalayan cherry, yellow berried and Indian nightshades, climbing asparagus, water chestnut, showy dillenia, Urumana, Lakoocha, edible date, walnut, almond salep and Abhishuka. When this ghee is cooled down, mix it with honey. When it is well-prepared. preserve it in a clean vessel and in a protected place after performing the protective ceremonial. This ghee should be administered in the dosage of one tola.\n\nThis is curative of anemia, fever, hiccup, impairment of voice fistula-in-ano, pleurodynia, wasting, cough, splenic disorders, rheumatic condition [vata-shonita], pectoral lesions, consumption, epilepsy, stone and gravel, affection of one limb or of all the limbs and retention of urine. This vitalizing Compound Ghee is an excellent promoter of strength and complexion, destroyer of wrinkles and grey hair, and acts as a virilific and imparts fertility to a sterile woman.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "61-70"
+        ],
+        "wisdomlib": [
+          "61-67",
+          "68-70"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 316
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v071-071",
+      "pada": null,
+      "verse_start": 71,
+      "verse_end": 71,
+      "verse_label": "71",
+      "section": "Jivaniya ghee",
+      "sanskrit": "द्राक्षामधु(धू)कतोयाभ्यां सिद्धं वा ससितोपलम् ।\nपिबेद्धृतं तथा क्षीरं गुडूचीस्वरसे शृतम् ॥७१॥",
+      "transliteration": "drākṣāmadhu(dhū)katōyābhyāṁ siddhaṁ vā sasitōpalam।\npibēddhr̥taṁ tathā kṣīraṁ guḍūcīsvarasē śr̥tam॥71॥",
+      "transliteration_generated": false,
+      "english": "Patient of vatarakta should take ghee cooked with decoction of draksha (vitis vinifera) and madhuka (Bassia latifolia), along with sugar candy or be given with milk, which is well boiled with juice of guduchi (Tinospora cordifolia).",
+      "english_source": "carakaonline",
+      "english_alt": "Or, the patient may take with sugar-candy the medicated ghee prepared of cow's ghee, with the decoction of grapes and liquorice, or the medicated milk prepared with the expressed juice of guduch.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "71"
+        ],
+        "wisdomlib": [
+          "71"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v072-075",
+      "pada": null,
+      "verse_start": 72,
+      "verse_end": 75,
+      "verse_label": "72-75",
+      "section": "Jivaniya ghee",
+      "sanskrit": "जीवकर्षभकौ मेदामृष्यप्रोक्तां शतावरीम् ।\nमधुकं मधुपर्णीं च काकोलीद्वयमेव च ॥७२॥\nमुद्गमाषाख्यपर्णिन्यौ दशमूलं पुनर्नवाम् ।\nबलामृताविदारीश्च साश्वगन्धाश्मभेदकाः ॥७३॥\nएषां कषायकल्काभ्यां सर्पिस्तैलं च साधयेत् ।\nलाभतश्च वसामज्जधान्वप्रातुदवैष्किरम् ॥७४॥\nचतुर्गुणेन पयसा तत् सिद्धं वातशोणितम् ।\nसर्वदेहाश्रितं हन्ति व्याधीन् घोरांश्च वातजान् ॥७५॥",
+      "transliteration": "jīvakarṣabhakau mēdām r̥ṣyaprōktāṁ śatāvarīm।\nmadhukaṁ madhuparṇīṁ ca kākōlīdvayamēva ca॥72॥\nmudgamāṣākhyaparṇinyau daśamūlaṁ punarnavām।\nbalāmr̥tāvidārīśca sāśvagandhāśmabhēdakāḥ॥73॥\nēṣāṁ kaṣāyakalkābhyāṁ sarpistailaṁ ca sādhayēt।\nlābhataśca vasāmajjadhānvaprātudavaiṣkiram॥74॥\ncaturguṇēna payasā tat siddhaṁ vātaśōṇitam।\nsarvadēhāśritaṁ hanti vyādhīn ghōrāṁśca vātajān॥75॥",
+      "transliteration_generated": false,
+      "english": "Jeevaka, rishabhaka, meda, rishyaprokta, shatavari, madhuka, madhuparni, kakoli, kshirakakoli mudgaparni (Phaseolus trilobus), mashaparni (Teramnus labialis), dashamula, punarnava, bala, amrita, vidari, aswagandha and pasanabheda (Saxifraga lingulata), decoction of all these substances is made and again paste of these substances is added to decoction, then oil and ghee cooked along with four times milk, vasā (fat) and majja (marrow) of pecking and gallinaceous birds living in dhanva (dessert) area may be added. Prepared ghee alleviates vatarakta and severe vātik disorders pertaining to all over the body.",
+      "english_source": "carakaonline",
+      "english_alt": "Prepare a medicated ghee-cum-oil, taking cow's ghee and til oil and cooking it with four times the quantity of milk, adding the fat and marrow of whatever may be available of Jangala, gallinaceous and pecker group of creatures along with the decoction and paste of Jivaka, Rishabhaka, Meda, evening mallow, climbing asparagus, liquorice, thorny staff tree, two Kakolis, wild green gram, wild black gram, decaradices, hog's weed, heart-leaved sida, guduch, white yam, winter cherry and. Indian rockfoil. This is curative of rheumatic condition [vata-shonita] and severe diseases due to Vata-provocation, affecting the whole body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "72-75"
+        ],
+        "wisdomlib": [
+          "72-75"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 84
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v076-078",
+      "pada": null,
+      "verse_start": 76,
+      "verse_end": 78,
+      "verse_label": "76-78",
+      "section": "Jivaniya ghee",
+      "sanskrit": "स्थिरा श्वदंष्ट्रा बृहती सारिवा सशतावरी ।\nकाश्मर्याण्यात्मगुप्ता च वृश्चीरो द्वे बले तथा ॥७६॥\nएषां क्वाथे चतुःक्षीरं पृथक् तैलं पृथग्घृतम् ।\nमेदाशतावरीयष्टिजीवन्तीजीवकर्षभैः ॥७७॥\nपक्त्वा मात्रा ततः क्षीरत्रिगुणाऽध्यर्धशर्करा ।\nखजेन मथिता पेया वातरक्ते त्रिदोषजे ॥७८॥",
+      "transliteration": "sthirā śvadaṁṣṭrā br̥hatī sārivā saśatāvarī।\nkāśmaryāṇyātmaguptā ca vr̥ścīrō dvē balē tathā॥76॥\nēṣāṁ kvāthē catuḥkṣīraṁ pr̥thak tailaṁ pr̥thagr̥taṁ ।\nmēdāśatāvarīyaṣṭijīvantījīvakarṣabhaiḥ॥77॥\npaktvā mātrā tataḥ kṣīratriguṇā'dhyardhaśarkarā।\nkhajēna mathitā pēyā vātaraktē tridōṣajē॥78॥",
+      "transliteration_generated": false,
+      "english": "Oil and ghee should be cooked separately with decoction of sthira (Desmodium gangeticum), shvadamishtra (Tribulus terrestris), brihati (Solanum indicum), sariva, shatavari, kashmarya, kapikachhu, vrischira (Boerhavia diffusa), bala and atibala with four times milk and paste of meda, shatavari, madhuyashti, jivanti, jivaka and rishabhaka. Prepared yamaka (combination of two sneha) is kept. One part of yamaka (about 12 ml), three times milk and one and half times sugar mixed together and churned with the churning stick. This mixture should be given to the patient suffering from tridoshaja vatarakta.",
+      "english_source": "carakaonline",
+      "english_alt": "Prepare separately a medicated ghee or.oil by taking cow's ghee or til oil and four times the quantity of milk along with the decoction of ticktrefoil, small caltrops, yellow-berried nightshade, Indian sarsaparilla, climbing asparagus, white teak, cowage, white flowered hog's weed, heart leaved sida and evening mallow adding the paste of Meda, climbing asparagus, liquorice, cork swallow wort, Jivaka and Rishabhaka. When it is well prepared, it should be taken in a proper dose mixed with three times its quantity of milk and one and half times of sugar and well-churned with the churning stick. This is curative of rheumatic conditions of the tridiscordance-type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "76-78"
+        ],
+        "wisdomlib": [
+          "76-78"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 87
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v079-079",
+      "pada": null,
+      "verse_start": 79,
+      "verse_end": 79,
+      "verse_label": "79",
+      "section": "Jivaniya ghee",
+      "sanskrit": "तैलं पयः शर्करां च पाययेद्वा सुमूर्च्छितम् ।\nसर्पिस्तैलसिताक्षौद्रैर्मिश्रं वाऽपि पिबेत् पयः ॥७९॥",
+      "transliteration": "tailaṁ payaḥ śarkarāṁ ca pāyayēdvā sumūrcchitam।\nsarpistailasitākṣaudrairmiśraṁ vā'pi pibēt payaḥ॥79॥",
+      "transliteration_generated": false,
+      "english": "Oil, sugar and milk mixed together and churned should be given to the patient or ghee, taila, sugar and honey mixed with milk should be given to the patients of vatarakta (tridoshaja).",
+      "english_source": "carakaonline",
+      "english_alt": "The patient may also drink til oil well mixed with milk and sugar, or milk mixed with ghee, til oil, sugar and honey.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "79"
+        ],
+        "wisdomlib": [
+          "79"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.59,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v080-080",
+      "pada": null,
+      "verse_start": 80,
+      "verse_end": 80,
+      "verse_label": "80",
+      "section": "Jivaniya ghee",
+      "sanskrit": "अंशुमत्या शृतः प्रस्थः पयसो द्विसितोपलः ।\nपाने प्रशस्यते तद्वत् पिप्पलीनागरैः शृतः ॥८०॥",
+      "transliteration": "aṁśumatyā śr̥taḥ prasthaḥ payasō dvisitōpalaḥ।\npānē praśasyatē tadvat pippalīnāgaraiḥ śr̥taḥ॥80॥",
+      "transliteration_generated": false,
+      "english": "Milk (640 ml) boiled in decoction of shalaparni and added with 80 gm sugar is recommended for drink. Like wise milk boiled with pippali and shunthi is useful in vatarakta.",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated milk prepared from the decoction of ticktrefoil with 64. tolas of milk, and 3 tolas of sugar-candy or similarly, the medicated milk prepared with long pepper and dry ginger is recommended as potion for the rheumatic patient.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "80"
+        ],
+        "wisdomlib": [
+          "80"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v081-081",
+      "pada": null,
+      "verse_start": 81,
+      "verse_end": 81,
+      "verse_label": "81",
+      "section": "Jivaniya ghee",
+      "sanskrit": "बलाशतावलीरास्नादशमूलैः सपीलुभिः ।\nश्यामैरण्डस्थिराभिश्च वातार्तिघ्नं शृतं पयः ॥८१॥",
+      "transliteration": "balāśatāvalīrāsnādaśamūlaiḥ sapīlubhiḥ।\nśyāmairaṇḍasthirābhiśca vātārtighnaṁ śr̥taṁ payaḥ॥81॥",
+      "transliteration_generated": false,
+      "english": "Milk boiled with bala, shatavari, rasna, dashamula, peelu (Salva dorapersica), shyama, eranda and shalaparni, alleviates vatika disorders (and vatarakta)",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated milk, prepared with heart-leaved sida, climbing asparagus, Indian groundsel, deca radices, Indian toothbrush tree, black turpeth, castor plant and ticktrefoil, is curative of pain due to Vata-provocation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "81"
+        ],
+        "wisdomlib": [
+          "81"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.05,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v082-082",
+      "pada": null,
+      "verse_start": 82,
+      "verse_end": 82,
+      "verse_label": "82",
+      "section": "Anulomana treatment",
+      "sanskrit": "धारोष्णं मूत्रयुक्तं वा क्षीरं दोषानुलोमनम् ।\nपिबेद्वा सत्रिवृच्चूर्णं पित्तरक्तावृतानिलः ॥८२॥",
+      "transliteration": "dhārōṣṇaṁ mūtrayuktaṁ vā kṣīraṁ dōṣānulōmanam।\npibēdvā satrivr̥ccūrṇaṁ pittaraktāvr̥tānilaḥ॥82॥",
+      "transliteration_generated": false,
+      "english": "For the anulomana of the dosha (downward movement of the mala dosha), dharoshana dugdha (fresh warm milk) mixed with mutra (cow's urine) should be given to drink, if the vata is avrita by the pitta and rakta, the patient should be given fresh warm milk mixed with trivrita churna to drink.",
+      "english_source": "carakaonline",
+      "english_alt": "The udder-warm milk mixed with cow's urine, being a regulator of morbid humors, may be given as potion or the udder-warm milk prepared with the pulvis of turpeth may be given, in rheumatic condition characterised by occlusion of Vata by the Pitta and blood.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "82"
+        ],
+        "wisdomlib": [
+          "82"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v083-084",
+      "pada": null,
+      "verse_start": 83,
+      "verse_end": 84,
+      "verse_label": "83-84",
+      "section": "Purgative formulations",
+      "sanskrit": "क्षीरेणैरण्डतैलं वा प्रयोगेण पिबेन्नरः ।\nबहुदोषो विरेकार्थं जीर्णे क्षीरौदनाशनः ॥८३॥\nकषायमभयानां वा घृतभृष्टं पिबेन्नरः ।\nक्षीरानुपानं त्रिवृताचूर्णं द्राक्षारसेन वा ॥८४॥",
+      "transliteration": "kṣīrēṇairaṇḍatailaṁ vā prayōgēṇa pibēnnaraḥ।\nbahudōṣō virēkārthaṁ jīrṇē kṣīraudanāśanaḥ॥83॥\nkaṣāyamabhayānāṁ vā ghr̥tabhr̥ṣṭaṁ pibēnnaraḥ।\nkṣīrānupānaṁ trivr̥tācūrṇaṁ drākṣārasēna vā॥84॥",
+      "transliteration_generated": false,
+      "english": "In the patient whom dosha are excessively aggravated should be given eranda taila (castor oil) with milk for purgation. After digestion, the patient should be given rice with milk.\nOne should be given decoction of abhaya (Terminalia chebula) fried with ghee of trivrita churna (powder of Operculina turpethum) either with milk or grape juice.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient with severe morbidity may take a course of. milk mixed with castor oil for purgation, and on digestion of the dose of milk, he may take the diet of rice and milk.\n\nOr, the patient may drink the decoction of. chebulic myrobalan seasoned with ghee; or the juice of grapes mixed with pulvis of turpeth. It maybe followed by a potion of milk,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "83-84"
+        ],
+        "wisdomlib": [
+          "83",
+          "84"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 54
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v085-086",
+      "pada": null,
+      "verse_start": 85,
+      "verse_end": 86,
+      "verse_label": "85-86",
+      "section": "Purgative formulations",
+      "sanskrit": "काश्मर्यं त्रिवृतां द्राक्षां त्रिफलां सपरूषकाम् ।\nशृतं पिबेद्विरेकाय लवणक्षौद्रसंयुतम् ॥८५॥\nत्रिफलायाः कषायं वा पिबेत् क्षौद्रेण संयुतम् ।\nधात्रीहरिद्रामुस्तानां कषायं वा कफाधिकः ॥८६॥",
+      "transliteration": "kāśmaryaṁ trivr̥tāṁ drākṣāṁ triphalāṁ saparūṣakām।\nśr̥taṁ pibēdvirēkāya lavaṇakṣaudrasaṁyutam॥85॥\ntriphalāyāḥ kaṣāyaṁ vā pibēt kṣaudrēṇa saṁyutam।\ndhātrīharidrāmustānāṁ kaṣāyaṁ vā kaphādhikaḥ॥86॥",
+      "transliteration_generated": false,
+      "english": "For purgation, decoction of kashmarya, trivrita, draksha and parushaka (Grewia asiatica) added with salt and honey should be given.\nOne should take decoction of triphala added with honey or decoction of amalaki, haridra and musta added with honey to the patients of kapha predominant vatarakta.",
+      "english_source": "carakaonline",
+      "english_alt": "For the purpose of purgation, the patient may drink the decoction of white teak, turpeth, grapes, the three myrobalans and sweet falsah, mixed with honey and salt.\n\nIn a condition of the predominace of Kapha-provocation, the patient may drink the decoction: the three myrobalans mixed with honey, or the decoction of emblic myrobalan, turmeric and nut grass, mixed with honey.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "85-86"
+        ],
+        "wisdomlib": [
+          "85",
+          "86"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v087-087",
+      "pada": null,
+      "verse_start": 87,
+      "verse_end": 87,
+      "verse_label": "87",
+      "section": "Purgative formulations",
+      "sanskrit": "योगैश्च कल्पविहितैरसकृत्तं विरेचयेत् ।\nमृदुभिः स्नेहसंयुक्तैर्ज्ञात्वा वातं मलावृतम् ॥८७॥",
+      "transliteration": "yōgaiśca kalpavihitairasakr̥ttaṁ virēcayēt।\nmr̥dubhiḥ snēhasaṁyuktairjñātvā vātaṁ malāvr̥tam॥87॥",
+      "transliteration_generated": false,
+      "english": "In case when vata is avrita with mala (waste products of the body) the patient should be given mridu virechana (mild purgatives) mentioned in Kalpa Sthana along with sneha (unctuous substances).",
+      "english_source": "carakaonline",
+      "english_alt": "The physician, finding the Vata to be occluded by the fecal matter, should frequently give mild purgative preparations described in the Section on Pharmaceutics, mixed with unctuous substances.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "87"
+        ],
+        "wisdomlib": [
+          "87"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v088-088",
+      "pada": null,
+      "verse_start": 88,
+      "verse_end": 88,
+      "verse_label": "88",
+      "section": "Importance of basti",
+      "sanskrit": "निर्हरेद्वा मलं तस्य सघृतैः क्षीरबस्तिभिः ।\nन हि बस्तिसमं किञ्चिद्वातरक्तचिकित्सितम् ॥८८॥",
+      "transliteration": "nirharēdvā malaṁ tasya saghr̥taiḥ kṣīrabastibhiḥ।\nna hi bastisamaṁ kiñcidvātaraktacikitsitam॥88॥",
+      "transliteration_generated": false,
+      "english": "Mala (excrements) of the patients of vatarakta should be eliminated by administrating basti (enema) of ksheera (milk) mixed with ghrita. There is no treatment of vatarakta efficient as basti.",
+      "english_source": "carakaonline",
+      "english_alt": "Or the fecal matter should be eliminated by means of milk-enema mixed with ghee; there is no remedy comparable to the enema, for the cure of rheumatic conditions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "88"
+        ],
+        "wisdomlib": [
+          "88"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v089-089",
+      "pada": null,
+      "verse_start": 89,
+      "verse_end": 89,
+      "verse_label": "89",
+      "section": "Importance of basti",
+      "sanskrit": "बस्तिवङ्क्षणपार्श्वोरुपर्वास्थिजठरार्तिषु ।\nउदावर्ते च शस्यन्ते निरूहाः सानुवासनाः ॥८९॥",
+      "transliteration": "bastivaṅkṣaṇapārśvōruparvāsthijaṭharārtiṣu।\nudāvartē ca śasyantē nirūhāḥ sānuvāsanāḥ॥89॥",
+      "transliteration_generated": false,
+      "english": "If the patient is suffering from pain in pelvis, groin, flanks, thighs, small joints, bones, upper abdomen and if there is udavarta, niruha basti (enema of decoction made from medicinal herbs) along with anuvasna basti(unctuous enema) are recommended.",
+      "english_source": "carakaonline",
+      "english_alt": "Evacuative and unctuous enemata are recommended in condition of paiu in the hypogastric region, groin, sides, joints, bones and stomach and also in misperistalsis,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "89"
+        ],
+        "wisdomlib": [
+          "89"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v090-090",
+      "pada": null,
+      "verse_start": 90,
+      "verse_end": 90,
+      "verse_label": "90",
+      "section": "Importance of basti",
+      "sanskrit": "दद्यात्तैलानि चेमानि बस्तिकर्मणि बुद्धिमान् ।\nनस्याभ्यञ्जनसेकेषु दाहशूलोपशान्तये ॥९०॥",
+      "transliteration": "dadyāttailāni cēmāni bastikarmaṇi buddhimān।\nnasyābhyañjanasēkēṣu dāhaśūlōpaśāntayē॥90।",
+      "transliteration_generated": false,
+      "english": "The wise physician should administer the following oils as basti (enema) or nasya (nasal medication), abhyanga (massage) and parisheka to alleviate daha (burning sensation) and pain.",
+      "english_source": "carakaonline",
+      "english_alt": "The wise physician may prescribe the following oils in the administration of enema, inunction and affusion, for the alleviation of burning ind colic.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "90"
+        ],
+        "wisdomlib": [
+          "90"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v091-095",
+      "pada": null,
+      "verse_start": 91,
+      "verse_end": 95,
+      "verse_label": "91-95",
+      "section": "Madhuparnyadi tailam",
+      "sanskrit": "मधुयष्ट्यास्तुलायास्तु कषाये पादशेषिते ।\nतैलाढकं समक्षीरं पचेत् कल्कैः पलोन्मितैः ॥९१॥\nशतपुष्पावरीमूर्वापयस्यागुरुचन्दनैः ।\nस्थिराहंसपदीमांसीद्विमेदामधुपर्णिभिः ॥९२॥\nकाकोलीक्षीरकाकोलीतामलक्यृद्धिपद्मकैः ।\nजीवकर्षभजीवन्तीत्वक्पत्रनखवालकैः ॥९३॥\nप्रपौण्डरीकमञ्जिष्ठासारिवैन्द्रीवितुन्नकैः ।\nचतुष्प्रयोगात्तद्धन्ति तैलं मारुतशोणितम् ॥९४॥\nसोपद्रवं साङ्गशूलं सर्वगात्रानुगं तथा ।\nवातासृक्पित्तदाहार्तिज्वरघ्नं बलवर्णकृत् ॥९५॥\nइति मधुपर्ण्यादितैलम् ।",
+      "transliteration": "madhuyaShTyAstulAyAstu kaShAye pAdasheShite ।\ntailADhakaM samakShIraM pacet kalkaiH palonmitaiH ॥91॥\nshatapuShpAvarImUrvApayasyAgurucandanaiH ।\nsthirAhaMsapadImAMsIdvimedAmadhuparNibhiH ॥92॥\nkAkolIkShIrakAkolItAmalakyRuddhipadmakaiH ।\njIvakarShabhajIvantItvakpatranakhavAlakaiH ॥93॥\nprapauNDarIkama~jjiShThAsArivaindrIvitunnakaiH ।\ncatuShprayogAttaddhanti tailaM mArutaśonitam ॥94॥\nsopadravaM sA~ggashUlaM sarvagAtrAnugaM tathA ।\nvātasRukpittadAhArtijvaraghnaM balavarNakRut ॥95॥\niti madhuparNyAditailam ।",
+      "transliteration_generated": false,
+      "english": "Decoction of four kg madhuyashti (Glycyrrhiza glabra) should be prepared and than 2.56 kg oil with equal quantity of milk be cooked with decoction in mild flame, during cooking kalka ( paste) of shatapushpa, shatavari, murva, payasya (Holostemma rheedianum), aguru, chandana, shalparni, hansapadi(Adiantum lunulatum), mansi, meda, mahameda, madhuparni (Tinospora cordifolia), kakoli, kshirakakoli, tamalaki, ṛiddhi,padmaka, jeevaka, risbhaka, jeevanti (Leptadenia reticulate), twak, patra, nakha (Helix aspera), sugandhabala (Pabonia podorata), prapondarika (Cassia absus), manjishtha, sariva, aindri (Citrullus colocynthis) and vitunnaka (Coriandrum sativum) be added. This madhuparnayadi tailam be used in four ways pana, nasya, basti and snehana (intake, nasal medication, enema of medicated substance and massage with medicated oils) alleviates vatarakta associated with complications, pain in the body and disease spread all over the body. This oil is very effective in vatarakta with daha (burning sensation) caused by pitta and fever, it also promotes strength of the body and complexion.",
+      "english_source": "carakaonline",
+      "english_alt": "Decoct 400 tolas of liquorice in water till it is reduced to one fourth of its quantity; prepare a medicated oil in it with 256 tolas of oil and an equal quantity of milk, adding the paste of four tolas of each of dill seeds, climbing asparagus, trilobed virgin's bower, milky yam, eagle-wood, sandal wood, ticktrefoil, maiden hair, nardus, the two Medas, guduch, Kakoli, Kshirakakoli, featherfoil, Riddhi, Himalayan cherry, Jivaka, Rishabhaka, cork swallow wort, cinnamon bark, cinnamon leaves, shell, fragrant sticky mallow, lotus rhizome, madder, Indian sarsaparilla, Aindri and coriander. This oil administered in the four modes cures rheumatic condition which is associated with complications or with pain in the body or which has pervaded the whole body This is also curative of pain due to rheumatic condition [vata-shonita], Pitta provocation, burning and fever, and acts as a promoter of strength and complexion. Thus hat been described 'The Compound Liquorice Oil.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "91-95"
+        ],
+        "wisdomlib": [
+          "91-95"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 147
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v096-102",
+      "pada": null,
+      "verse_start": 96,
+      "verse_end": 102,
+      "verse_label": "96-102",
+      "section": "Sukumaraka tailam",
+      "sanskrit": "मधुकस्य शतं द्राक्षा खर्जूराणि परूषकम् ।\nमधूकौदनपाक्यौ च प्रस्थं मुञ्जातकस्य च ॥९६॥\nकाश्मर्याढकमित्येतच्चतुर्द्रोणे पचेदपाम् ।\nशेषेऽष्टभागे पूते च तस्मिंस्तैलाढकं पचेत् ॥९७॥\nतथाऽऽमलककाश्मर्यविदारीक्षुरसैः समैः ।\nचतुर्द्रोणेन पयसा कल्कं दत्त्वा पलोन्मितम् ॥९८॥\nकदम्बामलकाक्षोटपद्मबीजकशेरुकम् ।\nशृङ्गाटकं शृङ्गवेरं लवाणं पिप्पलीं सिताम् ॥९९॥\nजीवनीयैश्च संसिद्धं क्षौद्रप्रस्थेन संसृजेत् ।\nनस्याभ्यञ्जनपानेषु बस्तौ चापि नियोजयेत् ॥१००॥\nवातव्याधिषु सर्वेषु मन्यास्तम्भे हनुग्रहे ।\nसर्वाङ्गैकाङ्गवाते च क्षतक्षीणे क्षतज्वरे ॥१०१॥\nसुकुमारकमित्येतद्वातास्रामयनाशनम् ।\nस्वरवर्णकरं तैलमारोग्यबलपुष्टिदम् ॥१०२॥\nइति सुकुमारकतैलम् ।",
+      "transliteration": "madhukasya śataṁ drākṣā kharjūrāṇi parūṣakam।\nmadhūkaudanapākyau ca prasthaṁ muñjātakasya ca॥96॥\nkāśmaryāḍhakamityētaccaturdrōṇē pacēdapām।\nśēṣē'ṣṭabhāgē pūtē ca tasmiṁstailāḍhakaṁ pacēt॥97॥\ntathāmalakakāśmaryavidārīkṣurasaiḥ samaiḥ।\ncaturdrōṇēna payasā kalkaṁ dattvā palōnmitam॥98॥\nkadambāmalakākṣōṭapadmabījakaśērukam।\nśr̥ṅgāṭakaṁ śr̥ṅgavēraṁ lavāṇaṁ pippalīṁ sitām॥99॥\njīvanīyaiśca saṁsiddhaṁ kṣaudraprasthēna saṁsr̥jēt।\nnasyābhyañjanapānēṣu bastau cāpi niyōjayēt॥100॥\nvātavyādhiṣu sarvēṣu manyāstambhē hanugrahē।\nsarvāṅgaikāṅgavātē ca kṣatakṣīṇē kṣatajvarē॥101॥\nsukumārakamityētadvātāsrāmayanāśanam।\nsvaravarṇakaraṁ tailamārōgyabalapuṣṭidam॥102॥\niti sukumārakatailam",
+      "transliteration_generated": false,
+      "english": "Madhuka 100 pala (about 4 kg) draksha, kharjura (Phoenix dactylifera), parushaka, madhuka (Bassia latifolia), audanapaki (abutilon indicum), munjataka (Saccharum munja) each one pala (400 gm) kashmarya, one adhaka (about 2.56 kg) all ingredients to be crushed and boiled in 40.96 liters of water, reduced to one eighth and filtered, with the decoction 2.56 kg oil, equal quantity of the juices of amalaki, kashmarya, vidari (Pueraria tuberosa) and sugarcane alongwith 40.96 liters of milk and 40 gms each of paste of following drugs- kadamba (Anthocephalus kadama),amalaki, akshota (Juglans regia), lotus seeds (Nelumbium speciosum), kasheruka (Scirpus kysoor), shringataka (Trapa bispinosa), shunthi, saindhava, lavana (rock salt), pippali, sarkara (cane sugar), and herbs of jeevaniya gana (Ca. Su 4 /8-1) to be mixed and cooked. Then oil is prepared it allow to cool and then honey 640 gm should be added with and kept. This sukumaraka taila should be used in the form of nasyam (nasal medication), abhyanga (massage with medicated oils), pāna (intake) and basti (enema) in all vata disorders, manyastambha (torticollis), hanugraha (lock jaw) sarvanga vata (generalized vata), ekanga vata (localized vata), kshatakshina (wasting caused by injury) and kshataja jwara (fever caused by wound) and it alleviates vatarakta; promotes voice, complexion, health, strength and corpulence of the body.\nThis ends explanation of sukumarakam tailam.",
+      "english_source": "carakaonline",
+      "english_alt": "Decoct 400 tolas of liquorice and 64 tolas each of grapes, dates, sweet falsah, mahwa, crested purple nail-dye, salep and 256 tolas of white teak, in 4096 tolas of water, till it is reduced to ⅛ (1/8th) the quantity, filter it and then prepare a medicated oil, taking 256 tolas of oil with an equal quantity of the juices of emblic myrobalan, white teak, white yam and sugar cane and 4096 tolas of milk adding the paste of 4 tolas of each of cadamba, emblic myrobalan, walnut, lotus seeds, rush nut, water chest nut, ginger, rock-salt, long pepper, sugar and drugs of the life promoter group. When it gets cold, mix it with 64 tolas of honey. This oil should be used as nasal medication, inunction, potion and enema in all diseases due to Vata provocation as well as in rigidity of the neck, lock-jaw and affection of a single limb or the whole body, cachexia due to pectoral lesion and in fever due to trauma. This 'Sukumaraka oil' is curative of rheumatic condition and is a promoter of the voice, complexion health, vitality and robustness. Thus has been described 'The Sukumaraka Oil'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "96-102"
+        ],
+        "wisdomlib": [
+          "96-102"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 212
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v103-109",
+      "pada": null,
+      "verse_start": 103,
+      "verse_end": 109,
+      "verse_label": "103-109",
+      "section": "Amritadya tailam",
+      "sanskrit": "गुडूचीं मधुकं ह्रस्वं पञ्चमूलं पुनर्नवाम् ।\nरास्नामेरण्डमूलं च जीवनीयानि लाभतः ॥१०३॥\nपलानां शतकैर्भागैर्बलापञ्चशतं तथा ।\nकोलबिल्वयवान्माषान्कुलत्थांश्चाढकोन्मितान् ॥१०४॥\nकाश्मर्याणां सुशुष्काणां द्रोणं द्रोणशतेऽम्भसि ।\nसाधयेज्जर्जरं धौतं चतुर्द्रोणं च शेषयेत् ॥१०५॥\nतैलद्रोणं पचेत्तेन दत्त्वा पञ्चगुणं पयः ।\nपिष्ट्वा त्रिपलिकं चैव चन्दनोशीरकेशरम् ॥१०६॥\nपत्रैलागुरुकुष्ठानि तगरं मधुयष्टिकाम् ।\nमञ्जिष्ठाष्टपलं चैव तत् सिद्धं सार्वयौगिकम् ॥१०७॥\nवातरक्ते क्षतक्षीणे भारार्ते क्षीणरेतसि ।\nवेपनाक्षेपभग्नानां सर्वाङ्गैकाङ्गरोगिणाम् ॥१०८॥\nयोनिदोषमपस्मारमुन्मादं खञ्जपङ्गुताम् ।\nहन्यात् प्रसवनं चैतत्तैलाग्र्यममृताह्वयम् ॥१०९॥\nइत्यमृताद्यं तैलम् ।",
+      "transliteration": "guḍūcīṁ madhukaṁ hrasvaṁ pañcamūlaṁ punarnavām।\nrāsnāmēraṇḍamūlaṁ ca jīvanīyāni lābhataḥ॥103॥\npalānāṁ śatakairbhāgairbalāpañcaśataṁ tathā।\nkōlabilvayavānmāṣānkulatthāṁścāḍhakōnmitān॥104॥\nkāśmaryāṇāṁ suśuṣkāṇāṁ drōṇaṁ drōṇaśatē'mbhasi।\nsādhayējjarjaraṁ dhautaṁ caturdrōṇaṁ ca śēṣayēt॥105॥\ntailadrōṇaṁ pacēttēna dattvā pañcaguṇaṁ payaḥ।\npiṣṭvā tripalikaṁ caiva candanōśīrakēśaram॥106॥\npatrailāgurukuṣṭhāni tagaraṁ madhuyaṣṭikām।\nmañjiṣṭhāṣṭapalaṁ caiva tat siddhaṁ sārvayaugikam॥107॥\nvātaraktē kṣatakṣīṇē bhārārtē kṣīṇarētasi।\nvēpanākṣēpabhagnānāṁ sarvāṅgaikāṅgarōgiṇām॥108॥\nyōnidōṣamapasmāramunmādaṁ khañjapaṅgutām।\nhanyāt prasavanaṁ caitattailāgryamamr̥tāhvayam॥109॥\nity amr̥tādyaṁ tailam",
+      "transliteration_generated": false,
+      "english": "Guduchi, madhuka, laghu panchamula (shalparni, prishnaparni, choti kateri, badi kateri, gokshura), punarnava, rasna, eranda moola, herbs of jeevaniya gana (each 4 kg), bala (20 kg), kola (Zizyphus jujuba), bilwa, yava, masha (black gram) and kulattha (horse shoe gram) each 2.56 kg, dried fruit of kashmarya, all substances well crushed and then boiled in 1024 liters water and reduced to about 40.96 liters and filtered, now 10.24 liters oil and five times (about 56.20 liters) milk is added with decoction and cooked alongwith the paste of chandana, usheera (Andropogon muricatus), keshara, tejapatra, aguru, kustha, tagara, madhuyashti and manjishtha each 120 gm be added with. After well cooked as per sneha siddhi lakshana the oil is separated. This oil known as amritadya taila is very effective in vatarakta, kshatakshina (wasting caused by injury), affliction by carrying heavy load, ksheena sukra (weakness/ dyskinesia of semen), vepana (tremors), convulsions, fractures and generalized or localized diseases. It also alleviates yonidosha (diseases of female reproductive system), apasmara (epilepsy), unmada (insanity), khanjapangutam (limping and lameness) and makes possible easy delivery of foetus.\nThis explains amritadyam tailam.",
+      "english_source": "carakaonline",
+      "english_alt": "Decoct 400 tolas of each of guduch, liquorice, minor penta-radices, hog's weed, Indian groundsel, root of castor plant, the available drugs of the life-promoter group, 2000 tolas of heart-leaved sida and 256 tolas of jujube, bael, barley, black gram, horse gram, and 1024 tolas of well-dried fruits of white teak, with 102400 tolas of water, till it is reduced to 4096 tolas. The drugs used in preparing the decoction should be crushed and washed. Prepare a medicated oil with the aforesaid decoction, with 1024 tolas of oil and five times its quantity of milk adding the paste of 12 tolas of each of sandal wood, cuscus grass, fragrant poon, cinnamon bark, cardamom, eaglewood, costus, Indian valerian, liquorice and 32 tolas of madder. Thus prepared, this medicated oil can be used in all modes as a remedy for rheumatic condition due to pectoral lesion, exhaustion due to excessive loadcarrying, deficiency of semen, tremors, Convulsions, fractures, affection of a single limb or all the limbs, gynecic disorders, epilepsy, insanity and lameness of hands or legs. This excellent oil known as the 'Compound Guduch Oil' is also ecbolic in action. Thus has been described 'The Compound Guduch Oil'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "103-109"
+        ],
+        "wisdomlib": [
+          "103-109"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 179
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v110-113",
+      "pada": null,
+      "verse_start": 110,
+      "verse_end": 113,
+      "verse_label": "110-113",
+      "section": "Mahapadma tailam",
+      "sanskrit": "पद्मवेतसयष्ट्याह्वफेनिलापद्मकोत्पलैः ।\nपृथक्पञ्चपलैर्दर्भबलाचन्दनकिंशुकैः ॥११०॥\nजले शृतैः पचेत्तैलप्रस्थं सौवीरसम्मितम् ।\nलोध्रकालीयकोशीरजीवकर्षभकेशरैः ॥१११॥\nमदयन्तीलतापत्रपद्मकेशरपद्मकैः ।\nप्रपौण्डरीककाश्मर्यमांसीमेदाप्रियङ्गुभिः ॥११२॥\nकुङ्कुमस्य पलार्धेन मञ्जिष्ठायाः पलेन च ।\nमहापद्ममिदं तैलं वातासृग्ज्वरनाशनम् ॥११३॥\nइति महापद्मं तैलम् ।",
+      "transliteration": "padmavetasayaShTyAhvaphenilApadmakotpalaiH ।\npRuthakpa~jcapalairdarbhabalAcandanakiMshukaiH ॥110॥\njale shRutaiH pacettailaprasthaM sauvIrasammitam ।\nlodhrakAlIyakoshIrajIvakarShabhakesharaiH ॥111॥\nmadayantIlatApatrapadmakesharapadmakaiH ।\nprapauNDarIkakAshmaryamAMsImedApriya~ggubhiH ॥112॥\nku~gkumasya palArdhena ma~jjiShThAyAH palena ca ।\nmahApadmamidaM tailaM vātasRugjvaranAshanam ॥113॥\niti mahApadmaM tailam ।",
+      "transliteration_generated": false,
+      "english": "Padma, vetasa (Salix caprea), madhuyashti, phenila (Sapindus mukorossi), kamala, utapala, bala, chandana and kinshuka (butea frondośa) each 200 gm crushed and decocted in water. With this decoction 640 gm of oil should be cooked with equal quantity of sauvira (type of vinegar) and paste of lodhra, kaliyaka (Barberis aristata), ushira, jeevaka, risbhaka (in lieu Pueraria tuberosa) nagakeshara, padmaka, prapaundrika, kashmarya, mansi, meda, priyangu and kumkuma 20 gm and manjishta 40 gm. This mahapadma taila alleviates vatarakta and jwara (fever).\nThis ends explanation of mahapadma tailam.",
+      "english_source": "carakaonline",
+      "english_alt": "Decoct 20 tolas each of lotus, country-willow, liquorice, soapnut, Himalayan cherry, blue water lily, sacrificial grass, heart-leaved sida, sandal wood and palas in water; prepare a medicated oil with this decoction and 64 tolas of Sauviraka wine, adding the paste of two tolas of each of lodh, yellow sandal, cuscus grass, Jivaka, Rishabhaka, fragrant poon, [he?na], madder, cinnamon-leaf, lotus filaments. Himalayan cherry, lotus rhizomes, white teak, nardus, Meda, perfumed cherry and saffron and four tolas of madder. This Major Lotus Oil is curative of rheumatic conditions and fever. Thus has been described 'The Major Lotus Oil'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "110-113"
+        ],
+        "wisdomlib": [
+          "110-113"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [],
+      "word_count": 85
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v114-118",
+      "pada": null,
+      "verse_start": 114,
+      "verse_end": 118,
+      "verse_label": "114-118",
+      "section": "Khuddaka padmaka tailam",
+      "sanskrit": "पद्मकोशीरयष्ट्याह्वरजनीक्वाथसाधितम् ।\nस्यात् पिष्टैः सर्जमञ्जिष्ठावीराकाकोलिचन्दनैः ॥११४॥\nखुड्डाकपद्मकमिदं तैलं वातास्रदाहनुत् ।११५।\nइति खुड्डाकपद्मकं तैलम् ।\nशतेन यष्टिमधुकात् साध्यं दशगुणं पयः ॥११५॥\nतस्मिंस्तैले चतुर्द्रोणे मधुकस्य पलेन तु ।\nसिद्धं मधुककाश्मर्यसैर्वा वातरक्तनुत् ॥११६॥\nमधुपर्ण्याः पलं पिष्ट्वा तैलप्रस्थं चतुर्गुणे।\nक्षीरे साध्यं शतं कृत्वा तदेवं मधुकाच्छते ॥११७॥\nसिद्धं देयं त्रिदोषे स्याद्वातास्रे श्वासकासनुत् ।\nहृत्पाण्डुरोगवीसर्पकामलादाहनाशनम् ॥११८॥\nइति शतपाकं मधुकतैलम् ॥",
+      "transliteration": "padmakōśīrayaṣṭyāhvarajanīkvāthasādhitam।\nsyāt piṣṭaiḥ sarjamañjiṣṭhāvīrākākōlicandanaiḥ॥114॥\nkhuḍḍākapadmakamidaṁ tailaṁ vātāsradāhanut।115।\niti khuḍḍākapadmakaṁ tailam\nśatēna yaṣṭimadhukāt sādhyaṁ daśaguṇaṁ payaḥ॥115॥\ntasmiṁstailē caturdrōṇē madhukasya palēna tu।\nsiddhaṁ madhukakāśmaryasairvā vātaraktanut॥116॥\nmadhuparṇyāḥ palaṁ piṣṭvā tailaprasthaṁ caturguṇē।\nkṣīrē sādhyaṁ śataṁ kr̥tvā tadēvaṁ madhukācchatē॥117॥\nsiddhaṁ dēyaṁ tridōṣē syādvātāsrē śvāsakāsanut।\nhr̥tpāṇḍurōgavīsarpakāmalādāhanāśanam॥118॥\niti śatapākaṁ madhukatailam",
+      "transliteration_generated": false,
+      "english": "Oil fortified with the decoction of padmaka, ushira, madhuyashti, and haridra along with the paste of sarja (Shorea robusta) manjishtha, veera, kakoli, and chandana. This khuddakapadmaka taila alleviates vatarakta and daha (burning sensation)\nThis ends explanation of khuddakapadmaka tailam.\n\n4 kg of madhuyaśti is boiled in ten times of milk (40 litres) and reduced to 10 litres, with this oil 40.96 litres should be cooked with the paste of 40 gm of madhuka or juice of madhuka and kashmarya. This taila alleviates vatarakta.\nPaste of madhuparni 40 gm, oil 640 gm should be cooked with the paste of madhuparni 40 gm and 2.56 liter milk and taila is obtained. This should be repeated hundred times, adding paste of madhuka 40 gms each times. It should be used in tridoshaja vatarakta and is also beneficial in dyspnea, cough, cardiac disorders, anemia, erysepales, jaundice and burning sensation.\nThis ends explanation of shatapakam madhuka tailam.",
+      "english_source": "carakaonline",
+      "english_alt": "Prepare a medicated oil with the decoction of Himalayan cherry, cuscus grass, liquorice and turmeric, adding the paste of sal, madder, climbing asparagus, Kakoli and sandal wood. This 'Minor Cherry Oil' is curative of rheumatic conditions and burning. Thus has been described 'The Minor Himalayan Cherry Oil'.\n\nPrepare a medicated milk taking 4000 tolas of milk and 400 tolas of liquorice Prepare a medicated oil with this milk taking 4096 tolas of oil, adding four tolas of the paste of liquorice; or the oil prepared with the juice of liquorice and white teak, may also be taken; these are curative of rheumatic conditions.\n\nPrepare a medicated oil, taking 64 tolas of til oil, in four times its quantity of milk, adding the paste of 4 tolas of guduch; repeat this procedure a hundred times. Thus, this oil, prepared with 400 tolas of liquorice, is curative of tridiscordant type of rheumatic conditions, dyspnea, cough, cardiac disorders, anemia, acute spreading affections, jaundice and burning. Thus has been described 'The Hundred times prepared Liquorice Oil.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "114-115",
+          "115-118"
+        ],
+        "wisdomlib": [
+          "114-114½",
+          "115-116",
+          "117-118"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 152
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v119-120",
+      "pada": null,
+      "verse_start": 119,
+      "verse_end": 120,
+      "verse_label": "119-120",
+      "section": "Shatapaki or sahastrapaki bala tailam",
+      "sanskrit": "बलाकषायकल्काभ्यां तैलं क्षीरसमं पचेत् ।\nसहस्रं शतवारं वा वातासृग्वातरोगनुत् ॥११९॥\nरसायनमिदं श्रेष्ठमिन्द्रियाणां प्रसादनम् ।\nजीवनं बृंहणं स्वर्यं शुक्रासृग्दोषनाशनम् ॥१२०॥\nइति सहस्रपाकं शतपाकं वा बलातैलम् ।",
+      "transliteration": "balākaṣāyakalkābhyāṁ tailaṁ kṣīrasamaṁ pacēt।\nsahasraṁ śatavāraṁ vā vātāsr̥gvātarōganut॥119॥\nrasāyanamidaṁ śrēṣṭhamindriyāṇāṁ prasādanam।\njīvanaṁ br̥ṁhaṇaṁ svaryaṁ śukrāsr̥gdōṣanāśanam॥120॥\niti sahasrapākaṁ śatapākaṁ vā balātailam",
+      "transliteration_generated": false,
+      "english": "Take decoction of bala, paste of bala, milk and oil and cook till siddha lakshana is observed. The process should be repeated either hundred or thousand times. This bala taila alleviates vatarakta and vata disorders. It is an excellent rasayana, which is very good promoter of sensual well being, vitaliser, promote body build, very well for voice, and alleviates shukra dhatu elated as well as menstrual disorders.",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated oil prepared of the decoction and paste of heart-leaved sida and oil, with an equal quantity of milk, and repeating the procedure from a 100 to a 1000 times. This is curative of rheumatic conditions and Vata disorders; it is an Excellent vitaliser, promoter of the clarity of the sense-perceptions, lifepromoter roborant, promotive of voice and curative of the morbidity of semen and blood. Thus has been described 'The Hundred or Thousand times prepared Sida Oil'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "119-120"
+        ],
+        "wisdomlib": [
+          "119-120"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 67
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v121-122",
+      "pada": null,
+      "verse_start": 121,
+      "verse_end": 122,
+      "verse_label": "121-122",
+      "section": "Shatapaki or sahastrapaki bala tailam",
+      "sanskrit": "गुडूचीरसदुग्धाभ्यां तैलं द्राक्षारसेन वा ।\nसिद्धं मधुककाश्मर्यरसैर्वा वातरक्तनुत् ॥१२१॥\nआरनालाढके तैलं पादसर्जरसं शृतम् ।\nप्रभूते खजितं तोये ज्वरदाहार्तिनुत् परम् ॥१२२॥",
+      "transliteration": "guḍūcīrasadugdhābhyāṁ tailaṁ drākṣārasēna vā।\nsiddhaṁ madhukakāśmaryarasairvā vātaraktanut॥121॥\nāranālāḍhakē tailaṁ pādasarjarasaṁ śr̥tam।\nprabhūtē khajitaṁ tōyē jvaradāhārtinut param॥122॥",
+      "transliteration_generated": false,
+      "english": "Oil cooked with the juice of the guduchi and milk or with grape juice or with the juice of madhuka and kashmarya alleviates vatarakta.\nOil 650 ml cooked in l2.56 liters of sour gruel with one fourth sarja rasa (resin of Shorea robusta) and then churned in plenty of water and separated. This oil is an excellent alleviator of discomfort of jwara and daha (fever and burning sensation).",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated oil prepared from til oil, with the juice of guduch aud milk or with the juice of grapes, or with the juice of liquorice and of white teak, is curative of rheumatic conditions.\n\nThe medicated oil prepared of til oil with 256 tolas of sour conjee, and one fourth the quantity of sal resin and well churned with water, is an excellent cure for pain due to fever and burning.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "121-122"
+        ],
+        "wisdomlib": [
+          "121",
+          "122"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 68
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v123-123",
+      "pada": null,
+      "verse_start": 123,
+      "verse_end": 123,
+      "verse_label": "123",
+      "section": "Pinda tailam",
+      "sanskrit": "समधूच्छिष्टमाञ्जिष्ठं ससर्जरससारिवम् ।\nपिण्डतैलं तदभ्यङ्गाद्बातरक्तरुजापहम् ॥१२३॥\nइति पिण्डतैलम् ।",
+      "transliteration": "samadhūcchiṣṭamañjiṣṭhaṁ sasarjarasasārivam।\npiṇḍatailaṁ tadabhyaṅgādbātaraktarujāpaham॥123॥\niti piṇḍatailam",
+      "transliteration_generated": false,
+      "english": "Oil cooked with the honey bee wax, manjistha, sarja rasa (resin of shorea robusta) and sariva. This oil known as pinda taila, if applied on the body alleviates pain in vatarakta.\nThis ends the explanation of pinda tailam.",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated oil named Pinda oil, prepared from til oil with bee's wax, madder, sal-resin and Indian sarsaparilla used as inunction is curative of the pain due to rheumatic conditions. Thus has been described 'Pinda oil' or the 'Lumped Oil'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "123"
+        ],
+        "wisdomlib": [
+          "123"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v124-124",
+      "pada": null,
+      "verse_start": 124,
+      "verse_end": 124,
+      "verse_label": "124",
+      "section": "Dashamula processed milk",
+      "sanskrit": "दशमूलशृतं क्षीरं सद्यः शूलनिवारणम् ।\nपरिषेकोऽनिलप्राये तद्वत् कोष्णेन सर्पिषा ॥१२४॥",
+      "transliteration": "daśamūlaśr̥taṁ kṣīraṁ sadyaḥ śūlanivāraṇam।\npariṣēkō'nilaprāyē tadvat kōṣṇēna sarpiṣā॥124॥",
+      "transliteration_generated": false,
+      "english": "The milk boiled with decoction of dashamula alleviates pain immediately. Application of warm ghee on the body may remove vatika shula (pain caused by vata).",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated milk prepayed of deca-radices is a quick cure for pain; similarly, an affusion with warm ghee is curative of rheumatic condition due to Vata-provocation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "124"
+        ],
+        "wisdomlib": [
+          "124"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v125-126",
+      "pada": null,
+      "verse_start": 125,
+      "verse_end": 126,
+      "verse_label": "125-126",
+      "section": "Various external applications",
+      "sanskrit": "स्नेहैर्मधुरसिद्धैर्वा चतुर्भिः परिषेचयेत् ।\nस्तम्भाक्षेपकशूलार्तं कोष्णैर्दाहे तु शीतलैः ॥१२५॥\nतद्वद्गव्याविकच्छागैः क्षीरैस्तैलविमिश्रितैः ।\nक्वाथैर्वा जीवनीयानां पञ्चमूलस्य वा भिषक् ॥१२६॥",
+      "transliteration": "snēhairmadhurasiddhairvā caturbhiḥ pariṣēcayēt।\nstambhākṣēpakaśūlārtaṁ kōṣṇairdāhē tu śītalaiḥ॥125॥\ntadvadgavyāvikacchāgaiḥ kṣīraistailavimiśritaiḥ।\nkvāthairvā jīvanīyānāṁ pañcamūlasya vā bhiṣak॥126॥",
+      "transliteration_generated": false,
+      "english": "In case, if the patient of vatarakta is suffering from stambha (stiffness of the joints), akshepa (convulsions), and pain, one should apply four types of sneha (taila, ghee, vasa and majja) all over the body processed with herbs of madhura gana (jeevaniya gana) and apply warm sneha, if there is burning sensation than cold sneha be applied. Milk of cow, sheep and goat mixed with oil or decoction of jeevaniya gana mixed with oil or decoction of panchamula mixed with oil is sprinkled over in similar ways.",
+      "english_source": "carakaonline",
+      "english_alt": "Warm affusion with ths tetrad of unctuous substances prepared with the drugs of the sweet group should be done to the patient afflicted with stiffness, convulsion and pain; while in the case of the patient suffering from burning, cold affusion should be done.\n\nOil mixed with the milk of the cow, sheep and goat or with the decoction of the drugs of the life-promoter group or of penta-radices may be similarly used by the physician.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "125-126"
+        ],
+        "wisdomlib": [
+          "125",
+          "126"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 87
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v127-127",
+      "pada": null,
+      "verse_start": 127,
+      "verse_end": 127,
+      "verse_label": "127",
+      "section": "Various external applications",
+      "sanskrit": "द्राक्षेक्षुरसमद्यानि दधिमस्त्वम्लकाञ्जिकम् ।\nसेकार्थे तण्डुलक्षौद्रशर्कराम्बु च शस्यते ॥१२७॥",
+      "transliteration": "drākṣēkṣurasamadyāni dadhimastvamlakāñjikam।\nsēkārthē taṇḍulakṣaudraśarkarāmbu ca śasyatē॥127॥",
+      "transliteration_generated": false,
+      "english": "Either juice of grapes or decoction of dried grapes (Vitis vinifera), juice of sugarcane, wine, curd water, sour gruel, rice water, honey and sugar well mixed and sprinkled over the body of the patient suffering from vatarakta to alleviate daha (burning sensation).",
+      "english_source": "carakaonline",
+      "english_alt": "For the purpose of affusion, the juices of grapes and sugar cane, wines, supernatant part of curds, sour conjee, rice-water, honey-water and sugar-water are recommended.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "127"
+        ],
+        "wisdomlib": [
+          "127"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 42
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v128-128",
+      "pada": null,
+      "verse_start": 128,
+      "verse_end": 128,
+      "verse_label": "128",
+      "section": "Various external applications",
+      "sanskrit": "कुमुदोत्पलपद्माद्यैर्मणिहारैः सचन्दनैः ।\nशीततोयानुगैर्दाहे प्रोक्षणं स्पर्शनं हितम् ॥१२८॥",
+      "transliteration": "kumudōtpalapadmādyairmaṇihāraiḥ sacandanaiḥ।\nśītatōyānugairdāhē prōkṣaṇaṁ sparśanaṁ hitam॥128॥",
+      "transliteration_generated": false,
+      "english": "In case of burning sensation sponging and contact with the flowers of kumuda, utpala, padma (different varieties of lotus) etc, necklace of gems and sandal wood pieces immersed in cold water is beneficial.",
+      "english_source": "carakaonline",
+      "english_alt": "Sprinkling and application with night lotus, blue water-lily, sacred lotus etc; strings of gems and sandal, immersed in cold water are beneficial in condition of burning",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "128"
+        ],
+        "wisdomlib": [
+          "128"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v129-130",
+      "pada": null,
+      "verse_start": 129,
+      "verse_end": 130,
+      "verse_label": "129-130",
+      "section": "Various external applications",
+      "sanskrit": "चन्द्रपादाम्बुसंसिक्ते क्षौमपद्मदलच्छदे ।\nशयने पुलिनस्पर्शशीतमारुतवीजिते ॥१२९॥\nचन्दनार्द्रस्तनकराः प्रिया नार्यः प्रियंवदाः ।\nस्पर्शशीताः सुखस्पर्शा घ्नन्ति दाहं रुजं क्लमम् ॥१३०॥",
+      "transliteration": "candrapādāmbusaṁsiktē kṣaumapadmadalacchadē।\nśayanē pulinasparśaśītamārutavījitē॥129॥\ncandanārdrastanakarāḥ priyā nāryaḥ priyaṁvadāḥ।\nsparśaśītāḥ sukhasparśā ghnanti dāhaṁ rujaṁ klamam॥130॥",
+      "transliteration_generated": false,
+      "english": "The patient lying on a bed moistened with dews, exposed to moon rays, covered with flax and lotus leaves and fanned with breeze cooled by contact of sandy beach, and touched by beloved and sweet spoken women who have applied sandal paste on their breasts and hands due to which their body touch has become cold and smooth, it reduces burning sensation, pain and exhaustion.",
+      "english_source": "carakaonline",
+      "english_alt": "The company of agreeable, beloved and pleasant spoken women with their breasts and arms anointed with sandal paste, cool and delightful to the touch, removes the burning, pain and exhaustion in the patient who is made to lie on a couch sprinkled with dew water and spread over with fine linen and the petals of lotuses, and fanned by cool breezes blowing from river-banks.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "129-130"
+        ],
+        "wisdomlib": [
+          "129-130"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 65
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v131-132",
+      "pada": null,
+      "verse_start": 131,
+      "verse_end": 132,
+      "verse_label": "131-132",
+      "section": "Various external applications",
+      "sanskrit": "सरागे सरुजे दाहे रक्तं विस्राव्य लेपयेत् ।\nमधुकाश्वत्थत्वङ्मांसीवीरोदुम्बरशाद्वलैः ॥१३१॥\nजलजैर्यवचूर्णैर्वा सयष्ट्याह्वपयोघृतैः ।\nसर्पिषा जीवनीयैर्वा पिष्टैर्लेपोऽर्तिदाहनुत् ॥१३२॥",
+      "transliteration": "sarāgē sarujē dāhē raktaṁ visrāvya lēpayēt।\nmadhukāśvatthatvaṅmāṁsīvīrōdumbaraśādvalaiḥ॥131॥\njalajairyavacūrṇairvā sayaṣṭyāhvapayōghr̥taiḥ।\nsarpiṣā jīvanīyairvā piṣṭairlēpō'rtidāhanut॥132॥",
+      "transliteration_generated": false,
+      "english": "In case of patient of vatarakta having redness, pain, and burning sensation, blood letting should be done followed by application of paste prepared from madhuka, ashvattha, mamsi, udumbara, shadvala (green Cynodon dactylon) and kshirakakoli or paste prepared either from aquatic flowers (lotus etc.) or barley, yashtimadhu, milk and ghee or that of herbs of jeevaniya gana mixed with ghee.",
+      "english_source": "carakaonline",
+      "english_alt": "In rheumatic conditions with redness, pain and burning, the blood should be depleted and the part should be treated with an application of liquorice; bark of holy fig, nardus, climbing asparagus, gular fig, scutch grass, aquatic drugs or barley-powder, mixed with liquorice, milk and ghee, or the ghee prepared with life-promoter group of drugs can be used. This cures the pain and burning.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "131-132"
+        ],
+        "wisdomlib": [
+          "131-132"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 59
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v133-133",
+      "pada": null,
+      "verse_start": 133,
+      "verse_end": 133,
+      "verse_label": "133",
+      "section": "Various external applications",
+      "sanskrit": "तिलाः प्रियालो मधुकं बिसं मूलं च वेतसात् ।\nआजेन पयसा पिष्टः प्रलेपो दाहरागनुत् ॥१३३॥",
+      "transliteration": "tilāḥ priyālō madhukaṁ bisaṁ mūlaṁ ca vētasāt।\nājēna payasā piṣṭaḥ pralēpō dāharāganut॥133॥",
+      "transliteration_generated": false,
+      "english": "Tila (sesame), priyala, madhuka, bisa (lotus rhizome) and vetas (root of salix capria) pounded with goat's milk and applied on the body in the form of paste relieves burning sensation (in vatarakta).",
+      "english_source": "carakaonline",
+      "english_alt": "The application, made of til, Buchanan's mango, liquorice, lotus-rhizomes and root of country willow, pounded with goat s milk, is curative of redness and burning.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "133"
+        ],
+        "wisdomlib": [
+          "133"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v134-136",
+      "pada": null,
+      "verse_start": 134,
+      "verse_end": 136,
+      "verse_label": "134-136",
+      "section": "Various external applications",
+      "sanskrit": "प्रपौण्डरीकमञ्जिष्ठादार्वीमधुकचन्दनैः ।\nसितोपलैरकासक्तुमसूरोशीरपद्मकैः ॥१३४॥\nलेपो रुग्दाहवीसर्परागशोफनिवारणः ।\nपित्तरक्तोत्तरे त्वेते, लेपान् वातोत्तरे शृणु ॥१३५॥\nवातघ्नैः साधितः स्निग्धः सक्षीरमुद्गपायसः ।\nतिलसर्षपपिण्डैर्वाऽप्युपनाहो रुजापहः ॥१३६॥",
+      "transliteration": "prapauṇḍarīkamañjiṣṭhādārvīmadhukacandanaiḥ।\nsitōpalairakāsaktumasūrōśīrapadmakaiḥ॥134॥\nlēpō rugdāhavīsarparāgaśōphanivāraṇaḥ।\npittaraktōttarē tvētē, lēpān vātōttarē śr̥ṇu॥135॥\nvātaghnaiḥ sādhitaḥ snigdhaḥ sakṣīramudgapāyasaḥ ।\ntilasarṣapapiṇḍairvā'pyupanāhō rujāpahaḥ॥136॥",
+      "transliteration_generated": false,
+      "english": "Prapaundarika, manjishtha, daru haridra, madhuka, chandana, ereka, saktu (flour of roasted grains), masura (lentil), uśira and padmaka all are crushed (and made paste with water), its paste is applied on the body, it alleviates pain, burning sensation, visarpa (cellulitis or erysipalus), redness, shopha (inflammation). This formulation is beneficial in pitta and rakta predominant vatarakta. Porridge of green gram prepared with milk, unctuous substance and vata subjugator herbs or poultice prepared with sesame and mustard alleviate pain of vata predominant vatarakta.",
+      "english_source": "carakaonline",
+      "english_alt": "The application made of lotus-rhizomes, madder, Indian berberry, liquorice, sandal wood, sugar candy, elephant grass, powder of roasted paddy, lentils, cuscus-grass and Himalayan cherry, is curative of pain, burning, acute spreading affection, redness and swelling. These applications are used in rheumatic conditions associated with predominant morbidity of Pitta and blood\n\nNow listen to the description of the applications for rheumatic condition associated with predominant Vata-provocation. The poultice prepared with the drugs curative of Vata. provocation, unctuous substances or the milk-pudding prepared of green-gram and milk, or with-lumped til or rape-seed, is curative of pain.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "134-136"
+        ],
+        "wisdomlib": [
+          "134-134¾",
+          "135-136"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 80
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v137-138",
+      "pada": null,
+      "verse_start": 137,
+      "verse_end": 138,
+      "verse_label": "137-138",
+      "section": "Various external applications",
+      "sanskrit": "औदकप्रसहानूपवेशवाराः सुसंस्कृताः ।\nजीवनीयौषधैः स्नेहयुक्ताः स्युरुपनाहने ॥१३७॥\nस्तम्भतोदरुगायामशोथाङ्गग्रहनाशनाः ।\nजीवनीयौषधैः सिद्धा सपयस्का वसाऽपि वा ॥१३८॥",
+      "transliteration": "audakaprasahānūpavēśavārāḥ susaṁskr̥tāḥ।\njīvanīyauṣadhaiḥ snēhayuktāḥ syurupanāhanē॥137॥\nstambhatōdarugāyāmaśōthāṅgagrahanāśanāḥ।\njīvanīyauṣadhaiḥ siddhā sapayaskā vasā'pi vā॥138॥",
+      "transliteration_generated": false,
+      "english": "Poultice of vesavara (crushed and fried boneless meat) prepared from the meat of prasaha (animals who catch their food by the teeth and eat for eg. cow, ass, mule, horse, camel, leopard, lion, bear, dog, cat, rat etc.) well processed with the herbs of jeevaniya gana and sneha (ghee, taila, vasa, majja), applied on the part of the body affected by the vata predominant vatarakta alleviate stiffness, pricking pain, organ tension, immobility and edema or crushed powder of herbs of jeevaniya gana processed with milk and fat is equally effective.",
+      "english_source": "carakaonline",
+      "english_alt": "Poultices should be made of the Veshavara preparation with the fleshes of aquatic, tearer and wet-land groups of animals prepared with the drugs of life-promoter group and unctuous articles. This is curative of stiffness, pricking pain, aches, extensions, edema and spasticity of limbs. Even fat prepared with the drugs of the life-promoter group and milk, has similar action.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "137-138"
+        ],
+        "wisdomlib": [
+          "137-138"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 90
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v139-139",
+      "pada": null,
+      "verse_start": 139,
+      "verse_end": 139,
+      "verse_label": "139",
+      "section": "Various external applications",
+      "sanskrit": "घृतं सहचरान्मूलं जीवन्ती च्छागलं पयः ।\nलेपः पिष्टास्तिलास्तद्वद्भृष्टाः पयसि निर्वृताः ॥१३९॥",
+      "transliteration": "ghr̥taṁ sahacarānmūlaṁ jīvantī cchāgalaṁ payaḥ।\nlēpaḥ piṣṭāstilāstadvadbhr̥ṣṭāḥ payasi nirvr̥tāḥ॥139॥",
+      "transliteration_generated": false,
+      "english": "Root of sahachara and jeevanti are mashed with goat's milk and added with ghrita then applied on the body, like wise roasted sesame mashed with goat's milk and applied on the body, both formulations are effective in relieving daha (burning sensation).",
+      "english_source": "carakaonline",
+      "english_alt": "The unguent prepared of the [root?] of crested-purple nail dye and cork swallow wort, pounded with goat's milk and fried til, and cooled in milk, has similar effect.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "139"
+        ],
+        "wisdomlib": [
+          "139"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v140-140",
+      "pada": null,
+      "verse_start": 140,
+      "verse_end": 140,
+      "verse_label": "140",
+      "section": "Various external applications",
+      "sanskrit": "क्षीरपिष्टमुमालेपमेरण्डस्य फलानि च ।\nकुर्याच्छूलनिवृत्त्यर्थं शताह्वामनिलेऽधिके ॥१४०॥",
+      "transliteration": "kṣīrapiṣṭamumālēpamēraṇḍasya phalāni ca।\nkuryācchūlanivr̥ttyarthaṁ śatāhvāmanilē'dhikē॥140॥",
+      "transliteration_generated": false,
+      "english": "If the paste of either seeds of eranda or uma (Foeniculum vulgare) mashed with goat's milk, applied on the body relieves pain caused by predominance of vata in vatarakta.",
+      "english_source": "carakaonline",
+      "english_alt": "In predominance of Vata-provocation, to alleviate the colicky pain, the physician should prescribe the unguent prepared of linseed pounded with milk.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "140"
+        ],
+        "wisdomlib": [
+          "140"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v141-144",
+      "pada": null,
+      "verse_start": 141,
+      "verse_end": 144,
+      "verse_label": "141-144",
+      "section": "Various external applications",
+      "sanskrit": "समूलाग्रच्छदैरण्डक्वाथे द्विप्रास्थिकं पृथक् ।\nघृतं तैलं वसा मज्जा चानूपमृगपक्षिणाम् ॥१४१॥\nकल्कार्थे जीवनीयानि गव्यं क्षीरमथाजकम् ।\nहरिद्रोत्पलकुष्ठैलाशताह्वाश्वहनच्छदान् ॥१४२॥\nबिल्वमात्रान् पृथक् पुष्पं काकुभं चापि साधयेत् ।\nमधूच्छिष्टपलान्यष्टौ दद्याच्छीतेऽवतारिते ॥१४३॥\nशूलेनैषोऽर्दिताङ्गानां लेपः सन्धिगतेऽनिले ।\nवातरक्ते च्युते भग्ने खञ्जे कुब्जे च शस्यते ॥१४४॥",
+      "transliteration": "samūlāgracchadairaṇḍakvāthē dviprāsthikaṁ pr̥thak।\nghr̥taṁ tailaṁ vasā majjā cānūpamr̥gapakṣiṇām॥141॥\nkalkārthē jīvanīyāni gavyaṁ kṣīramathājakam।\nharidrōtpalakuṣṭhailāśatāhvāśvahanacchadān ॥142॥\nbilvamātrān pr̥thak puṣpaṁ kākubhaṁ cāpi sādhayēt।\nmadhūcchiṣṭapalānyaṣṭau dadyācchītē'vātaritē॥143॥\nśūlēnaiṣō'rditāṅgānāṁ lēpaḥ sandhigatē'nilē।\nvātaraktē cyutē bhagnē khañjē kubjē ca śasyatē॥144॥",
+      "transliteration_generated": false,
+      "english": "320 ml decoction of new leaves and root of eranda is prepared and then total 1.28 kg of ghrita, taila, vasa (fat) and majja (marrow derived from marshy animals and birds) are mashed and cooked. During cooking kalka (crushed powder) of jeevaniya gana, cow's milk, goat's milk, and kalka of haridra, utpala, kushtha, ela, shatahva, leaves of karavira and flowers of kakubha 40 gms each be mixed with and obtained sneha (fatty material) after sneha siddhi lakshana and allowed to become cooled, then 320 gm of bee wax should be added. This formulation is applied on the body in case of pain (bodyache), sandhivata (osteoarthritis), vatarakta (conditions like gouty arthritis and others), sandhichyuti (dislocation of joint), bhagna (fracture), khanja (limping) and kubjatwa (humpedness).",
+      "english_source": "carakaonline",
+      "english_alt": "An unguent should be prepared from 128 tolas of each of ghee, oil, fat and marrow of aquatic animals and birds, in the decoction of castor roots, sprouts and leaves and with the paste of the drugs of the life-promoter group and the milks of the cow and the goat, adding 4 tolas of each of turmeric, blue water-lily, costus, cardamom, dill seeds, leaves of Indian oleander and flowers of arjun. When this is prepared and is in a warm condition, mix it with 33 tolas of bee's wax. This unguent when cold should be applied in condition of the affections of joints, pain in organs due to Vata-provocation, in rheumatic condition, in dislocation and fracture of the joints and in lameness and deformity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "141-144"
+        ],
+        "wisdomlib": [
+          "141-144"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 123
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v145-145",
+      "pada": null,
+      "verse_start": 145,
+      "verse_end": 145,
+      "verse_label": "145",
+      "section": "Various external applications",
+      "sanskrit": "शोफगौरवकण्ड्वाद्यैर्युक्ते त्वस्मिन् कफोत्तरे ।\nमूत्रक्षारसुरापक्वं घृतमभ्यञ्जने हितम् ॥१४५॥",
+      "transliteration": "śōphagauravakaṇḍvādyairyuktē tvasmin kaphōttarē।\nmūtrakṣārasurāpakvaṁ ghr̥tamabhyañjanē hitam॥145॥",
+      "transliteration_generated": false,
+      "english": "In case of kapha predominant vatarakta with swelling, heaviness, and itching etc. than the part be applied ghr̥ta which is cooked with cow's urine, alkalies and wine.",
+      "english_source": "carakaonline",
+      "english_alt": "In rheumatic condition associated with predominaut Kapha-provocation, when there is swelling, heaviness and itching etc. the medicated ghee prepared from cow's ghee, cow's urine, alkali and sura wine, used as inunction, is beneficial.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "145"
+        ],
+        "wisdomlib": [
+          "145"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v146-146",
+      "pada": null,
+      "verse_start": 146,
+      "verse_end": 146,
+      "verse_label": "146",
+      "section": "Various external applications",
+      "sanskrit": "पद्मकं त्वक् समधुकं सारिवा चेति तैर्घृतम् ।\nसिद्धं समधुशुक्तं स्यात् सेकाभ्यङ्गे कफोत्तरे ॥१४६॥",
+      "transliteration": "padmakaṁ tvak samadhukaṁ sārivā cēti tairghr̥tam।\nsiddhaṁ samadhuśuktaṁ syāt sēkābhyaṅgē kaphōttarē॥146॥",
+      "transliteration_generated": false,
+      "english": "Ghrita cooked with padmaka, tvak, madhuka sariva and madhushukta (type of vinegar) be mixed with prepared ghrita. This formulation is useful if sprinkled and massaged in kapha predominant vatarakta.",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated ghee, prepared from ghee with the paste of Himalayan cherry, cinnamon bark, liquorice, and Indian sarsaparilla and mixed with honey-vinegar, is beneficial as inunction and affusion in rheumatic conditions associated with predominant Kapha-provocation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "146"
+        ],
+        "wisdomlib": [
+          "146"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v147-147",
+      "pada": null,
+      "verse_start": 147,
+      "verse_end": 147,
+      "verse_label": "147",
+      "section": "Various external applications",
+      "sanskrit": "क्षारस्तैलं गवां मूत्रं जलं च कटुकैः शृतम् ।\nपरिषेके प्रशंसन्ति वातरक्ते कफोत्तरे ॥१४७॥",
+      "transliteration": "kṣārastailaṁ gavāṁ mūtraṁ jalaṁ ca kaṭukaiḥ śr̥tam।\npariṣēkē praśaṁsanti vātaraktē kaphōttarē॥147॥",
+      "transliteration_generated": false,
+      "english": "Alkalies, oil, urine, pungent herbs and water in equal quantity and decocted. Parisheka (sprinkling) of this decoction is beneficial in kapha predominant vatarakta and this is well praised.",
+      "english_source": "carakaonline",
+      "english_alt": "In rheumatic conditions associated with predominant Kapha-provocation, alkalis, oils, cow's urine, and water prepared with pungent drugs are recommended as affusion,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "147"
+        ],
+        "wisdomlib": [
+          "147"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v148-148",
+      "pada": null,
+      "verse_start": 148,
+      "verse_end": 148,
+      "verse_label": "148",
+      "section": "Various external applications",
+      "sanskrit": "लेपः सर्षपनिम्बार्कहिंस्राक्षीरतिलैर्हितः ।\nश्रेष्ठः सिद्धः कपित्थत्वग्घृतक्षीरैः ससक्तुभिः ॥१४८॥",
+      "transliteration": "lēpaḥ sarṣapanimbārkahiṁsrākṣīratilairhitaḥ।\nśrēṣṭhaḥ siddhaḥ kapitthatvagghr̥takṣīraiḥ sasaktubhiḥ॥148॥",
+      "transliteration_generated": false,
+      "english": "Paste prepared from sarshapa, nimba, arka, himsra, tila and bark of kapittha, milk and ghee with saktu (flour of roasted grains) is effective.",
+      "english_source": "carakaonline",
+      "english_alt": "The unguent prepared from rape-seed, neem, mudar, Indian nightshade, alkali and til is beneficial; and the unguent prepared of the bark of wood-apple, ghee and milk, along with the powder of roasted paddy, is molt beneficial.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "148"
+        ],
+        "wisdomlib": [
+          "148"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v149-149",
+      "pada": null,
+      "verse_start": 149,
+      "verse_end": 149,
+      "verse_label": "149",
+      "section": "Various external applications",
+      "sanskrit": "गृहधूमो वचा कुष्ठं शताह्वा रजनीद्वयम् ।\nप्रलेपः शूलनुद्वातरक्ते वातकफोत्तरे ॥१४९॥",
+      "transliteration": "gr̥hadhūmō vacā kuṣṭhaṁ śatāhvā rajanīdvayam।\npralēpaḥ śūlanudvātaraktē vātakaphōttarē॥149॥",
+      "transliteration_generated": false,
+      "english": "Paste preparation from grihadhumo (soot), vacha, kushtha, shatahva, haridra and daru haridra alleviates pain of vata- kapha predominant vatarakta.",
+      "english_source": "carakaonline",
+      "english_alt": "The unguent, prepared from kitchen soot, sweet flag, costus, dill seeds, turmeric and Indian berberry, is curative of rheumatic conditions associated with predominant provocation of Vata-cum-Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "149"
+        ],
+        "wisdomlib": [
+          "149"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v150-150",
+      "pada": null,
+      "verse_start": 150,
+      "verse_end": 150,
+      "verse_label": "150",
+      "section": "Various external applications",
+      "sanskrit": "तगरं त्वक् शताह्वैला कुष्ठं मुस्तं हरेणुका ।\nदारु व्याघ्रनखं चाम्लपिष्टं वातकफास्रनुत् ॥१५०॥",
+      "transliteration": "tagaraṁ tvak śatāhvailā kuṣṭhaṁ mustaṁ harēṇukā।\ndāru vyāghranakhaṁ cāmlapiṣṭaṁ vātakaphāsranut॥150॥",
+      "transliteration_generated": false,
+      "english": "Tagara, tvak, satahva, ela, kushtha, mushta, harenuka, devadaru, vyaghranakha (Capparis sepiaria), all these are pounded with sour liquid and applied as a paste, alleviates vata kapha predominant vatarakta.",
+      "english_source": "carakaonline",
+      "english_alt": "The unguent, prepared from Indian valerian, cinnamon bark, dill seeds, small cardamom, costus, nutgrass. fragrant piper, deodar and shell, rubbed with acid articles, is curative of rheumatic conditions associated with predominant provocation of Vata cum-Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "150"
+        ],
+        "wisdomlib": [
+          "150"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v151-151",
+      "pada": null,
+      "verse_start": 151,
+      "verse_end": 151,
+      "verse_label": "151",
+      "section": "Various external applications",
+      "sanskrit": "मधुशिग्रोर्हितं तद्वद्बीजं धान्याम्लसंयुतम् ।\nमुहूर्तं लिप्तमम्लैश्च सिञ्चेद्वातकफोत्तरम् ॥१५१॥",
+      "transliteration": "madhuśigrōrhitaṁ tadvadbījaṁ dhānyāmlasaṁyutam।\nmuhūrtaṁ liptamamlaiśca siñcēdvātakaphōttaram॥151॥",
+      "transliteration_generated": false,
+      "english": "Seeds of sweet shigru triturated with dhanyamla (sour gruel) and paste applied on the part of the body for a while and then washed with sour liquid in vata kapha predominant vatarakta (to alleviate pain).",
+      "english_source": "carakaonline",
+      "english_alt": "The unguent, prepared from the seeds of sweet drumstick pounded with sour conjee, acts similarly. After applying this unguent and keeping it there for a period of a muhurta (48 minutes), the part should be affused with acid lotions in rheumatic condition associated with predominant provocation of Vata-cum-Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "151"
+        ],
+        "wisdomlib": [
+          "151"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v152-154",
+      "pada": null,
+      "verse_start": 152,
+      "verse_end": 154,
+      "verse_label": "152-154",
+      "section": "Various external applications",
+      "sanskrit": "त्रिफलाव्योषपत्रैलात्वक्क्षीरीचित्रकं वचाम् ।\nविडङ्गं पिप्पलीमूलं रोमशं वृषकत्वचम् ॥१५२॥\nऋद्धिं तामलकीं चव्यं समभागानि पेषयेत् ।\nकल्यं लिप्तमयस्पात्रे मध्याह्ने भक्षयेत्ततः ॥१५३॥\nवर्जयेद्दधिशुक्तानि क्षारं वैरोधिकानि च ।\nवातास्रे सर्वदोषेऽपि हितं शूलार्दिते परम् ॥१५४॥",
+      "transliteration": "triphalāvyōṣapatrailātvakkṣīrīcitrakaṁ vacām।\nviḍaṅgaṁ pippalīmūlaṁ rōmaśaṁ vr̥ṣakatvacam॥152॥\nr̥ddhiṁ tāmalakīṁ cavyaṁ samabhāgāni pēṣayēt।\nkalyaṁ liptamayaspātrē madhyāhnē bhakṣayēttataḥ॥153॥\nvarjayēddadhiśuktāni kṣāraṁ vairōdhikāni ca।\nvātāsrē sarvadōṣē'pi hitaṁ śūlārditē param॥154॥",
+      "transliteration_generated": false,
+      "english": "Triphala, vyosha (trikatu), patra (Cinnamomum lamella), ela, tvakkshiri (Bambusa arundinacia), chitraka, vacha, vidanga, pippalimula, romasha (kasheesa), bark of adulsa (Adhatoda vasica), riddhi, tamalaki and chavya, take all in equal quantity and crushed. The powder of all herbs is pasted on the iron utensil in early morning and be eaten in the noon. During this treatment one should avoid curd, vinegar, alkalies and incompatible food items. It is very efficacious in removing pain of vatarakta caused by all dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "The paste should be prepared of equal parts of the three myrobalans, the three spices, cinnamon-leaf, cardamom, bamboo manna, white flowered leadwort, sweet flag, embelia, root of long pepper, iron sulphide, bark of Vasaka, Riddhi, featherfoil and chaba pepper. A vessel should be lined with this paste in the morning, and in the noon the patient should eat his meals in that vessel. The patient should avoid curds, vinegars, alkali and other antagonistic articles. This soon cures severe rheumatic condition born of tridiscordance as well as colic,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "152-154"
+        ],
+        "wisdomlib": [
+          "152-154"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 78
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v155-155",
+      "pada": null,
+      "verse_start": 155,
+      "verse_end": 155,
+      "verse_label": "155",
+      "section": "Various external applications",
+      "sanskrit": "बुद्ध्वा स्थानविशेषांश्च दोषाणां च बलाबलम् ।\nचिकित्सितमिदं कुर्यादूहापोहविकल्पवित् ॥१५५॥",
+      "transliteration": "buddhvā sthānaviśēṣāṁśca dōṣāṇāṁ ca balābalam।\ncikitsitamidaṁ kuryādūhāpōhavikalpavit॥155॥",
+      "transliteration_generated": false,
+      "english": "After considering specific position and strength of vitiated dosha, the physician who is well conversant in reasoning and variation should apply aforesaid treatment.",
+      "english_source": "carakaonline",
+      "english_alt": "The expert physician versed in the science of pharmaceutics, should carry out this treatment with due regard to the particular seat of affection and the relative strength of the morbid conditions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "155"
+        ],
+        "wisdomlib": [
+          "155"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v156-157",
+      "pada": null,
+      "verse_start": 156,
+      "verse_end": 157,
+      "verse_label": "156-157",
+      "section": "Treatment of obstruction by excess meda dhatu and kapha",
+      "sanskrit": "कुपिते मार्गसंरोधान्मेदसो वा कफस्य वा ।\nअतिवृद्ध्याऽनिले नादौ शस्तं स्नेहनबृंहणम् ॥१५६॥\nव्यायामशोधनारिष्टमूत्रपानैर्विरेचनैः ।\nतक्राभयाप्रयोगैश्च क्षपयेत् कफमेदसी ॥१५७॥",
+      "transliteration": "kupitē mārgasaṁrōdhānmēdasō vā kaphasya vā।\nativr̥ddhyā'nilē nādau śastaṁ snēhanabr̥ṁhaṇam॥156॥\nvyāyāmaśōdhanāriṣṭamūtrapānairvirēcanaiḥ।\ntakrābhayāprayōgaiśca kṣapayēt kaphamēdasī॥157॥",
+      "transliteration_generated": false,
+      "english": "If vata is vitiated due to obstruction either by excessive aggravated meda dhatu or kapha, one should not apply unctuous and stouting drugs in the beginning. Instead kapha and meda dhatu subjugate with physical exercises, shodhana (purification), virechana (purgation), and intake of arishta (fermentated preparation of medicinal herbs etc.) and butter milk with abhaya.",
+      "english_source": "carakaonline",
+      "english_alt": "When the Vata is provoked as a result of the blockage in the body-channels caused by the excessive increase of fat and Kapha, the oleation and roborant therapy in the early stage itself, is contra-indicated;\n\nThe Kapha and the fat should be reduced by means of exercise, purificatory procedures, potions of medicated wines and cow's urine, purgation and the courses of buttermilk and of chebulic myrobalan.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "156-157"
+        ],
+        "wisdomlib": [
+          "156",
+          "157"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 54
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v158-159",
+      "pada": null,
+      "verse_start": 158,
+      "verse_end": 159,
+      "verse_label": "158-159",
+      "section": "Treatment of obstruction by excess meda dhatu and kapha",
+      "sanskrit": "बोधिवृक्षकषायं तु प्रपिबेन्मधुना सह ।\nवातरक्तं जयत्याशु त्रिदोषमपि दारुणम् ॥१५८॥\nपुराणयवगोधूमसीध्वरिष्टसुरासवैः ।\nशिलाजतुप्रयोगैश्च गुग्गुलोर्माक्षिकस्य च ॥१५९॥",
+      "transliteration": "bōdhivr̥kṣakaṣāyaṁ tu prapibēnmadhunā saha।\nvātaraktaṁ jayatyāśu tridōṣamapi dāruṇam॥158॥\npurāṇayavagōdhūmasīdhvariṣṭasurāsavaiḥ।\nśilājatuprayōgaiśca guggulōrmākṣikasya ca॥159॥",
+      "transliteration_generated": false,
+      "english": "One should take decoction of bodhivriksa with honey. It vanquishes severe vatarakta even caused by all three dosha.\n\nOne should use old wheat and barley to eat and sidhu, arishtha, sura, asava (medicated beverages) to drink and shilajatu (black bitumen), guggulu (commiphora mukul) and makshika as well.",
+      "english_source": "carakaonline",
+      "english_alt": "The decoction of the holy fig tree; taken as a potion mixed with honey, subdues rheumatic condition quickly, even if caused by severe tridiscordance. The condition may also be cured by a course of old barley, wheat, Sidhu wine, medicated wine or Sura wine or by a course of mineral pitch and gum gugul or honey.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "158",
+          "159"
+        ],
+        "wisdomlib": [
+          "158-159"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 47
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v160-160",
+      "pada": null,
+      "verse_start": 160,
+      "verse_end": 160,
+      "verse_label": "160",
+      "section": "Treatment of severe vitiation of rakta",
+      "sanskrit": "गम्भीरे रक्तमाक्रान्तं स्याच्चेत्तद्वातवज्जयेत् ।\nपश्चाद्वाते क्रियां कुर्याद्वातरक्तप्रसादनीम् ॥१६०॥",
+      "transliteration": "gambhīrē raktamākrāntaṁ syāccēttadvātavajjayēt।\npaścādvātē kriyāṁ kuryādvātaraktaprasādanīm॥160॥",
+      "transliteration_generated": false,
+      "english": "In gambhira vatarakta if blood is vitiated severely, it should be treated like vāta first and there after steps should be taken to pacify vatarakta.",
+      "english_source": "carakaonline",
+      "english_alt": "When the rheumatic condition has affected the deep tissues, the physician should treat the condition as if it were a Vata-disorder. After the Vata is subdued, the line of treatment curative of rheumatic conditions should be given.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "160"
+        ],
+        "wisdomlib": [
+          "160"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v161-162",
+      "pada": null,
+      "verse_start": 161,
+      "verse_end": 162,
+      "verse_label": "161-162",
+      "section": "Treatment of complications",
+      "sanskrit": "रक्तपित्तातिवृद्ध्या तु पाकमाशु नियच्छति ।\nभिन्नं स्रवति वा रक्तं विदग्धं पूयमेव वा ॥१६१॥\nतयोः क्रिया विधातव्या भेदशोधनरोपणैः ।\nकुर्यादुपद्रवाणां च क्रियां स्वां स्वाच्चिकित्सितात् ॥१६२॥",
+      "transliteration": "raktapittātivr̥ddhyā tu pākamāśu niyacchati।\nbhinnaṁ sravati vā raktaṁ vidagdhaṁ pūyamēva vā॥161॥\ntayōḥ kriyā vidhātavyā bhēdaśōdhanarōpaṇaiḥ ।\nkuryādupadravāṇāṁ ca kriyāṁ svāṁ svāccikitsitāt॥162॥",
+      "transliteration_generated": false,
+      "english": "The disordered part due to excessive aggravation of rakta and pitta get inflammed or torn and discharging blood or pus with property of burning sensation should be treated with incision, cleansing and healing applications. Complications should be managed according to their respective treatment (mentioned earlier).",
+      "english_source": "carakaonline",
+      "english_alt": "Owing to the excessive increase of the blood and the Pitta, the condition soon terminates in suppuration; the part breaks open and discharges putrid blood or pus. Here, the treatment should be given of incision, purification and healing and the physician should treat the complications in the manner indicated in each of them.\nHere are the recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "161-162"
+        ],
+        "wisdomlib": [
+          "161-162"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "chikitsasthana_ch29_v163-165",
+      "pada": null,
+      "verse_start": 163,
+      "verse_end": 165,
+      "verse_label": "163-165",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nहेतुः स्थानानि मूलं च यस्मात् प्रायेण सन्धिषु ।\nकुप्यति प्राक् च यद्रूपं द्विविधस्य च लक्षणम् ॥१६३॥\nपृथग्भिन्नस्य लिङ्गं च दोषाधिक्यमुपद्रवाः ।\nसाध्यं याप्यमसाध्यं च क्रिया साध्यस्य चाखिला ॥१६४॥\nवातरक्तस्य निर्दिष्टा समासव्यासतस्तथा ।\nमहर्षिणाऽग्निवेशाय तथैवावस्थिकी क्रिया ॥१६५॥",
+      "transliteration": "tatra ślōkāḥ-\nhētuḥ sthānāni mūlaṁ ca yasmāt prāyēṇa sandhiṣu।\nkupyati prāk ca yadrūpaṁ dvividhasya ca lakṣaṇam॥163॥\npr̥thagbhinnasya liṅgaṁ ca dōṣādhikyamupadravāḥ।\nsādhyaṁ yāpyamasādhyaṁ ca kriyā sādhyasya cākhilā॥164॥\nvātaraktasya nirdiṣṭā samāsavyāsatastathā।\nmaharṣiṇā'gnivēśāya tathaivāvasthikī kriyā॥165॥",
+      "transliteration_generated": false,
+      "english": "In this chapter of vatarakta the etiological factors, location and root, reason for its prevalence of aggravation in general in joints, prodromal symptoms, clinical features, symptoms of both types (uttana and gambhira), different symptom produced by the dosha predominance and complications, prognostic description of different stages of the disease (sadhya, yapya and asadhya), management of sadhya vatarakta (curable vatarakta) and symptomatic treatment of all stages as well has been described in brief and details by the great sage Atreya for Agnivesha.\nThus ends the 29th Chapter (Vatarakta Chikitsa) in Chikitsa Sthana in treatise composed by Agnivesha, redacted by Charak and reconstructed by Dridhabala.",
+      "english_source": "carakaonline",
+      "english_alt": "The causes of affection, its sites and why it gets provoked mostly in the joints, the premonitory symptoms, characteristics of the two types, signs and symptoms of each type, excessive morbidity, complications, curability, palpability and incurability, and the entire treatment of curable types of the rheumatic condition are described in general and in detail, as also the treatment at different stages of the disease, by the great sage to Agnivesha,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "163-165"
+        ],
+        "wisdomlib": [
+          "163-165"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 103
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "29",
+      "sanskrit": null,
+      "english": "Thus in the Section on Therapeutics, in the treatise compiled by Agnivesha and revised by Caraka, the twenty-ninth chapter entiled 'The Therapeutics of Rheumatic conditions [vāta-śoṇita-vata-shonita-cikitsa]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 73,
+    "verses": 165,
+    "both_english": 73,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 73,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 5092,
+    "words_english_alt": 4843
+  }
+}

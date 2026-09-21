@@ -5,7 +5,7 @@
   "chapter_number": 18,
   "chapter_title": "The therapeutics of Cough Disorder (kasa-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083047.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -299,10 +299,20 @@
     },
     {
       "verse_number": "52",
-      "text": "A linctus of embelia, rock salt, costus, the three spices, asafoetida and red arsenic, mixed with ghee and honey, cures cough, hiccup and dyspnea.\n53 56. Take one tola of each of leadwort, roots of long pepper, the three spices, asafoetida, cretan prickly clover, long zedoary, orris root, elephant pepper, holy basil, sweet flag, beetle killer, guduch, Indian groundsel, galls and grapes, and reduce the whole to paste. In 200 tolas of the decoction of Indian nightshade, add 80 tolas of treacle and cook 16 tolas of ghee and the paste mentioned above. When it is cold, add to it 16 tolas of each of honey, long pepper and bamboo manna. This linctus is curative of cough, cardiac disorders, dyspnea and Gulma. Thus has been described 'The compound White flowered Leadwort Linctus'",
+      "text": "A linctus of embelia, rock salt, costus, the three spices, asafoetida and red arsenic, mixed with ghee and honey, cures cough, hiccup and dyspnea.",
       "section": "Linctuses",
       "verse_start": 52,
       "verse_end": 52,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "53-56",
+      "text": "Take one tola of each of leadwort, roots of long pepper, the three spices, asafoetida, cretan prickly clover, long zedoary, orris root, elephant pepper, holy basil, sweet flag, beetle killer, guduch, Indian groundsel, galls and grapes, and reduce the whole to paste. In 200 tolas of the decoction of Indian nightshade, add 80 tolas of treacle and cook 16 tolas of ghee and the paste mentioned above. When it is cold, add to it 16 tolas of each of honey, long pepper and bamboo manna. This linctus is curative of cough, cardiac disorders, dyspnea and Gulma. Thus has been described 'The compound White flowered Leadwort Linctus'",
+      "section": "Linctuses",
+      "verse_start": 53,
+      "verse_end": 56,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -339,10 +349,30 @@
     },
     {
       "verse_number": "65",
-      "text": "When there is a sense of pressure in the head, excessive nasal secretion, shortness of breath, cough and coryza, the physician may prescribe inhalation therapy.\n66-68 The skilful physician should take two earthen concave dishes and place one over the other, mouth to mouth, with the edges well closed, and then should make a hole in the top vessel and attach at an angle a pipe eight or ten inches in length. The patient of cough [kasa] may inhale this purificatory fumes by mouth only. When the fumes have reached the lungs fully, they should be exhaled only by the mouth. This inhalation, on account of its acute properties, breaks up the Kapha lodged in the chest and expelling it, allays the cough born of Vata and Kapha.\n69-70 Make a blend of red and yellow arsenics, liquorice, nut-grass and zachum oil tree, and inhale the smoke, and follow it up by a potion of warm milk mixed with gur. This smoke cures cough [kasa] which is born of each or all of the morbid humors and which has not been amenable to hundreds of other medicaments.",
+      "text": "When there is a sense of pressure in the head, excessive nasal secretion, shortness of breath, cough and coryza, the physician may prescribe inhalation therapy.",
       "section": "Other Remedies",
       "verse_start": 65,
       "verse_end": 65,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "66-68",
+      "text": "The skilful physician should take two earthen concave dishes and place one over the other, mouth to mouth, with the edges well closed, and then should make a hole in the top vessel and attach at an angle a pipe eight or ten inches in length. The patient of cough [kasa] may inhale this purificatory fumes by mouth only. When the fumes have reached the lungs fully, they should be exhaled only by the mouth. This inhalation, on account of its acute properties, breaks up the Kapha lodged in the chest and expelling it, allays the cough born of Vata and Kapha.",
+      "section": "Inhalation",
+      "verse_start": 66,
+      "verse_end": 68,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "69-70",
+      "text": "Make a blend of red and yellow arsenics, liquorice, nut-grass and zachum oil tree, and inhale the smoke, and follow it up by a potion of warm milk mixed with gur. This smoke cures cough [kasa] which is born of each or all of the morbid humors and which has not been amenable to hundreds of other medicaments.",
+      "section": "Medicated cigars",
+      "verse_start": 69,
+      "verse_end": 70,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1238,14 +1268,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 123,
-  "word_count": 6380,
+  "total_verses": 126,
+  "word_count": 6376,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Cough Disorder (kasa-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083047.html",
-      "verses": 123
+      "verses": 126
     }
   ]
 }

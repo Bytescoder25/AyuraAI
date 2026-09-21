@@ -5,14 +5,24 @@
   "chapter_number": 7,
   "chapter_title": "Complications of Enema (basti-vyapad-siddhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083083.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
-      "text": "We shall now expound the chapter entitled 'The Success in Treatment of the Complications arising from the administration of the Enema [basti-vyapad-siddhi].'\n2 Thus declared the worshipful Atreya.",
+      "text": "We shall now expound the chapter entitled 'The Success in Treatment of the Complications arising from the administration of the Enema [basti-vyapad-siddhi].'",
       "section": "",
       "verse_start": 1,
       "verse_end": 1,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "2",
+      "text": "Thus declared the worshipful Atreya.",
+      "section": "",
+      "verse_start": 2,
+      "verse_end": 2,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -59,10 +69,20 @@
     },
     {
       "verse_number": "11",
-      "text": "The enema [basti] prepared of bael root, turpeth, deodar bark, barley, jujube, horse gram, Sura and other wines and cow's urine mixed with the medicinal paste described earlier will draw out the morbid matter.\n12 The enema which is given to a person who has previously been subjected to oleation and sudation and who is soft-bowelled, and the enema which is prepared with strong and hot medications will produce over action. The symptoms and treatment of this condition will be similar to those given in over-action of purificatory procedures.",
+      "text": "The enema [basti] prepared of bael root, turpeth, deodar bark, barley, jujube, horse gram, Sura and other wines and cow's urine mixed with the medicinal paste described earlier will draw out the morbid matter.",
       "section": "Twelve Complications and their Treatment",
       "verse_start": 11,
       "verse_end": 11,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "12",
+      "text": "The enema which is given to a person who has previously been subjected to oleation and sudation and who is soft-bowelled, and the enema which is prepared with strong and hot medications will produce over action. The symptoms and treatment of this condition will be similar to those given in over-action of purificatory procedures.",
+      "section": "Twelve Complications and their Treatment",
+      "verse_start": 12,
+      "verse_end": 12,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -361,10 +381,20 @@
     },
     {
       "verse_number": "58-59",
-      "text": "If an enema [basti] which is very acid or hot or acute or salt, is given to a person suffering from Pitta disorders, the enema irritates, injures and inflames the anal tract. The anus thus inflamed exudes blood and Pitta of various colors, flows out with a great force at frequent intervals, and the man faints.\n60 In such a conditon, a cold enema of goat's milk, in which have been boiled triturated bits of green stalks of silk cotton tree and to which has been added a quantity of ghee, should be given.",
+      "text": "If an enema [basti] which is very acid or hot or acute or salt, is given to a person suffering from Pitta disorders, the enema irritates, injures and inflames the anal tract. The anus thus inflamed exudes blood and Pitta of various colors, flows out with a great force at frequent intervals, and the man faints.",
       "section": "Twelve Complications and their Treatment",
       "verse_start": 58,
       "verse_end": 59,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "60",
+      "text": "In such a conditon, a cold enema of goat's milk, in which have been boiled triturated bits of green stalks of silk cotton tree and to which has been added a quantity of ghee, should be given.",
+      "section": "Twelve Complications and their Treatment",
+      "verse_start": 60,
+      "verse_end": 60,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -440,14 +470,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 43,
-  "word_count": 2412,
+  "total_verses": 46,
+  "word_count": 2409,
   "pages": [
     {
       "page": "-",
       "title": "Complications of Enema (basti-vyapad-siddhi)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083083.html",
-      "verses": 43
+      "verses": 46
     }
   ]
 }

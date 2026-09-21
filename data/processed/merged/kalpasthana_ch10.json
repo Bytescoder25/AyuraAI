@@ -1,0 +1,436 @@
+{
+  "sthana": "Kalpasthana",
+  "sthana_number": 7,
+  "chapter_number": 10,
+  "chapter_slug": "kalpasthana_ch10",
+  "chapter_title_english": "Pharmaceutical preparations of Sudha",
+  "chapter_title_english_alt": "The Pharmaceutics of the Thorny Milk-hedge Plant (sudha-kalpa)",
+  "chapter_title_sanskrit": "Sudha Kalpa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Sudha_Kalpa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083071.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Pharmaceutics of the Thorny Milk-hedge Plant (sudha-kalpa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083071.html",
+        "verses": 18
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "kalpasthana_ch10_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः सुधाकल्पं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ sudhākalpaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Sudha Kalpa\" (Pharmaceutical preparations of Sudha). Thus said Lord Ateya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Pharmaceutics of the Thorny Milk-hedge Plant [sudhā-sudha].\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "kalpasthana_ch10_v003-004",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 4,
+      "verse_label": "3-4",
+      "section": "Purgative effects of Sudha",
+      "sanskrit": "विरेचनानां सर्वेषां सुधा तीक्ष्णतमा मता।\nसङ्घातं हि भिनत्त्याशु दोषाणां कष्टविभ्रमा॥३॥\nतस्मान्नैषा मृदौ कोष्ठे प्रयोक्तव्या कदाचन।\nन दोषनिचये चाल्पे सति मार्गपरिक्रमे ॥४॥",
+      "transliteration": "virēcanānāṁ sarvēṣāṁ sudhā tīkṣṇatamā matā।\nsaṅghātaṁ hi bhinattyāśu dōṣāṇāṁ kaṣṭavibhramā॥3॥\ntasmānnaiṣā mr̥dau kōṣṭhē prayōktavyā kadācana।\nna dōṣanicayē cālpē sati mārgaparikramē ॥4॥",
+      "transliteration_generated": false,
+      "english": "Guna (qualities): Tikshnatama(strongest/drastic), among all purgative drugs snuhi is the drastic purgative. It disintegrates the accumulated impurities quickly.\nLimitations/contraindications:\nto person with mridukoshta (laxed bowel).\nWhen there is less accumulation of doshas,\nNot preferably used when other purgative drugs bring out the desired purgation.\nNote: Among purgative drugs, snuhi is said to be drastic purgative. It is sharp and instantaneous action is responsible for unmanageable adverse reactions due to the inappropriate administration of this drug.",
+      "english_source": "carakaonline",
+      "english_alt": "The thorny milk-hedge plant [sudha] is regarded the most acute of all the purgative drugs. It quickly breaks up the accumulation of impurities and if wrongly used might lead to conditions difficult to cure. Therefore this should in no case be administered to a soft-bowelled person nor in a condition of scanty accumulation of impurities nor in a condition where other measure can as well serve the purpose.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-4"
+        ],
+        "wisdomlib": [
+          "3-4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 75
+    },
+    {
+      "passage_id": "kalpasthana_ch10_v005-006",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 6,
+      "verse_label": "5-6",
+      "section": "Therapeutic indications of snuhi",
+      "sanskrit": "पाण्डुरोगोदरे गुल्मे कुष्ठे दूषीविषार्दिते।\nश्वयथौ मधुमेहे च दोषविभ्रान्तचेतसि॥५॥\nरोगैरेवंविधैर्ग्रस्तं ज्ञात्वा सप्राणमातुरम्।\nप्रयोजयेन्महावृक्षं सम्यक् स ह्यवचारितः॥६॥\nसद्यो हरति दोषाणां महान्तमपि सञ्चयम्।७।",
+      "transliteration": "pāṇḍurōgōdarē gulmē kuṣṭhē dūṣīviṣārditē।\nśvayathau madhumēhē ca dōṣavibhrāntacētasi॥5॥\nrōgairēvaṁvidhairgrastaṁ jñātvā saprāṇamāturam।\nprayōjayēnmahāvr̥kṣaṁ samyak sa hyavacāritaḥ॥6॥\nsadyō harati dōṣāṇāṁ mahāntamapi sañcayam।7।",
+      "transliteration_generated": false,
+      "english": "In diseases - pandu (anaemia), udara (obstinate abdominal diseases including ascitis), gulma (tumor), kushtha (skin diseases), shotha (edema), madhumeha (obstinate urinary disorder), unmada (insanity), dooshivisha (poisoning caused by artificially made toxic ingredients).\nIn these conditions sudha can be administered if the individual is strong. The properly administered sudha can expel out the excessively accumulated morbid doshas immediately.",
+      "english_source": "carakaonline",
+      "english_alt": "In patients affected with anemia, abdominal diseases, Gulma, dermatosis, chronic poisoning, edema, diabetes, morbid psychic conditions and such other diseases, the thorny milk hedge plant should be administered if the patient is strong enough to withstand the drug. When properly administered, it quickly eliminates the impurities even if excessively accumulated.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5-6"
+        ],
+        "wisdomlib": [
+          "5-6½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 57
+    },
+    {
+      "passage_id": "kalpasthana_ch10_v007-008",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 8,
+      "verse_label": "7-8",
+      "section": "Varieties and synonyms of snuhi",
+      "sanskrit": "द्विविधः स मतोऽल्पैश्च बहुभिश्चैव कण्टकैः॥७॥\nसुतीक्ष्णैः कण्टकैरल्पैः प्रवरो बहुकण्टकः।\nस नाम्ना स्नुग्गुडा नन्दा सुधा निस्त्रिंशपत्रकः॥८॥",
+      "transliteration": "dvividhaḥ sa matō'lpaiśca bahubhiścaiva kaṇṭakaiḥ॥7॥\nsutīkṣṇaiḥ kaṇṭakairalpaiḥ pravarō bahukaṇṭakaḥ।\nsa nāmnā snugguḍā nandā sudhā nistriṁśapatrakaḥ॥8॥",
+      "transliteration_generated": false,
+      "english": "Snuhi is of two types:\nThat which has numerous thorns and\nThe other one being with less number of thorns.\nBut, both have sharp thorns. One with numerous thorns is considered as the best among the two.\nSnuk (stem is rounded), guda (stem is rounded), nanda (one which brings about happiness), sudha (latex is being white in color)\nNistrimsha patraka (sword like sharp edged leaves) are the different names of snuhi.",
+      "english_source": "carakaonline",
+      "english_alt": "It is known to be of two kinds. One with \"small and numerous thorns, the other with very sharp and a small number of thorns. The one with numerous thorns is the superior, variety.\n\nIt is known by the synonyms of Snuk, Guda [guḍā], Nanda [nandā], Sudha [sudhā], Nistrimshapatraka [nistriṃśapatraka].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7-8"
+        ],
+        "wisdomlib": [
+          "7",
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 71
+    },
+    {
+      "passage_id": "kalpasthana_ch10_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Method of collection",
+      "sanskrit": "तौ विपाट्याहरेत् क्षीरं शस्त्रेण मतिमान् भिषक्।\nद्विवर्षं वा त्रिवर्षं वा शिशिरान्ते विशेषतः॥९॥",
+      "transliteration": "tau vipāṭyāharēt kṣīraṁ śastrēṇa matimān bhiṣak।\ndvivarṣaṁ vā trivarṣaṁ vā śiśirāntē viśēṣataḥ॥9॥",
+      "transliteration_generated": false,
+      "english": "Incise the plants which are two-three years old and mature, with a sharp instrument.\nCollect the milky latex.\nThe collection is done at the end of the winter.",
+      "english_source": "carakaonline",
+      "english_alt": "The intelligent physician should [? incise?] the plants of two or three years of age with a sharp instrument and obtain the milk, specially at the end of winter.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.58,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "kalpasthana_ch10_v010-011",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 11,
+      "verse_label": "10-11",
+      "section": "Purification of snuhi latex",
+      "sanskrit": "बिल्वादीनां बृहत्या वा कण्टकार्यास्तथैकशः।\nकषायेण समांशं तं कृत्वाऽङ्गारेषु शोषयेत्॥१०॥\nततः कोलसमां मात्रां पिबेत् सौवीरकेण वा।\nतुषोदकेन कोलानां रसेनामलकस्य वा॥११॥\nसुरया दधिमण्डेन मातुलुङ्गरसेन वा।१२।",
+      "transliteration": "bilvādīnāṁ br̥hatyā vā kaṇṭakāryāstathaikaśaḥ।\nkaṣāyēṇa samāṁśaṁ taṁ kr̥tvā'ṅgārēṣu śōṣayēt॥10॥\ntataḥ kōlasamāṁ mātrāṁ pibēt sauvīrakēṇa vā।\ntuṣōdakēna kōlānāṁ rasēnāmalakasya vā॥11॥\nsurayā dadhimaṇḍēna mātuluṅgarasēna vā।12।",
+      "transliteration_generated": false,
+      "english": "Kashaya of bilvadi panchamoola (bilva, agnimantha, shyonaka, patala, gambhari) with brihati/kantakari is prepared.\nTo this equal quantity of sudha kshira (latex) is added.\nAnd this is heated over pan till it gets dry.\nFrom this paste, pills of size of kola (Approximately 6 gms) is prepared.\nPreparations of sudha | Procedure | Anupana\nPills of sudha | Milk of sudha mixed with equal quantity of decoction of bilvadi panchamula, brihati or kantakari. This is then dried in a pan. From the paste the pills ranging 1 kola(Approx. 6gms) is made. | With sauviraka (sour vinegar)\nTushodaka(sour fermented liquid prepared of husked paddy etc)\nJuice of kola(jujube fruit)\nJuice of amalaki\nSura(alcohol)\nDadhimanda(whey)\nJuice of matulunga\nThese pills should be taken along with either of following immunity-enhancing agents for purging.",
+      "english_source": "carakaonline",
+      "english_alt": "The milk of the thorny milk-hedge plant mixed with equal quantity of any of the decoctions of the bael group of drugs or of Indian nightshade or yellow berried nightshade should be reduced to a thick consistency on coal fire..\n\nThen it should be made into pills of the size of a jujube; it should be taken as potion mixed with Sauviraka wine, Tusodaka wine, the juice of the emblic myrobalans, Sura wipe, whey, or the juice of the pomelo",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10-11"
+        ],
+        "wisdomlib": [
+          "10",
+          "11-11½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 129
+    },
+    {
+      "passage_id": "kalpasthana_ch10_v012-013",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 13,
+      "verse_label": "12-13",
+      "section": "Preparations of sudha pills",
+      "sanskrit": "सातलां काञ्चनक्षीरीं श्यामादीनि कटुत्रिकम् ॥१२॥\nयथोपपत्ति सप्ताहं सुधाक्षीरेण भावयेत्।\nकोलमात्रां घृतेनातः पिबेन्मांसरसेन वा॥१३॥",
+      "transliteration": "sātalāṁ kāñcanakṣīrīṁ śyāmādīni kaṭutrikam ॥12॥\nyathōpapatti saptāhaṁ sudhākṣīrēṇa bhāvayēt।\nkōlamātrāṁ ghr̥tēnātaḥ pibēnmāṁsarasēna vā॥13॥",
+      "transliteration_generated": false,
+      "english": "Preparations of sudha | Procedure | Anupana\nSudha pills | saptala, swarnaksheeri, shyama etc(trivrita, chaturangula, tilvaka, mahavriksha, saptala, shankini, danti and dravanti), shunthi, maricha, pippali - are made into powder. This powder should be triturated with the latex of sudha for one week. This paste is rolled into pills of the size of kola pramana(Approximately 6 gms). These pills can be given with either ghee or meat soup. | With ghee and with meat soup",
+      "english_source": "carakaonline",
+      "english_alt": "As many as are available of these, viz., soap-pod, yellow milk plant, black turpeth and the other drug's of its group and the three spices should be impregnated for a week with the milk of the thorny milk-hedge plant [sudha]. A pill made of the size of a jujube should be taken as potion with ghee or meat-juice.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12-13"
+        ],
+        "wisdomlib": [
+          "12-13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 75
+    },
+    {
+      "passage_id": "kalpasthana_ch10_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Various preparations of sudha",
+      "sanskrit": "त्र्यूषणं त्रिफलां दन्तीं चित्रकं त्रिवृतां तथा।\nस्नुक्क्षीरभावितं सम्यग्विदध्याद्गुडपानकम्॥१४॥",
+      "transliteration": "tryūṣaṇaṁ triphalāṁ dantīṁ citrakaṁ trivr̥tāṁ tathā।\nsnukkṣīrabhāvitaṁ samyagvidadhyādguḍapānakam॥14॥",
+      "transliteration_generated": false,
+      "english": "Recipe of Snuhi in the form of Syrup (Gudapanaka):\nPreparations of Sudha | Procedure | Anupana\nSudha panaka/guda panaka | Snuhi ksheera is impregnated with the powders of shunthi, pippali, maricha, haritaki, vibhitaki, amalaki, danti, trivrit and chitraka | With jaggery is given in the form of syrup",
+      "english_source": "carakaonline",
+      "english_alt": "The three spices, the three myrobalans, red physic nut, white flowered leadwort and turpeth impregnated in the milk of the thorny milk-hedge plant should be administered. with the syrup of gur.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.1,
+      "notes": [],
+      "word_count": 48
+    },
+    {
+      "passage_id": "kalpasthana_ch10_v015-017",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 17,
+      "verse_label": "15-17",
+      "section": "Various preparations of sudha",
+      "sanskrit": "त्रिवृतारग्वधं दन्तीं शङ्खिनीं सप्तलां समम्।\nगोमूत्रे रजनीं कृत्वा शोषयेदातपे ततः॥१५॥\nसप्ताहं भावयित्वैवं स्नुक्क्षीरेणापरं पुनः।\nसप्ताहं भावयेच्छुष्कं ततस्तेनापि भावितम्॥१६॥\nगन्धमाल्यं तदाघ्राय प्रावृत्य पटमेव च।\nसुखमाशु विरिच्यन्ते मृदुकोष्ठा नराधिपाः॥१७॥",
+      "transliteration": "trivr̥tāragvadhaṁ dantīṁ śaṅkhinīṁ saptalāṁ samam।\ngōmūtrē rajanīṁ kr̥tvā śōṣayēdātapē tataḥ॥15॥\nsaptāhaṁ bhāvayitvaivaṁ snukkṣīrēṇāparaṁ punaḥ।\nsaptāhaṁ bhāvayēcchuṣkaṁ tatastēnāpi bhāvitam॥16॥\ngandhamālyaṁ tadāghrāya prāvr̥tya paṭamēva ca।\nsukhamāśu viricyantē mr̥dukōṣṭhā narādhipāḥ॥17॥",
+      "transliteration_generated": false,
+      "english": "Formulation of Sudha for Mridukoshthi:\nPreparations of Sudha | Procedure | Anupana\nSudha powder on a garland | Trivrita, aragwadha, danti, shankhini and saptala should be taken in equal quantity and made into powder. This should be triturated with cow's urine in the night and dried in the sun. This process should be repeated for seven days. This recipe should again be triturated with milky latex of snuhi for seven days. Thus prepared churna should be sprinkled on aromatic garland or water soaked with this powder is impregnated on upper garment.Thus medicated garland/ upper garment may be worn by person of royal descent or person who has laxed bowel. By the smell of garland or of upper garment individual will get purgation easily and quickly. | For mridu koshta (laxed bowel) to persons",
+      "english_source": "carakaonline",
+      "english_alt": "Turpeth, purging cassia, red physic nut, clenolepis and soap-pod taken in equal parte and soaked in cow's urine for a night should then be dried in the sun. This process should be repeated for seven days. Again impregnated for a week in the milk of the thorny milk hedge plant they should be dried and powdered. This powder, when sprinkled profusely on a sweet smelling flower, garland or on the upper cloth and given for smelling or for wearing to a soft-bowelled person of royal descent, he will be moved to happy and quick purgative effect.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15-17"
+        ],
+        "wisdomlib": [
+          "15-17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 133
+    },
+    {
+      "passage_id": "kalpasthana_ch10_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Sudha lehya (linctus)",
+      "sanskrit": "श्यामात्रिवृत्कषायेण स्नुक्क्षीरघृतफाणितैः।\nलेहं पक्त्वा विरेकार्थं लेहयेन्मात्रया नरम्॥१८॥",
+      "transliteration": "śyāmātrivr̥tkaṣāyēṇa snukkṣīraghr̥taphāṇitaiḥ।\nlēhaṁ paktvā virēkārthaṁ lēhayēnmātrayā naram॥18॥",
+      "transliteration_generated": false,
+      "english": "Snuhi leha:\nPreparations of Sudha | Procedure | Anupana\nSudha lehya | In kashaya of shyama trivritaAdd snuhi ksheera, ghrita and phanita. This mixture is\ncooked till it attains the consistency of avaleha |",
+      "english_source": "carakaonline",
+      "english_alt": "A linctus should be prepared with the decoction of black turpeth aud turpeth, milk of the thorny milk-hedge plant, ghee and treacle and administered, in due dose, for the purpose of purgation.\n\nThe milk of the thorny milk hedge plant may be administered as potion along with soups, meat juices and medicated ghees.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18",
+          "18½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "kalpasthana_ch10_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Sudha lehya (linctus)",
+      "sanskrit": "पाययेत्तु सुधाक्षीरं यूषैर्मांसरसैर्घृतैः।\nभाविताञ्छुष्कमत्स्यान् वा मांसं वा भक्षयेन्नरः॥१९॥",
+      "transliteration": "pāyayēttu sudhākṣīraṁ yūṣairmāṁsarasairghr̥taiḥ ।\nbhāvitāñchuṣkamatsyān vā māṁsaṁ vā bhakṣayēnnaraḥ॥19॥",
+      "transliteration_generated": false,
+      "english": "Recipe of sudha to be taken with yusha(vegetable soup):\nPreparations of Sudha | Procedure | Anupana\nSnuhi ksheera with yusha (veg soup) | Milky latex of snuhi is taken | With yusha (veg soup)\nWith meat soup (mamsa rasa)\nWith ghrita (ghee)\nSudha ksheera | Bhavana is to be given to dry fish (shushka matsya), dry meat (shushka mamsa) | dry fish (shushka matsya)\ndry meat (shushka mamsa)",
+      "english_source": "carakaonline",
+      "english_alt": "Dried fish and meat impregnated with that milk may also be eaten for purposes of purgation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 68
+    },
+    {
+      "passage_id": "kalpasthana_ch10_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Sudha lehya (linctus)",
+      "sanskrit": "क्षीरेणामलकैः सर्पिश्चतुरङ्गुलवत् पचेत्।\nसुरां वा कारयेत् क्षीरे घृतं वा पूर्ववत् पचेत्॥२०॥",
+      "transliteration": "kṣīrēṇāmalakaiḥ sarpiścaturaṅgulavat pacēt।\nsurāṁ vā kārayēt kṣīrē ghr̥taṁ vā pūrvavat pacēt॥20॥",
+      "transliteration_generated": false,
+      "english": "Milky latex may also be used to prepare ghee as told in Chaturangula Kalpa Adhyaya.\nPreparations of Sudha | Procedure | Anupana\nSudha ghrita | Snuhi ksheera boiled with milk. The cream is then used to make ghee. | With juice of amalaki\nSudha sura | Powders of Shunthi, pippali, maricha, haritaki, amalaki, danti chitraka and trivrita are mixed with latex of snuhi. From this sura is prepared |",
+      "english_source": "carakaonline",
+      "english_alt": "A ghee can be obtained from the prepared milk of thorny milk hedge mixed with emblic myrobalans as in the case of the purging cassia. Sura wine can be prepared from the milk of the thorny milk-hedge plant; or even a ghee, as described before, can be prepared from it.\nHere are the recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 69
+    },
+    {
+      "passage_id": "kalpasthana_ch10_v021-022",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 22,
+      "verse_label": "21-22",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकौ-\nसौवीरकादिभिः सप्त सर्पिषा च रसेन च।\nपानकं घ्रेयलेहौ च योगा यूषादिभिस्त्रयः॥२१॥\nद्वौ शुष्कमत्स्यमांसाभ्यां सुरैका द्वे च सर्पिषी।\nमहावृक्षस्य योगास्ते विंशतिः समुदाहृताः॥२२॥",
+      "transliteration": "tatra ślōkau-\nsauvīrakādibhiḥ sapta sarpiṣā ca rasēna ca।\npānakaṁ ghrēyalēhau ca yōgā yūṣādibhistrayaḥ॥21॥\ndvau śuṣkamatsyamāṁsābhyāṁ suraikā dvē ca sarpiṣī।\nmahāvr̥kṣasya yōgāstē viṁśatiḥ samudāhr̥tāḥ॥22॥",
+      "transliteration_generated": false,
+      "english": "In brief to sum up:\nIn this chapter, twenty recipes of mahavriksha (sudha) have been told which are as follows:\nPills with souviraka\nPills with tushodaka\nPills with juice of kola (jujube fruit)\nPills with juice of amalaki\nPills with sura\nPills with dadhimanda\nPills with juice of matulunga\nPills with ghee\nPills with meat soup\nIn the form of panaka\nAs inhalation\nIn the form of lehya\nWith vegetable soup\nWith meat soup\nWith dry fish\nWith dry meat\nAs a form of sura\nKsheera of snuhi with ghee\nGhrita with juice of amalaki\nGhrita with kashaya of dashamoola, kulattha, yava, shyamadi.\nThus, ends the 10th Chapter of Kalpa Sthana which deals with \"Pharmaceutics of mahavriksha\" in Agnivesha's work which is redacted by Charaka supplemented by Dridhabala.",
+      "english_source": "carakaonline",
+      "english_alt": "Seven preparations with Sauviraka wine etc., one with ghee, one with meat-juice, one preparation of syrup, one of snuff and one. of linctus, three preparations administered with soups etc., two preparations consisting of dry fish and meat, one of Sura wine and two of ghee-thus, in all, twenty preparations of the thorny milk hedge plant have been described.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21-22"
+        ],
+        "wisdomlib": [
+          "21-22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 128
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "10",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Pharmaceutics in the treatise compiled by Agnivesha and revised by Caraka, the tenth chapter entitled 'The Pharmaceutics of the Thorny Milk-hedge Plant [sudhā-sudha]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 13,
+    "verses": 22,
+    "both_english": 13,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 13,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 931,
+    "words_english_alt": 664
+  }
+}

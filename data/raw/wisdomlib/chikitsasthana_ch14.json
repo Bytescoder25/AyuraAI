@@ -5,7 +5,7 @@
   "chapter_number": 14,
   "chapter_title": "The therapeutics of Abdominal Piles (arshas-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083043.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -169,13 +169,26 @@
     },
     {
       "verse_number": "17",
-      "text": "Being considerable in size, protuberant, smooth, painless to touch, moist, white, yellowish white, sticky, indurated, heavy, rigid, benumbed, with rigid swelling all round, excessively itching, with continuous and profuse discharge of tawny, whitish or reddish and slimy fluid; associated with urine and feces which are heavy, slimy and whitish, having homologation to dry and hot things; attended with constant desire to pass stools that are painful (Tenesmus), and distension of ilio-inguinal region; with griping pain, nausea, ptyalism, cough, anorexia, coryza, heaviness, vomiting, dysuria, consumption, edema, anemia, algid fever, lithiasis, gravel, increased secretions in the stomach and sense organs, and sweet taste in the mouth and are causative of urinary disorder, those persisting for a long time and excessively weakening the gastric fire, causing impotence, giving rise to strong chymedisorders accompanied with sallowness of nails, eyes, face, skin, urine and feces-these are the signs and symptoms and characteristics of the piles [arshas] of the Kapha type.\nHere are two verses again-\nSweet, unctuous, cold, salt, acid and heavy articles of diet, lack of exercise, day-sleep, excessive addiction to sitting and lying down, exposure to easterly winds, cold climate or season, mental inactivity-these are considered the causative factors of piles [arshas] of the Kapha type.",
+      "text": "Being considerable in size, protuberant, smooth, painless to touch, moist, white, yellowish white, sticky, indurated, heavy, rigid, benumbed, with rigid swelling all round, excessively itching, with continuous and profuse discharge of tawny, whitish or reddish and slimy fluid; associated with urine and feces which are heavy, slimy and whitish, having homologation to dry and hot things; attended with constant desire to pass stools that are painful (Tenesmus), and distension of ilio-inguinal region; with griping pain, nausea, ptyalism, cough, anorexia, coryza, heaviness, vomiting, dysuria, consumption, edema, anemia, algid fever, lithiasis, gravel, increased secretions in the stomach and sense organs, and sweet taste in the mouth and are causative of urinary disorder, those persisting for a long time and excessively weakening the gastric fire, causing impotence, giving rise to strong chymedisorders accompanied with sallowness of nails, eyes, face, skin, urine and feces-these are the signs and symptoms and characteristics of the piles [arshas] of the Kapha type.",
       "section": "Kapha type",
       "verse_start": 17,
       "verse_end": 17,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
+    },
+    {
+      "verse_number": "18-19",
+      "text": "Here are two verses again-\nSweet, unctuous, cold, salt, acid and heavy articles of diet, lack of exercise, day-sleep, excessive addiction to sitting and lying down, exposure to easterly winds, cold climate or season, mental inactivity-these are considered the causative factors of piles [arshas] of the Kapha type.",
+      "section": "Kapha type",
+      "verse_start": 18,
+      "verse_end": 19,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "split_from": "17",
+      "number_source": "carakaonline",
+      "label_note": "unnumbered paragraph on the website, printed under verse 17; numbered from CarakaSamhitaOnline verse 18-19 (word overlap 0.35, lead 0.17)"
     },
     {
       "verse_number": "20",
@@ -649,10 +662,20 @@
     },
     {
       "verse_number": "81",
-      "text": "Or, he may take a meal of soup and meat-juice combined with butter-milk, or he may take a meal of soup and meat-juice prepared with butter-milk.\n82 The physician, skilled in the dietetic therapy, should not abruptly stop the butter-milk diet A gradual withdrawal of the course of buttermilk which has lasted for a month is beneficial.",
+      "text": "Or, he may take a meal of soup and meat-juice combined with butter-milk, or he may take a meal of soup and meat-juice prepared with butter-milk.",
       "section": "Course of butter-milk",
       "verse_start": 81,
       "verse_end": 81,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "82",
+      "text": "The physician, skilled in the dietetic therapy, should not abruptly stop the butter-milk diet A gradual withdrawal of the course of buttermilk which has lasted for a month is beneficial.",
+      "section": "Course of butter-milk",
+      "verse_start": 82,
+      "verse_end": 82,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -699,10 +722,20 @@
     },
     {
       "verse_number": "88",
-      "text": "All the hundred diseases comprising the specific diseases of Vata and Kapha disappear by the buttermilk treatment. There is no better therapy than that of butter-milk in diseases of Kapha and Vata.\n89 90. Prepare thin gruel with the paste of long pepper, roots of long pepper, white flowered leadwort, elephant pepper, dry ginger, cumin seeds, clelery [celery?] seeds, coriander, Indian toothache, bael, galls and Patha. This gruel mixed with fruit-acid and seasoned with oil-cum-ghee, may be given for the cure of Piles.",
+      "text": "All the hundred diseases comprising the specific diseases of Vata and Kapha disappear by the buttermilk treatment. There is no better therapy than that of butter-milk in diseases of Kapha and Vata.",
       "section": "Course of butter-milk",
       "verse_start": 88,
       "verse_end": 88,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "89-90",
+      "text": "Prepare thin gruel with the paste of long pepper, roots of long pepper, white flowered leadwort, elephant pepper, dry ginger, cumin seeds, clelery [celery?] seeds, coriander, Indian toothache, bael, galls and Patha. This gruel mixed with fruit-acid and seasoned with oil-cum-ghee, may be given for the cure of Piles.",
+      "section": "Medicated Food and Drink",
+      "verse_start": 89,
+      "verse_end": 90,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1689,10 +1722,20 @@
     },
     {
       "verse_number": "246",
-      "text": "Piles should be subdued by the use of a course of fried vegetables, gruels, soups, meat-juices, currysoups and of milk and butter-milk in various forms.\n247 Whatever eats, drinks and drugs are regulators of Vata and promoters of the gastric fire should be daily made use of, by patients suffering from piles [arshas].",
+      "text": "Piles should be subdued by the use of a course of fried vegetables, gruels, soups, meat-juices, currysoups and of milk and butter-milk in various forms.",
       "section": "General Treatment",
       "verse_start": 246,
       "verse_end": 246,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "247",
+      "text": "Whatever eats, drinks and drugs are regulators of Vata and promoters of the gastric fire should be daily made use of, by patients suffering from piles [arshas].",
+      "section": "General Treatment",
+      "verse_start": 247,
+      "verse_end": 247,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1728,14 +1771,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 172,
-  "word_count": 8355,
+  "total_verses": 176,
+  "word_count": 8351,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Abdominal Piles (arshas-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083043.html",
-      "verses": 172
+      "verses": 175
     }
   ]
 }

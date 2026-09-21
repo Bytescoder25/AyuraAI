@@ -5,7 +5,7 @@
   "chapter_number": 30,
   "chapter_title": "The Ten Great-rooted Arteries (Dasha-mahamula) in the Heart (Artha)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627552.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "split": "pages",
   "pages": [
     {
@@ -18,7 +18,7 @@
       "page": "b",
       "title": "Definition of Ayurveda ('the science of life')",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627553.html",
-      "verses": 75
+      "verses": 77
     }
   ],
   "content": [
@@ -266,11 +266,22 @@
     },
     {
       "verse_number": "23",
-      "text": "As regards these substances, properties and actions, some of which are promotive of life and some not the instruction is given throughout the entire treatise.\n24-(1) We have duly explained both here and in the first chapter as to what life is, judged by its characteristics.",
+      "text": "As regards these substances, properties and actions, some of which are promotive of life and some not the instruction is given throughout the entire treatise.",
       "section": "The Nature of the Happy life",
       "verse_start": 23,
       "verse_end": 23,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "b"
+    },
+    {
+      "verse_number": "24-1",
+      "text": "We have duly explained both here and in the first chapter as to what life is, judged by its characteristics.",
+      "section": "The Nature of the Happy life",
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false,
       "page": "b"
@@ -684,10 +695,21 @@
     },
     {
       "verse_number": "53-55",
-      "text": "The division called the Section on Sensorial Prognosis, as expounded, consists of twelve lessons. They are the chapters entitled-(1) Sensorial prognosis by indications of complexion and voice, (2) Sensorial prognosis by observing the blooming of symptoms, (3) Senatorial prognosis by examination by palpation. (4) Sensorial prognosis by examination of the functions of all the senses, (5) Sensorial prognosis by, examination of premont-tory symptoms, (6) Sensorial prognosis with reference to certain types of patients, (7), Sensorial prognosis by the observation of the loss of the reflected image in the eye, (8) Sensorial prognosis by the observation of the inverted position of the reflection (9) Sensorial prognosis by the observation of the dark blue color of the eye of a man. (10) Sensorial prognosis by the observation of the symptoms of imminent death, (11) Sensorial prognosis by the observation of the loss of vital heat, (12) Sensorial prognosis by the observation of the powder resembling the cowdung ashes\n56-58 The division called the Section on Therapeutics consists of thirty lessons. They are entitled-(1) The procedure of Vitalisatim: (a) Chebulic and Emblic myrobalaus, (b) The desire for longevity, (c) Called with the hand, and (d) The advent of the science of life; (2) The procedure of Virilification: (a) The preparation of the roots of penreed grass (b) Milk saturated rice, (c) Fed on the leaves of black gram, and (d) The man of enhanced virility. These two tetrads of sections comprise two chapters known as the chapters on Vitalization and Virilification.",
+      "text": "The division called the Section on Sensorial Prognosis, as expounded, consists of twelve lessons. They are the chapters entitled-(1) Sensorial prognosis by indications of complexion and voice, (2) Sensorial prognosis by observing the blooming of symptoms, (3) Senatorial prognosis by examination by palpation. (4) Sensorial prognosis by examination of the functions of all the senses, (5) Sensorial prognosis by, examination of premont-tory symptoms, (6) Sensorial prognosis with reference to certain types of patients, (7), Sensorial prognosis by the observation of the loss of the reflected image in the eye, (8) Sensorial prognosis by the observation of the inverted position of the reflection (9) Sensorial prognosis by the observation of the dark blue color of the eye of a man. (10) Sensorial prognosis by the observation of the symptoms of imminent death, (11) Sensorial prognosis by the observation of the loss of vital heat, (12) Sensorial prognosis by the observation of the powder resembling the cowdung ashes",
       "section": "The Nature of the Happy life",
       "verse_start": 53,
       "verse_end": 55,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "b"
+    },
+    {
+      "verse_number": "56-58",
+      "text": "The division called the Section on Therapeutics consists of thirty lessons. They are entitled-(1) The procedure of Vitalisatim: (a) Chebulic and Emblic myrobalaus, (b) The desire for longevity, (c) Called with the hand, and (d) The advent of the science of life; (2) The procedure of Virilification: (a) The preparation of the roots of penreed grass (b) Milk saturated rice, (c) Fed on the leaves of black gram, and (d) The man of enhanced virility. These two tetrads of sections comprise two chapters known as the chapters on Vitalization and Virilification.",
+      "section": "The Nature of the Happy life",
+      "verse_start": 56,
+      "verse_end": 58,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -969,6 +991,6 @@
       "page": "b"
     }
   ],
-  "total_verses": 86,
-  "word_count": 4399
+  "total_verses": 88,
+  "word_count": 4397
 }

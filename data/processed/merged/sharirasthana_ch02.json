@@ -1,0 +1,1332 @@
+{
+  "sthana": "Sharirasthana",
+  "sthana_number": 4,
+  "chapter_number": 2,
+  "chapter_slug": "sharirasthana_ch02",
+  "chapter_title_english": "Different clans and aspects of the Human Birth",
+  "chapter_title_english_alt": "The Exogamous Union (atulya-gotra)",
+  "chapter_title_sanskrit": "Atulyagotriya Sharira Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Atulyagotriya_Sharira_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083003.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Exogamous Union (atulya-gotra)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083003.html",
+        "verses": 48
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sharirasthana_ch02_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातोऽतुल्यगोत्रीयं शारीरं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō'tulyagōtrīyaṁ śārīraṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Atulyagotriya Sharira\" (Different clans and aspects of the Human Birth). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Exogamous Union [i.e., atulya-gotra]' in the Section on Human Embodiment.\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "1-2",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 20
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Factors in Pre-conception studies",
+      "sanskrit": "अतुल्यगोत्रस्य रजःक्षयान्ते रहोविसृष्टं मिथुनीकृतस्य।\nकिं स्याच्चतुष्पात्प्रभवं च षड्भ्यो यत् स्त्रीषु गर्भत्वमुपैति पुंसः॥३॥",
+      "transliteration": "atulyagōtrasya rajaḥkṣayāntē rahōvisr̥ṣṭaṁ mithunīkr̥tasya।\nkiṁ syāccatuṣpātprabhavaṁ ca ṣaḍbhyō yat strīṣu garbhatvamupaiti puṁsaḥ॥3॥",
+      "transliteration_generated": false,
+      "english": "What is that of a man which has four constituents (mahabhutas) and six sources (rasa) and which comes out of him while he cohabits with a woman of a different clan in a lonely place after her menstrual cycle and is converted into embryo in the woman?",
+      "english_source": "carakaonline",
+      "english_alt": "What is the thing belonging to man, which brings about conception when deposited in the womb of a woman of an alien clan, during sexual union at the end of her menstrual period, and which is the product of the four proto-elements and the six categories of taste?",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 47
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Factors in Pre-conception studies",
+      "sanskrit": "शुक्रं तदस्य प्रवदन्ति धीरा यद्धीयते गर्भसमुद्भवाय।\nवाय्वग्निभूम्यब्गुणपादवत्तत् षड्भ्यो रसेभ्यः प्रभवश्च तस्य॥४॥",
+      "transliteration": "śukraṁ tadasya pravadanti dhīrā yaddhīyatē garbhasamudbhavāya।\nvāyvagnibhūmyabguṇapādavattat ṣaḍbhyō rasēbhyaḥ prabhavaśca tasya॥4॥",
+      "transliteration_generated": false,
+      "english": "The wise call it shukra, that which is implanted for the conception of an embryo. It is made up of four elements-vayu, agni, prithvi and apa (four mahabhutas) which contribute one fourth of the attributes of each of the mahabhuta and is originated from six rasas.",
+      "english_source": "carakaonline",
+      "english_alt": "The wise call that \"The sperm\" or plasma; which is the product of the four elements of air, fire, earth and water and the six categories of taste and which causes the fertilization of the germ and formation of the embryo.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Factors influencing embryogenesis and fetal life in pregnancy",
+      "sanskrit": "सम्पूर्णदेहः समये सुखं च गर्भः कथं केन च जायते स्त्री।\nगर्भं चिराद्विन्दति सप्रजाऽपि भूत्वाऽथवा नश्यति केन गर्भः॥५॥",
+      "transliteration": "sampūrṇadēhaḥ samayē sukhaṁ ca garbhaḥ kathaṁ kēna ca jāyatē strī।\ngarbhaṁ cirādvindati saprajā'pi bhūtvā'thavā naśyati kēna garbhaḥ॥5॥",
+      "transliteration_generated": false,
+      "english": "How and with what factors does the fully developed fetus get delivered in time and with ease? How does even a fertile woman face delay in conception? Why sometimes does the embryo get destroyed?",
+      "english_source": "carakaonline",
+      "english_alt": "How does the fetus develop into complete form? How is it delivered at the proper moment? How is happy delivery brought about? Why does a woman, though not sterile, conceive after long delay? And why does a fetus die having once been formed?",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Factors influencing embryogenesis and fetal life in pregnancy",
+      "sanskrit": "शुक्रासृगात्माशयकालसम्पद् यस्योपचारश्च हितैस्तथाऽन्नैः ।\nगर्भश्च काले च सुखी सुखं च सञ्जायते सम्परिपूर्णदेहः॥६॥",
+      "transliteration": "śukrāsr̥gātmāśayakālasampad yasyōpacāraśca hitaistathā'nnaiḥ ।\ngarbhaśca kālē ca sukhī sukhaṁ ca sañjāyatē samparipūrṇadēhaḥ॥6॥",
+      "transliteration_generated": false,
+      "english": "By (the excellence of) healthy sperm, ovum, aatma, uterus, time and by management with wholesome diet, the normal fetus gets delivered in fully developed state in time and with ease.",
+      "english_source": "carakaonline",
+      "english_alt": "If the quality of the sperm, germ, soul, uterus and the time and the diet of the gravida are wholesome, the fetus will be well developed and healthy and the full grown child will be born at the right time.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Factors delaying conception",
+      "sanskrit": "योनिप्रदोषान्मनसोऽभितापाच्छुक्रासृगाहारविहारदोषात्।\nअकालयोगाद्बलसङ्क्षयाच्च गर्भं चिराद्विन्दति सप्रजाऽपि॥७॥",
+      "transliteration": "yōnipradōṣānmanasō'bhitāpācchukrāsr̥gāhāravihāradōṣāt।\nakālayōgādbalasaṅkṣayācca garbhaṁ cirādvindati saprajā'pi॥7॥",
+      "transliteration_generated": false,
+      "english": "Though fertile, a woman conceives only after a long time due to defects in genitals, mental traumas, derangement of sperm, ovum, diet and behavior, absence of proper timing and diminution of strength.",
+      "english_source": "carakaonline",
+      "english_alt": "Even a fertile woman conceives after long delay owing to the defects of her uterine condition, mental worries, the defect of the sperm or germ or of diet and behaviour, coitus at the wrong time and the decrease in her strength.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v008-009",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 9,
+      "verse_label": "8-9",
+      "section": "pseudopregnancy",
+      "sanskrit": "असृङ्गिरुद्धं पवनेन नार्या गर्भं व्यवस्यन्त्यबुधाः कदाचित्।\nगर्भस्य रूपं हि करोति तस्यास्तदसृगस्रवि विवर्धमानम्॥८॥\nतदग्निसूर्यश्रमशोकरोगैरूष्णान्नपानैरथवा प्रवृत्तम् ।\nदृष्ट्वाऽसृगेकं न च गर्भसञ्ज्ञं केचिन्नरा भूतहृतं वदन्ति ॥९॥",
+      "transliteration": "asr̥ṅggniruddhaṁ pavanēna nāryā garbhaṁ vyavasyantyabudhāḥ kadācit।\ngarbhasya rūpaṁ hi karōti tasyāstadasr̥gasraavi vivardhamānam॥8॥\ntadagnisūryaśramaśōkarōgairūṣṇānnapānairathavā pravr̥ttam ।\ndr̥ṣṭvā'sr̥gēkaṁ na ca garbhasañjñaṁ kēcinnarā bhūtahr̥taṁ vadanti॥9॥",
+      "transliteration_generated": false,
+      "english": "Menstrual blood obstructed by vayu in (the uterus of) a woman is mistaken as pregnancy sometimes by the ignorant. The blood that does not flow out but gradually accumulates within the uterus produces signs and symptoms similar to pregnancy.\n\nWhen that blood is discharged out due to exposure to fire, the sun, exertion, grief, various diseases and intake of hot food and drinks,it becomes evident that it was not pregnancy,but merely the accumulation of blood. But it is mistaken as a fetus destroyed by evil spirits by some people.",
+      "english_source": "carakaonline",
+      "english_alt": "The menstrual blood which is obstructed by the provoked Vata is sometimes mistaken-for conception by some ignorant men. That menstrual blood, which increases in quality, consequent upon its not flowing out, has\nall the superficial characteristics of conception. When that obstructed menstrual blood begins to flow out, when she is affected by the heat of fire or the sun, or by exertion, sorrow or disease or by the indulgence in hot eats and drinks and no signs of the fetus are seen along with the blood, some say that evil spirits have stolen away the fetus.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8",
+          "9"
+        ],
+        "wisdomlib": [
+          "8-9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 89
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "pseudopregnancy",
+      "sanskrit": "ओजोशनानां रजनीचराणामाहारहेतोर्न शरीरमिष्टम्।\nगर्भं हरेयुर्यदि ते न मातुर्लब्धावकाशा न हरेयुरोजः॥१०॥",
+      "transliteration": "ōjōśanānāṁ rajanīcarāṇāmāhārahētōrna śarīramiṣṭam।\ngarbhaṁ harēyuryadi tē na māturlabdhāvakāśā na harēyurōjaḥ॥10॥",
+      "transliteration_generated": false,
+      "english": "Evil spirits who move at night and eat away the ojas do not desire the body (of the fetus) as food. If these evil spirits take away the life of the fetus they can easily enter in to the mother's body and eat away the ojas, leading to her death also.",
+      "english_source": "carakaonline",
+      "english_alt": "If these night-wandering evil spirits given to eating the vital essence do not relish people's bodies and steal the fetus, why then do they not, having found access into the mother's womb, eat away her vital essence?",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Factors influencing gender of fetus",
+      "sanskrit": "कन्यां सुतं वा सहितौ पृथग्वा सुतौ सुते वा तनयान् बहून् वा।\nकस्मात् प्रसूते सुचिरेण गर्भमेकोऽभिवृद्धिं च यमेऽभ्युपैति॥११॥",
+      "transliteration": "kanyāṁ sutaṁ vā sahitau pr̥thagvā sutau sutē vā tanayān bahūn vā।\nkasmāt prasūtē sucirēṇa garbhamēkō'bhivr̥ddhiṁ ca yamē'bhyupaiti॥11॥",
+      "transliteration_generated": false,
+      "english": "Why does one get a female or a male child?. Why does one get twins, male or female, separate or conjoined, or multiple births? Why does one deliver a child with delay? Why does one twin, in many cases, develop more than the other?",
+      "english_source": "carakaonline",
+      "english_alt": "Why and how does a woman give birth to a girl, or a boy, or a twin of a girl and a boy, or a boy-twin or a girl-twin or multiple children? Why does a woman give birth after an unduly prolonged gestation and why does, among twins, one child happen to be more developed than the other?",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Factors influencing gender of fetus",
+      "sanskrit": "रक्तेन कन्यामधिकेन पुत्रं शुक्रेण तेन द्विविधीकृतेन।\nबीजेन कन्यां च सुतं च सूते यथास्वबीजान्यतराधिकेन॥१२॥",
+      "transliteration": "raktēna kanyāmadhikēna putraṁ śukrēṇa tēna dvividhīkr̥tēna।\nbījēna kanyāṁ ca sutaṁ ca sūtē yathāsvabījānyatarādhikēna॥12॥",
+      "transliteration_generated": false,
+      "english": "One gets female or male child due to dominance of ovum or sperm respectively. When zygote is split into two, twins are formed and the gender of each of the twins is determined by the relative predominance of ovum or sperm.",
+      "english_source": "carakaonline",
+      "english_alt": "If the proportion of germ is greater, a girl child is born and if of the sperm is greater, a boy child. Where sperm-germ is divided in between, a twin will be born. A boy will be formed from the part where the. sperm is predominant, and the girl, from the part where the germ is",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Factors causing twins",
+      "sanskrit": "शुक्राधिकं द्वैधमुपैति बीजं यस्याः सुतौ सा सहितौ प्रसूते।\nरक्ताधिकं वा यदि भेदमेति द्विधा सुते सा सहिते प्रसूते॥१३॥",
+      "transliteration": "śukrādhikaṁ dvaidhamupaiti bījaṁ yasyāḥ sutau sā sahitau prasūtē।\nraktādhikaṁ vā yadi bhēdamēti dvidhā sutē sā sahitē prasūtē॥13॥",
+      "transliteration_generated": false,
+      "english": "When the zygote with dominance of sperm is bifurcated, the woman delivers male twins and when the one with dominance of ovum is getting bifurcated, female twins are born.",
+      "english_source": "carakaonline",
+      "english_alt": "The boy twins are born where there is preponderance of sperm and when the sperm-germ gets divided into two. The girl twin is born if there is preponderance of germ and it gets divided into two.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Factors causing twins",
+      "sanskrit": "भिनत्ति यावद्बहुधा प्रपन्नः शुक्रार्तवं वायुरतिप्रवृद्धः।\nतावन्त्यपत्यानि यथाविभागं कर्मात्मकान्यस्ववशात् प्रसूते॥१४॥",
+      "transliteration": "bhinatti yāvadbahudhā prapannaḥ śukrārtavaṁ vāyuratipravr̥ddhaḥ।\ntāvantyapatyāni yathāvibhāgaṁ karmātmakānyasvavaśāt prasūtē॥14॥",
+      "transliteration_generated": false,
+      "english": "The excessively aggravated vayu afflicting the union of sperm and ovum splits the zygote in various ways which results in multiple pregnancy. It is attributed to the effect of past deeds or destiny",
+      "english_source": "carakaonline",
+      "english_alt": "There will be as many children born at a time as the divisions into which the sperm-germ gets divided, consequent upon severe provocation of Vata and the inevitable result of past actions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Factors causing delayed delivery",
+      "sanskrit": "आहारमाप्नोति यदा न गर्भः शोषं समाप्नोति परिस्रुतिं वा।\nतं स्त्री प्रसूते सुचिरेण गर्भं पुष्टो यदा वर्षगणैरपि स्यात्॥१५॥",
+      "transliteration": "āhāramāpnōti yadā na garbhaḥ śōṣaṁ samāpnōti parisrutiṁ vā।\ntaṁ strī prasūtē sucirēṇa garbhaṁ puṣṭō yadā varṣagaṇairapi syāt॥15॥",
+      "transliteration_generated": false,
+      "english": "If the fetus does not get adequate nourishment and consequently gets dried up or is discharged, the woman delivers the child after a long time which may even take years for delivery after proper nourishment.",
+      "english_source": "carakaonline",
+      "english_alt": "When the fetus does not receive sufficient nourishment or there is discharge from the womb, it gets emaciated. A woman will deliver it after prolonged gestation which may take even several years to happen.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Factors causing delayed delivery",
+      "sanskrit": "कर्मात्मकत्वाद्विषमांशभेदाच्छुक्रासृजोर्वृद्धिमुपैति कुक्षौ।\nएकोऽधिको न्यूनतरो द्वितीय एवं यमेऽप्यभ्यधिको विशेषः॥१६॥",
+      "transliteration": "karmātmakatvādviṣamāṁśabhēdācchukrāsr̥jōrvr̥ddhimupaiti kukṣau।\nēkō'dhikō nyūnatarō dvitīya ēvaṁ yamē'pyabhyadhikō viśēṣaḥ॥16॥",
+      "transliteration_generated": false,
+      "english": "Due to past deeds and uneven division of the union of sperm and ovum, one among the twins is having better development in the womb while the other one is poorly developed. Thus, there is difference in the twins also.",
+      "english_source": "carakaonline",
+      "english_alt": "As a result of past actions, the sperm-germ gets unequally, divided. Hence,. among the twins, one happens to be more developed and the other less developed. This is the cause of the unequal growth in the case of twins.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Factors causing abnormal sexual characteristics in fetus",
+      "sanskrit": "कस्माद्द्विरेताः पवनेन्द्रियो वा संस्कारवाही नरनारिषण्डौ।\nवक्री तथेर्ष्याभिरतिः कथं वा सञ्जायते वातिकषण्डको वा॥१७॥",
+      "transliteration": "kasmāddvirētāḥ pavanēndriyō vā saṁskāravāhī naranāriṣaṇḍau।\nvakrī tathērṣyābhiratiḥ kathaṁ vā sañjāyatē vātikaṣaṇḍakō vā॥17॥",
+      "transliteration_generated": false,
+      "english": "Why does the progeny becomes dwireta (hermaphrodite), pavanendriya (devoid of semen), samskaravahi (one whose semen pathway is obstructed by vata), narashanda (sterile male), narīshanda ( sterile female), vakrī (curved), irshyabhirati (one with mixoscopia) and vatikashandaka (one whose testicles are destroyed due to vayu and agni (pitta))",
+      "english_source": "carakaonline",
+      "english_alt": "Why are people born affected with sexual abnormalities such as hermaphroditism or aspermia, anaphrodisia and impotency? Why are they affected with conditions of\nhypospadia and mixoscopia and eviration (Eunuch)?",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.05,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Factors causing abnormal sexual characteristics in fetus",
+      "sanskrit": "बीजात् समांशादुपतप्तबीजात् स्त्रीपुंसलिङ्गी भवति द्विरेताः।\nशुक्राशयं गर्भगतस्य हत्वा करोति वायुः पवनेन्द्रियत्वम्॥१८॥",
+      "transliteration": "bījāt samāṁśādupataptabījāt strīpuṁsaliṅgī bhavati dvirētāḥ।\nśukrāśayaṁ garbhagatasya hatvā karōti vāyuḥ pavanēndriyatvam॥18॥",
+      "transliteration_generated": false,
+      "english": "In case the zygote is formed by equal dominance of sperm and ovum or by impaired gametes, the progeny has characters of both female and male, resulting in dwireta (hermaphrodite). Vayu by afflicting the shukrashaya (site of semen) of the fetus causes pavanendriya (devoid of semen).",
+      "english_source": "carakaonline",
+      "english_alt": "Owing to the equal proportions of the sperm and the germ, or the impaired quality of the sperm-germ the hermaphrodite who is of bisexual nature, is born If the provoked Vata enters and lodges in the seat of the sperm during the fetal life of a person, he becomes Liter a victim to aspermia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Factors causing abnormal sexual characteristics in fetus",
+      "sanskrit": "शुक्राशयद्वारविघट्टनेन संस्कारवाहं कुरुतेऽनिलश्च।\nमन्दाल्पबीजावबलावहर्षौ क्लीबौ च हेतुर्विकृतिद्वयस्य॥१९॥",
+      "transliteration": "śukrāśayadvāravighaṭṭanēna saṁskāravāhaṁ kurutē'nilaśca।\nmandālpabījāvabalāvaharṣau klībau ca hēturvikr̥tidvayasya॥19॥",
+      "transliteration_generated": false,
+      "english": "When vayu obstructs the passage of the site of semen, it causes samskaravahi. When the parents have sluggish and diminished reproductive factors, are weak, or are not excited or happy during coitus, they cause the two disorders-narashanda and narishanda (male and female sterility).",
+      "english_source": "carakaonline",
+      "english_alt": "Where the Vata has obstructed the seminal passage, the person is afflicted with anaphrodisia. Where the sperm and the germ are weak and meagre and the sexual urge either weak or absent, the offspring of such a union is an impotent man or woman.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Factors causing abnormal sexual characteristics in fetus",
+      "sanskrit": "मातुर्व्यवायप्रतिघेन वक्री स्याद्बीजदौर्बल्यतया पितुश्च।\nईर्ष्याभिभूतावपि मन्दहर्षावीर्ष्यारतेरेव वदन्ति हेतुम्॥२०॥",
+      "transliteration": "māturvyavāyapratighēna vakrī syādbījadaurbalyatayā pituśca।\nīrṣyābhibhūtāvapi mandaharṣāvīrṣyāratērēva vadanti hētum॥20॥",
+      "transliteration_generated": false,
+      "english": "Due to the mother's lack of desire (for coitus) or complicated posture (during coitus) and also due to poor quality of shukra of the father, (the progeny) is born with vakri (with curved organ). Irshyabhirati(one with mixoscopia) is caused if the parents are subdued by jealousy and are having only mild passion towards each other.",
+      "english_source": "carakaonline",
+      "english_alt": "Where during the sexual act the normal position of the father and mother is reversed, owing to the sexual weakness of the father, the offspring is afflicted with hypospadia. Those that acquire the stimulus for sexual urge from the sight of another's sexual act, are known to be subject to mixoscopia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 55
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Factors causing abnormal sexual characteristics in fetus",
+      "sanskrit": "वाय्वग्निदोषाद्वृषणौ तु यस्य नाशं गतौ वातिकषण्डकः सः।\nइत्येवमष्टौ विकृतिप्रकाराः कर्मात्मकानामुपलक्षणीयाः॥२१॥",
+      "transliteration": "vāyvagnidōṣādvr̥ṣaṇau tu yasya nāśaṁ gatau vātikaṣaṇḍakaḥ saḥ।\nityēvamaṣṭau vikr̥tiprakārāḥ karmātmakānāmupalakṣaṇīyāḥ॥21॥",
+      "transliteration_generated": false,
+      "english": "When the testicles get destroyed by aggravation of vayu and agni, vatika shandaka is formed. These eight types of genetic sexual disorders described above (dwireta, pawanendriya, etc)could be the consequences of past deeds.",
+      "english_source": "carakaonline",
+      "english_alt": "Those whose testes have been destroyed in the fetal life by the effects of provoked Vata and Pitta, become victims to eviration (eunuchs). Thus, these are the characteristics of the eight kinds of sexual abnormalities which are the results of the actions in the previous lives of the persons concerned,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Clinical signs of conception",
+      "sanskrit": "गर्भस्य सद्योऽनुगतस्य कुक्षौ स्त्रीपुन्नपुंसामुदरस्थितानाम्।\nकिं लक्षणं? कारणमिष्यते किं सरूपतां येन च यात्यपत्यम्॥२२॥",
+      "transliteration": "garbhasya sadyō'nugatasya kukṣau strīpunnapuṁsāmudarasthitānām।\nkiṁ lakṣaṇaṁ? kāraṇamiṣyatē kiṁ sarūpatāṁ yēna ca yātyapatyam॥22॥",
+      "transliteration_generated": false,
+      "english": "What are the earliest signs of conception? What signs and symptoms indicate a female, male or hermaphrodite foetus developing in the womb? What is the reason for the resemblance of the child to a particular person?",
+      "english_source": "carakaonline",
+      "english_alt": "What are the indications of conception winch has just taken place and what are the signs that denote whether the fetus in the womb is a girl or a boy or a eunuch? What are the reasons that determine the resemblance of the child to either of the parents?",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Clinical signs of conception",
+      "sanskrit": "निष्ठीविका गौरवमङ्गसादस्तन्द्राप्रहर्षौ हृदये व्यथा च।\nतृप्तिश्च बीजग्रहणं च योन्यां गर्भस्य सद्योऽनुगतस्य लिङ्गम्॥२३॥",
+      "transliteration": "niṣṭhīvikā gauravamaṅgasādastandrāpraharṣau hr̥dayē vyathā ca।\ntr̥ptiśca bījagrahaṇaṁ ca yōnyāṁ garbhasya sadyō'nugatasya liṅgam॥23॥",
+      "transliteration_generated": false,
+      "english": "Excess salivation, heaviness, malaise, drowsiness, horripilation, distress in cardiac region, contentment, absence of discharge of Shukra from Yoni -these are the earliest signs of conception.",
+      "english_source": "carakaonline",
+      "english_alt": "Salivation, heaviness, bodyaches, torpor, indifference (seediness), cardiac distress, sense of satiety and the fertilization of the ovum in the womb are the signs of recent conception",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v024-025",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 25,
+      "verse_label": "24-25",
+      "section": "Clinical signs of conception",
+      "sanskrit": "सव्याङ्गचेष्टा पुरुषार्थिनी स्त्री स्त्रीस्वप्नपानाशनशीलचेष्टा।\nसव्यात्तगर्भा न च वृत्तगर्भा सव्यप्रदुग्धा स्त्रियमेव सूते॥२४॥\nपुत्रं त्वतो लिङ्गविपर्ययेण व्यामिश्रलिङ्गा प्रकृतिं तृतीयाम्।\nगर्भोपपत्तौ तु मनः स्त्रिया यं जन्तुं व्रजेत्तत्सदृशं प्रसूते॥२५॥",
+      "transliteration": "savyāṅgacēṣṭā puruṣārthinī strī strīsvapnapānāśanaśīlacēṣṭā।\nsavyāttagarbhā na ca vr̥ttagarbhā savyapradugdhā striyamēva sūtē॥24॥\nputraṁ tvatō liṅgaviparyayēṇa vyāmiśraliṅgā prakr̥tiṁ tr̥tīyām।\ngarbhōpapattau tu manaḥ striyā yaṁ jantuṁ vrajēttatsadr̥śaṁ prasūtē॥25॥",
+      "transliteration_generated": false,
+      "english": "Activities mostly to the left side of the mother, desire for man, feminine dreams, as well as feminine drinks, foods, conducts and activities, foetus stationed in the left side of the womb, gravid uterus that is not round in shape, profuse lactation in the left breast-these indicate the female foetus. Signs- symptoms contrary to the above indicate the male foetus, while a mixture of symptoms of male and female fetus indicate those of a hermaphrodite. A child resembles that person/animal to whom the mother's mind is attracted during conception.",
+      "english_source": "carakaonline",
+      "english_alt": "Constant use of the left limbs, desire for man's society, dreams, and eats and drinks and behaviour befitting women, the fetus being lodged in the left part of the uterus, the uterus not being rounded in shape and the appearance of milk in the left breast first, are the indications in a woman who has conceived a female child\n\nA woman, having the contrary indications, has conceived, a male child. A woman showing combined traits has conceived a child with a bisexual nature hermaphrodite. A woman gives birth to a child resembling that [??e??] of whom she thinks at the time of conception.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24-25"
+        ],
+        "wisdomlib": [
+          "24",
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "24-25",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 89
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v026-027",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 27,
+      "verse_label": "26-27",
+      "section": "Clinical signs of conception",
+      "sanskrit": "गर्भस्य चत्वारि चतुर्विधानि भूतानि मातापितृसम्भवानि।\nआहारजान्यात्मकृतानि चैव सर्वस्य सर्वाणि भवन्ति देहे॥२६॥\nतेषां विशेषाद्बलवन्ति यानि भवन्ति मातापितृकर्मजानि।\nतानि व्यवस्येत् सदृशत्वहेतुं सत्त्वं यथानूकमपि व्यवस्येत्॥२७॥",
+      "transliteration": "garbhasya catvāri caturvidhāni bhūtāni mātāpitr̥sambhavāni।\nāhārajānyātmakr̥tāni caiva sarvasya sarvāṇi bhavanti dēhē॥26॥\ntēṣāṁ viśēṣādbalavanti yāni bhavanti mātāpitr̥karmajāni।\ntāni vyavasyēt sadr̥śatvahētuṁ sattvaṁ yathānūkamapi vyavasyēt॥27॥",
+      "transliteration_generated": false,
+      "english": "Foetus is made up of four set of four mahabhutas (i.e., of all except akasha), i.e., one set each from the mother, the father, from nutrition provided by the mother, and from the self only. Out of these factors, the past deeds of the soul and the parents significantly influence the physical and psychological traits of the progeny. Like-wise, resemblance is also determined by the deeds of past life.",
+      "english_source": "carakaonline",
+      "english_alt": "The fetus is composed of the four proto-elements derived from four sources viz., the father and the mother, the food taken by the mother during the fetal life and one's own past actions. All these exist in every one's body.\n\nOf these four kinds of proto-elemental combinations born of father, mother and past actions, whichever is most powerful is to be regarded as the determining factor of resemblance while the nature of the past actions alone determines the psychic composition of the child.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26-27"
+        ],
+        "wisdomlib": [
+          "26",
+          "27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "28",
+          "note": "fixed by hand (manual_fixes.json item 020)"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "28",
+          "note": "verse number set by manual"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "27",
+          "note": "fixed by hand (manual_fixes.json item 005)"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "27",
+          "note": "verse number set by manual"
+        }
+      ],
+      "word_count": 69
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v028-028",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_label": "28",
+      "section": "Causes of congenital anomalies",
+      "sanskrit": "कस्मात् प्रजां स्त्री विकृतां प्रसूते हीनाधिकाङ्गीं विकलेन्द्रियां वा।\nदेहात् कथं देहमुपैति चान्यमात्मा सदा कैरनुबध्यते च॥२८॥",
+      "transliteration": "kasmāt prajāṁ strī vikr̥tāṁ prasūtē hīnādhikāṅgīṁ vikalēndriyāṁ vā।\ndēhāt kathaṁ dēhamupaiti cānyamātmā sadā kairanubadhyatē ca॥28॥",
+      "transliteration_generated": false,
+      "english": "Why does a woman deliver an abnormal child with deficiencies or excess of organs or deranged sense organs? How does the soul transmigrate from one body to another and what is always associated with it?",
+      "english_source": "carakaonline",
+      "english_alt": "Why does a woman give birth to a deformed child having limbs and senses either deficient, or in excess or defective? How does the soul migrate from body to body? And by what is it always associated?",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28"
+        ],
+        "wisdomlib": [
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v029-030",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 30,
+      "verse_label": "29-30",
+      "section": "Causes of congenital anomalies",
+      "sanskrit": "बीजात्मकर्माशयकालदोषैर्मातुस्तथाऽऽहारविहारदोषैः।\nकुर्वन्ति दोषा विविधानि दुष्टाः संस्थानवर्णेन्द्रियवैकृतानि॥२९॥\nवर्षासु काष्ठाश्मघनाम्बुवेगास्तरोः सरित्स्रोतसि संस्थितस्य।\nयथैव कुर्युर्विकृतिं तथैव गर्भस्य कुक्षौ नियतस्य दोषाः॥३०॥",
+      "transliteration": "bījātmakarmāśayakāladōṣairmātustathāhāravihāradōṣaiḥ।\nkurvanti dōṣā vividhāni duṣṭāḥ saṁsthānavarṇēndriyavaikr̥tāni॥29॥\nvarṣāsu kāṣṭhāśmaghanāmbuvēgāstarōḥ saritsrōtasi saṁsthitasya।\nyathaiva kuryurvikr̥tiṁ tathaiva garbhasya kukṣau niyatasya dōṣāḥ॥30॥",
+      "transliteration_generated": false,
+      "english": "Due to defects in the sperm/ovum, past deeds of the soul, uterus, time and mother's food and behavior, doshas get vitiated causing various abnormalities in shape, complexion and sense organs. Just as in the rainy season, wood, stone pieces and water current cause derangements in a tree situated in the river stream, doshas cause abnormalities in fetus situated in the womb.",
+      "english_source": "carakaonline",
+      "english_alt": "The malformations of shape, color and the senses are caused by the morbid humors that are provoked by the defects of the spermo-germ, by actions in the previous life, the condition of the uterus and the season as well as the defects of the mother's diet and behaviour during gestation.\n\nAs in the rainy season, the pieces of wood and stone that rush down a current of water bend and deform a tree growing in its way, similarly do the provoked humors deform the fetus established in the uterus.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29-30"
+        ],
+        "wisdomlib": [
+          "29",
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "29-30",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 61
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v031-031",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_label": "31",
+      "section": "Causes of congenital anomalies",
+      "sanskrit": "भूतैश्चतुर्भिः सहितः सुसूक्ष्मैर्मनोजवो देहमुपैति देहात्।\nकर्मात्मकत्वान्न तु तस्य दृश्यं दिव्यं विना दर्शनमस्ति रूपम्॥३१॥",
+      "transliteration": "bhūtaiścaturbhiḥ sahitaḥ susūkṣmairmanōjavō dēhamupaiti dēhāt।\nkarmātmakatvānna tu tasya dr̥śyaṁ divyaṁ vinā darśanamasti rūpam॥31॥",
+      "transliteration_generated": false,
+      "english": "The soul, along with four subtle bhutas, at a speed like that of the mind, transmigrates from one body to the other according to past deeds. It cannot be seen without divine visual sense.",
+      "english_source": "carakaonline",
+      "english_alt": "The soul which moves along with the mind, hits from one body to another enveloped by the subtle forms of the four proto elements. As it is of the subtle nature of the tendencies of action, its form cannot be visible except to the mystic vision of the Yogis",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31"
+        ],
+        "wisdomlib": [
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v032-032",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 32,
+      "verse_label": "32",
+      "section": "Causes of congenital anomalies",
+      "sanskrit": "स सर्वगः सर्वशरीरभृच्च स विश्वकर्मा स च विश्वरूपः।\nस चेतनाधातुरतीन्द्रियश्च स नित्ययुक् सानुशयः स एव ॥३२॥",
+      "transliteration": "sa sarvagaḥ sarvaśarīrabhr̥cca sa viśvakarmā sa ca viśvarūpaḥ।\nsa cētanādhāturatīndriyaśca sa nityayuk sānuśayaḥ sa ēva ॥32॥",
+      "transliteration_generated": false,
+      "english": "The soul is omnivagant/ omnipresent (can move anywhere and everywhere), sustains all bodies, performs all actions, and takes all forms. It is the source of consciousness, transcending all senses, as it is always associated (with intellect etc.), it gets involved in feelings like attachment etc.",
+      "english_source": "carakaonline",
+      "english_alt": "It is all-pervasive and can take all body-forms. It can do all actions and appear in all shapes. It is the element of consciousness and transcends sense-perceptions It is always in conjunction with the mind, intellect etc, and is associated with the emotions of like and dislike.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32"
+        ],
+        "wisdomlib": [
+          "32"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v033-033",
+      "pada": null,
+      "verse_start": 33,
+      "verse_end": 33,
+      "verse_label": "33",
+      "section": "Causes of congenital anomalies",
+      "sanskrit": "रसात्ममातापितृसम्भवानि भूतानि विद्याद्दश षट् च देहे।\nचत्वारि तत्रात्मनि संश्रितानि स्थितस्तथाऽऽत्मा च चतुर्षु तेषु॥३३॥",
+      "transliteration": "rasātmamātāpitr̥sambhavāni bhūtāni vidyāddaśa ṣaṭ ca dēhē।\ncatvāri tatrātmani saṁśritāni sthitastathātmā ca caturṣu tēṣu॥33॥",
+      "transliteration_generated": false,
+      "english": "In the body, the bhutas are sixteen (each set of four bhutas is of four types), originating from maternal nutrition, the self, mother (ovum) and father (sperm). Out of these, four are associated with the self and the self, in turn, depends on these four.",
+      "english_source": "carakaonline",
+      "english_alt": "The proto-elemental combinations born of the tastes of the mother's diet, of ones own past actions, and of the father and mother, make sixteen altogether. Of them only the four that are the result of the self's past actions adhere to the self and so does the self reside in them four.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "33"
+        ],
+        "wisdomlib": [
+          "33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v034-034",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 34,
+      "verse_label": "34",
+      "section": "Causes of congenital anomalies",
+      "sanskrit": "भूतानि मातापितृसम्भवानि रजश्च शुक्रं च वदन्ति गर्भे।\nआप्याय्यते शुक्रमसृक् च भूतैर्यैस्तानि भूतानि रसोद्भवानि॥३४॥",
+      "transliteration": "bhūtāni mātāpitr̥sambhavāni rajaśca śukraṁ ca vadanti garbhē।\nāpyāyyatē śukramasr̥k ca bhūtairyaistāni bhūtāni rasōdbhavāni॥34॥",
+      "transliteration_generated": false,
+      "english": "The bhutas from the mother and the father are known as ovum and sperm in the fetus respectively. The bhutas which nourish these sperm and ovum are nourished from the mother's nutrition.",
+      "english_source": "carakaonline",
+      "english_alt": "The proto-elements derived from the mother and father are known as the germ and the sperm respectively. Those proto-elements with which germ-sperm is nourished are derived from the six tastes of the mother s diet during gestation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34"
+        ],
+        "wisdomlib": [
+          "34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v035-035",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 35,
+      "verse_label": "35",
+      "section": "Causes of congenital anomalies",
+      "sanskrit": "भूतानि चत्वारि तु कर्मजानि यान्यात्मलीनानि विशन्ति गर्भम्।\nस बीजधर्मा ह्यपरापराणि देहान्तराण्यात्मनि याति याति॥३५॥",
+      "transliteration": "bhūtāni catvāri tu karmajāni yānyātmalīnāni viśanti garbham।\nsa bījadharmā hyaparāparāṇi dēhāntarāṇyātmani yāti yāti॥35॥",
+      "transliteration_generated": false,
+      "english": "Four karmaja bhutas (derived from the past deeds) which are atmaleena (associated with the soul) which enter into the fetus are known as beejadharma. These (four bhutas) along with the soul transmigrates from one body to the other (in the cycle of birth and death).",
+      "english_source": "carakaonline",
+      "english_alt": "Those four proto-elements that are derived from the self's past actions enter the fetus, being latent in the self. That product of the past action, being latent like a seed in the self, leads the self from incarnation to incarnation to either a lower or a higher order.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35"
+        ],
+        "wisdomlib": [
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v036-036",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 36,
+      "verse_label": "36",
+      "section": "Causes of congenital anomalies",
+      "sanskrit": "रूपाद्धि रूपप्रभवः प्रसिद्धः कर्मात्मकानां मनसो मनस्तः।\nभवन्ति ये त्वाकृतिबुद्धिभेदारजस्तमस्तत्र च कर्म हेतुः॥३६॥",
+      "transliteration": "rūpādhi rūpaprabhavaḥ prasiddhaḥ karmātmakānāṁ manasō manastaḥ।\nbhavanti yē tvākr̥tibuddhibhēdārajastamastatra ca karma hētuḥ॥36॥",
+      "transliteration_generated": false,
+      "english": "Based on one's past deeds, one's physical form is influenced by the physical form of a past life, and one's mind from that of a past life. Whatever difference is observed in the physique and psyche of one's life from those of others is caused by rajas, tamas and the past deeds.",
+      "english_source": "carakaonline",
+      "english_alt": "It is well known that the form is born of the form and the mind is born of the mind, as the result of past actions. Whatever changes may occur in the forms and the minds, are caused by the influence of Rajas and Tamas, i. e. passion and ignorance, and of the past actions of the self,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36"
+        ],
+        "wisdomlib": [
+          "36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 52
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v037-038",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 38,
+      "verse_label": "37-38",
+      "section": "Causes of congenital anomalies",
+      "sanskrit": "अतीन्द्रियैस्तैरतिसूक्ष्मरूपैरात्मा कदाचिन्न वियुक्तरूपः।\nन कर्मणा नैव मनोमतिभ्यां न चाप्यहङ्कारविकारदोषैः॥३७॥\nरजस्तमोभ्यां हि मनोऽनुबद्धं ज्ञानं विना तत्र हि सर्वदोषाः।\nगतिप्रवृत्त्योस्तु निमित्तमुक्तं मनः सदोषं बलवच्च कर्म॥३८॥",
+      "transliteration": "atīndriyaistairatisūkṣmarūpairātmā kadācinna viyuktarūpaḥ।\nna karmaṇā naiva manōmatibhyāṁ na cāpyahaṅkāravikāradōṣaiḥ॥37॥\nrajastamōbhyāṁ hi manō'nubaddhaṁ jñānaṁ vinā tatra hi sarvadōṣāḥ।\ngatipravr̥ttyōstu nimittamuktaṁ manaḥ sadōṣaṁ balavacca karma॥38॥",
+      "transliteration_generated": false,
+      "english": "The soul is never dissociated with the subtle and sense-transcending bhutas, past deeds, mind, intellect, ego and other vikara. Mind is associated with rajas and tamas, while all defects are caused by ignorance (tamas) or lack of knowledge. The cause of movement and inclination of soul from one body to another is defective mind and potent past deeds.",
+      "english_source": "carakaonline",
+      "english_alt": "The self is never dissociated from the very subtle and super-sensual elements or from its tendencies of past actions or from the mind and the intellect, or from the principles of the ego and the disorders of passion and ignorance.\n\nThe mind indeed is bound, by passion and ignorance, and in the absence of knowledge, all disorders are brought about by them. This mind along with its disorders and the force of past actions are the causes of transmigrations of the self from life to life as well as for righteous or unrighteous conduct.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37-38"
+        ],
+        "wisdomlib": [
+          "37",
+          "38"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "37-38",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 58
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v039-039",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 39,
+      "verse_label": "39",
+      "section": "Fundamental causes of diseases and strategies for prevention",
+      "sanskrit": "रोगाः कुतः संशमनं किमेषां हर्षस्य शोकस्य च किं निमित्तम्।\nशरीरसत्त्वप्रभवा विकाराः कथं न शान्ताः पुनरापतेयुः॥३९॥",
+      "transliteration": "rōgāḥ kutaḥ saṁśamanaṁ kimēṣāṁ harṣasya śōkasya ca kiṁ nimittam।\nśarīrasattvaprabhavā vikārāḥ kathaṁ na śāntāḥ punarāpatēyuḥ॥39॥",
+      "transliteration_generated": false,
+      "english": "How do diseases occur? What is their remedy? What is the cause of happiness and sorrow? How could physical and mental disorders, once subdued, not recur?",
+      "english_source": "carakaonline",
+      "english_alt": "How are the diseases born? What are their remedies? What is the cause of joy and what of sorrow? How do psycho-somatic disorders, once quieted, not recur?",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39"
+        ],
+        "wisdomlib": [
+          "39"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.52,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v040-040",
+      "pada": null,
+      "verse_start": 40,
+      "verse_end": 40,
+      "verse_label": "40",
+      "section": "Fundamental causes of diseases and strategies for prevention",
+      "sanskrit": "प्रज्ञापराधो विषमास्तथाऽर्था हेतुस्तृतीयः परिणामकालः।\nसर्वामयानां त्रिविधा च शान्तिर्ज्ञानार्थकालाः समयोगयुक्ताः॥४०॥",
+      "transliteration": "prajñāparādhō viṣamāstathā'rthā hētustr̥tīyaḥ pariṇāmakālaḥ।\nsarvāmayānāṁ trividhā ca śāntirjñānārthakālāḥ samayōgayuktāḥ॥40॥",
+      "transliteration_generated": false,
+      "english": "Intellectual error (prajnaparadha), unbalanced use of senses and temporal effects- these three are the causes of all disorders. Similarly, the remedy of all disorders lies in the balanced use of intellect, senses and time.",
+      "english_source": "carakaonline",
+      "english_alt": "Volitional transgression, unwholesome sense-contacts and thirdly, seasonal variation are the causes of disease right knowledge, wholesome sense-contacts and normality of season are the remedies.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "40"
+        ],
+        "wisdomlib": [
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.06,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v041-041",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 41,
+      "verse_label": "41",
+      "section": "Fundamental causes of diseases and strategies for prevention",
+      "sanskrit": "धर्म्याः क्रिया हर्षनिमित्तमुक्तास्ततोऽन्यथा शोकवशं नयन्ति।\nशरीरसत्त्वप्रभवास्तु रोगास्तयोरवृत्त्या न भवन्ति भूयः॥४१॥",
+      "transliteration": "dharmyāḥ kriyā harṣanimittamuktāstatō'nyathā śōkavaśaṁ nayanti।\nśarīrasattvaprabhavāstu rōgāstayōravr̥ttyā na bhavanti bhūyaḥ॥41॥",
+      "transliteration_generated": false,
+      "english": "Virtuous acts bring forth happiness while the contrary ones cause sorrow. The source of all diseases is the body and the mind. When these (body and mind) are absent, the diseases can not recur.( This state is known as Moksha).",
+      "english_source": "carakaonline",
+      "english_alt": "Righteous acts are responsible for joy and similarly unrighteous acts lead to sorrow: by the avoidance of such activity, psycho-somatic diseases do not recur after their subsidence.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41"
+        ],
+        "wisdomlib": [
+          "41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v042-042",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 42,
+      "verse_label": "42",
+      "section": "Fundamental causes of diseases and strategies for prevention",
+      "sanskrit": "रूपस्य सत्त्वस्य च सन्ततिर्या नोक्तस्तदादिर्नहि सोऽस्ति कश्चित्।\nतयोरवृत्तिः क्रियते पराभ्यां धृतिस्मृतिभ्यां परया धिया च॥४२॥",
+      "transliteration": "rūpasya sattvasya ca santatiryā nōktastadādirnahi sō'sti kaścit।\ntayōravr̥ttiḥ kriyatē parābhyāṁ dhr̥tismr̥tibhyāṁ parayā dhiyā ca॥42॥",
+      "transliteration_generated": false,
+      "english": "The beginning point of the consistent exixtence of physique and psyche is not mentioned anywhere and for sure there is no such beginning. Their absence can be brought out only by excellent restraint, memory and knowledge.",
+      "english_source": "carakaonline",
+      "english_alt": "This body-mind continuum is said to have no beginning nor has it indeed any. Its cessation can be brought about by meditation, remembering the scriptures and transcendental wisdom.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42"
+        ],
+        "wisdomlib": [
+          "42"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v043-043",
+      "pada": null,
+      "verse_start": 43,
+      "verse_end": 43,
+      "verse_label": "43",
+      "section": "Fundamental causes of diseases and strategies for prevention",
+      "sanskrit": "सत्याश्रये वा द्विविधे यथोक्ते पूर्वं गदेभ्यः प्रतिकर्म नित्यम्।\nजितेन्द्रियं नानुपतन्ति रोगास्तत्कालयुक्तं यदि नास्ति दैवम्॥४३॥",
+      "transliteration": "satyāśrayē vā dvividhē yathōktē pūrvaṁ gadēbhyaḥ pratikarma nityam।\njitēndriyaṁ nānupatanti rōgāstatkālayuktaṁ yadi nāsti daivam॥43॥",
+      "transliteration_generated": false,
+      "english": "Even though the above mentioned two-fold seats of diseases (body and mind) exist, one who always takes precautions against diseases and have control over the senses does not fall prey to diseases except when predestined.",
+      "english_source": "carakaonline",
+      "english_alt": "Diseases do not attack the man that always practises prophylactic measures against disorders which have been already described to have two resorts-body and mind, and who has controlled his sense, unless of course, he is temporarily overpowered by the effects of his past actions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "43"
+        ],
+        "wisdomlib": [
+          "43"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v044-044",
+      "pada": null,
+      "verse_start": 44,
+      "verse_end": 44,
+      "verse_label": "44",
+      "section": "Fundamental causes of diseases and strategies for prevention",
+      "sanskrit": "दैवं पुरा यत् कृतमुच्यते तत् तत् पौरुषं यत्त्विह कर्म दृष्टम्।\nप्रवृत्तिहेतुर्विषमः स दृष्टो निवृत्तिहेतुर्हि समः स एव॥४४॥",
+      "transliteration": "daivaṁ purā yat kr̥tamucyatē tat tat pauruṣaṁ yattviha karma dr̥ṣṭam।\npravr̥ttihēturviṣamaḥ sa dr̥ṣṭō nivr̥ttihēturhi samaḥ sa ēva॥44॥",
+      "transliteration_generated": false,
+      "english": "The deeds of the previous life are known as daiva (fate) and those of the present life as paurusha (personal effort). Imbalance of these (daiva and paurusha) leads to diseases and balance prevents the diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "What is done in the previous life is called past action and what is being done now is present action. When they are unequal they cause the emergence of disease and when they are equal they cause the alleviation of disease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "44"
+        ],
+        "wisdomlib": [
+          "44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v045-045",
+      "pada": null,
+      "verse_start": 45,
+      "verse_end": 45,
+      "verse_label": "45",
+      "section": "Fundamental causes of diseases and strategies for prevention",
+      "sanskrit": "हैमन्तिकं दोषचयं वसन्ते प्रवाहयन् ग्रैष्मिकमभ्रकाले।\nघनात्यये वार्षिकमाशु सम्यक् प्राप्नोति रोगानृतुजान्न जातु ॥४५॥",
+      "transliteration": "haimantikaṁ dōṣacayaṁ vasantē pravāhayan graiṣmikamabhrakālē।\nghanātyayē vārṣikamāśu samyak prāpnōti rōgānr̥tujānna jātu ॥45॥",
+      "transliteration_generated": false,
+      "english": "One who eliminates the accumulation of doshas of early winter in spring, that of summer in early rains and that of rainy season in autumn, never suffers from seasonal disorders.",
+      "english_source": "carakaonline",
+      "english_alt": "He who purges away thoroughly the morbid humors accumulated in the body during winter at the beginning of the spring, and of the summer before the rains begin, and of the rainy season at the beginning of the autumn every year, is never afflicted with seasonal disorders",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "45"
+        ],
+        "wisdomlib": [
+          "45"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.54,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v046-046",
+      "pada": null,
+      "verse_start": 46,
+      "verse_end": 46,
+      "verse_label": "46",
+      "section": "Fundamental causes of diseases and strategies for prevention",
+      "sanskrit": "नरो हिताहारविहारसेवी समीक्ष्यकारी विषयेष्वसक्तः।\nदाता समः सत्यपरः क्षमावानाप्तोपसेवी च भवत्यरोगः॥४६॥",
+      "transliteration": "narō hitāhāravihārasēvī samīkṣyakārī viṣayēṣvasaktaḥ।\ndātā samaḥ satyaparaḥ kṣamāvānāptōpasēvī ca bhavatyarōgaḥ॥46॥",
+      "transliteration_generated": false,
+      "english": "The man who uses wholesome diet and behavior,who moves cautiously, who is unattached to sensual pleasures, who donates, observes equality,who is truthful, who is forbearing and who is devoted to venerable people becomes free from diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "He who is given to wholesome food and conduct, who has discernment and detachment from sensepleasures, who is charitable, impartial, truthful and forgiving and who follows the precepts of the seers, lives free from disease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "46"
+        ],
+        "wisdomlib": [
+          "46"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v047-047",
+      "pada": null,
+      "verse_start": 47,
+      "verse_end": 47,
+      "verse_label": "47",
+      "section": "Fundamental causes of diseases and strategies for prevention",
+      "sanskrit": "मतिर्वचः कर्म सुखानुबन्धं सत्त्वं विधेयं विशदा च बुद्धिः।\nज्ञानं तपस्तत्परता च योगे यस्यास्ति तं नानुपतन्ति रोगाः॥४७॥",
+      "transliteration": "matirvacaḥ karma sukhānubandhaṁ sattvaṁ vidhēyaṁ viśadā ca buddhiḥ।\njñānaṁ tapastatparatā ca yōgē yasyāsti taṁ nānupatanti rōgāḥ॥47॥",
+      "transliteration_generated": false,
+      "english": "One who is endowed with such an intellect, speech and (positive) actions which yield good results, who has a submissive mind, clear understanding, and knowledge, and who does penance and continued effort in yoga, does not fall victim to diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "Diseases do not befall a man in whom thought, word and deed are happily blended, the mind is controlled and the understanding is clear and who is possessed of knowledge, austerity and the absorption in Yoga.\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "47"
+        ],
+        "wisdomlib": [
+          "47"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "sharirasthana_ch02_v048-048",
+      "pada": null,
+      "verse_start": 48,
+      "verse_end": 48,
+      "verse_label": "48",
+      "section": "Fundamental causes of diseases and strategies for prevention",
+      "sanskrit": "तत्र श्लोकः।\nइहाग्निवेशस्य महार्थयुक्तं षट्त्रिंशकं प्रश्नगणं महर्षिः।\nअतुल्यगोत्रे भगवान् यथावन्निर्णीतवान् ज्ञानविवर्धनार्थम्॥४८॥",
+      "transliteration": "tatra ślōkaḥ।\nihāgnivēśasya mahārthayuktaṁ ṣaṭtriṁśakaṁ praśnagaṇaṁ maharṣiḥ।\natulyagōtrē bhagavān yathāvannirṇītavān jñānavivardhanārtham॥48॥",
+      "transliteration_generated": false,
+      "english": "Now summing it all up,\nIn this chapter on atulyagotra the great sage Atreya responded to the thirty six important questions of Agnivesha (on conception, disorders at birth etc.), further enhancing our knowledge in the matter.",
+      "english_source": "carakaonline",
+      "english_alt": "In the chapter on the exogamous union, the great worshipful sage has cleared all the thirty-six questions so full of import, put by Agnivesha, in order to enhance the wisdom of humanity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "48"
+        ],
+        "wisdomlib": [
+          "48"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 36
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "2",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते शारीरस्थानेऽतुल्यगोत्रीयं शारीरं नाम द्वितीयोऽध्यायः॥२॥",
+      "english": "Thus ends the second chapter titled Atulyagotriya Sharira in Sharira Sthana, composed by Agnivesha and redacted by Charaka."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "2",
+      "sanskrit": null,
+      "english": "Thus, in the Section on the Human Embodiment in the treatise compiled by Agnivesha and revised by Caraka, the second chapter entitled \"The Exogamous Union\" is completed"
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 42,
+    "verses": 48,
+    "both_english": 42,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 42,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 1768,
+    "words_english_alt": 1970
+  }
+}

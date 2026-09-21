@@ -1,0 +1,1224 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 18,
+  "chapter_slug": "sutrasthana_ch18",
+  "chapter_title_english": "Three Types of Swellings and other conditions",
+  "chapter_title_english_alt": "The Three Kinds of Edema (shotha)",
+  "chapter_title_sanskrit": "Trishothiya Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Trishothiya_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627528.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Three Kinds of Edema (shotha)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627528.html",
+        "verses": 56
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch18_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातस्त्रिशोथीयमध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātastriśōthīyamadhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Trishothiya Adhyaya\" (Three types of swellings and other conditions). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The three kinds of Edema (Shotha-śotha)\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Three types of shotha",
+      "sanskrit": "त्रयः शोथा भवन्ति वातपित्तश्लेष्मनिमित्ताः, ते पुनर्द्विविधा निजागन्तुभेदेन॥३॥",
+      "transliteration": "trayaḥ śōthā bhavanti vātapittaślēṣmanimittāḥ, tē punardvividhā nijāgantubhēdēna॥3॥",
+      "transliteration_generated": false,
+      "english": "There are three types of shothas (swelling) i.e. vataja, pittaja and kaphaja. Further, they can be classified into two i.e. nija (endogenous) and agantuja (exogenous).",
+      "english_source": "carakaonline",
+      "english_alt": "There are three kinds of edema (shotha) caused by Vata, Pitta and Kapha respectively. They are again classified into two groups as those caused by endogenous and exogenous causes.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Causes of exogenous swelling",
+      "sanskrit": "तत्रागन्तवश्छेदनभेदनक्षणनभञ्जनपिच्छनोत्पेषण प्रहारवधबन्धनवेष्टनव्यधन पीडनादिभिर्वाभल्लातकपुष्पफलरसात्मगुप्ताशूकक्रिमिशूकाहितपत्रलतागुल्मसंस्पर्शनैर्वा स्वेदनपरिसर्पणावमूत्रणैर्वा विषिणांसविषप्राणिदंष्ट्रादन्तविषाणनखनिपातैर्वा सागरविषवातहिमदहनसंस्पर्शनैर्वा शोथाः समुपजायन्ते॥४॥",
+      "transliteration": "tatrāgantavaśchēdanabhēdanakṣaṇanabhañjanapicchanōtpēṣaṇa prahāravadhabandhanavēṣṭanavyadhana\npīḍanādibhirvābhallātakapuṣpaphala\nrasātmaguptāśūkakrimiśūkāhitapatralatāgulmasaṁsparśanairvā svēdanaparisarpaṇāvamūtraṇairvāviṣiṇāṁ saviṣaprāṇidaṁṣṭrādantaviṣāṇanakhanipātairvā sāgaraviṣavātahimadahanasaṁsparśanairvā śōthāḥsamupajāyantē॥4॥",
+      "transliteration_generated": false,
+      "english": "Causes of agantuja shotha (exogenous swelling): Common etiological factors of agantuja shotha include chhedana (excision), bhedana (incision), kshanana (churning of bones), bhanjana (breaking), pichhana (excess squeezing), utprashana (grinding), prahaara (hitting), vadha (stroking), bandhana (binding), veshtana (twisting), vyadhana (piercing), peedana (pressing) etc. In addition to these traumas some other factors such as coming in contact with the juice of flowers or fruits of some plants such as bhallātaka (Semicarpus anacardium), atmagupta (Mucuna pruriens) or getting bitten or stung by certain insects or touching irritant leaves, climbers, shrubs, sweat or urine of poisonous animals or even coming in physical contact with them, or getting injured by their teeth, horns and nails, or exposure to marine or poisonous air, or exposure to excess cold or burns may also result in agantuja shotha.",
+      "english_source": "carakaonline",
+      "english_alt": "Of these the causes of exogenous edema are physical, such as injuries due to excision, incision, comminution, fracture, contusion, pounding, blow, concussion, binding, ligaturing, piercing, compression and similar ones; chemical or toxic causes such as juice of the flower and fruit of marking nut, bristles of cowage, bristles of prickly insect, poisonous plants, leaves and creepers; poisons such as sweat, urine or discharge and crawling of poisonous animals, bite and injury by fangs, teeth, horns and claws of venomous animals; climatic causes such as marine and other poisonous winds; tactual causes such as touch of frost or fire.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 129
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Diagnosis and treatment of exogenous swelling",
+      "sanskrit": "ते पुनर्यथास्वं हेतुव्यञ्जनैरादावुपलभ्यन्ते निजव्यञ्जनैकदेशविपरीतैः;बन्धमन्त्रागदप्रलेपप्रतापनिर्वापणादिभिश्चोपक्रमैरुपक्रम्यमाणाः प्रशान्तिमापद्यन्ते॥५॥",
+      "transliteration": "tē punaryathāsvaṁ hētuvyañjanairādāvupalabhyantē nijavyañjanaikadēśaviparītaiḥ;bandhamantrāgadapralēpapratāpanirvāpaṇādibhiścōpakramairupakramyamāṇāḥpraśāntimāpadyantē॥5॥",
+      "transliteration_generated": false,
+      "english": "Exogenous swellings can be primarily identified by characteristic signs of injury and localization. After some time, they become similar to endogenous swellings (due to vitiation of dosha). They are treated by bandage, mantra (holy chants), antidotes, local application of medicines, fomentation, cooling measures etc.",
+      "english_source": "carakaonline",
+      "english_alt": "In the beginning, it is known by the characteristic signs of injury differing from edema caused by endogenous factors, as it is localised in one region. It subsides when treated with such remedies as bandaging, incantations, medicines, applications, heat, refrigeration and such other treatment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "General causes of endogenous swellings",
+      "sanskrit": "निजाः पुनः स्नेहस्वेदवमनविरेचनास्थापनानुवासनशिरोविरेचनानामयथावत्प्रयोगान्मिथ्यासंसर्जनाद्वाछर्द्यलसकविसूचिकाश्वासकासातिसारशोषपाण्डुरोगोदरज्वरप्रदरभगन्दरार्शोविकारातिकर्शनैर्वा कुष्ठकण्डूपिडकादिभिर्वाछर्दिक्षवथूद्गारशुक्रवातमूत्रपुरीषवेगधारणैर्वा कर्मरोगोपवासाध्वकर्शितस्य वासहसाऽतिगुर्वम्ललवणपिष्टान्नफलशाकरागदधिहरितकमद्यमन्दकविरूढनवशूकशमीधान्यानूपौदक-पिशितोपयोगान्मृत्पङ्कलोष्टभक्षणाल्लवणातिभक्षणाद्गर्भसम्पीडनादामगर्भप्रपतनात् प्रजातानां चमिथ्योपचारादुदीर्णदोषत्वाच्च शोफाः प्रादुर्भवन्ति; इत्युक्तः सामान्यो हेतुः॥६॥",
+      "transliteration": "nijāḥ punaḥ snēhasvēdavamanavirēcanāsthāpanānuvāsanaśirōvirēcanānāmayathāvatprayōgānmithyāsaṁsarjanādvāchardyalasakavisūcikāśvāsakāsātisāraśōṣapāṇḍurōgōdarajvarapr\nadarabhagandarārśōvikārātikarśanairvā\nkuṣṭhakaṇḍūpiḍakādibhirvā chardikṣavathūdgāraśukravātamūtrapurīṣavēgadhāraṇairvā karmarōgōpavāsādhvakarśitasya vāsahasā'tigurvamlalavaṇapiṣṭānnaphalaśākarāgadadhiharitakamadyamandakavirūḍhanavaśūkaśamīdhānyānūpaudaka-piśitōpayōgānmr̥tpaṅkalōṣṭabhakṣaṇāllavaṇātibhakṣaṇādgarbhasampīḍanādāmagarbhaprapatanāt prajātānāṁ camithyōpacārādudīrṇadōṣatvācca śōphāḥ prādurbhavanti; ityuktaḥ sāmānyō hētuḥ॥6॥",
+      "transliteration_generated": false,
+      "english": "Nija shotha i.e. endogenous swelling could be caused due to any of the following factors:\nIatrogenic factors: Improper administration of snehana(oleation), swedana(sudation), vamana(therapeutic emesis), virechana(therapeutic purgation), asthapana basti (non-unctuous enema), anuvasana basti(unctuous enema), shirovirechana(nasal errhines) and/or samsarjana krama(dietetic regimen after purification therapy).\nComplication of other diseases: It can also result as complication of chhardi (vomiting), alasaka (delayed and obstructive digestive process), visuchika (cholera), shwasa (dyspnoea), kasa (cough), atisara (diarrhea), shosha (tuberculosis or pthysis), pandu roga (anemia), udara roga (abdominal diseases including ascitis), jwara (pyrexia), pradara (excessive vaginal discharge), bhagandara (fistula-in-ano), arsha (piles) excessive emaciation, skin disorders, worm infestation, pidika (boils) etc.\nLifestyle: It may be due to suppression of natural urges like vomiting, sneezing, belching, ejaculation, flatus, micturition, defecation, excessive weakness caused by therapeutic purification procedures, chronic diseases, fasting, and excessive walking.\nDietary factors: Excess intake of too heavy diet, sour, salty, preparations of rice flour/maida/pastry, fruits, vegetables, raga preparations or pickles, curd, green salads, wine, unfermented curd, sprouted and new corn and cereals, consumption of meat of animals in marshy places or of acquatic animals such as certain types of fish, eating clay or pieces of earthen pots or bricks, or eating excessive salt (resulting in swelling).\nAnte-natal and post-natal factors: Due to excessive pressure of gravid uterus, abortion, pre mature delivery and improper follow up of puerperal regimen, doshas get aggravated and produce shotha.",
+      "english_source": "carakaonline",
+      "english_alt": "The causes of endogenous edema are-Improper administration or wrongful use of oleation and sudation, emesis, purgation, corrective and unctuous enemata, errhines, wrongful rehabilitation regimen, extreme emaciation caused by vomiting, intestinal torpor, acute intestinal irritation, dyspnea, cough, diarrhea, consumption, anemia, abdominal diseases, fever, leucorrhea, fistula-inano and piles; or dermatosis, pruritus, pimples; or the suppression of the urges for vomiting, sneezing, eructation, seminal ejaculation, flatus, urine and feces; or emaciation due to over-dose of purificatory procedures, disease, fasting, and excessive walking; or indiscriminate and excessive use of heavy and acid articles, salt, pastry, fruits, vegetables, Raga-preparation, curds, greens, wine, immature curds, sprouted and new com and cereals and flesh of wet land and aquatic animals, or eating clay, mud and sods; eating too much of common salt; pressure of gravid uterus, abortion, wrongful puerperal regimen; the precipitations of the morbid humors-these causes produce the various types of edema. Thus have been described the.pauses in general.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 226
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Swelling due to vata dominance",
+      "sanskrit": "अयं त्वत्र विशेषः- शीतरूक्षलघुविशदश्रमोपवासातिकर्शनक्षपणादिभिर्वायुः प्रकुपितस्त्वङ्मांसशोणितादीन्यभिभूय शोफंजनयति; स क्षिप्रोत्थानप्रशमो भवति, तथा श्यामारुणवर्णः प्रकृतिवर्णो वा, चलः स्पन्दनः खरपरुषभिन्नत्वग्रोमा छिद्यत इवभिद्यत इव पीड्यत इव सूचीभिरिव तुद्यते पिपीलिकाभिरिव संसृप्यते सर्षपकल्कावलिप्त इव चिमिचिमायते सङ्कुच्यतआयम्यत इवेति वातशोथः (१);\nउष्णतीक्ष्णकटुकक्षारलवणाम्लाजीर्णभोजनैरग्न्यातपप्रतापैश्च पित्तं प्रकुपितं त्वङ्मांसशोणितान्यभिभूय शोथं जनयति; सक्षिप्रोत्थानप्रशमो भवति, कृष्णपीतनीलताम्रावभास उष्णो मृदुः कपिलताम्ररोमा उष्यते दूयते धूप्यते ऊष्मायते स्विद्यतेक्लिद्यते न च स्पर्शमुष्णं च सुषूयत इति पित्तशोथः (२);\nगुरुमधुरशीतस्निग्धैरतिस्वप्नाव्यायामादिभिश्च श्लेष्मा प्रकुपितस्त्वङ्मांसशोणितादीन्यभिभूय शोथं जनयति; सकृच्छ्रोत्थानप्रशमो भवति, पाण्डुश्वेतावभासो गुरुः स्निग्धः श्लक्ष्णः स्थिरः स्त्यानः शुक्लाग्ररोमा स्पर्शोष्णसहश्चेतिश्लेष्मशोथः (३);\nयथास्वकारणाकृतिसंसर्गाद्द्विदोषजास्त्रयः शोथा भवन्ति; यथास्वकारणाकृतिसन्निपातात् सान्निपातिक एकः; एवं सप्तविधो भेदः॥७॥",
+      "transliteration": "ayaṁ tvatra viśēṣaḥ- śītarūkṣalaghuviśadaśramōpavāsātikarśanakṣapaṇādibhirvāyuḥ prakupitastvaṅmāṁsaśōṇitādīnyabhibhūya śōphaṁ janayati; sa kṣiprōtthānapraśamō bhavati, tathāśyāmāruṇavarṇaḥ prakr̥tivarṇō vā, calaḥ spandanaḥ kharaparuṣabhinnatvagrōmā chidyata iva bhidyata ivapīḍyata iva sūcībhiriva tudyatē pipīlikābhiriva saṁsr̥pyatē sarṣapakalkāvalipta iva cimicimāyatē saṅkucyataāyamyata ivēti vātaśōthaḥ (1);\nuṣṇatīkṣṇakaṭukakṣāralavaṇāmlājīrṇabhōjanairagnyātapapratāpaiśca pittaṁ prakupitaṁtvaṅmāṁsaśōṇitānyabhibhūya śōthaṁ janayati; sa kṣiprōtthānapraśamō bhavati,kr̥ṣṇapītanīlatāmrāvabhāsa uṣṇō mr̥duḥ kapilatāmrarōmā uṣyatē dūyatē dhūpyatē ūṣmāyatē svidyatēklidyatē na ca sparśamuṣṇaṁ ca suṣūyata iti pittaśōthaḥ (2);\ngurumadhuraśītasnigdhairatisvapnāvyāyāmādibhiśca ślēṣmā prakupitastvaṅmāṁsaśōṇitādīnyabhibhūyaśōthaṁ janayati; sa kr̥cchrōtthānapraśamō bhavati, pāṇḍuśvētāvabhāsō guruḥ snigdhaḥ ślakṣṇaḥ sthiraḥstyānaḥ śuklāgrarōmā sparśōṣṇasahaścēti ślēṣmaśōthaḥ (3);\nyathāsvakāraṇākr̥tisaṁsargāddvidōṣajāstrayaḥ śōthā bhavanti; yathāsvakāraṇākr̥tisannipātāt sānnipātikaēkaḥ; ēvaṁ saptavidhō bhēdaḥ॥7॥",
+      "transliteration_generated": false,
+      "english": "Vata gets vitiated due to excess intake of sheeta (cold things), ruksha (rough or low calorie), laghu (very light), vishada (non-slimy substance) diets, shrama (excessive exertion), upavasa (excessive fasting), ati-karshan (emaciation), and kshapana (wasting). This vitiated vata gets into and stays within twak (skin), mamsa dhatu(muscle tissue), along with rakta dhatu (blood) and produces shotha, i.e., swelling. This swelling increases as well as subsides quickly, black or reddish in color, fleeting, pulsating, with coarse skin, rough and broken hair. The person feels different types of pain sensation like chhidyati (excision), bhidyati (incision), suchibhiriva (piercing by needles/pricking), crawling of ants, irritation (as if pasted with mustard) and a feeling of contraction or expansion. These are some of the traits of swelling caused by vata.\n\nPitta is vitiated due to excessive intake of hot, irritant, pungent, alkaline, salt, sour food, taking food when ailing from indigestion, or due to excessive exposure to heat and sunlight. This gets into the skin, muscle tissue, or blood and produces swelling. It also increases and subsides quickly. The affected part becomes blackish, yellow, bluish, copper-tinged, hot, or soft with brown and coppery hair. It gives a burning sensation of various forms and could be hot, sweaty, and moist. The affected region could be tender to touch and very sensitive to heat. These are the traits of swelling due to pitta dosha.\n\nKapha is vitiated due to excessive use of heavy to digest, sweet, cold and unctuous food, excessive sleep, sedentary life, etc. Vitiated kapha inhabits the skin, muscle tissues, and blood, causing swelling. A kapha-induced swelling grows slowly and subsides with difficulty. Affected part becomes pale, whitish, heavy, unctuous, smooth, stable, thick, with white hair, tolerant of touch and heat This is the swelling caused due to kapha.\n\nThrough the combination of the causes and symptoms of two dosha (dwidoshaja), three types of swelling occur. Similarly, a sannipatika shotha is caused by the combination of respective causes and symptoms of all three dosha. Thus swelling is of seven types.",
+      "english_source": "carakaonline",
+      "english_alt": "These are its distinctive characteristics. Vata, provoked by the over use of cold, dry, light, and clear articles, or by fatigue, fasting, extreme emaciation and purgation etc., pervades the skin, flesh, blood and the other tissues and produces edema (shotha). The edema appears and disappears abruptly. It is of dusky red or normal skin color. It is migratory and throbbing. The skin and hair become rough, harsh and broken. There is painful sensation as if the part is excised or incised, compressed or pricked by needles or crawled upon by ants, There is tingling sensation as if painted with mustard paste or there is contraction or expansion. These are the symptoms of edema caused by Vata (Vatashotha-vātaśotha).\n\nThe Pitta provoked by the use of hot, acute, pungent and alkaline, or salt and acid articles of diet, by predigestion meals, by the severe heat of fire or sun, pervades the skin, blood and flesh and produces edema, which appears and disappears abruptly. It is of dark, yellowish, purple or coppery tinge. It is warm and soft. Hairs become tawny or of coppery color. There is a sensation of heat, parching, fuming or steaming. The part sweats and is softened and does not tolerate touch and heat.\n7-(3) The Kapha, provoked by the use of heavy, sweet, cold and unctuous articles of diet, excessive sleep, and avoidance of excercise etc., pervades the skin, flesh, blood and the other tissues and produces edema. It is slow in onset and subsidence. It is of pale whitish tinge. It is thick, greasy, smooth, firm and dense. On it, hairs appear which are white at their tips and it has tolerance to touch and heat. These are the signs of edema caused by Kapha (Kaphashotha-kaphaśotha).\n\nThere are three kinds of edema caused by bi-discordance due to admixture of causes and symptoms of the two humors concerned. Only one kind of edema is caused by the discordance due to symptosis of respective causes and symptoms of all the three humors. Thus in all they are of seven varieties.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7-1",
+          "7-2",
+          "7-3",
+          "7-4"
+        ],
+        "wisdomlib": [
+          "7-1",
+          "7-2",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 333
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Various types of shotha and cardinal sign",
+      "sanskrit": "प्रकृतिभिस्ताभिस्ताभिर्भिद्यमानो द्विविधस्त्रिविधश्चतुर्विधः सप्तविधोऽष्टविधश्च शोथ उपलभ्यते, पुनश्चैक एवोत्सेधसामान्यात्॥८॥",
+      "transliteration": "prakr̥tibhistābhistābhirbhidyamānō dvividhastrividhaścaturvidhaḥ saptavidhō'ṣṭavidhaśca śōthaupalabhyatē, punaścaika ēvōtsēdhasāmānyāt॥8॥",
+      "transliteration_generated": false,
+      "english": "On the basis of causative factors and classifications from different views, swelling may be of two, three, four, seven or eight types Again, there is only one type with common sign of 'swelling'.",
+      "english_source": "carakaonline",
+      "english_alt": "Being thus classified according to the difference in their causative factors, they become grouped as bipartite, tripartite, quadrupartite, septa-partite and octopartite. But they are all one, swelling being their common pathognomic symptom.\nHere are verses again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v009-010",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 10,
+      "verse_label": "9-10",
+      "section": "Specific features of vata dominant swellings",
+      "sanskrit": "भवन्ति चात्र-\nशूयन्ते यस्य गात्राणि स्वपन्तीव रुजन्ति च।\nपीडितान्युन्नमन्त्याशु वातशोथं तमादिशेत्॥९॥\nयश्चाप्यरुणवर्णाभः शोथो नक्तं प्रणश्यति।\nस्नेहोष्णमर्दनाभ्यां च प्रणश्येत् स च वातिकः॥१०॥",
+      "transliteration": "bhavanti cātra-\nśūyantē yasya gātrāṇi svapantīva rujanti ca।\npīḍitānyunnamantyāśu vātaśōthaṁ tamādiśēt॥9॥\nyaścāpyaruṇavarṇābhaḥ śōthō naktaṁ praṇaśyati।\nsnēhōṣṇamardanābhyāṁ ca praṇaśyēt sa ca vātikaḥ॥10॥",
+      "transliteration_generated": false,
+      "english": "In the case of vataja swelling, affected body parts are swollen, and there is a feeling of numbness, pain, the swelling rebounds immediately after releasing pressure (pitting edema). It is reddish in color and subsides during night, by application of unctuous and hot massage.",
+      "english_source": "carakaonline",
+      "english_alt": "That edema (shotha) is to be regarded as the one due to Vata wherein the limbs are swollen and there is alternately numbness and pain in the swelling and which, when pressed with the finger and left, returns instantaneously to its normal level.\n\nThat which is light-red in appearance, which is lessened at night due to rest and which disappears when massaged with unctuous and hot substances, is also an edema due to Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9-10"
+        ],
+        "wisdomlib": [
+          "9",
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v011-012",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 12,
+      "verse_label": "11-12",
+      "section": "Specific features of pitta dominant swellings",
+      "sanskrit": "यः पिपासाज्वरार्तस्य दूयतेऽथ विदह्यते।\nस्विद्यति क्लिद्यते गन्धी स पैत्तः श्वयथुः स्मृतः॥११॥\nयः पीतनेत्रवक्त्रत्वक् पूर्वं मध्यात् प्रशूयते।\nतनुत्वक् चातिसारी च पित्तशोथः स उच्यते॥१२॥",
+      "transliteration": "yaḥ pipāsājvarārtasya dūyatē'tha vidahyatē।\nsvidyati klidyatē gandhī sa paittaḥ svayathuḥ smr̥taḥ॥11॥\nyaḥ pītanētravaktratvak pūrvaṁ madhyāt praśūyatē।\ntanutvak cātisārī ca pittaśōthaḥ sa ucyatē॥12॥",
+      "transliteration_generated": false,
+      "english": "In the case of paittika or pittaja swelling, the patient suffers from excessive thirst and fever, and in the affected parts there is a sensation of burning, sweating, moisture and foul smell. Patients have yellow eyes, face and skin, thin skin, diarrhea and the ailment emanates from the middle of the body (abdomen and trunk).",
+      "english_source": "carakaonline",
+      "english_alt": "That edema (shotha) is regarded as born of Pitta wherein the patient is afflicted with thirst and fever, and there is pain and burning sensation in the swelling, as well as sweating, softening and smell.\n\nThat again is said to be edema due to Pitta wherein there is yellow coloration of the eyes, face and skin, wherein the edema begins in the abdomen, the skin is thin and the patient is suffering from diarrhea.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11-12"
+        ],
+        "wisdomlib": [
+          "11",
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.51,
+      "notes": [],
+      "word_count": 55
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v013-014",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 14,
+      "verse_label": "13-14",
+      "section": "Specific features of kapha dominant swellings",
+      "sanskrit": "शीतः सक्तगतिर्यस्तु कण्डूमान् पाण्डुरेव च।\nनिपीडितो नोन्नमति श्वयथुः स कफात्मकः॥१३॥\nयस्य शस्त्रकुशच्छिन्नाच्छोणितं न प्रवर्तते।\nकृच्छ्रेण पिच्छा स्रवति स चापि कफसम्भवः॥१४॥",
+      "transliteration": "śītaḥ saktagatiryastu kaṇḍūmān pāṇḍurēva ca।\nnipīḍitō nōnnamati śvayathuḥ sa kaphātmakaḥ॥13॥\nyasya śastrakuśacchinnācchōṇitaṁ na pravartatē।\nkr̥cchrēṇa picchā sravati sa cāpi kaphasambhavaḥ॥14॥",
+      "transliteration_generated": false,
+      "english": "In kaphaja swelling, the patient has cold, immobile, itchy, and pale swelling that does not rebound after pressure (solid edema). These swellings do not bleed on cutting with a sharp weapon or kusha grass but instead ooze a slimy discharge.",
+      "english_source": "carakaonline",
+      "english_alt": "That edema (shotha) is due to Kapha which is cold, fixed, itching, whitish and which on pressure pits and. does, not return to the normal level soon.\n\nThat again is edema (shotha) due to Kapha from which no blood flows out when incised with an instrument or a blade of sacred grass, but only slimy fluid oozes out with difficulty.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13-14"
+        ],
+        "wisdomlib": [
+          "13",
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Specific features of kapha dominant swellings",
+      "sanskrit": "निदानाकृतिसंसर्गाच्छ्वयथुः स्याद्द्विदोषजः।\nसर्वाकृतिः सन्निपाताच्छोथो व्यामिश्रहेतुजः॥१५॥",
+      "transliteration": "nidānākr̥tisaṁsargācchvayathuḥ syāddvidōṣajaḥ।\nsarvākr̥tiḥ sannipātācchōthō vyāmiśrahētujaḥ॥15॥",
+      "transliteration_generated": false,
+      "english": "As mentioned earlier, there is a combination of causes and symptoms of two dosha, called dwidoshaja. A sannipataja swelling, on the other hand, combines the causes and symptoms of all the three dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "That is edema (shotha) due to bi-discor-dance wherin there is combination of causes and symptoms of two humors. That is an edema due to tridiscordance wherein all of the above symptoms appear owing to a combination of all the causative factors.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v016-017",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 17,
+      "verse_label": "16-17",
+      "section": "Prognosis",
+      "sanskrit": "यस्तु पादाभिनिर्वृत्तः शोथः सर्वाङ्गगो भवेत्।\nजन्तोः स च सुकष्टः स्यात् प्रसृतः स्त्रीमुखाच्च यः॥१६॥\nयश्चापि गुह्यप्रभवः स्त्रिया वा पुरुषस्य वा।\nस च कष्टतमो ज्ञेयो यस्य च स्युरुपद्रवाः॥१७॥",
+      "transliteration": "yastu pādābhinirvr̥ttaḥ śōthaḥ sarvāṅgagō bhavēt।\njantōḥ sa ca sukaṣṭaḥ syāt prasr̥taḥ strīmukhācca yaḥ॥16॥\nyaścāpi guhyaprabhavaḥ striyā vā puruṣasya vā।\nsa ca kaṣṭatamō jñēyō yasya ca syurupadravāḥ॥17॥",
+      "transliteration_generated": false,
+      "english": "A swelling that starts from the feet and spreads all over the body and which starts from the face in women can only be cured with difficulty. In men or women, swellings that emanate from the genitalia, as well as all complicated variants of edema are mostly difficult to cure.",
+      "english_source": "carakaonline",
+      "english_alt": "The swelling which first manifests itself in the feet and then spreads over the whole body of the person becomes formidable. So too is the edema (shotha) in women which begins from the face and spreads all over.\n\nThe swelling which begins in the genital organs in men or women should also be known as the most formidable condition if attended with complication.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16-17"
+        ],
+        "wisdomlib": [
+          "16",
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 50
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Complications of shotha",
+      "sanskrit": "छर्दिः श्वासोऽरुचिस्तृष्णा ज्वरोऽतीसार एव च।\nसप्तकोऽयं सदौर्बल्यः शोफोपद्रवसङ्ग्रहः॥१८॥",
+      "transliteration": "chardiḥ śvāsō'rucistr̥ṣṇā jvarō'tīsāra ēva ca।\nsaptakō'yaṁ sadaurbalyaḥ śōphōpadravasaṅgrahaḥ॥18॥",
+      "transliteration_generated": false,
+      "english": "Vomiting, breathlessness, anorexia, excessive thirst, pyrexia, diarrhea and weakness - these are seven complications of shotha.",
+      "english_source": "carakaonline",
+      "english_alt": "The complications of edema (shotha) in short are vomiting, dyspnea, anorexia, thirst, fever, diarrhea and seventhly, debility.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.52,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Upajivhika",
+      "sanskrit": "यस्य श्लेष्मा प्रकुपितो जिह्वामूलेऽवतिष्ठते।\nआशु सञ्जनयेच्छोथं जायतेऽस्योपजिह्विका॥१९॥",
+      "transliteration": "yasya ślēṣmā prakupitō jihvāmūlē'vatiṣṭhatē।\nāśu sañjanayēcchōthaṁ jāyatē'syōpajihvikā॥19॥",
+      "transliteration_generated": false,
+      "english": "When the vitiated kapha emanates or begins from the root of the tongue and causes swelling suddenly, is called upajivhika (ranula or hypertrophied solitary lingual papilla).",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Kapha in the body gets localised at the base of the tongue, it causes immediately, an acute swelling there; and the person is affected with Upajihvika (upajihvikā), acute Glossitis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Galashundika",
+      "sanskrit": "यस्य श्लेष्मा प्रकुपितः काकले व्यवतिष्ठते।\nआशु सञ्जनयेच्छोफं करोति गलशुण्डिकाम्॥२०॥",
+      "transliteration": "yasya ślēṣmā prakupitaḥ kākalē vyavatiṣṭhatē।\nāśu sañjanayēcchōphaṁ karōti galaśuṇḍikām॥20॥",
+      "transliteration_generated": false,
+      "english": "The vitiated kapha inhabits at uvula and produces swelling suddenly, that is called Galashundika(uvulitis).",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Kapha in the body gets localised at the base of the palate, it causes immediately an acute swelling there, which is called Galashundika (galaśuṇḍikā) i.e. Quinsi.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 14
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Galaganda",
+      "sanskrit": "यस्य श्लेष्मा प्रकुपितो गलबाह्येऽवतिष्ठते।\nशनैः सञ्जनयेच्छोफं गलगण्डोऽस्य जायते॥२१॥",
+      "transliteration": "yasya ślēṣmā prakupitō galabāhyē'vatiṣṭhatē।\nśanaiḥ sañjanayēcchōphaṁ galagaṇḍō'sya jāyatē॥21॥",
+      "transliteration_generated": false,
+      "english": "A swelling that is caused when a vitiated kapha affects the throat from the outside, and gradually produces swelling, is called galaganda (goitre).",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Kapha in the body gets localised outside the throat, it produces chronic swelling there and causes Galaganda (galagaṇḍa) i.e. Deradenoncus.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Galagraha",
+      "sanskrit": "यस्य श्लेष्मा प्रकुपितस्तिष्ठत्यन्तर्गले स्थिरः।\nआशु सञ्जनयेच्छोफं जायतेऽस्य गलग्रहः॥२२॥",
+      "transliteration": "yasya ślēṣmā prakupitastiṣṭhatyantargalē sthiraḥ।\nāśu sañjanayēcchōphaṁ jāyatē'sya galagrahaḥ॥22॥",
+      "transliteration_generated": false,
+      "english": "When the vitiated kapha, firmly located inside the throat causes swelling suddenly, it causes galagraha (pharyingitis).",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Kapha in the body becomes firmly established inside the throat, it produces immediately an acute swelling and causes Galagraha i.e. throat-spasm.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.54,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Visarpa",
+      "sanskrit": "यस्य पित्तं प्रकुपितं सरक्तं त्वचि सर्पति।\nशोफं सरागं जनयेद्विसर्पस्तस्य जायते॥२३॥",
+      "transliteration": "yasya pittaṁ prakupitaṁ saraktaṁ tvaci sarpati।\nśōphaṁ sarāgaṁ janayēdvisarpastasya jāyatē॥23॥",
+      "transliteration_generated": false,
+      "english": "When a vitiated pitta (with rakta, or blood) spreads through the skin, it causes swelling with redness.Such a swelling is called visarpa i.e. erysipelas.",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Pitta, along with the vitiated blood in the body, spreads in the skin it produces an acute red swelling and causes acute spreading affection.\n\nWhen the provoked Pitta in the body becomes localised in the skin and the blood, it causes red swelling and the person is affected with pimples.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23",
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "24",
+          "note": "edition difference: WisdomLib verse 24 matches CarakaSamhitaOnline verse 23 (similarity 0.42 against 0.24); placed with it"
+        }
+      ],
+      "word_count": 24
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Pidika",
+      "sanskrit": "यस्य पित्तं प्रकुपितं त्वचि रक्तेऽवतिष्ठते।\nशोथं सरागं जनयेत् पिडका तस्य जायते॥२४॥",
+      "transliteration": "yasya pittaṁ prakupitaṁ tvaci raktē'vatiṣṭhatē।\nśōthaṁ sarāgaṁ janayēt piḍakā tasya jāyatē॥24॥",
+      "transliteration_generated": false,
+      "english": "When the vitiated pitta is located within the skin and rakta, swelling and redness appears causing pidika i.e. boils or pustules.",
+      "english_source": "carakaonline",
+      "english_alt": null,
+      "english_alt_source": null,
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "single_translation",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Tilaka-pipplava-vyanga-neelika",
+      "sanskrit": "यस्य प्रकुपितं पित्तं शोणितं प्राप्य शुष्यति।\nतिलका पिप्लवो व्यङ्गा नीलिका तस्य जायते॥२५॥",
+      "transliteration": "yasya prakupitaṁ pittaṁ śōṇitaṁ prāpya śuṣyati।\ntilakā piplavō vyaṅgā nīlikā tasya jāyatē॥25॥",
+      "transliteration_generated": false,
+      "english": "When the vitiated pitta goes into rakta and gets absorbed in it (i.e., within the blood), it causes tilaka (moles), piplu (port-wine marks), vyanga (blemish/spots), or nilika (blue-black moles).",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Pitta in the body, reaching the blood dries up, then, the person develops moles, portwine marks, Vyanga (vyaṅga) or blue-black moles.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Shankhaka",
+      "sanskrit": "यस्य पित्तं प्रकुपितं शङ्खयोरवतिष्ठते।\nश्वयथुः शङ्खको नाम दारुणस्तस्य जायते॥२६॥",
+      "transliteration": "yasya pittaṁ prakupitaṁ śaṅkhayōravatiṣṭhatē।\nśvayathuḥ śaṅkhakō nāma dāruṇastasya jāyatē॥26॥",
+      "transliteration_generated": false,
+      "english": "When a vitiated pitta inhabits the temporal regions of the head, severe and fatal swellings known as shankhaka (saggital sinus thrombosis/ intracranial growth/ temporal arteritis) are caused.",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Pitta in the body gets localised in the temples, the person is affected with an acute, serious swelling called Shankhaka (śaṅkhaka) i. e. facial Erysipelas.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.12,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Karnamulika shotha (swelling at base of ears)",
+      "sanskrit": "यस्य पित्तं प्रकुपितं कर्णमूलेऽवतिष्ठते।\nज्वरान्ते दुर्जयोऽन्ताय शोथस्तस्योपजायते॥२७॥",
+      "transliteration": "yasya pittaṁ prakupitaṁ karṇamūlē'vatiṣṭhatē।\njvarāntē durjayō'ntāya śōthastasyōpajāyatē॥27॥",
+      "transliteration_generated": false,
+      "english": "When the vitiated pitta is located at the base of ears, a severe, incurable and fatal swelling arises at the terminal stage of the fever.",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Pitta in the body gets localised at the root of the ear at the termination of a fever, the person develops an incurable swelling there leading to death.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v028-028",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_label": "28",
+      "section": "Pliha (splenomegaly)",
+      "sanskrit": "वातः प्लीहानमुद्धूय कुपितो यस्य तिष्ठति।\nशनैः परितुदन् पार्श्वं प्लीहा तस्याभिवर्धते॥२८॥",
+      "transliteration": "vātaḥ plīhānamuddhūya kupitō yasya tiṣṭhati।\nśanaiḥ paritudan pārśvaṁ plīhā tasyābhivardhatē॥28॥",
+      "transliteration_generated": false,
+      "english": "When the vitiated vata inhabits and elevates the spleen, it causes a gradual prickly pain in the sides, causing pliha vriddhi i.e. splenomegaly.",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Vata in the body becomes established in the spleen and excites it, there is slow and chronic pricking pain in the left side of the body, and the spleen gets enlarged.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28"
+        ],
+        "wisdomlib": [
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v029-029",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 29,
+      "verse_label": "29",
+      "section": "Gulma (abdominal lumps)",
+      "sanskrit": "यस्य वायुः प्रकुपितो गुल्मस्थानेऽवतिष्ठते।\nशोफं सशूलं जनयन् गुल्मस्तस्योपजायते॥२९॥",
+      "transliteration": "yasya vāyuḥ prakupitō gulmasthānē'vatiṣṭhatē।\nśōphaṁ saśūlaṁ janayan gulmastasyōpajāyatē॥29॥",
+      "transliteration_generated": false,
+      "english": "When the vitiated vata inhabits in the abdominal region causing swelling and pain, it causes gulma.",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Vata in the body gets localised in the abdominal region, it causes a swelling accompanied with colicky pain and afflicts the person with Gulma.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29"
+        ],
+        "wisdomlib": [
+          "29"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.57,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v030-030",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 30,
+      "verse_label": "30",
+      "section": "Vriddhi (scrotum enlargement)",
+      "sanskrit": "यस्य वायुः प्रकुपितः शोफशूलकरश्चरन्।\nवङ्क्षणाद्वृषणौ याति वृद्धिस्तस्योपजायते॥३०॥",
+      "transliteration": "yasya vāyuḥ prakupitaḥ śōphaśūlakaraścaran।\nvaṅkṣaṇādvr̥ṣaṇau yāti vr̥ddhistasyōpajāyatē॥30॥",
+      "transliteration_generated": false,
+      "english": "When the vitiated vata moves from the groins to testicles causing swelling and pain, it causes vriddhi i.e. testicular swellings.",
+      "english_source": "carakaonline",
+      "english_alt": "If the provoked Vata in the body, producing swelling and pain, moves gradually and migrates from the groin i.e. inguinal region to the scrotum, the man gets enlargement of the scrotum.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30"
+        ],
+        "wisdomlib": [
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v031-031",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_label": "31",
+      "section": "Udara (abdominal diseases)",
+      "sanskrit": "यस्य वातः प्रकुपितस्त्वङ्मांसान्तरमाश्रितः।\nशोथं सञ्जनयेत् कुक्षावुदरं तस्य जायते॥३१॥",
+      "transliteration": "yasya vātaḥ prakupitastvaṅmāṁsāntaramāśritaḥ।\nśōthaṁ sañjanayēt kukṣāvudaraṁ tasya jāyatē॥31॥",
+      "transliteration_generated": false,
+      "english": "When the vitiated vata located between the skin and muscles produces swelling in the abdomen, it is known as udara roga i.e. diseases of abdominal cavity.",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Vata in a person's body gets a hold between the skin and the flesh, it causes a swelling in the belly and the person suffers from abdominal affections.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31"
+        ],
+        "wisdomlib": [
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v032-032",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 32,
+      "verse_label": "32",
+      "section": "Anaha (obstruction in abdomen)",
+      "sanskrit": "यस्य वातः प्रकुपितः कुक्षिमाश्रित्य तिष्ठति।\nनाधो व्रजति नाप्यूर्ध्वमानाहस्तस्य जायते॥३२॥",
+      "transliteration": "yasya vātaḥ prakupitaḥ kukṣimāśritya tiṣṭhati।\nnādhō vrajati nāpyūrdhvamānāhastasya jāyatē॥32॥",
+      "transliteration_generated": false,
+      "english": "When the vitiated vata is stuck in the belly and moves neither upwards nor downwards (neither passed through flatus nor through belching), it causes anaha (obstruction in abdomen).",
+      "english_source": "carakaonline",
+      "english_alt": "When the provoked Vata in the body becomes established in the region of a person's belly and moves neither upwards nor downwards, then he is afflicted with constipation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32"
+        ],
+        "wisdomlib": [
+          "32"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v033-033",
+      "pada": null,
+      "verse_start": 33,
+      "verse_end": 33,
+      "verse_label": "33",
+      "section": "Tumors",
+      "sanskrit": "रोगाश्चोत्सेधसामान्यदधिमांसार्बुदादयः।\nविशिष्टा नामरूपाभ्यां निर्देश्याः शोथसङ्ग्रहे॥३३॥",
+      "transliteration": "rōgāścōtsēdhasāmānyadadhimāṁsārbudādayaḥ।\nviśiṣṭā nāmarūpābhyāṁ nirdēśyāḥ śōthasaṅgrahē॥33॥",
+      "transliteration_generated": false,
+      "english": "Various diseases with names and features such as adhimamsa (fleshy growth or extra growth of muscles), and arbuda (tumors) are included in the family of shotha due to the common appearance of swelling.",
+      "english_source": "carakaonline",
+      "english_alt": "Fleshy, malignant and other tumors, though quite different in name and in their symptoms, should be included in the group of swellings, owing to their having the common feature of swelling.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "33"
+        ],
+        "wisdomlib": [
+          "33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v034-036",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 36,
+      "verse_label": "34-36",
+      "section": "Rohini (diphtheria)",
+      "sanskrit": "वातपित्तकफा यस्य युगपत् कुपितास्त्रयः।\nजिह्वामूलेऽवतिष्ठन्ते विदहन्तः समुच्छ्रिताः॥३४॥\nजनयन्ति भृशं शोथं वेदनाश्च पृथग्विधाः।\nतं शीघ्रकारिणं रोगं रोहिणीति विनिर्दिशेत्॥३५॥\nत्रिरात्रं परमं तस्य जन्तोर्भवति जीवितम्।\nकुशलेन त्वनुक्रान्तः क्षिप्रं सम्पद्यते सुखी॥३६॥",
+      "transliteration": "vātapittakaphā yasya yugapat kupitāstrayaḥ।\njihvāmūlē'vatiṣṭhantē vidahantaḥ samucchritāḥ॥34॥\njanayanti bhr̥śaṁ śōthaṁ vēdanāśca pr̥thagvidhāḥ।\ntaṁ śīghrakāriṇaṁ rōgaṁ rōhiṇīti vinirdiśēt॥35॥\ntrirātraṁ paramaṁ tasya jantōrbhavati jīvitam।\nkuśalēna tvanukrāntaḥ kṣipraṁ sampadyatē sukhī॥36॥",
+      "transliteration_generated": false,
+      "english": "When all the three doshas get aggravated simultaneously and inhabit the base of the tongue, they cause severe burning sensation, acute/intense swelling and various types of pain. This fatal disease is known as rohini (diphtheria). If afflicted with this ailment and left untreated, the patient could die in three days. But if treated by an expert physician quickly, one can recover almost immediately.",
+      "english_source": "carakaonline",
+      "english_alt": "When all the three humors Vata, Pitta and Kapha are excessively increased and provoked simultaneously in the body and get localised at the base of the tongue, they scorch locally and cause extensive swelling and pain of various kinds. This acutely spreading disease is called Rohini, i. e. Diphtheria.\n\nThree nights and days are the longest period that the patient can survive; but if treated soon by an expert, he may be restored to health.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34-36"
+        ],
+        "wisdomlib": [
+          "34-35",
+          "36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 63
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v037-041",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 41,
+      "verse_label": "37-41",
+      "section": "Prognosis of diseases",
+      "sanskrit": "सन्ति ह्येवंविधा रोगाः साध्या दारुणसम्मताः।\nये हन्युरनुपक्रान्ता मिथ्याचारेण वा पुनः॥३७॥\nसाध्याश्चाप्यपरे सन्ति व्याधयो मृदुसम्मताः।\nयत्नायत्नकृतं येषु कर्म सिध्यत्यसंशयम्॥३८॥\nअसाध्याश्चापरे सन्ति व्याधयो याप्यसञ्ज्ञिताः।\nसुसाध्वपि कृतं येषु कर्म यात्राकरं भवेत्॥३९॥\nसन्ति चाप्यपरे रोगा येषु कर्म न सिध्यति।\nअपि यत्नकृतं बालैर्न तान् विद्वानुपाचरेत्॥४०॥\nसाध्याश्चैवाप्यसाध्याश्च व्याधयो द्विविधाः स्मृताः।\nमृदुदारुणभेदेन ते भवन्ति चतुर्विधाः॥४१॥",
+      "transliteration": "santi hyēvaṁvidhā rōgāḥ sādhyā dāruṇasammatāḥ।\nyē hanyuranupakrāntā mithyācārēṇa vā punaḥ॥37॥\nsādhyāścāpyaparē santi vyādhayō mr̥dusammatāḥ।\nyatnāyatnakr̥taṁ yēṣu karma sidhyatyasaṁśayam॥38॥\nasādhyāścāparē santi vyādhayō yāpyasañjñitāḥ।\nsusādhvapi kr̥taṁ yēṣu karma yātrākaraṁ bhavēt॥39॥\nsanti cāpyaparē rōgā yēṣu karma na sidhyati।\napi yatnakr̥taṁ bālairna tān vidvānupācarēt॥40॥\nsādhyāścaivāpyasādhyāśca vyādhayō dvividhāḥ smr̥tāḥ।\nmr̥dudāruṇabhēdēna tē bhavanti caturvidhāḥ॥41॥",
+      "transliteration_generated": false,
+      "english": "There are certain curable diseases that become fatal if improperly managed or not given adequate treatment. There are other curable diseases that are mild and get alleviated certainly with or without effort. There are incurable diseases, considered \"palliable\", in which appropriate treatment enables the patient to move along. And finally, there are other incurable diseases that do not respond to any treatment. At times, ignorant physicians treat these enthusiastically. However, the wise should not treat them. Thus, diseases are primarily of two types: curable and incurable, and depending upon their severity and responsiveness to drugs, are further categorized into two sub-categories within each of these types.",
+      "english_source": "carakaonline",
+      "english_alt": "There are many such diseases which though acute and severe, are yet curable. They may kill the patient if they are either not treated at all or wrongfully treated.\n\nThere are other diseases which are considered mild and curable. In these diseases thorough or even slight treatment certainly accomplishes cure.\n\nThere are other incurable diseases which are called palliable. The best treatment given in such cases may help the patient to pull on with his existence.\n\nBut there are other diseases where no treatment succeeds, even if the inexperienced physician tries to cure them; and the wise and experienced physician will not undertake to treat them.\n\nDiseases are said to be of two kinds-curable and incurable; and classified according to mildness and severity they are of four kinds.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37-41"
+        ],
+        "wisdomlib": [
+          "37",
+          "38",
+          "39",
+          "40",
+          "41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 106
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v042-043",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 43,
+      "verse_label": "42-43",
+      "section": "Criteria for classification of diseases",
+      "sanskrit": "त एवापरिसङ्ख्येया भिद्यमाना भवन्ति हि।\nरुजावर्णसमुत्थानस्थानसंस्थाननामभिः ॥४२॥\nव्यवस्थाकरणं तेषां यथास्थूलेषु सङ्ग्रहः।\nतथा प्रकृतिसामान्यं विकारेषूपदिश्यते॥४३॥",
+      "transliteration": "ta ēvāparisaṅkhyēyā bhidyamānā bhavanti hi।\nrujāvarṇasamutthānasthānasaṁsthānanāmabhiḥ ॥42॥\nvyavasthākaraṇaṁ tēṣāṁ yathāsthūlēṣu saṅgrahaḥ।\ntathā prakr̥tisāmānyaṁ vikārēṣūpadiśyatē॥43॥",
+      "transliteration_generated": false,
+      "english": "There are several diseases classified on the basis of type of pain, appearance (color), etiology, site, symptoms and name. Their systematic classification has been attempted in the form of some gross disease families or classes. However, in other cases general principle may be followed.",
+      "english_source": "carakaonline",
+      "english_alt": "When classified according to cause, pain, color, site, form and nomenclature, the number of these diseases becomes really countless.\n\nJust as a broad classification has been given in the brief description in the chapter on \"The eight kinds of Abdominal Disorders\" with a view to systematise them for purposes of treatment, even so, the common characteristics of the morbid humors in disorders will now be described.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42-43"
+        ],
+        "wisdomlib": [
+          "42",
+          "43"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "42-43",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 44
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v044-047",
+      "pada": null,
+      "verse_start": 44,
+      "verse_end": 47,
+      "verse_label": "44-47",
+      "section": "Identification of new diseases",
+      "sanskrit": "विकारनामाकुशलो न जिह्रीयात् कदाचन।\nन हि सर्वविकाराणां नामतोऽस्ति ध्रुवा स्थितिः॥४४॥\nस एव कुपितो दोषः समुत्थानविशेषतः।\nस्थानान्तरगतश्चैव जनयत्यामयान् बहून् ॥४५॥\nतस्माद्विकारप्रकृतीरधिष्ठानान्तराणि च।\nसमुत्थानविशेषांश्च बुद्ध्वा कर्म समाचरेत्॥४६॥\nयो ह्येतत्त्रितयं ज्ञात्वा कर्माण्यारभते भिषक्।\nज्ञानपूर्वं यथान्यायं स कर्मसु न मुह्यति॥४७॥",
+      "transliteration": "vikāranāmākuśalō na jihrīyāt kadācana।\nna hi sarvavikārāṇāṁ nāmatō'sti dhruvā sthitiḥ॥44॥\nsa ēva kupitō dōṣaḥ samutthānaviśēṣataḥ।\nsthānāntaragataścaiva janayatyāmayān bahūn ॥45॥\ntasmādvikāraprakr̥tīradhiṣṭhānāntarāṇi ca।\nsamutthānaviśēṣāṁśca buddhvā karma samācarēt॥46॥\nyō hyētattritayaṁ jñātvā karmāṇyārabhatē bhiṣak।\njñānapūrvaṁ yathānyāyaṁ sa karmasu na muhyati॥47॥",
+      "transliteration_generated": false,
+      "english": "One should not be ashamed of one's inability to name a disease, since all disorders cannot be given standard names. There are innumerable diseases because the same vitiated dosha causes various disorders according to variations in etiology and location. Hence one should initiate any treatment after acquiring complete knowledge of the nature of the disease as well as its pathogenesis, location and etiological factors. The one who initiates the treatment after knowing all these things, rationally and according to prescribed procedure, does not get confused in actions.",
+      "english_source": "carakaonline",
+      "english_alt": "A physician should never be ashamed if he is not able to name a disease, as there can be no definite standardization of the nomenclature of all diseases.\n\nThe same provoked humor, according to the diversity of causes and its localisation in different regions, produces many varieties.\n\nTherefore, treatment should be initiated after diagnosing the nature of the disease, the different regions of localization and the special causative factors\n\nThe physician, who after ascertaining all these three things, begins treatment intelligently and systematically, will not err in therapeutic procedure.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "44-47"
+        ],
+        "wisdomlib": [
+          "44",
+          "45",
+          "46",
+          "47"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 87
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v048-048",
+      "pada": null,
+      "verse_start": 48,
+      "verse_end": 48,
+      "verse_label": "48",
+      "section": "Discussion on dosha",
+      "sanskrit": "नित्याः प्राणभृतां देहे वातपित्तकफास्त्रयः।\nविकृताः प्रकृतिस्था वा तान् बुभुत्सेत पण्डितः॥४८॥",
+      "transliteration": "nityāḥ prāṇabhr̥tāṁ dēhē vātapittakaphāstrayaḥ।\nvikr̥tāḥ prakr̥tisthā vā tān bubhutsēta paṇḍitaḥ॥48॥",
+      "transliteration_generated": false,
+      "english": "Vata, pitta and kapha- these three dosha are always present in the body of all living beings. The learned should know about their normal or abnormal states.",
+      "english_source": "carakaonline",
+      "english_alt": "Vata, Pitta and Kapha, reside either in their normal or pathological state in the bodies of all embodied creatures. Hence, the learned physician should desire to recognise them.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "48"
+        ],
+        "wisdomlib": [
+          "48"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v049-049",
+      "pada": null,
+      "verse_start": 49,
+      "verse_end": 49,
+      "verse_label": "49",
+      "section": "Functions of normal vata dosha",
+      "sanskrit": "उत्साहोच्छ्वासनिः श्वासचेष्टा धातुगतिः समा।\nसमो मोक्षो गतिमतां वायोः कर्माविकारजम्॥४९॥",
+      "transliteration": "utsāhōcchvāsaniḥ śvāsacēṣṭā dhātugatiḥ samā।\nsamō mōkṣō gatimatāṁ vāyōḥ karmāvikārajam॥49॥",
+      "transliteration_generated": false,
+      "english": "Enthusiasm, inspiration, expiration, movements, normal processing of dhatu (body tissues), and normal elimination of excreta are the normal functions of vayu(vata).",
+      "english_source": "carakaonline",
+      "english_alt": "The actions of the normal Vata are animation, inspiration and expiration, respiratory movement, body-movement, regular circulation of body-elements and regular elimination of excretions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "49"
+        ],
+        "wisdomlib": [
+          "49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v050-050",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 50,
+      "verse_label": "50",
+      "section": "Functions of normal pitta dosha",
+      "sanskrit": "दर्शनं पक्तिरूष्मा च क्षुत्तृष्णा देहमार्दवम्।\nप्रभा प्रसादो मेधा च पित्तकर्माविकारजम्॥५०॥",
+      "transliteration": "darśanaṁ paktirūṣmā ca kṣuttr̥ṣṇā dēhamārdavam।\nprabhā prasādō mēdhā ca pittakarmāvikārajam॥50॥",
+      "transliteration_generated": false,
+      "english": "Vision, digestion, (production of) heat, hunger, thirst, softness in body, luster, serenity and intelligence are the normal functions of pitta.",
+      "english_source": "carakaonline",
+      "english_alt": "The actions of the normal Pitta are the causing of vision, digestive fire, body-heat, hunger, thirst, softness of body, lustre, clearness of mind and intelligence.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50"
+        ],
+        "wisdomlib": [
+          "50"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.6,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v051-051",
+      "pada": null,
+      "verse_start": 51,
+      "verse_end": 51,
+      "verse_label": "51",
+      "section": "Functions of normal kapha dosha",
+      "sanskrit": "स्नेहो बन्धः स्थिरत्वं च गौरवं वृषता बलम्।\nक्षमा धृतिरलोभश्च कफकर्माविकारजम्॥५१॥",
+      "transliteration": "snēhō bandhaḥ sthiratvaṁ ca gauravaṁ vr̥ṣatā balam।\nkṣamā dhr̥tiralōbhaśca kaphakarmāvikārajam॥51॥",
+      "transliteration_generated": false,
+      "english": "Unctuousness, binding, firmness/stability, heaviness, virility, strength, forbearance, restraint and absence of greed are the properties of kapha.",
+      "english_source": "carakaonline",
+      "english_alt": "The actions of the normal Kapha are: causing viscousness, cohesion, firmness, heaviness, potency, strength, forgiveness, fortitude and greedlessness.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "51"
+        ],
+        "wisdomlib": [
+          "51"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 17
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v052-052",
+      "pada": null,
+      "verse_start": 52,
+      "verse_end": 52,
+      "verse_label": "52",
+      "section": "Diagnosis of abnormal state of dosha",
+      "sanskrit": "वाते पित्ते कफे चैव क्षीणे लक्षणमुच्यते।\nकर्मणः प्राकृताद्धानिर्वृद्धिर्वाऽपि विरोधिनाम्॥५२॥",
+      "transliteration": "vātē pittē kaphē caiva kṣīṇē lakṣaṇamucyatē।\nkarmaṇaḥ prākr̥tāddhānirvr̥ddhirvā'pi virōdhinām॥52॥",
+      "transliteration_generated": false,
+      "english": "Any decrease in vata, pitta and kapha is thus indicated by a decrease in their natural functions or increase in functions of opposite dosha. (this is indicated by the properties associated with any of these dosha, for example, reduced unctuousness indicates a decrease in kapha, etc).",
+      "english_source": "carakaonline",
+      "english_alt": "Now the signs of the decrease of Vata, Pitta and Kapha are described to be decrease of their respective actions. There may be the loss of their normal functions or even the increase of contrary ones.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "52"
+        ],
+        "wisdomlib": [
+          "52"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v053-053",
+      "pada": null,
+      "verse_start": 53,
+      "verse_end": 53,
+      "verse_label": "53",
+      "section": "Diagnosis of abnormal state of dosha",
+      "sanskrit": "दोषप्रकृतिवैशेष्यं नियतं वृद्धिलक्षणम्।\nदोषाणां प्रकृतिर्हानिर्वृद्धिश्चैवं परीक्ष्यते॥५३॥",
+      "transliteration": "dōṣaprakr̥tivaiśēṣyaṁ niyataṁ vr̥ddhilakṣaṇam।\ndōṣāṇāṁ prakr̥tirhānirvr̥ddhiścaivaṁ parīkṣyatē॥53॥",
+      "transliteration_generated": false,
+      "english": "Conversely, any aggravation in dosha is indicated by an increase in their normal functions. Thus normalcy, decrease and aggravation of dosha are examined.",
+      "english_source": "carakaonline",
+      "english_alt": "Increase of their natural actions is the condition indicated in the increase of humors. The norm, the decrease and increase of humors are thus diagnosed.\nHere are the recapitulatory verses:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "53"
+        ],
+        "wisdomlib": [
+          "53"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sutrasthana_ch18_v054-056",
+      "pada": null,
+      "verse_start": 54,
+      "verse_end": 56,
+      "verse_label": "54-56",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nसङ्ख्यां निमित्तं रूपाणि शोथानां साध्यतां न च।\nतेषां तेषां विकाराणां शोथांस्तांस्तांश्च पूर्वजान्॥५४॥\nविधिभेदं विकाराणां त्रिविधं बोध्यसङ्ग्रहम्।\nप्राकृतं कर्म दोषाणां लक्षणं हानिवृद्धिषु॥५५॥\nवीतमोहरजोदोषलोभमानमदस्पृहः।\nव्याख्यातवांस्त्रिशोथीये रोगाध्याये पुनर्वसुः॥५६॥",
+      "transliteration": "tatra ślōkāḥ-\nsaṅkhyāṁ nimittaṁ rūpāṇi śōthānāṁ sādhyatāṁ na ca।\ntēṣāṁ tēṣāṁ vikārāṇāṁ śōthāṁstāṁstāṁśca pūrvajān॥54॥\nvidhibhēdaṁ vikārāṇāṁ trividhaṁ bōdhyasaṅgraham।\nprākr̥taṁ karma dōṣāṇāṁ lakṣaṇaṁ hānivr̥ddhiṣu॥55॥\nvītamōharajōdōṣalōbhamānamadaspr̥haḥ।\nvyākhyātavāṁstriśōthīyē rōgādhyāyē punarvasuḥ॥56॥",
+      "transliteration_generated": false,
+      "english": "Types, causes, symptoms and prognoses of swelling, of various diseases, types of diseases, definitions of the three dosha, normal functions and symptoms of decrease and aggravation of dosha- all these have been explained in this chapter on three types of swellings by Punarvasu, who is free from tamas and rajas qualities, dosha, greed, conceit, pride and ambition.",
+      "english_source": "carakaonline",
+      "english_alt": "The number, causes, and signs and symptoms of edema (shotha), its curability or otherwise, the regional swellings and their respective precedent pathological conditions; modes of classification of diseases, brief description of the three essential factors of diagnosis, normal actions of humors, and symptoms produced in conditions of their decrease and increase:-all these, are described in the chapter entitled \"The three kinds of Edema\", by Punarvasu who is free from all infatuation, ignorance, passion, greed, pride, vanity and attachment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "54-56"
+        ],
+        "wisdomlib": [
+          "54-56"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 57
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "18",
+      "sanskrit": null,
+      "english": "Thus, in the Section on General Principles in the treatise compiled by Agnivesha and revised by Caraka, the eighteenth chapter entitled \"The three kinds of Edema (Shotha-śotha)\", is completed."
+    }
+  ],
+  "realigned": [
+    {
+      "wisdomlib": "24",
+      "moved_to": "23",
+      "pada": null,
+      "similarity_own": 0.24,
+      "similarity_new": 0.42,
+      "text": "When the provoked Pitta in the body becomes localised in the skin and the blood, it causes red swell"
+    }
+  ],
+  "merge_stats": {
+    "passages": 39,
+    "verses": 56,
+    "both_english": 38,
+    "carakaonline_english_only": 1,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 38,
+    "alignment_doubtful": 0,
+    "realigned": 1,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 1909,
+    "words_english_alt": 2070
+  }
+}

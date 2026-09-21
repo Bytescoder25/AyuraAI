@@ -1,0 +1,301 @@
+{
+  "sthana": "Indriyasthana",
+  "sthana_number": 5,
+  "chapter_number": 2,
+  "chapter_slug": "indriyasthana_ch02",
+  "chapter_title_english": "Fatal signs of Tactile and Olfactory perception",
+  "chapter_title_english_alt": "The blossoming of prognostic symptoms (pushpitaka)",
+  "chapter_title_sanskrit": "Pushpitakam Indriyam Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Pushpitakam_Indriyam_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083012.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The blossoming of prognostic symptoms (pushpitaka)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083012.html",
+        "verses": 23
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "indriyasthana_ch02_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः पुष्पितकमिन्द्रियं व्याख्यास्यामह॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ puṣpitakamindriyaṁ vyākhyāsyāmaha॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now We shall expound the chapter \"Pushpitakam Indriyam\"(Fatal signs of Tactile and Olfactory perception). Thus said Lord Atreya.\nNote: The chapter deals with features of odor and taste indicating impending death.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Sensorial [i.e., indriya] prognosis from the Blossoming of Symptoms [i.e., pushpitaka]\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "indriyasthana_ch02_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Definition of Arishta (fatal signs)",
+      "sanskrit": "पुष्पं यथा पूर्वरूपं फलस्येह भविष्यतः।\nतथा लिङ्गमरिष्टाख्यं पूर्वरूपं मरिष्यतः॥३॥",
+      "transliteration": "puṣpaṁ yathā pūrvarūpaṁ phalasyēha bhaviṣyataḥ।\ntathā liṅgamariṣṭākhyaṁ pūrvarūpaṁ mariṣyataḥ॥3॥",
+      "transliteration_generated": false,
+      "english": "Similarly as a flower predicts the future growth of a fruit, appearance of various types of arishta lakshanas denote the impending death.",
+      "english_source": "carakaonline",
+      "english_alt": "Just as the blossom is the harbinger of the coming fruit, so is the evil symptom known as fatal prognosis the harbinger of death to the patient.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "indriyasthana_ch02_v004-005",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 5,
+      "verse_label": "4-5",
+      "section": "Importance of Arishta (fatal signs)",
+      "sanskrit": "अप्येवं तु भवेत् पुष्पं फलेनाननुबन्धि यत्।\nफलं चापि भवेत् किञ्चिद्यस्य पुष्पं न पूर्वजम् ॥४॥\nन त्वरिष्टस्य जातस्य नाशोऽस्ति मरणादृते।\nमरणं चापि तन्नास्ति यन्नारिष्टपुरःसरम्॥५॥",
+      "transliteration": "apyēvaṁ tu bhavēt puṣpaṁ phalēnānanubandhi yat।\nphalaṁ cāpi bhavēt kiñcidyasya puṣpaṁ na pūrvajam ॥4॥\nna tvariṣṭasya jātasya nāśō'sti maraṇādr̥tē।\nmaraṇaṁ cāpi tannāsti yannāriṣṭapuraḥsaram॥5॥",
+      "transliteration_generated": false,
+      "english": "The flower may sometimes be devoid of fruits and sometimes even the fruits may be produced without being preceded by flowers. But once an arishta manifests, it doesn't depart without ensuing in death. Conversely, death can not occur without earlier manifestation of arishta.",
+      "english_source": "carakaonline",
+      "english_alt": "As there are cases where the blossom is not followed by the fruit, so there are cases where the fruit is not preceded by the blossom.\n\nThe appearance of fatal symptoms never ends except in death and there is no death which is not preceded by the appearance of fatal symptoms.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4-5"
+        ],
+        "wisdomlib": [
+          "4",
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "indriyasthana_ch02_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Importance of Arishta (fatal signs)",
+      "sanskrit": "मिथ्यादृष्टमरिष्टाभमनरिष्टमजानता।\nअरिष्टं वाऽप्यसम्बुद्धमेतत् प्रज्ञापराधजम्॥६॥",
+      "transliteration": "mithyādr̥ṣṭamariṣṭābhamanariṣṭamajānatā।\nariṣṭaṁ vā'pyasambuddhamētat prajñāparādhajam॥6॥",
+      "transliteration_generated": false,
+      "english": "An ignorant person may sometimes wrongly perceive symptoms presenting in an individual as arishta lakshana and sometimes he may even not recognize the arishta lakshana presenting in an individual, all this is the result of intellectual errors.",
+      "english_source": "carakaonline",
+      "english_alt": "The ignorant are deluded into mistaking for fatal symptoms what are not such, and the really fatal symptoms go unrecognised by them. This is the result of delusive knowledge.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "indriyasthana_ch02_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Importance of Arishta (fatal signs)",
+      "sanskrit": "सम्बोधनार्थं तु लिङ्गैर्मरणपूर्वजैः।\nपुष्पितानुपदेक्ष्यामो नरान् बहुविधैर्बहून् ॥७॥",
+      "transliteration": "jñānasambōdhanārthaṁ tu liṅgairmaraṇapūrvajaiḥ।\npuṣpitānupadēkṣyāmō narān bahuvidhairbahūn ॥7॥",
+      "transliteration_generated": false,
+      "english": "To expound the knowledge about various premonitory symptoms preceding death as indicative of its imminence, we now illustrate the various kinds of such presentations in persons.",
+      "english_source": "carakaonline",
+      "english_alt": "This chapter on the blossoming of fatal symptoms of various kinds in various men is expounded in order to impart the right knowledge of prognosis by means of the fatal symptoms manifesting before death.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "indriyasthana_ch02_v008-016",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 16,
+      "verse_label": "8-16",
+      "section": "Fatal signs related to body odor",
+      "sanskrit": "नानापुष्पोपमो गन्धो यस्य भाति दिवानिशम्।\nपुष्पितस्य वनस्येव नानाद्रुमलतावतः॥८॥\nतमाहुः पुष्पितं धीरा नरं मरणलक्षणैः।\nस ना संवत्सराद्देहं जहातीति विनिश्चयः॥९॥\nएवमेकैकशः पुष्पैर्यस्य गन्धः समो भवेत्।\nइष्टैर्वा यदि वाऽनिष्टैः स च पुष्पित उच्यते॥१०॥\nसमासेनाशुभान् गन्धानेकत्वेनाथवा पुनः।\nआजिघ्रेद्यस्य गात्रेषु तं विद्यात् पुष्पितं भिषक्॥११॥\nआप्लुतानाप्लुते काये यस्य गन्धाः शुभाशुभाः।\nव्यत्यासेनानिमित्ताः स्युः स च पुष्पित उच्यते॥१२॥\nतद्यथा- चन्दनं कुष्ठं तगरागुरुणी मधु।\nमाल्यं मूत्रपुरीषे च मृतानि कुणपानि च॥१३॥\nये चान्ये विविधात्मानो गन्धा विविधयोनयः।\nतेऽप्यनेनानुमानेन विज्ञेया विकृतिं गताः॥१४॥\nइदं चाप्यतिदेशार्थं लक्षणं गन्धसंश्रयम्।\nवक्ष्यामो यदभिज्ञाय भिषङ्मरणमादिशेत्॥१५॥\nवियोनिर्विदुरो गन्धो यस्य गात्रेषु जायते।\nइष्टो वा यदि वाऽनिष्टो न स जीवति तां समाम्॥१६॥\nएतावद्गन्धविज्ञानं,...।१७।",
+      "transliteration": "nānāpuṣpōpamō gandhō yasya bhāti divāniśam।\npuṣpitasya vanasyēva nānādrumalatāvataḥ॥8॥\ntamāhuḥ puṣpitaṁ dhīrā naraṁ maraṇalakṣaṇaiḥ।\nsa nā saṁvatsarāddēhaṁ jahātīti viniścayaḥ॥9॥\nēvamēkaikaśaḥ puṣpairyasya gandhaḥ samō bhavēt।\niṣṭairvā yadi vā'niṣṭaiḥ sa ca puṣpita ucyatē॥10॥\nsamāsēnāśubhān gandhānēkatvēnāthavā punaḥ।\nājighrēdyasya gātrēṣu taṁ vidyāt puṣpitaṁ bhiṣak॥11॥\nāplutānāplutē kāyē yasya gandhāḥ śubhāśubhāḥ।\nvyatyāsēnānimittāḥ syuḥ sa ca puṣpita ucyatē॥12॥\ntadyathā- candanaṁ kuṣṭhaṁ tagarāguruṇī madhu।\nmālyaṁ mūtrapurīṣē ca mr̥tāni kuṇapāni ca॥13॥\nyē cānyē vividhātmānō gandhā vividhayōnayaḥ।\ntē'pyanēnānumānēna vijñēyā vikr̥tiṁ gatāḥ॥14॥\nidaṁ cāpyatidēśārthaṁ lakṣaṇaṁ gandhasaṁśrayam।\nvakṣyāmō yadabhijñāya bhiṣaṅmaraṇamādiśēt॥15॥\nviyōnirvidurō gandhō yasya gātrēṣu jāyatē।\niṣṭō vā yadi vā'niṣṭō na sa jīvati tāṁ samām॥16॥\nētāvadgandhavijñānaṁ,...।17।",
+      "transliteration_generated": false,
+      "english": "One who emits the fragrance of several flowers or that of wood from various kinds of creepers and bushes - all blooming with flowers, from his body day and night is called pushpita, and is indicative of forth coming death. Such a person is sure to die within a year.\nA person who emits various repulsive odors collectively and simultaneously is also called pushpita. A person who stinks when his body is covered with perfumed liniment or ointment and gives off a fragrant smell without any such liniment application and without any appreciable cause is also called pushpita. The smell of Chandana (Santalum album Linn.), Kushtha (Saussurea lappa G. B. Clarke), Tagara (Valeriana wallichi DC.), Aguru (Aquilaria agallocha Roxb.), honey, garland, urine, feces, dead body and any other such smell emitted by person is considered premonitory symptom by inference.\nWe shall further discuss the premonitory symptoms based on various odors in order to facilitate the physician's knowledge by which he can predict death. The individual whose body emits pleasant or unpleasant smell continuously without any appreciable cause cannot survive for more than a year. This is all about premonitory symptoms based on the smell emitted by the body of the individual.",
+      "english_source": "carakaonline",
+      "english_alt": "That man is regarded by the wise as manifesting fatal symptoms, who exudes, day and night, smells resembling those of various flowers in a forest abounding in various trees and creepers, bursting into bloom. Such a man is certain to die before a year.\n\nSimilarly, that man is said to show fatal symptoms who exudes a smell resembling that of any flower, be it pleasant or unpleasant.\n\nA man whose body exudes a mixture of unpleasant smells, or a single unpleasant smell, is to be regarded by the physician, as one showing fatal prognostic symptoms\n\nHe whose body exudes unpleasant smell after smearing himself with fragrant articles, or fragrant smell when he is not thus smeared, in an abnormal manner without any recognisable cause, is to be regarded as showing fatal prognost;c symptoms.\n\nThese are:-sandal, costus, Indian valerian, eagle-wood, honey and flower-garland, feces and urine, dead and putrified smells.\n\nAnd many other odors derived from various sources should be recognised by the use of discretion, in their abnormal or unnatural conditons.\n\nThis we explain, in order to cover the entire field of the symptoms of smells, knowing which the physician should recognise the fatal prognosis.\n\nThe man, whose body exudes a pleasant or unpleasant smell constantly without any recognisable cause, dies before a year. This much about the science of prognosis with reference to smell",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8-16"
+        ],
+        "wisdomlib": [
+          "8-9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 201
+    },
+    {
+      "passage_id": "indriyasthana_ch02_v017-022",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 22,
+      "verse_label": "17-22",
+      "section": "Fatal signs related to sense of taste",
+      "sanskrit": "...रसज्ञानमतः परम्।\nआतुराणां शरीरेषु वक्ष्यते विधिपूर्वकम्॥१७॥\nयो रसः प्रकृतिस्थानां नराणां देहसम्भवः।\nस एषां चरमे काले विकारं भजते द्वयम्॥१८॥\nकश्चिदेवास्यवैरस्यमत्यर्थमुपपद्यते।\nस्वादुत्वमपरश्चापि विपुलं भजते रसः॥१९॥\nतमनेनानुमानेन विद्याद्विकृतिमागतम्।\nमनुष्यो हि मनुष्यस्य कथं रसमवाप्नुयात्॥२०॥\nमक्षिकाश्चैव यूकाश्च दंशाश्च मशकैः सह।\nविरसादपसर्पन्ति जन्तोः कायान्मुमूर्षतः॥२१॥\nअत्यर्थरसिकं कायं कालपक्वस्य मक्षिकाः।\nअपि स्नातानुलिप्तस्य भृशमायान्ति सर्वशः॥२२॥",
+      "transliteration": "...rasajñānamataḥ param।\nāturāṇāṁ śarīrēṣu vakṣyatē vidhipūrvakam॥17॥\nyō rasaḥ prakr̥tisthānāṁ narāṇāṁ dēhasambhavaḥ।\nsa ēṣāṁ caramē kālē vikāraṁ bhajatē dvayam॥18॥\nkaścidēvāsyavairasyamatyarthamupapadyatē।\nsvādutvamaparaścāpi vipulaṁ bhajatē rasaḥ॥19॥\ntamanēnānumānēna vidyādvikr̥timāgatam।\nmanuṣyō hi manuṣyasya kathaṁ rasamavāpnuyāt॥20॥\nmakṣikāścaiva yūkāśca daṁśāśca maśakaiḥ saha।\nvirasādapasarpanti jantōḥ kāyānmumūrṣataḥ॥21॥\natyartharasikaṁ kāyaṁ kālapakvasya makṣikāḥ।\napi snātānuliptasya bhr̥śamāyānti sarvaśaḥ॥22॥",
+      "transliteration_generated": false,
+      "english": "We shall now describe the various tastes expressed by the patient, which indicate imminent death of the person. The normal taste by human beings undergoes two types of modifications in case of impending death i.e. either the person develops excessive distaste or his body develops excessive sweetness. These modifications of taste can only be inferred as a person cannot have direct perception of taste of a person's body.\nFlies, lice, wasps and mosquitoes start departing from the body of a moribund person in case of excessive distaste, while flies repeatedly surround the body in case of excessive sweet taste of a moribund person, even after the person has taken bath and applied unguent all over his body.",
+      "english_source": "carakaonline",
+      "english_alt": "Henceforth, the science of prognosis with reference to the body-taste of patients is systematically expounded.\n\nThat taste which is natural to men in their healthy condition undergoes two binds of morbid change at the time of death.\n\nIn some it changes into a morbid taste in the mouth at death, while in others it changes into an extremely sweet taste.\n\nSuch a change has to be recognised only by inference. For, how can a man ascertain the taste of another's body or his mouth?\n\nFlies, lice, wasps and mosquitoes get repelled and turn away from the bad taste of the body of the man about to die.\n\nWhile the bees etc., hover over a man about to die, who is full of a sweet taste though he may have bathed and smeared himself with sandal paste.\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17-22"
+        ],
+        "wisdomlib": [
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 117
+    },
+    {
+      "passage_id": "indriyasthana_ch02_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nसामान्येन मयोक्तानि लिङ्गानि रसगन्धयोः।\nपुष्पितस्य नरस्यैतत्फलं मरणमादिशेत्॥२३॥",
+      "transliteration": "tatra ślōkaḥ-\nsāmānyēna mayōktāni liṅgāni rasagandhayōḥ।\npuṣpitasya narasyaitatphalaṁ maraṇamādiśēt॥23॥",
+      "transliteration_generated": false,
+      "english": "Symptoms of impending death of pushpita persons relating to the general variations in the taste and smell of individuals has been described here. Such symptoms lead to the death of the person.",
+      "english_source": "carakaonline",
+      "english_alt": "The symptoms of taste and smell have been described by me, in general, with reference to the person in whom fatal prognostic symptoms have blossomed. The result of these must be judged to be death",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.47,
+      "notes": [],
+      "word_count": 32
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "2",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Sensorial Prognosis in the treatise compiled by Agnivesha and revised by Caraka, the second chapter entitled\n\"The Sensorial [i.e., indriya] prognosis from the Blossoming of Symptoms [i.e., pushpitaka]\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 8,
+    "verses": 23,
+    "both_english": 8,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 8,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 509,
+    "words_english_alt": 566
+  }
+}

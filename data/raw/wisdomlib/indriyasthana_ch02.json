@@ -5,7 +5,7 @@
   "chapter_number": 2,
   "chapter_title": "The blossoming of prognostic symptoms (pushpitaka)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083012.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -79,7 +79,7 @@
     },
     {
       "verse_number": "8-9",
-      "text": "That man is regarded by the wise as manifesting fatal symptoms, who exudes, day and night, smells resembling those of various flowers in a forest abounding in various trees and creepers, bursting into bloom. Such a man is certain to die before a year.\n10 Similarly, that man is said to show fatal symptoms who exudes a smell resembling that of any flower, be it pleasant or unpleasant.",
+      "text": "That man is regarded by the wise as manifesting fatal symptoms, who exudes, day and night, smells resembling those of various flowers in a forest abounding in various trees and creepers, bursting into bloom. Such a man is certain to die before a year.",
       "section": "Fatal prognostic odors",
       "verse_start": 8,
       "verse_end": 9,
@@ -88,11 +88,31 @@
       "verse_uncertain": false
     },
     {
+      "verse_number": "10",
+      "text": "Similarly, that man is said to show fatal symptoms who exudes a smell resembling that of any flower, be it pleasant or unpleasant.",
+      "section": "Fatal prognostic odors",
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
       "verse_number": "11",
-      "text": "A man whose body exudes a mixture of unpleasant smells, or a single unpleasant smell, is to be regarded by the physician, as one showing fatal prognostic symptoms\n12 He whose body exudes unpleasant smell after smearing himself with fragrant articles, or fragrant smell when he is not thus smeared, in an abnormal manner without any recognisable cause, is to be regarded as showing fatal prognost;c symptoms.",
+      "text": "A man whose body exudes a mixture of unpleasant smells, or a single unpleasant smell, is to be regarded by the physician, as one showing fatal prognostic symptoms",
       "section": "Fatal prognostic odors",
       "verse_start": 11,
       "verse_end": 11,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "12",
+      "text": "He whose body exudes unpleasant smell after smearing himself with fragrant articles, or fragrant smell when he is not thus smeared, in an abnormal manner without any recognisable cause, is to be regarded as showing fatal prognost;c symptoms.",
+      "section": "Fatal prognostic odors",
+      "verse_start": 12,
+      "verse_end": 12,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -179,10 +199,20 @@
     },
     {
       "verse_number": "21",
-      "text": "Flies, lice, wasps and mosquitoes get repelled and turn away from the bad taste of the body of the man about to die.\n22 While the bees etc., hover over a man about to die, who is full of a sweet taste though he may have bathed and smeared himself with sandal paste.\nHere is the recapitulatory verse-",
+      "text": "Flies, lice, wasps and mosquitoes get repelled and turn away from the bad taste of the body of the man about to die.",
       "section": "Fatal prognostic tastes",
       "verse_start": 21,
       "verse_end": 21,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "22",
+      "text": "While the bees etc., hover over a man about to die, who is full of a sweet taste though he may have bathed and smeared himself with sandal paste.\nHere is the recapitulatory verse-",
+      "section": "Fatal prognostic tastes",
+      "verse_start": 22,
+      "verse_end": 22,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -208,14 +238,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 20,
-  "word_count": 604,
+  "total_verses": 23,
+  "word_count": 601,
   "pages": [
     {
       "page": "-",
       "title": "The blossoming of prognostic symptoms (pushpitaka)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083012.html",
-      "verses": 20
+      "verses": 23
     }
   ]
 }

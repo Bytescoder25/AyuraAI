@@ -1,0 +1,728 @@
+{
+  "sthana": "Nidanasthana",
+  "sthana_number": 2,
+  "chapter_number": 7,
+  "chapter_slug": "nidanasthana_ch07",
+  "chapter_title_english": "Diagnosis and etiopathogenesis of psychosis disorders",
+  "chapter_title_english_alt": "The Pathology of Insanity (unmada-nidana)",
+  "chapter_title_sanskrit": "Unmada Nidana Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Nidana_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629261.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Pathology of Insanity (unmada-nidana)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629261.html",
+        "verses": 28
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "nidanasthana_ch07_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथात उन्मादनिदानं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athāta unmādanidānaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Unmada Nidana\" (Diagnosis and etiopathogenesis of psychosis disorders). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound \"The Pathology of Insanity (unmada-nidana)\".\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 18
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Five types of unmada",
+      "sanskrit": "इह खलु पञ्चोन्मादा भवन्ति।\nतद्यथा- वातपित्तकफसन्निपातागन्तुनिमित्ताः॥३॥",
+      "transliteration": "iha khalu pañcōnmādā bhavanti।\ntadyathā- vātapittakaphasannipātāgantunimittāḥ॥3॥",
+      "transliteration_generated": false,
+      "english": "There are five types of unmada such as those caused due to the three doshas, sannipata (simultaneous vitiation of the three doshas), and exogenous causes.",
+      "english_source": "carakaonline",
+      "english_alt": "There are five kinds insanity (unmada). They are due respectively to Vata, Pitta, Kapha, to all the three humors combined and to extraneous causes.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Individuals prone to unmada",
+      "sanskrit": "तत्र दोषनिमित्ताश्चत्वारः पुरुषाणामेवंविधानां क्षिप्रमभिनिर्वर्तन्ते; तद्यथा- भीरूणामुपक्लिष्टसत्त्वानामुत्सन्नदोषाणां समलविकृतोपहितान्यनुचितान्याहारजातानि वैषम्ययुक्तेनोपयोगविधिनोपयुञ्जानानां तन्त्रप्रयोगमपि विषममाचरतामन्याश्च शरीरचेष्टा विषमाः समाचरतामत्युपक्षीणदेहानां व्याधिवेगसमुद्भ्रमितानामुपहतमनसां वा कामक्रोधलोभहर्षभयमोहायासशोकचिन्तोद्वेगादिभिर्भूयोऽभिघाताभ्याहतानां वा मनस्युपहते बुद्धौ च प्रचलितायामभ्युदीर्णा दोषाः प्रकुपिता हृदयमुपसृत्य मनोवहानि स्रोतांस्यावृत्य जनयन्त्युन्मादम्॥४॥",
+      "transliteration": "tatra dōṣanimittāścatvāraḥ puruṣāṇāmēvaṁvidhānāṁ kṣipramabhinirvartantē; tadyathā- bhīrūṇāmupakliṣṭasattvānāmutsannadōṣāṇāṁsamalavikr̥tōpahitānyanucitānyāhārajātāni vaiṣamyayuktēnōpayōgavidhinōpayuñjānānāṁ tantraprayōgamapi viṣamamācaratāmanyāśca śarīracēṣṭā viṣamāḥsamācaratāmatyupakṣīṇadēhānāṁ vyādhivēgasamudbhramitānāmupahatamanasāṁ vākāmakrōdhalōbhaharṣabhayamōhāyāsaśōkacintōdvēgādibhirbhūyō'bhighātābhyāhatānāṁ vā manasyupahatē buddhau ca pracalitāyāmabhyudīrṇā dōṣāḥprakupitā hr̥dayamupasr̥tya manōvahāni srōtāṁsyāvr̥tya janayantyunmādam॥4॥\nTatra doṣanimitta scatvarah puruShANAm evaMvidhAnAM KShipramabhinirvartante; tadyathA ---bhIrUNAmupakliShTasattvAnAmutsannadoShANAMsamalavikRutopahitAnyanucitAnyAhArajAtAnivaiShamyayuktenopayogavidhinopayu~jjAnAnAM tantraprayogamapi viShamamAcaratAmanyAshcaharIraceShTA viShamAHsamAcaratA matyupakShINadehAnAM vyAdhivegasamudbhramitAn AmupahatamanasAMvA kAmakrodhalobhaharShabhayamohAy AsashokacintodvegAdibhirbhUyo~abhighAt AbhyAhatAnAM vA manasyupahate",
+      "transliteration_generated": false,
+      "english": "This verse describes the qualities of a person prone to getting afflicted with unmada, as well as the conditions that are conducive to the affliction of the disease:\nFour types of doshika unmada quickly manifest in individuals who are fearful, confused and complicated, who do not know societal rules and norms, and who lead erratic lifestyles and dietary habits (unclean, unwholesome, untimely eating habits, as well as neglecting any prescribed dietetic rules). Doshas in such individuals are in a volatile state and are prone to getting vitiated.\nResorting to specific lifestyle activities that are not conducive to good health, especially when\nthe body is exceedingly weak & cachexic;\nthe person is ailing from various diseases;\nthe mind is afflicted repeatedly by desires, anger, greed, excitement, fear, attachment, exertion, anxiety and grief; and\nthe person is subjected to excessive mental trauma / physical assault.\nSuch individuals often get afflicted with subclinical mental disorders, leading to unstable intellect because of volatile doshas. When the seat of consciousness, wisdom, and the system that regulates mental activities are badly affected, then all these factors lead to the manifestation of unmada.",
+      "english_source": "carakaonline",
+      "english_alt": "Of these five, the four which arise from the morbidity of humors, develop most readily in men of the following description viz., the fainthearted, those suffering from mental shock, the humor-ridden, those who make use, in a manner forbidden by the dietetic rules, of improper dietary articles, which are unclean and ill-prepared; those who abuse the general rules of healthful living, as also those resorting to other kinds of wrongful bodily activity; those who are exceedingly wasted in body; those who are crazed with the severity of disease, or those whose minds have been im paired by the attacks of lust, anger, greed, excitement, fear, infatuation, fatigue, grief, anxiety, regret and the like, and also those that are injured by trauma. In such persons the mind, having been impaired and the understands g unsettled, the exacerbated humor, getting further provoked reaching the heart (the brain) and blocking the channels of sensory communication, brings about insanity (unmada).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 186
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Types of cognitive distortions",
+      "sanskrit": "उन्मादं पुनर्मनोबुद्धिसञ्ज्ञाज्ञानस्मृतिभक्तिशीलचेष्टाचारविभ्रमंविद्यात्॥५॥",
+      "transliteration": "unmādaṁ punarmanōbuddhisañjñājñānasmr̥tibhaktiśīlacēṣṭācāravibhramaṁ vidyāt॥5॥",
+      "transliteration_generated": false,
+      "english": "unmada is again defined as cognitive distortion pertaining to mind, intellect, consciousness, knowledge, memory, desire, attitude, activities and behavior.",
+      "english_source": "carakaonline",
+      "english_alt": "Insanity (unmada) is to be known as the unsettled condition of the mind, understanding, consciousness, perception, memory, inclination, character behaviour and conduct.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Premonitory symptoms",
+      "sanskrit": "तस्येमानि पूर्वरूपाणि; तद्यथा- शिरसः शून्यता, चक्षुषोराकुलता, स्वनः कर्णयोः, उच्छ्वासस्याधिक्यम्, आस्यसंस्रवणम्, अनन्नाभिलाषारोचकाविपाकाः, हृद्ग्रहः, ध्यानायाससम्मोहोद्वेगाश्चास्थाने, सततं लोमहर्षः,\nज्वरश्चाभीक्ष्णम् उन्मत्तचित्तत्वम्, उदर्दित्वम् अर्दिताकृतिकरणं च व्याधेः, स्वप्ने चाभीक्ष्णं दर्शनं भ्रान्तचलितानवस्थितानां रूपाणामप्रशस्तानां\nच तिलपीडकचक्राधिरोहणं वातकुण्डलिकाभिश्चोन्मथनं निमज्जनं च कलुषाणामम्भसामावर्ते चक्षुषोश्चापसर्पणमिति(दोषनिमित्तानामुन्मादानां पूर्वरूपाणि भवन्ति)॥६॥",
+      "transliteration": "tasyēmāni pūrvarūpāṇi; tadyathā- śirasaḥ śūnyatā, cakṣuṣōrākulatā, svanaḥ karṇayōḥ, ucchvāsasyādhikyam, āsyasaṁsravaṇam, anannābhilāṣārōcakāvipākāḥ,hr̥dgrahaḥ, dhyānāyāsasammōhōdvēgāścāsthānē, satataṁ lōmaharṣaḥ, jvaraścābhīkṣṇam, unmattacittatvam, udarditvam, arditākr̥tikaraṇaṁ ca vyādhēḥ, svapnēcābhīkṣṇaṁ darśanaṁ bhrāntacalitānavasthitānāṁ rūpāṇāmapraśastānāṁ ca tilapīḍakacakrādhirōhaṇaṁ vātakuṇḍalikābhiścōnmathanaṁ nimajjanaṁ cakaluṣāṇāmambhasāmāvartē cakṣuṣōścāpasarpaṇamiti (dōṣanimittānāmunmādānāṁ pūrvarūpāṇi bhavanti)॥6॥",
+      "transliteration_generated": false,
+      "english": "Following are the premonitory symptoms of unmada:\nBlankness of thought,\nRestless eyes,\nTinnitus,\nProlonged exhalation,\nHyper-salivation,\nDisinclination towards food associated with anorexia and indigestion,\nFeeling of tightness in cardiac region,\nUncalled for attention, fatigue, confusion and panic,\nContinuous horripilation,\nFrequent fever,\nInsanity,\nErythematous rashes over the body,\nDistorted faces (as in Bell's palsy or facial paralysis)\nDreams with the following recurrent themes--\nTerrifying & inauspicious objects that are wandering, moving and unstable;\nRiding over the wheel of an oil press;\nBeing churned by whirl-winds;\nSinking in dirty whirl-pools; and\nDistortion of eyes.\nThese are the pre-monitory symptoms of unmada caused by the vitiation of doshas.",
+      "english_source": "carakaonline",
+      "english_alt": "These are its premonitory symptoms-viz., feeling of voidness in the head, restlessness of the eyes, noises in the ears, hurried respiration, dribbling of the mouth, inappetence, anorexia, misdigestion, cardiac spasm, misplaced mental absorption, fatigue, infatuation and anxiety, constant horripilation, frequent pyrexia, intoxicated condition of the mind, pain in the upper half of the body, the appearance of the features presented in facial paralysis, and the frequent seeing in dreams of roving, moving, unstable and inauspicious forms, or oneself sitting mounted on the wheel of the oil-press, or being churned as it were by whirl-winds, or the sinking of oneself in whirlpools of tinged waters and the retraction of the eye-balls-these are the premonitory symptoms of the insanity (unmada) induced by the provocation of the morbid humors.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 105
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Specific features of vatika type unmada",
+      "sanskrit": "ततोऽनन्तरमेवमुन्मादाभिनिर्वृत्तिरेव। तत्रेदमुन्मादविशेषविज्ञानं भवति; तद्यथा- परिसरणमजस्रम्, अक्षिभ्रुवौष्ठांसहन्वग्रहस्तपादाङ्गविक्षेपणमकस्मात्,सततमनियतानां च\nगिरामुत्सर्गः, फेनागमनमास्यात्, अभीक्ष्णं स्मितहसितनृत्यगीतवादित्रसम्प्रयोगाश्चास्थाने, वीणावंशशङ्खशम्यातालशब्दानुकरणमसाम्ना, यानमयानैः, अलङ्करणमनलङ्कारिकैर्द्रव्यैः, लोभश्चाभ्यवहार्येष्वलब्धेषु, लब्धेषु चावमानस्तीव्रमात्सर्यं च, कार्श्यं, पारुष्यम्, उत्पिण्डितारुणाक्षता वातोपशयविपर्यासादनुपशयता च; इति वातोन्मादलिङ्गानि भवन्ति(१);\nअमर्षः, क्रोधः, संरम्भश्चास्थाने, शस्त्रलोष्ट्रकशाकाष्ठमुष्टिभिरभिहननं स्वेषां परेषां वा, अभिद्रवणं, प्रच्छायशीतोदकान्नाभिलाषः, सन्तापश्चातिवेलं, ताम्रहरितहारिद्रसंरब्धाक्षता, पित्तोपशयविपर्यासादनुपशयता च; इति पित्तोन्मादलिङ्गानि\nभवन्ति(२);\nस्थानमेकदेशे, तूष्णीम्भावः, अल्पशश्चङ्क्रमणं, लालाशिङ्घाणकस्रवणम्,\nअनन्नाभिलाषः,रहस्कामता, स्वप्ननित्यता, शौचद्वेषः, बीभत्सत्वं, श्वयथुरानने, शुक्लस्तिमितमलोपदिग्धाक्षत्वं,\nश्लेष्मोपशयविपर्यासादनुपशयता च; इति श्लेष्मोन्मादलिङ्गानि\nभवन्ति(३);त्रिदोषलिङ्गसन्निपाते तु सान्निपातिकं विद्यात्; तमसाध्यमाचक्षते कुशलाः॥७॥",
+      "transliteration": "tatō'nantaramēvamunmādābhinirvr̥ttirēva।\ntatrēdamunmādaviśēṣavijñānaṁ bhavati; tadyathā- parisaraṇamajasram, akṣibhruvauṣṭhāṁsahanvagrahastapādāṅgavikṣēpaṇamakasmāt, satatamaniyatānāṁca girāmutsargaḥ, phēnāgamanamāsyāt, abhīkṣṇaṁ smitahasitanr̥tyagītavāditrasamprayōgāścāsthānē, vīṇāvaṁśaśaṅkhaśamyātālaśabdānukaraṇamasāmnā,yānamayānaiḥ, alaṅkaraṇamanalaṅkārikairdravyaiḥ, lōbhaścābhyavahāryēṣvalabdhēṣu, labdhēṣu cāvamānastīvramātsaryaṁ ca, kārśyaṁ, pāruṣyam,utpiṇḍitāruṇākṣatā, vātōpaśayaviparyāsādanupaśayatā ca; iti vātōnmādaliṅgāni bhavanti(1);\namarṣaḥ, krōdhaḥ, saṁrambhaścāsthānē, śastralōṣṭrakaśākāṣṭhamuṣṭibhirabhihananaṁ svēṣāṁ parēṣāṁ vā, abhidravaṇaṁ, pracchāyaśītōdakānnābhilāṣaḥ,santāpaścātivēlaṁ, tāmraharitahāridrasaṁrabdhākṣatā, pittōpaśayaviparyāsādanupaśayatā ca; iti pittōnmādaliṅgāni bhavanti(2);\nsthānamēkadēśē, tūṣṇīmbhāvaḥ, alpaśaścaṅkramaṇaṁ, lālāśiṅghāṇakasravaṇam, anannābhilāṣaḥ, rahaskāmatā, bībhatsatvaṁ, śaucadvēṣaḥ, svapnanityatā,śvayathurānanē, śuklastimitamalōpadigdhākṣatvaṁ, ślēṣmōpaśayaviparyāsādanupaśayatā ca; iti ślēṣmōnmādaliṅgāni bhavanti(3);\ntridōṣaliṅgasannipātē tu sānnipātikaṁ vidyāt; tamasādhyamācakṣatē kuśalāḥ॥7॥",
+      "transliteration_generated": false,
+      "english": "After the above stage, unmada manifests. The distinctive features of vatika type of unmada are as follows:\nConstant wandering\nSudden spasm of eyes, eyebrows, lips, jaws, and irregular movements of shoulder, fore-arms and legs;\nContinuous, irrelevant and incoherent speech;\nFrothing from the mouth;\nFrequent smiling, laughing, dancing, singing and playing musical instruments in inappropriate situations;\nLoudly imitating the sounds of lute, flute, conch, samya (cymbal played by right hand), and tala (cymbal played by left hand);\nRiding phantom vehicles;\nAdoration of self by false ornaments;\nCraving for food articles that are not available;\nDisgust and hatred for food articles that are readily available.\nEmaciation and roughness;\nProtruding dusky red eyes;\nAggravation by vata-provoking factors; and\nPacification by factors which are opposite to vata\nThese are the features of vatika type of unmada.\n\nIntolerance, anger and excitement at inappropriate occasions;\nInflicting injury on self or on others by weapons, brickbats, whips, sticks and fist.\nRunning around\nDesire for shade, cold water and food having cooling effect;\nProlonged anguish;\nFerocious eyes with coppery, green or yellow color;\nAggravation of the signs and symptoms by pitta provoking factors\nPacification by factors which are opposite to pitta\nare the features of paittika type of unmada.\n\nPrefers to live at one place (doesn't move/ immobility)\nMeek and mum, prefers not to speak;\nExcessive salivation and nasal secretions;\nDisinclination for food\nPrefers loneliness\nFrightening appearance;\nAversion for cleanliness;\nAlways drowsy;\nEdematous face;\nWhite and timid eyes full of dirt;\nAggravation of the signs & symptoms by kapha provoking factors\nPacification by factors which are opposite to kapha\nThese are the features of kaphaja type of unmada.\nFeatures of sannipatika type unmada:\nIn the unmada caused by the combined vitiation of all the three doshas, all the symptoms mentioned above are simultaneously manifested. This type of unmada is considered to be incurable.",
+      "english_source": "carakaonline",
+      "english_alt": "Immediately after these indications, insanity (unmada) manifests itself. The signs and symptoms of the different types of insanity are as follows:-constant wandering, meaningless jerking of the eyes, eye-brows, lips, shoulders, jaws, foreparts of the arms and feet and other body-parts; talking interminably and incoherently; the flowing of froth from the mouth, continuous and inopportune smiling, laughing, dancing, singing and placing on instruments; giving loud imitations of the sounds of the lute, flute, conch and cymbals of the left and the right hand, trying to ride on mounts not in vogue, adorning oneself with queer and un-ornamental objects; hankering after unobtainable viands, and actual contempt or extreme niggardliness for those in actual possession; emaciation and roughness of the body and swelling and redness of the eyes, nou-homologation to the things that are non-alleviative of Vata-these are the symptoms of insanity (unmada) of the Vata type.\n\nIrritability anger and excitement in the wrong place, striking oneself or others with weapons, brickbats, whips, sticks and with fists; running about; craving for shade, cold water and food; prolonged attacks of anguish; coppery, green, yellow and furious look of the eyes, and non homologation to the things that are non-alleviative of Pitta-these are the symptoms of the Pitta type of insanity (unmada).\n\nBeing rooted to one spot, silence little disposition for movement dribbling of saliva or nasal discharge. disinclination for food, love of solitude, offensiveness, aversion to cleanliness, constant somnolence, edema of the face, whiteness, fixity and covering of mucus-discharge of the eyes and non-homologation to the things that are non-alleviative of Kapha-these are the symptoms of the Kapha type of insanity.\n\nThat form of the insanity which manifests the symptoms of all the three morbid humors is to be known as the insanity of the tri-discordance-type. The experts declare that such insanity is incurable",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7-1",
+          "7-2",
+          "7-3"
+        ],
+        "wisdomlib": [
+          "7-1",
+          "7-2",
+          "7-3",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 305
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Management of unmada",
+      "sanskrit": "साध्यानां तु त्रयाणां साधनानि- स्नेहस्वेदवमन विरेचनास्थापनानुवासनोपशमन नस्तःकर्मधूमधूपनाञ्जनावपीड प्रधमनाभ्यङ्गप्रदेह परिषेकानुलेपनवधबन्धनावरोधन वित्रासनविस्मापनविस्मारणापतर्पण सिराव्यधनानि, - भोजनविधानं च यथास्वं युक्त्या, यच्चान्यदपि किञ्चिन्निदानविपरीतमौषधं तदपि कार्यं स्यादिति॥८॥",
+      "transliteration": "sādhyānāṁ tu trayāṇāṁ sādhanāni- snēhasvēdavamanavirēcanāsthāpanānuvāsanōpaśamananastaḥkarmadhūmadhūpanāñjanāvapīḍapradhamanābhyaṅgapradēhapariṣēkānulēpanavadhabandhanāvarōdhana-vitrāsanavismāpanavismāraṇāpatarpaṇasirāvyadhanāni, bhōjanavidhānaṁ ca yathāsvaṁ yuktyā, yaccānyadapi kiñcinnidānaviparītamauṣadhaṁ kāryaṁ tadapisyāditi॥8॥",
+      "transliteration_generated": false,
+      "english": "Modalities of treatment of the three types of curable unmada are:\nOleation, fomentation, emesis, purgation, asthapana enema, anuvasana enema\nAlleviation therapies\nNasal medication, smoking, fumigation, collyrium, avapida and pradhamana types of nasal medication\nMassage, ointment, affusion, and unction\nAssaulting at times, tying, solitary confinement, frightening, and inducing shock\nDepleting therapies and venesection.\nSuitable diets should be given according to the requirement of the patient. Such other therapies as would work against the causative factors of the disease should also be given.",
+      "english_source": "carakaonline",
+      "english_alt": "Of the other three which are curable the following constitute the therapeutic measures:-oleation, sudation, emesis, purgation, corrective and unctuous enemata sedation, errhination inhalation, fumigation, eye-salves, nasal medications, insufflations inunctions, application, affusions, besmearing, shock-therapy, intimidating the patient with threat of death chaining and confinement, frightening, inducing astonishment and forgetful ness, depletion and venesection, skilful regimen of diet according to indication and other suitable measures antagonistic to the nature of etiological factors.\nHere is a verse again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 81
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Management of unmada",
+      "sanskrit": "भवति चात्र-\nउन्मादान् दोषजान् साध्यान् साधयेद्भिषगुत्तमः।\nअनेन विधियुक्तेन कर्मणा यत् प्रकीर्तितम्॥९॥",
+      "transliteration": "bhavati cātra-\nunmādān dōṣajān sādhyān sādhayēdbhiṣaguttamaḥ।\nanēna vidhiyuktēna karmaṇā yat prakīrtitam॥9॥",
+      "transliteration_generated": false,
+      "english": "Thus it is said:\nA competent physician should selectively employ the above-mentioned therapies to treat the curable types of unmada caused by the vitiation of doshas as per the fundamental principles of the prescribed therapy.",
+      "english_source": "carakaonline",
+      "english_alt": "The expert physician should treat the curable types of insanity (unmada) which are born of morbid humors, by the therapeutic method herein described.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Exogenous unmada",
+      "sanskrit": "यस्तु दोषनिमित्तेभ्य उन्मादेभ्यः समुत्थानपूर्वरूपलिङ्गवेदनोपशयविशेषसमन्वितो भवत्युन्मादस्तमागन्तुकमाचक्षते।\nकेचित् पुनः पूर्वकृतं कर्माप्रशस्तमिच्छन्ति तस्य निमित्तम् ।\nतस्य च हेतुः प्रज्ञापराध एवेति भगवान् पुनर्वसुरात्रेयः।\nप्रज्ञापराधाद्ध्ययं देवर्षिपितृगन्धर्वयक्षराक्षसपिशाच गुरुवृद्धसिद्धाचार्यपूज्यानवमत्याहितान्याचरति, अन्यद्वा किञ्चिदेवंविधं कर्माप्रशस्तमारभते; तमात्मना हतमुपघ्नन्तो देवादयःकुर्वन्त्युन्मत्तम्॥१०॥",
+      "transliteration": "yastu dōṣanimittēbhya unmādēbhyaḥ samutthānapūrvarūpaliṅgavēdanōpaśayaviśēṣasamanvitō bhavatyunmādastamāgantukamācakṣatē।\nkēcit punaḥ pūrvakr̥taṁ karmāpraśastamicchanti tasya nimittam।\ntasya ca hētuḥ prajñāparādha ēvēti bhagavān punarvasurātrēyaḥ।\nprajñāparādhāddhyayaṁ dēvarṣipitr̥gandharvayakṣarākṣasapiśācaguruvr̥ddhasiddhācāryapūjyānavamatyāhitānyācarati, anyadvā kiñcidēvaṁvidhaṁkarmāpraśastamārabhatē; tamātmanā hatamupaghnantō dēvādayaḥ kurvantyunmattam॥10॥",
+      "transliteration_generated": false,
+      "english": "The type of unmada having etiology, premonitory symptoms, signs and symptoms, pain and favorable therapeutics (upashaya) different from those of the types of unmada caused by the vitiation of doshas are known to be of exogenous type. Some scholars hold the view that this type of unmada is caused by the effect of the activities of the past life. Lord Atreya considers intellectual errors as the causative factor of this condition. Due to intellectual errors, the patient disregards the Gods, ascetics, ancestors, gandharvas, yakshas, rakshasas, pishachas, preceptors, elders, teachers and the other respectable ones. He also resorts to undesirable and inauspicious (or blasphemous) activities. The gods etc. cause unmada in him because of his own inauspicious activities.",
+      "english_source": "carakaonline",
+      "english_alt": "That form of insanity (unmada), however, which presents causes, premonitory symptoms, symptoms, pain and homologation, other than those which arise from endogenous humoral discordance is said to be exogenous. Some would have it that such insanity owes its origin to reprehensible actions done in the former existence. The teacher, Atreya Punarvasu, however is of the opinion that in this case, too, the etiological factor is volitional transgression, that a man, by disregarding the gods, seers, manes. Gandharvas, Yakshas, demons, goblins, seniors, elders, adepts, preceptors and worthies, perpetrates undesirable acts or begins similar reprehensible undertakings. Assailing such a man who is mainly his own assailant, the gods and such others render him insane.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 117
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Premonitory symptoms of exogenous unmada",
+      "sanskrit": "तत्र देवादिप्रकोपनिमित्तेनागन्तुकोन्मादेन पुरस्कृतस्येमानि पूर्वरूपाणि भवन्ति; तद्यथा- देवगोब्राह्मणतपस्विनां हिंसारुचित्वं, कोपनत्वं, नृशंसाभिप्रायता,अरतिः ओजोवर्णच्छायाबल वपुषामुपतप्तिः, स्वप्ने च देवादिभिरभिभर्त्सनंप्रवर्तनं चेति; ततोऽनन्तरमुन्मादाभिनिर्वृत्तिः॥११॥",
+      "transliteration": "tatra dēvādiprakōpanimittēnāgantukōnmādēna puraskr̥tasyēmāni pūrvarūpāṇi bhavanti; tadyathā- dēvagōbrāhmaṇatapasvināṁ hiṁsārucitvaṁ, kōpanatvaṁ,nr̥śaṁsābhiprāyatā, aratiḥ, ōjōvarṇacchāyābalavapuṣāmupataptiḥ, svapnē ca dēvādibhirabhibhartsanaṁ pravartanaṁ cēti; tatō'nantaramunmādābhinirvr̥ttiḥ॥11॥",
+      "transliteration_generated": false,
+      "english": "The premonitory symptoms of exogenous unmada are as follows:\nDesire for inflicting injury upon the gods, cows, brahmins and ascetics;\nAnger;\nDesire for inflicting cruel acts, torture, etc. on living beings\nRestlessness\nImpairment of ojas, colour, complexion and physical strength\nAbuse and incitement of the gods etc. in dreams.\nunmada manifests soon after the occurrence of these premonitory symptoms.",
+      "english_source": "carakaonline",
+      "english_alt": "The following are the premonitory symptoms seen in a man wao is heading towards the exogenous type of insanity (unmada), which comes of the displeasure of the gods etc; viz., a liking for causing hurt to the gods, cows, Brahmanas and the ascetics, irascibility, mischief-mongering, apathy, the impairment of the vital essence, complexion, lustre, strength and body, and in dreams being despised by the gods and others and being incited. Thereafter, there occurs the appearance of insanity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 59
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Premonitory symptoms of exogenous unmada",
+      "sanskrit": "तत्रायमुन्मादकराणां भूतानामुन्मादयिष्यतामारम्भविशेषो भवति; तद्यथा- अवलोकयन्तो देवा जनयन्त्युन्मादं,गुरुवृद्धसिद्धमहर्षयोऽभिशपन्तः, पितरो दर्शयन्त: स्पृशन्तो गन्धर्वाः, समाविशन्तो यक्षाः राक्षस्त्वात्मगन्धमाघ्रापयन्तः, पिशाचाः पुनरारुह्य वाहयन्तः॥१२॥",
+      "transliteration": "tatrāyamunmādakarāṇāṁ bhūtānāmunmādayiṣyatāmārambhaviśēṣō bhavati; tadyathā- avalōkayantō dēvā janayantyunmādaṁ,guruvr̥ddhasiddhamaharṣayō'bhiśapantaḥ, pitarō darśayantaḥ, spr̥śantō gandharvāḥ, samāviśantō yakṣāḥ, rākṣasāstvātmagandhamāghrāpayantaḥ, piśācāḥpunarāruhya vāhayantaḥ॥12॥",
+      "transliteration_generated": false,
+      "english": "The various divine entities unleash their wrath on the individual as follows:\nGodly spirits cause devonmada (divine unmada)\nPreceptors, elders, adepts and ascetics cause unmada by their curse\nAncestors by manifesting themselves;\nGandharvas by their touch;\nYakshas by entering the host;\nRakshasas by making the person inhale the odor of their bodies,\nPishachas by seizing and riding the host.",
+      "english_source": "carakaonline",
+      "english_alt": "The following is the manner in which the madness-inducing agencies operate, when wishing to afflict any one with madness. Thus the gods send down madness by a look, the teachers, elders, adepts and the great sages by a curse, the manes by revealing themselves, the Gandharvas by a touch the Yakshas by taking possession, the Rakshasas by letting their body-odors be sniffed, and lastly, the goblins by mounting their victims and riding them.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 59
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Symptoms of exogenous unmada",
+      "sanskrit": "तस्येमानि रूपाणि भवन्ति; तद्यथा- अत्यात्मबलवीर्य पौरुषपराक्रम ग्रहणधारणस्मरणज्ञानवचनविज्ञानानि; अनियतश्चोन्मादकालः॥१३॥",
+      "transliteration": "tasyēmāni rūpāṇi bhavanti; tadyathā- atyātmabalavīryapauruṣaparākramagrahaṇadhāraṇasmaraṇajñānavacanavijñānāni, aniyataścōnmādakālaḥ॥13॥",
+      "transliteration_generated": false,
+      "english": "Characteristics of a patient afflicted with exogenous unmada are:\nUntimely, uncertain and uncalled for manifestations superhuman strength, valor, manliness, enthusiasm, power of understanding and retention, memory, spirituality, logical and scientific knowledge and power of speech.",
+      "english_source": "carakaonline",
+      "english_alt": "These are the symptoms the exogenous type of insanity (unmada), viz. super-human strength, energy capacity, prowess, grasp, retention, memory, understanding, speech and knowledge The time of manifestation of this type of insanity is indeterminate.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Symptoms of exogenous unmada",
+      "sanskrit": "उन्मादयिष्यतामपि खलु देवर्षिपितृगन्धर्वयक्षराक्षसपिशाचानां गुरुवृद्धसिद्धानां वा एष्वन्तरेष्वभिगमनीयाः पुरुषा भवन्ति; तद्यथा- पापस्य कर्मणः समारम्भे, पूर्वकृतस्य वा कर्मणः परिणामकाले,\nएकस्य वा शून्यगृहवासे,चतुष्पथाधिष्ठाने वा, सन्ध्यावेलायामप्रयतभावे वा पर्वसन्धिषु वा मिथुनीभावे, रजस्वलाभिगमने वा विगुणे,नियमव्रतब्रह्मचर्यभङ्गे वा, महाहवे वा, देशकुलपुरविनाशे वा, महाग्रहोपगमने वा, स्त्रिया वा प्रजननकाले, विविधभूताशुभाशुचिस्पर्शने वा, वमनविरेचनरुधिरस्रावे, अशुचेरप्रयतस्य वा चैत्यदेवायतनाभिगमने वा,मांसमधुतिलगुडमद्योच्छिष्टे वा, दिग्वाससि वा, निशि\nनगरनिगमचतुष्पथोपवनश्मशानाघातनाभिगमने वा, द्विजगुरुसुरयतिपूज्याभिधर्षणे वा, धर्माख्यानव्यतिक्रमे वा, अन्यस्य वा कर्मणोऽप्रशस्तस्यारम्भे, इत्यभिघातकाला व्याख्याता भवन्ति॥१४॥",
+      "transliteration": "unmādayiṣyatāmapi khalu dēvarṣipitr̥gandharvayakṣarākṣasapiśācānāṁ guruvr̥ddhasiddhānāṁ vā ēṣvantarēṣvabhigamanīyāḥ puruṣā bhavanti; tadyathā-pāpasyakarmaṇaḥ samārambhē, pūrvakr̥tasya vā karmaṇaḥ pariṇāmakālē, ēkasya vā śūnyagr̥havāsē catuṣpathādhiṣṭhānē vā, sandhyāvēlāyāmaprayatabhāvē vāparvasandhiṣu vā mithunībhāvē, rajasvalābhigamanē vā, viguṇē vā'dhyayanabalimaṅgalahōmaprayōgē, niyamavratabrahmacaryabhaṅgē vā, mahāhavē vā,dēśakulapuravināśē vā, mahāgrahōpagamanē vā, striyā vā prajananakālē, vividhabhūtāśubhāśucisparśanē vā, vamanavirēcanarudhirasrāvē, aśucēraprayatasya vācaityadēvāyatanābhigamanē vā, māṁsamadhutilaguḍamadyōcchiṣṭē vā, digvāsasi vā, niśi nagaranigamacatuṣpathōpavanaśmaśānāghātanābhigamanē vā,dvijagurusurayatipūjyābhidharṣaṇē vā, dharmākhyānavyatikramē vā, anyasya vā karmaṇō'praśastasyārambhē, ityabhighātakālā vyākhyātā bhavanti॥14॥",
+      "transliteration_generated": false,
+      "english": "Persons get afflicted by unmada caused by godly spirits, ascetics, ancestors, gandharvas, yakshas, rakshasas, pishachas, preceptors, elders and adepts in the following circumstances, places and time:\nIn the beginning of sinful acts;\nWhen the consequences of prior (sinful) acts of the person (committed in the present life or the past) manifest their effect (karmic effects);\n(Living) in a deserted house or crossing roads alone;\nSexual intercourse during the junctures of day and night or during the new moon and full moon nights (considered inappropriate and inauspicious for sex).\nSexual intercourse with a lady during her menstrual period;\nRecitation of scriptures, religious offerings, auspicious rites and sacrifices in improper manner.\nDishonoring a vow and discontinuing a religious duty or observance of celibacy\nFierce battles;\nDestruction of countries, communities and towns;\nOnset of inauspicious planets in the sky;\nPost-partum depression;\nComing in contact with different types of inauspicious and unclean creatures;\nEmesis, purgation and bleeding;\nVisiting a chaitya (sacred tree) or temple when unclean and not following the prescribed rules;\nNot using mouthwash after eating meat, honey, sesame seeds, sugar candy and alcohol;\nWhile being naked;\nVisiting cities, towns, crossroads, gardens, cremation grounds, slaughter houses at night;\nInsulting dvija (twice born), preceptors, Gods and divinities, ascetics and the learned;\nThus, described were some circumstances in which a person attracts the wrath of gods, divinities, and the sages and gets afflicted with unmada.",
+      "english_source": "carakaonline",
+      "english_alt": "The following are the junctures when men become liable to the malign influence of the gods sages, manes. Gandharvas, Yakshas, demons and goblins or of the preceptors: elders and adepts, desirous of inducing madness. They are-the commencement of any evil act, or at the time of fructification of former misdeeds while residing alone in a deserted house, or at the crossing of four roads, when failing to practise self-control during the twilights, during sexual congress, on the full and new moon days, while cohabiting with a menstruating woman, during any impropriety in the observance of scriptural recitation, offerings auspicious rites, and sacrifice on lapsing from discipline, vows and Brahmacarya, on the field of battle, at the destruction of a country, community or city during an eclipse, at the time of delivery for a woman, at the contact of various kinds of inauspicious and unclean objects, while vomiting, purging or bleeding, while visiting holy places and temples in an unclean or improper state, while in an uncleansed condition after eating flesh, honey, til, gur or wine, while in a state of rudeness, while traversing at night through a town, city, crossroads, park, cremation ground or a place of slaughter, while engaged in insulting the twice-born, the preceptors the gods, the ascetics and the venerable, while mispropounding the scriptures or during the performance of any other blame-worthy action; thus we have enumerated the specific times at which the seizure begins.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 230
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Symptoms of exogenous unmada",
+      "sanskrit": "त्रिविधं तु खलु उन्मादकराणां भूतानामुन्मादने प्रयोजनं भवति; तद्यथा- हिंसा, रतिः, अभ्यर्चनं चेति तेषां तं प्रयोजनविशेषमुन्मत्ताचार विशेषलक्षणैर्विद्यात्। हिंसा, अप्सु वा स्थलाच्छ्वभ्रे निमज्जति, पतति, शस्त्रकशाकाष्ठलोष्टमुष्टिभिर्हन्त्यात्मानम्, अन्यच्च प्राणवधार्थमारभते किञ्चित्, विद्यात्; तमसाध्यं साध्यौ पुनर्द्वावितरौ॥१५॥",
+      "transliteration": "trividhaṁ tu khalūnmādakarāṇāṁ bhūtānāmunmādanē prayōjanaṁ bhavati; tadyathā- hiṁsā, ratiḥ, abhyarcanaṁ cēti।\ntēṣāṁ taṁ prayōjanaviśēṣamunmattācāraviśēṣalakṣaṇairvidyāt।\ntatra hiṁsārthinōnmādyamānō'gniṁ praviśati, apsu nimajjati, sthalācchvabhrē vā patati, śastrakaśākāṣṭhalōṣṭamuṣṭibhirhantyātmānam, anyaccaprāṇavadhārthamārabhatē kiñcit, tamasādhyaṁ vidyāt; sādhyau punardvāvitarau॥15॥",
+      "transliteration_generated": false,
+      "english": "unmada is caused by the above mentioned agents with the following objectives:\nas a consequence of one's sinful acts\naffection/love/pleasure and\nto make the individual pay obeisance to Gods\nThe prognosis of unmada can be judged from the characteristic features of the patient. When the intention of the afflicted agents is to inflict injury, then the patient enters into fire, sinks into water, falls into a pit, provokes others to hurt him, strikes himself with weapons, whips, sticks, brick bats, his own fist etc. He may also adopt to such other means of killing himself. This type of unmada is incurable.\nThe other two types of intentions i.e. for affection/love/pleasure or to offer prayer give rise to variants of unmada that are curable.",
+      "english_source": "carakaonline",
+      "english_alt": "As regards the motive in the it sanity-causing agents, for inducing insanity (unmada), it is threefold; viz., cruelty, lust and the extortion of worship. The incentive in each case is to be inferred from the difference in the behaviour of the victim, Thus for instance the man who is afflicted with madness by the gods etc., out of cruelty, will enter the fife or dive into the waters or fall from his position into a pit or strike himelf [himself?] with weapons or whips or resort to some other means for taking his life. Such sanity should be regarded as incurable. The other two where the incentive of the maddening agents, is lust or the desire for worship, are curable.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 123
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Treatment of exogenous unmada",
+      "sanskrit": "तयोः साधनानि-\nमन्त्रौषधिमणिमङ्गलबल्युपहारहोमनियमव्रतप्रायश्चित्तोपवास स्वस्त्ययनप्रणिपातगमनादीनि॥१६॥",
+      "transliteration": "tayōḥ sādhanāni-\nmantrauṣadhimaṇimaṅgalabalyupahārahōmaniyamavrataprāyaścittōpavāsa svastyayanapraṇipātagamanādīni॥16॥",
+      "transliteration_generated": false,
+      "english": "For the curable variants of exogenous unmada, the prescribed therapies are:\nIncantation of mantras,\nWearing of gems and jewels according to astrological indications,\nPerformance of auspicious and religious rites and sacrifices, oblations\nTaking a vow, performing religious duties, penance, fasting, blessings, obeisance and pilgrimage.",
+      "english_source": "carakaonline",
+      "english_alt": "In the case of these two the therapeutic measures consist of the following charms, herbs, magical stones, auspicious rites, oblations, offerings, sacrifices, ritual discipline (Niyama), vows, expiatory rites, fasts, blessings, obeisance to the gods and pilgrimages",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Role of dosha in causing various types of unmada",
+      "sanskrit": "एवमेते पञ्चोन्मादा व्याख्याता भवन्ति॥१७॥",
+      "transliteration": "ēvamētē pañcōnmādā vyākhyātā bhavanti॥17॥",
+      "transliteration_generated": false,
+      "english": "In the following verses, the five types of unmada have been explained.",
+      "english_source": "carakaonline",
+      "english_alt": "Thus, we have dealt with the five kinds of insanity (unmada).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 12
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Role of dosha in causing various types of unmada",
+      "sanskrit": "ते तु खलु निजागन्तुविशेषेण साध्यासाध्यविशेषेण च प्रविभज्यमानाः\nपञ्च सन्तो द्वावेव भवतः। तौ च परस्परमनुबध्नीतः कदाचिद्यथोक्तहेतुसंसर्गात् ।\nतयोः संसृष्टमेव पूर्वरूपं भवति, संसृष्टमेव च लिङ्गम्। तत्रासाध्यसंयोगं साध्यासाध्यसंयोगं चासाध्यं विद्यात्, साध्यं तु साध्यसंयोगम् ।\nतस्य साधनं साधनसंयोगमेव विद्यादिति॥१८॥",
+      "transliteration": "tē tu khalu nijāgantuviśēṣēṇa sādhyāsādhyaviśēṣēṇa ca pravibhajyamānāḥ pañca santō dvāvēva bhavataḥ।\ntau ca parasparamanubadhnītaḥ kadācidyathōktahētusaṁsargāt।\ntayōḥ saṁsr̥ṣṭamēva pūrvarūpaṁ bhavati, saṁsr̥ṣṭamēva ca liṅgam।\ntatrāsādhyasaṁyōgaṁ sādhyāsādhyasaṁyōgaṁ cāsādhyaṁ vidyāt, sādhyaṁ tu sādhyasaṁyōgam।\ntasya sādhanaṁ sādhanasaṁyōgamēva vidyāditi॥18॥",
+      "transliteration_generated": false,
+      "english": "The unmada of five types can be further classified as endogenous or exogenous or as curable or incurable. At times, due to the combination of etiological factors (of endogenous and exogenous types), these could also manifest in hybrid forms. Such forms would exhibit a combination of both the types of unmada in their premonitory as well as actual symptoms. However, it is important to note that:\nCombination of the incurable types or of the curable and incurable types result in an incurable condition.\nCombination of curable types results in curable conditions that should be treated using a combination of therapies.",
+      "english_source": "carakaonline",
+      "english_alt": "These five varieties, however, viewed either as endogenous and exogenous or as curable and incurable, reduce themselves into two groups Occasionally these two overlap, m consequence of the etiological factors of both types. In such cases, the premonitory symptoms are of a hybrid character and hybrid, too, are the actual symptoms. If the coalescence is between two incurable ones, them the malady is to be regarded as incurable. That only is curable where both types are curable. The treatment for this last mentioned group consists in combination of the remedial measures suitable for both.\nHere are verses again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 100
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Responsible factors for unmada",
+      "sanskrit": "भवन्ति चात्र-\nनैव देवा न गन्धर्वा न पिशाचा न राक्षसाः।\nन चान्ये स्वयमक्लिष्टमुपक्लिश्नन्ति मानवम्॥१९॥",
+      "transliteration": "bhavanti cātra-\nnaiva dēvā na gandharvā na piśācā na rākṣasāḥ।\nna cānyē svayamakliṣṭamupakliśnanti mānavam॥19॥",
+      "transliteration_generated": false,
+      "english": "Neither gods, nor gandharvas, nor pishachas nor rakshasas afflict a person who himself is free from misdeeds. The primary cause of unmada in an individual is the consequences of his own misdeeds and not other agents like the gods etc.",
+      "english_source": "carakaonline",
+      "english_alt": "Neither gods, nor the Gandharvas, neither the goblins nor the demons, nor aught else, torment the man who is not tormented of himself.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Responsible factors for unmada",
+      "sanskrit": "ये त्वेनमनुवर्तन्ते क्लिश्यमानं स्वकर्मणा ।\nन स तद्धेतुकः क्लेशो न ह्यस्ति कृतकृत्यता॥२०॥",
+      "transliteration": "yē tvēnamanuvartantē kliśyamānaṁ svakarmaṇā।\nna sa taddhētukaḥ klēśō na hyasti kr̥takr̥tyatā॥20॥",
+      "transliteration_generated": false,
+      "english": "If the primary cause of unmada is misdeeds of the individual, then how could the causation of these exogenous unmada be attributed to divinities? Misdeeds committed already cannot be undone, but good deeds can pacify or neutralize the effects of these exogenous factors.",
+      "english_source": "carakaonline",
+      "english_alt": "Those who pursue their suffering victim by the compulsion of his misdeeds are not the authors of his sufferings; for they are not the authors of his actions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.08,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Responsible factors for unmada",
+      "sanskrit": "प्रज्ञापराधात् सम्भूते व्याधौ कर्मज आत्मनः।\nनाभिशंसेद्बुधो देवान्न पितॄन्नापि राक्षसान्॥२१।",
+      "transliteration": "prajñāparādhāt sambhūtē vyādhau karmaja ātmanaḥ।\nnābhiśaṁsēdbudhō dēvānna pitr̥̄nnāpi rākṣasān॥21॥",
+      "transliteration_generated": false,
+      "english": "All the diseases whether karmaja (due to misdeeds) or atman (due to one's self) are caused due to intellectual errors. The Gods, ancestors or rakshasas shall not be blamed for any disease.",
+      "english_source": "carakaonline",
+      "english_alt": "The wise man when afflicted with disease which arises from volitional transgression aud is the result of one's own action, should not rail against the gods, the manes, or the demons",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Responsible factors for unmada",
+      "sanskrit": "आत्मानमेव मन्येत कर्तारं सुखदुःखयोः।\nतस्माच्छ्रेयस्करं मार्गं प्रतिपद्येत नो त्रसेत्॥२२॥",
+      "transliteration": "ātmānamēva manyēta kartāraṁ sukhaduḥkhayōḥ।\ntasmācchrēyaskaraṁ mārgaṁ pratipadyēta nō trasēt॥22॥",
+      "transliteration_generated": false,
+      "english": "One should hold himself responsible for his happiness and miseries. Therefore, one should follow the path of welfare without apprehensions.",
+      "english_source": "carakaonline",
+      "english_alt": "But he should regard his very self as the author of his pain and pleasure. Accordingly he should search out what is good for himself and not allow himself to be fear-stricken.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Responsible factors for unmada",
+      "sanskrit": "देवादीनामपचितिर्हितानां चोपसेवनम्।\nते च तेभ्यो विरोधश्च सर्वमायत्तमात्मनि॥२३॥",
+      "transliteration": "dēvādīnāmapacitirhitānāṁ cōpasēvanam।\ntē ca tēbhyō virōdhaśca sarvamāyattamātmani॥23॥",
+      "transliteration_generated": false,
+      "english": "Prayers to the Gods etc. and resorting to wholesome dietary and lifestyle habits act as antidotes to the misdeeds of the individual. Thus, the choice either to avert or get afflicted with unmada rests with the individual himself.",
+      "english_source": "carakaonline",
+      "english_alt": "Reverence for the gods, the use of wholesome things, as well as what is opposed to both these, are in the control of oneself.\nHere is the recapitulatory verse -",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "nidanasthana_ch07_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nसङ्ख्या निमित्तं प्राग्रूपं लक्षणं साध्यता न च।\nउन्मादानां निदानेऽस्मिन् क्रियासूत्रं च भाषितम्॥२४॥",
+      "transliteration": "tatra ślōkaḥ-\nsaṅkhyā nimittaṁ prāgrūpaṁ lakṣaṇaṁ sādhyatā na ca।\nunmādānāṁ nidānē'smin kriyāsūtraṁ ca bhāṣitam॥24॥",
+      "transliteration_generated": false,
+      "english": "In summary, types of unmada and their etiology, premonitory symptoms, symptoms, curability or otherwise, and their modes of treatment have been described in this chapter.\nThus ends the seventh chapter on diagnosis of unmada in Nidana Sthana in the treatise composed by Agnivesha and redacted by Charak.",
+      "english_source": "carakaonline",
+      "english_alt": "The enumeration, the etiology, the premonitory symptoms, the actual symptoms, the curability and incurability and the methods of treatment are all set out in this chapter on the Pathology of the various forms of Insanity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 47
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "7",
+      "sanskrit": null,
+      "english": "Thus in the Section on Pathology in the treatise compiled by Agnivesha and revised by Cai aka, the seventh chapter entitled \"The Pathology of Insanity (unmada-nidana)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 23,
+    "verses": 24,
+    "both_english": 23,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 22,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 1773,
+    "words_english_alt": 1718
+  }
+}

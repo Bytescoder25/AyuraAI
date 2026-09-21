@@ -1,0 +1,734 @@
+{
+  "sthana": "Vimanasthana",
+  "sthana_number": 3,
+  "chapter_number": 3,
+  "chapter_slug": "vimanasthana_ch03",
+  "chapter_title_english": "Determination of specific characteristics of destruction of communities",
+  "chapter_title_english_alt": "The Measure of Depopulation through Epidemics (uddhvamsa-vimana)",
+  "chapter_title_sanskrit": "Janapadodhvansaniya Vimana Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Janapadodhvansaniya_Vimana_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730010.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Measure of Depopulation through Epidemics (uddhvamsa-vimana)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730010.html",
+        "verses": 67
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "vimanasthana_ch03_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो जनपदोद्ध्वंसनीयं विमानं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō janapadōddhvaṁsanīyaṁ vimānaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Janapadodhvansaniya Vimana\" (Determination of specific characteristics of destruction of communities). Thus said Lord Atreya.\nNote: The term janapadodhvansa is a generic term for natural and man-made calamities, also implying epidemics.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Specific Determination of he Measure of Depopulation through Epidemics (janapadoddhvamsaniya-janapadoddhvamsa-uddhvamsa-vimana)\".\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Location of the discussion",
+      "sanskrit": "जनपदमण्डले पञ्चालक्षेत्रे द्विजातिवराध्युषिते काम्पिल्यराजधान्यां भगवान् पुनर्वसुरात्रेयोऽन्तेवासिगणपरिवृतः पश्चिमे घर्ममासे गङ्गातीरे वनविचारमनुविचरञ्छिष्यमग्निवेशमब्रवीत्॥३॥",
+      "transliteration": "janapadamaṇḍalē pañcālakṣētrē dvijātivarādhyuṣitē kāmpilyarājadhānyāṁ bhagavān punarvasurātrēyō'ntēvāsigaṇaparivr̥taḥ paścimēgharmamāsē gaṅgātīrē vanavicāramanuvicarañchiṣyamagnivēśamabravīt॥3॥",
+      "transliteration_generated": false,
+      "english": "Lord Atreya, while taking a stroll in the latter month of a summer, surrounded by his disciples, in the forest area near the banks of Ganga at Kampilya, capital city of Panchala region, which was the residence of the dwija (elite of the twice born communities like brahmins who adopt wearing of sacred thread on their body), thus turned to his disciple Agnivesha and said.",
+      "english_source": "carakaonline",
+      "english_alt": "The worshipful Punarvasu Atreya while on a peripatetic tour during the latter month of the hot season, attended by his entourage of disciples, through the wood lands skirting the Ganges near the capital city of Kampilya, in the populous zone of the country of Pancala, wherein resided the elite of the twice born communities, thus observed, addressing the disciple Agnivesha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 65
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Importance of timely drug collection",
+      "sanskrit": "दृश्यन्ते हि खलु सौम्य! नक्षत्रग्रहगणचन्द्रसूर्यानिलानलानां दिशां चाप्रकृतिभूतानामृतुवैकारिका भावाः, अचिरादितो भूरपि च न यथावद्रसवीर्यविपाकप्रभावमोषधीनां प्रतिविधास्यति,\nतद्वियोगाच्चातङ्कप्रायता नियता। तस्मात् प्रागुद्ध्वंसात् प्राक् च भूमेर्विरसीभावादुद्धरध्वं सौम्य! भैषज्यानि यावन्नोपहतरसवीर्यविपाकप्रभावाणि भवन्ति। वयं षांरसवीर्यविपाकप्रभावानुपयोक्ष्यामहे ये चास्माननुकाङ्क्षन्ति, यांश्च वयमनुकाङ्क्षामः। न हि सम्यगुद्धृतेषु सौम्य! भैषज्येषु सम्यग्विहितेषु सम्यक् चावचारितेषु जनपदोद्ध्वंसकराणां विकाराणां किञ्चित् प्रतीकारगौरवं भवति॥४॥",
+      "transliteration": "dr̥śyantē hi khalu saumya! nakṣatragrahagaṇacandrasūryānilānalānāṁ diśāṁcāprakr̥tibhūtānāmr̥tuvaikārikā bhāvāḥ, acirāditō bhūrapi ca nayathāvadrasavīryavipākaprabhāvamōṣadhīnāṁ pratividhāsyati, tadviyōgāccātaṅkaprāyatā niyatā।\ntasmāt prāguddhvaṁsāt prāk ca bhūmērvirasībhāvāduddharadhvaṁ saumya! bhaiṣajyāniyāvannōpahatarasavīryavipākaprabhāvāṇi bhavanti।\nvayaṁ caiṣāṁ rasavīryavipākaprabhāvānupayōkṣyāmahē yē cāsmānanukāṅkṣanti, yāṁścavayamanukāṅkṣāmaḥ।\nna hi samyaguddhr̥tēṣu saumya! bhaiṣajyēṣu samyagvihitēṣu samyak cāvacāritēṣujanapadōddhvaṁsakarāṇāṁ vikārāṇāṁ kiñcit pratīkāragauravaṁ bhavati॥4॥",
+      "transliteration_generated": false,
+      "english": "Gentle one (Agnivesha), the abnormal conditions of the stars, the planets, the Moon, the Sun, the wind, the fire and the directions seem to give us the ominous sign that there is going to be a derangement of seasons. As a result of this abnormality, the earth will fail to produce herbs possessing good qualities of rasa (taste), veerya (potency), vipaka (metabolism of diet and drugs), and prabhava (specific attribute). In consequence of these properties, spread of diseases is certain. Therefore, well before any calamities occur and well before the earth has lost its fertility, collect the medicinal herbs before they lose their rasa, veerya, vipaka and prabhava. We shall thus, when the occasion arises, make use of the drugs having optimum qualities for the benefit of those who seek us and also those whom we seek to help. There will not be any difficulty in counteracting any janapadodhvansa vyadhi (disease due to natural calamities or epidemics), if the drugs are properly collected well in advance, processed and administered.",
+      "english_source": "carakaonline",
+      "english_alt": "O, gentle one behold the stars, the planets, the moon, the sun, the wind, the temperature and the quarters are presenting their abnormal aspect, thus portending abnormal seasonal fluctuations. As the result of this abnormality, the earth will fail to produce the herbs having the right qualities of taste, potency, post-digestive effects and specific action. In consequence of this failure there will ensue of necessity a marked prevalence of disease.\n\nTherefore, well before such calamities occur and well before the earth has lost her savour, O, gentle one! collect the medicinal herbs while yet their taste, potency) post-digestive effects and specific action remain unvitiated.\n\nWe shall thus, when the occasion arises, make use of the taste, potency, post-digestive effects and the specific action of these herbs for the benefit of those who seek us and also those whom we seek to help.\n\nNor indeed, O, gentle one! are counter-measures to epidemics that destroy populations [i.e., janapada-uddhvamsa] a difficult matter, provided the medicinal herbs are properly culled, properly prepared aud properly administered.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4-1",
+          "4-2",
+          "4-3",
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 169
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Agnivesha's question",
+      "sanskrit": "एवं वादिनं भगवन्तमात्रेयमग्निवेश उवाच-उद्धृतानि खलु भगवन्! भैषज्यानि, सम्यग्विहितानि, सम्यगवचारितानि च; अपि तु खलु जनपदोद्ध्वंसनमेकेनैव व्याधिना युगपदसमानप्रकृत्याहारदेहबलसात्म्यसत्त्ववयसां मनुष्याणां कस्माद्भवतीति॥५॥",
+      "transliteration": "ēvaṁvādinaṁ bhagavantamātrēyamagnivēśa uvāca- uddhr̥tāni khalu bhagavan! bhaiṣajyāni,samyagvihitāni, samyagavacāritāni ca; api tu khalu janapadōddhvaṁsanamēkēnaiva vyādhināyugapadasamānaprakr̥tyāhāradēhabalasātmyasattvavayasāṁ manuṣyāṇāṁ kasmādbhavatīti॥5॥",
+      "transliteration_generated": false,
+      "english": "Agnivesha humbly submitted to Lord Atreya that such medicinal herbs have already been properly collected, processed and administered according to his instructions.\nHe then asked Lord Atreya, \"How does the simultaneous destruction of communities take place by the incidence of one single disease, in spite of individuals who differ from one another in their constitution, diet, physique, vitality, habits, psychic make up, and age?\"",
+      "english_source": "carakaonline",
+      "english_alt": "Unto the worshipful Atreya thus exhorting, Agnivesha submitted, \"O, worshipful one! the medicinal plants shall be property cubed, well-prepared and well administered according to your instructions.\n\nBut, how does the simultaneous destruction of communities [i.e., janapada-uddhvamsa], consisting as they do of individuals who differ from one another in constitution, diet, physique, vitality, habits, psychic make-up and age, take' place by the incidence of one single disease?\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5-1",
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.7,
+      "notes": [],
+      "word_count": 64
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Atreya's explanation",
+      "sanskrit": "तमुवाच भगवानात्रेयः- एवमसामान्यावतामप्येभिरग्निवेश! प्रकृत्यादिभिर्भावैर्मनुष्याणां येऽन्ये वाः\nसामान्यास्तद्वैगुण्यात् समानकालाः समानलिङ्गाश्च व्याधयोऽभिनिर्वर्तमाना जनपदमुद्ध्वंसयन्ति।\nते तु खल्विमे भावाः सामान्या जनपदेषु भवन्ति; तद्यथा- वायुः, उदकं, देशः,काल इति॥६॥",
+      "transliteration": "tamuvāca bhagavānātrēyaḥ- ēvamasāmānyāvatāmapyēbhiragnivēśa! prakr̥tyādibhirbhāvairmanuṣyāṇāṁyē'nyē bhāvāḥ sāmānyāstadvaiguṇyāt samānakālāḥ samānaliṅgāśca vyādhayō'bhinirvartamānājanapadamuddhvaṁsayanti।\ntē tu khalvimē bhāvāḥ sāmānyā janapadēṣu bhavanti; tadyathā- vāyuḥ, udakaṁ, dēśaḥ, kāla iti॥6॥",
+      "transliteration_generated": false,
+      "english": "Lord Atreya replied \"Agnivesha! Though a community may be dissimilar with respect to the constitution and other characteristics of its individuals, there are other common factors which often get adversely affected, resulting in simultaneous outbreak of diseases having similar symptoms that destroy communities. The common factors which affect mass population are vayu (air), jala (water), desha (land) and kala (season).",
+      "english_source": "carakaonline",
+      "english_alt": "Unto him replied the worshipful Atreya, \"O, Agnivesha! though a community may be heterogeneous in. respect of the constitution etc. of its individual members, there are other common factors which being adversely affected, will cause simultaneous outbreak of diseases having similar symptoms. It is these that devastate whole populations [i.e., janapada-uddhvamsa].\n\nThe factors that affect a people in common are-the winds, the waters, the country and the seasons.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6-1",
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.52,
+      "notes": [],
+      "word_count": 60
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Characteristics of polluted air",
+      "sanskrit": "तत्र वातमेवंविधमनारोग्यकरं विद्यात्; तद्यथा यथर्तुविषममतिस्तिमितमतिचलमतिपरुषमतिशीतमत्युष्णमतिरूक्षमत्यभिष्यन्दिनमतिभैरवारावमतिप्रतिहत- परस्परगतिमतिकुण्डलिनमसात्म्यगन्धबाष्पसिकतापांशुधूमोपहतमिति (१);\nउदकं तु खल्वत्यर्थविकृतगन्धवर्णरसस्पर्शंक्लेदबहुलमपक्रान्तजलचरविहङ्गमुपक्षीणजलेशयमप्रीतिकरमपगतगुणं विद्यात् (२);\nदेशं पुनः प्रकृतिविकृतवर्णगन्धरसस्पर्शं क्लेदबहुलमुपसृष्टं सरीसृपव्यालमशकशलभमक्षिकामूषकोलूकश्माशानिकशकुनिजम्बूकादिभिस्तृणोलूपोपवनवन्तं प्रतानादिबहुलमपूर्ववदवपतितशुष्कनष्टशस्यंधूम्रपवनं प्रध्मातपतत्रिगणमुत्क्रुष्टश्वगणमुद्भ्रान्तव्यथितविविधमृगपक्षिसङ्घमुत्सृष्टनष्टधर्मसत्यलज्जाचाशीलगुणजनपदं शश्वत्क्षुभितोदीर्णसलिलाशयं प्रततोल्कापातनिर्घातभूमिकम्पमतिभयारावरूपं रूक्षताम्रारुणसिताभ्रजालसंवृतार्कचन्द्रतारकमभीक्ष्णं ससम्भ्रमोद्वेगमिव सत्रासरुदितमिव सतमस्कमिव गुह्यकाचरितमिवाक्रन्दितशब्दबहुलं चाहितं विद्यात् (३);\nकालं तु खलु यथर्तुलिङ्गाद्विपरीतलिङ्गमतिलिङ्गं हीनलिङ्गं चाहितं व्यवस्येत् (४); इमानेवन्दोषयुक्तांश्चतुरो भावाञ्जनपदोद्ध्वंसकरान् वदन्ति कुशलाः; अतोऽन्यथाभूतांस्तु हितानाचक्षते॥७॥",
+      "transliteration": "tatra vātamēvaṁvidhamanārōgyakaraṁ vidyāt; tadyathā-yathartuviṣamamatistimitamaticalamatiparuṣamatiśītamatyuṣṇamatirūkṣamatyabhiṣyandinamatibhairavārāvamatipratihata-parasparagatimatikuṇḍalinamasātmyagandhabāṣpasikatāpāṁśudhūmōpahatamiti (1);\nudakaṁ tu khalvatyarthavikr̥tagandhavarṇarasasparśaṁklēdabahulamapakrāntajalacaravihaṅgamupakṣīṇajalēśayamaprītikaramapagataguṇaṁ vidyāt (2);\ndēśaṁ punaḥ prakr̥tivikr̥tavarṇagandharasasparśaṁ klēdabahulamupasr̥ṣṭaṁsarīsr̥pavyālamaśakaśalabhamakṣikāmūṣakōlūkaśmāśānikaśakunijambūkādibhistr̥ṇōlūpōpavanavantaṁpratānādibahulamapūrvavadavapatitaśuṣkanaṣṭaśasyaṁ dhūmrapavanaṁpradhmātapatatrigaṇamutkruṣṭaśvagaṇamudbhrāntavyathitavividhamr̥gapakṣisaṅghamutsr̥ṣṭanaṣṭadharmasatyalajjācāraśīlaguṇajanapadaṁśaśvatkṣubhitōdīrṇasalilāśayaṁ pratatōlkāpātanirghātabhūmikampamatibhayārāvarūpaṁ rūkṣatāmrāruṇasitābhrajālasaṁvr̥tārkacandratārakamabhīkṣṇaṁ sasambhramōdvēgamiva satrāsaruditamiva satamaskamivaguhyakācaritamivākranditaśabdabahulaṁ cāhitaṁ vidyāt (3);\nkālaṁ tu khalu yathartuliṅgādviparītaliṅgamatiliṅgaṁ hīnaliṅgaṁ cāhitaṁ vyavasyēt (4);\nimānēvandōṣayuktāṁścaturō bhāvāñjanapadōddhvaṁsakarān vadanti kuśalāḥ; atō'nyathābhūtāṁstu hitānācakṣatē॥7॥",
+      "transliteration_generated": false,
+      "english": "The characteristic features of air that is known to cause widespread diseases include air that is not in conformity with the season, totally calm or violently blowing, exceedingly rough, intensely cold, intensely hot, excessively dry, excessively humid, terribly clamorous, blowing from contrary directions and clashing with each other (winds blowing in opposite direction), violently spinning (whirlwind) and associated with unwholesome odour, moisture, sand, dust and smoke.\n\nWater that does not seem normal in smell, colour, taste and touch, has excessive stickiness, is from a source devoid of aquatic animals and birds or from a drying up water reservoir without pleasantness and is basically devoid of normal attributes indicates polluted water.\n\nAny land having abnormal colour, odour, taste and touch, that which is excessively damp and has an abundance of serpents, beasts, mosquitoes, locusts, flies, mice, owls, birds and animals such as jackal, and jungles of ulupa grass and weeds, is abounding in creepers, where crops have fallen, withered or have been destroyed in an unprecedented manner, where the wind is smoky, where (unusual) cries of birds and dogs are heard, where herds of animals and flocks of birds of various kinds are always in a state of panic and pain, where the people's virtues like religion, truth, modesty, custom, character have either declined or been given up, where the water reservoirs always alter and are over-flowing, where there is frequent exposure to meteorites, thunderbolts and earthquakes, where nature is full of menacing sound and sights, where the sun, the moon and the stars are frequently covered by dry, coppery, ruddy and grey clouds and the general atmosphere is of constant confusion, excitement and lamentation, crying, fright and darkness as if seized by guhyaka (ghosts and ghouls).\n\nA time is said to be unwholesome if it exhibits characteristics that are opposite to normal or exhibit excessive or deficient characteristics (e.g. early rains, too little rain, excessively hot summers or cold winters, etc)\nThese four environmental factors, affected in the aforesaid way, can be considered the type that cause epidemics, and those having features contrary to these could be considered wholesome.",
+      "english_source": "carakaonline",
+      "english_alt": "Of these, the wind, if of the following description, is to be known as disease-inducing-viz. unseasonal, totally becalmed, violently blowing, exceedingly rough, intensely cold, intensely hot, excessively dry, excessively humid, fearfully clamorous, blowing from contrary directions and clashing with itself, extremely rotatory (whirlwind) and charged with unwholesome odors, moisture, sand, dust and smoke.\n\nThe water of the following description is to be known as bereft of virtue: having an extremely aberrant smell, color, taste and touch; abounding in putrescent matter; deserted by aquatic birds; in which the aquatic creatures are atrophied and which is unpleasant.\n7-(3) The country of the following description is to be known as unwholesome: having color, odor, taste and touch that are unnatural, excessively damp; abounding in serpents, beasts of prey, mosquitoes, locusts, flies, mice, owls, birds and animals such as the jackal, and abounding in woods or weeds and Ulupa grass; abounding in creepers; where crops have either fallen, withered or been destroyed in an unprecedented manner; where the winds are smoky; where the sound of birds is unceasing; where the baying of dogs always assails the ears; where herds of animals and flocks of birds of various kinds are always in a state of alarm and pain; where amidst the people, morality, truth, modesty, custom, character and virtue have either declined or been given up; where the waters are always agitated and upheaving; which is frequently subjected to the incidence of meteorites, thunderbolts and earthquakes; where nature is full of menacing sounds and sights; where the sun, the moon and the stars are frequently covered by dry, coppery, ruddy and grey clouds and which lastly, is as if full of constant alarm and lamentation, crying, fright, and darkness as if visited by gnomes, and as if abounding in sounds of lamentation.\n7(4). A season which is of the following description is to be known as unwholesome, evincing characteristics that are opposite to normal, or evincing its characteristics in an excessive or deficient degree.\n\nThe learned declare these very four factors when possessed of the morbidity described above to be destructive of populations [i.e., janapadoddhvamsa]; when not so blemished, they are said to be wholesome,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7-1",
+          "7-2",
+          "7-3",
+          "7-4"
+        ],
+        "wisdomlib": [
+          "7-1",
+          "7-2",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.62,
+      "notes": [],
+      "word_count": 349
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v008-011",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 11,
+      "verse_label": "8-11",
+      "section": "General measures for the management",
+      "sanskrit": "विगुणेष्वपि खल्वेतेषु जनपदोद्ध्वंसकरेषु भावेषु भेषजेनोपपाद्यमानानामभयं भवति रोगेभ्य इति॥८॥\nवैगुण्यमुपपन्नानां देशकालानिलाम्भसाम्।गरीयस्त्वं विशेषेण हेतुमत् संप्रवक्ष्यते ॥९॥\nवाताज्जलं जलाद्देशं देशात् कालं स्वभावतः। विद्याद्दुष्परिहार्यत्वाद्गरीयस्तरमर्थवित् \"॥१०॥\nवाय्वादिषु यथोक्तानां दोषाणां तु विशेषवित्। प्रतीकारस्य सौकर्ये विद्याल्लाघवलक्षणम्॥११॥",
+      "transliteration": "viguṇēṣvapi khalvētēṣu janapadōddhvaṁsakarēṣu bhāvēṣu bhēṣajēnōpapādyamānānāmabhayaṁ bhavati rōgēbhya iti॥8॥\nbhavanti cātra-\nvaiguṇyamupapannānāṁ dēśakālānilāmbhasām।\ngarīyastvaṁ viśēṣēṇa hētumat sampravakṣyatē॥9॥\nvātājjalaṁ jalāddēśaṁ dēśāt kālaṁ svabhāvataḥ।\nvidyādduṣparihāryatvādgarīyastaramarthavit ॥10॥\nvāyvādiṣu yathōktānāṁ dōṣāṇāṁ tu viśēṣavit।\npratīkārasya saukaryē vidyāllāghavalakṣaṇam॥11॥",
+      "transliteration_generated": false,
+      "english": "In spite of these inauspicious factors, there is no fear of diseases to those persons who possess medicines that have been obtained well in advance.\nWe shall now indicate, with a proper reasoning, the relative significance of each of the four factors of air, water, place and time that have deranged. These four are important in progressive order because of the degree of their indispensability.\nThe wise man knows that water is more important than air, and land is more important than water and season is yet more important than land by virtue of their degree of indispensability.\nOut of aforesaid derangements among the four factors, one should know that it is easier to correct the vitiation of vayu, jala and desha, than of udaka, desha and kala.",
+      "english_source": "carakaonline",
+      "english_alt": "But even when these depopulating factors have turned inauspicious, there is no fear of diseases to those persons who are served with medicines that have been culled beforehand.\nHere are verses again-\n\nWe shall now indicate, assigning reasons, the ascending scale of importance among the four factors of country, season, wind and water that have turned insalubrious.\n\nThe man of understanding will know that the water is more important than wind, and conntiy[?] more important than the water, and season yet more important than country by virtue of their degree of indispensability.\n\nThe specialist should know that the above mentioned aberrations of wind and the other factors are progressively easy of treatment in the order mentioned.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8-11"
+        ],
+        "wisdomlib": [
+          "8",
+          "9",
+          "10",
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "8-11",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 128
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v012-018",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 18,
+      "verse_label": "12-18",
+      "section": "General treatment in epidemics",
+      "sanskrit": "कालान्तेषु यदा नराः। भेषजेनोपपाद्यन्ते न भवन्त्यातुरास्तदा॥१२॥\nयेषां न मृत्युसामान्यं सामान्यं न च कर्मणाम्। कर्म पञ्चविधं तेषां भेषजं परमुच्यते॥१३॥\nरसायनानां विधिवच्चोपयोगः शस्यते। शस्यते देहवृत्तिश्च भेषजैः पूर्वमुद्धृतैः॥१४॥\nसत्यं भूते दया दानं बलयो देवतार्चनम्। सद्धृत्तस्यानुवृत्तिश्च प्रशमो गुप्तिरात्मनः॥१५॥\nहितं जनपदानां च शिवानामुपसेवनम्। सेवनं ब्रह्मचर्यस्य तथैव ब्रह्मचारिणाम्॥१६॥\nसङ्कथा धर्मशास्त्राणां महर्षीणां जितात्मनाम्। धार्मिकैः सात्त्विकैर्नित्यं सहास्या वृद्धसम्मतैः॥१७॥\nत्येतद्भेषजं प्रोक्तमायुषः परिपालनम्। येषामनियतो मृत्युस्तस्मिन् काले सुदारुणे॥१८॥",
+      "transliteration": "caturṣvapi tu duṣṭēṣu kālāntēṣu yadā narāḥ।\nbhēṣajēnōpapādyantē na bhavantyāturāstadā॥12॥\nyēṣāṁ na mr̥tyusāmānyaṁ sāmānyaṁ na ca karmaṇām।\nkarma pañcavidhaṁ tēṣāṁ bhēṣajaṁ paramucyatē॥13॥\nrasāyanānāṁ vidhivaccōpayōgaḥ praśasyatē।\nśasyatē dēhavr̥ttiśca bhēṣajaiḥ pūrvamuddhr̥taiḥ॥14॥\nsatyaṁ bhūtē dayā dānaṁ balayō dēvatārcanam।\nsaddhr̥ttasyānuvr̥ttiśca praśamō guptirātmanaḥ॥15॥\nhitaṁ janapadānāṁ ca śivānāmupasēvanam।\nsēvanaṁ brahmacaryasya tathaiva brahmacāriṇām॥16॥\nsaṅkathā dharmaśāstrāṇāṁ maharṣīṇāṁ jitātmanām।\ndhārmikaiḥ sāttvikairnityaṁ sahāsyā vr̥ddhasammataiḥ॥17॥\nityētadbhēṣajaṁ prōktamāyuṣaḥ paripālanam।\nyēṣāmaniyatō mr̥tyustasmin kālē sudāruṇē॥18॥",
+      "transliteration_generated": false,
+      "english": "In spite of vitiation of the four factors ending with vitiation of time (season), one need not suffer from diseases provided they are assured of proper medicaments which are already collected and processed.\nThose who did not engage in identical acts in their prior lives and those who are not destined to die during calamities, for their cure, five elimination therapies (viz., emesis, purgation, enema- niruha and anuvasana types and errhines) are considered the best. For them, the proper use of rasayana chikitsa (rejuvenation treatment) is recommended and maintenance of the body by means of medicinal herbs collected before the onset of epidemics is recommended.\nTruthfulness, compassion for living beings, charity, sacrifices, worship of god, observance of right conduct, tranquility, prophylactic protection of oneself and seeking one's own good, residing in a wholesome country, service to those observing brahmacharya (celibacy) and following it, discussion of religious scriptures, constant association with the righteous, the well disposed and those who are approved by the elders- all this with a view to protecting life has been termed 'medicine' to those who are not destined to die in that critical time.",
+      "english_source": "carakaonline",
+      "english_alt": "Even if all the four factors including Time (season) become vitiated, as long as men are sustained by medicine, so long will they remain free of disease.\n\nIn case of such members of the community as are neither destined to die at the same time, nor have the compulsion of common action, the quinary purification procedure consisting of emetics, purgatives, dry and unctuous enemata and errhines), is said to be the best of medicaments.\n\nFor them, moreover, the rightful use of vitalising medications is recommended; the maintenance of the body by means of the medicinal herbs culled beforehand is also commended.\n\nTruthfulness, compassion for creatures, charity, sacrifices, worship of the gods, the observance of right conduct, tranquility, prophylactic protection of oneself and seeking one's own good, residing in a wholesome country, the keeping of continence and the company of the continent, consulting the scriptures and the great self-restrained sages, constant association with the righteous, the well-dispositioned and those who are approved of by the elders-all this with a view to preserving life, has been indicated as \"medicine\" to those who are not destined to die in that terrible time.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12-18"
+        ],
+        "wisdomlib": [
+          "12",
+          "13",
+          "14",
+          "15-18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.47,
+      "notes": [],
+      "word_count": 187
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v019-020",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 20,
+      "verse_label": "19-20",
+      "section": "Causes for the vitiation of janapadodhwansa factors",
+      "sanskrit": "इति श्रुत्वा जनपदोद्ध्वंसने कारणानि पुनरपि भगवन्तमात्रेयमग्निवेश उवाच- अथ खलु भगवन्! कुतोमूलमेषां वाय्वादीनांवैगुण्यमुत्पद्यते? येनोपपन्ना जनपदमुद्ध्वंसयन्तीति॥१९॥\nतमुवाच भगवानात्रेयः- सर्वेषामप्यग्निवेश! वाय्वादीनां यद्वैगुण्यमुत्पद्यते तस्य मूलमधर्मः, तन्मूलं वाऽसत्कर्म पूर्वकृतं; तयोर्योनिः प्रज्ञापराध एव। तद्यथा- यदा वै देशनगरनिगमजनपदप्रधाना धर्ममुत्क्रम्याधर्मेण प्रजां वर्तयन्ति, तदाश्रितोपाश्रिताः रजनपदा व्यवहारोपजीविनश्च तमधर्ममभिवर्धयन्ति, ततः सोऽधर्मः प्रसभं धर्ममन्तर्धत्ते, तस्तेऽन्तर्हितधर्माणो देवताभिरपि त्यज्यन्ते; तेषां थाऽन्तर्हितधर्मणामधर्मप्रधानानामपक्रान्तदेवतानामृतवो व्यापद्यन्ते; तेन नापो यथाकालं देवो र्षति न वा वर्षति विकृतं वा वर्षति, वाता न सम्यगभिवान्ति, तिर्व्यापद्यते, लिलान्युपशुष्यन्ति, ओषधयः स्वभावं परिहायापद्यन्ते विकृतिं; तत उद्ध्वंसन्ते जनपदाः श्याभ्यवहार्यदोषात् ॥२०॥",
+      "transliteration": "iti śrutvā janapadōddhvaṁsanē kāraṇāni punarapi bhagavantamātrēyamagnivēśa uvāca- atha khalubhagavan! kutōmūlamēṣāṁ vāyvādīnāṁ vaiguṇyamutpadyatē? yēnōpapannājanapadamuddhvaṁsayantīti॥19॥\ntamuvāca bhagavānātrēyaḥ- sarvēṣāmapyagnivēśa! vāyvādīnāṁ yadvaiguṇyamutpadyatē tasyamūlamadharmaḥ, tanmūlaṁ vā'satkarma pūrvakr̥taṁ; tayōryōniḥ prajñāparādha ēva।\ntadyathā- yadā vai dēśanagaranigamajanapadapradhānā dharmamutkramyādharmēṇa prajāṁvartayanti, tadāśritōpāśritāḥ paurajanapadā vyavahārōpajīvinaśca tamadharmamabhivardhayanti, tataḥsō'dharmaḥ prasabhaṁ dharmamantardhattē, tatastē'ntarhitadharmāṇō dēvatābhirapi tyajyantē; tēṣāṁtathā'ntarhitadharmaṇāmadharmapradhānānāmapakrāntadēvatānāmr̥tavō vyāpadyantē; tēna nāpōyathākālaṁ dēvō varṣati na vā varṣati vikr̥taṁ vā varṣati, vātā na samyagabhivānti, kṣitirvyāpadyatē,salilānyupaśuṣyanti, ōṣadhayaḥ svabhāvaṁ parihāyāpadyantē vikr̥tiṁ; tata uddhvaṁsantē janapadāḥspr̥śyābhyavahāryadōṣāt ॥20॥",
+      "transliteration_generated": false,
+      "english": "After listening to Lord Atreya, Agnivesha asked once again, 'Now tell us, Lord! What makes the air etc. vitiated which tends to destroy whole people?'\nLord Atreya replied that the root cause of vitiation of these factors is adharma (unrighteousness). Sins of the present life or the misdeeds of the past life also are at the root of vitiation of all these factors and the source of this is intellectual error (prajnaparadha).\nThus when the reigning heads of countries, cities, trade guilds etc. govern the people irresponsibly by transgressing the virtuous path, then their officers, sub-ordinates and under- subordinates, people of the city and community and traders deviate from their duties as well and propagate such unrighteous acts further. Their sinful acts perforce causes the righteous acts to disappear. Because of the disappearance of righteous acts, even the Gods desert the people living in such places. This causes seasons to get impaired in these places. There is no rain in time, or never at all, or abnormal rain occurs; the air does not blow properly; the land is afflicted, the water reservoirs dry up, and herbs lose their true properties and suffer deterioration. As a consequence, the people perish as the result of infectious contact or ingestion of polluted food and water.",
+      "english_source": "carakaonline",
+      "english_alt": "On being thus apprised of the causes that bring about mass-destruction of communities [i.e., janapada-uddhvamsa], Agnivesha questioned the worshipful Atreya once again, 'Now tell us, O, Lord! what makes the wind etc., to become inclement, through which inclemency they tend to destroy pupulations'.\n\nThe worshipful Atreya answered him, \"O Agnivesha! the deterioration affecting the wind, etc., has its origin in transgression, or, in the alternative, in unrighteous deeds performed in a former existence; of both, the source is volitional transgression alone.\n\nThus when the ruling authorities of the country, cities, trade-guilds etc., govern the people irresponsibly by transgressing the law, then their subordinates and under-subordinates, the towns-folk and the villagefolk, as well as those who earn a living by practising professions, tend to promote the growth of lawlessness. In the result, disorder, perforce swallows up all order. Thereafter, these people, from whom the law has become a fugitive, are given up even by the gods.\n\nIt is then that the seasons change adversely for these people, from whom the law has receded, whose actions have become unlawful and who are forsaken of the gods. On account of this, the heaven? do not rain in reason, or never at all, or abnormally the winds do not blow rightly; the earth is afflicted, the waters dry up, the herbs lose their true properties and suffer deterioration. In consequence, due people perish as the result of infectious contact or ingestion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19-20"
+        ],
+        "wisdomlib": [
+          "19",
+          "20-1",
+          "20-2",
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "29-1",
+          "note": "fixed by hand (manual_fixes.json item 009)"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "29-1",
+          "note": "verse number set by manual"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "20-2",
+          "note": "number confirmed by CarakaSamhitaOnline verse 19-20"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "29",
+          "note": "fixed by hand (manual_fixes.json item 010)"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "29",
+          "note": "verse number set by manual"
+        }
+      ],
+      "word_count": 212
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Sinful acts- the cause of war and destruction",
+      "sanskrit": "तथा शस्त्रप्रभवस्यापि जनपदोद्ध्वंसस्याधर्म एव हेतुर्भवति। येऽतिप्रवृद्धलोभक्रोधमोहमानास्ते दुर्बलानवमत्यात्मस्वजनपरोपघाताय शस्त्रेण परस्परमभिक्रामन्ति, परान् वाऽभिक्रामन्ति, परैर्वाऽभिक्राम्यन्ते॥२१॥",
+      "transliteration": "tathā śastraprabhavasyāpi janapadōddhvaṁsasyādharma ēva hēturbhavati।\nyē'tipravr̥ddhalōbhakrōdhamōhamānāstē durbalānavamatyātmasvajanaparōpaghātāya śastrēṇaparasparamabhikrāmanti, parān vā'bhikrāmanti, parairvā'bhikrāmyantē॥21॥",
+      "transliteration_generated": false,
+      "english": "In the same manner, it is unrighteous act alone that is the cause of the destruction of peoples by weapons. Those who suffer from excessive lobha (greed), krodha (anger), moha (attachment), and disregard the weak may start fighting among themselves with weapons and attack either the enemies or get attacked by enemies.",
+      "english_source": "carakaonline",
+      "english_alt": "In the same manner, it is unrighteousness alone that is the cause of the destruction of peoples [i.e., janapada-uddhvamsa] by armaments. Those who are moved by extravagant greed, anger, folly, or arrogance despising the weak for the destruction of themselves, their people and the enemy, come into armed conflict either among themselves or with others; or they themselves are attacked by others",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "21",
+          "note": "number confirmed by CarakaSamhitaOnline verse 21"
+        }
+      ],
+      "word_count": 52
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v022-023",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 23,
+      "verse_label": "22-23",
+      "section": "Sinful acts leading to affliction by demons and curse of sages",
+      "sanskrit": "रक्षोगणादिभिर्वा विधै र्भूतसङ्घै स्तमधर्ममन्यद्वाऽप्य पचारान्तरम उपलभ्याभिहन्यन्ते॥२२॥\nतथाऽभिशापप्रभवस्याप्यधर्म एव हेतुर्भवति। ये लुप्तधर्माणो र्मादपेतास्ते रुवृद्धसिद्धर्षिपूज्यानवमत्याहितान्याचरन्ति; ततस्ताः प्रजा गुर्वादिभिरभिशप्ता भस्मतामुपयान्ति प्रागेवानेकपुरुषकुलविनाशाय, नियतप्रत्ययोपलम्भादनियताश्चापरे ॥२३॥",
+      "transliteration": "rakṣōgaṇādibhirvāvividhairbhūtasaṅghaistamadharmamanyadvā'pyapacārāntaramupalabhyābhihanyantē॥22॥\ntathā'bhiśāpaprabhavasyāpyadharma ēva hēturbhavati।\nyē luptadharmāṇō dharmādapētāstē guruvr̥ddhasiddharṣipūjyānavamatyāhitānyācaranti; tatastāḥ prajāgurvādibhirabhiśaptā bhasmatāmupayānti prāgēvānēkapuruṣakulavināśāya,niyatapratyayōpalambhādaniyatāścāparē ॥23॥",
+      "transliteration_generated": false,
+      "english": "People also get destroyed by rakshasa (demons) or other creatures due to unrighteous or other deviant acts. Adharma (unrighteousness) is also the cause of diseases caused as a result of curses. Those who get by without performing religious duties or who shirk from their religious duties tend to behave irresponsibly or are disrespectful to the preceptors, elders, the wise, sages and the nobility. Consequently, such people often get cursed by preceptors etc. Such wraths could destroy individuals or communities immediately or at a pre-determined time.",
+      "english_source": "carakaonline",
+      "english_alt": "Again, it is on account of unrighteousness or some other transgression that the various kinds of diabolic powers, such as the order of the Rakshasas, assail and destroy a people.\n\nLikewise the destruction that springs from a curse has unrighteousness for its motive-force. It is those who are guilty of dereliction of duty that by disrespecting the preceptors, elders adepts, seers and the worshipful ones, act injuriously to themselves\n\nBeing cursed by these preceptors and others to perish in company with their kith and kin they are soon reduced to ashes.\n\nIt follows that others that survive must be of indeterminate life-span from the perception of the cause of such predetermination of the life-span.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22-23"
+        ],
+        "wisdomlib": [
+          "22",
+          "23-1",
+          "23-2",
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "22-23",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 85
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v024-028",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 28,
+      "verse_label": "24-28",
+      "section": "The decrease of virtue and life span by a quarter in each Yuga (time period)",
+      "sanskrit": "प्रागपि चाधर्मादृते नाशुभोत्पत्तिरन्यतोऽभूत्। आदिकाले ह्यदितिसुतसमौजसोऽतिविमलविपुलप्रभावाः प्रत्यक्षदेवदेवर्षिधर्मयज्ञविधिविधानाः शैलसारसंहतस्थिरशरीराः प्रसन्नवर्णेन्द्रियाः पवनसमबल जवपराक्रमाश्चारुस्फिचोऽभिरूपप्रमाणाकृतिप्रसादोपचयवन्तःसत्यार्जवानृशंस्यदानदमनियमतपोपवासब्रह्मचर्यव्रतपरा व्यपगतभयरागद्वेषमोहलोभक्रोधशोकमानरोगनिद्रातन्द्राश्रमक्लमालस्यपरिग्रहाश्च पुरुषा बभूवुरमितायुषः। तेषामुदारसत्त्वगुणकर्मणामचिन्त्यरसवीर्यविपाकप्रभावगुणसमुदितानि प्रादुर्बभूवुः शस्यानि सर्वगुणसमुदितत्वात् पृथिव्यादीनां कृतयुगस्यादौ। भ्रश्यति तु कृतयुगे केषाञ्चिदत्यादानात् साम्पन्निकानां सत्त्वानां शरीरगौरवमासीत्, शरीरगौरवाच्छ्रमः, श्रमादालस्यम्, आलस्यात् सञ्चयः, सञ्चयात् परिग्रहः, परिग्रहाल्लोभः प्रादुरासीत् कृते। ततस्त्रेतायां लोभादभिद्रोहः, अभिद्रोहानृतवचनम्, अनृतवचनात् कामक्रोधमानद्वेषपारुष्याभिघातभयतापशोकचिन्तोद्वेगादयः प्रवृत्ताः। ततस्त्रेतायां धर्मपादोऽन्तर्धानमगमत्। तस्यान्तर्धानात् युगवर्षप्रमाणस्य पादह्रासः, पृथिव्यादेश्च गुणपादप्रणाशोऽभूत्। तत्प्रणाशकृतश्च शस्यानां स्नेहवैमल्यरसवीर्यविपाकप्रभावगुणपादभ्रांशः। ततस्तानि प्रजाशरीराणि हीयमानगुणपादै राहारविहारैरयथापूर्वमुपष्टभ्यमानान्यग्निमारुतपरीतानि प्राग्व्याधिभिर्ज्वरादिभिराक्रान्तानि।\nअतः प्राणिनो ह्रासमवापुरायुषः क्रमश इति॥२४॥\nभवतश्चात्र- युगे युगे धर्मपादः क्रमेणानेन हीयते। गुणपादश्च भूतानामेवं लोकः प्रलीयते॥२५॥\nसंवत्सरशते पूर्णे याति संवत्सरः क्षयम्। देहिनामायुषः काले यत्र यन्मानमिष्यते॥२६॥\nइति विकाराणां प्रागुत्पत्तिहेतुरुक्तो भवति॥२७॥\nएवंवादिनं भगवन्तमग्निवेश उवाच- किन्नु खलु भगवन्! नियतकालप्रमाणमायुः सर्वं न ति॥२८॥",
+      "transliteration": "prāgapi cādharmādr̥tē nāśubhōtpattiranyatō'bhūt।\nādikālē hyaditisutasamaujasō'tivimalavipulaprabhāvāḥ pratyakṣadēvadēvarṣidharmayajñavidhividhānāḥśailasārasaṁhatasthiraśarīrāḥ prasannavarṇēndriyāḥpavanasamabalajavaparākramāścārusphicō'bhirūpapramāṇākr̥tiprasādōpacayavantaḥsatyārjavānr̥śaṁsyadānadamaniyamatapōpavāsabrahmacaryavrataparāvyapagatabhayarāgadvēṣamōhalōbhakrōdhaśōkamānarōganidrātandrāśramaklamālasyaparigrahāścapuruṣā babhūvuramitāyuṣaḥ।\ntēṣāmudārasattvaguṇakarmaṇāmacintyarasavīryavipākaprabhāvaguṇasamuditāni prādurbabhūvuḥśasyāni sarvaguṇasamuditatvāt pr̥thivyādīnāṁ kr̥tayugasyādau।\nbhraśyati tu kr̥tayugē kēṣāñcidatyādānāt sāmpannikānāṁ sattvānāṁ śarīragauravamāsīt,śarīragauravācchramaḥ, śramādālasyam, ālasyāt sañcayaḥ, sañcayāt parigrahaḥ, parigrahāllōbhaḥprādurāsīt kr̥tē।\ntatastrētāyāṁ lōbhādabhidrōhaḥ, abhidrōhānr̥tavacanam, anr̥tavacanātkāmakrōdhamānadvēṣapāruṣyābhighātabhayatāpaśōkacintōdvēgādayaḥ pravr̥ttāḥ।\ntatastrētāyāṁ dharmapādō'ntardhānamagamat।\ntasyāntardhānāt yugavarṣapramāṇasya pādahrāsaḥ, pr̥thivyādēśca guṇapādapraṇāśō'bhūt।\ntatpraṇāśakr̥taśca śasyānāṁ snēhavaimalyarasavīryavipākaprabhāvaguṇapādabhrāṁśaḥ।\ntatastāni prajāśarīrāṇihīyamānaguṇapādairāhāravihārairayathāpūrvamupaṣṭabhyamānānyagnimārutaparītāni prāgvyādhibhirjvarādibhirākrāntāni।\nataḥ prāṇinō hrāsamavāpurāyuṣaḥ kramaśa iti॥24॥\nbhavataścātra-\nyugē yugē dharmapādaḥ kramēṇānēna hīyatē।\nguṇapādaśca bhūtānāmēvaṁ lōkaḥ pralīyatē॥25॥\nsaṁvatsaraśatē pūrṇē yāti saṁvatsaraḥ kṣayam।\ndēhināmāyuṣaḥ kālē yatra yanmānamiṣyatē॥26॥\niti vikārāṇāṁ prāgutpattihēturuktō bhavati॥27॥\nēvaṁvādinaṁ bhagavantamagnivēśa uvāca- kinnu khalu bhagavan! niyatakālapramāṇamāyuḥ sarvaṁ navēti॥28॥",
+      "transliteration_generated": false,
+      "english": "Even in the earliest of times, calamities never resulted from any factor other than adharma (unrighteousness).\nIn the first yuga (kritayuga or satyayuga), people were gifted with vitality equal to those of the sons of Aditi (i.e., devas or Gods) - they were exceedingly pure and unhampered in their powers to perceive the Supreme, the God-like sages, the Divine Law, the religious sacrifices, and the sacrificial rituals. Their bodies were firm like the essence of mountains - compact and stable; they had clear senses and complexions. They had movement, strength and valor like those of the wind; they were with well-formed buttocks, endowed with handsomeness, body-size, cheerfulness and corpulence. They were devoted to truth, honest behavior, compassion, charity, self-restraint, moral discipline, spiritual endeavor, fasting, continence, and religious vows. They were free from fear, desire, aversion, infatuation, greed, anger, despondency, pride, disease, sleep, indolence, fatigue, languor, sloth and spirit of acquisition; and lastly they were bestowed with longevity. For the benefit of these people of noble minds, qualities and deeds, the crops grew with inconceivable rasa, veerya, vipaka, and prabhava, and the virtue of the earth during the dawn of this golden age was charged fully with all excellent qualities.\nAt the end of the satyayuga, however, some affluent people started gaining heaviness in their bodies due to over-indulgence in food. They started suffering from fatigue in lieu of this. Fatigue gave rise to laziness, and laziness made them to accumulate things; accumulation led to the attachment for these things and attachment resulted in greed.\nWith the onset of the tretayuga, greed gave rise to malice in its wake, malice led to falsehood, and falsehood led to passion, anger, vanity, hatred, cruelty, aggression, fear, grief, anxiety, distress and the like. Symbolically, during tretayuga, one-fourth of dharma (religious duties) disappeared, resulting in reduction of the life-span of human beings by a quarter. Similarly, there was reduction in the attributes of earth etc., by a quarter. Because of the reduction of these attributes there was diminution by one quarter of the unctuousness, purity, tastes (rasa), potency (veerya), post digestive effects (vipaka), prabhava and qualities of grains.\nIn effect, this degradation impacted all aspects of living beings that were described to have existed in the satyayuga. There was an unusual change in the maintenance of equilibrium of tissue elements and there was vitiation of agni (pitta) and maruta (vata) by which, first of all, bodies of living beings got afflicted with diseases viz. jwara (fever) etc. Therefore the life-span of living beings underwent gradual diminution.\nThe concluding verse:\nWith the passage of each yuga, righteousness or dharma gets reduced by a quarter, with similar reduction in the qualities of living beings, finally leading to dissolution of the universe. After completion of one hundred years in each yuga there is loss of one year in life span of living beings in respective age. Thus the initial origin of disorders is described.\nAfter lord Atreya's talk, Agnivesha raised a query- Lord! Is the life span of all individuals predetermined or is it not?",
+      "english_source": "carakaonline",
+      "english_alt": "Even in ancient times, calamities never resulted from any factor other than unrighteousness.\n\nIn the primal age, men were endowed with vitality equal to that of the sons of Aditi, exceedingly blameless and unhampered in their powers, had direct knowledge of the gods, the god-like sages, the divine law, the sacrifices, the sacrificial injunctions and the ritual, possessed bodies that were compact and firm like adamant clear senses and complexions, speed, strength and prowess like those of the wind; they were callipygian and their stature, lineaments, carriage and build accorded with their forms; they were devoted to truth, rectitude, compassion, charity, self-restraint, moral discipline, spiritual endeavour, fasting, continence and religious vows; they were free from fear, desire, aversion, infatuation, greed, anger, despondency, pride, disease, sleep, indolence, fatigue, langour, sloth and the spirit of acquisition; and lastly, they were endued with unlimited longevity. For the benefit of these people of heroic minds, qualities and deeds, the crops were replete with wonderful taste, potency, post-digestive effect, specific action and virtue, for the earth during the dawn of the golden age was charged to the full with all excellent qualities.\n\nAs the first age wore on, those who were better circumstanced became heavy of body by over-indulgence; this heaviness of body bred lassitude, lassitude gave rise to indolence, indolence created the need for accumulation of goods, accumulation necessitated acquisition, the spirit of acquisition engendered greed. All this came to pass long ago, in the First Age\n\nThereafter, the bodies of human beings failing to receive sustenance as before from the progressively deteriorating quality of food and exercise and afflicted by heat and wind, soon succumbed to the attacks of fevers and other diseases. Thus, there was a gradual decline in the life span enjoyed by successive generations Thereafter, in the second or Silver Age greed brought malice in its wake; malice led to falsehood; falsehood let loose lust, anger, vanity, hatred, cruelty, aggression, fear, affliction, grief, anxiety, distress and the like. Consequently in the second age, virtue found itself deprived of a quarter of its plenitude. From this quarterly loss in virtue, there followed a similar deterioration in the duration of the succeeding age and in the beneficent power of the Earth and the other elements. It is in consequence of this deterioration that there took place a corresponding deterioration in the sap, purity taste, potency, post-digestive effects, specific action and quality of herbs.\nHere are two verses again-\n\nIn this manner righteousness dwindles in each succeeding age by one quarter and the proto-elements too suffer similar deterioration till eventually the world comes to dissolution.\n\nWhen a hundredth part of the length of an age is past, then the life-span of creatures gets less by one year. This is said with reference to the normal determination of life-span in any given age.\n\nThus, we have narrated the history of the primogenesis of diseases.\n\nUnto the worshipful Atreya, discoursing thus, Agnivesha adderessed the following question, 'What indeed, is the true position as regards the period of life? Is it in every case predetermind, or is it not so?'\nUnto him the master replied-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24-28"
+        ],
+        "wisdomlib": [
+          "24-1",
+          "24-2",
+          "24-3",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 507
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v029-035",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 35,
+      "verse_label": "29-35",
+      "section": "Factors determining the life span",
+      "sanskrit": "तं भगवानुवाच- इहाग्निवेश! भूतानामायुर्युक्तिमपेक्षते। दैवे पुरुषकारे च स्थितं ह्यस्य बलाबलम्॥२९॥\nदैवमात्मकृतं विद्यात् कर्म यत् पौर्वदैहिकम्। स्मृतः पुरुषकारस्तु क्रियते यदिहापरम्॥३०॥\nबलाबलविशेषोऽस्ति तयोरपि च कर्मणोः। दृष्टं हि त्रिविधं कर्म हीनं मध्यममुत्तमम्॥३१॥\nतयोरुदारयोर्युक्तिर्दीर्घस्य च सुखस्य च। नियतस्यायुषो हेतुर्विपरीतस्य चेतरा॥३२॥\nमध्यमा मध्यमस्येष्टा कारणं शृणु चापरम्।३३। दैवं पुरुषकारेण दुर्बलं ह्युपहन्यते॥३३॥\nदैवेन चेतरत् कर्म विशिष्टेनोपहन्यते। दृष्ट्वा यदेके मन्यन्ते नियतं मानमायुषः॥३४॥\nकर्म किञ्चित् क्वचित् काले विपाके नियतं महत्। किञ्चित्त्वकालनियतं प्रत्ययैः प्रतिबोध्यते॥३५॥",
+      "transliteration": "taṁ bhagavānuvāca-\nihāgnivēśa! bhūtānāmāyuryuktimapēkṣatē।\ndaivē puruṣakārē ca sthitaṁ hyasya balābalam॥29॥\ndaivamātmakr̥taṁ vidyāt karma yat paurvadaihikam।\nsmr̥taḥ puruṣakārastu kriyatē yadihāparam॥30॥\nbalābalaviśēṣō'sti tayōrapi ca karmaṇōḥ।\ndr̥ṣṭaṁ hi trividhaṁ karma hīnaṁ madhyamamuttamam॥31॥\ntayōrudārayōryuktirdīrghasya ca sukhasya ca।\nniyatasyāyuṣō hēturviparītasya cētarā॥32॥\nmadhyamā madhyamasyēṣṭā kāraṇaṁ śr̥ṇu cāparam।\ndaivaṁ puruṣakārēṇa durbalaṁ hyupahanyatē॥33॥\ndaivēna cētarat karma viśiṣṭēnōpahanyatē।\ndr̥ṣṭvā yadēkē manyantē niyataṁ mānamāyuṣaḥ॥34॥\nkarma kiñcit kvacit kālē vipākē niyataṁ mahat।\nkiñcittvakālaniyataṁ pratyayaiḥ pratibōdhyatē॥35॥",
+      "transliteration_generated": false,
+      "english": "Lord Atreya replied, \"Agnivesha! The life span of all living beings depends on the proper coordination of two factors, namely, daiva (divine/pre-determined) and purushakara (human effort). Daiva means one's own deeds in the previous life while purushakara stands for one's actions (deeds) in this life\".\nThese two factors are gauged by means of various degrees of strength and weakness, which can be further classified into three kinds- inferior, medium, superior. When both types of action (destiny and efforts) are of the best characters then they make for long, happy and determined life, and if they are of the inferior type, the result is just the opposite (short, unhappy and undetermined life span). When these are medium, then the life-span and its quality are also said to be mediocre (though not entirely unhappy).\nNow listen to the other cause of the pre-determination, or of the life-span. A weak daiva gets subdued by a strong purushakara. Similarly a strong daiva overshadows one's purushakara and because of this, some scholars hold the view that the span of life is invariably predetermined. There are some powerful actions whose implementation takes place at a predetermined time, but there is another kind of action whose implementation is not predetermined and gets manifested in an appropriate atmosphere.",
+      "english_source": "carakaonline",
+      "english_alt": "'This matter of the life span of creatures depends on the consideration of the following factors: life, as regards both its strength and weakness, is determined by destiny as well as human effort.\n\n'Destiny' is to be known as one's own actions done in the former life, while by 'effort' is meant one's activity in this life.\n\nConcerning these two kinds of activity, there are various degrees of strength and weakness; for we see that action is of three kinds-mild, moderate and strong.\n\nWhen both types of action (destiny and effort) are of the best character then they make for long, happy and certain life; the reverse is the ease when both types of action are of the reverse character; when they are moderate, then the life too is moderate. Now listen to a further consideration.\n\nThus, if destiny is weak, it admits of being overcome by effort; conversely, destiny that is powerful will render weak effort nugatory. Some people, observing only this last, rush to the conclusion that all life is predetermined.\n\nThere are some powerful actions whose fructification takes place at a predetermined time; but there is another kind of action whose fructification is not predetermined and lies latent till roused to activity by suitable conditions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29-35"
+        ],
+        "wisdomlib": [
+          "29",
+          "30",
+          "31",
+          "32-32½",
+          "33-34",
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 210
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v036-036",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 36,
+      "verse_label": "36",
+      "section": "The proof of the indeterminateness of the life span",
+      "sanskrit": "तस्मादुभयदृष्टत्वादेकान्तग्रहणमसाधु। निदर्शनमपि चात्रोदाहरिष्यमः- यदि हि नियतकालप्रमाणमायुः सर्वं स्यात्, तदाऽऽयुष्कामाणां न मन्त्रौषधिमणिमङ्गलबल्युपहारहोमनियमप्रायश्चित्तोपवासस्वस्त्ययनप्रणिपातगमनाद्याः या इष्टयश्च प्रयोज्येरन्; नोद्भ्रान्तचण्डचपलगोजोष्ट्रखरतुरगमहिषादयः पवनादयश्च दुष्टाः परिहार्याः स्युः, न प्रपातगिरिविषमदुर्गाम्बुवेगाः, तथा न प्रमत्तोन्मत्तोद्भान्तचण्डचपलमोहलोभाकुलमतयः, नारयः, न प्रवृद्धोऽग्निः, च विविधविषाश्रयाः रीसृपोरगादयः, न साहसं, नादेशकालचर्या, न नरेन्द्रप्रकोप ति; एवमादयो हि भावा नाभावकराः स्युः, आयुषः सर्वस्य नियतकालप्रमाणत्वात्।न चानभ्यस्ताकालमरणभयनिवारकाणामकालमरणभयमागच्छेत् प्रणिनां, व्यर्थाश्चारम्भकथाप्रयोगबुद्धयः स्युर्महर्षीणां रसायनाधिकारे, नापीन्द्रो नियतायुषं शत्रुं वज्रेणाभिहन्यात्, नाश्विनावार्तं भेषजेनोपपादयेतां, न महर्षयो यथेष्टमायुस्तपसा प्राप्नुयुः, न च विदितवेदितव्या महर्षयः ससुरेशाः सम्यक् पश्येयुरुपदिशेयुराचरेयुर्वा। अपि च सर्वचक्षुषामेतत् परं यदैन्द्रं चक्षुः, इदं चाप्यस्माकं तेन प्रत्यक्षं; यथा- पुरुषसहस्राणामुत्थायोत्थायाहवं\nकुर्वतामकुर्वतां चातुल्यायुष्ट्वं, तथा जातमात्राणामप्रतीकारात् प्रतीकाराच्च, अविषविषप्राशिनां चाप्यतुल्यायुष्ट्वमेव, न च तुल्यो योगक्षेम उदपानघटानां चित्रघटानां चोत्सीदतां; तस्माद्धितोपचारमूलं जीवितम्, अतो विपर्ययान्मृत्युः। अपि च देशकालात्मगुणविपरीतानां कर्मणामाहारविकाराणां च क्रमोपयोगः सम्यक्, त्यागः सर्वस्य चातियोगायोगमिथ्यायोगानां, सर्वातियोगसन्धारणम्, असन्धारणमुदीर्णानां च गतिमतां, साहसानां च वर्जनम्, आरोग्यानुवृत्तौ हेतुमुपलभामहे सम्यगुपदिशामः सम्यक् पश्यामश्चेति॥३६॥",
+      "transliteration": "tasmādubhayadr̥ṣṭatvādēkāntagrahaṇamasādhu।\nnidarśanamapi cātrōdāhariṣyamaḥ- yadi hi niyatakālapramāṇamāyuḥ sarvaṁ syāt, tadā yuṣkāmāṇāṁ namantrauṣadhimaṇimaṅgalabalyupahārahōmaniyamaprāyaścittōpavāsasvastyayanapraṇipātagamanādyāḥkriyā iṣṭayaśca prayōjyēran; nōdbhrāntacaṇḍacapalagōjōṣṭrakharaturagamahiṣādayaḥ pavanādayaścaduṣṭāḥ parihāryāḥ syuḥ, na prapātagiriviṣamadurgāmbuvēgāḥ, tathā napramattōnmattōdbhāntacaṇḍacapalamōhalōbhākulamatayaḥ, nārayaḥ, na pravr̥ddhō'gniḥ, cavividhaviṣāśrayāḥ sarīsr̥pōragādayaḥ, na sāhasaṁ, nādēśakālacaryā, na narēndraprakōpa iti; ēvamādayō hibhāvā nābhāvakarāḥ syuḥ, āyuṣaḥ sarvasya niyatakālapramāṇatvāt।\nna cānabhyastākālamaraṇabhayanivārakāṇāmakālamaraṇabhayamāgacchēt praṇināṁ,vyarthāścārambhakathāprayōgabuddhayaḥ syurmaharṣīṇāṁ rasāyanādhikārē, nāpīndrō niyatāyuṣaṁśatruṁ vajrēṇābhihanyāt, nāśvināvārtaṁ bhēṣajēnōpapādayētāṁ, na maharṣayō yathēṣṭamāyustapasāprāpnuyuḥ, na ca viditavēditavyā maharṣayaḥ sasurēśāḥ samyak paśyēyurupadiśēyurācarēyurvā।\napi ca sarvacakṣuṣāmētat paraṁ yadaindraṁ cakṣuḥ, idaṁ cāpyasmākaṁ tēna pratyakṣaṁ; yathā-puruṣasahasrāṇāmutthāyōtthāyāhavaṁ kurvatāmakurvatāṁ cātulyāyuṣṭvaṁ, tathājātamātrāṇāmapratīkārāt pratīkārācca, aviṣaviṣaprāśināṁ cāpyatulyāyuṣṭvamēva, na ca tulyō yōgakṣēmaudapānaghaṭānāṁ citraghaṭānāṁ cōtsīdatāṁ; tasmāddhitōpacāramūlaṁ jīvitam, atō viparyayānmr̥tyuḥ।\napi ca dēśakālātmaguṇaviparītānāṁ karmaṇāmāhāravikārāṇāṁ ca kramōpayōgaḥ samyak, tyāgaḥsarvasya cātiyōgāyōgamithyāyōgānāṁ, sarvātiyōgasandhāraṇam, asandhāraṇamudīrṇānāṁ cagatimatāṁ, sāhasānāṁ ca varjanam, ārōgyānuvr̥ttau hētumupalabhāmahē samyagupadiśāmaḥ samyakpaśyāmaścēti॥36॥",
+      "transliteration_generated": false,
+      "english": "Since, as explained in the preceding verse, life is of two kinds (daiva and purushakara) and they play their roles in the determination of the span of life, it is not desirable to debate which of these is responsible for janapadodhvansa, when a calamity occurs. We wish to explain this point with the following illustration. If the life-span in every case were predetermined, then none would be found to seek longevity by means of acts such as incantation (chanting mantra), wearing amulets, propitiation, sacrifices, offerings, oblations, regimen, atonement (prayaschitta), fasting and other purgative therapies, benedictory rites, genuflexion (the act of bending the knee in worship), pilgrimages and sacrificial rites. People would not feel the need to avoid getting excited, or anxious or protect themselves from running cows, marauding hordes of elephants, camels, donkeys, horses, buffalos, tornados and hurricanes, cataracts (large waterfall), mountains, uneven and difficult places, and strong water currents. One would not abstain from the company of men who are drunk and insane, or in fierce and unstable states or those inflicted by infatuation and greed, enemies, or raging fire. One would not be afraid of various kind of venomous reptiles and serpents, or shirk from committing rash acts, behavior that is not suited to the place and time, and acts that cause displeasure to king and the state. In short, no one would be afraid of anything if all life forms were to be of predetermined duration. Though predetermined death causes fear to those who have not made use of prophylactic measures which ward off such fear. Introductory propositions, stories, recipes and theories propounded by sages become meaningless in situations where death is predetermined. Not even Indra would have been able to kill his enemies with the help of his formidable vajra if everyone were to have pre-determined life span, and neither could the Ashwins have healed anyone with their medicines.\nWhy should the great sages try to obtain a pre-determined life-span? It would also not be necessary for the great sages, along with the lord of Gods (Indra), who already know all that is worth knowing, to see, to instruct and to behave properly.\nNow of all type of evidences that we observe with, the eye is the best means of perception and the following is founded on visual observation. By surveying thousands of cases, we find that the length of life enjoyed by those who repeatedly engage in fighting and those who keep away is not the same. Similarly, the life-span of those whose disorders are rectified as soon as they manifest themselves and those whose disorders are not so treated the length of life enjoyed is not the same; similarly with those who take poison, and those who do not. For instance, the assurance of safety enjoyed by an earthen water pot which is subjected to wear and tear and an ornamental vase is not the same. Hence wholesome regimen is the basis of life and contrary is that of death.\nOne should abstain from excessive, negative and perverted use of time, actions, and senses. It is important to control emotions, not suppress natural urges (to pass bodily wastes), and avoid over-exertion. One should resort to the right and gradual habituation (and not a rapid or quick adoption) to behavior and dietetic articles which are antagonistic to the prevailing region, season and one's own constitution. We know, and therefore we properly advise and observe the above mentioned factors for the maintenance of health.",
+      "english_source": "carakaonline",
+      "english_alt": "Since, thus, we see that life is of both kinds (predetermined and unpredetermined) it is not right to cleave to either side exclusively. On this point, we wish to advance the following illustrations. If the lifeperiod in every case were predetermined, then none would be found to seek longevity by means of such acts as incantations medicinal herbs, magical stones, propitiations, sacrifices, offerings, oblations, regimen, penances, fastings, auspicious rites, genuflexions, pilgrimages, and sacrificial rites; nor would there be any need to avoid rogue, fierce and capricious bulls, elephants, camels, donkeys, horses, buffaloes and the like, and abnoxious winds, as also cataracts, and rapid precipitous and unfordable currents of water in the mountains, men that are drunk insane, vagrant, fierce, capricious and of minds excited by infatuation and greed, enemies, raging conflagrations, various kinds of venomous reptiles and serpents, rash acts, conduct that is out of season and out of place, and the displeasure of the king. For these and suchlike would hold no threat of destruction, all life being of predetermined duration. Again fear of premature death would not assail those who have not made use of prophylactic measures which ward off the threat of premature death The introductory propositions, the stories the recipes and the theories as propounded by the sages, concerning the subject of revitalisation and longevity become meaningless. Not even Indra can slay with his thunderbolt an enemy possessed of a predetermined span of life; nor can the Ashvins heal the ailing with the aid of medicine; norcan the great sages attain, by means of spiritual endeavour, such a period of life as they desire, nor can the great sages, including the chief of the gods himself all of whom know all that is to be known, can be said to perceive, teach and practise what is right.\n\nNow of all types of evidence, this that we observe with the eye is the best, and the following is founded on visual observation. Thus surveying thousands of cases, we find that the length of life enjoyed by those who repeatedly engage in fighting and those who keep away is not the same. Similarly, with regard to those whose disorders are rectified as soon as they manifest themselves and those whose disorders are not so treated the length of life enjoyed is not the same; similarly with those who take poison, and those who do not. For instance, the assurance of safety enjoyed by a water-pot which is subjected to wear and tear, and an ornamental vase is not the same. Thus length of life is a a matter of care and husbandry; the opposite conditions lead to death.\n\nMoreover the right and gradual habituation to behaviour and dietetic articles which are antagonistic to the prevailing clime, season and one's own constitution, avoidance of all that savours of excess, abstinence and abuse, the checking of all extravagant tendencies, the non-suppression of generated excretory urges and the giving up rash acts-all this we find to be conducive to healthful living; this is what we teach, and this is also what we observe.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36"
+        ],
+        "wisdomlib": [
+          "36-1",
+          "36-2",
+          "36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.51,
+      "notes": [],
+      "word_count": 578
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v037-038",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 38,
+      "verse_label": "37-38",
+      "section": "Timely and untimely death",
+      "sanskrit": "परमग्निवेश उवाच- एवं सत्यनियतकालप्रमाणायुषां भगवन्! कथं कालमृत्युरकालमृत्युर्वाभवतीति॥३७॥\nतमुवाच भगवानात्रेयः-\nश्रूयतामग्निवेश! यथा यानसमायुक्तोऽक्षः प्रकृत्यैवाक्षगुणैरुपेतः स च सर्वगुणोपपन्नो वाह्यमानो यथाकालं स्वप्रमाणक्षयादेवावसानं गच्छेत्, तथाऽऽयुः शरीरोपगतं बलवत्प्रकृत्या यथावदुपचर्यमाणं स्वप्रमाणक्षयादेवावसानं गच्छति; स मृत्युः काले। यथा च स एवाक्षोऽतिभाराधिष्ठितत्वाद्विषमपथादपथादक्षचक्रभङ्गाद्वाह्यवाहकदोषादणिमोक्षादनुपाङ्गात् पर्यसनाच्चान्तराऽवसानमापद्यते, तथाऽऽयुरप्ययथाबलमारम्भादयथाग्न्यभ्यवहरणाद्विषमाभ्यावहरणाद्विषमशरीरन्यासादतिमैथुनासत्संश्रयादुदीर्ण- वेगविनिग्रहाद्विधार्यवेगाविधारणाद्भूतविषवाय्वग्न्युपतापादभिघातादाहारप्रतीकारविवर्जनाच्चान्तराऽसानमापद्यते, स मृत्युरकाले; तथा ज्वरादीनप्यातङ्कान्मिथ्योपचरितानकालमृत्यून् पश्याम इति॥३८॥",
+      "transliteration": "ataḥ paramagnivēśa uvāca- ēvaṁ satyaniyatakālapramāṇāyuṣāṁ bhagavan! kathaṁ kālamr̥tyurakālamr̥tyurvābhavatīti॥37॥\ntamuvāca bhagavānātrēyaḥ-\nśrūyatāmagnivēśa! yathā yānasamāyuktō'kṣaḥ prakr̥tyaivākṣaguṇairupētaḥ sa ca sarvaguṇōpapannōvāhyamānō yathākālaṁ svapramāṇakṣayādēvāvasānaṁ gacchēt, tathāyuḥ śarīrōpagataṁ balavatprakr̥tyā yathāvadupacaryamāṇaṁsvapramāṇakṣayādēvāvasānaṁ gacchati; sa mr̥tyuḥ kālē।\nyathā ca sa ēvākṣō'tibhārādhiṣṭhitatvādviṣamapathādapathādakṣacakrabhaṅgādvāhyavāhakadōṣādaṇimōkṣādanupāṅgātparyasanāccāntarā'vasānamāpadyatē,tathāyurapyayathābalamārambhādayathāgnyabhyavaharaṇādviṣamābhyāvaharaṇādviṣamaśarīranyāsādatimaithunādasatsaṁśrayādudīrṇa-vēgavinigrahādvidhāryavēgāvidhāraṇādbhūtaviṣavāyvagnyupatāpādabhighātādāhārapratīkāravivarjanāccāntarā'vasānamāpadyatē, samr̥tyurakālē; tathā jvarādīnapyātaṅkānmithyōpacaritānakālamr̥tyūn paśyāma iti॥38॥",
+      "transliteration_generated": false,
+      "english": "On hearing this, Agnivesha asked, \"Lord! If this is so, that the lives of men are of un-predetermined duration, then what makes for death in due time and death before time (prematurely)?\"\nThe Lord Atreya said to him, \"Listen, Agnivesha! Just as a vehicle with an axle endowed with all good qualities and driven on a good road gets destroyed only after the expiry of its normal life, similarly the life inside the body of an individual endowed with strong physique and wholesome regimen will come to an end only at the end of its normal span (according to the yuga). This is called kalamrityu (timely death). The same vehicle along with its axle may subject itself to premature destruction in the event of a heavy load, uneven road, driving in places where there is no road, breakage of the wheel, defects in the vehicle or the driver, separation of the locking hook, lack of grease or a mishap. Similarly, in the event of overstrain, eating in excess of one's own agni(digestive power), irregular meals, irregular posture of the body, excessive indulgence in sex, company of evil or wicked, suppression of manifested natural urges, non-suppression of urges which should be controlled, affliction with evil spirits (germs), poison, wind and fire, exposure to injuries and avoidance of food and medicines, or if afflicted with diseases but not treated properly, the life of a human being comes to a premature end. This is called akala mrityu (premature death).",
+      "english_source": "carakaonline",
+      "english_alt": "On hearing this, Agnivesha said, \"If thus, O, Lord! the lives of men are of un-predetermined duration, what makes for death in due time and death before time (prematurely)?\"\n\nThe worshipful Atreya said unto him, Listen, O, \"Agnivesha! Let us take for instance, the axle of a carriage, so fashioned as to subserve the ends of an axle. Now that axle, which is endowed with all the needed efficiency, being drawn along, will cease to function only when, in the fullness of time, it is entirely worn out. In the same manner, the life-force, abiding in the body, being endowed with full vitality by nature and maintained in the right manner, will come to an end only with the complete wearing out of itself. This is spoken of as death in due time,\n\nHowever, the self-same axle, if made to support too heavy a load, or if the road over which it moves is very uneven, or, indeed, if there is no road at all where it goes, or if the axle or wheels break, or if the draught animal or the: rider is clumsy, or if the pins fall off, or if it is not properly oiled or is jerked about, then the axle will break down before its time. In the same manner by the undertaking of tasks beyond one's capacity, by eating beyond one s power of digestion, by promiscuous eating, by wrong movement of the body, by over-indulgence in sex-act, by the society of the wicked, by the checking of the generated excretory impulses, by the non-checking of those impulses which require to be checked, by being afflicted by evil spirits, poison, winds and fire, by receiving injuries, by abstaining from food and treatment when needed, the life of a man is cut short. Death, supervening In such circumstances, is premature death, Further, we observe premature death occurring as the result of wrong treatment of such maladies as fever.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37-38"
+        ],
+        "wisdomlib": [
+          "37",
+          "38-1",
+          "38"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 246
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v039-040",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 40,
+      "verse_label": "39-40",
+      "section": "The role of hot water in jwara",
+      "sanskrit": "अथाग्निवेशः पप्रच्छ- किन्नु खलु भगवन्! ज्वरितेभ्यः पानीयमुष्णं प्रयच्छन्ति भिषजो भूयिष्ठं न तथा शीतम्, अस्ति च शीतसाध्योऽपि धातुर्ज्वरकर इति॥३९॥\nतमुवाच भगवानात्रेयः- ज्वरितस्य कायसमुत्थानदेशकालानभिसमीक्ष्य पाचनार्थं पानीयमुष्णं प्रयच्छन्ति भिषजः। ज्वरो ह्यामाशयसमुत्थः, प्रायो भेषजानि चामाशयसमुत्थानां विकाराणां पाचनवमनापतर्पणसमर्थानि भवन्ति; पाचनार्थं च पानीयमुष्णं, तस्मादेतज्ज्वरितेभ्यः प्रयच्छन्ति भिषजो भूयिष्ठम्। तद्धि तेषां पीतं वातमनुलोमयति, अग्निं चोदर्यमुदीरयति, क्षिप्रं जरां गच्छति, श्लेष्माणं परिशोषयति, स्वल्पमपि च पीतं तृष्णाप्रशमनायोपकल्पते; तथायुक्तमपि चैतन्नात्यर्थोत्सन्नपित्ते ज्वरे सदाहभ्रमप्रलापातिसारे वा प्रदेयम्, उष्णेन हि दाहभ्रमप्रलापातिसारा भूयोऽभिवर्धन्ते, शीतेन चोपशाम्यन्तीति॥४०॥",
+      "transliteration": "athāgnivēśaḥ papraccha- kinnu khalu bhagavan! jvaritēbhyaḥ pānīyamuṣṇaṁ prayacchanti bhiṣajōbhūyiṣṭhaṁ na tathā śītam, asti ca śītasādhyō'pi dhāturjvarakara iti॥39॥\ntamuvāca bhagavānātrēyaḥ- jvaritasya kāyasamutthānadēśakālānabhisamīkṣya pācanārthaṁpānīyamuṣṇaṁ prayacchanti bhiṣajaḥ।\njvarō hyāmāśayasamutthaḥ, prāyō bhēṣajāni cāmāśayasamutthānāṁ vikārāṇāṁpācanavamanāpatarpaṇasamarthāni bhavanti; pācanārthaṁ ca pānīyamuṣṇaṁ, tasmādētajjvaritēbhyaḥprayacchanti bhiṣajō bhūyiṣṭham।\ntaddhi tēṣāṁ pītaṁ vātamanulōmayati, agniṁ cōdaryamudīrayati, kṣipraṁ jarāṁ gacchati, ślēṣmāṇaṁpariśōṣayati, svalpamapi ca pītaṁ tr̥ṣṇāpraśamanāyōpakalpatē; tathāyuktamapicaitannātyarthōtsannapittē jvarē sadāhabhramapralāpātisārē vā pradēyam, uṣṇēna hidāhabhramapralāpātisārā bhūyō'bhivardhantē, śītēna cōpaśāmyantīti॥40॥",
+      "transliteration_generated": false,
+      "english": "Agnivesha then questioned Atreya, \"Lord! Why do physicians prescribe hot water to the patients suffering from fever in preference to cold water, although one knows that the dosha (humor) which causes fevers is relieved by sheetala-dravya (cold articles)'\nLord Atreya replied, \"Physicians, after assessing the patient's constitution, etiology of the disease, place and time advise hot beverages to the patient with a view to help them with their digestion. Moreover, fever arises from amashaya (stomach) and the remedies usually used for disorders arise from the stomach with digestive, emetic and depletive properties. As hot beverages promote digestion, the physician generally prescribes them to patients suffering from fever.\nIngestion of hot beverages helps expel gas, stimulates digestive power, digests (the ingested beverage) quickly, dries up the mucus, and relieves thirst when taken even in a smaller quantity.\nNevertheless, hot drinks should not be administered in fevers which are due to exacerbation of pitta-dominant symptoms such as fevers accompanied with excessive burning sensations, giddiness, delirium, and diarrhea, since these disorders are greatly aggravated by hot measures. Such ailments require cold fomentation or cold treatments.",
+      "english_source": "carakaonline",
+      "english_alt": "Agnivesha then questioned, \"How is it. O, Lord! that generally the physicians give hot beverages to the fever-stricken in preference to cold ones, although one would imagine that the humor which causes the fevers is best allayed by refrigerant agents?\"\n\nUnto him the worshipful Atreya made answer. \"The physicians having regard to the factors of the bodily constitution) etiology, clime and season in so far as these have a bearing, give hot beverages to the fever-patient with a view to helping his digestion. For, fever arises from the stomach and the remedies generally used for disorders arising from the stomach own their virtue to their digestive, emetic and depletive action. Hot beverages promote digestion; that is why the physicians generally prescribe then to the fever-parents.\n\nOn being drunk, they regulate the peristaltic movement of Vata, rouse the digestive fire, get soon absorbed, dry up the mucus and tend, even in small quantities to allay thirst.\n\nNevertheless, hot drinks are interdicted in fevers arising from the exacerbation of Pitta, attended by excessive burning, giddiness, delirium and diarrhea, seeing that these disorders are greatly aggravated by hot measures but quieted by cold measures.\nHere is a verse again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39-40"
+        ],
+        "wisdomlib": [
+          "39",
+          "40-1",
+          "40-2",
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 182
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v041-042",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 42,
+      "verse_label": "41-42",
+      "section": "The role of hot water in jwara",
+      "sanskrit": "भवति चात्र-\nशीतेनोष्णकृतान् रोगाञ्छमयन्ति भिषग्विदः।\nये तु शीतकृता रोगास्तेषामुष्णं भिषग्जितम्॥४१॥\nएवमितरेषामपि व्याधीनां निदानविपरीतं भेषजं भवति; यथा- अपतर्पणनिमित्तानां व्याधीनां नान्तरेण पूरणमस्ति शान्तिः, तथा पूरणनिमित्तानां व्याधीनां नान्तरेणापतर्पणम्॥४२॥",
+      "transliteration": "bhavati cātra-\nśītēnōṣṇakr̥tān rōgāñchamayanti bhiṣagvidaḥ।\nyē tu śītakr̥tā rōgāstēṣāmuṣṇaṁ bhiṣagjitam॥41॥\nēvamitarēṣāmapi vyādhīnāṁ nidānaviparītaṁ bhēṣajaṁ bhavati; yathā- apatarpaṇanimittānāṁ vyādhīnāṁnāntarēṇa pūraṇamasti śāntiḥ, tathā pūraṇanimittānāṁ vyādhīnāṁ nāntarēṇāpatarpaṇam॥42॥",
+      "transliteration_generated": false,
+      "english": "The intelligent physician treats disorders originating from heat (or hot sources) with cold measures and the disorders born of cold using hot measures. Thus, the treatment of other diseases is planned with antagonistic measures of etiological factors since there is no alleviation of the disorders caused by apatarpana without santarpana, and of those caused by santarpana without apatarpana.",
+      "english_source": "carakaonline",
+      "english_alt": "The intelligent physicians allay the disorders born of heat by cold measures; and for those disorders that are born of cold, hot measures constitute the right treatment.\n\nSimilarly, with regard to the other ailments, too, treatment that allays, partakes of the opposite nature to that of etiology. Thus, for disorders born of depletion there is no cure excepting impletion; conversely for disorders of repletion there is no remedy save depletion",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41-42"
+        ],
+        "wisdomlib": [
+          "41",
+          "42"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 58
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v043-045",
+      "pada": null,
+      "verse_start": 43,
+      "verse_end": 45,
+      "verse_label": "43-45",
+      "section": "Individuals naturally unfit for treatment",
+      "sanskrit": "अपतर्पणमपि च त्रिविधं- लङ्घनं, लङ्घनपाचनं, दोषावसेचनं चेति॥४३॥\nतत्र लङ्घनमल्पबलदोषाणां, लङ्घनेन ह्यग्निमारुतवृद्ध्या वातातपपरीतमिवाल्पमुदकमल्पो दोषः प्रशोषमापद्यते; लङ्घनपाचने तु मध्यबलदोषाणां, लङ्घनपाचनाभ्यां हि सूर्यसन्तापमारुताभ्यां पांशुभस्मावकिरणैरिव चानतिबहूदकं मध्यबलो दोषः प्रशोषमापद्यते; बहुदोषाणां पुनर्दोषावसेचनमेव कार्यं, न ह्यभिन्ने केदारसेतौ पल्वलाप्रसेकोऽस्ति, तद्वद्दोषावसेचनम्॥४४॥\nदोषावसेचनमन्यद्वा भेषजं प्राप्तकालमप्यातुरस्य नैवंविधस्य कुर्यात्। तद्यथा- अनपवादप्रतीकारस्याधनस्यापरिचारकस्य वैद्यमानिनश्चण्डस्यासूयकस्य तीव्राधर्मारुचेरतिक्षीणबलमांसशोणितस्यासाध्यरोगोपहतस्य मुमूर्षुलिङ्गान्वितस्य चेति। एवंविधं ह्यातुरमुपचरन् भिषक् पापीयसाऽयशसा योगमृच्छतीति॥४५॥",
+      "transliteration": "apatarpaṇamapi ca trividhaṁ- laṅghanaṁ, laṅghanapācanaṁ, dōṣāvasēcanaṁ cēti॥43॥\ntatra laṅghanamalpabaladōṣāṇāṁ, laṅghanēna hyagnimārutavr̥ddhyāvātātapaparītamivālpamudakamalpō dōṣaḥ praśōṣamāpadyatē; laṅghanapācanē tumadhyabaladōṣāṇāṁ, laṅghanapācanābhyāṁ hi sūryasantāpamārutābhyāṁ pāṁśubhasmāvakiraṇairivacānatibahūdakaṁ madhyabalō dōṣaḥ praśōṣamāpadyatē; bahudōṣāṇāṁ punardōṣāvasēcanamēva kāryaṁ,na hyabhinnē kēdārasētau palvalāprasēkō'sti, tadvaddōṣāvasēcanam॥44॥\ndōṣāvasēcanamanyadvā bhēṣajaṁ prāptakālamapyāturasya naivaṁvidhasya kuryāt।\ntadyathā- anapavādapratīkārasyādhanasyāparicārakasya vaidyamāninaścaṇḍasyāsūyakasyatīvrādharmārucēratikṣīṇabalamāṁsaśōṇitasyāsādhyarōgōpahatasya mumūrṣuliṅgānvitasya cēti।\nēvaṁvidhaṁ hyāturamupacaran bhiṣak pāpīyasā'yaśasā yōgamr̥cchatīti॥45॥",
+      "transliteration_generated": false,
+      "english": "Apatarpana (depletion) is of three kinds viz, langhana (reducing therapy), langhana pachana (reducing therapy along with therapies for digestion of ama dosha) and doshavasechana (elimination of vitiated dosha from the body). (A detailed treatment of this topic has already been provided in the Sutra Sthana section of the Charaka Samhita.)\nLanghana is indicated in disorders of mild morbidity. Through this procedure, digestive fire and vata is stimulated that helps reduce alpa dosha (mild vitiation of dosha) like a small quantity of water exposed to the sun and wind dries up.\nLanghana pachana is indicated in disorders of moderate morbidity. Through this combined therapy involving langhana and stimulated digestion, disorders of moderate morbidity are dried up \"like a sink that is acted upon by the sun and wind on the one hand, and by a sprinkling of dust and ashes on the other\".\nIn disorders of severe morbidity, there is only one course available, which is the elimination of toxic dosha. There is no remedy for overflowing of a pool except for creating a breach in its field barrier.\nOnce the state of a disease is assessed, the physician should remember that even if elimination therapies could be felt as necessary or required, other forms of depletion therapies and nourishing therapies should not be administered to such patients as those who have not been absolved of allegations against them, those who are without wealth or attendants, those who do not follow their doctors' instructions, those who are violent, those who are jealous, those who take keen pleasure in vicious acts, those whose strength, muscle bulk, and blood have been excessively depleted, those who are suffering from incurable diseases, and those who exhibit fatal prognostic signs. By treating such patients, the physician commits sin and attracts defamation and ignominy.",
+      "english_source": "carakaonline",
+      "english_alt": "Now depletion is of three kinds viz., starvation, starvation and activation of digestion, and elimination of morbid matter.\n\nNow, starvation is indicated in disorders of slight morbidity. Thereby the digestive fire and Vata being stimulated the slight morbidity is blotted out like a small quantity of water exposed to the sun and wind.\n\nStarvation and stimulation of digestion are indicated in disorders of moderate morbidity. For, by the starvation and the activation of digestion, the disorders of moderate morbidity are dried up like a sink that is acted upon by the sun and wind on the one hand and on the other is silted up by the falling dust and ashes.\n\nAs regards, however, disorders of severe morbidity, there is only one course, the elimination of the morbid matter. For, without making a breach in its dam, a reservoir cannot be drained of its water. Similar is the need for drainage in cases of excessive morbidity.\n\nHowever, neither the therapy of elimination of morbid matter nor any other kind of medication should be administered, even when indicated, to the following kinds of patients-one who has not justified his honor when it is questioned, one.who is without wealth or attendants, one who fancies himself to be a doctor, one who is fierce-tempered one who is envious, one who takes keen pleasure in vicious acts, one who has lost his strength, flesh or blood to an inordinate extent, one who is afflicted of an incurable disease, and one who presents the fatal prognostic signs. By treating such a patient, the physician incurs opprobrious odium.\nHere is a verse again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "43-45"
+        ],
+        "wisdomlib": [
+          "43",
+          "44-1",
+          "44-2",
+          "44",
+          "45"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 297
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v046-048",
+      "pada": null,
+      "verse_start": 46,
+      "verse_end": 48,
+      "verse_label": "46-48",
+      "section": "Types of land",
+      "sanskrit": "भवति चात्र- तदात्वे चानुबन्धे वा यस्य स्यादशुभं फलम्। कर्मणस्तन्न कर्तव्यमेतद्बुद्धिमतां मतम्॥४६॥\n(अल्पोदकद्रुमो यस्तु प्रवातः प्रचुरातपः। ज्ञेयः स जाङ्गलो देशः स्वल्परोगतमोऽपि च॥४७॥\nप्रचुरोदकवृक्षो यो निवातो दुर्लभातपः। अनूपो बहुदोषश्च, समः साधारणो मतः)॥४८॥",
+      "transliteration": "bhavati cātra-\ntadātvē cānubandhē vā yasya syādaśubhaṁ phalam।\nkarmaṇastanna kartavyamētadbuddhimatāṁ matam॥46॥\n(alpōdakadrumō yastu pravātaḥ pracurātapaḥ।\njñēyaḥ sa jāṅgalō dēśaḥ svalparōgatamō'pi ca॥47॥\npracurōdakavr̥kṣō yō nivātō durlabhātapaḥ।\nanūpō bahudōṣaśca, samaḥ sādhāraṇō mataḥ)॥48॥",
+      "transliteration_generated": false,
+      "english": "According to the wise, one should not to resort to an action which either immediately or later results in evil or undesirable consequences.\nA region that sees scanty rainfall and desert vegetation is called jangala desha (arid land), and such a land is swept by high winds and abundant sunshine. It causes minimum number of diseases. That region which has abundant rainfall and luxuriant vegetation, scarcity of air and sunshine is known as anupa desha (wet land). The climate in such lands causes many dosha (bodily disorders). If the characteristics of these two varieties of desha are in balance in a land, such a place is known as sadharana desha (normal land).",
+      "english_source": "carakaonline",
+      "english_alt": "One ought not to engage in an action which either in the doing or the consequence, gives rise to evil. Such is the view of the wise.\n\nThat is to be known as Jangala (arid) country which has scanty rainfall and vegetation, and is swept by high winds and enjoys abundant sunshine and which is least unhealthy.\n\nThat country which has abundant rainfall and luxuriant vegetation, few high winds and little sunshine, which gives rise to many bodily disorders is known as (Anūpa) wet-land. Where these two extremes are balanced that country is known as normal.\nHere are the recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "46-48"
+        ],
+        "wisdomlib": [
+          "46",
+          "47",
+          "48"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "46-48",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 112
+    },
+    {
+      "passage_id": "vimanasthana_ch03_v049-052",
+      "pada": null,
+      "verse_start": 49,
+      "verse_end": 52,
+      "verse_label": "49-52",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nपूर्वरूपाणि सामान्या हेतवः सस्वलक्षणाः। देशोद्ध्वंसस्य भैषज्यं हेतूनां मूलमेव च॥४९॥\nप्राग्विकारसमुत्पत्तिरायुषश्च क्षयक्रमः। मरणं प्रति भूतानां कालाकालविनिश्चयः॥५०॥\nयथा चाकालमरणं यथायुक्तं च भेषजम्। सिद्धिं यात्यौषधं येषां न कुर्याद्येन हेतुना॥५१॥\nतदात्रेयोऽग्निवेशाय निखिलं सर्वमुक्तवान्। देशोद्ध्वंसनिमित्तीये विमाने मुनिसत्तमः॥५२॥\nइत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते विमानस्थाने जनपदोद्ध्वंसनीयविमानं नाम तृतीयोऽध्यायः॥३॥",
+      "transliteration": "tatra ślōkāḥ-\npūrvarūpāṇi sāmānyā hētavaḥ sasvalakṣaṇāḥ।\ndēśōddhvaṁsasya bhaiṣajyaṁ hētūnāṁ mūlamēva ca॥49॥\nprāgvikārasamutpattirāyuṣaśca kṣayakramaḥ।\nmaraṇaṁ prati bhūtānāṁ kālākālaviniścayaḥ॥50॥\nyathā cākālamaraṇaṁ yathāyuktaṁ ca bhēṣajam।\nsiddhiṁ yātyauṣadhaṁ yēṣāṁ na kuryādyēna hētunā॥51॥\ntadātrēyō'gnivēśāya nikhilaṁ sarvamuktavān।\ndēśōddhvaṁsanimittīyē vimānē munisattamaḥ॥52॥",
+      "transliteration_generated": false,
+      "english": "To sum up, premonitory signs and symptoms that precede destruction of communities, environmental factors that cause such calamities (along with their individual characteristics), remedial measures, sources of the destructive causes, origin of diseases in ancient period, the order of gradual diminution in the life-span, the determination of timely and untimely death, cause of premature death, selection of treatment to achieve success, and the reason for not treating a particular patient - all these aspects have been expounded in the form of a dialogue between Lord Atreya and Agnivesha in this chapter on janapadodhwansa (destruction of communities).\nThus ends the third chapter on janapadodhwansa of the vimana section, composed by Agnivesha and redacted by Charaka.",
+      "english_source": "carakaonline",
+      "english_alt": "The portents that precede great destruction of peoples [i.e., janapada-uddhvamsa], the [general?] causes from which such destruction proceeds together with their individual characteristics the countermeasures, the source of the destructive causes the primogenesis of disease, the order of gradual diminution in the life-span of creatures, the determination of timely and untimely death, the manner of the occurrence of premature death, how administered a treatment achieves success, the patients that are not to be treated and for what reason-all this, has been expounded by Atreya, the best of the seers, to Agnivesha, in this chapter on the specific determination of the measure of wholesale destruction of Populations by Epidemics.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "49-52"
+        ],
+        "wisdomlib": [
+          "49-52"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 114
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "3",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Specific Determination of Measure in the treatise compiled by Agnivesha and revised by Caraka, the third chapter entitled \"The Specific Determination of the Measure of Depopulation by Epidemics (janapadoddhvamsaniya-janapadoddhvamsa-uddhvamsa-vimana)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 20,
+    "verses": 52,
+    "both_english": 20,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 20,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 3711,
+    "words_english_alt": 3770
+  }
+}

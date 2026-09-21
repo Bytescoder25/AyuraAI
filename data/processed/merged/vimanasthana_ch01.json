@@ -1,0 +1,859 @@
+{
+  "sthana": "Vimanasthana",
+  "sthana_number": 3,
+  "chapter_number": 1,
+  "chapter_slug": "vimanasthana_ch01",
+  "chapter_title_english": "Taste-based factors for the measurement of diseases and drugs",
+  "chapter_title_english_alt": "The Measure of Tastes (rasa-vimana)",
+  "chapter_title_sanskrit": "Rasa Vimana Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Rasa_Vimana_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730008.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Measure of Tastes (rasa-vimana)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730008.html",
+        "verses": 53
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "vimanasthana_ch01_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो रसविमानं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō rasavimānaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter Rasa Vimana(Taste-based factors for the measurement of diseases and drugs). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The specific determination of the measure of Tastes (rasa-vimana-vimāna)\".\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Importance and objective of vimana sthana",
+      "sanskrit": "इह खलु व्याधीनां निमित्तपूर्वरूपरूपोपशयसङ्ख्याप्राधान्यविधिविकल्प बलकालविशेषाननुप्रविश्यानन्तरं दोषभेषजदेशकालबलशरीरसाराहारसात्म्यसत्त्वप्रकृतिवयसां मानमवहितमनसा यथावज्ज्ञेयं भवति भिषजा, दोषादिमानज्ञानायत्तत्वात् क्रियायाः।\nन ह्यमानज्ञो दोषादीनां भिषग् व्याधिनिग्रहसमर्थो भवति।\nतस्माद्दोषादिमानज्ञानार्थं विमानस्थानमुपदेक्ष्यामोऽग्निवेश! ॥३॥",
+      "transliteration": "iha khalu vyādhīnāṁ nimittapūrvarūparūpōpaśayasaṅkhyāprādhānyavidhivikalpa balakālaviśēṣānanupraviśyānantaraṁ dōṣabhēṣajadēśakālabalaśarīrasārāhārasātmyasattvaprakr̥tivayasāṁ mānamavahitamanasā yathāvajjñēyaṁ bhavati bhiṣajā, dōṣādimānajñānāyattatvāt kriyāyāḥ।\nna hyamānajñō dōṣādīnāṁ bhiṣag vyādhinigrahasamarthō bhavati।\ntasmāddōṣādimānajñānārthaṁ vimānasthānamupadēkṣyāmō'gnivēśa!॥3॥",
+      "transliteration_generated": false,
+      "english": "After comprehending the features of a disease in terms of its etiology, prodromal features, signs and symptoms, suitability, number, predominance of morbid factor, classification, proportional variation, intensity and duration, the physician should assess carefully the features of the drugs, agents, and the constitution of the patient (dosha, drugs, place, time, strength, body, constitutional dominance of one or the other dhatu, diet, suitability, psyche, constitution and age) because the therapeutic interventions depend on the knowledge of the features of dosha, etc. A physician having no knowledge of the features of dosha is incapable of controlling the disease. Hence O Agnivesha! For the knowledge of the features of dosha, etc., we shall describe this section on vimana (specific features)",
+      "english_source": "carakaonline",
+      "english_alt": "After studying the characteristics of etiolgy, premonitory symptoms, signs and symptoms, homologation, number, predominant morbidity, mode of classification, pathological combination, intensity and periodicity of the disease, the physician should strive to acquire, by means of studious application, the accurate knowledge of clime, season strength, constitution, vitality, diet, homologation, psychic make up, habit and age, as treatment depends on the accurate recognition of the measure of humors and of the other factors.\n\nThe physician ignorant of this science of specific measure of tastes (rasa-vimana), humors etc., cannot subdue diseases. Therefore, O, Agnivesha! we shall expound the section on specific determination with a view to elucidate the knowledge of the measure of tastes, humors etc.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3-1",
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 117
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Effect of Rasa",
+      "sanskrit": "तत्रादौ रसद्रव्यदोषविकारप्रभावान् वक्ष्यामः।\nरसास्तावत् षट्- मधुराम्ललवणकटुतिक्तकषायाः।\nते सम्यगुपयुज्यमानाः शरीरं यापयन्ति, मिथ्योपयुज्यमानास्तु खलु\nदोषप्रकोपायोपकल्पन्ते॥४॥",
+      "transliteration": "tatrādau rasadravyadōṣavikāraprabhāvān vakṣyāmaḥ।\nrasāstāvat ṣaṭ- madhurāmlalavaṇakaṭutiktakaṣāyāḥ।\ntē samyagupayujyamānāḥ śarīraṁ yāpayanti, mithyōpayujyamānāstu khalu dōṣaprakōpāyōpakalpantē॥4॥",
+      "transliteration_generated": false,
+      "english": "To start with, we shall talk about the effects of rasa, dravya (substance), dosha and vikara (disorder). Rasas, as we know, are six - sweet, sour, saline, pungent, bitter and astringent. These maintain the body in harmony if used appropriately otherwise vitiate the dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "Now, first of all, we shall discourse on the action of tastes, substances, humors and disorders. The tastes are six-sweet, acid, salt, pungent, bitter and astringent. These property used sustain the body in health; ill-used, they bring about the provocation of the humors.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Effect of rasa on dosha",
+      "sanskrit": "दोषाः पुनस्त्रयो वातपित्तश्लेष्माणः।\nते प्रकृतिभूताः शरीरोपकारका भवन्ति, विकृतिमापन्नास्तु खलु नानाविधैर्विकारैः शरीरमुपतापयन्ति॥५॥",
+      "transliteration": "dōṣāḥ punastrayō vātapittaślēṣmāṇaḥ।\ntē prakr̥tibhūtāḥ śarīrōpakārakā bhavanti, vikr̥timāpannāstu khalu nānāvidhairvikāraiḥ śarīramupatāpayanti॥5॥",
+      "transliteration_generated": false,
+      "english": "Dosha are three - vata, pitta and kapha. In their normal state, these are beneficial to the body while in an abnormal state, these afflict the body with various disorders.",
+      "english_source": "carakaonline",
+      "english_alt": "And the humors are three: Vata, Pitta and Kapha. When normal they cause the proper functioning of the body; when they have become abnormal they certainly afflict the body by causing disorders of various types",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.65,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Effect of rasa on dosha",
+      "sanskrit": "तत्र दोषमेकैकं त्रयस्त्रयो रसा जनयन्ति, त्रयस्त्रयश्चोपशमयन्ति।\nतद्यथा- कटुतिक्तकषाया वातं जनयन्ति, मधुराम्ललवणास्त्वेनं\nशमयन्ति; कट्वम्ललवणाः पित्तं जनयन्ति, मधुरतिक्तकषायास्त्वेनच्छ्मयन्ति;\nमधुराम्ललवणाः श्लेष्माणं जनयन्ति, कटुतिक्तकषायास्त्वेनं शमयन्ति॥६॥",
+      "transliteration": "tatra dōṣamēkaikaṁ trayastrayō rasā janayanti, trayastrayaścōpaśamayanti।\ntadyathā- kaṭutiktakaṣāyā vātaṁ janayanti, madhurāmlalavaṇāstvēnaṁ śamayanti; kaṭvamlalavaṇāḥ pittaṁ janayanti, madhuratiktakaṣāyāstvēnacchmayanti; madhurāmlalavaṇāḥ ślēṣmāṇaṁ janayanti, kaṭutiktakaṣāyāstvēnaṁ śamayanti॥6॥",
+      "transliteration_generated": false,
+      "english": "Three rasas aggravate one dosha while the other three pacify it. For example, pungent, bitter and astringent (rasa) aggravate vata while sweet, sour and saline pacify it. Likewise, pungent, sour and saline rasas aggravate pitta while sweet, bitter and astringent ones pacify it. Sweet, sour and saline rasa aggravate kapha while pungent, bitter and astringent pacify it.",
+      "english_source": "carakaonline",
+      "english_alt": "Each of these three humors is provoked by three tastes and is allayed by the other three tastes.\n\nThus, the pungent, bitter and astringent tastes provoke Vata; the sweet, acid and salt tastes allay it; the pungent, acid and salt tastes provoke Pitta; the sweet, bitter and astringent tastes allay it; the sweet, acid and salt tastes provoke Kapha; the pungent bitter and astringent tastes allay it.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6-1",
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.47,
+      "notes": [],
+      "word_count": 57
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Effect of rasa on dosha",
+      "sanskrit": "रसदोषसन्निपाते तु ये रसा यैर्दोषैः समानगुणाः समानगुणभूयिष्ठा वा भवन्ति\nते तानभिवर्धयन्ति, विपरीतगुणा विपरीतगुणभूयिष्ठा वा शमयन्त्यभ्यस्यमाना इति।\nएतद्व्यवस्थाहेतोः षट्त्वमुपदिश्यते रसानां परस्परेणासंसृष्टानां, त्रित्वं च दोषाणाम्॥७॥",
+      "transliteration": "rasadōṣasannipātē tu yē rasā yairdōṣaiḥ samānaguṇāḥ samānaguṇabhūyiṣṭhā vā bhavanti tē tānabhivardhayanti, viparītaguṇā viparītaguṇabhūyiṣṭhā vā śamayantyabhyasyamānā iti।\nētadvyavasthāhētōḥ ṣaṭtvamupadiśyatē rasānāṁ parasparēṇāsaṁsr̥ṣṭānāṁ, tritvaṁ ca dōṣāṇām॥7॥",
+      "transliteration_generated": false,
+      "english": "In case of the conjunction of rasa and dosha, rasas aggravate those dosha sharing similar properties and pacify those that have opposing or antagonistic properties. This explains six rasas for the three dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "As regards the interaction of tastes and humors, the use of tastes which are homologous are mostly homogeneous in quality to a particular humor, augment that humor, whereas the use of the tastes which are antagonistic in quality to a particular humor, will allay that humor. It is in order to enable the understanding of this mode of operation that the hexaplicity of tastes and the triplicity of humors, considered individually, that is, uncombined with each other, has been taught.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.05,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Effect of rasa on dosha",
+      "sanskrit": "संसर्गविकल्पविस्तरो ह्येषामपरिसङ्ख्येयो भवति, विकल्पभेदापरिसङ्ख्येयत्वात्॥८॥",
+      "transliteration": "saṁsargavikalpavistarō hyēṣāmaparisaṅkhyēyō bhavati, vikalpabhēdāparisaṅkhyēyatvāt॥8॥",
+      "transliteration_generated": false,
+      "english": "Details of mutual combinations and proportional variations with regard to them are innumerable because these variations are innumerable.",
+      "english_source": "carakaonline",
+      "english_alt": "The extent of their combination and permutations is innumerable on account of the innumerability of the varying degrees of their possible combinations and permutations.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 18
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Effect of rasa on dosha",
+      "sanskrit": "तत्र खल्वनेकरसेषु द्रव्येष्वनेकदोषात्मकेषु च विकारेषु रसदोषप्रभावमेकैकश्येनाभिसमीक्ष्य ततो द्रव्यविकारयोः प्रभावतत्त्वं व्यवस्येत्॥९॥",
+      "transliteration": "tatra khalvanēkarasēṣu dravyēṣvanēkadōṣātmakēṣu ca vikārēṣu rasadōṣaprabhāvamēkaikaśyēnābhisamīkṣya tatō dravyavikārayōḥ prabhāvatattvaṁ vyavasyēt॥9॥",
+      "transliteration_generated": false,
+      "english": "Whether it is an agent (generically termed dravya in Sanskrit) with multiple rasas or a disorder having afflictions of various dosha, one should first critically analyze the role of each rasa or dosha individually and then determine the effect of the dravya and the disorder.",
+      "english_source": "carakaonline",
+      "english_alt": "Now, from among the substances evincing various tastes and from among the disorders evincing morbidity of various humors, examining the actions of each of the tastes and humors individually, one should thereafter determine the action of the given substance and of the given disorder.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Effect of rasa on dosha",
+      "sanskrit": "न त्वेवं खलु सर्वत्र।\nन हि विकृतिविषमसमवेतानां नानात्मकानां परस्परेण चोपहतानामन्यैश्च विकल्पनैर्विकल्पितानामवयवप्रभावानुमानेनैव समुदायप्रभावतत्त्वमध्यवसातुं शक्यम्॥१०॥",
+      "transliteration": "na tvēvaṁ khalu sarvatra।\nna hi vikr̥tiviṣamasamavētānāṁ nānātmakānāṁ parasparēṇa cōpahatānāmanyaiśca vikalpanairvikalpitānāmavayavaprabhāvānumānēnaiva samudāyaprabhāvatattvamadhyavasātuṁ śakyam॥10॥",
+      "transliteration_generated": false,
+      "english": "But this rule is not applicable universally because in case of complex disorders (and dravya) where the effect is not exactly in accordance with the cause due to multiple causative factors operating, with differing (often conflicting) modes of operation, it is not possible to determine the effect of the dravya or the disease on the basis of the effect of individual rasa or dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "But this does not hold good every where. It is not possible to infer the action of a compound substance from the action of the constituents, as in a compound the properties of various forms and properties and methods one with the other get changed, when thus variously combined.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.05,
+      "notes": [],
+      "word_count": 64
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Effect of rasa on dosha",
+      "sanskrit": "तथायुक्ते हि समुदये समुदायप्रभावतत्त्वमेवमेवोपलभ्य ततो द्रव्यविकारप्रभावतत्त्वं व्यवस्येत्॥११॥",
+      "transliteration": "tathāyuktē hi samudayē samudāyaprabhāvatattvamēvamēvōpalabhya tatō dravyavikāraprabhāvatattvaṁ vyavasyēt॥11॥",
+      "transliteration_generated": false,
+      "english": "In such cases, the effect of the dravya or the disease is ascertained on the basis of their cumulative action.",
+      "english_source": "carakaonline",
+      "english_alt": "In such complex cases, therefore, one should, having ascertained the action of the compound substance as a whole, determine the action of that compound substance on the particular combination of humors.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Effect of rasa on dosha",
+      "sanskrit": "तस्माद्रसप्रभावतश्च द्रव्यप्रभावतश्च दोषप्रभावतश्च विकारप्रभावतश्च तत्त्वमुपदेक्ष्यामः॥१२॥",
+      "transliteration": "tasmādrasaprabhāvataśca dravyaprabhāvataśca dōṣaprabhāvataśca vikāraprabhāvataśca tattvamupadēkṣyāmaḥ॥12॥",
+      "transliteration_generated": false,
+      "english": "Hence we shall describe the concept according to the effect of rasa (individual) and dravya (total) on one side and dosha (individual) and disease (total) on the other.",
+      "english_source": "carakaonline",
+      "english_alt": "Hence we shall expound the principles of action with reference to tastes, substances, humors and disorders.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Dravya prabhava (effect of dravya)",
+      "sanskrit": "तत्रैष रसप्रभाव उपदिष्टो भवति।\nद्रव्यप्रभावं पुनरुपदेक्ष्यामः।\nतैलसर्पिर्मधूनि वातपित्तश्लेष्मप्रशमनार्थानि द्रव्याणि भवन्ति॥१३॥",
+      "transliteration": "tatraiṣa rasaprabhāva upadiṣṭō bhavati।\ndravyaprabhāvaṁ punarupadēkṣyāmaḥ।\ntailasarpirmadhūni vātapittaślēṣmapraśamanārthāni dravyāṇi bhavanti॥13॥",
+      "transliteration_generated": false,
+      "english": "The effects of the six types of rasa were described in an earlier verse. Now we shall describe the effect of dravya. Oil, ghee and honey are the substances capable of pacifying vata, pitta and kapha respectively.",
+      "english_source": "carakaonline",
+      "english_alt": "The actions of tastes have been enunciated. Now, we shall expound the actions of substances; oil, ghee and honey are the allaying agents in Vata, Pitta and Kapha respectively.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Dravya prabhava (effect of dravya)",
+      "sanskrit": "तत्र तैलं स्नेहौष्ण्यगौरवोपपन्नत्वाद्वातं जयति सततमभ्यस्यमानं; वातो हि रौक्ष्यशैत्यलाघवोपपन्नो विरुद्धगुणो भवति, विरुद्धगुणसन्निपाते हि भूयसाऽल्पमवजीयते, तस्मात्तैलं वातं जयति सततमभ्यस्यमानम्। सर्पिः खल्वेवमेव पित्तं जयति, माधुर्याच्छैत्यान्मन्दत्वाच्च; पित्तं ह्यमधुरमुष्णं तीक्ष्णं च। मधु च श्लेष्माणं जयति, रौक्ष्यात्तैक्ष्ण्यात् कषायत्वाच्च; श्लेष्मा हि स्निग्धो मन्दो मधुरश्च । यच्चान्यदपि किञ्चिद्द्रव्यमेवं वातपित्तकफेभ्यो गुणतो विपरीतं स्यात्तच्चैताञ्जयत्यभ्यस्यमानम्॥१४॥",
+      "transliteration": "tatra tailaṁ snēhauṣṇyagauravōpapannatvādvātaṁ jayati satatamabhyasyamānaṁ; vātō hi raukṣyaśaityalāghavōpapannō viruddhaguṇō bhavati, viruddhaguṇasannipātē hi bhūyasā'lpamavajīyatē, tasmāttailaṁ vātaṁ jayati satatamabhyasyamānam।\nsarpiḥ khalvēvamēva pittaṁ jayati, mādhuryācchaityānmandatvācca; pittaṁ hyamadhuramuṣṇaṁ tīkṣṇaṁ ca।\nmadhu ca ślēṣmāṇaṁ jayati, raukṣyāttaikṣṇyāt kaṣāyatvācca; ślēṣmā hi snigdhō mandō madhuraśca ।\nyaccānyadapi kiñciddravyamēvaṁ vātapittakaphēbhyō guṇatō viparītaṁ syāttaccaitāñjayatyabhyasyamānam॥14॥",
+      "transliteration_generated": false,
+      "english": "Oil possesses the properties of unctuousness, hotness and heaviness and as such pacifies vata when used regularly. Vata possesses roughness, coldness and lightness and is thus pacified by the habitual use of oil. In the same way, ghee's sweetness, coldness and dullness overcomes pitta's non-sweet, hot and sharp properties. Finally, honey's roughness, sharpness and astringency neutralizes the effects of kapha's unctuous, dull and sweet properties. Any other substance which is antagonistic in properties to vata, pitta and kapha will similarly help in pacifying them when used regularly.",
+      "english_source": "carakaonline",
+      "english_alt": "Among these the regular use of oil subdues Vata on account of its possessing unctuous, hot. and heavy qualities, for Vata, possessing as it does the qualities of dryness, coldness and lightness, is of the opposite nature. When there is interaction between the qualities of the opposite type, it is the stronger that subdues the weaker. Hence the systematic use of oil subdues Vata.\n\nSimilarly, ghee subdues Pitta owing to its sweet, cooling and.slow qualities, for Pitta is anti-sweet, hot and acute in quality.\n\nAnd honey subdues Kapha on.account of its dry, acute and astringent qualities as Kapha is unctuous, dense and sweet.\n\nIn this manner, the use of other substances too, which are antagonistic in quality to Vata, Pitta and Kapha will subdue these humors when used regularly.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14-1",
+          "14-2",
+          "14-3",
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 87
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Three substances contra-indicated for long term consumption and their effects on body",
+      "sanskrit": "अथ खलु त्रीणि द्रव्याणि नात्युपयुञ्जीताधिकमन्येभ्यो द्रव्येभ्यः; तद्यथा- पिप्पली, क्षारः, लवणमिति॥१५॥",
+      "transliteration": "atha khalu trīṇi dravyāṇi nātyupayuñjītādhikamanyēbhyō dravyēbhyaḥ; tadyathā- pippalī, kṣāraḥ, lavaṇamiti॥15॥",
+      "transliteration_generated": false,
+      "english": "Now there are three substances whose excessive use is strictly prohibited in comparison to other ones - long pepper, alkali and salt.",
+      "english_source": "carakaonline",
+      "english_alt": "Now, there are three substances whose excessive use is more strictly forbidden than that of other substances. They are long pepper, alkali and common salt.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.76,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Effect of long term consumption of long pepper",
+      "sanskrit": "पिप्पल्यो हि कटुकाः सत्यो मधुरविपाका गुर्व्योनात्यर्थं स्निग्धोष्णाः प्रक्लेदिन्यो भेषजाभिमताश्चताः सद्यः; शुभाशुभकारिण्यो भवन्ति; आपातभद्राः, प्रयोगसमसाद्गुण्यात्; दोषसञ्चयानुबन्धाः;- सततमुपयुज्यमाना हि गुरुप्रक्लेदित्वाच्छ्लेष्माणमुत्क्लेशयन्ति, औष्ण्यात् पित्तं, न च वातप्रशमनायोपकल्पन्तेऽल्पस्नेहोष्णभावात्; योगवाहिन्यस्तु खलु भवन्ति;तस्मात् पिप्पलीर्नात्युपयुञ्जीत॥१६।",
+      "transliteration": "pippalyō hi kaṭukāḥ satyō madhuravipākā gurvyōnātyarthaṁ snigdhōṣṇāḥ praklēdinyō bhēṣajābhimatāścatāḥ sadyaḥ; śubhāśubhakāriṇyō bhavanti; āpātabhadrāḥ, prayōgasamasādguṇyāt; dōṣasañcayānubandhāḥ;- satatamupayujyamānā hi gurupraklēditvācchlēṣmāṇamutklēśayanti, auṣṇyāt pittaṁ, na ca vātapraśamanāyōpakalpantē'lpasnēhōṣṇabhāvāt; yōgavāhinyastu khalu bhavanti; tasmāt pippalīrnātyupayuñjīta॥16॥",
+      "transliteration_generated": false,
+      "english": "Long peppers are pungent but sweet in vipaka, heavy, not too unctuous, hot and moistening. They are considered to be among the most effective of drugs and exhibit their good or bad effect fairly quickly. If used properly and sparingly, they are beneficial but still lead to consequent accumulation of doshas. If used regularly, however, they aggravate kapha due to their heaviness and moistening properties, pitta due to their hotness while they are unable to pacify vata because of little unctuousness and hotness. Hence one should not use long peppers excessively.",
+      "english_source": "carakaonline",
+      "english_alt": "Long pepper, pungent though in taste, is sweet in post-digestion, heavy, neither overmuch unctuous nor over-much hot, is deliquescent and esteemed as medicine. It is at once productive of beneficial and baneful effects. If administered in the proper time and measure, its action is at once beneficial.\n\nBut if continued for over a long period, it results in morbid cumulative effect, as, due to its heavy and deliquescent qualities, it arouses Kapha. It aggravates Pitta on account of its hot property and is not able to allay Vata because of its meagreness of unctuous and hot qualities. Nevertheless it makes a good vehicle. In view of these considerations long pepper should not be used, in excess.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16-1",
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 91
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Effect of long term consumption of alkali",
+      "sanskrit": "क्षारः पुनरौष्ण्यतैक्ष्णयलाघवोपपन्नः क्लेदयत्यादौ पश्चाद्विशोषयति, स पचनदहनभेदनार्थमुपयुज्यते; सोऽतिप्रयुज्यमानः केशाक्षिहृदयपुंस्त्वोपघातकरः सम्पद्यते।\nये ह्येनं ग्रामनगरनिगमजनपदाः सततमुपयुञ्जते त आन्ध्यषाण्ढ्यखालित्यपालित्यभाजो हृदयापकर्तिनश्च भवन्ति, तद्यथा- प्राच्याश्चीनाश्च; तस्मात् क्षारं नात्युपयुञ्जीत॥१७॥",
+      "transliteration": "kṣāraḥ punarauṣṇyataikṣṇayalāghavōpapannaḥ klēdayatyādau paścādviśōṣayati, sa pacanadahanabhēdanārthamupayujyatē; sō'tiprayujyamānaḥ kēśākṣihr̥dayapuṁstvōpaghātakaraḥ sampadyatē।\nyē hyēnaṁ grāmanagaranigamajanapadāḥ satatamupayuñjatē ta āndhyaṣāṇḍhyakhālityapālityabhājō hr̥dayāpakartinaśca bhavanti, tadyathā- prācyāścīnāśca; tasmāt kṣāraṁ nātyupayuñjīta॥17॥",
+      "transliteration_generated": false,
+      "english": "Alkali, endowed with hotness, sharpness and lightness at first acts like a liquid, but dries up subsequently. It is used for digestion, burning, and tearing but if used excessively, damages hair, eyes, heart and virility. The people of villages, cities, communes and districts who use it continuously suffer from blindness, impotency, baldness and grey hair, and constricting pain in the cardiac region, such as the inhabitants of the eastern region and China. Hence one should not use alkali excessively.",
+      "english_source": "carakaonline",
+      "english_alt": "Alkali is possessed of hot, acute and light qualities; it first acts as a deliquescent and later as a desiccant. It is used as a digestive, cans tic and disruptive agent. If used in excess, it results in harmful effects to hair, eyes, heart and manhood.\n\nThose communities, whether rural, urban or itinerant, which make constant use of alkali, develop blindness, impotency, baldness and greyness of hair, and constricting pain in the cardiac region. Instances of such communities are-the people of Eastern countries and the Chinese. In view of these considerations one should not use alkali in excess,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17-1",
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 79
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Effect of long term consumption of salt",
+      "sanskrit": "लवणं पुनरौष्ण्यतैक्ष्ण्योपपन्नम्, अनतिगुरु, अनतिस्निग्धम्, उपक्लेदि, विस्रंसनसमर्थम्, अन्नद्रव्यरुचिकरम्, आपातभद्रं प्रयोगसमसाद्गुण्यात्, दोषसञ्चयानुबन्धं, तद्रोचनपाचनोपक्लेदनविस्रंसनार्थमुपयुज्यते। तदत्यर्थमुपयुज्यमानं ग्लानिशैथिल्यदौर्बल्याभिनिर्वृत्तिकरं शरीरस्य भवति। ये ह्येनद्ग्रामनगरनिगमजनपदाः सततमुपयुञ्जते, ते भूयिष्ठं ग्लास्नवः शिथिलमांसशोणिता अपरिक्लेशसहाश्च भवन्ति। तद्यथा- बाह्लीकसौराष्ट्रिकसैन्धवसौवीरकाः; ते हि पयसाऽपि सह लवणमश्नन्ति। येऽपीह भूमेरत्यूषरा देशास्तेष्वोषधिवीरुद्वनस्पतिवानस्पत्या न जायन्तेऽल्पतेजसो वा भवन्ति, लवणोपहतत्वात्। तस्माल्लवणं नात्युपयुञ्जीत। ये ह्यतिलवणसात्म्याः पुरुषास्तेषामपि खालित्यपालित्यानि वलयश्चाकाले भवन्ति॥१८॥",
+      "transliteration": "lavaṇaṁ punarauṣṇyataikṣṇyōpapannam, anatiguru, anatisnigdham, upaklēdi, visraṁsanasamartham, annadravyarucikaram, āpātabhadraṁ prayōgasamasādguṇyāt, dōṣasañcayānubandhaṁ, tadrōcanapācanōpaklēdanavisraṁsanārthamupayujyatē।\ntadatyarthamupayujyamānaṁ glāniśaithilyadaurbalyābhinirvr̥ttikaraṁ śarīrasya bhavati।\nyē hyēnadgrāmanagaranigamajanapadāḥ satatamupayuñjatē, tē bhūyiṣṭhaṁ glāsnavaḥ śithilamāṁsaśōṇitā apariklēśasahāśca bhavanti।\ntadyathā- bāhlīkasaurāṣṭrikasaindhavasauvīrakāḥ; tē hi payasā'pi saha lavaṇamaśnanti।\nyē'pīha bhūmēratyūṣarā dēśāstēṣvōṣadhivīrudvanaspativānaspatyā na jāyantē'lpatējasō vā bhavanti, lavaṇōpahatatvāt।\ntasmāllavaṇaṁ nātyupayuñjīta।\nyē hyatilavaṇasātmyāḥ puruṣāstēṣāmapi khālityapālityāni valayaścākālē bhavanti॥18॥",
+      "transliteration_generated": false,
+      "english": "Salt is endowed with hotness, sharpness, moistening, laxative, and relishing qualities and is not much heavy to digest and unctuous. It gives immediate benefits when used proper course and combination. But when used habitually or excessively, it causes accumulation of dosha.\nIts excessive usage causes malaise, laxity and debility in the body. The people of villages, cities, communes and districts who use it continuously are exceedingly depressed, have loose muscles and blood and low tolerance for pain. Such inhabitants as those of Bahlika, Saurashtra, Sindhu and Sauveera (countries / regions in ancient times) even take salt with milk. Moreover, such regions of the world have barren, saline soil and plants - herbs, shrubs, trees and big trees - that do not grow or are stunted because of damage by salt. Hence one should not use salt too much. Even the persons who tend to use excessive salt fall victims to untimely baldness, graying of hair and wrinkles.",
+      "english_source": "carakaonline",
+      "english_alt": "Common salt is possessed of hot and acute qualities, is not very heavy, unctuous, is deliquescent, acts as a laxative, gives a relish to foodstuffs, given in proper course and combination, it has immediate beneficial action, but continued over a long period results in morbid cumulative effect. It is prescribed as an appetizer, digestive, deliquescent and laxative Used in excess, it causes depression, flabbiness and debility in the body. Those communities which are given to over use of salt, whether they are country people, city-dwellers or itinerants, become languid, flabby and anemic and are unable to bear hardships.\n\nThey are the people of Bahlika, Saurashtra, Sind, and Sauvira. They always habitually take salt in their milk; also wherever there are saltish regions of laud there herbs, creepers, trees and vegetation either do not grow at all or are of poor quality, on account of the inhibiting effect of salt on their growth. Hence salt should not be used in excess. Even those people who have become tolerant to excessive use of salt get premature baldness, greyness and wrinkles.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18-1",
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 157
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Effect of long term consumption of salt",
+      "sanskrit": "तस्मात्तेषां तत्सात्म्यतः क्रमेणापगमनं श्रेयः।\nसात्म्यमपि हि क्रमेणोपनिवर्त्यमानमदोषमल्पदोषं वा भवति॥१९॥",
+      "transliteration": "tasmāttēṣāṁ tatsātmyataḥ kramēṇāpagamanaṁ śrēyaḥ।\nsātmyamapi hi kramēṇōpanivartyamānamadōṣamalpadōṣaṁ vā bhavati॥19॥",
+      "transliteration_generated": false,
+      "english": "Hence it is beneficial for them to wean themselves away gradually from the habit of using these substances. The habituated things, if given up gradually, cause no or little harm.",
+      "english_source": "carakaonline",
+      "english_alt": "Even in the case of such people, therefore, it is advisable to effect a gradual withdrawal from the habit formed. A gradual withdrawal as previously laid down from a habit will be attended with no severe reaction or with very mild reaction.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.07,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Satmya(adaptation/habituation)",
+      "sanskrit": "सात्म्यं नाम तद् यदात्मन्युपशेते; सात्म्यार्थो ह्युपशयार्थः। तत्त्रिविधं प्रवरावरमध्यविभागेन; सप्तविधं तु रसैकैकत्वेन सर्वरसोपयोगाच्च। तत्र सर्वरसं प्रवरम्, अवरमेकरसं, मध्यं तु प्रवरावरमध्यस्थम्। तत्रावरमध्याभ्यां सात्म्याभ्यां क्रमेणैव प्रवरमुपपादयेत् सात्म्यम्। सर्वरसमपि च सात्म्यमुपपन्नः प्रकृत्याद्युपयोक्त्रष्टमानि सर्वाण्याहारविधिविशेषायतनान्यभिसमीक्ष्य हितमेवानुरुध्येत॥२०॥",
+      "transliteration": "sātmyaṁ nāma tad yadātmanyupaśētē; sātmyārthō hyupaśayārthaḥ।\ntattrividhaṁ pravarāvaramadhyavibhāgēna; saptavidhaṁ tu rasaikaikatvēna sarvarasōpayōgācca।\ntatra sarvarasaṁ pravaram, avaramēkarasaṁ, madhyaṁ tu pravarāvaramadhyastham।\ntatrāvaramadhyābhyāṁ sātmyābhyāṁ kramēṇaiva pravaramupapādayēt sātmyam।\nsarvarasamapi ca sātmyamupapannaḥ prakr̥tyādyupayōktraṣṭamāni sarvāṇyāhāravidhiviśēṣāyatanānyabhisamīkṣya hitamēvānurudhyēta॥20॥",
+      "transliteration_generated": false,
+      "english": "Satmya(habituation) means that which suits the self. Satmya and upashaya have the same meaning. Based on one's habitual usage of rasas, satmya could be categorized into three types- superior, inferior and medium/average. The use of all the rasas collectively is considered superior, those that use only one rasa are considered inferior, while all scenarios that lie between these two are considered medium. Effort should be made to gradually move up from the inferior and the medium types of satmya to the superior type. Even if one has achieved the superior satmya or is habituated of using all the rasas collectively, the individual should strive to abide by the factors of dietetics and nutrition as mentioned in the following verse.",
+      "english_source": "carakaonline",
+      "english_alt": "Habituation is that which agrees with one's system. Thus habituation has the same connotation as homologation\n20 Now homologation is of three kinds: best, poor, and medium. It is again of seven kinds: agreeability to each or one of the six tastes and seventh by agreeability to all of them combined. Among these, the agreeability to all the tastes is the best type of homologation; the poorest type is the agreeability only to a single taste, while the medium type of agreeability is the mean Between the best and the poorest. So from the poorest and the medium agreeabilities -one should develop the homo legation of the best type, that is, agreeability to all the tastes. After acquiring homologation to all the tastes, one should resort to what is wholesome, having considered well the special factors concerning diet and dietetics described in the octalogue beginning with natural qualities.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20-1"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 119
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
+      "sanskrit": "तत्र खल्विमान्यष्टावाहारविधिविशेषायतनानि भवन्ति; तद्यथा- प्रकृतिकरणसंयोगराशिदेशकालोपयोगसंस्थोपयोक्त्रष्टमानि (भवन्ति)॥२१॥",
+      "transliteration": "tatra khalvimānyaṣṭāvāhāravidhiviśēṣāyatanāni bhavanti; tadyathā- prakr̥tikaraṇasaṁyōgarāśidēśakālōpayōgasaṁsthōpayōktraṣṭamāni (bhavanti)॥21॥",
+      "transliteration_generated": false,
+      "english": "These are eight specific factors of method of dieting - prakriti (nature), karana (processing), samyoga (combination), rashi (quantity), desha (place), kala (time/ stage of the disease), upayoga -samstha (rules for use) and upayoktra (consumer).",
+      "english_source": "carakaonline",
+      "english_alt": "The following are the eight factors of diet and dietetics. They are:-Natural qualities, Karana [karaṇa] (preparation), Samyoga [saṃyoga] (combination), Rashi [rāśi] (quantum), Desha [deśa] (habitat), Kala [kāla] (stage of disease), Upayoga (rules of use) and Upayokta [upayoktā] (user)-this makes the octalogue of diet and dietetics.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.47,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
+      "sanskrit": "तत्र प्रकृतिरुच्यते स्वभावो यः, स पुनराहारौषधद्रव्याणां स्वाभाविको गुर्वादिगुणयोगः; तद्यथा माषमुद्गयोः, शूकरैणयोश्च (१) ।२२।\nकरणं पुनः स्वाभाविकानां द्रव्याणामभिसंस्कारः।\nसंस्कारो हि गुणान्तराधानमुच्यते।\nते गुणास्तोयाग्निसन्निकर्षशौचमन्थनदेशकालवासनभावनादिभिः\nकालप्रकर्षभाजनादिभिश्चाधीयन्ते (२) ।२२।\nसंयोगः पुनर्द्वयोर्बहूनां वा द्रव्याणां संहतीभावः, स विशेषमारभते, यं पुनर्नैकैकशो द्रव्याण्यारभन्ते; तद्यथा- मधुसर्पिषोः, मधुमत्स्यपयसां च संयोगः (३) ।२२।\nराशिस्तु सर्वग्रहपरिग्रहौ मात्रामात्रफलविनिश्चयार्थः। तत्र सर्वस्याहारस्य प्रमाणग्रहणमेकपिण्डेन सर्वग्रहः, परिग्रहः पुनः प्रमाणग्रहणमेकैकश्येनाहारद्रव्याणाम्। सर्वस्य हि ग्रहः सर्वग्रहः, सर्वतश्च ग्रहः परिग्रह उच्यते (४) ।२२।\nदेशः पुनः स्थानं; स द्रव्याणामुत्पत्तिप्रचारौ देशसात्म्यं चाचष्टे (५) ।२२।\nकालो हि नित्यगश्चावस्थिकश्च; तत्रावस्थिको विकारमपेक्षते, नित्यगस्तु ऋतुसात्म्यापेक्षः (६) ।२२।\nउपयोगसंस्था तूपयोगनियमः; स जीर्णलक्षणापेक्षः (७) ।२२।\nउपयोक्ता पुनर्यस्तमाहारमुपयुङ्क्ते, यदायत्तमोकसात्म्यम्। इत्यष्टावाहारविधिविशेषायतनानि व्याख्यातानि भवन्ति॥२२॥",
+      "transliteration": "tatra prakétirucyate svabhÁvo yah, sa punarÁhÁrauÒadhadrvyÁÆÁm svÁbhÁviko gurvÁdi guÆayoga½, tadhythÁ - mÁÒamudgyo½, ÐÚkareÆayoÐca ॥1॥\nkaraÆam puna½ svÁbhÁvikÁnÁm dravyÁÆÁmabhisaÉskÁra½। SaÉskaro hi guÆÁntarÁdhÁnamucyate, te guÆÁstoyÁgnisannikarÒaÐaucamanthana deÐa kÁlavÁsanabhÁvanÁdibhi½ kÁlaprakarÒabhÁjanÁdibhiÐcÁ dhÍyante ॥2॥\nsaÉyoga½ punardvayorbahÚnÁm vÁ dravyÁÆÁm saÉhatÍbhÁva½ sa viÐeÒamarabhate, yam punarnekaekaÐo drvyÁÆyÁrabhante, tadhyathÁ madhusarpiÒo½, madhumatsyapayasÁm ca saÉyoga½॥ 3॥\nrÁÐistu sarvagrahaparigrahav mÁtrÁmÁtraphalaviniÐcayÁrtha½, Tatra sarvasyÁhÁrasya PramÁÆagrahaÆamekapiÆÕena sarvagaha½, parigraha½ puna½ pramÁÆagrahaÆamekaekaÐ yenÁhÁradravyÁÆÁm, sarvasya hi graha½ sarvagrha½ sarvataÐca graha½ parigraha uryate ॥4॥\ndeÒa½ puna½ sthÁnam, sa dravyÁÆÁmutpati pracÁrau deÐasÁtmyam cÁcaÒte ॥ 5॥\nkÁlo hi NityagaÐcÁvasthikaÐca tatrÁvasthiko vikÁramapekÒate, Nityagastu ètusÁtmyÁpekÒa½ ॥ 6॥\nupayogasaÉsthÁ tÚpayoganiyama½, sa jÍrÆalakÒaÆÁ pekÒa½ ॥7॥\nUpayoktÁ punaryastamÁhÁramupayukte yadÁyattamo kasÁtmyam, ItyaÒÔÁvÁhÁravidhiviÐeÒÁyatanÁni vyÁkhyÁtanÍ Bhavanti ॥ 22॥",
+      "transliteration_generated": false,
+      "english": "Prakriti is swabhava, or the natural attribute or trait of a substance, such as heaviness, etc. For example, the prakriti of black gram or pork is heavy, while that of green gram or deer meat is light.\n\nKarana (processing) is the making or refinement of the dravya, or the samskara that are added to the properties of those substances. These properties are imparted by contact of water and fire, by cleansing, churning, place, time, infusing, steeping, etc. and also by the medium used for storage or processing (e.g., copper vessel, or earthen pot), etc.\n\nSamyoga (combination) is the aggregation or combination of two or more dravya. This exhibits peculiarities that are not seen in case of individual substances, such as combination of honey and ghee, and that of honey, fish and milk.\n\nRashi (quantity) consists of sarvagraha (account of a whole amount or unit) and parigraha (account of part of a substance, or of individual parts (in case the substance is a combination of multiple ingredients or parts)) which ascertain the effect of any food article taken in proper or improper quantity.\n\nDesha denotes the geographic region relating that the substance(s) are local or endemic to, and thus, are suitable to.\n\nKala is time. It can be taken to be the ever moving time, as in seasons (e.g., suitable to seasons), or as duration from the standpoint of a condition (e.g., a condition that does not get treated within a specific duration becomes incurable).\n\nUpayogasamastha denotes the rules for dieting. This depends on the digestible features (of the food).\n\nUpayokta is the one who consumes the food. On him depends the oka-satmya (i.e.,habituation developed by practice). Thus, are described the specific factors of the method of dieting.",
+      "english_source": "carakaonline",
+      "english_alt": "Among these natural qualities are the innate properties of substances. The presence of qualities like heaviness etc., is the natural property of substances, used as diet or drug. Thus, heaviness is the nature of blackgram and pork, and lightness that of green gram and venison.\n22-(1A), Preparation is the process performed to modify the natural properties: of substances. That which modifies radically the properties of substances is transformation.\n\nThis modification is brought about by dilution, application of heat (vaporization, distillation and sublimation), clarification, emulsification, storing, maturing, flavouring, impregnation, preservation, and the material of receptacle.\n\nCombination is the combining together of two or more substances. This chemical combination exhibits special properties which none of the constituents ever possessed Examples-the combination of honey and ghee; honey or ghee taken alone is wholesome to the body but com bined together, they become toxic Similarly, the combination of honey, fish and milk has a toxic effect\n\nThe Rashi quantum) is the measure of the total mass and of each constituent in order to determine the effects of the right and wrong doses The measure of the entire meal as a whole is the total measurement. The measuring of each article of diet is detailed measurement. Measuring all together is total measurement; measuring the parts separately is also detailed measurement.\n\nHabitat is a geographic region. It indicates variations in the qualities of substances, due to difference in soil, use and climate.\n\n'Time' is used in two senses, time in the general sense and time in the sense of a stage. Now 'Stage' is used in relation to disease, and 'Time' in the general sense is used in relation to seasonal wholesomeness-\n\nThe procedure in diet consists of the dietetic rules. They are determined by the strength of digestion.\n\nThe user is he who makes use of food; 'habituation' depends on him. Thus we have explained the eight special factors in the science of diet and dietetics.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22-1",
+          "22-2",
+          "22-3",
+          "22-4",
+          "22-5",
+          "22-6",
+          "22-7",
+          "22-8"
+        ],
+        "wisdomlib": [
+          "22-1",
+          "22-2",
+          "22-3",
+          "22-4",
+          "22-5",
+          "22-6",
+          "22-7",
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 287
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
+      "sanskrit": "एषां विशेषाः शुभाशुभफलाः परस्परोपकारका भवन्ति; तान् बुभुत्सेत, बुद्ध्वा\nच हितेप्सुरेव स्यात्; नच मोहात् प्रमादाद्वा प्रियमहितमसुखोदर्कमुपसेव्यमाहारजातमन्यद्वा किञ्चित्॥२३॥",
+      "transliteration": "ēṣāṁ viśēṣāḥ śubhāśubhaphalāḥ parasparōpakārakā bhavanti; tān bubhutsēta, buddhvā ca hitēpsurēva syāt; naca mōhāt pramādādvā priyamahitamasukhōdarkamupasēvyamāhārajātamanyadvā kiñcit॥23॥",
+      "transliteration_generated": false,
+      "english": "The characteristics of the eight factors mentioned in the above verses are inter-dependent (for example, a substance of optimum quantity taken in the right season and in the right place). Any regimen prescribed should be done after gaining a thorough understanding of the food articles from these eight aspects for them to be wholesome. Food or any other dravya that is liked but is unwholesome and likely to result in unpleasant consequences should not be used by ignorance or carelessness.",
+      "english_source": "carakaonline",
+      "english_alt": "These different factors give rise to good and evil effects and are helpful to one another. The physician should try to know them; and having known them he should make use of the wholesome only. Either out of ignorance or negligence he should not make use of any article of diet or any other thing which is pleasant but unwholesome and fraught with unhappy consequences.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 80
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Methods of taking meals (Ahara vidhi vidhana)",
+      "sanskrit": "तत्रेदमाहारविधिविधानमरोगाणामातुराणां चापि केषाञ्चित् काले प्रकृत्यैव हिततमं भुञ्जानानां भवति- उष्णं, स्निग्धं, मात्रावत्, जीर्णे वीर्याविरुद्धम्, इष्टे देशे, इष्टसर्वोपकरणं, नातिद्रुतं, नातिविलम्बितम्, अजल्पन्, अहसन्, तन्मना भुञ्जीत, आत्मानमभिसमीक्ष्य सम्यक्॥२४॥",
+      "transliteration": "tatrēdamāhāravidhividhānamarōgāṇāmāturāṇāṁ cāpi kēṣāñcit kālē prakr̥tyaiva hitatamaṁ bhuñjānānāṁ bhavati- uṣṇaṁ, snigdhaṁ, mātrāvat, jīrṇē vīryāviruddham, iṣṭē dēśē, iṣṭasarvōpakaraṇaṁ, nātidrutaṁ, nātivilambitam, ajalpan, ahasan, tanmanā bhuñjīta, ātmānamabhisamīkṣya samyak॥24॥",
+      "transliteration_generated": false,
+      "english": "The prescribed method of eating for the healthy and the sick (in certain cases) who take wholesome food timely and habitually is that one should eat warm, unctuous food in proper quantity, after the previously consumed food is digested. The food eaten should be non-antagonistic (i.e., not unsuitable to one's constitution or habit) and should be consumed in a favorable place, with all the favorable accessories, not too fast, not too slow, not while talking or laughing, and with full concentration.",
+      "english_source": "carakaonline",
+      "english_alt": "These are the dietetic rules and procedure for those who are healthy as well as for certain types of patients, concerning the taking of food that is most wholesome.\n\nOne should eat food which is hot, unctuous and non-antagonistic in potency and in due measure, after full digestion of the previous meal, in a congenial place, provided with all the accessories, neither too hurriedly, nor too leisurely, without talking or laughing, with full concentration and having proper regard to oneself.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24-1",
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 81
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Eat warm and freshly cooked food",
+      "sanskrit": "तस्य साद्गुण्यमुपदेक्ष्यामः- उष्णमश्नीयात्; उष्णं हि भुज्यमानं स्वदते, भुक्तं चाग्निमौदर्यमुदीरयति, क्षिप्रं जरां गच्छति, वातमनुलोमयति, श्लेष्माणं च परिह्राससयति; तस्मादुष्णमश्नीयात् (१) ।२५।\nस्निग्धमश्नीयात्; स्निग्धं हि भुज्यमानं स्वदते, भुक्तं चानुदीर्णमग्निमुदीरयति, क्षिप्रं जरां गच्छति, वातमनुलोमयति, शरीरमुपचिनोति, दृढीकरोतीन्द्रियाणि, बलाभिवृद्धिमुपजनयति, वर्णप्रसादं चाभिनिर्वर्तयति; तस्मात् स्निग्धमश्नीयात् (२) ।२५।\nमात्रावदश्नीयात्; मात्रावद्धि भुक्तं वातपित्तकफानपीडयदायुरेव विवर्धयति केवलं, सुखं गुदमनुपर्येति, न चोष्माणमुपहन्ति, अव्यथं च परिपाकमेति; तस्मान्मात्रावदश्नीयात् (३) ।२५।\nजीर्णेऽश्नीयात्; अजीर्णे हि भुञ्जानस्याभ्यवहृतमाहारजातं पूर्वस्याहारस्य रसमपरिणतमुत्तरेणाहाररसेनोपसृजत् सर्वान् दोषान् प्रकोपयत्याशु, जीर्णे तु भुञ्जानस्य स्वस्थानस्थेषु दोषेष्वग्नौ चोदीर्णे जातायां च बुभुक्षायां विवृतेषु च स्रोतसां मुखेषु विशुद्धे चोद्गारे हृदये विशुद्धे वातानुलोम्ये विसृष्टेषु च वातमूत्रपुरीषवेगेष्वभ्यवहृतमाहारजातं सर्वशरीरधातूनप्रदूषयदायुरेवाभिवर्धयति केवलं; तस्माज्जीर्णेऽश्नीयात् (४) ।२५।\nवीर्याविरुद्धमश्नीयात्; अविरुद्धवीर्यमश्नन् हि विरुद्धवीर्याहारजैर्विकारैर्नोपसृज्यते; तस्माद्वीर्याविरुद्धमश्नीयात् (५) ।२५।\nइष्टे देशे इष्टसर्वोपकरणं चाश्नीयात्; इष्टे हि देशे भुञ्जानो नानिष्टदेशजैर्मनोविघातकरैर्भावैर्मनोविघातं प्राप्नोति, तथैवेष्टैः सर्वोपकरणैः; तस्मादिष्टे देशे तथेष्टसर्वोपकरणं चाश्नीयात् (६) ।२५।\nनातिद्रुतमश्नीयात्; अतिद्रुतं हि भुञ्जानस्योत्स्नेहनमवसादनं भोजनस्याप्रतिष्ठानं च, भोज्यदोषसाद्गण्योपलब्धिश्च न नियता; तस्मान्नातिद्रुतमश्नीयात् (७) ।२५।\nनातिविलम्बितमश्नीयात्; अतिविलम्बितं हि भुञ्जानो न तृप्तिमधिगच्छति, बहु भुङ्क्ते, शीतीभवत्याहारजातं, विषमं च पच्यते; तस्मान्नातिविलम्बितमश्नीयात् (८) ।२५।\nअजल्पन्नहसन् तन्मना भुञ्जीत; जल्पतो हसतोऽन्यमनसो वा भुञ्जानस्य त एव हि दोषा भवन्ति, य एवातिद्रुतमश्नतः; तस्मादजल्पन्नहसंस्तन्मना भुञ्जीत (९) ।२५।\nआत्मानमभिसमीक्ष्य भुञ्जीत सम्यक्; इदं ममोपशेते इदं नोपशेत इत्येवं विदितं ह्यस्यात्मन आत्मसात्म्यं भवति; तस्मादात्मानमभिसमीक्ष्य भुञ्जीत सम्यगिति॥२५॥",
+      "transliteration": "tasya sādguṇyamupadēkṣyāmaḥ- uṣṇamaśnīyāt; uṣṇaṁ hi bhujyamānaṁ svadatē, bhuktaṁ cāgnimaudaryamudīrayati, kṣipraṁ jarāṁ gacchati, vātamanulōmayati, ślēṣmāṇaṁ ca parihrāsasayati; tasmāduṣṇamaśnīyāt (1)।25।\nsnigdhamaśnīyāt; snigdhaṁ hi bhujyamānaṁ svadatē, bhuktaṁ cānudīrṇamagnimudīrayati, kṣipraṁ jarāṁ gacchati, vātamanulōmayati, śarīramupacinōti, dr̥ḍhīkarōtīndriyāṇi, balābhivr̥ddhimupajanayati, varṇaprasādaṁ cābhinirvartayati; tasmāt snigdhamaśnīyāt (2)।25।\nmātrāvadaśnīyāt; mātrāvaddhi bhuktaṁ vātapittakaphānapīḍayadāyurēva vivardhayati kēvalaṁ, sukhaṁ gudamanuparyēti, na cōṣmāṇamupahanti, avyathaṁ ca paripākamēti; tasmānmātrāvadaśnīyāt (3)।25।\njīrṇē'śnīyāt; ajīrṇē hi bhuñjānasyābhyavahr̥tamāhārajātaṁ pūrvasyāhārasya rasamapariṇatamuttarēṇāhārarasēnōpasr̥jat sarvān dōṣān prakōpayatyāśu, jīrṇē tu bhuñjānasya svasthānasthēṣu dōṣēṣvagnau cōdīrṇē jātāyāṁ ca bubhukṣāyāṁ vivr̥tēṣu ca srōtasāṁ mukhēṣu viśuddhē cōdgārē hr̥dayē viśuddhē vātānulōmyē visr̥ṣṭēṣu ca vātamūtrapurīṣavēgēṣvabhyavahr̥tamāhārajātaṁ sarvaśarīradhātūnapradūṣayadāyurēvābhivardhayati kēvalaṁ; tasmājjīrṇē'śnīyāt (4)।25।\nvīryāviruddhamaśnīyāt; aviruddhavīryamaśnan hi viruddhavīryāhārajairvikārairnōpasr̥jyatē; tasmādvīryāviruddhamaśnīyāt (5)।25।\niṣṭē dēśē iṣṭasarvōpakaraṇaṁ cāśnīyāt; iṣṭē hi dēśē bhuñjānō nāniṣṭadēśajairmanōvighātakarairbhāvairmanōvighātaṁ prāpnōti, tathaivēṣṭaiḥ sarvōpakaraṇaiḥ; tasmādiṣṭē dēśē tathēṣṭasarvōpakaraṇaṁ cāśnīyāt (6)।25।\nnātidrutamaśnīyāt; atidrutaṁ hi bhuñjānasyōtsnēhanamavasādanaṁ bhōjanasyāpratiṣṭhānaṁ ca, bhōjyadōṣasādgaṇyōpalabdhiśca na niyatā; tasmānnātidrutamaśnīyāt (7)।25।\nnātivilambitamaśnīyāt; ativilambitaṁ hi bhuñjānō na tr̥ptimadhigacchati, bahu bhuṅktē, śītībhavatyāhārajātaṁ, viṣamaṁ ca pacyatē; tasmānnātivilambitamaśnīyāt (8)।25।\najalpannahasan tanmanā bhuñjīta; jalpatō hasatō'nyamanasō vā bhuñjānasya ta ēva hi dōṣā bhavanti, ya ēvātidrutamaśnataḥ; tasmādajalpannahasaṁstanmanā bhuñjīta (9)।25।\nātmānamabhisamīkṣya bhuñjīta samyak; idaṁ mamōpaśētē idaṁ nōpaśēta ityēvaṁ viditaṁ hyasyātmana ātmasātmyaṁ bhavati; tasmādātmānamabhisamīkṣya bhuñjīta samyagiti॥25॥",
+      "transliteration_generated": false,
+      "english": "(I will now explain their merits). One should eat warm (freshly cooked food) because it tastes well and the food consumed stimulates the digestive process, gets digested quickly, normalizes functions of vata dosha and reduces kapha dosha (which obstructs digestion process).\n\nOne should eat unctuous because it tastes well, the food consumed stimulates any dormant digestive process, gets digested quickly, normalizes functions of vata, nourishes body, provides firmness to sense organs, increases strength, and enhances complexion.\n\nOne should eat in proper quantity without disturbing vata, pitta and kapha because that only helps promote one's life-span, easily passes down the bowels, does not disturb the agni (digestive capacity), and gets digested without discomfort.\n\nOne should eat when the previous meal is digested because if one eats before earlier meal is digested, mixing with undigested food will vitiate all the dosha quickly. On the other hand, when one eats after the previous meal is well digested, the dosha do not get vitiated or unsettled from their natural locations, agni is stimulated, appetite is increased, entrances of the channels get cleared, eructation is pure, heart is normal, there are natural urges to pass bodily wastes and there is no obstruction to their passage, and the eaten food enhances one's life without afflicting any dhatu.\n\nOne should take food consisting of the items that are non-antagonistic in nature to ensure one is not afflicted with the disorders caused by food that is unsuitable to the individual.\n\nOne should eat in a favorable place and with favorable accessories because it is important to feel comfortable and satisfied while eating.\n\nOne should not eat too quickly to ensure the food does not get into the wrong passage, and that the person is able to ascertain the qualities and taste of the food or even detect any defects in the food.\n\nOne should not eat too slow, because by eating too slow one does not get satisfaction, eats much, and the food becomes cold and is digested irregularly.\n\nOne should eat with utmost concentration on the food, while not talking or laughing. By taking food while talking or laughing or with mind elsewhere, he is inflicted with the same defects as by eating too fast.\n\nOne should eat with due consideration to self, i.e., knowing one's own constitution and tastes. He/she should take food that is suitable to him/her.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall indicate the benefits accruing from each of these conditions.\nOne should eat hot. It is the food eaten hot, that is relished and which on being consumed excites the gastric fire, which is soon digested and stimulates the peristaltic movement and breaks up the mucus in the gastric secretion. Therefore, one should eat food that is hot.\n\nEat unctuous. The unctuous food, being eaten, gives relish and on being consumed, excites the inactive gastric fire, is rapidly digested, stimulates the peristaltic movement, makes the body plump, strengthens the sense-organs, increases the vigor and brightens the complexion. Therefore one should eat unctuous.food\n\nEat in measure. The food eaten in measure does not disturb the balance of Vata, Pitta and Kapha, but exclusively promotes life, is easily passed down to the rectum, does not disturb the gastric fire and is easily assimilated. Therefore one must eat in measure,\n\nEat after the digestion of the previous meal. The food that is eaten while the previous meal is lying undigested in the stomach, getting mixed with the semi-digested chyme of the previous meal, immediately provokes all the humors The food taken when the previous meal has been fully digested, the humors have returned to their normal places, the gastric fire is kindled, hunger is born, the channels are clear and open, the eructation from the mouth is healthy, the stomach is clear, the peristaltic movement is normal and when the urges for evacuation of flatus, urine and feces are well attended to-that food, not vitiating any of the body-elements, serves the sole purpose of promoting life. Therefore, one should eat on an empty stomach after the digestion of the previous meal.\n\nEat what is not antagonistic in potency. Eating the food that is not antagonistic in potency, one is not afflicted with disorders born of incompatible dietary. Therefore one should eat what is not antagonistic in potency.\n\nEat in a congenial place provided with all the necessary appurtenances. One eating in a congenial place does not get depressed in the mind by the depressing emotions produced in unpleasant environment Similarly, with the appurtenances. Therefore, one should eat in a congenial place and circumstance.\n\nDo not eat hurriedly. By eating hurriedly the food is liable to go the wrong way, or injure the health or it is not properly placed; and there is no appreciation of either the good or bad qualities of the food taken. Therefore one should not eat hurriedly.\n\nDo not eat too leisurely. One, eating too leisurely, is not satisfied even if he eats much. The food gets cold and is digested irregularly. Therefore one should not eat too leisurely.\n\nDo not talk or laugh while eating. One who talks and laughs and is preoccupied while eating, is liable to suffer the same disorders as the one who eats too hastily. Therefore, one should not talk or laugh while eating, but should eat with due attention to oneself\n\nEat rightly, considering your constitution. 'This food will agree with me, this food will not agree with me', such knowledge makes for the determination of what is wholesome for each individual. Therefore, one should eat rightly, considering ones individual constitution.\nHere is a verse again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25-1",
+          "25-2",
+          "25-3",
+          "25-4",
+          "25-5",
+          "25-6",
+          "25-7",
+          "25-8",
+          "25-9",
+          "25-10"
+        ],
+        "wisdomlib": [
+          "25-1",
+          "25-2",
+          "25-3",
+          "25-4",
+          "25-5",
+          "25-6",
+          "25-7",
+          "25-8",
+          "25-9",
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 392
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Summary",
+      "sanskrit": "भवति चात्र-\nरसान् द्रव्याणि दोषांश्च विकारांश्च प्रभावतः।\nवेद यो देशकालौ च शरीरं च स नो भिषक्॥२६॥",
+      "transliteration": "bhavati cātra-\nrasān dravyāṇi dōṣāṁśca vikārāṁśca prabhāvataḥ।\nvēda yō dēśakālau ca śarīraṁ ca sa nō bhiṣak॥26॥",
+      "transliteration_generated": false,
+      "english": "He is (or should be) our physician who knows the rasas, dravyas, dosha, disorders, place, time and body.",
+      "english_source": "carakaonline",
+      "english_alt": "Him do we regard as a physician, who possesses the knowledge of the effects of tastes, the substances, the humors and the diseases, as also the knowledge of clime, season, and the body.\nHere are the two recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 18
+    },
+    {
+      "passage_id": "vimanasthana_ch01_v027-028",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 28,
+      "verse_label": "27-28",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकौ-\nविमानार्थो रसद्रव्यदोषरोगाः प्रभावतः।\nद्रव्याणि नातिसेव्यानि त्रिविधं सात्म्यमेव च॥२७॥\nआहारायतनान्यष्टौ भोज्यसाद्गुण्यमेव च।\nविमाने रससङ्ख्याते सर्वमेतत् प्रकाशितम्॥२८॥",
+      "transliteration": "tatra ślōkau-\nvimānārthō rasadravyadōṣarōgāḥ prabhāvataḥ।\ndravyāṇi nātisēvyāni trividhaṁ sātmyamēva ca॥27॥\nāhārāyatanānyaṣṭau bhōjyasādguṇyamēva ca।\nvimānē rasasaṅkhyātē sarvamētat prakāśitam॥28॥",
+      "transliteration_generated": false,
+      "english": "To sum up (all the verses of this chapter):\nThe meaning of vimana is to know the effects of rasa, dravya, dosha and disorders, substances not to be used excessively, the three forms or types of satmya, and the eight factors of diet and merits of food. All these have been briefly discussed in this chapter on Rasa Vimana",
+      "english_source": "carakaonline",
+      "english_alt": "The purpose of this section on specific determination of measure, the effects of the tastes, substances, humors and diseases, the substances that are not to be taken in excess, the three grades of homologation, the octalogue of dietetic rules, the advantages accruing from the observation of these rules-all these, have been made clear in this chapter on the specific determination of the measure of taste.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27-28"
+        ],
+        "wisdomlib": [
+          "27-28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 59
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "1",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते विमानस्थाने रसविमानं नाम प्रथमोऽध्यायः॥१॥",
+      "english": "Thus ends the first chapter on Rasa Vimana in Vimana Sthana in the treatise composed by Agnivesha and redacted by Charak."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "1",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Specific Determination of Measure in the treatise compiled by Agnivesha and revised by Caraka, the first chapter entitled the \"Specific Determination, of the Measure of Taste (rasa-vimana-vimāna)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 26,
+    "verses": 28,
+    "both_english": 26,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 26,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 2049,
+    "words_english_alt": 2437
+  }
+}

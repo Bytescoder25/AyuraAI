@@ -1,0 +1,568 @@
+{
+  "sthana": "Nidanasthana",
+  "sthana_number": 2,
+  "chapter_number": 3,
+  "chapter_slug": "nidanasthana_ch03",
+  "chapter_title_english": "Diagnosis and etio-pathogenesis of Abdominal lumps",
+  "chapter_title_english_alt": "The Pathology of Gulma (gulma-nidana)",
+  "chapter_title_sanskrit": "Gulma Nidana Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Gulma_Nidana_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629257.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Pathology of Gulma (gulma-nidana)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629257.html",
+        "verses": 30
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "nidanasthana_ch03_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो गुल्मनिदानं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō gulmanidānaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Gulma Nidana\"(Diagnosis and etio-pathogenesis of Abdominal lumps). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound \"The Pathology of Gulma.\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 17
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Classification of gulma",
+      "sanskrit": "इह खलु पञ्च गुल्मा भवन्ति; तद्यथा- वातगुल्मः, पित्तगुल्मः,\nश्लेष्मगुल्मो, निचयगुल्मः, शोणितगुल्म इति॥३॥",
+      "transliteration": "iha khalu pañca gulmā bhavanti; tadyathā- vātagulmaḥ, pittagulmaḥ, ślēṣmagulmō, nicayagulmaḥ, śōṇitagulma iti॥3॥",
+      "transliteration_generated": false,
+      "english": "There are five types of gulma- vata dominant gulma, pitta dominant gulma, shleshma/kapha dominant gulma, nichaya (tridosha dominant) gulma, and shonita gulma.",
+      "english_source": "carakaonline",
+      "english_alt": "There are five kinds of Gulma viz., Vata Gulma, Pitta-Gulma, Kapha-Gulma, Gulma due to tridiscordance and Gulma due to the vitiated condition of the blood.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Agnivesha's question",
+      "sanskrit": "एवंवादिनं भगवन्तमात्रेयमग्निवेश उवाच- कथमिह भगवन् पञ्चानां गुल्मानां विशेषमभिजानीमहे; नह्यविशेषविद्रोगाणामौषधविदपि भिषक् प्रशमनसमर्थो भवतीति॥४॥",
+      "transliteration": "ēvaṁvādinaṁ bhagavantamātrēyamagnivēśa uvāca- kathamiha bhagavan pañcānāṁ gulmānāṁ viśēṣamabhijānīmahē; nahyaviśēṣavidrōgāṇāmauṣadhavidapibhiṣak praśamanasamarthō bhavatīti॥4॥",
+      "transliteration_generated": false,
+      "english": "After Lord Atreya said this, Agnivesha asked, \"Sir, How can we know the specific characteristics of these five gulmas? Because without this knowledge, such patients cannot be successfully treated by a physician even though he is well versed in the selection and usage of drugs.\"",
+      "english_source": "carakaonline",
+      "english_alt": "Agnivesha said to the worshipful Atreya who had spoken thus, \"How, 9, worshipful one! are we to know the special characteristics of these five kinds of Gulma? A physician, though versed in the science of medicine, will not be able to alleviate diseases without the knowledge of their special characteristics.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Agnivesha's question",
+      "sanskrit": "तमुवाच भगवानात्रेयः-\nसमुत्थानपूर्वरूपलिङ्गवेदनोपशयविशेषेभ्यो विशेषविज्ञानं गुल्मानां भवत्यन्येषां च रोगाणामग्निवेश! तत्तु खलु गुल्मेषूच्यमानं निबोध॥५॥",
+      "transliteration": "tamuvāca bhagavānātrēyaḥ- samutthānapūrvarūpaliṅgavēdanōpaśayaviśēṣēbhyō viśēṣavijñānaṁ gulmānāṁ bhavatyanyēṣāṁ ca rōgāṇāmagnivēśa! tattu khalu gulmēṣūcyamānaṁ nibōdha॥5॥\nTamuvAca bhagavAn AtreyaH-",
+      "transliteration_generated": false,
+      "english": "Lord Atreya replied, \"Agnivesha! Specific characteristics of the five gulma as well as other diseases are defined on the basis of their etiology, prodromal symptoms, clinical features with various types of pains, and therapeutic applicability.\"",
+      "english_source": "carakaonline",
+      "english_alt": "The worshipful Atreya said to him, \"By means of a knowledge of the etiology, premonitory symptoms, characteristics, nature of the pains and homologatory signs, a special knowledge of Gulma is obtained, as also of other diseases. O, Agnivesha! listen to the description of the special characteristics of Gulma.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Etio-pathogenesis of vata-dominant gulma",
+      "sanskrit": "यदा पुरुषो वातलो विशेषेण ज्वरवमनविरेचनातीसाराणामन्यतमेन\nकर्शनेन कर्शितो वातलमाहारमाहरति, शीतं वा विशेषेणातिमात्रम्\nअस्नेहपूर्वे वा वमनविरेचने पिबति, अनुदीर्णां वा छर्दिमुदीरयति, उदीर्णान् वातमूत्रपुरीषवेगान्निरुणद्धि, अत्यशितो वा पिबति नवोदकमतिमात्रम्, अतिसङ्क्षोभिणा वा यानेन याति, अतिव्यवायव्यायाममद्यशोकरुचिर्वा,\nअभिघातमृच्छति वा, विषमासनशयनस्थानचङ्क्रमणसेवी\nवा भवति, अन्यद्वा किञ्चिदेवंविधं विषममतिमात्रं व्यायामजातमारभते, तस्यापचाराद्वातः प्रकोपमापद्यते॥६॥",
+      "transliteration": "yadā puruṣō vātalō viśēṣēṇa jvaravamanavirēcanātīsārāṇāmanyatamēna karśanēna karśitō vātalamāhāramāharati, śītaṁ vā viśēṣēṇātimātram, asnēhapūrvē vāvamanavirēcanē pibati, anudīrṇāṁ vā chardimudīrayati, udīrṇān vātamūtrapurīṣavēgānniruṇaddhi, atyaśitō vā pibati navōdakamatimātram, atisaṅkṣōbhiṇā vā yānēnayāti, ativyavāyavyāyāmamadyaśōkarucirvā, abhighātamr̥cchati vā, viṣamāsanaśayanasthānacaṅkramaṇasēvī vā bhavati, anyadvā kiñcidēvaṁvidhaṁviṣamamatimātraṁ vyāyāmajātamārabhatē, tasyāpacārādvātaḥ prakōpamāpadyatē॥6॥",
+      "transliteration_generated": false,
+      "english": "When a person of vatika constitution, particularly emaciated due to one of the debilitating factors like fever, emesis, purgation and diarrhoea, consumes vata- aggravating food or excessively cold food, in excessive quantities, or is administered emesis or purgation without prior unction, he vomits profusely and holds up impelling urges of flatus, urine, bowel movement. Or if such a person, after consuming a heavy meal, drinks a lot of fresh water or travels by an excessively jerking vehicle, indulges in excessive sexual intercourse, intensive physical exercise, or drinks alcoholic drinks, or suffers from excessive anxiety, or is subjected to injury or uses uneven postures in sitting, sleeping, standing and walking, or starts some other similar sort of irregular and excessive physical exercises -vata gets vitiated or aggravated.",
+      "english_source": "carakaonline",
+      "english_alt": "When a person of Vata habitus, being emaciated by any of the emaciating conditions viz., fever, vomiting, purgation and diarrhea, takes Vata-provoking food or excessively cold things in abundance, or takes emesis and purgation without previously taking oleation, or tries to vomit forcibly without inclination for vomiting, or suppresses the generated urges of flatus, urine aud feces, or drinks fresh water in excess after a surfeit meal, or travels in extremely jolting carriages, or is give i to excessive indulgence in sex-act, exercise, wine or grief, or suffers injury or is given to an unhealthy degree of sitting, lying, standing aud walking, or if he undergoes any other kind of strain born of irregular or excessive physical exercise, as a consequence of such acts, the Vata gets into a provoked condition.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 126
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Etio-pathogenesis of vata-dominant gulma",
+      "sanskrit": "स प्रकुपितो वायुर्महास्रोतोऽनुप्रविश्य रौक्ष्यात्\nकठिनीभूतमाप्लुत्य पिण्डितोऽवस्थानं करोति हृदि बस्तौ पार्श्वयोर्नाभ्यां वा; स शूलमुपजनयति ग्रन्थींश्चानेकविधान्,\nपिण्डितश्चावतिष्ठते, स पिण्डितत्वाद् 'गुल्म' इत्यभिधीयते; स मुहुराधमति मुहुरल्पत्वमापद्यते; अनियतविपुलाणुवेदनश्च भवति चलत्वाद्वायोः, मुहुः पिपीलिकासम्प्रचार इवाङ्गेषु,\nतोदभेदस्फुरणायामसङ्कोचसुप्तिहर्षप्रलयोदयबहुलः;\nतदातुरः सूच्येव शङ्कुनेव चाभिसंविद्धमात्मानं मन्यते, अपि च दिवसान्ते ज्वर्यते शुष्यति चास्यास्यम्, उच्छ्वासश्चोपरुध्यते, हृष्यन्ति चास्य\nरोमाणि वेदनायाः प्रादुर्भावे;प्लीहाटोपान्त्रकूजनाविपाकोदावर्ताङ्गमर्दमन्याशिरःशङ्खशूलब्रध्नरोगाश्चैनमुपद्रवन्ति;\nकृष्णारुणपरुषत्वङ्नखनयनवदनमूत्रपुरीषश्च\nभवति, निदानोक्तानि चास्य नोपशेरते, विपरीतानि चोपशेरत\nइति वातगुल्मः॥७॥",
+      "transliteration": "sa prakupitō vāyurmahāsrōtō'nupraviśya raukṣyāt kaṭhinībhūtamāplutya piṇḍitō'vasthānaṁ karōti hr̥di bastau pārśvayōrnābhyāṁ vā; sa śūlamupajanayatigranthīṁścānēkavidhān, piṇḍitaścāvatiṣṭhatē, sa piṇḍitatvād 'gulma' ityabhidhīyatē; sa muhurādhamati, muhuralpatvamāpadyatē; aniyatavipulāṇuvēdanaścabhavati calatvādvāyōḥ, muhuḥ pipīlikāsampracāra ivāṅgēṣu, tōdabhēdasphuraṇāyāmasaṅkōcasuptiharṣapralayōdayabahulaḥ; tadāturaḥ sūcyēva śaṅkunēvacābhisaṁviddhamātmānaṁ manyatē, api ca divasāntē jvaryatē, śuṣyati cāsyāsyam, ucchvāsaścōparudhyatē, hr̥ṣyanti cāsya rōmāṇi vēdanāyāḥ prādurbhāvē;plīhāṭōpāntrakūjanāvipākōdāvartāṅgamardamanyāśiraḥśaṅkhaśūlabradhnarōgāścainamupadravanti; kr̥ṣṇāruṇaparuṣatvaṅnakhanayanavadanamūtrapurīṣaścabhavati, nidānōktāni cāsya nōpaśēratē, viparītāni cōpaśērata iti vātagulmaḥ॥7॥",
+      "transliteration_generated": false,
+      "english": "Such vitiated vata, on entering the mahasrotas, hardens due to dryness forming a mass or swelling localised in the regions of heart, urinary bladder, sides and the navel. The condition, gulma (or vata gulma), is painful and can take the shape of a single swelling or multiple nodules of various types. It sometimes gets aggravated and enlarged, sometimes diminished, and causes mild or severe pain due to instability of vayu. Sometimes there are tingling sensations like ants crawling on body and frequent onset and diminution of various types of painful sensations such as piercing, breaking, twitching, extension, contraction, numbness, hyperaesthesia, etc. These sensations could be accompanied by a rise in temperature usually in the evenings, dryness of mouth, difficulty in expiration, horripilation at the onset of pain and complications such as spleen (enlargement), distension and gurgling sound in the abdomen, indigestion, udavarta (upward movement of vata), bodyache, pain in the lateral side of the neck, head and temple regions and bradhana (swellings of the inguinal region) with appearance of blackness, reddishness and roughness in skin, nails, eyes, face, urine and feces. The disease aggravates due to these etiological factors and pacifies due to opposite factors. These are characteristic features of vata gulma.",
+      "english_source": "carakaonline",
+      "english_alt": "Then the provoked Vata entering into the gastro-intestinal tract aud spreading there all over, gets •hardened and forms into a rounded shape owing to its dryness and gets localised either in the epigastric region or hypogastric region or in the lumbar and iliac regions or the umbilical region. There it creates colicky pain and various other kinds of swellings and gets localised as a rounded swelling. As it is a rounded swelling, it is called \"Gulma.\" It gets now inflated and again deflated. It is accompanied often with indeterminute, severe or slight pain due to the flightly characteristic of Vata and also with formication in the limbs with piercing breaking and throbbing pain; extension and contraction, anasthesia aud hyperasthesia and with disappearance and reappearance.\n\nThen the patient feels pain, as though pricked by needles or pierced with spear. His temperature rises at the end of the day. His mouth gets parched up, his respiration gets oppressed and when the pain begins his hairs stand on end. Splenic disorders, meteorism, intestinal gurgling, misdigestion, misperistalsis, body-aches, pains in the sides of the neck, in the head and temples aud inguinal swelling appear as complications. The patient's skin, nails, eyes, face, urine and feces become harsh and dark-red. He has no homologation to etiological factors but has homologation to things antagonistic to etiological factors. This is the Gulma of Vata type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7-1",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 202
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Pitta-dominant gulma",
+      "sanskrit": "तैरेव तु कर्शनैः कर्शितस्याम्ललवणकटुकक्षारोष्ण तीक्ष्ण शुक्तव्यापन्न मद्यहरितकफलाम्लानां विदाहिनां च शाकधान्य मांसादीनामुपयोगादजीर्णाध्यशनाद्रौक्ष्यानुगते चामाशये वमनमतिवेलं सन्धारणं वातातपौ चातिसेवमानस्य पित्तं सह मारुतेन प्रकोपमापद्यते॥८॥",
+      "transliteration": "tairēva tu karśanaiḥ karśitasyāmlalavaṇakaṭukakṣārōṣṇatīkṣṇaśuktavyāpannamadyaharitakaphalāmlānāṁ vidāhināṁ caśākadhānyamāṁsādīnāmupayōgādajīrṇādhyaśanādraukṣyānugatē cāmāśayē vamanamativēlaṁ sandhāraṇaṁ vātātapau cātisēvamānasya pittaṁ sahamārutēna prakōpamāpadyatē॥8॥",
+      "transliteration_generated": false,
+      "english": "If a person, weakened by ailments or various etiological factors (as mentioned above in verse 6), uses sour, salty, pungent, and alkaline substances with hot and sharp potency, vinegar, improperly prepared or denatured alcoholic drinks, salads, sour fruits and acidic vegetables, grains, meat etc., takes food during indigestion, is administered emesis when amashaya is dry (or not properly oleated), suppresses natural urges for long, or is exposed excessively to the sun and wind, his pitta along with vata gets vitiated or aggravated.",
+      "english_source": "carakaonline",
+      "english_alt": "If a person emaciated by the afore-mentioned emaciating condition, takes articles of diet that are acid, salt, pungent, alkaline, hot and acute, or takes vinegar, stale wine, greens and acid fruits, or irritating vegetables, grain or flesh, pre-digestion-meals or too frequent meals or fakes emisis on a dehydrated stomach, or is given to long suppression of generated urges or excessive exposure to the wind and the sun-these provoke the Pitta along with the Vata",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 82
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Pitta-dominant gulma",
+      "sanskrit": "तत् प्रकुपितं मारुत आमाशयैकदेशे संवर्त्य तानेव वेदनाप्रकारानुपजनयति,\nय उक्ता वातगुल्मे; पित्तं त्वेनं विदहति कुक्षौ\nहृद्युरसि कण्ठे च; स विदह्यमानः सधूममिवोद्गारमुद्गिरत्यम्लान्वितं,\nगुल्मावकाशश्चास्य दह्यते दूयते धूप्यते ऊष्मायते स्विद्यति क्लिद्यति शिथिल इव स्पर्शासहोऽल्परोमाञ्चश्च भवति; ज्वरभ्रमदवथुपिपासागलतालुमुखशोषप्रमोहविड्भेदाश्चैनमुपद्रवन्ति;\nहरितहारिद्रत्वङ्नखनयनवदनमूत्रपुरीषश्च भवति; निदानोक्तानि चास्य नोपशेरते, विपरीतान्युपशेरत इति पित्तगुल्मः॥९॥",
+      "transliteration": "tat prakupitaṁ māruta āmāśayaikadēśē saṁvartya tānēva vēdanāprakārānupajanayati, ya uktā vātagulmē; pittaṁ tvēnaṁ vidahati kukṣau hr̥dyurasi kaṇṭhē ca; savidahyamānaḥ sadhūmamivōdgāramudgiratyamlānvitaṁ, gulmāvakāśaścāsya dahyatē dūyatē dhūpyatē ūṣmāyatē svidyati klidyati śithila ivasparśāsahō'lparōmāñcaśca bhavati; jvarabhramadavathupipāsāgalatālumukhaśōṣapramōhaviḍbhēdāścainamupadravanti;haritahāridratvaṅnakhanayanavadanamūtrapurīṣaśca bhavati; nidānōktāni cāsya nōpaśēratē, viparītānyupaśērata iti pittagulmaḥ॥9॥",
+      "transliteration_generated": false,
+      "english": "Aggravated vata, along with vitiated pitta, gets (completely or partially) collected in the amashaya and produces the same types of pain as mentioned for vata gulma. Due to aggravation of pitta in certain cases, the patient feels a burning sensation (with hyperacidity) in the belly, cardiac region, chest and throat while letting out smoky and sour eructations at the same time. In the location of gulma, there is burning sensation, pain, sensations of fuming, sweating and moistening, laxity, tenderness and slight horripilation. The patient could exhibit symptoms such as fever, giddiness, burning pain, thirst, dryness of throat, palate and mouth, fainting and diarrhea, and develops greenish or yellowish discoloration of skin, nails, eyes, face, urine and feces. The disease aggravates due to these etiological factors and pacifies due to opposite factors. This variant of gulma is called pitta gulma.",
+      "english_source": "carakaonline",
+      "english_alt": "The Vata thus provoked getting accumulated in the upper part of the alimentary tract begets those peculiar pains which are mentioned in regard to the Gulma born of Vata. Pitta causes burning in the stomach, epigastric region, chest and throat.\n\nAfflicted thus with burning sensation, the patient suffers from acid and fuming eructations In the region of the Gulma, it causes burning sensation, pain, fumes, heat, sweat, softening, looseness, tenderness to touch and slight horripilation.\n\nIt causes the complications of fever, giddiness, burning, thirst, parching of the throat, palate and mouth, stupefaction aud loose stools. The skin, nails, eyes, face, urine aud feces become green or yellow There is non-homologation to the etiological factors and homologation to things antagonistic to etiological factors This is Gulma of Pitta type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9-1",
+          "9-2",
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 139
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Kapha-dominant gulma",
+      "sanskrit": "तैरेव तु कर्शनैः कर्शितस्यात्यशनादतिस्निग्धगुरुमधुरशीताशनात्\nपिष्टेक्षुक्षीरतिलमाषगुडविकृतिसेवनान्मन्दकमद्यातिपानाद्धरितकातिप्रणनयादानूपौदकग्राम्यमांसातिभक्षणात् सन्धारणादबुभुक्षस्य चातिप्रगाढमुदपानात्\nसङ्क्षोभणाद्वा शरीरस्य श्लेष्मा सह मारुतेन प्रकोपमापद्यते॥१०॥",
+      "transliteration": "tairēva tu karśanaiḥ karśitasyātyaśanādatisnigdhagurumadhuraśītāśanātpiṣṭēkṣukṣīratilamāṣaguḍavikr̥tisēvanānmandakamadyātipānāddharitakātipraṇanayādānūpaudakagrāmyamāṁsātibhak\nṣaṇāt sandhāraṇādabubhukṣasya cātipragāḍhamudapānāt saṅkṣōbhaṇādvā śarīrasya ślēṣmā saha mārutēna prakōpamāpadyatē॥10॥",
+      "transliteration_generated": false,
+      "english": "If a person weakened by diseases or aforesaid factors (in verse 6) takes too much unctuous, heavy, sweet and cold things, habitually takes preparations of (rice) flour, sugarcane, milk, sesame, black gram and coarse, unrefined sugar (jaggery), uses excessively immature curd, alcoholic drinks, salads, eats meat of marshy, aquatic and domesticated animals in excessive quantities, suppresses natural urges, drinks too much water when hungry, or is subjected to excessive shaking of the body (caused by travelling on rough roads, etc.), his kapha along with vata gets vitiated or aggravated.",
+      "english_source": "carakaonline",
+      "english_alt": "In due emaciated by the above mentioned factors, gormandizing, the eating of very unctuous, heavy, sweet and cold foods, of food made of pastes, sugarcane, milk til, black-gram and preparations made of gur, taking in excess immature curds or wine, the excessive use of the flesh of wet-land, aquatic and domestic animals, the suppression of natural urges, the excessive drinking of water after a surfeit meal, aud rude shaking of the body-these cause the provocation of Kapha along with Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 89
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Kapha-dominant gulma",
+      "sanskrit": "तं प्रकुपितं मारुत आमाशयैकदेशे संवर्त्य तानेव वेदनाप्रकारानुपजनयति\nय उक्ता वातगुल्मे; श्लेष्मा त्वस्य शीतज्वरारोचकाविपाकाङ्गमर्द हर्षहृद्रोगच्छर्दिनिद्रालस्यस्तैमित्यगौरवशिरोभितापानुपजनयति, अपि च गुल्मस्यस्थैर्यगौरवकाठिन्यावगाढसुप्तताः, तथाकासश्वासप्रतिश्यायान् राजयक्ष्माणं चातिप्रवृद्धः, श्वैत्यं त्वङ्नखनयनवदनमूत्रपुरीषेषूपजनयति, निदानोक्तानि चास्य नोपशेरते, विपरीतानि चोपशेरत इति श्लेष्मगुल्मः॥११॥",
+      "transliteration": "taṁ prakupitaṁ māruta āmāśayaikadēśē saṁvartya tānēva vēdanāprakārānupajanayati ya uktā vātagulmē; ślēṣmā tvasyaśītajvarārōcakāvipākāṅgamardaharṣahr̥drōgacchardinidrālasyastaimityagauravaśirōbhitāpānupajanayati, api ca gulmasyasthairyagauravakāṭhinyāvagāḍhasuptatāḥ, tathā kāsaśvāsapratiśyāyān rājayakṣmāṇaṁ cātipravr̥ddhaḥ, śvaityaṁtvaṅnakhanayanavadanamūtrapurīṣēṣūpajanayati, nidānōktāni cāsya nōpaśēratē, viparītāni cōpaśērata iti ślēṣmagulmaḥ॥11॥",
+      "transliteration_generated": false,
+      "english": "Such aggravated vata along with vitiated kapha, when accumulated in the amashaya (upper part of abdomen) region or a part of it, causes the same types of painful symptoms as mentioned for vata gulma. Kapha causes fever accompanied with cold sensation, anorexia, indigestion, bodyache, horripilation, heart disease, vomiting, excess sleep, lassitude, sweating, and a feeling of heaviness and distress in the head. In the region where the gulma is located, there is fixity, heaviness, hardness, and numbness. Complications could occur such as cough, dyspnoea, coryza and even tuberculosis in much advanced stages. In terms of physical appearance, the patient develops whiteness in skin, nails, face, urine and feces. The disease aggravates due to these etiological factors and pacifies due to opposite factors. This variant of gulma is called kapha gulma.",
+      "english_source": "carakaonline",
+      "english_alt": "The Vata thus provoked, accumulating in some part of the upper region of the alimentary tract, generates the various kinds of pain; which are described in the case of Gulma due to Vata. The Kapha of course gives birth to algid fever, anorexia, misdigestion, body-ache, horripilation, cardiac disorder, vomiting, somnolence, indolence, rigidity, heaviness and excessive heat of the head, as also fixity, heaviness, hardness and deep anasthesia.\n\nSimilary, having increased, it causes the cough, dyspnea, coryza and consumption, and the pallor of skint nails, face, urine, and feces. It has non-homologation to the etiological factors, and homologation to things which are antagonistic to the etiological factors. This is the Gulma of Kapha type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11-1",
+          "11-2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 130
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Tridosha dominant gulma",
+      "sanskrit": "त्रिदोषहेतुलिङ्गसन्निपाते तु सान्निपातिकं गुल्ममुपदिशन्ति कुशलाः।\nस विप्रतिषिद्धोपक्रमत्वादसाध्यो निचयगुल्मः॥१२॥",
+      "transliteration": "tridōṣahētuliṅgasannipātē tu sānnipātikaṁ gulmamupadiśanti kuśalāḥ।\nsa vipratiṣiddhōpakramatvādasādhyō nicayagulmaḥ॥12॥",
+      "transliteration_generated": false,
+      "english": "When the symptoms of three doshas are exhibited, a gulma patient is said to be ailing from sannipatika gulma. This condition is incurable.",
+      "english_source": "carakaonline",
+      "english_alt": "Where there is a combination of etiological factors and manifestation of the symptoms of the discor dance of all the three humors the wise declare it to be the Gulma of tri-discordance type. Being characterised by contrariety in treatment, the Gulma of the tri-discordance type is considered irremediable.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Shonita gulma",
+      "sanskrit": "शोणितगुल्मस्तु खलु स्त्रिया एव भवति न पुरुषस्य, गर्भकोष्ठार्तवागमन वैशेष्यात्। पारतन्त्र्यादवैशारद्यात् सततमुपचारानुरोधाद्वा\nवेगानुदीर्णानुपरुन्धत्या आमगर्भे वाऽप्यचिरपतितेऽथवाऽप्यचिरप्रजाताया ऋतौ वा वातप्रकोपणान्यासेवमानायाः क्षिप्रंवातः प्रकोपमापद्यते॥१३॥",
+      "transliteration": "śōṇitagulmastu khalu striyā ēva bhavati na puruṣasya, garbhakōṣṭhārtavāgamanavaiśēṣyāt।\npāratantryādavaiśāradyāt satatamupacārānurōdhādvā vēgānudīrṇānuparundhatyā āmagarbhē vā'pyacirapatitē'thavā'pyaciraprajātāyā r̥tau vāvātaprakōpaṇānyāsēvamānāyāḥ kṣipraṁ vātaḥ prakōpamāpadyatē॥13॥",
+      "transliteration_generated": false,
+      "english": "Shonita or raktagulma occurs specifically only in women and not in men because of presence of uterus and menstrual flow in the former. In woman, who suppress their natural urges because of dependence, ignorance or a constant attendance to service of others or uses vata aggravating substances soon after abortion, delivery or during menstruation, vata gets vitiated or aggravated quickly.",
+      "english_source": "carakaonline",
+      "english_alt": "The Gulma born of vitiated blood occurs only in women, and not in men, because of their peculiar feature of menstrual discharge from the uterus.\n\nOwing to her position of de pendence, ignorance, and continual occupation in service and duty, she restrains the natural urges of the body. Either just after abortion or mis-carriage, or just after delivery or during the menstrual period, if a woman takes Vataprovoking foods her Vata gets quickly provoked.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13-1",
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 60
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Shonita gulma",
+      "sanskrit": "स प्रकुपितो योनिमुखमनुप्रविश्यार्तवमुपरुणद्धि, मासि मासि तदार्तवमुपरुध्यमानं ।कुक्षिमभिवर्धयति।\nतस्याः शूलकासातीसारच्छर्द्यरोचकाविपाकाङ्गमर्दनिद्रालस्यस्तैमित्य कफप्रसेकाः समुपजायन्ते, स्तनयोश्च स्तन्यम्, ओष्ठयोः\nस्तनमण्डलयोश्च कार्ष्ण्यम्, अत्यर्थं ग्लानिश्चक्षुषोः, मूर्च्छा,\nहृल्लासः, दोहदः, श्वयथुश्च पादयोः, ईषच्चोद्गमो रोमराज्याः,\nयोन्याश्चाटालत्वम्, अपि च योन्या दौर्गन्ध्यमास्रावश्चोपजायते,\nकेवलश्चास्या गुल्मः पिण्डित एव स्पन्दते, तामगर्भां गर्भिणीमित्याहुर्मूढाः॥१४॥",
+      "transliteration": "sa prakupitō yōnimukhamanupraviśyārtavamuparuṇaddhi, māsi māsi tadārtavamuparudhyamānaṁ kukṣimabhivardhayati।\ntasyāḥ śūlakāsātīsāracchardyarōcakāvipākāṅgamardanidrālasyastaimityakaphaprasēkāḥ samupajāyantē, stanayōśca stanyam, ōṣṭhayōḥ stanamaṇḍalayōścakārṣṇyam, atyarthaṁ glāniścakṣuṣōḥ, mūrcchā, hr̥llāsaḥ, dōhadaḥ, śvayathuśca pādayōḥ, īṣaccōdgamō rōmarājyāḥ, yōnyāścāṭālatvam, api ca yōnyādaurgandhyamāsrāvaścōpajāyatē, kēvalaścāsyā gulmaḥ piṇḍita ēva spandatē, tāmagarbhāṁ garbhiṇīmityāhurmūḍhāḥ॥14॥",
+      "transliteration_generated": false,
+      "english": "This vitiated vata gets into the cervico-vaginal canal and checks the menstrual flow. If this continues for a prolonged period, the menstrual blood being obstructed accumulates and enlarges the abdomen. The patient consequently suffers from pain, cough, diarrhea, vomiting, anorexia, indigestion, bodyache, excess sleep, lassitude, dampness, and excessive salivation. There occurs appearance of milk in breasts, dark coloration of lips and areolar region, excessive heaviness in eyes, fainting, nausea, longing for certain food articles as seen during pregnancy, swelling in feet, dilatation of the vaginal orifice and foul smelling discharge from the vagina. There is pulsation in the entire mass of gulma, confusing the patient (or her attendants) into thinking that she is pregnant.",
+      "english_source": "carakaonline",
+      "english_alt": "In that provoked condition the Vata, entering the orifice of the uterus, obstructs the flow of the menstrual blood. Month by month the obstructed menses distends the uterine cavity.\n\nThe patient is subject to colicky pain, cough, diarrhea, vomiting, anorexia, misdigestion, body aches, somnolence indolence rigidity and excessive mucus-secretion, There appear milk in the breasts, dark shade on the breasts and the lips, excessive weariness in the eyes, fainting, nausea, longings, edema of the [feet?] slight horripilation of the abdomianl hair, dilatation of the uterine channel and also emanation of bad odor and discharge from the uterine channel. The Gulma pulsates as one whole rounded mass. Such a woman who has not conceived at all, the ignorant declare to be a pregnant woman.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14-1",
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 114
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Prodormal symptoms",
+      "sanskrit": "एषां तु खलु पञ्चानां गुल्मानां प्रागभिनिर्वृत्तेरिमानि\nपूर्वरूपाणि भवन्ति; तद्यथा-अनन्नाभिलषणम्, अरोचकाविपाकौ,\nअग्निवैषम्यं, विदाहो भुक्तस्य, पाककाले चायुक्त्या छर्द्युद्गारौ, वातमूत्रपुरीषवेगानां चाप्रादुर्भावः, प्रादुर्भूतानां चाप्रवृत्तिरीषदागमनं वा, वातशूलाटोपान्त्रकूजनापरिहर्षणातिवृत्तपुरीषताः,\nअबुभुक्षा, दौर्बल्यं,सौहित्यस्य चासहत्वमिति॥१५॥",
+      "transliteration": "ēṣāṁ tu khalu pañcānāṁ gulmānāṁ prāgabhinirvr̥ttērimāni pūrvarūpāṇi bhavanti; tadyathā- anannābhilaṣaṇam, arōcakāvipākau, agnivaiṣamyaṁ, vidāhō bhuktasya,pākakālē cāyuktyā chardyudgārau, vātamūtrapurīṣavēgānāṁ cāprādurbhāvaḥ, prādurbhūtānāṁ cāpravr̥ttirīṣadāgamanaṁ vā,vātaśūlāṭōpāntrakūjanāpariharṣaṇātivr̥ttapurīṣatāḥ, abubhukṣā, daurbalyaṁ, sauhityasya cāsahatvamiti॥15॥\neShAM tu khalu pa~jcAnAM gulmanAM prAgabhinirvRutterimAni\npUrvarUpANi bhavanti; tadyathA-anannAbhilaShaNam, arocakAvipAkau,\nagnivaiShamyaM, vidAho bhuktasya, pAkakAle cAyuktyA",
+      "transliteration_generated": false,
+      "english": "These five types of gulma have the following prodormal symptoms just prior to occurring: aversion to food, anorexia and indigestion, disturbed metabolism, burning sensation after taking meals, vomiting and unusual eructations, reduced urge for flatus, urine and bowel movements, pain, distension, gurgling sound, horripilation and diarrhea due to vata, loss of appetite, debility, and inability to endure satiety.",
+      "english_source": "carakaonline",
+      "english_alt": "Here are the premonitory symptoms of the five kinds of gulma appearing before their actual manifestation.\n\nThey are-inappetence, anorexia, misdigestion, irregular gastric fire, burning sensation after meals, vomiting and eructations separately during the process of digestion without external causes, lack of urge for the discharge of flatus, urine and feces, or if the urge is generated there is fruitless effort at discharge or meagre discharge; colicky pain due to Vata, distension of abdomen, intestinal gurglings, horripilation, very round and scyballous stools, lack of hunger, debility and intolerance to full meal.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15-1",
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 58
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Prognosis and general principles of management",
+      "sanskrit": "सर्वेष्वपि खल्वेतेषु गुल्मेषु न कश्चिद्वातादृते सम्भवति गुल्मः।\nतेषां सान्निपातिकमसाध्यं ज्ञात्वा नैवोपक्रमेत,\nएकदोषजे तु यथास्वमारम्भं प्रणयेत्, संसृष्टांस्तु साधारणेन कर्मणोपचरेत्।\nयच्चान्यदप्यविरुद्धं मन्येत तदप्यवचारयेद्विभज्य गुरुलाघवमुपद्रवाणां,\nगुरूनुपद्रवांस्त्वरमाणश्चिकित्सेज्जघन्यमितरान्।\nत्वरमाणस्तु विशेषमनुपलभमानो गुल्मेष्वात्ययिके कर्मणि\nवातचिकित्सितं प्रणयेत्, स्नेहस्वेदौ वातहरौ स्नेहोपसंहितं च मृदु विरेचनं बस्तींश्च; अम्ललवणमधुरांश्च रसान् युक्त्याऽवचारयेत्।\nमारुते ह्युपशान्ते स्वल्पेनापि प्रयत्नेन शक्योऽन्योऽपि दोषो नियन्तुं गुल्मेष्विति॥१६॥",
+      "transliteration": "sarvēṣvapi khalvētēṣu gulmēṣu na kaścidvātādr̥tē sambhavati gulmaḥ।\ntēṣāṁ sānnipātikamasādhyaṁ jñātvā naivōpakramēta, ēkadōṣajē tu yathāsvamārambhaṁ praṇayēt, saṁsr̥ṣṭāṁstu sādhāraṇēna karmaṇōpacarēt।\nyaccānyadapyaviruddhaṁ manyēta tadapyavacārayēdvibhajya gurulāghavamupadravāṇāṁ, gurūnupadravāṁstvaramāṇaścikitsējjaghanyamitarān।\ntvaramāṇastu viśēṣamanupalabhamānō gulmēṣvātyayikē karmaṇi vātacikitsitaṁ praṇayēt, snēhasvēdau vātaharau snēhōpasaṁhitaṁ ca mr̥du virēcanaṁ bastīṁśca;amlalavaṇamadhurāṁśca rasān yuktyā'vacārayēt।\nmārutē hyupaśāntē svalpēnāpi prayatnēna śakyō'nyō'pi dōṣō niyantuṁ gulmēṣviti॥16॥",
+      "transliteration_generated": false,
+      "english": "As is evident from the descriptions of gulma, no variant is caused without vitiation of vata. Amongst these variants, sannipatika gulma is incurable and should not be treated. The variant caused by just one dosha, should be treated with suitable therapeutics prescribed for respective dosha. Those caused by a combination of two doshas (vata - pitta or vata - kapha) should be managed with the general therapeutic measures applicable to dwidoshic ailments. The measures that are not contrary to the dosha can be applied according to severity of complications. In case of emergency situations, the measures applicable in treatment of vata gulma, such as vata-alleviating unction, fomentation, mild unctuous purgation, enema, and use of sweet, sour and salty substances should be administered. If vata is pacified, then the disease can be cured even with little efforts and other types of gulma can also be treated.",
+      "english_source": "carakaonline",
+      "english_alt": "Of all these varieties of Gulma, not one is born without the provocation of Vata.\n\nOf them, knowing the Gulma born of tri-discordance to be incurable, one should not undertake to treat it. The Gulma born of one morbid humor must be treated from the very beginning according to the requirements of that morbid humor. That of the double discordance must be treated on the usual line of treatment indicated.\n\nOne may use any other remedies which are not considered antagonistic, and classifying the conditions into serious and mild, one should remedy the serious conditions first and then undertake the treatment of mild ones.\n\nIn cases of emergency when the specific nature of the Gulma cannot be recognised, the physician should give the treatment for Vata-gulma. Oleation and sudation are curative of Vata. Then mild and unctuous purgation and enemata, and acid, salt and sweet tastes are to be skilfully administered.\n\nWhen Vata is once controlled, the other accompanying disorders admit of being controlled with very little effort.\nHere is a verse again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16-1",
+          "16-2",
+          "16-3",
+          "16-4",
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 145
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Prognosis and general principles of management",
+      "sanskrit": "भवति चात्र-\nगुल्मिनामनिलशान्तिरुपायैः सर्वशो विधिवदाचरितव्या।\nमारुते ह्यवजितेऽन्यमुदीर्णं दोषमल्पमपि कर्म निहन्यात्॥१७॥",
+      "transliteration": "bhavati cātra- gulmināmanilaśāntirupāyaiḥ sarvaśō vidhivadācaritavyā।\nmārutē hyavajitē'nyamudīrṇaṁ dōṣamalpamapi karma nihanyāt॥17॥",
+      "transliteration_generated": false,
+      "english": "In the case of gulma, all the measures for pacification of vata should be administered properly because after vayu is controlled over, other aggravated doshas can be alleviated even with small remedies.",
+      "english_source": "carakaonline",
+      "english_alt": "The alleviation of Vata is to be systematically tried by all possible means in case of Gulma. If morbid Vata is subdued, though the other morbid humors are provoked, they become easily amenable to cure-\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "nidanasthana_ch03_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nसङ्ख्या निमित्तं रूपाणि पूर्वरूपमथापि च।\nदिष्टं निदाने गुल्मानामेकदेशश्च कर्मणाम्॥१८॥",
+      "transliteration": "tatra ślōkaḥ- saṅkhyā nimittaṁ rūpāṇi pūrvarūpamathāpi ca।\ndiṣṭaṁ nidānē gulmānāmēkadēśaśca karmaṇām॥18॥",
+      "transliteration_generated": false,
+      "english": "Now, to summarize:\nIn the chapter on diagnosis of gulma the number, causative factor, symptoms and prodromal symptoms along with a portion of treatment of gulmas have been described.",
+      "english_source": "carakaonline",
+      "english_alt": "The number, cause, characteristics and premonitory symptoms and an aspect of the treatment, have all been shown in the Pathology of Gulma.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 29
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "3",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते निदानस्थाने गुल्मनिदानं\nनाम तृतीयोऽध्यायः॥३॥",
+      "english": "Thus ends the third chapter on the diagnosis of gulma in the treatise composed by Agnivesha and redacted by Charak."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "3",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Pathology in the treatise compiled by Agnivesha and revised by Caraka, the third chapter entitled, \"The Pathology of Gulma\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 17,
+    "verses": 18,
+    "both_english": 17,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 16,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 1348,
+    "words_english_alt": 1460
+  }
+}

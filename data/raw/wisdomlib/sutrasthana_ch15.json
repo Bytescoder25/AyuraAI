@@ -5,7 +5,7 @@
   "chapter_number": 15,
   "chapter_title": "The Armamentarium (upakalpa) of the Physician",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627525.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -279,11 +279,21 @@
     },
     {
       "verse_number": "10",
-      "text": "That should be known to be the dosage for a person which, when taken for purification, leads to the elimination of morbid humors and does not produce symptoms of overdosage or under-dosage.\n11-(l). After a person has taken the decoction, he should be under observation for a Muhurta; one should recognise the liquefaction of the morbid humor by the appearance of perspiration on the body, the dislodgement of morbid humors from their seats by horripilation, its reaching the stomach by the distension of the belly, its separation and upward course by retching and salivation.",
+      "text": "That should be known to be the dosage for a person which, when taken for purification, leads to the elimination of morbid humors and does not produce symptoms of overdosage or under-dosage.",
       "section": "The Dosage of the Emetic",
       "verse_start": 10,
       "verse_end": 10,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "11-1",
+      "text": "After a person has taken the decoction, he should be under observation for a Muhurta; one should recognise the liquefaction of the morbid humor by the appearance of perspiration on the body, the dislodgement of morbid humors from their seats by horripilation, its reaching the stomach by the distension of the belly, its separation and upward course by retching and salivation.",
+      "section": "What Should Be Done after Giving the Dose",
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -578,14 +588,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 57,
-  "word_count": 2196,
+  "total_verses": 58,
+  "word_count": 2195,
   "pages": [
     {
       "page": "-",
       "title": "The Armamentarium (upakalpa) of the Physician",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627525.html",
-      "verses": 57
+      "verses": 58
     }
   ]
 }

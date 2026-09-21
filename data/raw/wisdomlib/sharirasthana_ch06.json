@@ -5,7 +5,7 @@
   "chapter_number": 6,
   "chapter_title": "The Analysis of the Body (sharira-vicaya)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083007.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -389,13 +389,26 @@
     },
     {
       "verse_number": "30",
-      "text": "To this end are the excellence of physical and spiritual endowments and the observance of right living needed.\nHere are the recapitulatory verses-31-34. What the body is, how it functions., how it is afflicted by diseases, how it suffers pain and death., what are its elements, how they increase and decrease, how the deficient humors should be augmented, what factors promote the growth of the body [sharira] and what [???? because] [strength wh?] metabolic factors there are and what their individual function is what body-elements are known by the name of impurities and what by the name of purities, the ninefold question and the answer thereto-all this, has been presented truthfully and in due order by the great sage, in this chapter on the Analysis of the Body in the Section on \"Human Embodiment\".",
+      "text": "To this end are the excellence of physical and spiritual endowments and the observance of right living needed.",
       "section": "The Span of Life in this age",
       "verse_start": 30,
       "verse_end": 30,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
+    },
+    {
+      "verse_number": "31-34",
+      "text": "Here are the recapitulatory verses-31-34. What the body is, how it functions., how it is afflicted by diseases, how it suffers pain and death., what are its elements, how they increase and decrease, how the deficient humors should be augmented, what factors promote the growth of the body [sharira] and what [???? because] [strength wh?] metabolic factors there are and what their individual function is what body-elements are known by the name of impurities and what by the name of purities, the ninefold question and the answer thereto-all this, has been presented truthfully and in due order by the great sage, in this chapter on the Analysis of the Body in the Section on \"Human Embodiment\".",
+      "section": "The Span of Life in this age",
+      "verse_start": 31,
+      "verse_end": 34,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "split_from": "30",
+      "number_source": "carakaonline",
+      "label_note": "unnumbered paragraph on the website, printed under verse 30; numbered from CarakaSamhitaOnline verse 31-34 (word overlap 0.33, lead 0.18)"
     },
     {
       "verse_number": "6",
@@ -408,7 +421,7 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 40,
+  "total_verses": 41,
   "word_count": 2620,
   "pages": [
     {

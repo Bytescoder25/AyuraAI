@@ -5,7 +5,7 @@
   "chapter_number": 1,
   "chapter_title": "The Quest for Longevity (dirgha-jivita)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627511.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -39,13 +39,26 @@
     },
     {
       "verse_number": "4-5",
-      "text": "Daksa Prajapati, the progenitor, first obtained the Science of Life in its entirety as promulgated by Brahma the Great one i.e., the Creator and from him, in turn, the Ashwin Twins obtained it. From the Ashwin Twins the god Shakra (Indra) acquired it. Therefore Bharadvaja bidden by the sages approached Shakra.\nWhen diseases arose like so many impediments to the austerity, fasting study, continence and vows of embodied souls, the great sages-the doers of good-keeping compassion for creatures foremost, met together on the sacred slopes of the Himalayas.",
+      "text": "Daksa Prajapati, the progenitor, first obtained the Science of Life in its entirety as promulgated by Brahma the Great one i.e., the Creator and from him, in turn, the Ashwin Twins obtained it. From the Ashwin Twins the god Shakra (Indra) acquired it. Therefore Bharadvaja bidden by the sages approached Shakra.",
       "section": "Bharadwaja Goes to indra to Learn the Science of Life",
       "verse_start": 4,
       "verse_end": 5,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
+    },
+    {
+      "verse_number": "6-7",
+      "text": "When diseases arose like so many impediments to the austerity, fasting study, continence and vows of embodied souls, the great sages-the doers of good-keeping compassion for creatures foremost, met together on the sacred slopes of the Himalayas.",
+      "section": "Bharadwaja Goes to indra to Learn the Science of Life",
+      "verse_start": 6,
+      "verse_end": 7,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "split_from": "4-5",
+      "number_source": "carakaonline",
+      "label_note": "unnumbered paragraph on the website, printed under verse 4-5; numbered from CarakaSamhitaOnline verse 6-7 (word overlap 0.3, lead 0.24)"
     },
     {
       "verse_number": "8-14½",
@@ -649,7 +662,7 @@
     },
     {
       "verse_number": "80",
-      "text": "The remaining eleven are to be used as purgatives. Thus have been described the names and actions of the rooters.\n81-851 Now listen to the names and actions of the fruiters.:-\n(1) Clenolipis, (2) embelia. (3) bitter common cucumber, (4) emetic nut, (5) sponge gourd, (6) bottle gourd, (7) bristly luffa, (8) bitter luffa, (9-10) liquorice which is said to be of two kinds-aquatic and terrestrial, (11) Indian beech, (12) prickly brazil wood, (13) rough chaff tree, (14) chebulic myrobalan, (15) elephant creeper, (16) the autumnal fruits of Hastiparni (17) kamala, (18) Purging cassia and (19) kurchi. Of these, (1) sponge gourd, (2) bottle gourd, (3) bristly luffa, (4) bitter luffa, (5) emetic nut, (6) kurchi (7) the bitter common cucumber and (8) the fruits of the Hastiparni are used in emesis and corrective enema, while rough chaff is prescribed as errhine. The remaining ten are prescribed as purgatives. The names and actions of the nineteen fruiters have thus been described.",
+      "text": "The remaining eleven are to be used as purgatives. Thus have been described the names and actions of the rooters.",
       "section": "The Nineteen Fruiters, their Names and Actions",
       "verse_start": 80,
       "verse_end": 80,
@@ -658,14 +671,39 @@
       "verse_uncertain": false
     },
     {
+      "verse_number": "81-85",
+      "text": "Now listen to the names and actions of the fruiters.:-\n(1) Clenolipis, (2) embelia. (3) bitter common cucumber, (4) emetic nut, (5) sponge gourd, (6) bottle gourd, (7) bristly luffa, (8) bitter luffa, (9-10) liquorice which is said to be of two kinds-aquatic and terrestrial, (11) Indian beech, (12) prickly brazil wood, (13) rough chaff tree, (14) chebulic myrobalan, (15) elephant creeper, (16) the autumnal fruits of Hastiparni (17) kamala, (18) Purging cassia and (19) kurchi. Of these, (1) sponge gourd, (2) bottle gourd, (3) bristly luffa, (4) bitter luffa, (5) emetic nut, (6) kurchi (7) the bitter common cucumber and (8) the fruits of the Hastiparni are used in emesis and corrective enema, while rough chaff is prescribed as errhine. The remaining ten are prescribed as purgatives. The names and actions of the nineteen fruiters have thus been described.",
+      "section": "The Nineteen Fruiters, their Names and Actions",
+      "verse_start": 81,
+      "verse_end": 85,
+      "verse_part": null,
+      "source_label": "81-851",
+      "label_note": "range ran past the next verse on the website; ended it before the next verse",
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
       "verse_number": "86",
-      "text": "The principal groups of unctuous substances described as being four, are ghee, oil, fat and marrow. They are, each of them, used in combination with other drugs as potion, inunction, enemata and nasal medication.\nThey increase unctuousness, vitality, complexion, strength and plumpness. They are laid down as curatives of vata, pitta and kapha.",
+      "text": "The principal groups of unctuous substances described as being four, are ghee, oil, fat and marrow. They are, each of them, used in combination with other drugs as potion, inunction, enemata and nasal medication.",
       "section": "The Tetrad of Unctuous Substances",
       "verse_start": 86,
       "verse_end": 86,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
+    },
+    {
+      "verse_number": "87",
+      "text": "They increase unctuousness, vitality, complexion, strength and plumpness. They are laid down as curatives of vata, pitta and kapha.",
+      "section": "The Tetrad of Unctuous Substances",
+      "verse_start": 87,
+      "verse_end": 87,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "split_from": "86",
+      "number_source": "carakaonline",
+      "label_note": "unnumbered paragraph on the website, printed under verse 86; numbered from CarakaSamhitaOnline verse 87 (word overlap 0.5, lead 0.25)"
     },
     {
       "verse_number": "88",
@@ -1108,14 +1146,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 110,
-  "word_count": 3492,
+  "total_verses": 113,
+  "word_count": 3491,
   "pages": [
     {
       "page": "-",
       "title": "The Quest for Longevity (dirgha-jivita)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627511.html",
-      "verses": 110
+      "verses": 111
     }
   ]
 }

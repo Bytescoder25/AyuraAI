@@ -5,7 +5,7 @@
   "chapter_number": 3,
   "chapter_title": "The Pathology of Gulma (gulma-nidana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629257.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -29,10 +29,30 @@
     },
     {
       "verse_number": "3",
-      "text": "There are five kinds of Gulma viz., Vata Gulma, Pitta-Gulma, Kapha-Gulma, Gulma due to tridiscordance and Gulma due to the vitiated condition of the blood.\n4 Agnivesha said to the worshipful Atreya who had spoken thus, \"How, 9, worshipful one! are we to know the special characteristics of these five kinds of Gulma? A physician, though versed in the science of medicine, will not be able to alleviate diseases without the knowledge of their special characteristics.\"\n5 The worshipful Atreya said to him, \"By means of a knowledge of the etiology, premonitory symptoms, characteristics, nature of the pains and homologatory signs, a special knowledge of Gulma is obtained, as also of other diseases. O, Agnivesha! listen to the description of the special characteristics of Gulma.",
+      "text": "There are five kinds of Gulma viz., Vata Gulma, Pitta-Gulma, Kapha-Gulma, Gulma due to tridiscordance and Gulma due to the vitiated condition of the blood.",
       "section": "The Enumeration of Gulma conditions",
       "verse_start": 3,
       "verse_end": 3,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "4",
+      "text": "Agnivesha said to the worshipful Atreya who had spoken thus, \"How, 9, worshipful one! are we to know the special characteristics of these five kinds of Gulma? A physician, though versed in the science of medicine, will not be able to alleviate diseases without the knowledge of their special characteristics.\"",
+      "section": "The Differential diagnosis",
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "5",
+      "text": "The worshipful Atreya said to him, \"By means of a knowledge of the etiology, premonitory symptoms, characteristics, nature of the pains and homologatory signs, a special knowledge of Gulma is obtained, as also of other diseases. O, Agnivesha! listen to the description of the special characteristics of Gulma.",
+      "section": "The Differential diagnosis",
+      "verse_start": 5,
+      "verse_end": 5,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -288,14 +308,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 28,
-  "word_count": 1488,
+  "total_verses": 30,
+  "word_count": 1486,
   "pages": [
     {
       "page": "-",
       "title": "The Pathology of Gulma (gulma-nidana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629257.html",
-      "verses": 28
+      "verses": 30
     }
   ]
 }

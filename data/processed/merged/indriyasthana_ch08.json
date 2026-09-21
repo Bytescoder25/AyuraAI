@@ -1,0 +1,810 @@
+{
+  "sthana": "Indriyasthana",
+  "sthana_number": 5,
+  "chapter_number": 8,
+  "chapter_slug": "indriyasthana_ch08",
+  "chapter_title_english": "Fatal signs like inverted shadow of dying person",
+  "chapter_title_english_alt": "Prognostics from Topsy-turvy reflection (avakshiras)",
+  "chapter_title_sanskrit": "Avakshiraseeyam Indriyam Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Avakshiraseeyam_Indriyam_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083018.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "Prognostics from Topsy-turvy reflection (avakshiras)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083018.html",
+        "verses": 28
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "indriyasthana_ch08_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातोऽवाक्शिरसीयमिन्द्रियं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō'vākśirasīyamindriyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "We shall now expound the chapter \"Avakshiraseeyam Indriyam\" (Fatal signs like inverted shadow of dying person).Thus said Lord Atreya.\nNote: The chapter deals with moribund signs like inverted shadow (of a physical being).",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Sensorial prognosis from the observation of the inverted position of the reflection [avakshiras].'\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Moribund feature of shadow",
+      "sanskrit": "अवाक्शिरा वा जिह्मा वा यस्य वा विशिरा भवेत्।\nजन्तो रूपप्रतिच्छाया नैनमिच्छेच्चिकित्सितुम्॥३॥",
+      "transliteration": "avākśirā vā jihmā vā yasya vā viśirā bhavēt।\njantō rūpapraticchāyā nainamicchēccikitsitum॥3॥",
+      "transliteration_generated": false,
+      "english": "If the physical shadow of the individual is found to be inverted (head downwards and legs upwards), irregular or without the head, he must not be treated.",
+      "english_source": "carakaonline",
+      "english_alt": "If the shadows cast by a patient be topsy-turvy [i.e., avakshiras], distorted or without the head, the physician should not undertake to treat him.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Moribund feature on eyelids",
+      "sanskrit": "जटीभूतानि पक्ष्माणि दृष्टिश्चापि निगृह्यते ।\nयस्य जन्तोर्न तं धीरो भेषजेनोपपादयेत्॥४॥",
+      "transliteration": "jaṭībhūtāni pakṣmāṇi dr̥ṣṭiścāpi nigr̥hyatē ।\nyasya jantōrna taṁ dhīrō bhēṣajēnōpapādayēt॥4॥",
+      "transliteration_generated": false,
+      "english": "A person, having complete matting of eye-lashes resulting in absence of vision should not be treated.",
+      "english_source": "carakaonline",
+      "english_alt": "If a man's eye-lashes get matted and his sight becomes fixed, the wise physician should not try to treat him.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.12,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Moribund feature on eyelids",
+      "sanskrit": "यस्य शूनानि वर्त्मानि न समायान्ति शुष्यतः।\nचक्षुषी चोपदिह्येते यथा प्रेतस्तथैव सः॥५॥",
+      "transliteration": "yasya śūnāni vartmāni na samāyānti śuṣyataḥ।\ncakṣuṣī cōpadihyētē yathā prētastathaiva saḥ॥5॥",
+      "transliteration_generated": false,
+      "english": "An emaciated person who is unable to close his eyes due to swollen eyelids and also accompanied by burning eyes should be considered as good as departed.",
+      "english_source": "carakaonline",
+      "english_alt": "If the eye-lids of a wasting patient are swollen and do not meet each other, and the eyes are smeared, he is to be regarded as a dead man.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Moribund feature on eyebrows and forehead",
+      "sanskrit": "भ्रुवोर्वा यदि वा मूर्ध्नि सीमन्तावर्तकान् बहून्।\nअपूर्वानकृतान् व्यक्तान् दृष्ट्वा मरणमादिशेत्॥६॥",
+      "transliteration": "bhruvōrvā yadi vā mūrdhni sīmantāvartakān bahūn।\napūrvānakr̥tān vyaktān dr̥ṣṭvā maraṇamādiśēt॥6॥",
+      "transliteration_generated": false,
+      "english": "A person having appearance of bare lines over the scalp, whirls over eye eyebrows or over scalp which were not present before, will die certainly.",
+      "english_source": "carakaonline",
+      "english_alt": "If either in a man's eye-brows or in his hair there appear many lines like the parting of the hair or whirls, which neither previously existed nor were man-made, the physician should prognosticate impending death.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Moribund feature on eyebrows and forehead",
+      "sanskrit": "त्र्यहमेतेन जीवन्ति लक्षणेनातुरा नराः।\nअरोगाणां पुनस्त्वेतत् षड्रात्रं परमुच्यते ॥७॥",
+      "transliteration": "tryahamētēna jīvanti lakṣaṇēnāturā narāḥ।\narōgāṇāṁ punastvētat ṣaḍrātraṁ paramucyatē ॥7॥",
+      "transliteration_generated": false,
+      "english": "These patients (having above mentioned signs), will survive for three days, and healthy individuals (having above mentioned signs) will survive maximum for 6 nights.",
+      "english_source": "carakaonline",
+      "english_alt": "With these aforesaid signs an ailing man survives only three days, while the unailing one survives six nights at the most.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Moribund feature of hairs",
+      "sanskrit": "आयम्योत्पाटितान् केशान् यो नरो नावबुध्यते।\nअनातुरो वा रोगी वा षड्रात्रं नातिवर्तते॥८॥",
+      "transliteration": "āyamyōtpāṭitān kēśān yō narō nāvabudhyatē।\nanāturō vā rōgī vā ṣaḍrātraṁ nātivartatē॥8॥",
+      "transliteration_generated": false,
+      "english": "An ill or healthy individual, who does not respond to pulling or uprooting of hairs, does not survive for more than six nights.",
+      "english_source": "carakaonline",
+      "english_alt": "The man, who feels no sensation when his hairs are tugged at and pulled out by the roots, will not survive longer than six nights, be he healthy or ailing.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Moribund feature of hairs",
+      "sanskrit": "यस्य केशा निरभ्यङ्गा दृश्यन्तेऽभ्यक्तसन्निभाः।\nउपरुद्धायुषं ज्ञात्वा तं धीरः परिवर्जयेत्॥९॥",
+      "transliteration": "yasya kēśā nirabhyaṅgā dr̥śyantē'bhyaktasannibhāḥ।\nuparuddhāyuṣaṁ jñātvā taṁ dhīraḥ parivarjayēt॥9॥",
+      "transliteration_generated": false,
+      "english": "If the hair of the individual appears to be unreasonably greasy then he should be considered as at the fag-end of his life and should not be treated.",
+      "english_source": "carakaonline",
+      "english_alt": "The man whose hair shines as if anointed though not anointed, him should the wise man avoid, knowing him to have come to the end of his life.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Moribund feature of nose",
+      "sanskrit": "ग्लायते नासिकावंशः पृथुत्वं यस्य गच्छति।\nअशूनः शूनसङ्काशः प्रत्याख्येयः स जानता॥१०॥",
+      "transliteration": "glāyatē nāsikāvaṁśaḥ pr̥thutvaṁ yasya gacchati।\naśūnaḥ śūnasaṅkāśaḥ pratyākhyēyaḥ sa jānatā॥10॥",
+      "transliteration_generated": false,
+      "english": "A wise (physician) should consider (the patient) with depressed and thickened nasal ridge along with its pseudo - swollen appearance as incurable.",
+      "english_source": "carakaonline",
+      "english_alt": "The man whose nose ridge has become depressed and broadened, and who looks as if swollen though actually not swollen, is not to be treated by the wise physician.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Moribund feature of nose",
+      "sanskrit": "अत्यर्थविवृता यस्य यस्य चात्यर्थसंवृता।\nजिह्मा वा परिशुष्का वा नासिका न स जीवति॥११॥",
+      "transliteration": "atyarthavivr̥tā yasya yasya cātyarthasaṁvr̥tā।\njihmā vā pariśuṣkā vā nāsikā na sa jīvati॥11॥",
+      "transliteration_generated": false,
+      "english": "Excessive nasal flaring or constriction, distortion in shape and extreme dryness of the nose indicate that the individual will not survive.",
+      "english_source": "carakaonline",
+      "english_alt": "The man, whose nose is extremely expanded or extremely contracted or distorted or extremely dry, does not survive long.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Incurable signs on face, ear and lips",
+      "sanskrit": "मुखं शब्दश्रवावोष्ठौ शुक्लश्यावातिलोहितौ।\nविकृत्या यस्य वा नीलौ न स रोगाद्विमुच्यते॥१२॥",
+      "transliteration": "mukhaṁ śabdaśravāvōṣṭhau śuklaśyāvātilōhitau।\nvikr̥tyā yasya vā nīlau na sa rōgādvimucyatē॥12॥",
+      "transliteration_generated": false,
+      "english": "If the face, ears and lips become abnormally (without any visible cause) white, brown, excessively red or blue, then such a patient seldom recovers from the disease.",
+      "english_source": "carakaonline",
+      "english_alt": "If a man's face, ears and lips develop an abnormal shade of pale, dark or very red or blue color, he cannot be cured of the disease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Incurable signs on teeth",
+      "sanskrit": "अस्थिश्वेता द्विजा यस्य पुष्पिताः पङ्कसंवृताः।\nविकृत्या न स रोगं तं विहायारोग्यमश्नुते॥१३॥",
+      "transliteration": "asthiśvētā dvijā yasya puṣpitāḥ paṅkasaṁvr̥tāḥ।\nvikr̥tyā na sa rōgaṁ taṁ vihāyārōgyamaśnutē॥13॥",
+      "transliteration_generated": false,
+      "english": "A patient having morbid conditions like appearance of bony white teeth, white flower shaped spots and mud like appearance over teeth cannot recover from the disease.",
+      "english_source": "carakaonline",
+      "english_alt": "If a man's teeth become morbidly pale white, or slimy, or acquire blots, he will never get free of his disease and be restored to good health,\nPrognostics of the Tongue",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Fatal signs on tongue",
+      "sanskrit": "स्तब्धा निश्चेतना गुर्वी कण्टकोपचिता भृशम्।\nश्यावा शुष्काऽथवा शूना प्रेतजिह्वा विसर्पिणी॥१४॥",
+      "transliteration": "stabdhā niścētanā gurvī kaṇṭakōpacitā bhr̥śam।\nśyāvā śuṣkā'thavā śūnā prētajihvā visarpiṇī॥14॥",
+      "transliteration_generated": false,
+      "english": "If the tongue becomes rigid, senseless, heavy, excessively coated with a thorn like fur, brown in color, dry or swollen and constantly mobile, then the patient having such signs should be considered as good as dead.",
+      "english_source": "carakaonline",
+      "english_alt": "The tongue that is either rigid, insensible, heavy, covered all over with thorn like excessive fur, dark brown, either shrunken or swollen and projecting out is to be regarded as the tongue of a dead man",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Fatal signs of respiration",
+      "sanskrit": "दीर्घमुच्छ्वस्य यो ह्रस्वं नरो निःश्वस्य ताम्यति।\nउपरुद्धायुषं ज्ञात्वा तं धीरः परिवर्जयेत्॥१५॥",
+      "transliteration": "dīrghamucchvasya yō hrasvaṁ narō niḥśvasya tāmyati।\nuparuddhāyuṣaṁ jñātvā taṁ dhīraḥ parivarjayēt॥15॥",
+      "transliteration_generated": false,
+      "english": "If a person faints after a short expiration followed by a long inspiration, then he should be considered as nearing his end and must not be treated.",
+      "english_source": "carakaonline",
+      "english_alt": "The man that having breathed out a long expiration followed by a short inspiration faints, should be avoided by the wise physician, knowing him to have come to the end of his life.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Fatal sign of extremities and neck",
+      "sanskrit": "हस्तौ पादौ च मन्ये च तालु चैवातिशीतलम्।\nभवत्यायुःक्षये क्रूरमथवाऽपि भवेन्मृदु॥१६॥",
+      "transliteration": "hastau pādau ca manyē ca tālu caivātiśītalam।\nbhavatyāyuḥkṣayē krūramathavā'pi bhavēnmr̥du॥16॥",
+      "transliteration_generated": false,
+      "english": "Excessive coldness, roughness and softness in hands, legs and neck indicate the end of the life of the person.",
+      "english_source": "carakaonline",
+      "english_alt": "If the hands, feet, the sides of the neck and the palate become very cold or very hard or very soft, it denotes the fading away of life.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Fatal signs of abnormal movements",
+      "sanskrit": "घट्टयञ्जानुना जानु पादावुद्यम्य पातयन्।\nयोऽपास्यति मुहुर्वक्रमातुरो न स जीवति॥१७॥",
+      "transliteration": "ghaṭṭayañjānunā jānu pādāvudyamya pātayan।\nyō'pāsyati muhurvakramāturō na sa jīvati॥17॥",
+      "transliteration_generated": false,
+      "english": "The person who strikes one knee with the other, throws down legs after lifting them up and frequently turns the face to one or the other side, does not survive.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient that strikes the knees against each other and lifting the feet, throws them down violently and turns his face constantly, will not survive.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.59,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Fatal signs of abnormal behvior pattern",
+      "sanskrit": "दन्तैश्छिन्दन्नखाग्राणि नखैच्छिन्दञ्छिरोरुहान्।\nकाष्ठेन भूमिं विलिखन्न रोगात् परिमुच्यते॥१८॥",
+      "transliteration": "dantaiśchindannakhāgrāṇi nakhaicchindañchirōruhān।\nkāṣṭhēna bhūmiṁ vilikhanna rōgāt parimucyatē॥18॥",
+      "transliteration_generated": false,
+      "english": "The patient, who cuts tips of his nail by biting, clips hair by nail and writes on the ground with the help of a stick, succumbs to the disease.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient that bites the tips of his nails with his teeth, or clips the hair with his nails, or scratches the earth with a stick, will not recover from his disease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Fatal signs of abnormal behvior pattern",
+      "sanskrit": "दन्तान् खादति यो जाग्रदसाम्ना विरुदन् हसन्।\nविजानाति न चेद्दुःखं न स रोगाद्विमुच्यते॥१९॥",
+      "transliteration": "dantān khādati yō jāgra dasāmnā virudan hasan।\nvijānāti na cēdduḥkhaṁ na sa rōgādvimucyatē॥19॥",
+      "transliteration_generated": false,
+      "english": "The patient who gnashes teeth while awake, cries and laughs loudly and does not have the pain sensation, does not recover from the disease.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient that while awake gnashes his teeth and weeps aud laughs loudly and is not aware of pain, will not recover from disease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.82,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Fatal signs of abnormal behvior pattern",
+      "sanskrit": "मुहुर्हसन् मुहुः क्ष्वेडन् शय्यां पादेन हन्ति यः।\nउच्चैश्छिद्राणि विमृशन्नातुरो न स जीवति॥२०॥",
+      "transliteration": "muhurhasan muhuḥ kṣvēḍan śayyāṁ pādēna hanti yaḥ।\nuccaiśchidrāṇi vimr̥śannāturō na sa jīvati॥20॥",
+      "transliteration_generated": false,
+      "english": "The patient, who frequently laughs and shouts, strikes the bed by feet and puts finger into the nostrils, ears and eyes does not survive.",
+      "english_source": "carakaonline",
+      "english_alt": "The ailing man th t repeatedly laughs and shouts and strikes the bed with feet while fingering his eyes, ears and nose, will not survive long.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.58,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Fatal signs of depression",
+      "sanskrit": "यैर्विन्दति पुरा भावैः समेतैः परमां रतिम्।\nतैरेवारममाणस्य ग्लास्नोर्मरणमादिशेत्॥२१॥",
+      "transliteration": "yairvindati purā bhāvaiḥ samētaiḥ paramāṁ ratim।\ntairēvāramamāṇasya glāsnōrmaraṇamādiśēt॥21॥",
+      "transliteration_generated": false,
+      "english": "If a debilitated patient develops disliking for such factors which, in the past, made him extremely happy, his death is imminent.",
+      "english_source": "carakaonline",
+      "english_alt": "The debilitated patient, who becomes averse to the very things in the possession of which he used formerly to find his greatest delight, should be regarded to be on the verge of death.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Fatal signs of drooping body posture",
+      "sanskrit": "न बिभर्ति शिरो ग्रीवा न पृष्ठं भारमात्मनः।\nन हनू पिण्डमास्यस्थमातुरस्य मुमूर्षतः॥२२॥",
+      "transliteration": "na bibharti śirō grīvā na pr̥ṣṭhaṁ bhāramātmanaḥ।\nna hanū piṇḍamāsyasthamāturasya mumūrṣataḥ॥22॥",
+      "transliteration_generated": false,
+      "english": "If the neck of the patient is unable to support the weight of the head, the back, that of the body, the jaw bones, morsel of food in the mouth, this indicates his imminent death.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient whose neck is unable to bear the weight of the head, whose back is unable to bear its own weight and whose jaws cannot retain the morsel of food put into the mouth, is about to die.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.64,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Fatal signs of acute fever",
+      "sanskrit": "सहसा ज्वरसन्तापस्तृष्णा मूर्च्छा बलक्षयः।\nविश्लेषणं च सन्धीनां मुमूर्षोरुपजायते॥२३॥",
+      "transliteration": "sahasā jvarasantāpastr̥ṣṇā mūrcchā balakṣayaḥ।\nviślēṣaṇaṁ ca sandhīnāṁ mumūrṣōrupajāyatē॥23॥",
+      "transliteration_generated": false,
+      "english": "Sudden fever, thirst, fainting, debility and looseness of joints points to death.",
+      "english_source": "carakaonline",
+      "english_alt": "Sudden incidence of fever, thirst, fainting, loss of strength and looseness of the joints occur in the man that is about to die.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.63,
+      "notes": [],
+      "word_count": 12
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Fatal signs of acute fever",
+      "sanskrit": "गोसर्गे वदनाद्यस्य स्वेदः प्रच्यवते भृशम्।\nलेपज्वरोपतप्तस्य दुर्लभं तस्य जीवितम्॥२४॥",
+      "transliteration": "gōsargē vadanādyasya svēdaḥ pracyavatē bhr̥śam।\nlēpajvarōpataptasya durlabhaṁ tasya jīvitam॥24॥",
+      "transliteration_generated": false,
+      "english": "If a patient suffering from lepajwara i.e. a type of fever patient gets profuse perspiration in the face, there is little chance of his survival.",
+      "english_source": "carakaonline",
+      "english_alt": "If the man that is suffering from Kapha-born fever, perspires profusely in the face at dawn, it is difficult for him to survive.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Fatal signs of dysphagia",
+      "sanskrit": "नोपैति कण्ठमाहारो जिह्वा कण्ठमुपैति च।\nआयुष्यन्तं गते जन्तोर्बलं च परिहीयते॥२५॥",
+      "transliteration": "nōpaiti kaṇṭhamāhārō jihvā kaṇṭhamupaiti ca।\nāyuṣyantaṁ gatē jantōrbalaṁ ca parihīyatē॥25॥",
+      "transliteration_generated": false,
+      "english": "If the ingested food does not reach the throat, or the tongue falls back over the throat (thereby causing obstruction) and there is diminution of strength, then the death of the person is imminent.",
+      "english_source": "carakaonline",
+      "english_alt": "When a man has come to the end of his life, the food ingested does not reach the throat and his strength ebbs away.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Fatal signs of movement of head",
+      "sanskrit": "शिरो विक्षिपते कृच्छ्रान्मुञ्चयित्वा प्रपाणिकौ।\nललाटस्रुप्रतस्वेदो मुमूर्षुश्च्युतबन्धनः ॥२६॥",
+      "transliteration": "śirō vikṣipatē kr̥cchrānmuñcayitvā prapāṇikau।\nlalāṭasrupratasvēdō mumūrṣuścyutabandhanaḥ ॥26॥",
+      "transliteration_generated": false,
+      "english": "If the person moves his head with difficulty with the help of the fore-arms and if there is sweating in the forehead and is a sign of detachment from life, he is moribund.",
+      "english_source": "carakaonline",
+      "english_alt": "The man that is about to die throws his head about and lets fall his forearms loose with difficulty, his forehead is covered with streaming sweat and his joints become lax.\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "indriyasthana_ch08_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nइमानि लिङ्गानि नरेषु बुद्धिमान् विभावयेतावहितो मुमूर्षुषु।\nक्षणेन भूत्वा ह्युपयान्ति कानिचिन्नचाफलं लिङ्गमिहास्ति किञ्चन॥२७॥",
+      "transliteration": "tatra ślōkaḥ-\nimāni liṅgāni narēṣu buddhimān vibhāvayētāvahitō mumūrṣuṣu।\nkṣaṇēna bhūtvā hyupayānti kānicinnacāphalaṁ liṅgamihāsti kiñcana॥27॥",
+      "transliteration_generated": false,
+      "english": "Here is the re-capitulatory verse:\nThe wise physician should closely search for these signs repeatedly because some of them disappear in a short moment after their manifestation.\nNone of these signs remain without leading to the consequences already described i.e. all of them certainly indicate imminent death.",
+      "english_source": "carakaonline",
+      "english_alt": "The wise man should diligently observe these signs and symptoms occurring in dying men, as some of the symptoms emerge and manifest themselves suddenly. There are none, however, which do not bear fruit.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 47
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "8",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Sensorial Prognosis, in the treatise compiled by Agnivesha and revised by Caraka, the eighth chapter entitled \"The Sensorial prognosis from the observation of the inverted position of the reflection [avakshiras]\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 26,
+    "verses": 27,
+    "both_english": 26,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 25,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 695,
+    "words_english_alt": 734
+  }
+}

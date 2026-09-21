@@ -5,14 +5,14 @@
   "chapter_number": 27,
   "chapter_title": "Diet and Dietetics (Annapana-vidhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627537.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "split": "pages",
   "pages": [
     {
       "page": "-",
       "title": "Diet and Dietetics (Annapana-vidhi)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627537.html",
-      "verses": 45
+      "verses": 48
     },
     {
       "page": "a",
@@ -24,13 +24,13 @@
       "page": "b",
       "title": "The group of pulses (Shamidhanya-dicotyledons)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627539.html",
-      "verses": 11
+      "verses": 12
     },
     {
       "page": "c",
       "title": "The group of meats (Mamsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627540.html",
-      "verses": 36
+      "verses": 38
     },
     {
       "page": "d",
@@ -42,25 +42,25 @@
       "page": "e",
       "title": "The group of Fruits (Phala)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627542.html",
-      "verses": 32
+      "verses": 33
     },
     {
       "page": "f",
       "title": "The group of Greens (Harita)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627543.html",
-      "verses": 11
+      "verses": 12
     },
     {
       "page": "g",
       "title": "The group of Wines (Madya)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627544.html",
-      "verses": 14
+      "verses": 16
     },
     {
       "page": "h",
       "title": "The section on Waters (Jala)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627545.html",
-      "verses": 16
+      "verses": 18
     },
     {
       "page": "i",
@@ -78,7 +78,7 @@
       "page": "k",
       "title": "The group of Cooked foods (Kritanna)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627548.html",
-      "verses": 30
+      "verses": 32
     },
     {
       "page": "l",
@@ -343,10 +343,21 @@
     },
     {
       "verse_number": "24",
-      "text": "The black gram is an excellent aphrodisiac, curative of Vata, unctuous, hot, sweet, heavy, strengthening; it increases fecal matter and quickly imparts virility.\n25 The black eye pea is laxative, relish-giving, corrective of Kapha, semen and acid-dyspepsia. It is sweet in taste like black gram, Vata-stimulant, dry, astringent in action, limpid and heavy.",
+      "text": "The black gram is an excellent aphrodisiac, curative of Vata, unctuous, hot, sweet, heavy, strengthening; it increases fecal matter and quickly imparts virility.",
       "section": "The Qualities of Black gram",
       "verse_start": 24,
       "verse_end": 24,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "b"
+    },
+    {
+      "verse_number": "25",
+      "text": "The black eye pea is laxative, relish-giving, corrective of Kapha, semen and acid-dyspepsia. It is sweet in taste like black gram, Vata-stimulant, dry, astringent in action, limpid and heavy.",
+      "section": "The Qualities of the Black eye-pea",
+      "verse_start": 25,
+      "verse_end": 25,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -486,7 +497,7 @@
     },
     {
       "verse_number": "40-40½",
-      "text": "The tortoise, the crab, the fish, the estuarine crocodile. the whale the pearl oyster, the conch snail the cat-fish, the gangetic garial the susu or gangetic dolphin and the magar, the great Indian crocodile:-these are the aquatic animals.\n41-44 We shall now enumerate the aquatic birds:-the swan, the demoiselle crane, the snow wreath crane the common crane, the goose, the pelican, the skimmer or scissorbill, the lily trotter, the comb duck, the red wattled lap-wing, the snake-bird, the little cormorant, the whistling leat, the common river tern, the trumpeter, the white-eyed pochard, the screamer, the water hen, the cobbler's owl bird or avocet, the flamingo, the grebe or moor hen, the laughing gull, the petrel, the tropic bird, the Raktasirshaka, the ruddy sheldrake and other similar birds are the aquatic birds.",
+      "text": "The tortoise, the crab, the fish, the estuarine crocodile. the whale the pearl oyster, the conch snail the cat-fish, the gangetic garial the susu or gangetic dolphin and the magar, the great Indian crocodile:-these are the aquatic animals.",
       "section": "The Aquatic Animate",
       "verse_start": 40,
       "verse_end": 40,
@@ -496,11 +507,33 @@
       "page": "c"
     },
     {
+      "verse_number": "41-44",
+      "text": "We shall now enumerate the aquatic birds:-the swan, the demoiselle crane, the snow wreath crane the common crane, the goose, the pelican, the skimmer or scissorbill, the lily trotter, the comb duck, the red wattled lap-wing, the snake-bird, the little cormorant, the whistling leat, the common river tern, the trumpeter, the white-eyed pochard, the screamer, the water hen, the cobbler's owl bird or avocet, the flamingo, the grebe or moor hen, the laughing gull, the petrel, the tropic bird, the Raktasirshaka, the ruddy sheldrake and other similar birds are the aquatic birds.",
+      "section": "The Aquatic Birds",
+      "verse_start": 41,
+      "verse_end": 44,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "c"
+    },
+    {
       "verse_number": "45-46",
-      "text": "The chital or spotted, deer, the elk or wapiti, the hangal or Kashmir deer, the mouse deer, the hog deer, the hare, the oorial or wild sheep, the roe deer, the mule deer, the Indian muntjak [muntjac?-Muntiacus muntjak] or barking deer, the gazelle, the red deer, the black or Indian antelope, the Indian sam bhar, the black-tailed deer, the musk deer and the deerlet are the jangala animals.\n47 49. The common quail, the rain quail, the jungle bush quail, the grey partridge, the chukor, the sushi chukor, the red jungle fowl: these beginning with the quail are the gallinaceous birds. We shall now enumerate the list of birds beginning with the male bustard or button quail, the female bustard or button quail, the peacock, the partridge, the cock, heron, the stork, the adjutant, the hill partridge, the ibis, the cattle egret and the spoon bill-these are the gallinaceous birds.",
+      "text": "The chital or spotted, deer, the elk or wapiti, the hangal or Kashmir deer, the mouse deer, the hog deer, the hare, the oorial or wild sheep, the roe deer, the mule deer, the Indian muntjak [muntjac?-Muntiacus muntjak] or barking deer, the gazelle, the red deer, the black or Indian antelope, the Indian sam bhar, the black-tailed deer, the musk deer and the deerlet are the jangala animals.",
       "section": "The Jangala animals",
       "verse_start": 45,
       "verse_end": 46,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "c"
+    },
+    {
+      "verse_number": "47-49",
+      "text": "The common quail, the rain quail, the jungle bush quail, the grey partridge, the chukor, the sushi chukor, the red jungle fowl: these beginning with the quail are the gallinaceous birds. We shall now enumerate the list of birds beginning with the male bustard or button quail, the female bustard or button quail, the peacock, the partridge, the cock, heron, the stork, the adjutant, the hill partridge, the ibis, the cattle egret and the spoon bill-these are the gallinaceous birds.",
+      "section": "The Gallinaceous Birds",
+      "verse_start": 47,
+      "verse_end": 49,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -1401,7 +1434,7 @@
     },
     {
       "verse_number": "149-150½",
-      "text": "The pomegranate is curative of cacophonia, hyper-secretion of mucus and disorders of Pitta. It is sweet, astringent and acid in taste, is curative of Vata, astringent, digestive\nstimulant, unctuous, hot, cordial and not antagonistic to Kapha and Pitta. The promegranate which is dry and acid is provocative of Pitta and Vata. The sweet one is curative of Pitta. So the best pomegranate is the first described.",
+      "text": "The pomegranate is curative of cacophonia, hyper-secretion of mucus and disorders of Pitta. It is sweet, astringent and acid in taste, is curative of Vata, astringent, digestive",
       "section": "The qualities of the Pomegranate",
       "verse_start": 149,
       "verse_end": 150,
@@ -1411,11 +1444,36 @@
       "page": "e"
     },
     {
+      "verse_number": "151",
+      "text": "stimulant, unctuous, hot, cordial and not antagonistic to Kapha and Pitta. The promegranate which is dry and acid is provocative of Pitta and Vata. The sweet one is curative of Pitta. So the best pomegranate is the first described.",
+      "section": "The qualities of the Pomegranate",
+      "verse_start": 151,
+      "verse_end": 151,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "e",
+      "split_from": "149-150½",
+      "number_source": "carakaonline",
+      "label_note": "unnumbered paragraph on the website, printed under verse 149-150½; numbered from CarakaSamhitaOnline verse 149-151 (word overlap 0.69, lead 0.26)"
+    },
+    {
       "verse_number": "152-152",
-      "text": "The kokum-butter fruit is astringent, dry and hot and is good for Vata and Kapha disorders. The ripe tamarind fruit is slightly different in quality. The Amlavetasa also possesses the same qualities and is laxative.\n153 154. The filament of the pomelo flower is indicated' in intestinal colic, anorexia, constipation, weak digestive fire, chronic alcoholism, hiccup, dyspnea, cough, vomiting, disorders of stools aud in all diseases born of Vata and Kapha. The filament fruit of the pomelo is light but the rest of the parts are heavy.",
+      "text": "The kokum-butter fruit is astringent, dry and hot and is good for Vata and Kapha disorders. The ripe tamarind fruit is slightly different in quality. The Amlavetasa also possesses the same qualities and is laxative.",
       "section": "The qualities of Kokum-butter, Tamarind and Amlavetasa",
       "verse_start": 152,
       "verse_end": 152,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "e"
+    },
+    {
+      "verse_number": "153-154",
+      "text": "The filament of the pomelo flower is indicated' in intestinal colic, anorexia, constipation, weak digestive fire, chronic alcoholism, hiccup, dyspnea, cough, vomiting, disorders of stools aud in all diseases born of Vata and Kapha. The filament fruit of the pomelo is light but the rest of the parts are heavy.",
+      "section": "The Qualities of Pomelo",
+      "verse_start": 153,
+      "verse_end": 154,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -1588,10 +1646,21 @@
     },
     {
       "verse_number": "172",
-      "text": "The ginger grass is anaphrodisiac, pungent, dry hot, and mouthcleansers; and celery seeds are curative of Kapha and Vata and of painful urinary disorders.\n173 Coriander, wild carrot and Sumukha are appetizers, fragrant, not very pungent and rouse the morbid humors.",
+      "text": "The ginger grass is anaphrodisiac, pungent, dry hot, and mouthcleansers; and celery seeds are curative of Kapha and Vata and of painful urinary disorders.",
       "section": "The Qualities of Ginger grass and Celery seeds.",
       "verse_start": 172,
       "verse_end": 172,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "f"
+    },
+    {
+      "verse_number": "173",
+      "text": "Coriander, wild carrot and Sumukha are appetizers, fragrant, not very pungent and rouse the morbid humors.",
+      "section": "The Qualities of Coriander, wild carrot and Sumukha",
+      "verse_start": 173,
+      "verse_end": 173,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -1709,10 +1778,21 @@
     },
     {
       "verse_number": "184",
-      "text": "The Pakvarasa wine is appetizer, digestive-stimulant, cordial, beneficial in consumption, edema and piles and is considered curative of Kapha-disorders and disorders born of the overuse of unctuous articles. It promotes complexion.\n185 The Shitarasika [śītarasika] wine is pro-motive of digestion, curative of obstipation and clarifies the voice and complexion. It is a revulswe [revulsive?] and is beneficial in edema, abdominal affections and piles.",
+      "text": "The Pakvarasa wine is appetizer, digestive-stimulant, cordial, beneficial in consumption, edema and piles and is considered curative of Kapha-disorders and disorders born of the overuse of unctuous articles. It promotes complexion.",
       "section": "The Qualities of Pakvarasa wine",
       "verse_start": 184,
       "verse_end": 184,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "g"
+    },
+    {
+      "verse_number": "185",
+      "text": "The Shitarasika [śītarasika] wine is pro-motive of digestion, curative of obstipation and clarifies the voice and complexion. It is a revulswe [revulsive?] and is beneficial in edema, abdominal affections and piles.",
+      "section": "The Qualities of Shitarasika (Seetarasika) wine",
+      "verse_start": 185,
+      "verse_end": 185,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -1731,10 +1811,21 @@
     },
     {
       "verse_number": "187",
-      "text": "The Sura wine is acutely intoxicating, curative of Vata and palatable. The Madhvasava [madhvāsa] is depletive and acute and the Maireya wine is sweet and heavy.\n188 Fulsee flower wine is cordial, dry, appetizing and digestive. The grape and sugarcane wines are like Madhvika wine but is not very hot.",
+      "text": "The Sura wine is acutely intoxicating, curative of Vata and palatable. The Madhvasava [madhvāsa] is depletive and acute and the Maireya wine is sweet and heavy.",
       "section": "The Qualities of Sura, Madhvasava and Maireya wines",
       "verse_start": 187,
       "verse_end": 187,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "g"
+    },
+    {
+      "verse_number": "188",
+      "text": "Fulsee flower wine is cordial, dry, appetizing and digestive. The grape and sugarcane wines are like Madhvika wine but is not very hot.",
+      "section": "The Qualities of Fulsee flower, Grape, and Sugar cane wines",
+      "verse_start": 188,
+      "verse_end": 188,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -1808,8 +1899,19 @@
     },
     {
       "verse_number": "197",
-      "text": "While falling from the sky it is influenced by the effects of the seasonal courses of the moon, the wind and, the sun. When is has fallen on the earth, it is affected by the qualities of the earth on which it falls viz. cold, heat, viscidity, dryness etc.\n197¾. The natural properties of the celestial water are coldness, purity, wholesomeness, palatableness, clearness and lightness:-these are the six qualities.",
+      "text": "While falling from the sky it is influenced by the effects of the seasonal courses of the moon, the wind and, the sun. When is has fallen on the earth, it is affected by the qualities of the earth on which it falls viz. cold, heat, viscidity, dryness etc.",
       "section": "",
+      "verse_start": 197,
+      "verse_end": 197,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "h"
+    },
+    {
+      "verse_number": "197¾",
+      "text": "The natural properties of the celestial water are coldness, purity, wholesomeness, palatableness, clearness and lightness:-these are the six qualities.",
+      "section": "The qualities of Celestial water",
       "verse_start": 197,
       "verse_end": 197,
       "verse_part": null,
@@ -1874,10 +1976,21 @@
     },
     {
       "verse_number": "205",
-      "text": "The late-autumnal water is unctuous, aphrodisiac, conducive to strength and heavy. The winter water is slightly lighter and is curative of Kapha and Vata.\n206 The spring water is to be considered astringent, sweet and dry, and the summer water is not deliquescent. Thus the properties of water according to each and every season have been determined and described here.",
+      "text": "The late-autumnal water is unctuous, aphrodisiac, conducive to strength and heavy. The winter water is slightly lighter and is curative of Kapha and Vata.",
       "section": "The qualities of the waters of the Different seasons",
       "verse_start": 205,
       "verse_end": 205,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "h"
+    },
+    {
+      "verse_number": "206",
+      "text": "The spring water is to be considered astringent, sweet and dry, and the summer water is not deliquescent. Thus the properties of water according to each and every season have been determined and described here.",
+      "section": "The qualities of the waters of the Different seasons",
+      "verse_start": 206,
+      "verse_end": 206,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -2305,7 +2418,7 @@
     },
     {
       "verse_number": "253",
-      "text": "The thin gruel of roasted paddy is acopic, particularly to persons of weakened voice.\n254'255. The gruel water of roasted corn flour is alleviative of thirst and diarrhea, promotive of concordance of body-elements, generally beneficial, stimulative of the gastric fire and curative of thirst and swooning. The gruel water of fried corn, well seasoned, must be given to persons of weak and irregular gastric fire, to children, the aged, women and to persons of delicate health.",
+      "text": "The thin gruel of roasted paddy is acopic, particularly to persons of weakened voice.",
       "section": "The qualities of Thin Gruel and Gruelwater of Roasted paddy",
       "verse_start": 253,
       "verse_end": 253,
@@ -2313,6 +2426,20 @@
       "is_colophon": false,
       "verse_uncertain": false,
       "page": "k"
+    },
+    {
+      "verse_number": "254-255",
+      "text": "254'255. The gruel water of roasted corn flour is alleviative of thirst and diarrhea, promotive of concordance of body-elements, generally beneficial, stimulative of the gastric fire and curative of thirst and swooning. The gruel water of fried corn, well seasoned, must be given to persons of weak and irregular gastric fire, to children, the aged, women and to persons of delicate health.",
+      "section": "The qualities of Thin Gruel and Gruelwater of Roasted paddy",
+      "verse_start": 254,
+      "verse_end": 255,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "k",
+      "split_from": "253",
+      "number_source": "carakaonline",
+      "label_note": "unnumbered paragraph on the website, printed under verse 253; numbered from CarakaSamhitaOnline verse 253-255 (word overlap 0.69, lead 0.39)"
     },
     {
       "verse_number": "256-256½",
@@ -2393,10 +2520,21 @@
     },
     {
       "verse_number": "264",
-      "text": "The flour of roasted Shali-rice is sweet, light, cooling, astringent, curative of hemothermia, thirst, vomiting and fever.\n265 The Apupa [apūpa] pancake of barley is curative of the following diseases and fried barley also acts likewise: misperistalsis, coryza, cough, urinary disorders and throat spasm.",
+      "text": "The flour of roasted Shali-rice is sweet, light, cooling, astringent, curative of hemothermia, thirst, vomiting and fever.",
       "section": "The qualities of Shali Rice",
       "verse_start": 264,
       "verse_end": 264,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "k"
+    },
+    {
+      "verse_number": "265",
+      "text": "The Apupa [apūpa] pancake of barley is curative of the following diseases and fried barley also acts likewise: misperistalsis, coryza, cough, urinary disorders and throat spasm.",
+      "section": "The qualities of Barley Pancake and Pried Barley",
+      "verse_start": 265,
+      "verse_end": 265,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -2558,10 +2696,21 @@
     },
     {
       "verse_number": "280",
-      "text": "The qualities and actions of these beverages should be determined by knowing the individual nature of the substances, the quantity used and the combinations of pungent and acid tastes\n281 The preparations called Raga [rāga] and Shadava [ṣāḍava] are pungent, sour, sweet, salt and light. They are pleasant to taste, cordial, digestive-stimulant and appetizers",
+      "text": "The qualities and actions of these beverages should be determined by knowing the individual nature of the substances, the quantity used and the combinations of pungent and acid tastes",
       "section": "The qualities of Beverages",
       "verse_start": 280,
       "verse_end": 280,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "k"
+    },
+    {
+      "verse_number": "281",
+      "text": "The preparations called Raga [rāga] and Shadava [ṣāḍava] are pungent, sour, sweet, salt and light. They are pleasant to taste, cordial, digestive-stimulant and appetizers",
+      "section": "The qualities of Raga and Shadava",
+      "verse_start": 281,
+      "verse_end": 281,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -3035,10 +3184,21 @@
     },
     {
       "verse_number": "326",
-      "text": "Post prandial drink that is rightly administered satisfies the man immediately and digests the food happily and gives life and strength. Conditions in which water as post prandial potion is interdicted\n327-328 Neither these in whom the Vata is provoked in the upper parts of the body nor those that suffer from hiccup, dyspnea or cough, nor those that are engaged in singing, lecturing or studying, nor those that are suffering from the pectoral lesions should drink water after eating; for it takes away from the throat and chest the unctuous quality of the meal eaten and leads to great morbidity.",
+      "text": "Post prandial drink that is rightly administered satisfies the man immediately and digests the food happily and gives life and strength. Conditions in which water as post prandial potion is interdicted",
       "section": "The effects of post prandial beverage",
       "verse_start": 326,
       "verse_end": 326,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "-"
+    },
+    {
+      "verse_number": "327-328",
+      "text": "Neither these in whom the Vata is provoked in the upper parts of the body nor those that suffer from hiccup, dyspnea or cough, nor those that are engaged in singing, lecturing or studying, nor those that are suffering from the pectoral lesions should drink water after eating; for it takes away from the throat and chest the unctuous quality of the meal eaten and leads to great morbidity.",
+      "section": "The effects of post prandial beverage",
+      "verse_start": 327,
+      "verse_end": 328,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -3079,10 +3239,21 @@
     },
     {
       "verse_number": "332-333",
-      "text": "Wet-land, water, sky, arid-land and the feed constitute an animal's habitat and food Animals which are native to water and wetland or eat heavy things, are all to be regarded as heavy. The light feeders are light, such as those native to arid land and moving in arid land.\n334 335. The body-limbs are the thigh bone, head, shoulder and others. The shoulder is heavier than the flesh of the thigh-bone. The chest is heavier than the shoulder and the head is heavier than the chest. The testes, skin, phallus, hips, kidneys, liver, rectum trunk and bane-marrow are to be regarded as heavier than the flesh in the body of an animal.",
+      "text": "Wet-land, water, sky, arid-land and the feed constitute an animal's habitat and food Animals which are native to water and wetland or eat heavy things, are all to be regarded as heavy. The light feeders are light, such as those native to arid land and moving in arid land.",
       "section": "The qualities of creatures according to their habitat and food",
       "verse_start": 332,
       "verse_end": 333,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "-"
+    },
+    {
+      "verse_number": "334-335",
+      "text": "The body-limbs are the thigh bone, head, shoulder and others. The shoulder is heavier than the flesh of the thigh-bone. The chest is heavier than the shoulder and the head is heavier than the chest. The testes, skin, phallus, hips, kidneys, liver, rectum trunk and bane-marrow are to be regarded as heavier than the flesh in the body of an animal.",
+      "section": "The relative qualities of their body limbs",
+      "verse_start": 334,
+      "verse_end": 335,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -3123,10 +3294,21 @@
     },
     {
       "verse_number": "339",
-      "text": "The heavy articles, it should be, known, become light by preparation and the light ones become heavy just as rice becomes light when roasted and roasted corn flour becomes heavy when prepared into balls and cooked.\n340 The proper measure of heavy and light articles of diet has been described as intake of heavy articles in small measure and of light ones in a large measure.",
+      "text": "The heavy articles, it should be, known, become light by preparation and the light ones become heavy just as rice becomes light when roasted and roasted corn flour becomes heavy when prepared into balls and cooked.",
       "section": "Heavy or light due to culinary processes",
       "verse_start": 339,
       "verse_end": 339,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "-"
+    },
+    {
+      "verse_number": "340",
+      "text": "The proper measure of heavy and light articles of diet has been described as intake of heavy articles in small measure and of light ones in a large measure.",
+      "section": "Quality determines the measure of food",
+      "verse_start": 340,
+      "verse_end": 340,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -3254,6 +3436,6 @@
       "page": "-"
     }
   ],
-  "total_verses": 287,
-  "word_count": 9524
+  "total_verses": 303,
+  "word_count": 9507
 }

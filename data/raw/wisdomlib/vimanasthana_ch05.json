@@ -5,14 +5,24 @@
   "chapter_number": 5,
   "chapter_title": "Body-channels (srotas-vimana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730012.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
-      "text": "We shall now expound \"The Specific Determination of the Measure of the Systems of Circulation (srotas-vimana)\".\n2 Thus declared the worshipful Atreya.",
+      "text": "We shall now expound \"The Specific Determination of the Measure of the Systems of Circulation (srotas-vimana)\".",
       "section": "",
       "verse_start": 1,
       "verse_end": 1,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "2",
+      "text": "Thus declared the worshipful Atreya.",
+      "section": "",
+      "verse_start": 2,
+      "verse_end": 2,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -299,10 +309,20 @@
     },
     {
       "verse_number": "25",
-      "text": "The body-channels when normal are in every case of the color of the element they carry, tubular, either large or minute, elongated or reticulated in appearance.\n26' In the vitiated condition of the channels that carry the life-breaths, water and food, the line of treatment is, in due order, that indicated for diseases of the respiratory organs, disorders of thirst and chyme disorders.",
+      "text": "The body-channels when normal are in every case of the color of the element they carry, tubular, either large or minute, elongated or reticulated in appearance.",
       "section": "The Natural condition of the channels",
       "verse_start": 25,
       "verse_end": 25,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "26",
+      "text": "In the vitiated condition of the channels that carry the life-breaths, water and food, the line of treatment is, in due order, that indicated for diseases of the respiratory organs, disorders of thirst and chyme disorders.",
+      "section": "Treatment in a Nut shell, of vitiated Channels",
+      "verse_start": 26,
+      "verse_end": 26,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -341,10 +361,20 @@
     },
     {
       "verse_number": "30",
-      "text": "The causes of vitiation in each case; the line of treatment in brief, as also at the outset, the truth concerning man as a conglomeration of channels-all this, is laid down in this chapter on Specific Determination of the Measure of the Systems of Circulation.\n31 He, who understands the entire body in all its aspects and all the bodily disorders, is never confused in the matter of treatment.",
+      "text": "The causes of vitiation in each case; the line of treatment in brief, as also at the outset, the truth concerning man as a conglomeration of channels-all this, is laid down in this chapter on Specific Determination of the Measure of the Systems of Circulation.",
       "section": "Summary",
       "verse_start": 30,
       "verse_end": 30,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "31",
+      "text": "He, who understands the entire body in all its aspects and all the bodily disorders, is never confused in the matter of treatment.",
+      "section": "Summary",
+      "verse_start": 31,
+      "verse_end": 31,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -360,14 +390,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 35,
-  "word_count": 1717,
+  "total_verses": 38,
+  "word_count": 1714,
   "pages": [
     {
       "page": "-",
       "title": "Body-channels (srotas-vimana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730012.html",
-      "verses": 35
+      "verses": 38
     }
   ]
 }

@@ -5,7 +5,7 @@
   "chapter_number": 7,
   "chapter_title": "Prognosis from the Pupil-condition (pannarupa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083017.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -69,10 +69,20 @@
     },
     {
       "verse_number": "8",
-      "text": "The body-form is known as the shape. It is symmetrical or asymmetrical; the size is stated to be of three kinds-medium, short and tall.\n9 The shadow which is seen in the water or mirror or against the sun, and which is the exact replica of the original, is the reflected shadow. The other shadow (the aura) is dependent on the body's color and radiance",
+      "text": "The body-form is known as the shape. It is symmetrical or asymmetrical; the size is stated to be of three kinds-medium, short and tall.",
       "section": "Fatal prognostic type of Body-lustre",
       "verse_start": 8,
       "verse_end": 8,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "9",
+      "text": "The shadow which is seen in the water or mirror or against the sun, and which is the exact replica of the original, is the reflected shadow. The other shadow (the aura) is dependent on the body's color and radiance",
+      "section": "Fatal prognostic type of Body-lustre",
+      "verse_start": 9,
+      "verse_end": 9,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -308,14 +318,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 30,
-  "word_count": 907,
+  "total_verses": 31,
+  "word_count": 906,
   "pages": [
     {
       "page": "-",
       "title": "Prognosis from the Pupil-condition (pannarupa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083017.html",
-      "verses": 30
+      "verses": 31
     }
   ]
 }

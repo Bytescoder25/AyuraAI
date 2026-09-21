@@ -5,7 +5,7 @@
   "chapter_number": 4,
   "chapter_title": "Anomalies of Urinary Secretion (prameha-nidana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629258.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -319,10 +319,20 @@
     },
     {
       "verse_number": "26",
-      "text": "They combine with the six qualities of Pitta as described above viz., alkaline quality, acidity, saltishness, pungency, smell of raw meat and heat.\n27 They are all only palliable owing to the proximity of the seat of the discordant humors, and that of the adipose tissue and owing to the antagonism involed in their treatment.",
+      "text": "They combine with the six qualities of Pitta as described above viz., alkaline quality, acidity, saltishness, pungency, smell of raw meat and heat.",
       "section": "Their Names",
       "verse_start": 26,
       "verse_end": 26,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "27",
+      "text": "They are all only palliable owing to the proximity of the seat of the discordant humors, and that of the adipose tissue and owing to the antagonism involed in their treatment.",
+      "section": "Their Palliable nature",
+      "verse_start": 27,
+      "verse_end": 27,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -399,10 +409,20 @@
     },
     {
       "verse_number": "35",
-      "text": "Thus have been described the six anomalies of urinary secretion (prameha) caused by the excessive provocation of Pitta.\n36 In a man afflicted with the above mentioned condition, the habitual use of astringent, pungent, bitter, dry, light and cold articles and over-indulgence in sex-act, exercise, emesis, purgation, enemata and errhines, suppression of natural urges, fasting, trauma, sun-heat, worry, grief, depletion of blood, walking and unwholesome postures of the body, cause immediate provocation of Vata.",
+      "text": "Thus have been described the six anomalies of urinary secretion (prameha) caused by the excessive provocation of Pitta.",
       "section": "The signs and symptoms of Pitta type of disorders",
       "verse_start": 35,
       "verse_end": 35,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "36",
+      "text": "In a man afflicted with the above mentioned condition, the habitual use of astringent, pungent, bitter, dry, light and cold articles and over-indulgence in sex-act, exercise, emesis, purgation, enemata and errhines, suppression of natural urges, fasting, trauma, sun-heat, worry, grief, depletion of blood, walking and unwholesome postures of the body, cause immediate provocation of Vata.",
+      "section": "The Vata type of Disorders",
+      "verse_start": 36,
+      "verse_end": 36,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -638,14 +658,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 63,
-  "word_count": 2158,
+  "total_verses": 65,
+  "word_count": 2156,
   "pages": [
     {
       "page": "-",
       "title": "Anomalies of Urinary Secretion (prameha-nidana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629258.html",
-      "verses": 63
+      "verses": 65
     }
   ]
 }

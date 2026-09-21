@@ -5,7 +5,7 @@
   "chapter_number": 7,
   "chapter_title": "The Enumeration of the Parts of the Body (sharira-sankhya)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083008.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -99,10 +99,20 @@
     },
     {
       "verse_number": "9",
-      "text": "The resorts of life are ten. They are the head, the throat, the heart, the umbilicus, the rectum the bladder, the vital essence, the semen, the blood and the flesh. Of these ten, the first six are considered to be vital organs.\n10 The parts of the alimentary tract are fifteen They are the umbilicus, the heart, the Kloman, the liver, the spleen, the two kidneys, the bladder, the pelvic colon, the stomach, the colon, the rectum, the anus, the small intestine, the large intestine and the omentum.",
+      "text": "The resorts of life are ten. They are the head, the throat, the heart, the umbilicus, the rectum the bladder, the vital essence, the semen, the blood and the flesh. Of these ten, the first six are considered to be vital organs.",
       "section": "The heart etc.",
       "verse_start": 9,
       "verse_end": 9,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "10",
+      "text": "The parts of the alimentary tract are fifteen They are the umbilicus, the heart, the Kloman, the liver, the spleen, the two kidneys, the bladder, the pelvic colon, the stomach, the colon, the rectum, the anus, the small intestine, the large intestine and the omentum.",
+      "section": "The heart etc.",
+      "verse_start": 10,
+      "verse_end": 10,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -228,14 +238,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 22,
-  "word_count": 1560,
+  "total_verses": 23,
+  "word_count": 1559,
   "pages": [
     {
       "page": "-",
       "title": "The Enumeration of the Parts of the Body (sharira-sankhya)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083008.html",
-      "verses": 22
+      "verses": 23
     }
   ]
 }

@@ -5,7 +5,7 @@
   "chapter_number": 8,
   "chapter_title": "The Pathology of Epilepsy (apasmara-nidana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629262.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -79,11 +79,21 @@
     },
     {
       "verse_number": "7",
-      "text": "Thereafter there is the onset of epilepsy (apasmara).\n8-(l) These are the special characteristics of epilepsy (apasmara), viz, frequent attacks of transient unconsciousness and immediate regaining of consciousness, bulging of the eyes, incoherent speech, issue of frothy saliva from the mouth, great distension of the neck due to impeded respiration, head drawn to one side, irregular clenching of fingers, restlessness of hands and feet; dusky, red and harsh nails, eyes, face and skin; visual aura of jerky, fickle, harsh and dry objects; non-homologation to Vata causing factors and homologation to those that ate. antagonistic to Vata; the person afflicted with these symptoms should be known to be suffering from epilepsy of the Vata type.",
+      "text": "Thereafter there is the onset of epilepsy (apasmara).",
       "section": "Its Premonitory Symptoms",
       "verse_start": 7,
       "verse_end": 7,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "8-1",
+      "text": "These are the special characteristics of epilepsy (apasmara), viz, frequent attacks of transient unconsciousness and immediate regaining of consciousness, bulging of the eyes, incoherent speech, issue of frothy saliva from the mouth, great distension of the neck due to impeded respiration, head drawn to one side, irregular clenching of fingers, restlessness of hands and feet; dusky, red and harsh nails, eyes, face and skin; visual aura of jerky, fickle, harsh and dry objects; non-homologation to Vata causing factors and homologation to those that ate. antagonistic to Vata; the person afflicted with these symptoms should be known to be suffering from epilepsy of the Vata type.",
+      "section": "The Signs of the Vata Epilepsy",
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -169,10 +179,20 @@
     },
     {
       "verse_number": "13",
-      "text": "The intelligent and conscientious physicians accomplish the cure of remediable types of disease by strong, purificatory and sedative medications as indicated.\n14 If the condition due to morbid humors is associated with that of the exogenous origin, then the best of the physicians advise the general measures meant for both.",
+      "text": "The intelligent and conscientious physicians accomplish the cure of remediable types of disease by strong, purificatory and sedative medications as indicated.",
       "section": "The Sequela in epilepsy of the Exogenous type",
       "verse_start": 13,
       "verse_end": 13,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "14",
+      "text": "If the condition due to morbid humors is associated with that of the exogenous origin, then the best of the physicians advise the general measures meant for both.",
+      "section": "The Sequela in epilepsy of the Exogenous type",
+      "verse_start": 14,
+      "verse_end": 14,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -329,10 +349,20 @@
     },
     {
       "verse_number": "30",
-      "text": "A single remedy may alleviate many diseases or there may be only one remedy for one particular disease. There may be many remedies for one disease, and many remedies for many diseases.\n31 The lightening therapy may alleviate many gastrogenous diseases, while again, the lightening therapy is considered the only remedy for fever.",
+      "text": "A single remedy may alleviate many diseases or there may be only one remedy for one particular disease. There may be many remedies for one disease, and many remedies for many diseases.",
       "section": "The Sequela in epilepsy of the Exogenous type",
       "verse_start": 30,
       "verse_end": 30,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "31",
+      "text": "The lightening therapy may alleviate many gastrogenous diseases, while again, the lightening therapy is considered the only remedy for fever.",
+      "section": "The Sequela in epilepsy of the Exogenous type",
+      "verse_start": 31,
+      "verse_end": 31,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -478,14 +508,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 47,
-  "word_count": 1801,
+  "total_verses": 50,
+  "word_count": 1798,
   "pages": [
     {
       "page": "-",
       "title": "The Pathology of Epilepsy (apasmara-nidana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629262.html",
-      "verses": 47
+      "verses": 50
     }
   ]
 }

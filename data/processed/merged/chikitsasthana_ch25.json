@@ -1,0 +1,1101 @@
+{
+  "sthana": "Chikitsasthana",
+  "sthana_number": 6,
+  "chapter_number": 25,
+  "chapter_slug": "chikitsasthana_ch25",
+  "chapter_title_english": "Management of two types of Vrana (ulcers)",
+  "chapter_title_english_alt": "The therapeutics of Wounds (vrana-cikitsa)",
+  "chapter_title_sanskrit": "Dwivraniya Chikitsa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Dwivraniya_Chikitsa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083054.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The therapeutics of Wounds (vrana-cikitsa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083054.html",
+        "verses": 100
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "chikitsasthana_ch25_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो द्विव्रणीयचिकित्सितं व्याख्यास्यामः ॥१॥\nइति ह स्माह भगवानात्रेयः ॥२॥",
+      "transliteration": "athātō dvivraṇīyacikitsitaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Dwivraniya chikitsa\" (Management of two types of ulcers).Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Therapeutics of the two kinds of Wounds [dvivraniya-vrana-cikitsa].'\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 17
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v003-004",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 4,
+      "verse_label": "3-4",
+      "section": "Query by Agnivesha",
+      "sanskrit": "परावरज्ञमात्रेयं गतमानमदव्यथम् ।\nअग्निवेशो गुरुं काले विनयादिदमब्रवीत् ॥३॥\nभगवन्! पूर्वमुद्दिष्टौ द्वौ व्रणौ रोगसङ्ग्रहे ।\nतयोर्लिङ्गं चिकित्सां च वक्तुमर्हसि शर्मद! ॥४॥",
+      "transliteration": "parāvarajñamātrēyaṁ gatamānamadavyatham।\nagnivēśō guruṁ kālē vinayādidamabravīt॥3॥\nbhagavan! pūrvamuddiṣṭau dvau vraṇau rōgasaṅgrahē।\ntayōrliṅgaṁ cikitsāṁ ca vaktumarhasi śarmada!॥4॥",
+      "transliteration_generated": false,
+      "english": "Agnivesha, in opportune moment, respectfully submitted to his teacher Atreya, knower of the best and the worst and devoid of conceit, ego and suffering -\" O Lord! Two types of ulcers have been mentioned earlier under enumeration of disorders; kindly describe their symptoms and treatment O conferer of happiness!\"",
+      "english_source": "carakaonline",
+      "english_alt": "Approaching the Master Atreya endowed with the knowledge of this world and the other, and freed from the faults of pride, passion and fear, Agnivesha at the proper time made the following inquiry with due modesty.\n\n\"O, Worshipful one! in the Section on Nosology, you made mention of two kinds of wounds [vrana]. O, giver of healing! it behoves you to tell us concerning their symptoms and treatment\".",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-4"
+        ],
+        "wisdomlib": [
+          "3",
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v005-008",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 8,
+      "verse_label": "5-8",
+      "section": "Classification and etiology of vrana",
+      "sanskrit": "इत्यग्निवेशस्य वचो निशम्य गुरुरब्रवीत् ।\nयौ व्रणौ पूर्वमुद्दिष्टौ निजश्चागन्तुरेव च ॥५॥\nश्रूयतां विधिवत् सौम्य! तयोर्लिङ्गं च भेषजम् ।\nनिजः शरीरदोषोत्थ आगन्तुर्बाह्यहेतुजः ॥६॥\nवधबन्धप्रपतनाद्दंष्ट्रादन्तनखक्षतात् ।\nआगन्तवो व्रणास्तद्वद्विषस्पर्शाग्निशस्त्रजाः ॥७॥\nमन्त्रागदप्रलेपाद्यैर्भेषजैर्हेतुभिश्च ते ।\nलिङ्गैकदेशैर्निर्दिष्टा विपरीता निजैर्व्रणैः ॥८॥",
+      "transliteration": "ityagnivēśasya vacō niśamya gururabravīt।\nyau vraṇau pūrvamuddiṣṭau nijaścāganturēva ca॥5॥\nśrūyatāṁ vidhivat saumya! tayōrliṅgaṁ ca bhēṣajam।\nnijaḥ śarīradōṣōttha āganturbāhyahētujaḥ॥6॥\nvadhabandhaāddprapatanaṁṣṭrādantanakhakṣatāt।\nāgantavō vraṇāstadvadviṣasparśāgniśastrajāḥ॥7॥\nmantrāgadapralēpādyairbhēṣajairhētubhiśca tē।\nliṅgaikadēśairnirdiṣṭā viparītā nijairvraṇaiḥ ॥8॥",
+      "transliteration_generated": false,
+      "english": "After listening the request of Agnivesa the teacher said - 'O gentle! Listen about the symptoms and treatment of the two types of vrana (ulcers), endogenous ulcer and exogenous ulcer, as mentioned earlier.The endogenous ulcers occur from the bodily dosha, whereas the exogenous ulcers are caused by external causative factors. Exogenous ulcer are caused by blowing, binding, falling down, injury with fangs, teeth or nails as well as due to poisonous contact, fire and weapons etc. Exogenous ulcers are different from the endogenous ones in respect of treatment with mantra (incantations), anti-poisonous pastes for external application etc. While endogenous ulcer bears opposite characteristic features in respect of etiology, sign symptoms and treatment.",
+      "english_source": "carakaonline",
+      "english_alt": "Having heard these words of Agnivesha, the teacher replied, \"O, gentle one! regarding the two kinds of wounds viz., the endogenous and exogenous, which have been described previously, now listen to a systematic description of their symptoms and treatment.\n\nThe endogenous type is due to internal morbidity of the body and the exogenous type is due to external causes.\n\nThe exogenous wounds [vrana] are caused by trauma, ligature, falls and by injuries resulting from fangs, teeth and nails and also by contact with toxic or poisonous substances or fire or cutting weapons. These exogenous wounds are distinguished from the endogenous variety by the difference in their treatment consisting of charms, talisman, external application etc., by their different causative factors and by their being local affections (affecting the injured region alone).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5-8"
+        ],
+        "wisdomlib": [
+          "5-5½",
+          "6",
+          "7-8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 112
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Importance of dosha dominance in treatment",
+      "sanskrit": "व्रणानां निजहेतूनामागन्तूनामशाम्यताम् ।\nकुर्याद्दोषबलापेक्षी निजानामौषधं यथा ॥९॥",
+      "transliteration": "vraṇānāṁ nijahētūnāmāgantūnāmaśāmyatām।\nkuryāddōṣabalāpēkṣī nijānāmauṣadhaṁ yathā॥9॥",
+      "transliteration_generated": false,
+      "english": "Exogenous ulcers not being pacified and having endogenous causative factors should be treated as endogenous ulcers according to predominance of dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "If the wounds [vrana] of the exogenous variety do not yield to the afore-said treatment on account of their association with endogenous morbid factors, the physician should treat them with the medications indicated in the endogenous type of wounds, according to the predominant morbid humor.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Endogenous ulcers",
+      "sanskrit": "यथास्वैर्हेतुभिर्दुष्टा वातपित्तकफा नृणाम् ।\nबहिर्मार्गं समाश्रित्य जनयन्ति निजान् व्रणान् ॥१०॥",
+      "transliteration": "yathāsvairhētubhirduṣṭā vātapittakaphā nr̥ṇām।\nbahirmārgaṁ samāśritya janayanti nijān vraṇān॥10॥",
+      "transliteration_generated": false,
+      "english": "Vata, pitta and kapha are vitiated by their respective causes get lodged in external passage and thus produce endogenous ulcers.",
+      "english_source": "carakaonline",
+      "english_alt": "The three humors-Vata, Pitta and Kapha, being provoked by their respective etiological factors and getting lodged in the external regions, produce ulcers or wounds of the endogenous type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.61,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v011-012",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 12,
+      "verse_label": "11-12",
+      "section": "Vata dominant vrana and treatment",
+      "sanskrit": "स्तब्धः कठिनसंस्पर्शो मन्दस्रावोऽतितीव्ररुक् ।\nतुद्यते स्फुरति श्यावो व्रणो मारुतसम्भवः ॥११॥\nसम्पूरणैः स्नेहपानैः स्निग्धैः स्वेदोपनाहनैः ।\nप्रदेहैः परिषेकैश्च वातव्रणमुपाचरेत् ॥१२॥",
+      "transliteration": "stabdhaḥ kaṭhinasaṁsparśō mandasrāvō'titīvraruk ।\ntudyatē sphurati śyāvō vraṇō mārutasambhavaḥ॥11॥\nsampūraṇaiḥ snēhapānaiḥ snigdhaiḥ svēdōpanāhanaiḥ।\npradēhaiḥ pariṣēkaiśca vātavraṇamupācarēt॥12॥",
+      "transliteration_generated": false,
+      "english": "The ulcer caused by vata is stiff, hard to touch, with scanty exudation, excruciating and pricking pain with throbbing and blackish discoloration. Vatika ulcer should be treated with sampurana (filling of ulcer cavity), intake of unctuous substances (oleation therapy), unctuous fomentation and poultices, ointments and sprinklings.",
+      "english_source": "carakaonline",
+      "english_alt": "The wounds [vrana] which are indurated hard to the touch, attended with the scanty discharge, acute pain, pricking pain and throbbing, and which are of dusky coloration, are caused by the morbidity of Vata.\n\nThe physician should treat these wounds [vrana] due to Vata, with impletion therapy, potion of unctuous substances, with sudation and poultices prepared with unctuous substances and with applications and affusions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11-12"
+        ],
+        "wisdomlib": [
+          "11",
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v013-014",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 14,
+      "verse_label": "13-14",
+      "section": "Pitta dominant vrana and treatment",
+      "sanskrit": "तृष्णामोहज्वरस्वे(क्ले)ददाहदुष्ट्यवदारणैः ।\nव्रणं पित्तकृतं विद्याद्गन्धैः स्रावैश्च पूतिकैः ॥१३॥\nशीतलैर्मधुरैस्तिक्तैः प्रदेहपरिषेचनैः ।\nसर्पिष्पानैर्विरेकैश्च पैत्तिकं शमयेद्व्रणम् ॥१४॥",
+      "transliteration": "tr̥ṣṇāmōhajvarasvē(klē)dadāhaduṣṭyavadāraṇaiḥ।\nvraṇaṁ pittakr̥taṁ vidyādgandhaiḥ srāvaiśca pūtikaiḥ॥13॥\nśītalairmadhuraistiktaiḥ pradēhapariṣēcanaiḥ।\nsarpiṣpānairvirēkaiśca paittikaṁ śamayēdvraṇam॥14॥",
+      "transliteration_generated": false,
+      "english": "Pittaja ulcer is known from thirst, unconsciousness, fever, sweating, burning sensation, impurity, tearing and foul smell with discharge of pus from ulcer. One should pacify the pittaja ulcer by anointing and sprinkling with cold, intake of sweet and bitter drugs, intake of ghee and purgation.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician should know the wound to be due to Pitta if it be attended with thirst, stupefaction, fever, sweat, softening, burning, putrefaction, tissue-destruction, foul smell and discharge.\n\nThe physician should alleviate these wounds [vrana] of the Pitta-type with applications and affusions prepared with cooling, sweet and bitter drugs, by the potion of medicated ghee as also by purgation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13-14"
+        ],
+        "wisdomlib": [
+          "13",
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v015-016",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 16,
+      "verse_label": "15-16",
+      "section": "Kapha dominant vrana and treatment",
+      "sanskrit": "बहुपिच्छो गुरुः स्निग्धः स्तिमितो मन्दवेदनः ।\nपाण्डुवर्णोऽल्पसङ्क्लेदश्चिरकारी कफव्रणः ॥१५॥\nकषायकटुरूक्षोष्णैः प्रदेहपरिषेचनैः ।\nकफव्रणं प्रशमयेत्तथा लङ्घनपाचनैः ॥१६॥",
+      "transliteration": "bahupicchō guruḥ snigdhaḥ stimitō mandavēdanaḥ।\npāṇḍuvarṇō'lpasaṅklēdaścirakārī kaphavraṇaḥ॥15॥\nkaṣāyakaṭurūkṣōṣṇaiḥ pradēhapariṣēcanaiḥ।\nkaphavraṇaṁ praśamayēttathā laṅghanapācanaiḥ ॥16॥",
+      "transliteration_generated": false,
+      "english": "Kaphaja ulcer has much sliminess, heavyness, unctuousness, numbness, with mild pain, paleness in color, little slough and prolonged healing. Kaphaja ulcer is treated with anointing and sprinkling with astringent, pungent, dry and hot drugs as well as fasting and digestive measures.",
+      "english_source": "carakaonline",
+      "english_alt": "The wound, born of Kapha morbidity, is characterised by very sticky discharge, thickness, greasiness, fixity, slight pain, pale coloration, slight softening and chronicity.\n\nThe physician should cure the wounds [vrana] of the Kapha-type by means of applications and affusions prepared with astringent, pungent, dry and hot articles as also by lightening therapy and the administration of digestive drugs.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15-16"
+        ],
+        "wisdomlib": [
+          "15",
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v017-019",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 19,
+      "verse_label": "17-19",
+      "section": "Kapha dominant vrana and treatment",
+      "sanskrit": "तौ द्वौ नानात्वभेदेन निरुक्ता विंशतिर्व्रणाः ।\nतेषां परीक्षा त्रिविधा, प्रदुष्टा द्वादश स्मृताः ॥१७॥\nस्थानान्यष्टौ तथा गन्धाः, परिस्रावाश्चतुर्दश ।\nषोडशोपद्रवा दोषाश्चत्वारो विंशतिस्तथा ॥१८॥\nतथा चोपक्रमाः सिद्धाः षट्त्रिंशत् समुदाहृताः ।\nविभज्यमानाञ्छृणु मे सर्वानेतान् यथेरितान् ॥१९॥",
+      "transliteration": "tau dvau nānātvabhēdēna niruktā viṁśatirvraṇāḥ।\ntēṣāṁ parīkṣā trividhā, praduṣṭā dvādaśa smr̥tāḥ॥17॥\nsthānānyaṣṭau tathā gandhāḥ, parisrāvāścaturdaśa।\nṣōḍaśōpadravā dōṣāścatvārō viṁśatistathā॥18॥\ntathā cōpakramāḥ siddhāḥ ṣaṭtriṁśat samudāhr̥tāḥ।\nvibhajyamānāñchr̥ṇu mē sarvānētān yathēritān॥19॥",
+      "transliteration_generated": false,
+      "english": "Above two types of ulcers are further divided into twenty types on the basis of distinctive features. Their examination can be done by three ways, signs of excess vitiation at site of ulcers are of twelve types, eight locations, fourteen types of discharges, sixteen complications, twenty four defects and thirty six therapeutic measures. Now listen about these in details.",
+      "english_source": "carakaonline",
+      "english_alt": "These two varieties of wounds (exogenous and endogenous) are further divided into twenty kinds according to their varying characteristics. As regards these, the clinical examination is conducted in three ways. Excessively morbid conditions are said to be twelve. Their seats of affection are eight. Similarly eight are the pathological odors associated with them, fourteen kinds of discharge are observed in these wounds [vrana]. The complications are sixteen and the morbid factors for the non-healing of these ulcers are twenty-four. Thirty-six are the effective measures laid down in the treatment of these wounds. Listen, as I describe all these separately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17-19"
+        ],
+        "wisdomlib": [
+          "17-19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 59
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v020-021",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 21,
+      "verse_label": "20-21",
+      "section": "Twenty types of ulcers",
+      "sanskrit": "कृत्योत्कृत्यस्तथा दुष्टोऽदुष्टो मर्मस्थितो न च ।\nसंवृतो दारुणः स्रावी सविषो विषमस्थितः ॥२०॥\nउत्सङ्ग्युत्सन्न एषां च व्रणान् विद्याद्विपर्ययात् ।\nइति नानात्वभेदेन निरुक्ता विंशतिर्व्रणाः ॥२१॥",
+      "transliteration": "kr̥tyōtkr̥tyastathā duṣṭō'duṣṭō marmasthitō na ca।\nsaṁvr̥tō dāruṇaḥ srāvī saviṣō viṣamasthitaḥ॥20॥\nutsaṅgyutsanna ēṣāṁ ca vraṇān vidyādviparyayāt।\niti nānātvabhēdēna niruktā viṁśatirvraṇāḥ॥21॥",
+      "transliteration_generated": false,
+      "english": "Curable (can be treated with surgical intervention), incurable; infected, non-infected; situated in vital parts, not situated in vital parts; closed, open; hard, soft; discharging, non-discharging; poisonous, non-poisonous; unevenly located, evenly located; pouched, un-pouched; elevated, depressed - these are the twenty types of ulcers according to various distinguishing features.",
+      "english_source": "carakaonline",
+      "english_alt": "The operable and the inoperable, putrid and non-putrid, affecting the vital organs and not affecting them, open and closed, hard aud soft, with scanty and profuse discharge, toxic and non-toxic, regular and irregular, with and without deep burrows and pouches (undermined edges), with depressed and elevated surface-thus are described the twenty varieties of wounds [vrana], classified according to their various characteristics.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20-21"
+        ],
+        "wisdomlib": [
+          "20-21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 48
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v022-023",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 23,
+      "verse_label": "22-23",
+      "section": "Three fold examination",
+      "sanskrit": "दर्शनप्रश्नसंस्पर्शैः परीक्षा त्रिविधा स्मृता ।\nवयोवर्णशरीराणामिन्द्रियाणां च दर्शनात् ॥२२॥\nहेत्वर्तिसात्म्याग्निबलं परीक्ष्यं वचनाद्बुधैः ।\nस्पर्शान्मार्दवशैत्ये च परीक्ष्ये सविपर्यये ॥२३॥",
+      "transliteration": "darśanapraśnasaṁsparśaiḥ parīkṣā trividhā smr̥tā।\nvayōvarṇaśarīrāṇāmindriyāṇāṁ ca darśanāt॥22॥\nhētvartisātmyāgnibalaṁ parīkṣyaṁ vacanādbudhaiḥ।\nsparśānmārdavaśaityē ca parīkṣyē saviparyayē॥23॥",
+      "transliteration_generated": false,
+      "english": "Examination of ulcer can be performed by three methods e.g. by inspection, interrogation and palpation.\nAge, complexion and color, body parts and sense organs are examined by inspection. Etiology, nature of pain, suitability and power of digestion should be known by patient's statement. By palpation softness and coldness are known with their contraries.",
+      "english_source": "carakaonline",
+      "english_alt": "The method of clinical examination is laid down as of three kinds viz., inspection, interrogation and palpation.\n\nThe examination of age, color, body and sense organs is done by inspection; the examination of etiological factors, the kind of pain, homologation and strength of gastric fire is done by taking the history of the case, by the skilful diagnostician; he should investigate whether there is softness or hardness, coldness or heat in the part by the method of palpation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22-23"
+        ],
+        "wisdomlib": [
+          "21½",
+          "22-23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "21½",
+          "note": "edition difference: WisdomLib verse 21½ matches CarakaSamhitaOnline verse 22-23 (similarity 0.30 against 0.00); placed with it"
+        }
+      ],
+      "word_count": 53
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v024-025",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 25,
+      "verse_label": "24-25",
+      "section": "Twelve types of ulcers",
+      "sanskrit": "श्वेतोऽवसन्नवर्त्माऽतिस्थूलवर्त्माऽतिपिञ्जरः ।\nनीलःश्यावोऽतिपिडको रक्तः कृष्णोऽतिपूतिकः ॥२४॥\nरोप्यः कुम्भीमुखश्चेति प्रदुष्टा द्वादश व्रणाः ।\nचतुर्विंशतिरुद्दिष्टा दोषाः कल्पान्तरेण वै ॥२५॥",
+      "transliteration": "śvētō'vasannavartmā'tisthūlavartmā'tipiñjaraḥ ।\nnīlaḥśyāvō'tipiḍakō raktaḥ kr̥ṣṇō'tipūtikaḥ॥24॥\nrōpyaḥ kumbhīmukhaścēti praduṣṭā dvādaśa vraṇāḥ।\ncaturviṁśatiruddiṣṭā dōṣāḥ kalpāntarēṇa vai॥25॥",
+      "transliteration_generated": false,
+      "english": "White, with depressed margins, very thick margins, much greyish (pinjara), blue, blackish, surrounded with numerous boils, red, black, very fetid odor, non- healing nature and bottle-necked (narrow opening) these are twelve types of defective (dushta) ulcers.",
+      "english_source": "carakaonline",
+      "english_alt": "The pale one, the one with depressed edges, the one with greatly thickened edges, the one that is yellowish red, blue or dusky-red in color, the one covered with pustules, the red one, the black one, the very putrid one, the recurrent one and the pin-pointed one, are described as the twelve excessively morbid types of wounds. These morbid conditions are divided by a different mode of classification into twenty-four.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24-25"
+        ],
+        "wisdomlib": [
+          "24-25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Sites of vitiation",
+      "sanskrit": "त्वक्सिरामांसमेदोऽस्थिस्नायुमर्मान्तराश्रयाः ।\nव्रणस्थानानि निर्दिष्टान्यष्टावेतानि सङ्ग्रहे ॥२६॥",
+      "transliteration": "tvaksirāmāṁsamēdō'sthisnāyumarmāntarāśrayāḥ।\nvraṇasthānāni nirdiṣṭānyaṣṭāvētāni saṅgrahē॥26॥",
+      "transliteration_generated": false,
+      "english": "In the treatise, eight locations of wounds have been mentioned such as skin, blood vessels, flesh, fat, bone, ligament, vital parts and viscera.",
+      "english_source": "carakaonline",
+      "english_alt": "Skin, vessels, flesh, fat, bone, sinews, vital parts and the organs in the internal cavities of the body, these eight have been succinctly described as the seats of affection for ulcers and wounds [vrana].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Specific odors of vrana",
+      "sanskrit": "सर्पिस्तैलवसापूयरक्तश्यावाम्लपूतिकाः ।\nव्रणानां व्रणगन्धज्ञैरष्टौ गन्धाः प्रकीर्तिताः ॥२७॥",
+      "transliteration": "sarpistailavasāpūyaraktaśyāvāmlapūtikāḥ।\nvraṇānāṁ vraṇagandhajñairaṣṭau gandhāḥ prakīrtitāḥ॥27॥",
+      "transliteration_generated": false,
+      "english": "Eight types of wound odors have been defined by the experts like ghee, oil, muscle-fat, pus, blood, and cadaver, sour and fetid.",
+      "english_source": "carakaonline",
+      "english_alt": "The odors of ghee, oil, fat, pus, blood, rust, acid and putridity-these eight kinds of odors are described to emanate from wounds [vrana] by physicians specially versed in the osmology of wounds.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v028-035",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 35,
+      "verse_label": "28-35",
+      "section": "Fourteen types of discharges and sixteen complications",
+      "sanskrit": "लसीकाजलपूयासृग्घारिद्रारुणपिञ्जराः ।\nकषायनीलहरितस्निग्धरूक्षसितासिताः ॥२८॥\nइति रूपैः समुद्दिष्टा व्रणस्रावाश्चतुर्दश ।\nविसर्पः पक्षघातश्च सिरास्तम्भोऽपतानकः ॥२९॥\nमोहोन्मादव्रणरुजो ज्वरस्तृष्णा हनुग्रहः ।\nकासश्छर्दिरतीसारो हिक्का श्वासः सवेपथुः ॥३०॥\nषोडशोपद्रवाः प्रोक्ता व्रणानां व्रणचिन्तकैः ।३१।\nस्नायुक्लेदात्सिराक्लेदाद्गाम्भीर्यात्कृमिभक्षणात् ॥३१॥\nअस्थिभेदात् सशल्यत्वात् सविषत्वाच्च सर्पणात् ।\nनखकाष्ठप्रभेदाच्च चर्मलोमातिघट्टनात् ॥३२॥\nमिथ्याबन्धादति स्नेहादतिभैषज्यकर्षणात् ।\nअजीर्णादतिभुक्ताच्च विरुद्धासात्म्यभोजनात् ॥३३॥\nशोकात् क्रोधाद्दिवास्वप्नाद्व्यायामान्मैथुनात्तथा ।\nव्रणा न प्रशमं यान्ति निष्क्रियत्वाच्च देहिनाम् ॥३४॥\nपरिस्रावाच्च गन्धाच्च दोषाच्चोपद्रवैः सह ।\nव्रणानां बहुदोषाणां कृच्छ्रत्वं चोपजायते ॥३५॥",
+      "transliteration": "lasīkājalapūyāsr̥gghāridrāruṇapiñjarāḥ।\nkaṣāyanīlaharitasnigdharūkṣasitāsitāḥ॥28॥\niti rūpaiḥ samuddiṣṭā vraṇasrāvāścaturdaśa।\nvisarpaḥ pakṣaghātaśca sirāstambhō'patānakaḥ॥29॥\nmōhōnmādavraṇarujō jvarastr̥ṣṇā hanugrahaḥ।\nkāsaśchardiratīsārō hikkā śvāsaḥ savēpathuḥ॥30॥\nṣōḍaśōpadravāḥ prōktā vraṇānāṁ vraṇacintakaiḥ।31।\nsnāyuklēdātsirāklēdādgāmbhīryātkr̥mibhakṣaṇāt ॥31॥\nasthibhēdāt saśalyatvāt saviṣatvācca sarpaṇāt।\nnakhakāṣṭhaprabhēdācca carmalōmātighaṭṭanāt ॥32॥\nmithyābandhādati snēhādatibhaiṣajyakarṣaṇāt।\najīrṇādatibhuktācca viruddhāsātmyabhōjanāt॥33॥\nśōkāt krōdhāddivāsvapnādvyāyāmānmaithunāttathā।\nvraṇā na praśamaṁ yānti niṣkriyatvācca dēhinām॥34॥\nparisrāvācca gandhācca dōṣāccōpadravaiḥ saha।\nvraṇānāṁ bahudōṣāṇāṁ kr̥cchratvaṁ cōpajāyatē॥35॥",
+      "transliteration_generated": false,
+      "english": "Discharges from ulcers are of fourteen types in appearance such as lasika (like lymph), water, pus, blood, color of exudation as yellow, reddish, brownish, ochre-colored, blue, green, unctuous, rough, white and black.\nThe experts have mentioned sixteen complications of wounds such as erysipelas, paralysis, occlusion in blood vessels, tetanus, and mental confusion, and insanity, pain in wound, fever, thirst, lockjaw, cough, vomiting, diarrhea, hiccups, dyspnea and trembling.\n\nDefects are known to be twenty four according to etiological factors which are as follows: moistening of ligaments, excess of fluid in blood vessels, deepness, eaten by maggots, cracking of bones, presence of foreign body, presence of toxins, spreading, excessive tearing with nails or wooden piece, friction of skin, friction of body hair, faulty bandage, over-application of uncting substance, excessive emaciation due to over dose, indigestion, over-eating, intake of incompatible food items, unsuitable food, grief, anger, day-sleep, physical exercise, sexual intercourse and inactivity.These factors lead to delay in the healing process. Ulcers having much impurity become difficult to be cured due to presence of excessive discharges, odors, defects and complications.",
+      "english_source": "carakaonline",
+      "english_alt": "The colors of the lymph, serum, pus and blood as also yellow, dusky-red, yellowish red, blue, green, greasy, dry, white and black are regarded to be the fourteen varieties of the color of the discharge from wounds [vrana].\n\nAcute spreading affection, hemiplegia, vascular thrombosis, convulsions, stupefaction, insanity, acute pain in the wound, fever, thirst, lock-jaw, cough, vomiting, diarrhea, hiccup, dyspnea and tremors are the sixteen complications of wounds described by the specialists in the subject of wounds.\n\nThe softening of the sinews, softening of the vessels, deep-seatedness, destruction of tissues by parasites, the presence of sequestrum or foreign bodies, toxic conditions, tendency to spread, constant injury by nails and wood, excessive pressure of the skin and the hair, faulty bandaging, excessive oleation, emaciation due to excessive medication, indigestion, over-eating, antagonistic and unwholesome diet, grief, anger, daysleep, physical exercise, sex-act and neglect of treatment-these are the factors which cause non-healing of wounds in the human body.\n\nThe excessively morbid wounds become formidable by reason of their excessive discharge, smell, morbidity and complications.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28-31",
+          "31-35"
+        ],
+        "wisdomlib": [
+          "28-28½",
+          "29-30½",
+          "31-34",
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 177
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v036-037",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 37,
+      "verse_label": "36-37",
+      "section": "Factors affecting prognosis",
+      "sanskrit": "त्वङ्मांसजः सुखे देशे तरुणस्यानुपद्रवः ।\nधीमतोऽभिनवः काले सुखसाध्यः स्मृतो व्रणः ॥३६॥\nगुणैरन्यतमैर्हीनस्ततः कृच्छ्रो व्रणः स्मृतः ।\nसर्वैर्विहीनो विज्ञेयस्त्वसाध्यो निरुपक्रमः ॥३७॥",
+      "transliteration": "tvaṅmāṁsajaḥ sukhē dēśē taruṇasyānupadravaḥ।\ndhīmatō'bhinavaḥ kālē sukhasādhyaḥ smr̥tō vraṇaḥ॥36॥\nguṇairanyatamairhīnastataḥ kr̥cchrō vraṇaḥ smr̥taḥ।\nsarvairvihīnō vijñēyastvasādhyō nirupakramaḥ ॥37॥",
+      "transliteration_generated": false,
+      "english": "Wound is easily curable if it is located in skin and muscles, easy places, youthful age, without complication, in a wise patient and of recent origin. If it is devoid of some of these qualities it is curable with difficulty and when it is devoid of all the qualities it is incurable and thus not to be treated.",
+      "english_source": "carakaonline",
+      "english_alt": "The wounds [vrana] that occur in the skin and the flesh, in regions which are easy of approach, which are not associated with complications, which are of recent origin and which occur in favourable seasons and in young and intelligent persons are considered easily curable.\n\nWhen the wound is not characterised by all of the above conditions but is lacking in some, then it is considered formidable; and if all the above conditions are lacking, then the condition should be considered incurable.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36-37"
+        ],
+        "wisdomlib": [
+          "36",
+          "37"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 58
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v038-043",
+      "pada": null,
+      "verse_start": 38,
+      "verse_end": 43,
+      "verse_label": "38-43",
+      "section": "Principles of management",
+      "sanskrit": "व्रणानामादितः कार्यं यथासन्नं विशोधनम् ।\nऊर्ध्वभागैरधोभागैः शस्त्रैर्बस्तिभिरेव च ॥३८॥\nसद्यः शुद्धशरीराणां प्रशमं यान्ति हि व्रणाः ।३९।\nयथाक्रममतश्चोर्ध्वं शृणु सर्वानुपक्रमान् ॥३९॥\nशोफघ्नं षड्विधं चैव शस्त्रकर्मावपीडनम् ।\nनिर्वापणं ससन्धानं स्वेदः शमनमेषणम् ॥४०॥\nशोधनौ रोपणीयौ च कषायौ सप्रलेपनौ ।\nद्वे तैले तद्गुणे पत्रं छादने द्वे च बन्धने ॥४१॥\nभोज्यमुत्सादनं दाहो द्विविधः सावसादनः ।\nकाठिन्यमार्दवकरे धूपनालेपने शुभे ॥४२॥\nव्रणावचूर्णनं वर्ण्यं रोपणं लोमरोहणम् ।\nइति षट्त्रिंशदुद्दिष्टा व्रणानां समुपक्रमाः ॥४३॥",
+      "transliteration": "vraṇānāmāditaḥ kāryaṁ yathāsannaṁ viśōdhanam।\nūrdhvabhāgairadhōbhāgaiḥ śastrairbastibhirēva ca॥38॥\nsadyaḥ śuddhaśarīrāṇāṁ praśamaṁ yānti hi vraṇāḥ।39।\nyathākramamataścōrdhvaṁ śr̥ṇu sarvānupakramān॥39॥\nśōphaghnaṁ ṣaḍvidhaṁ caiva śastrakarmāvapīḍanam।\nnirvāpaṇaṁ sasandhānaṁ svēdaḥ śamanamēṣaṇam॥40॥\nśōdhanau rōpaṇīyau ca kaṣāyau sapralēpanau।\ndvē tailē tadguṇē patraṁ chādanē dvē ca bandhanē॥41॥\nbhōjyamutsādanaṁ dāhō dvividhaḥ sāvasādanaḥ।\nkāṭhinyamārdavakarē dhūpanālēpanē śubhē॥42॥\nvraṇāvacūrṇanaṁ varṇyaṁ rōpaṇaṁ lōmarōhaṇam।\niti ṣaṭtriṁśaduddiṣṭā vraṇānāṁ samupakramāḥ॥43॥",
+      "transliteration_generated": false,
+      "english": "In cases of wound, first of all, purification with therapeutic emesis, purgation, shastra karma (surgical intervention) and basti (medicated enema) should be done after assessment of condition because the wounds get healed quickly in those with cleansed body.\n\nHereafter listen about all the measures of treatment in order such as - measures for pacification of swelling, six types of surgical operations, pressing, cooling?, uniting, fomentation, pacification, probing, cleansing, healing, cleaning paste, healing paste, cleaning oil, healing oil, two types of covering with leaf, two types of bandaging, diet, elevation, two types of cauterization, depression, hardening fumigation, softening fumigation, hardening paste, softening paste, powdering, colorization, healing, repilatory- these are the thirty six measures of treatment of wounds.",
+      "english_source": "carakaonline",
+      "english_alt": "In cases of wounds [vrana], the first thing to be done is the administration of cleansing agents which operate on the region nearest to the site of the wounds. Thus, emetics, purgatives, enemata and operative procedure may be used as the situation demands. Once the body has been cleansed of its morbid matter, wounds and ulcers immediately subside. Listen hereafter to the exposition, in their due order, of all the therapeutic measures.\n\nThere are six kinds of operative measures in swelling, compression, refrigeration, henosis, sweating, sedation, probing, the use of cleansing and healing decoctions, applications, use of cleansing and healing oils, leaves, two methods of covering, two methods of bandaging, diet, elevation, two kinds of cauterization (heat and caustic alkali), depression, two kinds of fumigation and application of hardening and softening procedures, dusting of wounds [vrana], restoring the skin pigment, healing and hair-restoring. Thus these thirty-six are regarded as the therapeutic measures in wounds.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "38-39",
+          "39-43"
+        ],
+        "wisdomlib": [
+          "38-39",
+          "40-43"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 116
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v044-048",
+      "pada": null,
+      "verse_start": 44,
+      "verse_end": 48,
+      "verse_label": "44-48",
+      "section": "Guidelines for management of ulcers",
+      "sanskrit": "पूर्वरूपं भिषग्बुद्ध्वा व्रणानां शोफमादितः ।\nरक्तावसेचनं कुर्यादजातव्रणशान्तये ॥४४॥\nशोधयेद्बहुदोषांस्तु स्वल्पदोषान् विलङ्घयेत् ।\nपूर्वं कषायसर्पिर्भिर्जयेद्वा मारुतोत्तरान् ॥४५॥\nन्यग्रोधोदुम्बराश्वत्थप्लक्षवेतसवल्कलैः ।\nससर्पिष्कैः प्रलेपः स्याच्छोफनिर्वापणः परम् ॥४६॥\nविजया मधुकं वीरा बिसग्रन्थिः शतावरी ।\nनीलोत्पलं नागपुष्पं प्रदेहः स्यात् सचन्दनः ॥४७॥\nसक्तवो मधुकं सर्पिः प्रदेहः स्यात् सशर्करः ।\nअविदाहीनि चान्नानि शोफे भेषजमुत्तमम् ॥४८॥",
+      "transliteration": "pūrvarūpaṁ bhiṣagbuddhvā vraṇānāṁ śōphamāditaḥ।\nraktāvasēcanaṁ kuryādajātavraṇaśāntayē॥44॥\nśōdhayēdbahudōṣāṁstu svalpadōṣān vilaṅghayēt।\npūrvaṁ kaṣāyasarpirbhirjayēdvā mārutōttarān॥45॥\nnyagrōdhōdumbarāśvatthaplakṣavētasavalkalaiḥ।\nsasarpiṣkaiḥ pralēpaḥ syācchōphanirvāpaṇaḥ param॥46॥\nvijayā madhukaṁ vīrā bisagranthiḥ śatāvarī।\nnīlōtpalaṁ nāgapuṣpaṁ pradēhaḥ syāt sacandanaḥ॥47॥\nsaktavō madhukaṁ sarpiḥ pradēhaḥ syāt saśarkaraḥ।\navidāhīni cānnāni śōphē bhēṣajamuttamam॥48॥",
+      "transliteration_generated": false,
+      "english": "The physician observing shopha (swelling) as prodromal sign in the beginning should apply blood-letting to prevent the manifestation of wound. One should evacuate the persons with plenty of impurity and lighten those with little impurity. He should overcome the wound predominant in vata first with decoctions and ghritas. Paste of nyogrodha bark (Ficus bengalensis Linn.), udumbara (Ficus glomerata Roxb.), ashwattha (Ficus religiosa Linn.), plaksha (Ficus lacor Buch.Ham.) and vetasa (Salix caprea Linn.) are mixed with ghee is an excellent cooling for inflammation, other local applications prescribed are (1) vijaya (Terminalia chebula Retz.), madhuka (Glycyrrhiza glabra Linn.), vira, bisagranthi, shatavari (Asparagus racemosus Willd.), nilotpala (Nymphea stellata Willd.), nagapuspa (Mesua ferrea Linn.) and sandal (Santalum album Linn.). (2) Parched grain flour, madhuka, sarkara and ghee. Avidahi (non-burning) food is the best remedy for inflammation.",
+      "english_source": "carakaonline",
+      "english_alt": "Knowing that swelling is the premonitory symptom of a wound, the physician should treat it, at the very beginning, by depletion of blood so as to prevent it from terminating in a wound.\n\nIf there is excessive morbidity, purificatory procedures should be done, and if the morbidity is slight, the patient should be given lightening therapy, and if Vata provocation is predominant, it should first be cured by decoctions and medicated ghees.\n\nThe application, prepared of the barks of banyan, gular fig, holy fig, wave-leaved fig and country willow, is an excellent refrigerant.\n\nThe applications of sida, liquorice, milky yam, lotus-tubers, climbling asparagus, blue lily, fragrant poon and sandal act similarly.\n\nPowder of roasted paddy, liquorice, ghee and sugar should be made into an application which is good in swelling. The non-irritant foods are a beneficial measure in swelling.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "44-48"
+        ],
+        "wisdomlib": [
+          "44",
+          "45",
+          "46",
+          "47",
+          "48"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 132
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v049-054",
+      "pada": null,
+      "verse_start": 49,
+      "verse_end": 54,
+      "verse_label": "49-54",
+      "section": "Patana (incision) and upanaha (poultice)",
+      "sanskrit": "स चेदेवमुपक्रान्तः शोफो न प्रशमं व्रजेत् ।\nतस्योपनाहैः पक्वस्य पाटनं हितमुच्यते ॥४९॥\nतैलेन सर्पिषा वाऽपि ताभ्यां वा सक्तुपिण्डिका ।\nसुखोष्णा शोफपाकार्थमुपनाहः प्रशस्यते ॥५०॥\nसतिला सातसीबीजा दध्यम्ला सक्तुपिण्डिका ।\nसकिण्वकुष्ठलवणा शस्ता स्यादुपनाहने ॥५१॥\nरुग्दाहरागतोदैश्च विदग्धं शोफमादिशेत् ।\nजलबस्तिसमस्पर्शं सम्पक्वं पीडितोन्नतम् ॥५२॥\nउमाऽथो गुग्गुलुः सौधं पयो दक्षकपोतयोः ।\nविट् पलाशभवः क्षारो हेमक्षीरी मुकूलकः ॥५३॥\nइत्युक्तो भेषजगणः पक्वशोथप्रभेदनः ।\nसुकुमारस्य, कृच्छ्रस्य शस्त्रं तु परमुच्यते ॥५४॥",
+      "transliteration": "sa cēdēvamupakrāntaḥ śōphō na praśamaṁ vrajēt।\ntasyōpanāhaiḥ pakvasya pāṭanaṁ hitamucyatē॥49॥\ntailēna sarpiṣā vā'pi tābhyāṁ vā saktupiṇḍikā।\nsukhōṣṇā śōphapākārthamupanāhaḥ praśasyatē॥50॥\nsatilā sātasībījā dadhyamlā saktupiṇḍikā।\nsakiṇvakuṣṭhalavaṇā śastā syādupanāhanē॥51॥\nrugdāharāgatōdaiśca vidagdhaṁ śōphamādiśēt।\njalabastisamasparśaṁ sampakvaṁ pīḍitōnnatam॥52॥\numā'thō gugguluḥ saudhaṁ payō dakṣakapōtayōḥ।\nviṭ palāśabhavaḥ kṣārō hēmakṣīrī mukūlakaḥ॥53॥\nityuktō bhēṣajagaṇaḥ pakvaśōthaprabhēdanaḥ।\nsukumārasya, kr̥cchrasya śastraṁ tu paramucyatē॥54॥",
+      "transliteration_generated": false,
+      "english": "If swelling of ulcers treated in this way does not subside, poultice should be applied and when ripened should be incised. Warm poultice of the bolus of parched grain flour mixed with oil or ghee or both is useful for ripening of inflammation. The bolus of parched grain flour mixed with tila (Sesamum indicum Linn.), linseeds (Linum usitatissimum Linn.), sour curd, yeast, kustha (Saussurea lappa C. B. Clarke) and salt is recommended as poultice.\nSwelling is known as vidagdha (under ripening) by the symptoms such as pain, burning sensation, redness and piercing pain. The same should be known as ripened when it is like water-bag on palpation and rises on pressure. Linseed, guggulu (Commiphora mukul), latex of snuhi (Euphorbia neriifolia Linn.), feces of chicken and pigeon, alkali of palasha (Butea monosperma Linn.), svarnakhsiri (Argemone mexicana Linn.) and mukulaka (Pistacia vera Linn.). This is the group of drugs which helps in the tearing of ripened inflammation in delicate patients otherwise it should be operated upon surgically.",
+      "english_source": "carakaonline",
+      "english_alt": "If, along these lines of treatment, the swelling does not subside, it should be made to maturate by means of poultices. When it is ripe, opening of it, is said to be beneficial.\n\nThe poultice, prepared of the powder of roasted grain mixed with ghee or oil, or with both and applied warm, is recommended for the suppuration of swelling.\n\nThe poultice prepared of the powder of roasted grain mixed with til, linseed, sour curds, yeast, costus and salt, is also recommended.\n\nThe swelling which is characterised by pain, burning, redness and pricking pain, which feels to touch like a water bag i.e., when pressed it is depressed and on the removal of the pressure it swells again (fluctuation test), should be diagnosed to be a suppurated swelling.\n\nIn case of delicate patients, linseed, gum guggul, milk of thorny milk-hedge, the droppings of cock and pigeon, palas-alkali, yellow thistle and red physic nut are the group of drugs to be used for breaking open the suppurated swelling. In other cases, the operative measure is, indeed regarded as the best treatment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "49-54"
+        ],
+        "wisdomlib": [
+          "49",
+          "50",
+          "51",
+          "52",
+          "53-54"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 165
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v055-055",
+      "pada": null,
+      "verse_start": 55,
+      "verse_end": 55,
+      "verse_label": "55",
+      "section": "Six types of surgical procedures",
+      "sanskrit": "पाटनं व्यधनं चैव छेदनं लेपनं तथा ।\nप्रच्छनं सीवनं चैव षङ्विधं शस्त्रकर्म तत् ॥५५॥",
+      "transliteration": "pāṭanaṁ vyadhanaṁ caiva chēdanaṁ lēpanaṁ tathā।\npracchanaṁ sīvanaṁ caiva ṣaḍvidhaṁ śastrakarma tat॥55॥",
+      "transliteration_generated": false,
+      "english": "Surgical treatment is of six types such as - incision, puncturing, excision, scrapping, scarification and suturing.",
+      "english_source": "carakaonline",
+      "english_alt": "Incision, puncturing, excision, scraping, scarification and suturing-these six are the operative measures.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "55"
+        ],
+        "wisdomlib": [
+          "55"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.59,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v056-062",
+      "pada": null,
+      "verse_start": 56,
+      "verse_end": 62,
+      "verse_label": "56-62",
+      "section": "Indications of various surgical procedures",
+      "sanskrit": "नाडीव्रणाः पक्वशोथास्तथा क्षतगुदोदरम् ।\nअन्तःशल्याश्च ये शोफाः पाट्यास्ते तद्विधाश्च ये ॥५६॥\nदकोदराणि सम्पक्वा गुल्मा ये ये च रक्तजाः ।\nव्यध्याः शोणितरोगाश्च विसर्पपिडकादयः ॥५७॥\nउद्वृत्तान् स्थूलपर्यन्तानुत्सन्नान् कठिणान् व्रणान् ।\nअर्शःप्रभृत्यधीमांसं छेदनेनोपपादयेत् ॥५८॥\nकिलासानि सकुष्ठानि लिखेल्लेख्यानि बुद्धिमान् ।\nवातासृग्ग्रन्थिपिडकाः सकोठा रक्तमण्डलम् ॥५९॥\nकुष्ठान्यभिहतं चाङ्गं शोथांश्च प्रच्छयेद्भिषक् ।\nसीव्यं कुक्ष्युदराद्यं तु गम्भीरं यद्विपाटितम् ॥६०॥\nइति षड्विधमुद्दिष्टं शस्त्रकर्म मनीषिभिः ।६१।\nसूक्ष्माननाः कोषवन्तो ये व्रणास्तान्प्रपीडयेत् ॥६१॥\nकलायाश्च मसूराश्च गोधूमाः सहरेणवः ।\nकल्कीकृताः प्रशस्यन्ते निःस्नेहा व्रणपीडने ॥६२॥",
+      "transliteration": "nāḍīvraṇāḥ pakvaśōthāstathā kṣatagudōdaram।\nantaḥśalyāśca yē śōphāḥ pāṭyāstē tadvidhāśca yē॥56॥\ndakōdarāṇi sampakvā gulmā yē yē ca raktajāḥ।\nvyadhyāḥ śōṇitarōgāśca visarpapiḍakādayaḥ॥57॥\nudvr̥ttān sthūlaparyantānutsannān kaṭhiṇān vraṇān।\narśaḥprabhr̥tyadhīmāṁsaṁ chēdanēnōpapādayēt॥58॥\nkilāsāni sakuṣṭhāni likhēllēkhyāni buddhimān।\nvātāsr̥ggranthipiḍakāḥ sakōṭhā raktamaṇḍalam॥59॥\nkuṣṭhānyabhihataṁ cāṅgaṁ śōthāṁśca pracchayēdbhiṣak।\nsīvyaṁ kukṣyudarādyaṁ tu gambhīraṁ yadvipāṭitam॥60॥\niti ṣaḍvidhamuddiṣṭaṁ śastrakarma manīṣibhiḥ।61।\nsūkṣmānanāḥ kōṣavantō yē vraṇāstānprapīḍayēt॥61॥\nkalāyāśca masūrāśca gōdhūmāḥ saharēṇavaḥ।\nkalkīkr̥tāḥ praśasyantē niḥsnēhā vraṇapīḍanē॥62॥",
+      "transliteration_generated": false,
+      "english": "Sinuses, ripened inflammations (i.e.suppurated ulcer or abscess), intestinal perforation, intestinal obstruction, having foreign body within and other similar conditions are incisable. Ascites, suppurated tumor and raktaja gulma (uterine tumor), blood disorders such as erysipelas, boils etc, are treated by puncturing. Wounds protruded with thick margins, elevated, hard, piles etc and other growths should be excised.The wise physician should scrape leucoderma, skin diseases and other such disorders which need scraping. The physician should perform scarification over vatarakta(nodular swelling), granthi (cysts) pimples, urticarial rashes, red patches, skin diseases, injured parts and swellings. Suturing should be done in pelvic, abdominal surgeries (i.e., laparotomy) etc.Thus the scholars have mentioned six types of surgical treatments.\n\nWounds with narrow opening and multiple loculi should be pressed on. Kalaya (Pisum sativum Linn.), masura (Lens culinaris Medic.), wheat (Triticum sativum Lam.) and peas pounded and applied as paste without mixing any fat are useful for pressing the wound.",
+      "english_source": "carakaonline",
+      "english_alt": "Sinuses and fistulas, suppurated swellings, intestinal perforation and obstruction, foreign bodies inside and similar other conditions indicate the operative measure of incision.\n\nAscites, fully suppurated Gulma, and uterine Gulma and diseases due to vitiation of blond such as acute spreading affections, pimples etc., indicate the operative measure of puncturing.\n\nSwollen wounds, wounds with thick edges, elevated wounds, hard wounds, excrescent growth of flesh such as piles etc., indicate the operative measure of excision.\n\nLeprous lesions and other skin diseases indicating scraping, should be scraped by the intelligent physician. Rheumatic conditions, tumors, pimples, circular red eruptions, various lesions of dermatosis and parts that have suffered injury and swelling indicate the procedure of scarification. Deep opening of the lumbar or the abdominal region indicates suturing. Thus the wise physicians have described the six varieties of operative procedures.\n\nThe suppurated wounds with narrow opening and capacious interior indicate compression.\n\nCommon pea, lentils, wheat and pigeon pea made into paste and unmixed with unctuous substances are recommended for compressing the above-said wounds [vrana].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "56-61",
+          "61-62"
+        ],
+        "wisdomlib": [
+          "56",
+          "57",
+          "58",
+          "59-60½",
+          "61",
+          "62"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 150
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v063-079",
+      "pada": null,
+      "verse_start": 63,
+      "verse_end": 79,
+      "verse_label": "63-79",
+      "section": "Various treatment modalities for pacification of ulcer",
+      "sanskrit": "शाल्मलीत्वग्बलामूलं तथा न्यग्रोधपल्लवाः ।\nन्यग्रोधादिकमुद्दिष्टं बलादिकमथापि वा ॥६३॥\nआलेपनं निर्वपणं तद्विद्यात्तैश्च सेचनम् ।\nसर्पिषा शतधौतेन पयसा मधुकाम्बुना ॥६४।\nनिर्वापयेत् सुशीतेन रक्तपित्तोत्तरान् व्रणान् ।६५।\nलम्बानि व्रणमांसानि प्रलिप्य मधुसर्पिषा ॥६५॥\nसन्दधीत समं वैद्यो बन्धनैश्चोपपादयेत् ।\nतान्समान्सुस्थिताञ्ज्ञात्वा फलिनीलोध्रकट्फलैः ॥६६॥\nसमङ्गाधातकीयुक्तैश्चूर्णितैरवचूर्णयेत् ।\nपञ्चवल्कलचूर्णैर्वा शुक्तिचूर्णसमायुतैः ॥६७॥\nधातकीलोध्रचूर्णैर्वा तथा रोहन्ति ते व्रणाः ।६८।\nअस्थिभग्नं च्युतं सन्धिं सन्दधीत समं पुनः ॥६८॥\nसमेन सममङ्गेन कृत्वाऽन्येन विचक्षणः ।\nस्थिरैः कवलिकाबन्धैः कुशिकाभिश्च संस्थितम् ॥६९॥\nपट्टैः प्रभूतसर्पिष्कैर्बध्नीयादचलं सुखम् ।\nअविदाहिभिरन्नैश्च पैष्टिकैस्तमुपाचरेत् ॥७०॥\nग्लानिर्हि न हिता तस्य सन्धिविश्लेषकारिका ।\nविच्युताभिहताङ्गानां विसर्पादीनुपद्रवान् ॥७१॥\nउपाचरेद्यथाकालं कालज्ञः स्वाच्चिकित्सितात् ।७२।\nशुष्का महारुजः स्तब्धा ये व्रणा मारुतोत्तराः ।\nस्वेद्याः सङ्करकल्पेन ते स्युः कृशरपायसैः ॥७२॥\nग्राम्यबैलाम्बुजानूपैर्वैशवारैश्च संस्कृतैः ।\nउत्कारिकाभिश्चोष्णाभिः सुखी स्याद्व्रणितस्तथा ॥७३॥\nसदाहा वेदनावन्तो ये व्रणा मारुतोत्तराः ।\nतेषामुमां तिलांश्चैव भृष्टान् पयसि निर्वृतान् ॥७४॥\nतेनैव पयसा पिष्ट्वा कुर्यादालेपनं भिषक् ।\nबला गुडूची मधुकं पृश्निपर्णी शतावरी ॥७५॥\nजीवन्ती शर्करा क्षीरं तैलं मत्स्यवसा घृतम् ।\nसंसिद्धा समधूच्छिष्टा शूलघ्नी स्नेहशर्करा ॥७६॥\nद्विपञ्चमूलक्वथितेनाम्भसा पयसाऽथवा ।\nसर्पिषा वा सतैलेन कोष्णेन परिषेचयेत् ॥७७॥\nयवचूर्णं समधुकं सतिलं सह सर्पिषा ।\nदद्यादालेपनं कोष्णं दाहशूलोपशान्तये ॥७८॥\nउपनाहश्च कर्तव्यः सतिलो मुद्गपायसः ।\nरुग्दाहयोः प्रशमनो व्रणेष्वेष विधिर्हितः ॥७९॥",
+      "transliteration": "śālmalītvagbalāmūlaṁ tathā nyagrōdhapallavāḥ।\nnyagrōdhādikamuddiṣṭaṁ balādikamathāpi vā॥63॥\nālēpanaṁ nirvapaṇaṁ tadvidyāttaiśca sēcanam।\nsarpiṣā śatadhautēna payasā madhukāmbunā॥64॥\nnirvāpayēt suśītēna raktapittōttarān vraṇān।65।\nlambāni vraṇamāṁsāni pralipya madhusarpiṣā॥65॥\nsandadhīta samaṁ vaidyō bandhanaiścōpapādayēt।\ntānsamānsusthitāñjñātvā phalinīlōdhrakaṭphalaiḥ॥66॥\nsamaṅgādhātakīyuktaiścūrṇitairavacūrṇayēt।\npañcavalkalacūrṇairvā śukticūrṇasamāyutaiḥ॥67॥\ndhātakīlōdhracūrṇairvā tathā rōhanti tē vraṇāḥ।68।\nasthibhagnaṁ cyutaṁ sandhiṁ sandadhīta samaṁ punaḥ॥68॥\nsamēna samamaṅgēna kr̥tvā'nyēna vicakṣaṇaḥ।\nsthiraiḥ kavalikābandhaiḥ kuśikābhiśca saṁsthitam॥69॥\npaṭṭaiḥ prabhūtasarpiṣkairbadhnīyādacalaṁ sukham।\navidāhibhirannaiśca paiṣṭikaistamupācarēt॥70॥\nglānirhi na hitā tasya sandhiviślēṣakārikā।\nvicyutābhihatāṅgānāṁ visarpādīnupadravān॥71॥\nupācarēdyathākālaṁ kālajñaḥ svāccikitsitāt।72।\nśuṣkā mahārujaḥ stabdhā yē vraṇā mārutōttarāḥ।\nsvēdyāḥ saṅkarakalpēna tē syuḥ kr̥śarapāyasaiḥ॥72॥\ngrāmyabailāmbujānūpairvaiśavāraiśca saṁskr̥taiḥ।\nutkārikābhiścōṣṇābhiḥ sukhī syādvraṇitastathā॥73॥\nsadāhā vēdanāvantō yē vraṇā mārutōttarāḥ।\ntēṣāmumāṁ tilāṁścaiva bhr̥ṣṭān payasi nirvr̥tān॥74॥\ntēnaiva payasā piṣṭvā kuryādālēpanaṁ bhiṣak।\nbalā guḍūcī madhukaṁ pr̥śniparṇī śatāvarī॥75॥\njīvantī śarkarā kṣīraṁ tailaṁ matsyavasā ghr̥tam।\nsaṁsiddhā samadhūcchiṣṭā śūlaghnī snēhaśarkarā॥76॥\ndvipañcamūlakvathitēnāmbhasā payasā'thavā ।\nsarpiṣā vā satailēna kōṣṇēna pariṣēcayēt॥77॥\nyavacūrṇaṁ samadhukaṁ satilaṁ saha sarpiṣā।\ndadyādālēpanaṁ kōṣṇaṁ dāhaśūlōpaśāntayē॥78॥\nupanāhaśca kartavyaḥ satilō mudgapāyasaḥ।\nrugdāhayōḥ praśamanō vraṇēṣvēṣa vidhirhitaḥ॥79॥",
+      "transliteration_generated": false,
+      "english": "Bark of shalmali (Salmalia malabarica Schott), bala (Sida cordifolia) root, tender leaves of nyagrodha - this group (of drugs) known as nyagrodhadi or baladi acts as cooling agent applied as paste and sprinkling. Wounds predominant in raktapitta should be cooled by applying very cold ghee washed hundred times, milk or decoction of madhuka (Madhuka indica).\n\nChronic wound should be pasted with honey and ghee there after bandaged leads to evenly union.When they are evenly set, powder of priyangu (Callicarpa macrophylla Vahl.), lodhra (Symplocos racemosa Roxb.), katphala (Myrica esculenta Buch-Ham.), lajjalu (Mimosa pudica Linn.) and dhataki (Woodfordia fruticosa Kurz.) should be applied thereon or the powder of panchavalkala mixed with that of sukti bhasma (pearl ash) or the powder of dhataki and lodhra should be applied.\nApplication of above measures leads to proper wounds healing.\n\nFractured bone and dislocated joints should be set correctly comparing with its counterpart. Setting with firm pad-bandages and splints, it should be immobilized without any discomfort by binding with cloth pieces dipped in plenty of ghee. The patient should be kept on non-burning foods (avidahi) made of flour. Such patients should not resort to physical exercise which may cause dislocation of joint. The physician, according to time, should treat the complications such as erysipelas etc in fracture and dislocation of bone.\n\nWounds which are dry, intensely painful, stiffened and predominant in vata should be fomented by bolus fomentation with krishara and payasa (a type of dietary preparation). Similarly, they should be fomented with seasoned vesavara made of the meat of domestic, burrow-dwellers, aquatic or marshy animals or hot utkarika. Thus the patient gets relief. If the wounds predominant in vata have burning sensation and pain, they should be pasted upon with linseed and sesamum seeds roasted, then dipped in milk and again pounded with the same milk. Bala (Sida cordifolia Linn.), guduchi (Tinospora cordifolia), madhuka (Glycyrrhiza glabra Linn.), prishnaparni (Uraria picta Desv), shatavari (Asparagus racemosus Willd), jivanti (Leptadenia reticulate W. & A.), sugar, milk, oil, fish fat, ghee cooked with beeswax is known as sneha sarkara, it relieves pain.The wound should be sprinkled with warm decoction of two panchamula (ie.dashamula), milk and ghee with oil.\nBarley powder (Hordeum vulgare Linn.), madhuka (Glycyrrhiza glabra Linn.) and tila mixed with ghee should be applied as warm paste for alleviating burning sensation and pain. Payasa prepared of mudga (Phaseolus radiates Linn.) mixed with tila should be applied as poultice to pacify pain and burning sensation. These management principles are beneficial in wounds.",
+      "english_source": "carakaonline",
+      "english_alt": "The bark of the silk-cotton tree, the roots of sida and the sprouts of banyan, or the banyan group of drugs or the sida group of drugs-these, used as applications, are refrigerants; and affusions with these drugs have similar action,\n\nThe wounds [vrana], associated with hemothermia, should be soothed by affusion with the Hundred times washed Ghee or with very cold milk or with very cold liquorice-water.\n\nIf there are loosely hanging bits of flesh in the wounds, they should be painted with ghee and honey and replaced properly; and then the physician should bandage the wound.\n\nWhen they are replaced properly, the wound should be dusted with the powders of perfumed cherry, lodh, box-myrtle and madder and fulsee flowers.\n\nThe wounds [vrana] heal similarly with the use of the powders of the pentad of milky trees, mixed with the powder of pearl-oyster shell; or, with the use of the powder of fulsee flowers and lodh also the wounds get healed.\n\nThe fractured bone or dislocated joint should be set right by the skilled physician, on a par with its parallel limb of the body.\n\nWhen it is fixed in proper position, it should be bandaged with cotton, splints and cloth and then bandaged with cloth well-soaked in ghee in such a way that the part is immovable and comfortable.\n\nThe patient should then be given non-irritant pastry-articles of diet while any kind of exertion which disturbs the joined part is not good\n\nIf the dislocated or injured part is complicated by acute spreading affections, the physician, expert in the knowledge of the various stages of treatment, should do the treatment of that particular condition as required at that stage.\n\nIf the wounds [vrana] with the predominance of Vata-provocation are dry, excessively painful and indurated, they should be given mixed sudation treatment by means of hot poultices prepared from the fleshes of domestic, terricolous, aquatic and wet-land animals, till the patient get a relief.\n\nIf in wounds with predominance of Vata-provocation, there is burning and pain, they should be treated by the physician, with applications prepared by soaking fried linseed and til in milk and rubbing them with the same milk.\n\nThe unctuous sugar-preparation made of sida, guduch, liquorice, painted leaved uraria, climbing asparagus, cork swallow wort, sugar, milk, oil, fat of fish, ghee and bee's wax, is curative of piercing pain in the wound. The wound should be affused with genially warm water, milk or ghee-cum oil prepared with decaradices.\n\nTo alleviate burning and pricking pain, the wound should be anointed with the warm application prepared of powdered barley, liquorice and til mixed with ghee.\n\nTo soothe pain and burning, the poultice of til, mixed with the milk-pudding, prepared of green gram should be applied. This is the line of treatment laid down as beneficial in wounds [vrana].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "63-65",
+          "65-68",
+          "68-72",
+          "72-79"
+        ],
+        "wisdomlib": [
+          "63",
+          "64",
+          "65",
+          "66-66½",
+          "67-67½",
+          "68-68½",
+          "69-69½",
+          "70-70½",
+          "71-71½",
+          "72-73",
+          "74-74½",
+          "75-77",
+          "78",
+          "79"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "63-631",
+          "note": "half-verse mark garbled on the website; read as a single verse"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "64-641",
+          "note": "half-verse mark garbled on the website; read as a single verse"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "65-651",
+          "note": "half-verse mark garbled on the website; read as a single verse"
+        }
+      ],
+      "word_count": 413
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v080-082",
+      "pada": null,
+      "verse_start": 80,
+      "verse_end": 82,
+      "verse_label": "80-82",
+      "section": "Eshana (Probing)",
+      "sanskrit": "सूक्ष्मानना बहुस्रावाः कोषवन्तश्च ये व्रणाः ।\nन च मर्माश्रितास्तेषामेषणं हितमुच्यते ॥८०॥\nद्विविधामेषणीं विद्यान्मृद्वीं च कठिनामपि ।\nऔद्भिदैर्मृदुभिर्नालैर्लोहानां वा शलाकया ॥८१॥\nगम्भीरे मांसले देशे पाट्यं लौहशलाकया ।\nएष्यं विद्याद्व्रणं नालैर्विपरीतमतो भिषक् ॥८२॥",
+      "transliteration": "sūkṣmānanā bahusrāvāḥ kōṣavantaśca yē vraṇāḥ।\nna ca marmāśritāstēṣāmēṣaṇaṁ hitamucyatē॥80॥\ndvividhāmēṣaṇīṁ vidyānmr̥dvīṁ ca kaṭhināmapi।\naudbhidairmr̥dubhirnālairlōhānāṁ vā śalākayā॥81॥\ngambhīrē māṁsalē dēśē pāṭyaṁ lauhaśalākayā।\nēṣyaṁ vidyādvraṇaṁ nālairviparītamatō bhiṣak॥82॥",
+      "transliteration_generated": false,
+      "english": "In case of wounds with narrow opening, profuse discharge and pouch and not situated in vital parts, probing is beneficial. Probe is of two types - soft and hard, the former is made of soft stalks of plants and the latter of iron (metallic) rods. In deep and muscular parts iron rods preferred while in other parts plant stalks should be used for probing.",
+      "english_source": "carakaonline",
+      "english_alt": "Probing is beneficial in wounds having narrow mouths, excessive discharge, capacious interior and not located in the vital regions.\n\nThere are two types of probes (1) soft and (2) hard. The soft probe is made of stalks of herbs and the hard one is made of metal rod.\n\nIf the wound is on a fleshy part and deep-seated, it should be probed with a metallic director, and in the opposite condition the physician may use the stalk of herbs, as a probe.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "80-82"
+        ],
+        "wisdomlib": [
+          "80",
+          "81",
+          "82"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 64
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v083-085",
+      "pada": null,
+      "verse_start": 83,
+      "verse_end": 85,
+      "verse_label": "83-85",
+      "section": "Vrana shodhana (local purification of ulcers)",
+      "sanskrit": "पूतिगन्धान् विवर्णांश्च बहुस्रावान्महारुजः ।\nव्रणानशुद्धान् विज्ञाय शोधनैः समुपाचरेत् ॥८३॥\nत्रिफला खदिरो दार्वी न्यग्रोधादिर्बला कुशः ।\nनिम्बकोलकपत्राणि कषायाः शोधना मताः ॥८४॥\nतिलकल्कः सलवणो द्वे हरिद्रे त्रिवृद्धृतम् ।\nमधुकं निम्बपत्राणि प्रलेपो व्रणशोधनः ॥८५॥",
+      "transliteration": "pūtigandhān vivarṇāṁśca bahusrāvānmahārujaḥ।\nvraṇānaśuddhān vijñāya śōdhanaiḥ samupācarēt॥83॥\ntriphalā khadirō dārvī nyagrōdhādirbalā kuśaḥ।\nnimbakōlakapatrāṇi kaṣāyāḥ śōdhanā matāḥ॥84॥\ntilakalkaḥ salavaṇō dvē haridrē trivr̥ddhr̥tam।\nmadhukaṁ nimbapatrāṇi pralēpō vraṇaśōdhanaḥ॥85॥",
+      "transliteration_generated": false,
+      "english": "Wounds with foul odor, abnormal color, profuse discharge and intense pain should be known as dushta vrana (unclean) and as such wounds should be treated with cleansing agents. Decoctions of triphala, khadira (Acasia catechu Willd), daruharidra (Berberis aristata DC), nyagrodhadi group, bala (Sida cordifolia Linn.), kusa (Desmostachya bipinnata Stapf.), leaves of nimba (Azadirachta indica A. Juss) and badara (Zizyphus jujube Lam.) are regarded as cleansing drugs. Tila paste, salt, haridra (Curcuma longa Linn.), daruharidra (Berberis aristata DC), trivrit (Operculina turpethum Linn.) ghrita, madhuka, nimba leaves - this formulation is said as wound cleanser.",
+      "english_source": "carakaonline",
+      "english_alt": "The wounds [vrana] having foul smell, discoloration, excessive discharge and pain should be known to be unhealthy and they should be treated with purificatory measures.\n\nThe decoctions of the three myrobalans, catechu, Indian berberry, drugs of the banyan group, heartleaved sida, sacrificial grass, neem and the leaves of jujube are said to be purifying agents.\n\nThe unguent made with the paste of til mixed with salt, turmeric and Indian berberry, turpeth, ghee, liquorice and leaves of neem is a purifier of wounds.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "83-85"
+        ],
+        "wisdomlib": [
+          "83",
+          "84",
+          "85"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 93
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v086-094",
+      "pada": null,
+      "verse_start": 86,
+      "verse_end": 94,
+      "verse_label": "86-94",
+      "section": "Ropana (healing) of ulcer",
+      "sanskrit": "नातिरक्तो नातिपाण्डुर्नातिश्यावो न चातिरुक् ।\nन चोत्सन्नो न चोत्सङ्गी शुद्धो रोप्यः परं व्रणः ॥८६॥\nन्यग्रोधोदुम्बराश्वत्थकदम्बप्लक्षवेतसाः ।\nकरवीरार्ककुटजाः कषाया व्रणरोपणाः ॥८७॥\nचन्दनं पद्मकिञ्जल्कं दार्वीत्वङ्नीलमुत्पलम् ।\nमेदे मूर्वा समङ्गा च यष्ट्याह्वं व्रणरोपणम् ॥८८॥\nप्रपौण्डरीकं जीवन्ती गोजिह्वा धातकी बला ।\nरोपणं सतिलं दद्यात् प्रलेपं सघृतं व्रणे ॥८९॥\nकम्पिल्लकं विडङ्गानि वत्सकं त्रिफलां बलाम् ।\nपटोलं पिचुमर्दं च लोध्रं मुस्तं प्रियङ्गुकम् ॥९०॥\nखदिरं धातकीं सर्जमेलामगुरुचन्दने ।\nपिष्ट्वा साध्यं भवेत्तैलं तत् परं व्रणरोपणम् ॥९१॥\nप्रपौण्डरीकं मधुकं काकोल्यौ द्वे च चन्दने ।\nसिद्धमेतैः समैस्तैलं परं स्याद्व्रणरोपणम् ॥९२॥\nदूर्वास्वरससिद्धं वा तैलं कम्पिल्लकेन वा ।\nदार्वीत्वचश्च कल्केन प्रधानं व्रणरोपणम् ॥९३॥\nयेनैव विधिना तैलं घृतं तेनैव साधयेत् ।\nरक्तपित्तोत्तरं दृष्ट्वा रोपणीयं व्रणं भिषक् ॥९४।",
+      "transliteration": "nātiraktō nātipāṇḍurnātiśyāvō na cātiruk।\nna cōtsannō na cōtsaṅgī śuddhō rōpyaḥ paraṁ vraṇaḥ॥86॥\nnyagrōdhōdumbarāśvatthakadambaplakṣavētasāḥ।\nkaravīrārkakuṭajāḥ kaṣāyā vraṇarōpaṇāḥ॥87॥\ncandanaṁ padmakiñjalkaṁ dārvītvaṅnīlamutpalam।\nmēdē mūrvā samaṅgā ca yaṣṭyāhvaṁ vraṇarōpaṇam॥88॥\nprapauṇḍarīkaṁ jīvantī gōjihvā dhātakī balā।\nrōpaṇaṁ satilaṁ dadyāt pralēpaṁ saghr̥taṁ vraṇē॥89॥\nkampillakaṁ viḍaṅgāni vatsakaṁ triphalāṁ balām।\npaṭōlaṁ picumardaṁ ca lōdhraṁ mustaṁ priyaṅgukam॥90॥\nkhadiraṁ dhātakīṁ sarjamēlāmagurucandanē।\npiṣṭvā sādhyaṁ bhavēttailaṁ tat paraṁ vraṇarōpaṇam॥91॥\nprapauṇḍarīkaṁ madhukaṁ kākōlyau dvē ca candanē।\nsiddhamētaiḥ samaistailaṁ paraṁ syādvraṇarōpaṇam॥92॥\ndūrvāsvarasasiddhaṁ vā tailaṁ kampillakēna vā।\ndārvītvacaśca kalkēna pradhānaṁ vraṇarōpaṇam॥93॥\nyēnaiva vidhinā tailaṁ ghr̥taṁ tēnaiva sādhayēt।\nraktapittōttaraṁ dr̥ṣṭvā rōpaṇīyaṁ vraṇaṁ bhiṣak॥94॥",
+      "transliteration_generated": false,
+      "english": "Those ulcers, are not very red, pale, blackish, painful, elevated and protruded should be known as clean and appeals healing process. Decoction of nyagrodha, udumbara, asvattha, kadamba, plaksha, vetasa, karavira (Nerium indicum Mill.), arka (Calotropis procera R. Br.) and kutaja (Holarrhena antidysentrica Linn.) are wound healing. Chandana (Santalum album Linn.), lotus stamens, daruharidra bark, blue water lily, meda (Polygonatum airrhifolium Royle), mahameda (Polygonatum airrhifolium Royle), murva (Marsdenia tenacissima W. & A.), lajjalu (Mimosa pudica Linn.) and madhuyasti- this formulation is wound healer. Prapaundarika, jivanti, gojihva (Onosma bracteatum Wall.), dhataki, bala and sesamum should be applied as paste with ghee for wound healing. Kampillaka (Mallotus philippinensis Muell Arg), vidanga (Embelia ribes Burm), kutaja, triphala, bala, patola (Trichosanthes dioica Roxb.), nimba, musta (Cyperus rotundus Linn.), priyangu, khadira, dhataki, sarja, ela (Elleteria cardamomum Maton.), aguru (Aquilaria agallocha Roxb.) and chandana are pounded together and oil is extracted. This oil is used as ulcer healing agent.\nSimilarly, oil prepared with equal quantity of prapaundarika, mahuka, kakoli (Roscoca procera Wall.), kshirakakoli (Roscoca procera Wall.), chandana and rakta chandana (Pterocarpus santalinus Linn.) is an excellent ulcer healing agent. Oil cooked with durva juice or kampillaka or paste of daruharidra bark is an important ulcer healer. By the above method ghrita should be prepared and used for healing, ulcers predominant in rakta and pitta.",
+      "english_source": "carakaonline",
+      "english_alt": "The wound which is not very red, not very pale, not very dark-red, not very painful nor much elevated, nor having thick edges etc., is considered a healthy wound and should he treated with healing agents.\n\nDecoctions of banyan, gular fig, holy fig, cadamba, yellow berried fig, country willow, oleander, mudar and kurchi are healing agents.\n\nSandal wood, lotus filaments, bark of Indian berberry, cinnamon, blue water-lily, the two Medas, trilobed virgins bower, Indian madder and liquorice are also healing agents in ulcers.\n\nThe unguent prepared of rhizomes of lotus, cork, swallow wort, elephant foot, fulsee flowers, heartleaved sida, til and ghee should be applied for promoting the healing of wounds [vrana].\n\nThe medicated oil, prepared of the paste of kamala, embelia, kurchi, the three myrobalans, heart-leaved sida, wild snake-gourd, neem, lodh, nutgrass,-perfumed cherry, catechu, fulsee flowers, sal, cardamom, eaglewood and sandalwood is an excellent promoter of the healing of wounds [vrana].\n\nThe medicated oil, prepared of equal quantities of rhizomes of lotus, liquorice, Kakoli [kākolī], Kshirakakoli [kṣīrakākolī] and the two varieties of sandal wood, is an excellent promoter of the healing of wounds.\n\nThe medicated oils prepared of the juice of scutch grass, of kamala or the paste of the bark of Indian berberry, are excellent promoters of healing in ulcers.\n\nRecognising the wound to be associated with the hemothermic condition, the medicated ghee prepared in the same way as the medicated oil described above, should be used for healing purposes",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "86-94"
+        ],
+        "wisdomlib": [
+          "86",
+          "87",
+          "88",
+          "89",
+          "90-91",
+          "92",
+          "93",
+          "94"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 217
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v095-096",
+      "pada": null,
+      "verse_start": 95,
+      "verse_end": 96,
+      "verse_label": "95-96",
+      "section": "Patta bandhana (bandage)",
+      "sanskrit": "कदम्बार्जुननिम्बानां पाटल्याः पिप्पलस्य च ।\nव्रणप्रच्छादने विद्वान् पत्राण्यर्कस्य चादिशेत् ॥९५॥\nवार्क्षोऽथवाऽऽजिनः क्षौमः पट्टो व्रणहितः स्मृतः ।\nबन्धश्च द्विविधः शस्तो व्रणानां सव्यदक्षिणः ॥९६॥",
+      "transliteration": "kadambārjunanimbānāṁ pāṭalyāḥ pippalasya ca।\nvraṇapracchādanē vidvān patrāṇyarkasya cādiśēt॥95॥\nvārkṣō'thavājinaḥ kṣaumaḥ paṭṭō vraṇahitaḥ smr̥taḥ।\nbandhaśca dvividhaḥ śastō vraṇānāṁ savyadakṣiṇaḥ॥96॥",
+      "transliteration_generated": false,
+      "english": "For covering the wound, leaves of kadamba, arjuna, nimba, patala (Stereospermum suaveolens DC.), pippala (Ficus religiosa Linn.) and arka should be used. Bandage made of plant bark, deer hide or flaxen cloth is used in wounds. Bandaging of wounds are of two types i.e, It can be started either from left or right side.",
+      "english_source": "carakaonline",
+      "english_alt": "The leaves of cadamba, arjun, neem, trumpet flower, holy fig or mudar are recommended for use in covering the wounds.\n\nThe bandages made of plantfibre, skin of animals and silk-cloth are considered good in wounds. Two methods of bandaging are recommended; one from left to right and the other from right to left.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "95-96"
+        ],
+        "wisdomlib": [
+          "95",
+          "96"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 54
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v097-098",
+      "pada": null,
+      "verse_start": 97,
+      "verse_end": 98,
+      "verse_label": "97-98",
+      "section": "Contraindications",
+      "sanskrit": "लवणाम्लकटूष्णानि विदाहीनि गुरूणि च ।\nवर्जयेदन्नपानानि व्रणी मैथुनमेव च ॥९७॥\nनातिशीतगुरुस्निग्धमविदाहि यथाव्रणम् ।\nअन्नपानं व्रणहितं हितं चास्वपनं दिवा ॥९८॥",
+      "transliteration": "lavaṇāmlakaṭūṣṇāni vidāhīni gurūṇi ca।\nvarjayēdannapānāni vraṇī maithunamēva ca॥97॥\nnātiśītagurusnigdhamavidāhi yathāvraṇam।\nannapānaṁ vraṇahitaṁ hitaṁ cāsvapanaṁ divā॥98॥",
+      "transliteration_generated": false,
+      "english": "Patients of ulcer should abstain from salt, sour, pungent, hot, burning and heavy food and drinks and also sexual intercourse. Food and drinks that are not too cold, heavy and fatty, non-burning, according to the nature of ulcer are beneficial, while day-sleep is not suitable in these patient.",
+      "english_source": "carakaonline",
+      "english_alt": "The persons suffering from wounds should avoid salty, acid, pungent, hot, irritant and heavy eats and drinks and the sex-act.\n\nAccording to the condition of the wound, eats and drinks which are not very cold, heavy, unctuous and irritant as well as avoidance of day sleep are beneficial.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "97-98"
+        ],
+        "wisdomlib": [
+          "97",
+          "98"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 48
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v099-100",
+      "pada": null,
+      "verse_start": 99,
+      "verse_end": 100,
+      "verse_label": "99-100",
+      "section": "Suitable food and medicines",
+      "sanskrit": "स्तन्यानि जीवनीयानि बृंहणीयानि यानि च ।\nउत्सादनार्थं निम्नानां व्रणानां तानि कल्पयेत् ॥९९॥\nभूर्जग्रन्थ्यश्मकासीसमधोभागानि गुग्गुलुः ।\nव्रणावसादनं तद्वत् कलविङ्ककपोतविट् ॥१००॥",
+      "transliteration": "stanyāni jīvanīyāni br̥ṁhaṇīyāni yāni ca।\nutsādanārthaṁ nimnānāṁ vraṇānāṁ tāni kalpayēt॥99॥\nbhūrjagranthyaśmakāsīsamadhōbhāgāni gugguluḥ।\nvraṇāvasādanaṁ tadvat kalaviṅkakapōtaviṭ॥100॥",
+      "transliteration_generated": false,
+      "english": "For raising the depressed wounds galactogogues (stanyajanana), vitalizers (jeevaniya) and bulk promotives (brinhaniya) drugs should be applied. Similarly, bhurjagranthi (nodes in the tree of Butea utilis), asmakasisa (copper sulphate), purgatives, guggulu and excrement of sparrow and pigeon should be used for depressing the wounds.",
+      "english_source": "carakaonline",
+      "english_alt": "In depressed ulcers, drugs of the 'galactagogue', 'life-promoter' and 'roborant' groups should be used for stimulating the elevation of the depressed wound.\n\nIn the case of excessive granulation, nodes of birch tree, crystals of vitriol, purgative drugs, gum guggul and droppings of house-sparrows and pigeons should be used for the depression of the wound.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "99-100"
+        ],
+        "wisdomlib": [
+          "99",
+          "100"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v101-106",
+      "pada": null,
+      "verse_start": 101,
+      "verse_end": 106,
+      "verse_label": "101-106",
+      "section": "Indications and contraindications of agni karma (cauterization)",
+      "sanskrit": "रुधिरेऽतिप्रवृत्ते तु च्छिन्ने च्छेद्येऽधिमांसके ।\nकफग्रन्थिषु गण्डेषु वातस्तम्भानिलार्तिषु ॥१०१॥\nगूढपूयलसीकेषु गम्भीरेषु स्थिरेषु च ।\nकलाप्तेषु चाङ्गदेशेषु कर्माग्नेः सम्प्रशस्यते ॥१०२॥\nमधूच्छिष्टेन तैलेन मज्जक्षौद्रवसाघृतैः ।\nतप्तैर्वा विविधैर्लोहैर्दहेद्दाहविशेषवित् ॥१०३॥\nरूक्षाणां सुकुमाराणां गम्भीरान्मारुतोत्तरान् ।\nदहेत् स्नेहमधूच्छिष्टैर्लोहैः क्षौद्रैस्ततोऽन्यथा ॥१०४॥\nबालदुर्बलवृद्धानां गर्भिण्या रक्तपित्तिनाम् ।\nतृष्णाज्वरपरीतानामबलानां विषादिनाम् ॥१०५॥\nनाग्निकर्मोपदेष्टव्यं स्नायुमर्मव्रणेषु च ।\nसविषेषु च शल्येषु नेत्रकुष्ठव्रणेषु च ॥१०६॥",
+      "transliteration": "rudhirē'tipravr̥ttē tu cchinnē cchēdyē'dhimāṁsakē।\nkaphagranthiṣu gaṇḍēṣu vātastambhānilārtiṣu॥101॥\ngūḍhapūyalasīkēṣu gambhīrēṣu sthirēṣu ca।\nkl̥ptēṣu cāṅgadēśēṣu karmāgnēḥ sampraśasyatē॥102॥\nmadhūcchiṣṭēna tailēna majjakṣaudravasāghr̥taiḥ।\ntaptairvā vividhairlōhairdahēddāhaviśēṣavit॥103॥\nrūkṣāṇāṁ sukumārāṇāṁ gambhīrānmārutōttarān।\ndahēt snēhamadhūcchiṣṭairlōhaiḥ kṣaudraistatō'nyathā॥104॥\nbāladurbalavr̥ddhānāṁ garbhiṇyā raktapittinām।\ntr̥ṣṇājvaraparītānāmabalānāṁ viṣādinām॥105॥\nnāgnikarmōpadēṣṭavyaṁ snāyumarmavraṇēṣu ca।\nsaviṣēṣu ca śalyēṣu nētrakuṣṭhavraṇēṣu ca॥106॥",
+      "transliteration_generated": false,
+      "english": "Excessive hemorrhage after excision, excisable growths, kaphaja nodules, glands, stiffness and disorders due to vata, wounds with hidden pus and lymph, deep and firm; and after amputation of body part, cauterization is prescribed. The expert in cauterization should cauterize the spot with beeswax, oil, marrow, honey, muscle-fat, ghrita or various heated metallic sticks. Wounds deep and predominant in vata and in patients rough and delicate should be cauterized with fat or beeswax otherwise with iron stick or honey. Cauterization should not be applied in children, debilitated, old persons, pregnant women, those suffering from internal hemorrhage, thirst, fever, weak and poisoned persons and in wounds situated at ligaments and vital parts, poisoned, foreign body, ophthalmic and leprotic wounds.",
+      "english_source": "carakaonline",
+      "english_alt": "Cauterization procedure is recommended in conditions of excessive hemorrhage after excision of the excrescent growth of flesh, as also in tumors of the Kapha-type, [? adenoncus?], rigidity and pain due to Vata, deep seated discharge of pus and serum, fixed and deep seated regions of the body and in cases where any part is cut.\n\nThe physician, expert in cauterization, may cauterize it with heated bee's wax, oil, bone marrow, honey, fat or ghee or with various heated metallic instruments.\n\nPersons whose constitutions are dehydrated and who suffer from deep-seated lesions with predominance of Vata-provocation, should be cauterized with unctuous substances and bee's wax and in other conditions with metallic instruments.\n\nCauterization with heat is contra indicated in children debilitated and aged persons, pregnant women, patients with hemothermia, persons overcome with thirst and fever, weak persons and in those suffering from grief and lesions situated in the sinews and vital regions and poisonous wounds [vrana] and those pierced with foreign bodies, as well as those with lesions of the eye and dermatosis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "101-106"
+        ],
+        "wisdomlib": [
+          "101-102",
+          "103",
+          "104",
+          "105-106"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 117
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v107-112",
+      "pada": null,
+      "verse_start": 107,
+      "verse_end": 112,
+      "verse_label": "107-112",
+      "section": "Kshara karma (application of alkali) and dhupana(fumigation)",
+      "sanskrit": "रोगदोषबलापेक्षी मात्राकालाग्निकोविदः ।\nशस्त्रकर्माग्निकृत्येषु क्षारमप्यवचारयेत् ॥१०७॥\nकठिनत्वं व्रणा यान्ति गन्धैः सारैश्च धूपिताः ।\nसर्पिर्मज्जवसाधूपैः शैथिल्यं यान्ति हि व्रणाः ॥१०८॥\nरुजः स्रावाश्च गन्धाश्च कृमयश्च व्रणाश्रिताः ।\nशैथिल्यं मार्दवं चापि धूपनेनोपशाम्यति ॥१०९॥\nलोध्रन्यग्रोधशुङ्गानि खदिरस्त्रिफला घृतम् ।\nप्रलेपो व्रणशैथिल्यसौकुमार्यप्रसाधनः ॥११०॥\nसरुजः कठिनाः स्तब्धा निरास्रावाश्च ये व्रणाः ।\nयवचूर्णैः ससर्पिष्कैर्बहुशस्तान् प्रलेपयेत् ॥१११॥\nमुद्गषष्टिकशालीनां पायसैर्वा यथाक्रमम् ।\nसघृतैर्जीवनीयैर्वा तर्पयेत्तानभीक्ष्णशः ॥११२॥",
+      "transliteration": "rōgadōṣabalāpēkṣī mātrākālāgnikōvidaḥ।\nśastrakarmāgnikr̥tyēṣu kṣāramapyavacārayēt॥107॥\nkaṭhinatvaṁ vraṇā yānti gandhaiḥ sāraiśca dhūpitāḥ।\nsarpirmajjavasādhūpaiḥ śaithilyaṁ yānti hi vraṇāḥ॥108॥\nrujaḥ srāvāśca gandhāśca kr̥mayaśca vraṇāśritāḥ।\nśaithilyaṁ mārdavaṁ cāpi dhūpanēnōpaśāmyati॥109॥\nlōdhranyagrōdhaśuṅgāni khadirastriphalā ghr̥tam।\npralēpō vraṇaśaithilyasaukumāryaprasādhanaḥ॥110॥\nsarujaḥ kaṭhināḥ stabdhā nirāsrāvāśca yē vraṇāḥ।\nyavacūrṇaiḥ sasarpiṣkairbahuśastān pralēpayēt॥111॥\nmudgaṣaṣṭikaśālīnāṁ pāyasairvā yathākramam।\nsaghr̥tairjīvanīyairvā tarpayēttānabhīkṣṇaśaḥ॥112॥",
+      "transliteration_generated": false,
+      "english": "The physician conversant with dose, time and agni (heat) may apply alkali in cases amenable to surgical treatment and cauterization according to severity of disease and morbidity. Wounds attain hardness by being fumigated with aromatic substances and heartwood. The wounds get softened if fumigated with ghrita, marrow or muscle-fat. Through fumigation pain, discharges, odors, maggots, hardness and softness of wounds are removed. Lodhra, leaf-buds of nyagrodha, khadira, triphala and ghrita - this combination used as paste provides looseness and softness in wounds. The wounds which are painful, hard, stiff and without discharge should be pasted frequently with barley powder mixed with ghrita. Wounds may be saturated by applying frequently the paste of payasa (cereals cooked with milk) made of mudga, shashtika and shali rice or jivaniya drugs mixed with ghrita.",
+      "english_source": "carakaonline",
+      "english_alt": "The specialist in cauterization, versed in pathology and in the science of dosage and the line of treatment, should make use of even caustic alkali in place of operative treatment or thermic cauterization.\n\nThe wounds [vrana] become hard by fumigation with fragrant drugs aud pith; and they become soft by fumigation with ghee, bone-marrow and fat.\n\nPain, discharge, odor, parasites infesting wounds and softness and hardness in wounds, are cured by fumigation.\n\nThe unguent prepared of lodh, sprouts of banyan, catechu, the three myrobalans and ghee is curative of the looseness and softness of wounds.\n\nThe wounds [vrana] which are painful, hard, indurated and nondischarging should be anointed often and often with the powder of barley mixed with ghee.\n\nOr they should be given applications of gruels of green gram, Shashtika rice and Shali rice successively or they should be tended repeatedly with nourishing preparations of the life-promoter group of drugs mixed with ghee.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "107-112"
+        ],
+        "wisdomlib": [
+          "107",
+          "108",
+          "109",
+          "110",
+          "111",
+          "112"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "107-112",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 130
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v113-119",
+      "pada": null,
+      "verse_start": 113,
+      "verse_end": 119,
+      "verse_label": "113-119",
+      "section": "External applications",
+      "sanskrit": "ककुभोदुम्बराश्वत्थलोध्रजाम्बवकट्फलैः ।\nत्वचमाश्वेव गृह्णन्ति त्वक्चूर्णैश्चूर्णिता व्रणाः ॥११३॥\nमनःशिलैला मञ्जिष्ठा लाक्षा च रजनीद्वयम् ।\nप्रलेपः सघृतक्षौद्रस्त्वग्विशुद्धिकरः परः ॥११४॥\nअयोरजः सकासीसं त्रिफलाकुसुमानि च ।\nकरोति लेपः कृष्णत्वं सद्य एव नवत्वचि ॥११५॥\nकालीयकनताम्रास्थिहेमकान्तारसोत्तमैः ।\nलेपः सगोमयरसः सवर्णीकरणः परः ॥११६॥\nध्यामकाश्वत्थनिचुलमूलं लाक्षा सगैरिका ।\nसहेमश्चामृतासङ्गः कासीसं चेति वर्णकृत् ॥११७॥\nचतुष्पदानां त्वग्लोमखुरशृङ्गास्थिभस्मना ।\nतैलाक्ता चूर्णिता भूमिर्भवेल्लोमवती पुनः ॥११८॥\nषोडशोपद्रवा ये च व्रणानां परिकीर्तिताः ।\nतेषां चिकित्सा निर्दिष्टा यथास्वं स्वे चिकित्सिते ॥११९॥",
+      "transliteration": "kakubhōdumbarāśvatthalōdhrajāmbavakaṭphalaiḥ।\ntvacamāśvēva gr̥hṇanti tvakcūrṇaiścūrṇitā vraṇāḥ॥113॥\nmanaḥśilailā mañjiṣṭhā lākṣā ca rajanīdvayam।\npralēpaḥ saghr̥takṣaudrastvagviśuddhikaraḥ paraḥ॥114॥\nayōrajaḥ sakāsīsaṁ triphalākusumāni ca।\nkarōti lēpaḥ kr̥ṣṇatvaṁ sadya ēva navatvaci॥115॥\nkālīyakanatāmrāsthihēmakāntārasōttamaiḥ ।\nlēpaḥ sagōmayarasaḥ savarṇīkaraṇaḥ paraḥ॥116॥\ndhyāmakāśvatthaniculamūlaṁ lākṣā sagairikā।\nsahēmaścāmr̥tāsaṅgaḥ kāsīsaṁ cēti varṇakr̥t॥117॥\ncatuṣpadānāṁ tvaglōmakhuraśr̥ṅgāsthibhasmanā।\ntailāktā cūrṇitā bhūmirbhavēllōmavatī punaḥ॥118॥\nṣōḍaśōpadravā yē ca vraṇānāṁ parikīrtitāḥ।\ntēṣāṁ cikitsā nirdiṣṭā yathāsvaṁ svē cikitsitē॥119॥",
+      "transliteration_generated": false,
+      "english": "By dusting the wounds with the powders of barks of kakubha (Termalia arjuna), udumbara, asvattha, lodhra (Symplocos racemosa Roxb), jambu (Eugenia jambolana Lam) and katphala (Myrica esculenta Buch-Ham) they heals the skin quickly.\nManashila (Realgar), manjishtha, lac, haridra and daruharidra used as paste with ghee and honey is an excellent cleanser of skin.\nThe paste prepared by bhasmas of iron, kasisa and triphala (haritaki,vibhitaki and amalaki) flowers provide blackness in the newly formed skin quickly.\nKaliyaka (Jateorhiza palmata Miers), nata /tagara (Valeriana wallichii DC), mango seeds, nagakeshara, iron and triphala powder mixed with cow-dung juice make an excellent paste for reviving normal color in skin.\nRoots of dhyamaka, ashvattha and nichula (Barringtonia acutangula Linn), lac, gairic(red-ochre), nagakeshara and kasisa - These restore the natural colour of the skin.\nThe hairless spots are smeared with oil and dusting with the ash of skin, hair, hoof, horns and bone of quadrupeds, reproduces hairs.The treatment of sixteen complications of wounds has been mentioned in their respective contexts.",
+      "english_source": "carakaonline",
+      "english_alt": "Wounds [vrana] dusted with the powders of barks of arjun, gular fig, holy fig, lodh, jambul and box myrtle, soon promote epithelial tissue.\n\nThe unguent prepared of arsenic, cardamom, Indian madder, lac, turmeric and Indian berberry mixed with honey and ghee is an excellent cleanser of the skin.\n\nThe unguent prepared of the powders of iron, and iron sulphide and flowers of the three myrobalan trees, gives quickly the black pigment to the new skin\n\nThe unguent, prepared of sandal wood, Indian valerian, mango-stone, fragrant poon, Indian madder and mercury mixed with the juice of cow-dung, is an excellent restorer of the normal coloration of the skin.\n\nThe unguent prepared of roots of ginger grass, holy fig and hijjal tree, along with lac and red chalk, mixed with fragrant poon and blue vitriol, is a promoter of skin color.\n\nThe dusting with the ashes of hide, hair, hoof, horn, and bone of quadrupeds, on the part previously [????????????] anointed, promotes the growth of hair on the region.\n\nThe treatment of the sixteen complications narrated above will be discussed while describing their respective treatments.\nHere are the two recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "113-119"
+        ],
+        "wisdomlib": [
+          "113",
+          "114",
+          "115",
+          "116",
+          "117",
+          "118",
+          "119"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 164
+    },
+    {
+      "passage_id": "chikitsasthana_ch25_v120-121",
+      "pada": null,
+      "verse_start": 120,
+      "verse_end": 121,
+      "verse_label": "120-121",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकौ-\nद्वौ व्रणौ व्रणभेदाश्च परीक्षा दुष्टिरेव च ।\nस्थानानि गन्धाः स्रावाश्च सोपसर्गाः क्रियाश्च याः ॥१२०॥\nव्रणाधिकारे सप्रश्नमेतन्नवकमुक्तवान् ।\nमुनिर्व्याससमासाभ्यामग्निवेशाय धीमते ॥१२१॥",
+      "transliteration": "tatra ślōkau-\ndvau vraṇau vraṇabhēdāśca parīkṣā duṣṭirēva ca।\nsthānāni gandhāḥ srāvāśca sōpasargāḥ kriyāśca yāḥ॥120॥\nvraṇādhikārē sapraśnamētannavakamuktavān।\nmunirvyāsasamāsābhyāmagnivēśāya dhīmatē॥121॥",
+      "transliteration_generated": false,
+      "english": "Now the summing up verses -\nTwo types of wounds, kinds of wounds, examination of wounds, defects, locations, odors, discharges, complications and treatment modalities are described. These topics after queries have been described in brief as well details by the sage to the wise Agnivesha in the chapter on treatment of wound (Dwivraniya Chikitsa).",
+      "english_source": "carakaonline",
+      "english_alt": "The two classifications of wounds [vrana], their varieties, examination, morbidity, seats of affection, odors, discharges, complications and line of treatment-these nine topics which were asked to be taught are expounded in brief and in extenso to the intelligent Agnivesha by the sage, in this chapter on Wounds.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "120-121"
+        ],
+        "wisdomlib": [
+          "120-121"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 54
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "25",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते दृढबलसम्पूरिते चिकित्सास्थाने द्विव्रणीयचिकित्सितं नाम पञ्चविंशोऽध्यायः ॥२५॥",
+      "english": null
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "25",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Therapeutics in the treatise compiled by Agnivesha and revised by Caraka, the twenty-fifth chapter entitled 'The Therapeutics of the two kinds of Wounds [dvivraniya-vrana-cikitsa]', not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [
+    {
+      "wisdomlib": "21½",
+      "moved_to": "22-23",
+      "pada": null,
+      "similarity_own": 0.0,
+      "similarity_new": 0.3,
+      "text": "The method of clinical examination is laid down as of three kinds viz., inspection, interrogation an"
+    }
+  ],
+  "merge_stats": {
+    "passages": 32,
+    "verses": 121,
+    "both_english": 32,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 32,
+    "alignment_doubtful": 0,
+    "realigned": 1,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 2804,
+    "words_english_alt": 3346
+  }
+}

@@ -1,0 +1,597 @@
+{
+  "sthana": "Vimanasthana",
+  "sthana_number": 3,
+  "chapter_number": 2,
+  "chapter_slug": "vimanasthana_ch02",
+  "chapter_title_english": "Three parts of abdomen and principles of diet",
+  "chapter_title_english_alt": "The Measure of the Stomach Capacity (kukshi-vimana)",
+  "chapter_title_sanskrit": "Trividhakukshiya Vimana Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Trividhakukshiya_Vimana_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730009.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Measure of the Stomach Capacity (kukshi-vimana)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730009.html",
+        "verses": 31
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "vimanasthana_ch02_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातस्त्रिविधकुक्षीयं विमानं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātastrividhakukṣīyaṁ vimānaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Trividhakukshiya Vimana\"(Three parts of abdomen and principles of diet). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Specific Determination of the Measure of the Stomach Capacity (kukshi-vimana)\",\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Three divisions of stomach",
+      "sanskrit": "त्रिविधं कुक्षौ स्थापयेदवकाशांशमाहारस्याहारमुपयुञ्जानः;\nतद्यथा- एकमवकाशांशं मूर्तानामाहारविकाराणाम्,\nएकं द्रवाणाम्,\nएकं पुनर्वातपित्तश्लेष्मणाम्;\nएतावतीं ह्याहारमात्रामुपयुञ्जानो नामात्राहारजं किञ्चिदशुभं प्राप्नोति॥३॥",
+      "transliteration": "trividhaṁ kukṣau sthāpayēdavakāśāṁśamāhārasyāhāramupayuñjānaḥ; tadyathā- ēkamavakāśāṁśaṁmūrtānāmāhāravikārāṇām, ēkaṁ dravāṇām, ēkaṁ punarvātapittaślēṣmaṇām; ētāvatīṁhyāhāramātrāmupayuñjānō nāmātrāhārajaṁ kiñcidaśubhaṁ prāpnōti॥3॥",
+      "transliteration_generated": false,
+      "english": "The consumer of the food should divide the total capacity of his stomach into three parts - a third of the portion of the space should be allocated to solid food articles, a third to liquid food substances and the remaining third should be left for the (movement of) vata, pitta and kapha. One who keeps this basic thumb-rule during dietary intake, does not get affected by any adverse effect arising out of improper quantity of diet.",
+      "english_source": "carakaonline",
+      "english_alt": "One, about to eat a meal, ought to dispose the stomach capacity in three parts (trividha-kukshi-kukṣi). Thus, he should use one third of his gastric capacity for solid food, one third for liquids and the remaining one third for the full play of the three humors-Vata, Pitta and Kapha. Eating in conformity to this rule, one is not liable to any one of the ill-effects resulting from eating without measure.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 77
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Importance of eight factors in beneficial effect of food",
+      "sanskrit": "न च केवलं मात्रावत्त्वादेवाहारस्य कृत्स्नमाहारफलसौष्ठवमवाप्तुं शक्यं, प्रकृत्यादीनामष्टानामाहारविधिविशेषायतनानां प्रविभक्तफलत्वात्॥४॥",
+      "transliteration": "na ca kēvalaṁ mātrāvattvādēvāhārasya kr̥tsnamāhāraphalasauṣṭhavamavāptuṁ śakyaṁ,prakr̥tyādīnāmaṣṭānāmāhāravidhiviśēṣāyatanānāṁ pravibhaktaphalatvāt॥4॥",
+      "transliteration_generated": false,
+      "english": "It is not possible to derive all the beneficial effects of any diet only on the basis of the quantity of food consumed because the other seven factors (discussed in the preceding chapter, such as prakriti (nature of food) etc.) have their own individual role to play.",
+      "english_source": "carakaonline",
+      "english_alt": "However, it is not possible to obtain the full benefit accruing from diet by merely conforming to the rule of measure, since all the eight factors beginning with the nature of the food-constituents have each a share in the final result.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 47
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Focus on qunatum of food",
+      "sanskrit": "तत्रायं तावदाहारराशिमधिकृत्य मात्रामात्राफलविनिश्चयार्थः प्रकृतः। एतावानेव ह्याहारराशिविधिविकल्पो यावन्मात्रावत्त्वममात्रावत्त्वं च॥५॥",
+      "transliteration": "tatrāyaṁ tāvadāhārarāśimadhikr̥tya mātrāmātrāphalaviniścayārthaḥ prakr̥taḥ।\nētāvānēva hyāhārarāśividhivikalpō yāvanmātrāvattvamamātrāvattvaṁ ca॥5॥",
+      "transliteration_generated": false,
+      "english": "However, the focus of this chapter is only to analyze the effect of the quantum of food (rashi) ingested, with the objective of determining appropriate and inappropriate quantities. This is the only consideration to decide how much is the proper and improper quantity of food.",
+      "english_source": "carakaonline",
+      "english_alt": "Here, however, we are concerned with determining the results of the quantity of food in measure or out of measure. The whole of the dietetic mode as regards quantity resolves itself into food taken in measure and food taken out of measure.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Features after consuming proper quantity of food",
+      "sanskrit": "तत्र मात्रावत्त्वं पूर्वमुद्दिष्टं कुक्ष्यंशविभागेन, तद्भूयो विस्तरेणानुव्याख्यास्यामः।\nतद्यथा- कुक्षेरप्रणीडनमाहारेण, हृदयस्यानवरोधः, पार्श्वयोरविपाटनम्, अनतिगौरवमुदरस्य, प्रीणनमिन्द्रियाणां, क्षुत्पिपासोपरमः,\nस्थानासनशयनगमनोच्छ्वासप्रश्वासहास्यसङ्कथासु सुखानुवृत्तिः, सायं प्रातश्च सुखेन परिणमनं, बलवर्णोपचयकरत्वं च;\nइति मात्रावतो लक्षणमाहारस्य भवति॥६॥",
+      "transliteration": "tatra mātrāvattvaṁ pūrvamuddiṣṭaṁ kukṣyaṁśavibhāgēna, tadbhūyō vistarēṇānuvyākhyāsyāmaḥ।\ntadyathā- kukṣērapraṇīḍanamāhārēṇa, hr̥dayasyānavarōdhaḥ, pārśvayōravipāṭanam,anatigauravamudarasya, prīṇanamindriyāṇāṁ, kṣutpipāsōparamaḥ,sthānāsanaśayanagamanōcchvāsapraśvāsahāsyasaṅkathāsu sukhānuvr̥ttiḥ, sāyaṁ prātaśca sukhēnapariṇamanaṁ, balavarṇōpacayakaratvaṁ ca; iti mātrāvatō lakṣaṇamāhārasya bhavati॥6॥",
+      "transliteration_generated": false,
+      "english": "Whether the quantity of food to be consumed is appropriate or not is determined on the basis of the capacity of the stomach and its division into three parts, as mentioned earlier. This will again be described here in detail.\nAny quantity of food to be consumed can be considered appropriate if it does not exert undue pressure on the abdomen, does not cause obstruction in the proper functioning of the heart, does not exert any pressure on the sides of the chest, does not leave a feeling of excessive heaviness in the abdomen, properly nourishes(satisfies) the sense organs, subsides hunger and thirst, after consuming which the person is able to perform activities such as standing, sitting, walking, exhaling, inhaling, laughing, and talking with ease, and is easy to digest when taken in the morning and evening hours. Food consumed in the appropriate quantity enhances strength, complexion, and nourishment of tissues.",
+      "english_source": "carakaonline",
+      "english_alt": "Now measure has already been touched upon in relation to the disposition of the gastric capacity. We shall explain the same thing once again at greater length.\n\nThus, the following are the signs of food eaten in measure: freedom from distress in the stomach (kukshi) as the result of the quantity taken; absence of any cardiac discomfort; the non-distension of the sides, freedom from excessive heaviness of the stomach, gratification of the senses, subsidence of hunger and thirst, sense of ease in standing, sitting lying down, walking, exhaling and inhaling, repartee and conversation; easeful digestion and assimilation of food in the evening and morning; the imparting of strength, complexion and plumpness.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6-1",
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 151
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Features after consuming improper quantity of food",
+      "sanskrit": "अमात्रावत्त्वं पुनर्द्विविधमाचक्षते- हीनम्, अधिकं च।\nतत्र हीनमात्रमाहारराशिं बलवर्णोपचयक्षयकरमतृप्तिकरमुदावर्तकरमनायुष्यवृष्यमनौजस्यं शरीरमनोबुद्धीन्द्रियोपघातकरं सारविधमनमलक्ष्म्यावहमशीतेश्च\nवातविकाराणामायतनमाचक्षते,\nअतिमात्रं पुनः सर्वदोषप्रकोपणमिच्छन्ति कुशलाः।\nयो हि मूर्तानामाहारजातानां सौहित्यं गत्वा द्रवैस्तृप्तिमापद्यते भूयस्तस्यामाशयगता वातपित्तश्लेष्माणोऽभ्यवहारेणातिमात्रेणातिप्रपीड्यमानाः सर्वे युगपत् प्रकोपमापद्यन्ते,\nते प्रकुपितास्तमेवाहारराशिमपरिणतमाविश्य कुक्ष्येकदेशमन्नाश्रिता विष्टम्भयन्तः सहसा वाऽप्युत्तराधराभ्यां मार्गाभ्यां प्रच्यावयन्तः पृथक् पृथगिमान्\nविकारानभिनिर्वर्तयन्त्यतिमात्रभोक्तुः।\nतत्र वातः शूलानाहाङ्गमर्दमुखशोषमूर्च्छाभ्रमाग्निवैषम्यपार्श्वपृष्ठकटिग्रहसिराकुञ्चनस्तम्भनानि करोति,\nपित्तं पुनर्ज्वरातीसारान्तर्दाहतृष्णामदभ्रमप्रलपनानि,\nश्लेष्मा तु छर्द्यरोचकाविपाकशीतज्वरालस्यगात्रगौरवाणि॥७॥",
+      "transliteration": "amātrāvattvaṁ punardvividhamācakṣatē- hīnam, adhikaṁ ca।\ntatra hīnamātramāhārarāśiṁbalavarṇōpacayakṣayakaramatr̥ptikaramudāvartakaramanāyuṣyavr̥ṣyamanaujasyaṁśarīramanōbuddhīndriyōpaghātakaraṁ sāravidhamanamalakṣmyāvahamaśītēścavātavikārāṇāmāyatanamācakṣatē, atimātraṁ punaḥ sarvadōṣaprakōpaṇamicchanti kuśalāḥ।\nyō hi mūrtānāmāhārajātānāṁ sauhityaṁ gatvā dravaistr̥ptimāpadyatē bhūyastasyāmāśayagatāvātapittaślēṣmāṇō'bhyavahārēṇātimātrēṇātiprapīḍyamānāḥ sarvē yugapat prakōpamāpadyantē, tēprakupitāstamēvāhārarāśimapariṇatamāviśya kukṣyēkadēśamannāśritā viṣṭambhayantaḥ sahasāvā'pyuttarādharābhyāṁ mārgābhyāṁ pracyāvayantaḥ pr̥thak pr̥thagimānvikārānabhinirvartayantyatimātrabhōktuḥ।\ntatra vātaḥ śūlānāhāṅgamardamukhaśōṣamūrcchābhramāgnivaiṣamya-pārśvapr̥ṣṭhakaṭigrahasirākuñcanastambhanāni karōti, pittaṁpunarjvarātīsārāntardāhatr̥ṣṇāmadabhramapralapanāni, ślēṣmā tuchardyarōcakāvipākaśītajvarālasyagātragauravāṇi॥7॥",
+      "transliteration_generated": false,
+      "english": "Inappropriate quantity is of two types - deficient or excessive in quantity - as briefly mentioned earlier. The food taken in deficient quantity is said to be the cause of reduction in strength, complexion and nourishment of body tissues, non-satisfaction, altered peristalsis and misplacement of vayu, impairments in life-functions, quality of body tissues (saara), sexual stamina (virility) and ojas (vitality), damage to the body, mind, intellect, and sense organs, inducing inauspiciousness and also making the person home to a variety of disorders of vata.\nOne who eats solid foods in excess and also drinks beyond satiation will have all the three dosha- vata, pitta and kapha - in his stomach vitiated simultaneously due to their getting compressed by all the excess food. Thus, vitiated dosha in the undigested food mass get localized into a part of the stomach, which then either obstruct the movements in the abdomen or suddenly get eliminated through upper and lower channels of the alimentary tract. They produce distinct features in the person as follows:\nVata causes colic pain, distension of the abdomen, body ache, dryness of the mouth, fainting, giddiness, variability in digestive power, rigidity in flanks, back and waist and contraction (spasm) and hardening of vessels.\nPitta causes fever, diarrhea, burning sensation inside body, thirst, intoxicated state, giddiness and delirium, and\nKapha causes vomiting, anorexia, indigestion, fever with cold, laziness and heaviness in the body.",
+      "english_source": "carakaonline",
+      "english_alt": "Now the absence of measure is laid down as coming under two heads-the deficient and the excessive. The diet which is deficient in measure seen to result in the impairment of strength, complexion and plumpness, in want of satisfaction, in misperistalsis and the impairment of the functions of life, virility and vitality, body, mind, understanding and senses, in the vitiation of the eight body-elements, in inducing inauspicious conditions and in the incidence of the eighty kinds of Vata disorders. The learned aver that the diet which is excessive in measure is provocative of the morbidity of all the three humors.\n\nHe who eats solid foods to repletion and in addition drinks his fill of beverages, will have all the three humors-Vata, Pitta and Kapha abiding in the stomach, provoked simultaneously, as they get compressed greatly by the excessive quantity of the food taken. These humors, being thus irritated, lay hold of the undigested food mass and getting localised in one part of the stomach [i.e., kukshi] of the man who has over-eaten, and making their resort in the foodmass, either obstruct or dispose of the stomach-contents violently through the upper or the lower channels of the alimentary tract, giving rise, severally, to the following kinds of disorders.\n\nThe Vata causes colic, constipation, body-ache, parching of the mouth, fainting, giddiness, irregularity of the gastric fire, rigidity of the sides, back and waist and the contraction and the hardening of the vessels. The Pitta causes fever, diarrhea, internal burning thirst, intoxication, giddiness and delirium, The Kapha causes vomiting, anorexia, indigestion, algid fevers, torpor and heaviness of the limbs.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7-1",
+          "7-2",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.51,
+      "notes": [],
+      "word_count": 231
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Other causative factors for ama formation",
+      "sanskrit": "न च खलु केवलमतिमात्रमेवाहारराशिमामप्रदोषकरमिच्छन्ति अपि\nतु खलु गुरुरूक्षशीतशुष्कद्विष्टविष्टम्भिविदाह्यशुचिविरुद्धानामकाले\nचान्नपानानामुपसेवनं,कामक्रोधलोभमोहेर्ष्याह्रीशोकमानोद्वेगभयोपतप्तमनसा वा यदन्नपानमुपयुज्यते,\nतदप्याममेव प्रदूषयति॥८॥",
+      "transliteration": "na ca khalu kēvalamatimātramēvāhārarāśimāmapradōṣakaramicchanti, api tu khalugururūkṣaśītaśuṣkadviṣṭaviṣṭambhividāhyaśuciviruddhānāmakālē cānnapānānāmupasēvanaṁ,kāmakrōdhalōbhamōhērṣyāhrīśōkamānōdvēgabhayōpataptamanasā vā yadannapānamupayujyatē,tadapyāmamēva pradūṣayati॥8॥",
+      "transliteration_generated": false,
+      "english": "The quantum of food is not the only cause of formation of [[ama] (undigested and non-metabolized food) in the body but also the use of diet and drinks which are heavy to digest, and with properties like dry, cold, dehydrated, disliked by the consumer, constipation-causing, causing a burning sensation, unclean, incompatible, and/or consumed untimely. Intake of food while the mind being afflicted with passion/desires, anger, greed, infatuation, envy, bashfulness, grief, conceit, excitement and fear are also the cause of formation of ama.",
+      "english_source": "carakaonline",
+      "english_alt": "It is not the excessive intake of food alone that is responsible for setting up the ills of chyme-disorder. The following factors too induce the chyme-disorders, viz., the untimely indulgence in foods and drinks that are heavy, dry, cold, dehydrated, disagreeable, retardent, irritant, unclean or incompatible, or eating and drinking while the mind is afflicted with desire, anger, greed, infatuation, envy, shame, grief, indignation, anxiety and fear.\nHere is a verse again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 82
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Influence of mental status on digestion",
+      "sanskrit": "भवति चात्र-\nमात्रयाऽप्यभ्यवहृतं पथ्यं चान्नं न जीर्यति।\nचिन्ताशोकभयक्रोधदुःखशय्याप्रजागरैः॥९॥",
+      "transliteration": "bhavati cātra-\nmātrayā'pyabhyavahr̥taṁ pathyaṁ cānnaṁ na jīryati।\ncintāśōkabhayakrōdhaduḥkhaśayyāprajāgaraiḥ॥9॥",
+      "transliteration_generated": false,
+      "english": "Thus it can be said that any wholesome food, even if taken in the right quantity, does not get digested if the mental state of the person is riddled with anxiety, grief, fear, anger, or restless and irritable due to lack of sleep.",
+      "english_source": "carakaonline",
+      "english_alt": "The food eaten by one who is given to anxiety, grief, fear auger, pain, sedentary habits or to keeping awake at night, though it be the prescribed diet. and is eaten with strict regard to measure, will fail to be digested properly.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Two types of ama disorders",
+      "sanskrit": "तं द्विविधमामप्रदोषमाचक्षते भिषजः- विसूचिकाम्, अलसकं च॥१०॥",
+      "transliteration": "tam dvividhamAmapradoShamAcakShate bhiShajaH-visUcikAm,AlasakaM ca॥10॥",
+      "transliteration_generated": false,
+      "english": "Physicians describe two types of diseases caused by ama dosha -visuchika (non infectious gastroenteritis) and alasaka (sluggish bowels).",
+      "english_source": "carakaonline",
+      "english_alt": "The physicians divide the chyme-disorders into two classes viz., acute alimentary irritation, and intestinal torpor.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [],
+      "word_count": 18
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Visuchika(non infectious gastroenteritis)",
+      "sanskrit": "तत्र विसूचिकामूर्ध्वं चाधश्च प्रवृत्तामदोषां यथोक्तरूपां विद्यात्॥११॥",
+      "transliteration": "tatra visūcikāmūrdhvaṁ cādhaśca pravr̥ttāmadōṣāṁ yathōktarūpāṁ vidyāt॥11॥",
+      "transliteration_generated": false,
+      "english": "The expulsion of ama dosha (undigested food) through both upper and lower passages of the gastrointestinal tract with the features already described above is Visuchika (non infectious gastroenteritis).",
+      "english_source": "carakaonline",
+      "english_alt": "of. these the expulsion of undigested food either through the upper or lower charnels of the alimentary canal with the symptoms already mentioned should be known as acute alimentary irritation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Alasaka(sluggish bowel)",
+      "sanskrit": "अलसकमुपदेक्ष्यामः-\nदुर्बलस्याल्पाग्नेर्बहुश्लेष्मणो वातमूत्रपुरीषवेगविधारिणः स्थिरगुरुबहुरूक्षशीतशुष्कान्नसेविनस्तदन्नपानमनिलप्रपीडितं श्लेष्मणा\nच विबद्धमार्गमतिमात्रप्रलीनमलसत्वान्न बहिर्मुखीभवति,\nततश्छर्द्यतीसारवर्ज्यान्यामप्रदोषलिङ्गान्यभिदर्शयत्यतिमात्राणि अतिमात्रप्रदुष्टाश्च दोषाः प्रदुष्टामबद्धमार्गास्तिर्यग्गच्छन्तः कदाचिदेव केवलमस्य शरीरं दण्डवत् स्तम्भयन्ति,\nततस्तं दण्डालसकमसाध्यं ब्रुवते।\nविरुद्धाध्यशनाजीर्णाशनशीलिनः पुनरामदोषमामविषमित्याचक्षते भिषजः,\nविषसदृशलिङ्गत्वात्; तत् परमसाध्यम्, आशुकारित्वाद्विरुद्धोपक्रमत्वाच्चेति॥१२॥",
+      "transliteration": "alasakamupadēkṣyāmaḥ- durbalasyālpāgnērbahuślēṣmaṇō vātamūtrapurīṣavēgavidhāriṇaḥsthiragurubahurūkṣaśītaśuṣkānnasēvinastadannapānamanilaprapīḍitaṁ ślēṣmaṇā cavibaddhamārgamatimātrapralīnamalasatvānna bahirmukhībhavati,tataśchardyatīsāravarjyānyāmapradōṣaliṅgānyabhidarśayatyatimātrāṇi।\natimātrapraduṣṭāśca dōṣāḥ praduṣṭāmabaddhamārgāstiryaggacchantaḥ kadācidēva kēvalamasya śarīraṁdaṇḍavat stambhayanti, tatastaṁ daṇḍālasakamasādhyaṁ bruvatē।\nviruddhādhyaśanājīrṇāśanaśīlinaḥ punarāmadōṣamāmaviṣamityācakṣatē bhiṣajaḥ, viṣasadr̥śaliṅgatvāt;tat paramasādhyam, āśukāritvādviruddhōpakramatvāccēti॥12॥",
+      "transliteration_generated": false,
+      "english": "The extremely vitiated dosha move towards oblique passages as the other passages are blocked by aggravated ama. This will sometimes cause the body to become rigid, like a wooden rod/staff. This incurable clinical condition is known as dandaalasaka. The ama dosha of an individual who regularly consumes incompatible diet, multiple heavy meals (in short intervals) and eats even before the previous meal is digested is called ama visha (clinical state of indigestion characterized by manifestation of toxic symptoms) because of resemblance of manifested symptoms to that of poisoning. It is considered incurable because of its acute presentation and also because of its contradictory line of management.\nIf a frail person having weak digestive power and excess of kapha in the body, habitually suppresses the urges of passing flatulence, micturition and bowel movement and at the same time consumes solid, heavy, excessively dry, and cold, dehydrated foods in excessive quantities, his ingested food gets afflicted by vayu. Even exerting pressure does not push the undigested food out of the passage since it is obstructed by kapha, by excreta accumulated already, and also because of sluggishness caused by all these factors. This condition is called Alasaka. All the characteristic features of ama dosha, devoid of vomiting and diarrhea, are manifested severely in Alasaka.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now describe the disorder of intestinal torpor. Let us take a man who is frail, of weak digestion, of Kapha habitus, habitually given to suppressing the urges of flatus, urine and feces and who is given to eating food which is compact, heavy, large in quantity, dry, cold and dehydrated. Such food and drink consumed by such a one, though painfully urged on by peristalsis cannot find an outlet, as it gets inert owing to the passages being obstructed by the accumulated Kapha and the food masses being jammed inside. In consequence of this condition, the symptoms of general indigestion, excepting the two-vomiting and purging, manifest themselves in a very aggravated form.\n\nThis brings about extreme vitiation of the humors which finding the alimentary canal blocked at both ends by the vitiated mass of undigested food, tend to spread sideways and in that process, not infrequently cause the body to become rigid like a staff. This condition which is spoken of as \"Dandalasaka\" [daṇḍālasaka], \"Staff like rigidity\", is considered to be incurable.\nThe Signs of Food-poisoning\n\nThe chyme-disorder which results from incompatible foods, or from eating predigestion-meals, is named by the physicians as intestinal toxemia because it evinces symptoms similar to those of toxemia. Such a disorder is indeed absolutely irremediable, because of its fulminating character and also because of the antagonism in the lines of treatment indicated.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12-1",
+          "12-2",
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 211
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Management of ama disorders",
+      "sanskrit": "तत्र साध्यमामं प्रदुष्टमलसीभूतमुल्लेखयेदादौ पाययित्वा सलवणमुष्णं वारि, विसूचिकायां स्वेदनवर्तिप्रणिधानाभ्यामुपाचरेदुपवासयेच्चैनम्। ततः लङ्घनमेवाग्रे विरिक्तवच्चानुपूर्वी।\nआमप्रदोषेषु त्वन्नकाले जीर्णाहारं पुनर्दोषावलिप्तामाशयं स्तिमितगुरुकोष्ठमनन्नाभिलाषिणमभिसमीक्ष्य आमप्रदोषदुर्बलो च, नत्वेवाजीर्णाशनम्;\nपाययेद्दोषशेषपाचनार्थमौषधमग्निसन्धुक्षणार्थं ह्यग्निर्नयुगपद्दोषमौषधमाहारजातं च पक्तुम्।\nशक्तः अपि पुनर्विकाराणामपतर्पणेनैवोपरमो सहसैवातुरमबलमतिपातयेत्।\nआमप्रदोषजानां चामप्रदोषाहारौषधविभ्रमोऽतिबलत्वादुपरतकायाग्निं भवति, सति त्वनुबन्धे कृतापतर्पणानां व्याधीनां निग्रहे निमित्तविपरीतमपास्यौषधमातङ्कविपरीतमेवावचारयेद्यथास्वम्।सर्वविकाराणामपि च निग्रहे वा।\nकुशलाः, तदर्थकारि हेतुव्याधिविपरीतमौषधमिच्छन्ति विमुक्तामप्रदोषस्य पुनः परिपक्वदोषस्य दीप्ते चाग्नावभ्यङ्गास्थापनानुवासनं विधिवत् स्नेहपानं च युक्त्या प्रयोज्यं प्रसमीक्ष्य दोषभेषजदेशकालबलशरीराहार सात्म्यसत्त्वप्रकृतिवयसामवस्थान्तराण विकारांश्च सम्यगिति॥१३॥",
+      "transliteration": "tatra sādhyamāmaṁ praduṣṭamalasībhūtamullēkhayēdādau pāyayitvā salavaṇamuṣṇaṁ vāri, tataḥsvēdanavartipraṇidhānābhyāmupācarēdupavāsayēccainam।\nvisūcikāyāṁ tu laṅghanamēvāgrē viriktavaccānupūrvī।\nāmapradōṣēṣu tvannakālē jīrṇāhāraṁ punardōṣāvaliptāmāśayaṁstimitagurukōṣṭhamanannābhilāṣiṇamabhisamīkṣyapāyayēddōṣaśēṣapācanārthamauṣadhamagnisandhukṣaṇārthaṁ ca, natvēvājīrṇāśanam;āmapradōṣadurbalō hyagnirna yugapaddōṣamauṣadhamāhārajātaṁ ca śaktaḥ paktum।\napi cāmapradōṣāhārauṣadhavibhramō'tibalatvāduparatakāyāgniṁ sahasaivāturamabalamatipātayēt।\nāmapradōṣajānāṁ punarvikārāṇāmapatarpaṇēnaivōparamō bhavati, sati tvanubandhē kr̥tāpatarpaṇānāṁvyādhīnāṁ nigrahē nimittaviparītamapāsyauṣadhamātaṅkaviparītamēvāvacārayēdyathāsvam।\nsarvavikārāṇāmapi ca nigrahē hētuvyādhiviparītamauṣadhamicchanti kuśalāḥ, tadarthakāri vā।\nvimuktāmapradōṣasya punaḥ paripakvadōṣasya dīptē cāgnāvabhyaṅgāsthāpanānuvāsanaṁ vidhivatsnēhapānaṁ ca yuktyā prayōjyaṁ prasamīkṣyadōṣabhēṣajadēśakālabalaśarīrāhārasātmyasattvaprakr̥tivayasāmavasthāntarāṇi vikārāṁścasamyagiti॥13॥",
+      "transliteration_generated": false,
+      "english": "The curable variety of ama dosha should be eliminated through emesis, by administering warm saline water and thereafter fomentation and application of suppositories while the patient is kept on fasting.\nIn case of Visuchika, treatment should start with langhana measures (therapy that reduces heaviness in the body) and specific dietary regimen as followed after therapeutic purgation.\nIf in the state of vitiation of ama, the patient has finally digested the previously eaten meal, but while ingesting the present meal, if the dosha still adhere inside the stomach and the feeling in the abdomen is cold/ inactive, heavy and aversion to food, then the patient should be advised medicines for digestion of the remaining dosha (pachana drugs) and also for stimulation of digestive fire (deepana drugs).The patient should not be given food during indigestion since the agni (digestive power) which is already weak by excessive vitiation of ama is incapable of simultaneously digesting the dosha, the drug and the diet. In a patient who is already weak and has low digestive ability, the cumulative effect of excessively morbid ama (ama pradosha), food and drug will further deplete the strength of the patient and could even lead to death.\nThe amelioration of diseases caused by ama is done by apatarpana i.e. depletion therapy. If the disease further progresses even after depletion therapy, appropriate measures should be adopted to counter the morbid condition. Experts recommend the use of measures antagonistic to both the disease as well as its etiological factors, especially medications that could treat them both.\nWhen the patient is relieved from excessive morbidity of ama, the dosha are in completely digested form and once his digestive fire has been rekindled/restored, he should be administered, systematically and skillfully, measures such as oleation, corrective and unctuous enema (asthapana and anuvasana types of basti), and appropriate internal administration of unctuous substances following the specific procedure after careful assessment of the status of dosha, drugs, place, time, strength, body, diet, satmya, psyche, constitution, age etc. and also the diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "Now the remediable variety of chyme-disorder in which the in taken food is vitiated and becomes stagnant, should be treated thus:-To begin with, the patient should be made to vomit by the administration of an emetic consisting of warm saline water; thereafter he should be treated with sudation and suppositories and made to fast.\n\nIn cases of acute alimentary irritation, the patient should first be subjected to lightening therapy and the after-treatment should be the same as: that in purification therapy.\n\nIn chyme-disorder, when dealing with a patient; who has digested his last meal but whose stomach morbid humors and is inactive and heavy and who is averse to food medicine should be administered at the meal time with a view to helping the digestion of the remaining morbid matter in the stomach and the stimulation of the digestive fire. But if the patient has not digested his last meal, this procedure is not to be followed. For, the digestive fire that has been enfeebled by the chyme-disorder is unable to digest, at one and the same time, the vitiated humor, the medicine and the intaken food-mass.\nis still smeared with\n\nSince the untoward effect, cumulatively of the chyme disorder, the medicine and the food, is too great it will perforce hasten to death the enfeebled patient in whom the thermal processes have become inactive.\n\nThe ailments resulting from chyme disorder are to be quieted only through the depletion therapy. If, however, the effect of disease persists even after the depletory treatment, then for the subjugation of the disease, the physician should give up treating the disease with reference to the causative factors and begin treating the actual morbid conditions.\n\nIn the conquest of all disorders the learned physicians give the first place to. those drugs that are antagonistic to both the morbific and the morbid factors or other\ntherapeutic agents which serve the same purpose.\n\nAfter he has been relieved of the chyme-disorder and after all the morbid matter has been fully digested and the gastric fire has been re activated, the patient should be administered systematically and with skill, inunction, corrective and unctuous enemata and the oleation therapy, with due consideration to the morbific factor, the drug indicated, the place, the season, the patients vitality, his physical condition, his diet, his habituation, his psychic makeup, his constitution, his age, as weel as the disorders that have to be treated.\nHere is a verse again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13-1",
+          "13-2",
+          "13-3",
+          "13-4",
+          "13-5",
+          "13-6",
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 334
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Importance of dietary guidelines in preservation of health",
+      "sanskrit": "भवति चात्र-\nआहारविध्यायतनानि चाष्टौ सम्यक् परीक्ष्यात्महितं विदध्यात्।\nअन्यश्च यः कश्चिदिहास्ति मार्गो हितोपयोगेषु भजेत तं च॥१४॥",
+      "transliteration": "bhavati cātra-\nāhāravidhyāyatanāni cāṣṭau samyak parīkṣyātmahitaṁ vidadhyāt।\nanyaśca yaḥ kaścidihāsti mārgō hitōpayōgēṣu bhajēta taṁ ca॥14॥",
+      "transliteration_generated": false,
+      "english": "The person should promote his wellbeing himself by properly examining the eight factors of dieting which determine the wholesomeness of the food. In addition, other measures which are conducive to health and wellbeing (that are described elsewhere) should also be adopted (per the recommendations of Ayurveda practitioners).\nThus it is said-",
+      "english_source": "carakaonline",
+      "english_alt": "Having examined well the eight rules concerning diet, one should secure one's own well-being; in addition whatever else is indicated here as a means in the pursuit of wholesome things, one should have recourse to all such things",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.1,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Query about site of digestion",
+      "sanskrit": "अशितं खादितं पीतं लीढं च क्व विपच्यते।\nएतत्त्वां धीर! पृच्छामस्तन्न आचक्ष्व बुद्धिमन्॥१५॥",
+      "transliteration": "aśitaṁ khāditaṁ pītaṁ līḍhaṁ ca kva vipacyatē।\nētattvāṁ dhīra! pr̥cchāmastanna ācakṣva buddhiman॥15॥",
+      "transliteration_generated": false,
+      "english": "Where all the food that is eaten, masticated, drunk and licked up are digested, O perseverant? We ask this question to you, so please solve our query, O enlightened one!",
+      "english_source": "carakaonline",
+      "english_alt": "Where is the food digested, the food that is eaten, that is masticated that is drunk, and that is licked up? O, wise one! this we would like to know of your worship. Declare it to us, O, enlightened one!",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.58,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Query about site of digestion",
+      "sanskrit": "इत्यग्निवेशप्रमुखैः शिष्यैः पृष्टः पुनर्वसुः।\nआचचक्षे ततस्तेभ्यो यत्राहारो विपच्यते॥१६॥",
+      "transliteration": "ityagnivēśapramukhaiḥ śiṣyaiḥ pr̥ṣṭaḥ punarvasuḥ।\nācacakṣē tatastēbhyō yatrāhārō vipacyatē॥16॥",
+      "transliteration_generated": false,
+      "english": "Thus having been questioned by the disciples led by Agnivesha, Lord Atreya described them the organ where food is digested.",
+      "english_source": "carakaonline",
+      "english_alt": "Having been questioned thus by the assembly of disciples headed by Agnivesha, Punarvasu enlightened them as to where food is digested.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.64,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Surface anatomy of amashaya",
+      "sanskrit": "नाभिस्तनान्तरं जन्तोरामाशय इति स्मृतः।\nअशितं खादितं पीतं लीढं चात्र विपच्यते॥१७॥",
+      "transliteration": "nābhistanāntaraṁ jantōrāmāśaya iti smr̥taḥ।\naśitaṁ khāditaṁ pītaṁ līḍhaṁ cātra vipacyatē॥17॥",
+      "transliteration_generated": false,
+      "english": "It is the part of the human body- the amashaya - situated between umbilicus and the breast line wherein all that is eaten, masticated, drunk and licked up is digested.",
+      "english_source": "carakaonline",
+      "english_alt": "That part of the human body which lies between the navel and the nipple-line is called the seat of digestion. It is here that all that is eaten, masticated, drunk and licked up is digested.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.6,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Functions of amashaya",
+      "sanskrit": "आमाशयगतः पाकमाहारः प्राप्य केवलम्।\nपक्वः सर्वाशयं पश्चाद्धमनीभिः प्रपद्यते॥१८॥",
+      "transliteration": "āmāśayagataḥ pākamāhāraḥ prāpya kēvalam।\npakvaḥ sarvāśayaṁ paścāddhamanībhiḥ prapadyatē॥18॥",
+      "transliteration_generated": false,
+      "english": "All the food articles are completely digested after reaching the amashaya. Once the digestion is complete, the digested essence of food reaches all the organs of the body by means of the vessels.",
+      "english_source": "carakaonline",
+      "english_alt": "The food that has reached the seat of digestion, being fully digested, is, in its changed form, circulated to the entire body by means of the vessels.\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "vimanasthana_ch02_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nतस्य मात्रावतो लिङ्गं फलं चोक्तं यथायथम्।\nअमात्रस्य तथा लिङ्गं फलं चोक्तं विभागशः॥१९॥",
+      "transliteration": "tatra ślōkaḥ-\ntasya mātrāvatō liṅgaṁ phalaṁ cōktaṁ yathāyatham।\namātrasya tathā liṅgaṁ phalaṁ cōktaṁ vibhāgaśaḥ॥19॥",
+      "transliteration_generated": false,
+      "english": "Now, to sum up the above verses:\nThe symptoms and final outcome of the diet taken in proper and improper quantities have been described here.",
+      "english_source": "carakaonline",
+      "english_alt": "The signs and results of food eaten in measure, as well as those of food eaten out of measure, have been accurately described separate y in this chapter.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [],
+      "word_count": 25
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "2",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते विमानस्थाने त्रिविधकुक्षीयविमानं नाम द्वितीयोऽध्यायः॥२॥",
+      "english": "Thus ends the second chapter on characteristics of three divisions of the capacity of the stomach, of the Vimana Section of Agnivesha's treatise, redacted by Charak."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "2",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Specific Determination of Measure in the treatise compiled by Agnivesha and revised by Caraka the second chapter entitled the \"Specific Determination of the Measure of Stomach Capacity (kukshi-vimana)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 18,
+    "verses": 19,
+    "both_english": 18,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 18,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 1475,
+    "words_english_alt": 1542
+  }
+}

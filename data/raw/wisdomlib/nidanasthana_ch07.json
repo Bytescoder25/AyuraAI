@@ -5,7 +5,7 @@
   "chapter_number": 7,
   "chapter_title": "The Pathology of Insanity (unmada-nidana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629261.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -19,10 +19,20 @@
     },
     {
       "verse_number": "2",
-      "text": "Thus declared the worshipful Atreya.\n3 There are five kinds insanity (unmada). They are due respectively to Vata, Pitta, Kapha, to all the three humors combined and to extraneous causes.",
+      "text": "Thus declared the worshipful Atreya.",
       "section": "",
       "verse_start": 2,
       "verse_end": 2,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "3",
+      "text": "There are five kinds insanity (unmada). They are due respectively to Vata, Pitta, Kapha, to all the three humors combined and to extraneous causes.",
+      "section": "The Number of its Varieties",
+      "verse_start": 3,
+      "verse_end": 3,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -278,14 +288,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 27,
-  "word_count": 1747,
+  "total_verses": 28,
+  "word_count": 1746,
   "pages": [
     {
       "page": "-",
       "title": "The Pathology of Insanity (unmada-nidana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629261.html",
-      "verses": 27
+      "verses": 28
     }
   ]
 }

@@ -5,7 +5,7 @@
   "chapter_number": 3,
   "chapter_title": "Prognostic investigation (parimarshana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083013.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -69,11 +69,21 @@
     },
     {
       "verse_number": "5",
-      "text": "If, again, on being felt, each separately, the ankles, knees, groin, anus, testes, phallus, navel, shoulders, breasts, wrists, ribs, jaws, nose, ears, eyes, eye-brows, temples etc., are seen to be loose, out of position, displaced or sagging, then the physician should know that, that man is fey and will die in no distant future.\n6-(1) Similarly, the physician should examine the patient's respiration, the two sides of the neck, the teeth; the eye-lashes, the eyes, the hair of the head, the hair on other parts of the body, the stomach, the nails, and the fingers.",
+      "text": "If, again, on being felt, each separately, the ankles, knees, groin, anus, testes, phallus, navel, shoulders, breasts, wrists, ribs, jaws, nose, ears, eyes, eye-brows, temples etc., are seen to be loose, out of position, displaced or sagging, then the physician should know that, that man is fey and will die in no distant future.",
       "section": "The Method of investigation",
       "verse_start": 5,
       "verse_end": 5,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "6-1",
+      "text": "Similarly, the physician should examine the patient's respiration, the two sides of the neck, the teeth; the eye-lashes, the eyes, the hair of the head, the hair on other parts of the body, the stomach, the nails, and the fingers.",
+      "section": "The Method of investigation",
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -108,14 +118,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 10,
-  "word_count": 799,
+  "total_verses": 11,
+  "word_count": 798,
   "pages": [
     {
       "page": "-",
       "title": "Prognostic investigation (parimarshana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083013.html",
-      "verses": 10
+      "verses": 11
     }
   ]
 }

@@ -5,7 +5,7 @@
   "chapter_number": 21,
   "chapter_title": "The Eight Censured Persons (Nindita Purusha)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627531.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -109,10 +109,20 @@
     },
     {
       "verse_number": "10",
-      "text": "Now we shall say what has to be said concerning the very emaciated.\n11-12 Indulgence in non-unctuous drinks, starvation, under eating, overwork, grief, suppression of the urges of nature and of sleep, dry massage, repeated baths, constitutional tendency, old. age, the sequela of disease, and Wrathful disposition renders a man extremely emaciated.",
+      "text": "Now we shall say what has to be said concerning the very emaciated.",
       "section": "The Causes of Emaciation",
       "verse_start": 10,
       "verse_end": 10,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "11-12",
+      "text": "Indulgence in non-unctuous drinks, starvation, under eating, overwork, grief, suppression of the urges of nature and of sleep, dry massage, repeated baths, constitutional tendency, old. age, the sequela of disease, and Wrathful disposition renders a man extremely emaciated.",
+      "section": "The Causes of Emaciation",
+      "verse_start": 11,
+      "verse_end": 12,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -319,7 +329,7 @@
     },
     {
       "verse_number": "43",
-      "text": "As the Vata is increased by the dryness caused by the sun's heat in summer, and as the nights are very short, day-sleep is commended in the summer.\n44 In seasons other than the summer, day-sleep provokes the Kapha and the Pitta. Day-sleep is therefore not commended then.",
+      "text": "As the Vata is increased by the dryness caused by the sun's heat in summer, and as the nights are very short, day-sleep is commended in the summer.",
       "section": "For Whom Day-Sleep Is Beneficial",
       "verse_start": 43,
       "verse_end": 43,
@@ -328,11 +338,31 @@
       "verse_uncertain": false
     },
     {
+      "verse_number": "44",
+      "text": "In seasons other than the summer, day-sleep provokes the Kapha and the Pitta. Day-sleep is therefore not commended then.",
+      "section": "Interdicton Against Day-Sleep Except in Summer",
+      "verse_start": 44,
+      "verse_end": 44,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
       "verse_number": "45",
-      "text": "Corpulent people, those that are habituated to unctuous articles, phlegmatics, those afflicted with Kapha-disorders and those that suffer from chronic poisoning should, under, no circumstances, sleep during the day.\n46-49- Jaundice, head-ache, stiffness, heaviness of limbs, body-ache, loss of gastric fire, excessive mucus-secretion in stomach, edema, anorexia, nausea, rhinitis, hemicrania, wheals, dandruff, pimples, pruritus, torpor, cough, diseases of the throat, delusion of memory and intellect, occlusion of body-channels, fever, asthenia of senses and the circulation of poison result from unwholesome sleep in the day. The wise man, therefore, discriminating between the wholesome and the unwholesome sleep, should resort to that sleep only which leads to happiness.",
+      "text": "Corpulent people, those that are habituated to unctuous articles, phlegmatics, those afflicted with Kapha-disorders and those that suffer from chronic poisoning should, under, no circumstances, sleep during the day.",
       "section": "Interdicton Against Day-Sleep Except in Summer",
       "verse_start": 45,
       "verse_end": 45,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "46-49",
+      "text": "Jaundice, head-ache, stiffness, heaviness of limbs, body-ache, loss of gastric fire, excessive mucus-secretion in stomach, edema, anorexia, nausea, rhinitis, hemicrania, wheals, dandruff, pimples, pruritus, torpor, cough, diseases of the throat, delusion of memory and intellect, occlusion of body-channels, fever, asthenia of senses and the circulation of poison result from unwholesome sleep in the day. The wise man, therefore, discriminating between the wholesome and the unwholesome sleep, should resort to that sleep only which leads to happiness.",
+      "section": "The Evils of indulgence in the Unwholesome Type of Day-Sleep",
+      "verse_start": 46,
+      "verse_end": 49,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -369,10 +399,20 @@
     },
     {
       "verse_number": "55-56",
-      "text": "The use of purgatives, errhines, and emetics; fear, worry, wrath, smoking, exercise and depletion of blood; fasting and uncomfortable beds; abundance of satvic quality of the mind and the subjugation of the tamasic quality-these, avert the unwholesome sleep that has well nigh come upon one.\n57 The following, too, are to be known as dispellers of sleep: absorption in work, old age, disease, habitus and aggravated Vata.",
+      "text": "The use of purgatives, errhines, and emetics; fear, worry, wrath, smoking, exercise and depletion of blood; fasting and uncomfortable beds; abundance of satvic quality of the mind and the subjugation of the tamasic quality-these, avert the unwholesome sleep that has well nigh come upon one.",
       "section": "Treatment of Hypersomnia",
       "verse_start": 55,
       "verse_end": 56,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "57",
+      "text": "The following, too, are to be known as dispellers of sleep: absorption in work, old age, disease, habitus and aggravated Vata.",
+      "section": "Causes of insomnia",
+      "verse_start": 57,
+      "verse_end": 57,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -438,14 +478,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 43,
-  "word_count": 1854,
+  "total_verses": 47,
+  "word_count": 1850,
   "pages": [
     {
       "page": "-",
       "title": "The Eight Censured Persons (Nindita Purusha)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627531.html",
-      "verses": 43
+      "verses": 47
     }
   ]
 }

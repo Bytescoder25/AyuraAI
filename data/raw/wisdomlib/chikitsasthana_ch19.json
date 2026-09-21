@@ -5,7 +5,7 @@
   "chapter_number": 19,
   "chapter_title": "The therapeutics of Diarrhea (atisara-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083048.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -349,10 +349,20 @@
     },
     {
       "verse_number": "37-38",
-      "text": "Or, he may give as sauce, the supernatant part of curds seasoned with oil and ghee and mixed with gur and dry ginger, or Sura wine seasoned with oil and ghee or the fruit-acids seasoned with oil and ghee or the soup of carrot similarly seasoned, or the sour meat-juice of the fox or the unctuous and sour meat-juice of tortoise may be given.\n39 Or, the meat juices of the peacock, partridge, cock and quail and cooked Shali rice mixed with unctuous and sour articles are the best remedies in pain due to acoprosis.",
+      "text": "Or, he may give as sauce, the supernatant part of curds seasoned with oil and ghee and mixed with gur and dry ginger, or Sura wine seasoned with oil and ghee or the fruit-acids seasoned with oil and ghee or the soup of carrot similarly seasoned, or the sour meat-juice of the fox or the unctuous and sour meat-juice of tortoise may be given.",
       "section": "Treatment in Acoprosis",
       "verse_start": 37,
       "verse_end": 38,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "39",
+      "text": "Or, the meat juices of the peacock, partridge, cock and quail and cooked Shali rice mixed with unctuous and sour articles are the best remedies in pain due to acoprosis.",
+      "section": "Treatment in Acoprosis",
+      "verse_start": 39,
+      "verse_end": 39,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -849,10 +859,20 @@
     },
     {
       "verse_number": "97-97½",
-      "text": "For the patient who passes blood with or before or after the stools, the medicated Climbing Asparagus Ghee should be prepared and administered as a linctus.\n98-98½ This disorder in a man observing wholesome dietetic regimen, will be cured by fresh-churned butter mixed with half its quantity of sugar and one fourth its quantity of honey.",
+      "text": "For the patient who passes blood with or before or after the stools, the medicated Climbing Asparagus Ghee should be prepared and administered as a linctus.",
       "section": "Dysentery and its Treatment",
       "verse_start": 97,
       "verse_end": 97,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "98-98½",
+      "text": "This disorder in a man observing wholesome dietetic regimen, will be cured by fresh-churned butter mixed with half its quantity of sugar and one fourth its quantity of honey.",
+      "section": "Dysentery and its Treatment",
+      "verse_start": 98,
+      "verse_end": 98,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1068,14 +1088,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 106,
-  "word_count": 4611,
+  "total_verses": 108,
+  "word_count": 4609,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Diarrhea (atisara-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083048.html",
-      "verses": 106
+      "verses": 108
     }
   ]
 }

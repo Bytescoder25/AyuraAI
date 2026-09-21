@@ -5,7 +5,7 @@
   "chapter_number": 1,
   "chapter_title": "The Measure of Tastes (rasa-vimana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730008.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -89,10 +89,20 @@
     },
     {
       "verse_number": "7",
-      "text": "As regards the interaction of tastes and humors, the use of tastes which are homologous are mostly homogeneous in quality to a particular humor, augment that humor, whereas the use of the tastes which are antagonistic in quality to a particular humor, will allay that humor. It is in order to enable the understanding of this mode of operation that the hexaplicity of tastes and the triplicity of humors, considered individually, that is, uncombined with each other, has been taught.\n8 The extent of their combination and permutations is innumerable on account of the innumerability of the varying degrees of their possible combinations and permutations.",
+      "text": "As regards the interaction of tastes and humors, the use of tastes which are homologous are mostly homogeneous in quality to a particular humor, augment that humor, whereas the use of the tastes which are antagonistic in quality to a particular humor, will allay that humor. It is in order to enable the understanding of this mode of operation that the hexaplicity of tastes and the triplicity of humors, considered individually, that is, uncombined with each other, has been taught.",
       "section": "The Triads of tastes and their effects on Humors",
       "verse_start": 7,
       "verse_end": 7,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "8",
+      "text": "The extent of their combination and permutations is innumerable on account of the innumerability of the varying degrees of their possible combinations and permutations.",
+      "section": "The Triads of tastes and their effects on Humors",
+      "verse_start": 8,
+      "verse_end": 8,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -279,11 +289,21 @@
     },
     {
       "verse_number": "21",
-      "text": "The following are the eight factors of diet and dietetics. They are:-Natural qualities, Karana [karaṇa] (preparation), Samyoga [saṃyoga] (combination), Rashi [rāśi] (quantum), Desha [deśa] (habitat), Kala [kāla] (stage of disease), Upayoga (rules of use) and Upayokta [upayoktā] (user)-this makes the octalogue of diet and dietetics.\n22-(1); Among these natural qualities are the innate properties of substances. The presence of qualities like heaviness etc., is the natural property of substances, used as diet or drug. Thus, heaviness is the nature of blackgram and pork, and lightness that of green gram and venison.\n22-(1A), Preparation is the process performed to modify the natural properties: of substances. That which modifies radically the properties of substances is transformation.",
+      "text": "The following are the eight factors of diet and dietetics. They are:-Natural qualities, Karana [karaṇa] (preparation), Samyoga [saṃyoga] (combination), Rashi [rāśi] (quantum), Desha [deśa] (habitat), Kala [kāla] (stage of disease), Upayoga (rules of use) and Upayokta [upayoktā] (user)-this makes the octalogue of diet and dietetics.",
       "section": "The Eight aspects of Dietetics",
       "verse_start": 21,
       "verse_end": 21,
       "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "22-1",
+      "text": "Among these natural qualities are the innate properties of substances. The presence of qualities like heaviness etc., is the natural property of substances, used as diet or drug. Thus, heaviness is the nature of blackgram and pork, and lightness that of green gram and venison.\n22-(1A), Preparation is the process performed to modify the natural properties: of substances. That which modifies radically the properties of substances is transformation.",
+      "section": "The Eight aspects of Dietetics",
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -518,14 +538,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 51,
-  "word_count": 2473,
+  "total_verses": 53,
+  "word_count": 2471,
   "pages": [
     {
       "page": "-",
       "title": "The Measure of Tastes (rasa-vimana)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730008.html",
-      "verses": 51
+      "verses": 53
     }
   ]
 }

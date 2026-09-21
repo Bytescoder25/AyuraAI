@@ -1,0 +1,603 @@
+{
+  "sthana": "Vimanasthana",
+  "sthana_number": 3,
+  "chapter_number": 6,
+  "chapter_slug": "vimanasthana_ch06",
+  "chapter_title_english": "Classification of Diseases",
+  "chapter_title_english_alt": "Nosology (roganika-vimana)",
+  "chapter_title_sanskrit": "Roganika Vimana Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Roganika_Vimana_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730013.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "Nosology (roganika-vimana)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730013.html",
+        "verses": 39
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "vimanasthana_ch06_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातो रोगानीकं विमानं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātō rōgānīkaṁ vimānaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Roganika Vimana\"(Classification of Diseases). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Specific Determination of the Measure of Nosology (roganika-vimana-rogānīka)\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.51,
+      "notes": [],
+      "word_count": 14
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Types of diseases",
+      "sanskrit": "द्वे रोगानीके भवतः प्रभावभेदेन- साध्यम्, असाध्यं च; द्वे रोगानीके बलभेदेन- मृदु, दारुणं च; द्वे रोगानीके अधिष्ठानभेदेन- मनोऽधिष्ठानं, शरीराधिष्ठानं च; द्वे रोगानीके निमित्तभेदेन- स्वधातुवैषम्यनिमित्तम्, आगन्तुनिमित्तं च; द्वे रोगानीके आशयभेदेन- आमाशयसमुत्थं, पक्वाशयसमुत्थं चेति। एवमेतत् प्रभावबलाधिष्ठाननिमित्ताशयभेदाद्द्वैधं सद्भेदप्रकृत्यन्तरेण भिद्यमानमथवाऽपि सन्धीयमानं स्यादेकत्वं बहुत्वं वा। एकत्वं तावदेकमेव रोगानीकं, दुःखसामान्यात्; बहुत्वं तु दश रोगानीकानि प्रभावभेदादिना भवन्ति; बहुत्वमपि सङ्ख्येयं स्यादसङ्ख्येयं वा। तत्र सङ्ख्येयं तावद्यथोक्तमष्टोदरीये, अपरिसङ्ख्येयं पुनर्यथा- महारोगाध्याये रुग्वर्णसमुत्थानादीनामसङ्ख्येयत्वात्॥३॥",
+      "transliteration": "dvē rōgānīkē bhavataḥ prabhāvabhēdēna- sādhyam, asādhyaṁ ca; dvē rōgānīkē balabhēdēna- mr̥du,dāruṇaṁ ca; dvē rōgānīkē adhiṣṭhānabhēdēna- manō'dhiṣṭhānaṁ, śarīrādhiṣṭhānaṁ ca; dvē rōgānīkēnimittabhēdēna- svadhātuvaiṣamyanimittam, āgantunimittaṁ ca; dvē rōgānīkē āśayabhēdēna-āmāśayasamutthaṁ, pakvāśayasamutthaṁ cēti।\nēvamētat prabhāvabalādhiṣṭhānanimittāśayabhēdāddvaidhaṁ sadbhēdaprakr̥tyantarēṇabhidyamānamathavā'pi sandhīyamānaṁ syādēkatvaṁ bahutvaṁ vā।\nēkatvaṁ tāvadēkamēva rōgānīkaṁ, duḥkhasāmānyāt; bahutvaṁ tu daśa rōgānīkāniprabhāvabhēdādinā bhavanti; bahutvamapi saṅkhyēyaṁ syādasaṅkhyēyaṁ vā।\ntatra saṅkhyēyaṁ tāvadyathōktamaṣṭōdarīyē, aparisaṅkhyēyaṁ punaryathā- mahārōgādhyāyērugvarṇasamutthānādīnāmasaṅkhyēyatvāt॥3॥",
+      "transliteration_generated": false,
+      "english": "Following are the two categories of diseases:\n1. On the basis of Prognosis - i. Curables ii. Incurables\n2. On the basis of Intensity - i. Mild ii. Severe\n3.On the basis of Location - i. Physical ii. Mental\n4.On the basis of Causes - i. Endogenous ii. Exogenous\n5.On the basis of Origin - i. Digestive origin(Amashaya) ii. Excretory(pakwashaya) origin\nThus there are two categories of diseases based upon prognosis, intensity, location, cause and origin. There might be only one type of disease or many types of diseases based upon the classification (permutation and combination). Only one type of disease is based on similarity in causing pain and multiple types based upon ten categories and criteria mentioned above prognosis etc. That may be numerable or innumerable. Numerable as mentioned in the chapter Ashtodariya and innumerable as described in Maharoga Adhyaya owing to innumerability of nature of pain, change in colour, variation in origin etc. factors.",
+      "english_source": "carakaonline",
+      "english_alt": "Diseases [i.e., roganika] are divided into two groups on the score of their effects: the curable or, the incurable. Diseases are again divided into two groups on the score of their intensity, i.e. mild or severe, Two again, are the groups of diseases divided according to their seat of affection viz., the mind or the body. Two, likewise, are the groups of diseases divided according to their cause: those resulting from the discordance of one's humors i.e the endogenous or the exogenous. Two, also, are the groups of diseases, classified according to their seats of origin: gastrogenous or enterogenous.\n\nWhile such is the binary classification of diseases in respect of effect, intensity, seat of affection, cause and seat of origin, this dichotomy, when in respect of other considerations further divided or unified, becomes one or many, as the case may be,\n\nThe unity of diseases [i.e., roganika] consists in the very nature of disease-pain which is common to the whole multitude of diseases. The plurality of disease consists in the ten groups of diseases described above, being classified according to their effect etc. The plurality of disease is either numerable or innumerable\n\nThe numerable aspect of diseases [i.e., roganika] has been dealt with in the chapter on 'The Eight Abdominal Affections' (chapter XIX, Sūtrasthana). The innumerability of diseases arises from the considerations, set out in the chapter entitled 'The Major List of Diseases (chapter XX Sūtrasthāna), viz., the countless varieties of pain, discoloration, origin, etc.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3-1",
+          "3-2",
+          "3-3",
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 156
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Justification for different types of classification",
+      "sanskrit": "न च सङ्ख्येयाग्रेषु भेदप्रकृत्यन्तरीयेषु विगीतिरित्यतो दोषवती स्यादत्र काचित् प्रतिज्ञा, न चाविगीतिरित्यतः स्याददोषवती। भेत्ता हि भेद्यमन्यथाभिनत्ति, अन्यथा पुरस्ताद्भिन्नं भेदप्रकृत्यन्तरेण भिन्दन् भेदसङ्ख्याविशेषमापादयत्यनेकधा, न च पूर्वं भेदाग्रमुपहन्ति। समानायामपि खलु भेदप्रकृतौ प्रकृतानुप्रयोगान्तरमपेक्ष्यम् ।सन्ति ह्यर्थान्तराणि समानशब्दाभिहितानि, सन्ति चानर्थान्तराणि पर्यायशब्दाभिहितानि। समानो हि रोगशब्दो दोषेषु च व्याधिषु च; दोषा ह्यपि रोगशब्दमातङ्कशब्दं यक्ष्मशब्दं दोषप्रकृतिशब्दं विकारशब्दं च लभन्ते, व्याधयश्च रोगशब्दमातङ्कशब्दं यक्ष्मशब्दं दोषप्रकृतिशब्दं विकारशब्दं च लभन्ते। तत्र दोषेषु चैव व्याधिषु च रोगशब्दः समानः, शेषेषु तु विशेषवान्॥४॥",
+      "transliteration": "na ca saṅkhyēyāgrēṣu bhēdaprakr̥tyantarīyēṣu vigītirityatō dōṣavatī syādatra kācit pratijñā, nacāvigītirityataḥ syādadōṣavatī।\nbhēttā hi bhēdyamanyathābhinatti, anyathā purastādbhinnaṁ bhēdaprakr̥tyantarēṇa bhindanbhēdasaṅkhyāviśēṣamāpādayatyanēkadhā, na ca pūrvaṁ bhēdāgramupahanti।\nsamānāyāmapi khalu bhēdaprakr̥tau prakr̥tānuprayōgāntaramapēkṣyam ।\nsanti hyarthāntarāṇi samānaśabdābhihitāni, santi cānarthāntarāṇi paryāyaśabdābhihitāni।\nsamānō hi rōgaśabdō dōṣēṣu ca vyādhiṣu ca; dōṣā hyapi rōgaśabdamātaṅkaśabdaṁ yakṣmaśabdaṁdōṣaprakr̥tiśabdaṁ vikāraśabdaṁ ca labhantē, vyādhayaśca rōgaśabdamātaṅkaśabdaṁ yakṣmaśabdaṁdōṣaprakr̥tiśabdaṁ vikāraśabdaṁ ca labhantē।\ntatra dōṣēṣu caiva vyādhiṣu ca rōgaśabdaḥ samānaḥ, śēṣēṣu tu viśēṣavān॥4॥",
+      "transliteration_generated": false,
+      "english": "If something, already classified in a particular manner, is reclassified in another way following different criteria, there may be change in the number of groups, and such a charge should not render the statement suggesting such a classification incorrect.\nAn individual has the liberty to classify things as he likes. If something is already classified into some groups in a particular manner, he may reclassify it on the basis of different criteria which may result in changes in the number of groups in different ways. This does not invalidate the number of groups according to some other mode of classification. In some cases the criterion of classification may appear to be the same as the previous one but the specific features of each of these criteria should be observed in deciding about the validity of this classification. The same term may carry different meanings e.g. the word roga, antanka, yakshman, doshaprakriti and vikara (morbidity - these terms carry the meaning of or are synonymous with both dosha and vyadhi (disease). Thus the term roga is synonymous with both the dosha and vyadhi. For the rest like hetu (etiology) etc., this term, viz. roga carries a different meaning.",
+      "english_source": "carakaonline",
+      "english_alt": "This statement (viz., that disease is both one and many) is not open to the charge of self-contradiction, because there is really no contradiction in a set of numerical operators a knitting of various groupings. Since there is thus no contradiction, the statement made above is not faulty.\n\nA classifier may classify a subject admitting of classification in one particular way. Re-classifying his subject over and over again with reference to other differentiating factors he is able to Achieve a fresh classification each time. A subsequent classification does not repudiate the validity of the previous one.\n\nAlthough the classifications may appear similar as regards number, yet in the light of the nature of other differentiating factors, they are, in fact, different\n\nDifferent things are denoted by the same term and conversely the same tiling is denoted by various synonymous terms. Thus the term morbidity is applied to the disordered humors as well as to diseases. The disordered humors are given the names of morbidity, disease or ailment, vitiated nature and disorder; and similarly the diseases too, are spoken of as disease, ailment, vitiated nature and disorder. Among these appellations, that of \"Morbidity\" is the generic term common alike to morbid humors and diseases. The differentiating factors may be different.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4-1",
+          "4-2",
+          "4-3",
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 197
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v005-006",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 6,
+      "verse_label": "5-6",
+      "section": "Physical and psychic dosha and their vitiators",
+      "sanskrit": "तत्र व्याधयोऽपरिसङ्ख्येया भवन्ति, अतिबहुत्वात्। दोषास्तु खलु परिसङ्ख्येया भवन्ति, अनतिबहुत्वात्। तस्माद्यथाचित्रं विकारानुदाहरणार्थम्, अनवशेषेण च दोषान् व्याख्यास्यामः। रजस्तमश्च मानसौ दोषौ। तयोर्विकाराः कामक्रोधलोभमोहेर्ष्यामानमदशोकचित्तो(न्तो)द्वेगभयहर्षादयः।\nवातपित्तश्लेष्माणस्तु खलु शारीरा दोषाः। तेषामपि च विकारा ज्वरातीसारशोफशोषश्वासमेहकुष्ठादयः। इति दोषाः केवला व्याख्याता विकारैकदेशश्च॥५॥\nतत्र खल्वेषां द्वयानामपि दोषाणां त्रिविधं प्रकोपणं; तद्यथा- असात्म्येन्द्रियार्थसंयोगः, प्रज्ञापराधः परिणामश्चेति॥६॥",
+      "transliteration": "tatra vyādhayō'parisaṅkhyēyā bhavanti, atibahutvāt।\ndōṣāstu khalu parisaṅkhyēyā bhavanti, anatibahutvāt।\ntasmādyathācitraṁ vikārānudāharaṇārtham, anavaśēṣēṇa ca dōṣān vyākhyāsyāmaḥ।\nrajastamaśca mānasau dōṣau।\ntayōrvikārāḥ kāmakrōdhalōbhamōhērṣyāmānamadaśōkacittō(ntō)dvēgabhayaharṣādayaḥ।\nvātapittaślēṣmāṇastu khalu śārīrā dōṣāḥ।\ntēṣāmapi ca vikārā jvarātīsāraśōphaśōṣaśvāsamēhakuṣṭhādayaḥ।\niti dōṣāḥ kēvalā vyākhyātā vikāraikadēśaśca॥5॥\ntatra khalvēṣāṁ dvayānāmapi dōṣāṇāṁ trividhaṁ prakōpaṇaṁ; tadyathā- asātmyēndriyārthasaṁyōgaḥ,prajñāparādhaḥ, pariṇāmaścēti॥6॥",
+      "transliteration_generated": false,
+      "english": "Because of their multitudinous nature, diseases are innumerable. On the other hand, dosha are numerable because of their limited number. So only some of the diseases will be explained by way of illustrations whereas dosha will be explained in their entirety.\nRajas and tamas are the dosha pertaining to the mind and the types of morbidity caused by them are kama (passion), anger, greed, attachment, envy, ego, pride grief, worry, anxiety, fear, excitement etc. Vata, pitta and kapha- these three are the dosha pertaining to the body. Diseases caused by them are fever, diarrhea, edema, consumption, dyspnoea, meha (obstinate urinary disorder including diabetes), kushtha (obstinate skin disease including leprosy) etc. Thus dosha in their entirety and diseases in parts are explained.\nBoth of these types of dosha have three types of etiological factors, viz.\nunwholesome contact with the object of senses,\nintellectual errors, and\nseasonal vagaries.",
+      "english_source": "carakaonline",
+      "english_alt": "Now, the diseases are innumerable, there being an unlimited number of them- The morbific humors on the contrary, are strictly numerable there being a limited number of them. Accordingly we shall now enter on a complete exposition of the morbific factors instancing some of the main disorders induced by them.\n\nRajas (passion) and Tamas (ignorance) are the morbific factors affecting the mind. Among the disorders brought about by these two are: desire, anger, greed, infatuation, envy, conceit, arrogance, anxiety, remorse, fear, exhilaration etc.\n\nVata, Pitta and Kapha are the morbific factors affecting the body. Among the disorders engendered by these three morbid humors are fever, diarrhea, edema, consumption, dyspnea, urinary anomalies and dermatosis etc.\n\nOf both kinds of morbific factors (Psychic and somatic), the exciting factors are three. They are-non-homologatory contact of the senses with their sense-objects, volitional transgression and time-effect.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5-6"
+        ],
+        "wisdomlib": [
+          "5-1",
+          "5-2",
+          "5",
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 146
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Factors responsible for manifestation of innumerable diseases",
+      "sanskrit": "प्रकुपितास्तु खलु ते प्रकोपणविशेषाद्दूष्यविशेषाच्च विकारविशेषानभिनिर्वर्तयन्त्यपरिसङ्ख्येयान्॥७॥",
+      "transliteration": "prakupitāstu khalu tē prakōpaṇaviśēṣāddūṣyaviśēṣācca vikāraviśēṣānabhinirvartayantyaparisaṅkhyēyān॥7॥",
+      "transliteration_generated": false,
+      "english": "Depending upon the specific nature of the causative factors and also the specificity of the tissue elements afflicted, dosha when aggravated manifest innumerable types of diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "These morbific factors when excited, generate by virtue of the diversity of exciting factors and the diversity of susceptible factors, innumerable varieties of disorders.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Psycho-somatic diseases",
+      "sanskrit": "ते च विकाराः परस्परमनुवर्तमानाः कदाचिदनुबध्नन्ति कामादयो ज्वरादयश्च॥८॥",
+      "transliteration": "tē ca vikārāḥ parasparamanuvartamānāḥ kadācidanubadhnanti kāmādayō jvarādayaśca॥8॥",
+      "transliteration_generated": false,
+      "english": "When allowed to persist for long, these psychic diseases viz. kama (passion) etc., and somatic diseases viz. fever etc., at times get combined with each other.",
+      "english_source": "carakaonline",
+      "english_alt": "These disorders both psychic such as desire etc., and somatic such as fever etc., following one another, occasionally occur together.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Psychic doshas- their eternal union",
+      "sanskrit": "नियतस्त्वनुबन्धो रजस्तमसोः परस्परं, न ह्यरजस्कं तमः प्रवर्तते ॥९॥",
+      "transliteration": "niyatastvanubandhō rajastamasōḥ parasparaṁ, na hyarajaskaṁ tamaḥ pravartatē ॥9॥",
+      "transliteration_generated": false,
+      "english": "There is an eternal union between the two dosha pertaining to mind, viz. rajas and tamas. Tamas cannot manifest its actions without rajas.",
+      "english_source": "carakaonline",
+      "english_alt": "The natural concurrence between passion and ignorance is invariable. For ignorance cannot act in the absence of passion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Combination of physical doshas",
+      "sanskrit": "(प्रायः) शारीरदोषाणामेकाधिष्ठानीयानां सन्निपातः संसर्गो वा समानगुणत्वात्; दोषा हि दूषणैः समानाः॥१०॥",
+      "transliteration": "(prāyaḥ) śārīradōṣāṇāmēkādhiṣṭhānīyānāṁ sannipātaḥ saṁsargō vā samānaguṇatvāt; dōṣā hi dūṣaṇaiḥsamānāḥ॥10॥",
+      "transliteration_generated": false,
+      "english": "The three somatic dosha located at the same place and having identical attributes mostly combine with one another (samsarga) or with all taken together (sannipata). Attributes of dosha resemble those of the factors which vitiate those dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "Of the morbific factors which have the same habitat, the discordance that occurs may extend to all the three humors or to any two of them by reason of their common morbific tendency. The morbid conditions are of the nature of the morbific factors.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.12,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Primary and Secondary diseases",
+      "sanskrit": "तत्रानुबन्ध्यानुबन्धकृतो विशेषः- स्वतन्त्रो व्यक्तलिङ्गो यथोक्तसमुत्थानप्रशमो भवत्यनुबन्ध्यः, तद्विपरीतलक्षणस्त्वनुबन्धः। अनुबन्ध्यलक्षणसमन्वितास्तत्र\nयदि दोषा भवन्ति तत्त्रिकं सन्निपातमाचक्षते, द्वयं वा संसर्गम्। अनुबन्ध्यानुबन्धविशेषकृतस्तु बहुविधो दोषभेदः। एवमेष सञ्ज्ञाप्रकृतो भिषजां दोषेषु व्याधिषु च नानाप्रकृतिविशेषव्यूहः ॥११॥",
+      "transliteration": "tatrānubandhyānubandhakr̥tō viśēṣaḥ- svatantrō vyaktaliṅgō yathōktasamutthānapraśamōbhavatyanubandhyaḥ, tadviparītalakṣaṇastvanubandhaḥ।\nanubandhyalakṣaṇasamanvitāstatra yadi dōṣā bhavanti tattrikaṁ sannipātamācakṣatē, dvayaṁ vāsaṁsargam।\nanubandhyānubandhaviśēṣakr̥tastu bahuvidhō dōṣabhēdaḥ।\nēvamēṣa sañjñāprakr̥tō bhiṣajāṁ dōṣēṣu vyādhiṣu ca nānāprakr̥tiviśēṣavyūhaḥ ॥11॥",
+      "transliteration_generated": false,
+      "english": "Characteristic features of primary and secondary (subordinate) diseases are as follows:\nThe primary disease manifests its own symptoms independently; this morbid condition is caused by factors specific to the manifestation of the disease. This can be cured by the therapies prescribed for that particular disease. The subordinate disease is characterized by opposite features. If all the three dosha are primarily vitiated at a time, the condition is known as sannipata. If only two of the dosha are vitiated, it is called samsarga. Depending upon the primary and subordinate nature of dosha, they are of many types. Considering such characteristic features, physicians attribute various names (like jwara or fever and atisara or diarrhea) to different conditions caused by dosha and diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "The differential characteristics of primary and secondary, affections arc as follows: The primary condition is that which is independent, manifests definite symptoms and has an onset and subsistence as laid down. The secondary affection is th:t which is contrary to this description.\n\nIf all the three provoked humors are accompanied by signs of secondary affections, it is called 'tri-discordance'; if only two of the humors are affected, the condition is called bi-discordance\n\nFrom this distinction, of primary and secondary affections, there proceed the various groupings of morbid humors. Thus come about the classifications of the various causative factors as set out in the nomenclature of physicians with reference to morbific humors and diseaseconditions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11-1",
+          "11-2",
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 120
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Four types of Agni",
+      "sanskrit": "अग्निषु तु शारीरेषु चतुर्विधो विशेषो बलभेदेन भवति। तद्यथा- तीक्ष्णो, मन्दः, समो, विषमश्चेति। तत्र तीक्ष्णोऽग्निः सर्वापचारसहः, तद्विपरीतलक्षणस्तु मन्दः, समस्तु खल्वपचारतो विकृतिमापद्यतेऽनपचारतस्तु प्रकृताववतिष्ठते,\nसमलक्षणविपरीतलक्षणस्तु विषम इति। एते चतुर्विधा भवन्त्यग्नयश्चतुर्विधानामेव पुरुषाणाम्। तत्र समवातपित्तश्लेष्मणां प्रकृतिस्थानां समा भवन्त्यग्नयः, वातलानां तु वाताभिभूतेऽग्न्यधिष्ठाने विषमा भवन्त्यग्नयः, पित्तलानां तु पित्ताभिभूते ह्यग्न्यधिष्ठाने तीक्ष्णा भवन्त्यग्नयः, श्लेष्मलानां तु श्लेष्माभिभूतेऽग्न्यधिष्ठाने मन्दा भवन्त्यग्नयः॥१२॥",
+      "transliteration": "agniṣu tu śārīrēṣu caturvidhō viśēṣō balabhēdēna bhavati।\ntadyathā- tīkṣṇō, mandaḥ, samō, viṣamaścēti।\ntatra tīkṣṇō'gniḥ sarvāpacārasahaḥ, tadviparītalakṣaṇastu mandaḥ, samastu khalvapacāratōvikr̥timāpadyatē'napacāratastu prakr̥tāvavatiṣṭhatē, samalakṣaṇaviparītalakṣaṇastu viṣama iti।\nētē caturvidhā bhavantyagnayaścaturvidhānāmēva puruṣāṇām।\ntatra samavātapittaślēṣmaṇāṁ prakr̥tisthānāṁ samā bhavantyagnayaḥ, vātalānāṁ tuvātābhibhūtē'gnyadhiṣṭhānē viṣamā bhavantyagnayaḥ, pittalānāṁ tu pittābhibhūtē hyagnyadhiṣṭhānē tīkṣṇābhavantyagnayaḥ, ślēṣmalānāṁ tu ślēṣmābhibhūtē'gnyadhiṣṭhānē mandā bhavantyagnayaḥ॥12॥",
+      "transliteration_generated": false,
+      "english": "Depending upon their intensity, agni(factors responsible for digestion and metabolism) located in the body of human beings can be classified under four categories, viz. tikshna (severe), manda (low), sama (normal) and vishama (irregular). The tikshna type is capable of tolerating all types of irregularities whereas the manda type is of opposite nature, i.e. even a small irregularity will impair its functioning. The sama or balanced type of agni gets impaired even by minor irregularities; it maintains its normalcy so long as there is no irregularity. The irregular type of agni, as opposed to sama or balanced type, sometimes gets impaired and sometime it does not get impaired by irregularities.\nThese four types of agni occur in the four types of individuals. In individuals having vata, pitta and kapha in their balanced and normal state, the agni are regular or balanced. In the case of individuals having the dominance of vata constitution, due to the affliction of the site of agni by vata, their agni are irregular. In the case of individuals having the dominance of pitta, the agni are sharp. Similarly, in the case of individuals having the dominance of kapha in the constitution, the agni are mild due to the affliction of the site of agni by kapha.",
+      "english_source": "carakaonline",
+      "english_alt": "The thermal clement in the body is differentiated into four types according to its intensity.\n\nThus, it is found to be acute, mild, regular and irregular. Among these, the acute type is capable of coping with all kinds of indiscretions; of a contrary nature to this is the mild type. The regular type is that which becomes impaired by indiscretions, but in the absence of indiscretions, maintains its normal condition; the irregular is that which is of the opposite characteristics to the last.\n12-(3) These four types of thermal elements are seen in the four types of men.\n\nIn persons with equipoised Vata-Pitta-Kapha habitus, when in their normal condition, the thermal processes are of the normal type. In persons with Vata habitus, if the preponderant Vata has overpowered the seat of heat, the thermal processes become of the irregular type. In persons of the Pitta habitus if the preponderant Pitta has overpowered the seat of heat, the thermal processes become of the acute type. In persons of Kapha habitus, if the preponderant Kapha has overpowered the seat of heat, the thermal processes become of the mild type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12-1",
+          "12-2",
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 209
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Physical constitution",
+      "sanskrit": "तत्र केचिदाहुः- न समवातपित्तश्लेष्माणो जन्तवः सन्ति, विषमाहारोपयोगित्वान्मनुष्याणां; तस्माच्च वातप्रकृतयः केचित्, केचित् पित्तप्रकृतयः, केचित् पुनः श्लेष्मप्रकृतयो भवन्तीति। तच्चानुपपन्नं, कस्मात् कारणात्? समवातपित्तश्लेष्माणं ह्यरोगमिच्छन्ति भिषजः, यतः प्रकृतिश्चारोग्यम्, आरोग्यार्था च भेषजप्रवृत्तिः, सा चेष्टरूपा, तस्मात् सन्ति समवातपित्तश्लेष्माणः; न खलु सन्ति वातप्रकृतयः पित्तप्रकृतयः श्लेष्मप्रकृतयो वा।\nतस्य तस्य किल दोषस्याधिक्यात् सा सा दोषप्रकृतिरुच्यते मनुष्याणां, न च विकृतेषु\nदोषेषु प्रकृतिस्थत्वमुपपद्यते, तस्मान्नैताः प्रकृतयः सन्ति; सन्ति तु खलु वातलाः\nपित्तलाः श्लेष्मलाश्च, अप्रकृतिस्थास्तु ते ज्ञेयाः॥१३॥",
+      "transliteration": "tatra kēcidāhuḥ- na samavātapittaślēṣmāṇō jantavaḥ santi, viṣamāhārōpayōgitvānmanuṣyāṇāṁ; tasmāccavātaprakr̥tayaḥ kēcit, kēcit pittaprakr̥tayaḥ, kēcit punaḥ ślēṣmaprakr̥tayō bhavantīti।\ntaccānupapannaṁ, kasmāt kāraṇāt? samavātapittaślēṣmāṇaṁ hyarōgamicchanti bhiṣajaḥ, yataḥ prakr̥tiścārōgyam, ārōgyārthā ca bhēṣajapravr̥ttiḥ, sā cēṣṭarūpā, tasmāt santi samavātapittaślēṣmāṇaḥ; nakhalu santi vātaprakr̥tayaḥ pittaprakr̥tayaḥ ślēṣmaprakr̥tayō vā।\ntasya tasya kila dōṣasyādhikyāt sā sā dōṣaprakr̥tirucyatē manuṣyāṇāṁ, na ca vikr̥tēṣu dōṣēṣuprakr̥tisthatvamupapadyatē, tasmānnaitāḥ prakr̥tayaḥ santi; santi tu khalu vātalāḥ pittalāḥ ślēṣmalāśca,aprakr̥tisthāstu tē jñēyāḥ॥13॥",
+      "transliteration_generated": false,
+      "english": "Some scholars hold the view that living beings cannot have a balanced state of vata, pitta and kapha in their body because they are accustomed to the intake of diets which are seldom balanced. Therefore, according to them some individuals have vata prakriti (vatika constitution), some have pitta prakriti (pattika constitution) and the rest have kapha prakriti (shlaishmika constitution). This is not correct because physicians take an individual to be healthy only when vata, pitta and kapha in his body are in a state of equilibrium and health represents the natural state of the body. It is with a view to maintaining good health that all types of treatments are prescribed. That state of the body is the most cherished one. Therefore, there are individuals having the balanced state of vata, pitta and kapha in their body.\nThe use of terms like vata prakriti, pitta prakriti and kapha prakriti is not correct because in these types of constitutions, there is always a dominance of dosha in the bodies of individuals. Prakriti means a normal or natural state and there should not be any dominance of dosha in the bodies of such individuals. So such individuals as are having the dominance of one or the other dosha cannot be described to have the normal state of their body. Thus to use the correct term, they are vatala (having the dominance of vata), pittala (having the dominance of pitta) and shlesmala (having the dominance of kapha), and these do not indicate the normal state of their body.",
+      "english_source": "carakaonline",
+      "english_alt": "Some object here that there are no human beings with the equipoised condition of Vata-Pitta-Kapha, as men are given to a dietary made up of miscellaneous articles. In consequence of this, some persons tend to be of the Vata habitus, some of the Pitta habitus and some of the Kapha habitus\n\nThis position, however, is not tenable. Why is it not tenable? Because of the following consideration. It is the men in whom the three humors-Vata, Pitta and Kapha are equally balanced that the physicians describe as being healthy. Since balance or concordance of humors is health, and since it is for the sake of health that medicine is used, and since the use of medicine is resorted to as a desideratum, therefore, it follows, from all this, that there are men with the equipoised habitus of Vata, Pitta, Kapha and there is no such thing as a Vata norm, a Pitta norm or a Kapha norm\n\nOn account of the preponderance of this or that humor in a man, he is spoken of, for convenience, as belonging to this or that humoral habitus; but there is no question of such a type being considered as normal as it is definitely an abnormal condition, the humors being aggravated. Therefore, these different types of habitus cannot be said to exist as representing the normal condition of health. There are, to be sure, persons with a preponderance of Vata, Pitta or Kapha humor but these are to be known as departures from the normal condition.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13-1",
+          "13-2",
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 255
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Management of persons having different types of physical constitution",
+      "sanskrit": "तेषां तु खलु चतुर्विधानां पुरुषाणां चत्वार्यनुप्रणिधानानि\nश्रेयस्कराणि भवन्ति। तत्र समसर्वधातूनां सर्वाकारसमम्, अधिकदोषाणां तु त्रयाणां यथास्वं दोषाधिक्यमभिसमीक्ष्य दोषप्रतिकूलयोगीनि त्रीण्यनु(न्न)प्रणिधानानि श्रेयस्कराणि भवन्ति यावदग्नेः समीभावात्, समे तु सममेव कार्यम्; एवं चेष्टा भेषजप्रयोगाश्चापरे। तान् विस्तरेणानुव्याख्यास्यामः॥१४॥",
+      "transliteration": "tēṣāṁ tu khalu caturvidhānāṁ puruṣāṇāṁ catvāryanupraṇidhānāni śrēyaskarāṇi bhavanti।\ntatra samasarvadhātūnāṁ sarvākārasamam, adhikadōṣāṇāṁ tu trayāṇāṁ yathāsvaṁdōṣādhikyamabhisamīkṣya dōṣapratikūlayōgīni trīṇyanu(nna)praṇidhānāni śrēyaskarāṇi bhavanti yāvadagnēḥsamībhāvāt, samē tu samamēva kāryam; ēvaṁ cēṣṭā bhēṣajaprayōgāścāparē।\ntān vistarēṇānuvyākhyāsyāmaḥ॥14॥",
+      "transliteration_generated": false,
+      "english": "Four types of regimens are prescribed for the benefit of these four categories of individuals. For an individual having the balance state of all dosha, all the regimens to be adopted by him should be of balanced type. When there is predominance of dosha, depending upon the nature of the dosha involved, it is useful to adopt such three regimens as would be in contradiction with these three predominating dosha till there is normalcy of agni. It is only after the normalcy of the agni is attained, balanced regimens should be adopted. Similarly, various therapies and other regimens should be administered to these four categories of individuals. We shall now explain them in detail.",
+      "english_source": "carakaonline",
+      "english_alt": "For these four classes of men there are four different kinds of regimen which are beneficial.\n\nFor those who evince the balanced condition of the three humors, the regimen too, is of the balanced type As regards the remaining three who suffer from the preponderance of one or the other of the humors, three distinct regimens that are antagonistic to the preponderant humors are devised for their benefit, keeping in view the particular humoral excess which has to be corrected. These regimens are to be observed till the thermal processes have returned to the normal. Once they have become normal, a regimen of moderation should be followed. Whatever else, by way of medicine, contributes to this end-all that, is the desideratum we shall now explain at length.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14-1",
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 114
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Three types of patients based upon dosha dominance",
+      "sanskrit": "त्रयस्तु पुरुषा भवन्त्यातुराः, ते त्वनातुरास्तन्त्रान्तरीयाणां भिषजाम्। तद्यथा- वातलः,पित्तलः, श्लेष्मलश्चेति। तेषामिदं विशेषविज्ञानं- वातलस्य वातनिमित्ताः, पित्तलस्य पित्तनिमित्ताः, श्लेष्मलस्य श्लेष्मनिमित्ता व्याधयः प्रायेण बलवन्तश्च भवन्ति॥१५॥",
+      "transliteration": "trayastu puruṣā bhavantyāturāḥ, tē tvanāturāstantrāntarīyāṇāṁ bhiṣajām।\ntadyathā- vātalaḥ, pittalaḥ, ślēṣmalaścēti।\ntēṣāmidaṁ viśēṣavijñānaṁ- vātalasya vātanimittāḥ, pittalasya pittanimittāḥ, ślēṣmalasya ślēṣmanimittāvyādhayaḥ prāyēṇa balavantaśca bhavanti॥15॥",
+      "transliteration_generated": false,
+      "english": "Vatala (dominance of vata), pittala (dominance of pitta) and shleshmala (dominance of kapha)- these three are the morbid state in individuals, even though, according to another school of thought they represent the natural states of the body. Their characteristic features are as given below: - vatala, pittala and shleshmala types of individuals are more susceptible to vatika, pittika and shlaishmika diseases respectively and such diseases in the respective types of individual become very severe.",
+      "english_source": "carakaonline",
+      "english_alt": "All the three following types of men are to be regarded as diseased, although in the opinion of the physicians belonging to another school of thought, they are not to be so regarded. They are: persons of the Vata type, the Pitta type and the Kapha type. The special characteristics of these three types are as follows:-The Vata disorders in the case of the Vata type, the Pitta disorders in the case of the Pitta type and the Kapha disorders in the case of the Kapha type are more liable to occur and in greater severity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 74
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Principles of management of vata dosha dominance",
+      "sanskrit": "तत्र वातलस्य वातप्रकोपणान्यासेवमानस्य क्षिप्रं वातः प्रकोपमापद्यते, न तथेतरौ दोषौ; स तस्य प्रकोपमापन्नो यथोक्तैर्विकारैः शरीरमुपतपति बलवर्णसुखायुषामुपघाताय। तस्यावजयनं- स्नेहस्वेदौ विधियुक्तौ, मृदूनि च संशोधनानि स्नेहोष्णमधुराम्ललवणयुक्तानि, तद्वदभ्यवहार्याणि, अभ्यङ्गोपनाहनोद्वेष्टनोन्मर्दनपरिषेकावगाहनसंवाहनावपीडनवित्रासनविस्मापनविस्मारणानि, सुरासवविधानं, स्नेहाश्चानेकयोनयो दीपनीयपाचनीयवातहरविरेचनीयोपहितास्तथा शतपाकाः\nसहस्रपाकाः सर्वशश्च प्रयोगार्थाः, बस्तयः, बस्तिनियमः सुखशीलता चेति॥१६॥",
+      "transliteration": "tatra vātalasya vātaprakōpaṇānyāsēvamānasya kṣipraṁ vātaḥ prakōpamāpadyatē, na tathētarau dōṣau; satasya prakōpamāpannō yathōktairvikāraiḥ śarīramupatapati balavarṇasukhāyuṣāmupaghātāya।\ntasyāvajayanaṁ- snēhasvēdau vidhiyuktau, mr̥dūni ca saṁśōdhanāni snēhōṣṇamadhurāmlalavaṇayuktāni,tadvadabhyavahāryāṇi,abhyaṅgōpanāhanōdvēṣṭanōnmardanapari\nṣēkāvagāhanasaṁvāhanāvapīḍanavitrāsanavismāpanavismāraṇāni,surāsavavidhānaṁ, snēhāścānēkayōnayō dīpanīyapācanīyavātaharavirēcanīyōpahitāstathā śatapākāḥsahasrapākāḥ sarvaśaśca prayōgārthāḥ, bastayaḥ, bastiniyamaḥ sukhaśīlatā cēti॥16॥",
+      "transliteration_generated": false,
+      "english": "If vatala type of individual resorts to such things which are aggravators of vata, vata in his body gets aggravated immediately. This does not happen in case of remaining two dosha. The aggravated vata afflicts individuals by the manifestation of disease already described, resulting in the impairment of strength, complexion, happiness and longevity. The following therapies alleviate this dosha:\nProper administration of oleation and fomentation;\nMild purgative prepared by the addition of fat, hot things and substances having sweet, sour and saline tastes;\nFood having the ingredients of the above mentioned properties.\nMassage, poultices, bandages, kneading, effusion, bath, samvahana (pressing and massaging by hand), pressing, using means of terrifying, methods of surprising and making oneself to forget (bad memories)\nUse of wine and asavas (fermented drinks)\nFats from different sources mixed with drugs having digestive, stimulant, carminative, vata alleviating and purgative properties- they may be boiled hundred and thousand times and be used for being administered in different ways, viz. internal use, massage, enema, etc., and\nObservance of enema regimens, its regulations and adopting comfort (in behavior and lifestyle)",
+      "english_source": "carakaonline",
+      "english_alt": "If a person of the Vata habitus who is given to indulgence in Vata-provoking things, the Vata is really aggravated; not so the other two humors Thus exacerbated, the Vata afflicts its victim's body with the disorders mentioned and impairs his strength, complexion ease and span of life.\n\nThe following measures are indicated to counteract and subdue the condition. Oleation and sudation in the prescribed manner; mild purifications with unctuous, hot, sweet, sour, and salt medication; dietary articles of a similar character; inunction, poultices, bandages, friction, affusions, immersion-bath, hand-massage, kneading, shock-therapy, surprise-therapy, de-memorising therapy, prescriptions of wines and spirits, unctuous substances derived from various sources and medicated with digestive stimulants, digestives, correctives of Vata and purgatives and which have been prepared a hundred times or a thousand times and rendered worthy of use in every way; enemata, the regimen that goes with enemata and habituation to the comforts of life.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16-1",
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "16",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 179
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Principles of management of pitta dosha dominance",
+      "sanskrit": "पित्तलस्यापि पित्तप्रकोपणान्यासेवमानस्य क्षिप्रं\nपित्तं प्रकोपमापद्यते, न तथेतरौ दोषौ; तदस्य प्रकोपमापन्नं यथोक्तैर्विकारैः शरीरमुपतपति\nबलवर्णसुखायुषामुपघाताय। तस्यावजयनं- सर्पिष्पानं, सर्पिषा च स्नेहनम्, अधश्च दोषहरणं,\nमधुरतिक्तकषायशीतानां चौषधाभ्यवहार्याणामुपयोगः, मृदुमधुरसुरभिशीतहृद्यानां गन्धानां चोपसेवा,\nमुक्तामणिहारावलीनां च परमशिशिरवारिसंस्थितानां धारणमुरसा, क्षणे क्षणेऽग्र्यचन्दनप्रियङ्गुकालीयमृणालशीतवातवारिभिरुत्पलकुमुदकोकनदसौगन्धिकपद्मानुगतैश्च वारिभिरभिप्रोक्षणं, श्रुतिसुखमृदुमधुरमनोऽनुगानां\nच गीतवादित्राणां श्रवणं, श्रवणं चाभ्युदयानां, सुहृद्भिः संयोगः, संयोगश्चेष्टाभिः स्त्रीभिः शीतोपहितांशुकस्रग्धारिणीभिः, निशाकरांशुशीतलप्रवातहर्म्यवासः, शैलान्तरपुलिनशिशिरसदनवसनव्यजनपवनसेवनं, रम्याणां चोपवनानां सुखशिशिरसुरभिमारुतोपहितानामुपसेवनं, सेवनं चपद्मोत्पलनलिनकुमुदसौगन्धिकपुण्डरीकशतपत्रहस्तानां, सौम्यानां च सर्वभावानामिति॥१७॥",
+      "transliteration": "pittalasyāpi pittaprakōpaṇānyāsēvamānasya kṣipraṁ pittaṁ prakōpamāpadyatē, na tathētarau dōṣau;tadasya prakōpamāpannaṁ yathōktairvikāraiḥ śarīramupatapati balavarṇasukhāyuṣāmupaghātāya।\ntasyāvajayanaṁ- sarpiṣpānaṁ, sarpiṣā ca snēhanam, adhaśca dōṣaharaṇaṁ, madhuratiktakaṣāyaśītānāṁcauṣadhābhyavahāryāṇāmupayōgaḥ, mr̥dumadhurasurabhiśītahr̥dyānāṁ gandhānāṁ cōpasēvā,muktāmaṇihārāvalīnāṁ ca paramaśiśiravārisaṁsthitānāṁ dhāraṇamurasā, kṣaṇēkṣaṇē'gryacandanapriyaṅgukālīyamr̥ṇālaśītavātavāribhirutpalakumudakōkanadasaugandhikapadmānugataiścavāribhirabhiprōkṣaṇaṁ, śrutisukhamr̥dumadhuramanō'nugānāṁ ca gītavāditrāṇāṁ śravaṇaṁ, śravaṇaṁcābhyudayānāṁ, suhr̥dbhiḥ saṁyōgaḥ, saṁyōgaścēṣṭābhiḥ strībhiḥ śītōpahitāṁśukasragdhāriṇībhiḥ,niśākarāṁśuśītalapravātaharmyavāsaḥ, śailāntarapulinaśiśirasadanavasanavyajanapavanasēvanaṁ,ramyāṇāṁ cōpavanānāṁ sukhaśiśirasurabhimārutōpahitānāmupasēvanaṁ, sēvanaṁ capadmōtpalanalinakumudasaugandhikapuṇḍarīkaśatapatrahastānāṁ, saumyānāṁ casarvabhāvānāmiti॥17॥\nPittalasyApi PittaprakopaNAnyAsevamAnasya kShipraM PittaM\nprakopamApadyate, na tathetarau doShau;tadasya prakopamApannaM\nyathoktairvikAraiH sharIramupatapati balavarNasukhAyuShAmupaghAtAya। tasyAvajayanaM-\nsarpiShpAnaM,sarpiShA ca snehanam, adhashca doShaharaNaM, madhuratiktakaShAyashItAnAM cauShadhAbhyavahAryANAmupayogaH,mRudumadhurasurabhishItahRudyAnAM gandhAnAM",
+      "transliteration_generated": false,
+      "english": "If a pittaja individual resorts to such things as are aggravators of pitta, pitta in his body gets aggravated immediately. This does not happen in the case of remaining two dosha. The aggravated pitta afflicts the individual by the manifestation of diseases already described resulting in the impairment of strength, complexion, happiness and longevity. The following therapies alleviate this dosha:\nConsumption of ghee;\nOleation by ghee;\nPurgation;\nUse of drugs and diets having sweet, bitter and astringent tastes; and cooling property;\nUse of scents which are mild, sweet, fragrant, cooling and cordial;\nUse in the chest of pearls, jewels and garlands which are kept in excessively cold water;\nFrequent sprinkling of cold water and cold air of agryachandana (Santalum album Linn.), priyangu (Callicarpa macrophylla), kaliya (yellow variety of chandana) and mrinala (lotus stalk) mixed with utpala (Nymphaea alba Linn.), kumuda (a variety of utpala), kokanada (a variety of utpala red in color), saugandhika (a variety of utpala) and padma (Nelumbo nucifera Gaertn.)\nHearing of songs and music which are pleasing to ears, mild, sweet and agreeable;\nHearing the information regarding prosperity;\nKeeping company of friends;\nCompany of agreeable ladies wearing cooling garments and garlands;\nResidence in buildings which is cooled by the moon rays and exposed to the breezes from all sides;\nResidence in cold places in mountains and river banks, use of cold apparel and exposure to the cold winds of fans;\nVisiting beautiful garden having pleasing, cold and fragrant wind;\nUse of flower of padma (Nelumbo ncifera Gaertn.), utpala (Nymphaea alba linn.), nalina (a type of lotus), kumuda (a variety of utpala), saugandhika (a variety of utpala), pundarika( Nymphaea lotus Linn.) and satapatra ( a variety of lotus); and\nAdoption of such other regimens as are of soothing nature.",
+      "english_source": "carakaonline",
+      "english_alt": "Similarly, in the Pitta patient who is given to the indulgence of Pitta-provoking things, the Pitta is readily aggravated; not so the other two humors. Thus exacerbated, the Pitta afflicts its victim's body with the disorders mentioned, tending to impair his strength, complexion, ease and his span of life.\n\nTo counteract and subdue such a condition the following measures should be taken:-potion of ghee; oleation procedure with ghee; purgation; use of medicines and food-stuffs that are sweet, bitter, astringent and refrigerant; use of scents which are mild, sweet, fragrant, cooling and cordial; wearing on the chest of necklaces of pearls and gems which have been kept in ice-cold water; frequent sprinkling of water mixed with white sandal, Roxburg's five-leaved tree of beauty, yellow sandal wood, lotus stalks and cooled by wind and sprinkling of water from drenched blue lotuses, night lotuses, sacred lotuses and fragrant lotuses; listening to songs and the playing of musical instruments, which are pleasing to the ears, mild, sweet and agreeable; listening to edifying talk; keeping the company of well-wishers, keeping also the company of agreeable women, wearing cool garments and garlands; residence in palatial mansions cooled by the rays of the moon and exposed to breezes blowing from every direction; camping in the interior of mountains, or on river banks or staying in cooled rooms, the use of cool raiment and of cool breezes from fans; resorting to delightful pleasure gardens through which blow pleasant, cool and fragrant breezes; the use of nosegays of lotuses, blue lotuses; dark lotuses, moon lotuses, fragrant lotuses. White lotuses, and king lotuses and the use in general of all sootbing-things.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17-1",
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 291
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Principles of management of kapha dosha dominance",
+      "sanskrit": "श्लेष्मलस्यापि श्लेष्मप्रकोपणान्यासेवमानस्य क्षिप्रं श्लेष्मा प्रकोपमापद्यते, न तथेतरौ दोषौ; स तस्य प्रकोपमापन्नोयथोक्तैर्विकारैः शरीरमुपतपति बलवर्णसुखायुषामुपघाताय।\nतस्यावजयनं- विधियुक्तानि तीक्ष्णोष्णानि संशोधनानि, रूक्षप्रायाणि चाभ्यवहार्याणि कटुकतिक्तकषायोपहितानि, तथैवधावनलङ्घनप्लवनपरिसरणजागरणनियुद्धव्यवायव्यायामोन्मर्दनस्नानोत्सादनानि, विशेषतस्तीक्ष्णानां दीर्घकालस्थितानां चमद्यानामुपयोगः, सधूमपानः सर्वशश्चोपवासः, तथोष्णं वासः, सुखप्रतिषेधश्च सुखार्थमेवेति॥१८॥",
+      "transliteration": "ślēṣmalasyāpi ślēṣmaprakōpaṇānyāsēvamānasya kṣipraṁ ślēṣmā prakōpamāpadyatē, na tathētarau dōṣau;sa tasya prakōpamāpannō yathōktairvikāraiḥ śarīramupatapati balavarṇasukhāyuṣāmupaghātāya।\ntasyāvajayanaṁ- vidhiyuktāni tīkṣṇōṣṇāni saṁśōdhanāni, rūkṣaprāyāṇi cābhyavahāryāṇikaṭukatiktakaṣāyōpahitāni, tathaivadhāvanalaṅghanaplavanaparisaraṇajāgaraṇaniyuddhavyavāyavyāyāmōnmardanasnānōtsādanāni,viśēṣatastīkṣṇānāṁ dīrghakālasthitānāṁ ca madyānāmupayōgaḥ, sadhūmapānaḥ sarvaśaścōpavāsaḥ,tathōṣṇaṁ vāsaḥ, sukhapratiṣēdhaśca sukhārthamēvēti॥18॥",
+      "transliteration_generated": false,
+      "english": "If shlaishmala types of individual resorts to such things as are aggravators of kapha, then kapha in his body gets aggravated immediately; this does not happen to the remaining two dosha. The aggravated kapha afflicts the individual by the manifestation of diseases already described, resulting in the impairment of strength, complexion, happiness and longevity. The following therapies alleviate this dosha:\nProper administration of strong and hot elimination therapies;\nIntake of diet which is mostly ununctuous and is composed of ingredients having pungent, bitter and astringent tastes;\nRunning, jumping, swimming, whirling, keeping awake during night, fighting, sexual intercourse, exercise, unction, bath and oil massage;\nIntake of strong wines preserved for a long time;\nAll lightening therapies along with herbal smoking;\nUse of warm apparel; and\nGiving up comforts of life with a view to enjoying happiness ultimately.",
+      "english_source": "carakaonline",
+      "english_alt": "Similarly, in the person of the Kapha habitus given to indulgence in Kapha-provoking things, the Kapha is readily aggravated; not so the other two humors. Thus exacerbated, the Kapha afflicts its victim's body with the disorders already mentioned, tending to impair his strength, complexion, ease and span of life.\n\nTo counteract and subdue such a condition the following, therapeutic measures are indicated:-the systematic use of the purificatory procedures with acute and hot articles, the use of dietary which is for the most part of a dry nature and has been treated with pungent, bitter and astringent ingredients; as also running, jumping, leaping, whirling, about, walking, wrestling, sexual congress, exercise, massage, baths and oily, massage; particularly the drinking of strong wines of old vintage, lightening therapy of all kinds, in conjunction with the use of smoking; the wearing of warm apparel and the giving up of the comforts of life with a view to eventual happiness.\nThe qualifications for the Kind's physicianship",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18-1",
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 136
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Characteristics of royal physician",
+      "sanskrit": "भवति चात्र- सर्वरोगविशेषज्ञः सर्वकार्यविशेषवित्। सर्वभेषजतत्त्वज्ञो राज्ञः प्राणपतिर्भवेदिति॥१९॥",
+      "transliteration": "bhavati cātra-\nsarvarōgaviśēṣajñaḥ sarvakāryaviśēṣavit। sarvabhēṣajatattvajñō rājñaḥ prāṇapatirbhavēditi॥19॥",
+      "transliteration_generated": false,
+      "english": "Thus it is said:-\nA man well versed with the specific features of all diseases, principles of their treatment and properties of all medicaments is entitled to be a royal physician.",
+      "english_source": "carakaonline",
+      "english_alt": "The man who is, acquainted with the characteristics of all diseases, versed in all therapeutic measures aud conversant with the true properties of all drugs, is worthy of being made the custodian of the king's life.\nHere are the recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "vimanasthana_ch06_v020-022",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 22,
+      "verse_label": "20-22",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nप्रकृत्यन्तरभेदेन रोगानीकविकल्पनम्। परस्पराविरोधश्च सामान्यं रोगदोषयोः॥२०॥\nदोषसङ्ख्या विकाराणामेकदेशः प्रकोपणम्। जरणं प्रति चिन्ता च कायाग्नेर्धुक्षणानि च॥२१॥\nनराणां वातलादीनां प्रकृतिस्थापनानि च। रोगानीके विमानेऽस्मिन् व्याहृतानि महर्षिणा॥२२॥",
+      "transliteration": "tatra ślōkāḥ-\nprakr̥tyantarabhēdēna rōgānīkavikalpanam। parasparāvirōdhaśca sāmānyaṁ rōgadōṣayōḥ॥20॥\ndōṣasaṅkhyā vikārāṇāmēkadēśaḥ prakōpaṇam।\njaraṇaṁ prati cintā ca kāyāgnērdhukṣaṇāni ca॥21॥",
+      "transliteration_generated": false,
+      "english": "To sum up, in this chapter, groups of diseases based upon vata etc. prakriti types, non-contradiction of classified categories of diseases, similarity in dosha and roga, numbers of dosha, diseases with one type, causes of vitiation of dosha, description of agni, and means to stimulate it's functions, vata etc. dominant types of persons and their management to maintain normalcy of dosha are described in details by sage Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "The classification of disease-groups arising from the difference in their nature etc., the reconciliation of the seeming contradiction involved in classifying diseases variously; the homogeneity of disease and the humoral fault; the enumeration of the morbific factor (psychic and somatic); partial enumeration of the morbid conditions; the manner in which the humors get aggravated; exposition of the thermal element; the method of maintaining the thermal processes; the therapeutic measures for restoring those suffering from the excess of a particular humor to normality; all this, has been set out by the great sage in the chapter on Specific Detefmination of the Measure of Disease-groups.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20-22"
+        ],
+        "wisdomlib": [
+          "20-22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 68
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "6",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Speclip Determination of Measure in the treatise compiled by Agnivesha and revised by Caraka, the sixth chapter entitled \"The Specific Determination of the Measure of Nosology (roganika-vimana-rogānīka)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 18,
+    "verses": 22,
+    "both_english": 18,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 17,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 2102,
+    "words_english_alt": 2224
+  }
+}

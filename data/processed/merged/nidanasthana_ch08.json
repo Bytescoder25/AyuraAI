@@ -1,0 +1,1185 @@
+{
+  "sthana": "Nidanasthana",
+  "sthana_number": 2,
+  "chapter_number": 8,
+  "chapter_slug": "nidanasthana_ch08",
+  "chapter_title_english": "Diagnosis and etiopathogenesis of seizure disorders",
+  "chapter_title_english_alt": "The Pathology of Epilepsy (apasmara-nidana)",
+  "chapter_title_sanskrit": "Apasmara Nidana Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Apasmara_Nidana_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629262.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Pathology of Epilepsy (apasmara-nidana)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629262.html",
+        "verses": 50
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "nidanasthana_ch08_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातोऽपस्मारनिदानं व्याख्यास्यामः ॥१॥\nइति ह स्माह भगवानात्रेयः ॥२॥",
+      "transliteration": "athātō'pasmāranidānaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Apasmara Nidana\" (Diagnosis and etiopathogenesis of seizure disorders). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled, \"The Pathology of Epilepsy (apasmara-nidana)\".\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 18
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Four types of apasmara",
+      "sanskrit": "इह खलु चत्वारोऽपस्मारा भवन्ति वातपित्तकफसन्निपातनिमित्ताः ॥३॥",
+      "transliteration": "iha khalu catvārō'pasmārā bhavanti vātapittakaphasannipātanimittāḥ॥3॥",
+      "transliteration_generated": false,
+      "english": "There are four types of apasmara caused by vata, pitta, kapha and sannipatika (combination of all the three doshas).",
+      "english_source": "carakaonline",
+      "english_alt": "There are four kinds of epilepsy (apasmara), the Vata type, the Pitta type, the Kapha type and the tri-discordance type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Persons prone to apasmara",
+      "sanskrit": "त एवंविधानां प्राणभृतां क्षिप्रमभिनिर्वर्तन्ते; तद्यथा- रजस्तमोभ्यामुपहतचेतसामुद्भ्रान्तविषमबहुदोषाणां समलविकृतोपहितान्यशुचीन्यभ्यवहारजातानि वैषम्ययुक्तेनोपयोगविधिनोपयुञ्जानानां\nतन्त्रप्रयोगमपि च विषममाचरतामन्याश्च शरीरचेष्टा\nविषमाः समाचरतामत्युपक्षयाद्वा दोषाः प्रकुपिता: रजस्तमोभ्यामुपहतचेतसामन्तरात्मनः श्रेष्ठतममायतनं हृदयमुपसृत्योपरि तिष्ठन्ते,\nतथेन्द्रियायतनानि च । तत्र चावस्थिताः सन्तो यदा हृदयमिन्द्रियायतनानि चेरिताः कामक्रोधभयलोभमोहहर्षशोकचिन्तोद्वेगादिभिः सहसाऽभिपूरयन्ति, तदा जन्तुरपस्मरति ॥४॥",
+      "transliteration": "ta ēvaṁvidhānāṁ prāṇabhr̥tāṁ kṣipramabhinirvartantē; tadyathā- Rajas tamōbhyāmupahatacētasāmudbhrāntaviṣamabahudōṣāṇāṁ samalavikr̥tōpahitānyaśucīnyabhyavahārajātāni vaiṣamyayuktēnōpayōgavidhinōpayuñjānānāṁ tantraprayōgamapi\nca viṣamamācaratāmanyāśca śarīracēṣṭā viṣamāḥ samācaratāmatyupakṣayādvā dōṣāḥ prakupitā Rajas tamōbhyāmupahatacētasāmantarātmanaḥ śrēṣṭhatamamāyatanaṁ hr̥dayamupasr̥tyōpari tiṣṭhantē, tathēndriyāyatanāni ca। tatra cāvasthitāḥ santō yadā\nhr̥dayamindriyāyatanāni cēritāḥ kāmakrōdhabhayalōbhamōhaharṣaśōkacintōdvēgādibhiḥ\nsahasā'bhipūrayanti, tadā jantur Apasmarati॥4॥",
+      "transliteration_generated": false,
+      "english": "Individuals get quickly afflicted with apasmara if:\nthe mind of an individual is afflicted by rajas (mental dosha associated with hyperactivity) and tamas (mental dosha associated with hypoactivity);\nthe three sharira doshas are imbalanced and excessively aggravated;\nan individual takes food that is impure, untimely, decomposed, possessing antagonistic properties, or touched/cooked by unclean hands\nan individual follows improper methods (of diet and lifestyle, conduct described in Ayurveda) and neglects prescribed rules;\nan individual observes improper techniques (of treatment) and resorts to unhealthy regimen and behavior\nan individual practices improper bodily movements and follows improper postures\nan individual suffers from excessive degeneration or debility.\nIn the situations mentioned above, the doshas get aggravated and affect individuals whose minds are already afflicted by rajas and tamas. The doshas (so aggravated) pervade the heart which is, as mentioned earlier, the abode of consciousness, as well as the sense organs. While there, the doshas get further aggravated by emotions such as passion, anger, fear, greed, attachment, excitement, grief, anxiety, perturbation etc., consequently spreading throughout the heart and the sense organs. The individual is then said to have been afflicted with apasmara.",
+      "english_source": "carakaonline",
+      "english_alt": "These four kinds of epilepsy (apasmara) develop rapidly in subjects of the following description:-Those whose minds are obscured by passion and ignorance; these in whom the humors have deviated from their courses, or are in an unbalanced or in a plethoric condition; those who make use of in the manner forbidden by the dietetic rules, of improper dietary articles, which are unclean and ill prepared; those who abuse the general rules of healthful living; as also those resorting to other kinds of wrongful bodily activity; those in whom the morbific humors have become exacerbated as a result of extreme emaciation, and those whose minds have become obscured by passion and ignorance-in such, the morbific humors lie in wait above the heart which is the seat, par excellence of the indwelling spirit, and around the sense organs.\n\nWhen these humors, thus lying dormant, are aroused by a sudden accession of desire, anger, fear, greed, infatuation, excitement, grief, worry, or anxiety, they occlude the channels of the heart and the sense organs, and then the man falls into an epileptic fit.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4-1",
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 187
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Characteristic features of apasmara",
+      "sanskrit": "अपस्मारं पुनः स्मृतिबुद्धिसत्त्वसम्प्लवाद्बीभत्सचेष्टमावस्थिकं तमः प्रवेशमाचक्षते ॥५॥",
+      "transliteration": "apasmāraṁ punaḥ smr̥ti buddhi sattva samplavādbībhatsacēṣṭamāvasthikaṁ tamaḥ pravēśamācakṣatē॥5॥",
+      "transliteration_generated": false,
+      "english": "apasmara is characterized by occasional loss of consciousness associated with aberrant activities (like vomiting of froth and abnormal postures of the body) and behavior, due to perversion of memory, intellect and other psychic faculties.",
+      "english_source": "carakaonline",
+      "english_alt": "Epilesy is defined as a paroxysmal loss of consciousness due to disturbance of memory and understanding of the mind, attended with convulsive seizures;",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Characteristic features of apasmara",
+      "sanskrit": "तस्येमानि पूर्वरूपाणि भवन्ति; तद्यथा- भ्रूव्युदासः सततमक्ष्णोर्वैकृतमशब्दश्रवणंलालासिङ्घाणप्रस्रवणमनन्नाभिलषणमरोचकाविपाकौ हृदयग्रहः कुक्षेराटोपो दौर्बल्यमस्थिभेदोऽङ्गमर्दो मोहस्तमसो दर्शनंमूर्च्छा भ्रमश्चाभीक्ष्णं स्वप्ने च मदनर्तनव्यधनव्यथनवेपनपतनादीनीति ॥६॥",
+      "transliteration": "tasyēmāni pūrvarūpāṇi bhavanti; tadyathā- bhrūvyudāsaḥ satatamakṣṇōrvaikr̥tamaśabdaśravaṇaṁ\nlālāsiṅghāṇaprasravaṇamanannābhilaṣaṇamarōcakāvipākau hr̥dayagrahaḥ\nkukṣērāṭōpō daurbalyamasthibhēdō'ṅgamardō mōhasTamasō darśanaṁ\nmūrcchā bhramaścābhīkṣṇaṁ svapnē ca madanartanavyadhanavyathanavēpanapatanādīnīti॥6॥",
+      "transliteration_generated": false,
+      "english": "Premonitory symptoms of apasmara include contraction of eyebrows, erratic and constant movement of eyes, auditory hallucinations, excessive salivation, and nasal discharge. There is frequent accompaniment of anorexia, indigestion, and general disinclination towards food, chest congestion, distension of the lower abdomen accompanied with gurgling sound, weakness, cracking pain in bones and malaise, unconsciousness, a feeling of despondency or depression, fainting and giddiness, and frequent dreams of scenes of intoxication, dancing, murdering, aching, shivering and falling.",
+      "english_source": "carakaonline",
+      "english_alt": "These are its premonitory symptoms: spasmodic movements of the muscles of the eye-brow, constant disorderly movement of the eye, acousma, dribbling of saliva and nasal discharge, inappetence, anorexia, misdigestion, cardiac spasm, distension of the abdomen, debility, bonefracture, body-ache, delusion, faintness, fainting, giddiness, frequent appearance in dreams of scenes of intoxication, dancing, piercing, affliction, trembling and falling etc.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 74
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Characteristic features of apasmara",
+      "sanskrit": "ततोऽनन्तरमपस्माराभिनिर्वृत्तिरेव ॥७॥",
+      "transliteration": "tatō'nantaramapasmārābhinirvr̥ttirēva॥7॥",
+      "transliteration_generated": false,
+      "english": "These are some common premonitory symptoms of apasmara.",
+      "english_source": "carakaonline",
+      "english_alt": "Thereafter there is the onset of epilepsy (apasmara).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 8
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Vata dosha dominant apasmara",
+      "sanskrit": "तत्रेदमपस्मारविशेषविज्ञानं भवति; तद्यथा-\nअभीक्ष्णमपस्मरन्तं, क्षणेन सञ्ज्ञां प्रतिलभमानम्, उत्पिण्डिताक्षम्, असाम्नाविलपन्तम्,\nउद्वमन्तं फेनम्, अतीवाध्मातग्रीवम्, आविद्धशिरस्कं, विषमविनताङ्गुलिम्, अनवस्थितपाणिपादम्, अरुणपरुषश्यावनखनयनवदनत्वचम्, अनवस्थितचपलपरुषरूक्षरूपदर्शिनं, वातलानुपशयं, विपरीतोपशयं च वातेनापस्मरन्तं विद्यात् ॥८॥\nअभीक्ष्णमपस्मरन्तं क्षणेन सञ्ज्ञां प्रतिलभमानम्, अवकूजन्तम्, आस्फालयन्तं भूमिं, हरितहारिद्रताम्रनखनयनवदनत्वचं,रुधिरोक्षितोग्रभैरवादीप्तरुषितरूपदर्शिनं, पित्तलानुपशयं,विपरीतोपशयं च पित्तेनापस्मरन्तं विद्यात् ॥८॥\nचिरादपस्मरन्तं, चिराच्च सञ्ज्ञां प्रतिलभमानं, पतन्तम्, अनतिविकृतचेष्टं, लालामुद्वमन्तं, शुक्लनखनयनवदनत्वचं,शुक्लगुरुस्निग्धरूपदर्शिनं, श्लेष्मलानुपशयं, विपरीतोपशयं च श्लेष्मणाऽपस्मर-न्तं विद्यात् ॥८॥\nसमवेतसर्वलिङ्गमपस्मारं सान्निपातिकं विद्यात्, तमसाध्यमाचक्षते\nइति चत्वारोऽपस्मारा व्याख्याताः ॥८॥",
+      "transliteration": "tatrēdamapasmāraviśēṣavijñānaṁ bhavati;\ntadyathā-\nabhīkṣṇamApasmarantaṁ, kṣaṇēna\nsañjñāṁ pratilabhamānam, utpiṇḍitākṣam, asāmnā vilapantam, udvamantaṁ phēnam, atīvādhmātagrīvam, āviddhaśiraskaṁ, viṣamavinatāṅgulim, anavasthitapāṇipādam, aruṇaparuṣaśyāvanakhanayanavadanatvacam,\nanavasthitacapalaparuṣarūkṣarūpadarśinaṁ, vātalānupaśayaṁ,\nviparītōpaśayaṁ ca vātēnāpasmarantaṁ\nvidyāt (1)॥8॥\nabhīkṣṇamapasmarantaṁ kṣaṇēna sañjñāṁ pratilabhamānam, avakūjantam, āsphālayantaṁ bhūmiṁ, haritahāridratāmranakhanayanavadanatvacaṁ, rudhirōkṣitōgrabhairavādīptaruṣitarūpadarśinaṁ, pittalānupaśayaṁ,viparītōpaśayaṁ ca pittēnāpasmarantaṁ vidyāt (2)॥8॥\ncirādapasmarantaṁ, cirācca sañjñāṁ pratilabhamānaṁ, patantam, anativikr̥tacēṣṭaṁ, lālāmudvamantaṁ, śuklanakhanayanavadanatvacaṁ, śuklagurusnigdharūpadarśinaṁ, ślēṣmalānupaśayaṁ, viparītōpaśayaṁ ca ślēṣmaṇā'pasmarantaṁ vidyāt (3)॥8॥\nsamavētasarvaliṅgamapasmāraṁ sānnipātikaṁ vidyāt, Tamasādhyamācakṣatē ॥\niti catvārō'pasmārā vyākhyātāḥ॥8॥",
+      "transliteration_generated": false,
+      "english": "More frequent episodes of apasmara, episodes of instant loss of consciousness and regain it quickly, bulging or rolling up of eyes, incoherent speech, frothy vomit, excessive stiffness of neck, drooping of the head to one side, irregular contraction of fingers, unstable upper and lower limbs, redness, dryness and grayish tint in the nails, eyes, face and skin, apparent vision or perception of unstable, fickle, coarse and dry objects, conditions associated with consuming vata-aggravating diets and alleviation of ailments when subjected to vata-pacifying diets.\n\nFrequent episodes of apasmara, instant loss of consciousness and regaining it quickly, stertorous breathing, abnormal, dragging-like movement, green, yellow or coppery tint of nails, eyes, face and skin, apparent vision or perception of bleeding, terrifying, horrible, burning and angry looking objects, conditions associated with pitta-aggravating diets and alleviation of ailments when subjected to pitta-pacifying diets\n\nLess frequent episodes of apasmara, gradual loss and regain of consciousness, frequently falling down, less pronounced abnormalities in movement, dribbling of saliva, whitish discoloration of nails, eyes, face, and skin, apparent vision or perception of white, heavy and unctuous objects, and conditions associated with consuming kapha-aggravating diets and alleviation of ailments when subjected to kapha-pacifying diets\n\nSannipatika apasmara (caused by the simultaneous vitiation of all the three doshas) shares the symptoms of all the three doshas (described above). This condition is incurable.\nThus, four types of apasmara are explained.",
+      "english_source": "carakaonline",
+      "english_alt": "These are the special characteristics of epilepsy (apasmara), viz, frequent attacks of transient unconsciousness and immediate regaining of consciousness, bulging of the eyes, incoherent speech, issue of frothy saliva from the mouth, great distension of the neck due to impeded respiration, head drawn to one side, irregular clenching of fingers, restlessness of hands and feet; dusky, red and harsh nails, eyes, face and skin; visual aura of jerky, fickle, harsh and dry objects; non-homologation to Vata causing factors and homologation to those that ate. antagonistic to Vata; the person afflicted with these symptoms should be known to be suffering from epilepsy of the Vata type.\n\nFrequent attacks of transient unconsciousness and immediate regaining of consciousness, stertorous breathing, tossing on the ground, green, yellow or coppery coloration of nails, eyes, face and skin, visual aura of blood-smeared, fierce terrifying, blazing and angry-looking forms, non-homologation to Pitta-causing factors, and homologation to those which are antagonistic to Pitta- The persons afflicted with these symptoms should be known to be suffering from epilepsy of the Pitta type.\n\nSlowly becoming unconscious and slowly regaining consciousness, falling on the ground not accompanied with very strong convulsive movements, dribbling of saliva from the mouth, pallor of nails, eyes, face and skin, visual aura of white, heavy and glossy shapes, non-homologation to Kapha-causing factors and homologation to those antagonistic to Kapha; a person afflicted with these symptoms should be known to be suffering from epilepsy of the Kapha type.\n\nthat should be known the epileptic condition due to tri-discordance of humors when all the symptoms manifest in a combined form. This is said to be incurable.\n\nThus have been described the four kinds of epilepsy (apasmara).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8-1",
+          "8-2",
+          "8-3",
+          "8-4"
+        ],
+        "wisdomlib": [
+          "8-1",
+          "8-2",
+          "8-3",
+          "8-4",
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 227
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "apasmara with extrinsic factors",
+      "sanskrit": "तेषामागन्तुरनुबन्धो भवत्येव कदाचित्, तमुत्तरकालमुपदेक्ष्यामः ।\nतस्य विशेषविज्ञानं यथोक्तलिङ्गैर्लिङ्गाधिक्यमदोषलिङ्गानुरूपं च किञ्चित् ॥९॥",
+      "transliteration": "tēṣāmāganturanubandhō bhavatyēva kadācit, tamuttarakālamupadēkṣyāmaḥ।\ntasya viśēṣavijñānaṁ yathōktaliṅgairliṅgādhikyamadōṣaliṅgānurūpaṁ ca kiñcit॥9॥",
+      "transliteration_generated": false,
+      "english": "Sometimes these conditions are associated with extrinsic causative factors described later (in Cikitsa10:53). The symptoms that manifest in such cases, though, are not the same as those caused by vitiated doshas.",
+      "english_source": "carakaonline",
+      "english_alt": "These epileptic types are sometimes associated with the type due to exogenous causes. This will be described later in the Section on Therapeutics. Its differential characteristic is the presence of additional symptoms which are not in accordance with the endogenous morbid humors",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Management of apasmara",
+      "sanskrit": "हितान्यपस्मारिभ्यस्तीक्ष्णानि संशोधनान्युपशमनानि च यथास्वं, मन्त्रादीनि चागन्तुसंयोगे ॥१०॥",
+      "transliteration": "hitānyapasmāribhyastīkṣṇāni saṁśōdhanānyupaśamanāni ca yathāsvaṁ, mantrādīni cāgantusaṁyōgē॥10॥",
+      "transliteration_generated": false,
+      "english": "Strong elimination and alleviation therapies are effective in alleviating and curing apasmara. When extrinsic causative factors are involved, then mantras etc., are considered useful.",
+      "english_source": "carakaonline",
+      "english_alt": "Only strong purificatory or sedative measures applied as indicated are beneficial to the epileptics; (Mantra) incantation and similar measures are used when the endogenous type is associated with the exogenous one,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.06,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Manifestation of various diseases",
+      "sanskrit": "तस्मिन् हि दक्षाध्वरध्वंसे देहिनां नानादिक्षु विद्रवतामभिद्रवणतरणधावनप्लवनलङ्घनाद्यैर्देहविक्षोभणैः पुरागुल्मोत्पत्तिरभूत्, हविष्प्राशात् प्रमेहकुष्ठानां, भयत्रासशोकैरुन्मादानां,\nविविधभूताशुचिसंस्पर्शादपस्माराणां, ज्वरस्तु खलुमहेश्वरललाटप्रभवः,\nतत्सन्तापाद्रक्तपित्तम्, अतिव्यवायात् पुनर्नक्षत्रराजस्य राजयक्ष्मेति ॥११॥",
+      "transliteration": "tasmin hi dakṣādhvaradhvaṁsē dēhināṁ nānādikṣu\nvidravatāmabhidravaṇataraṇadhāvanaplavanalaṅghanādyairdēhavikṣōbhaṇaiḥ purā gulmōtpattirabhūt, haviṣprāśāt pramēhakuṣṭhānāṁ,\nbhayatrāsaśōkairunmādānāṁ, vividhabhūtāśucisaṁsparśādapasmārāṇāṁ,",
+      "transliteration_generated": false,
+      "english": "As per vedic legends, in the aftermath of destruction of Daksha's yajna (holy sacrifice), gulma (disease similar to lumps in abdomen) was manifested first in human beings due to stress induced as a result of fleeing, swimming, running, flying, etc. in all directions. Prameha (disease of obstinate urinary disorders) and kushtha (obstinate skin diseases including leprosy) were manifested due to excess intake of ghee. Various types of unmada (insanity/psychosis) were manifested due to fear, apprehension and grief. apasmara (epilepsy) set in due to coming in contact with various types of unclean objects. Jwara'' came out of the forehead of Lord Shiva, and raktapitta was manifested (a condition characterized by bleeding from different parts of the body) due to jwara's heat. Moon was afflicted with rajayakshma due to excessive sexual indulgence.",
+      "english_source": "carakaonline",
+      "english_alt": "It was during the destruction of the sacrifice of Daksha, that Gulma first arose in the past as the result of the agitated bodily movements gone through by the assembled persons who in their panic ran helter-skelter in all directions running, Swimining, racing, flying, jumping etc. Also at this, time,, the urinary and dermic disorders took their rise a, the result of the libations that were eaten, the insanities as the result of fear, alarm and grief, and the epilepsies as the result of the pollution by various kinds of unclean beings. As regards fever, we have already described how it arose from the forehead of great God, Shiva. From the heat induced by fever arose the disease hemothermia. As for consumption, it took its rise from the excessive sex-indulgence of the Lord of the constellations, i e, the Moon\nHere are verses again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 130
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Summary",
+      "sanskrit": "भवन्ति चात्र-\nअपस्मारो हि वातेन पित्तेन च कफेन च ।\nचतुर्थः सन्निपातेन प्रत्याख्येयस्तथाविधः ॥१२॥",
+      "transliteration": "bhavanti cātra-\napasmārō hi vātēna pittēna ca kaphēna ca।\ncaturthaḥ sannipātēna pratyākhyēyastathāvidhaḥ॥12॥",
+      "transliteration_generated": false,
+      "english": "From the preceding verses, it can be said that apasmara manifests itself due to the vitiation of vata, pitta and kapha and sannipata (combined vitiation of all the three doshas). The sannipata variation is incurable.",
+      "english_source": "carakaonline",
+      "english_alt": "The occurrence of epilepsy (apasmara) is due to Vata, Pitta and Kapha singly and fourthly due to tri-discordance; and the last one is incurable.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Summary",
+      "sanskrit": "साध्यांस्तु भिषजः प्राज्ञाः साधयन्ति समाहिताः ।\nतीक्ष्णैः संशोधनैश्चैव यथास्वं शमनैरपि ॥१३॥",
+      "transliteration": "sādhyāṁstu bhiṣajaḥ prājñāḥ sādhayanti samāhitāḥ।\ntīkṣṇaiḥ saṁśōdhanaiścaiva yathāsvaṁ śamanairapi॥13॥",
+      "transliteration_generated": false,
+      "english": "The curable types of apasmara should be carefully treated by a physician possessing extensive knowledge and experience of administering elimination and alleviation therapies associated with the dosha(s) causing the specific variant of apasmara.",
+      "english_source": "carakaonline",
+      "english_alt": "The intelligent and conscientious physicians accomplish the cure of remediable types of disease by strong, purificatory and sedative medications as indicated.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.06,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Summary",
+      "sanskrit": "यदा दोषनिमित्तस्य भवत्यागन्तुरन्वयः ।\nतदा साधारणं कर्म प्रवदन्ति भिषग्विदः ॥१४॥",
+      "transliteration": "yadā dōṣanimittasya bhavatyāganturanvayaḥ।\ntadā sādhāraṇaṁ karma pravadanti bhiṣagvidaḥ॥14॥",
+      "transliteration_generated": false,
+      "english": "When apasmara is caused by the vitiation of doshas associated with extrinsic causative factors, then general therapies addressing both (doshic equilibrium and extrinsic causes) are advised by the best of physicians.",
+      "english_source": "carakaonline",
+      "english_alt": "If the condition due to morbid humors is associated with that of the exogenous origin, then the best of the physicians advise the general measures meant for both.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Summary",
+      "sanskrit": "सर्वरोगविशेषज्ञः सर्वौषधविशारदः।\nभिषक् सर्वामयान् हन्ति न च मोहं निगच्छति ॥१५॥",
+      "transliteration": "sarvarōgaviśēṣajñaḥ sarvauṣadhaviśāradaḥ।\nbhiṣak sarvāmayān hanti na ca mōhaṁ nigacchati ॥15॥",
+      "transliteration_generated": false,
+      "english": "An able physician, well versed in the specific characteristics of all diseases and the properties of all medicines, cures all (curable) diseases and does not get confused.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician who is expert in the differential diagnosis of all diseases, and possesses the thorough pharmacological knowledge, cures all diseases and is never confused,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Summary",
+      "sanskrit": "इत्येतदखिलेनोक्तं निदानस्थानमुत्तमम् ।१६।\nनिदानार्थकरो रोगो रोगस्याप्युपलभ्यते ॥१६॥",
+      "transliteration": "ityētadakhilēnōktaṁ nidānasthānamuttamam।16।\nnidānārthakarō rōgō rōgasyāpyupalabhyatē॥16॥",
+      "transliteration_generated": false,
+      "english": "This concludes the (excellent section titled) Nidana Sthana.\n\nDiseases can act as causative factors of other diseases as well",
+      "english_source": "carakaonline",
+      "english_alt": null,
+      "english_alt_source": null,
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16-1",
+          "16-2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "single_translation",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Nidanarthakara roga (disease specific causes)",
+      "sanskrit": "तद्यथा-\nज्वरसन्तापाद्रक्तपित्तमुदीर्यते ।\nरक्तपित्ताज्ज्वरस्ताभ्यां शोषश्चाप्युपजायते ॥१७॥",
+      "transliteration": "tadyathā-\njvarasantāpādraktapittamudīryatē।\nraktapittājjvarastābhyāṁ śōṣaścāpyupajāyatē ॥17॥",
+      "transliteration_generated": false,
+      "english": "For example, elevated temperature in jwara can cause raktapitta and raktapitta can cause jwara. Both the diseases (i.e jwara and raktapitta) may lead to shosha (depletion of dhatus).",
+      "english_source": "carakaonline",
+      "english_alt": "For example, hemothermia may be produced as the result of the heat of the fever, and fever as the result of hemothermia, and from both these, consumption may be produced.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Nidanarthakara roga (disease specific causes)",
+      "sanskrit": "प्लीहाभिवृद्ध्या जठरं जठराच्छोथ एव च ।\nअर्शोभ्यो जठरं दुःखं गुल्मश्चाप्युपजायते ॥१८॥",
+      "transliteration": "plīhābhivr̥ddhyā jaṭharaṁ jaṭharācchōtha ēva ca।\narśōbhyō jaṭharaṁ duḥkhaṁ gulmaścāpyupajāyatē॥18॥",
+      "transliteration_generated": false,
+      "english": "Pleeha (enlargement of spleen) causes jathara (abdominal diseases including ascitis), which leads to shotha (generalized edema). Arsha (hemorrhoids) causes jathara (abdominal diseases including ascitis) that leads to gulma (abdominal lumps).",
+      "english_source": "carakaonline",
+      "english_alt": "Abdominal affections may result from the enlargement of the spleen, and edema may result from the abdominal affections, and from piles there may result painful abdominal swelling as well as Gulma.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Nidanarthakara roga (disease specific causes)",
+      "sanskrit": "प्रतिश्यायाद्भवेत् कासः कासात् सञ्जायते क्षयः ।\nक्षयो रोगस्य हेतुत्वे शोषस्याप्युपलभ्यते ॥१९॥",
+      "transliteration": "pratiśyāyādbhavēt kāsaḥ kāsāt sañjāyatē kṣayaḥ।\nkṣayō rōgasya hētutvē śōṣasyāpyupalabhyatē॥19॥",
+      "transliteration_generated": false,
+      "english": "Pratishyaya (rhinitis) leads to kasa (cough) which further leads to kshaya (depletion of dhatu), consequently resulting in sosha (emaciation).",
+      "english_source": "carakaonline",
+      "english_alt": "Cough may result from coryza and from cough wasting may result, and wasting acting as a causative factor may lead to consumption.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Nidanarthakara roga (disease specific causes)",
+      "sanskrit": "ते पूर्वं केवला रोगाः पश्चाद्धेत्वर्थकारिणः ।\nउभयार्थकरा दृष्टास्तथैवैकार्थकारिणः ॥२०॥",
+      "transliteration": "tē pūrvaṁ kēvalā rōgāḥ paścāddhētvarthakāriṇaḥ।\nubhayārthakarā dr̥ṣṭāstathaivaikārthakāriṇaḥ ॥20॥",
+      "transliteration_generated": false,
+      "english": "Conditions in their primary stages or forms manifest themselves as diseases and subsequently act as causative factors for other diseases. They thus play a dual role - as a disease and as a causative factor. Some of these play just one role as well- either as a disease or as a causative factor.",
+      "english_source": "carakaonline",
+      "english_alt": "There are diseases which exist first as such alone and later change into causative factors of other diseases Some diseases embody both these conditions while some embody one condition only.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 53
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v021-021",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_label": "21",
+      "section": "Nidanarthakara roga (disease specific causes)",
+      "sanskrit": "कश्चिद्धि रोगो रोगस्य हेतुर्भूत्वा प्रशाम्यति ।\nन प्रशाम्यति चाप्यन्यो हेत्वर्थं कुरुतेऽपि च ॥२१॥",
+      "transliteration": "kaściddhi rōgō rōgasya hēturbhūtvā praśāmyati।\nna praśāmyati cāpyanyō hētvarthaṁ kurutē'pi ca॥21॥",
+      "transliteration_generated": false,
+      "english": "Some diseases subside after causing another disease, while some do not subside even after causing another disease.",
+      "english_source": "carakaonline",
+      "english_alt": "Sometimes the disease, after giving rise to another disease subsides. There are other diseases which produce yet other diseases without themselves subsiding",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21"
+        ],
+        "wisdomlib": [
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 17
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Nidanarthakara roga (disease specific causes)",
+      "sanskrit": "एवं कृच्छ्रतमा नॄणां दृश्यन्ते व्याधिसङ्कराः ।\nप्रयोगापरिशुद्धत्वात्तथा चान्योन्यसम्भवात् ॥२२॥",
+      "transliteration": "ēvaṁ kr̥cchratamā nr̥̄ṇāṁ dr̥śyantē vyādhisaṅkarāḥ।\nprayōgāpariśuddhatvāttathā cānyōnyasambhavāt॥22॥",
+      "transliteration_generated": false,
+      "english": "Combinations of diseases in human beings are usually very difficult to treat, owing to the complexity of the line of treatment, and their serving as causative factors of each other.",
+      "english_source": "carakaonline",
+      "english_alt": "Such admixtures of diseases in human beings become most formidable for treatment, owing to the complexity of the line of treatment, and serve as causative factors of each other.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.67,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Ideal therapy without adverse effects",
+      "sanskrit": "प्रयोगः शमयेद्व्याधिं योऽन्यमन्यमुदीरयेत् ।\nनासौ विशुद्धः, शुद्धस्तु शमयेद्यो न कोपयेत् ॥२३॥",
+      "transliteration": "prayōgaḥ śamayēdvyādhiṁ yō'nyamanyamudīrayēt।\nnāsau viśuddhaḥ, śuddhastu śamayēdyō na kōpayēt॥23॥",
+      "transliteration_generated": false,
+      "english": "A therapy that alleviates one disease condition but provokes another disease is not shuddha (or is an impure or incorrect therapy). The ideal therapy is that which pacifies a disease without provoking any other disease.",
+      "english_source": "carakaonline",
+      "english_alt": "The course of treatment which cures the original disease but produces some other kind of complication is not the correct line of treatment; the correct one is that which cures but does not provoke any other.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.08,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Diagnostic aspect of etiological factors",
+      "sanskrit": "एको हेतुरनेकस्य तथैकस्यैक एव हि ।\nव्याधेरेकस्य चानेको बहूनां बहवोऽपि च ॥२४॥",
+      "transliteration": "ēkō hēturanēkasya tathaikasyaika ēva hi।\nvyādhērēkasya cānēkō bahūnāṁ bahavō'pi ca॥24॥",
+      "transliteration_generated": false,
+      "english": "One causative factor may cause one or many diseases. Many causative factors may result in a single disease or may cause several diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "One and the. same causative factor may lead to many disease-conditions. Again, a single causative factor may lead to a single disease. Many causative factors may bring only one disease. Again many causative factors may lead to many diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.67,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Diagnostic aspect of etiological factors",
+      "sanskrit": "ज्वरभ्रमप्रलापाद्या दृश्यन्ते रूक्षहेतुजाः ।\nरूक्षेणैकेन चाप्येको ज्वर एवोपजायते ॥२५॥",
+      "transliteration": "jvarabhramapralāpādyā dr̥śyantē rūkṣahētujāḥ।\nrūkṣēṇaikēna cāpyēkō jvara ēvōpajāyatē॥25॥",
+      "transliteration_generated": false,
+      "english": "It is seen that a single causative factor, ruksha (dry) can cause many diseases such as jwara (fever), bhrama (vertigo) and pralapa (delirium) etc., while the same single factor (ruksha) may cause just one disease (jwara)",
+      "english_source": "carakaonline",
+      "english_alt": "Fever, giddiness, delirium and such other diseases seem to be produced by one cause, viz., dryness, and also from the same cause of dryness fever alone is produced.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Diagnostic aspect of etiological factors",
+      "sanskrit": "हेतुभिर्बहुभिश्चैको ज्वरो रूक्षादिभिर्भवेत् ।\nरूक्षादिभिर्ज्वराद्याश्च व्याधयः सम्भवन्ति हि ॥२६॥",
+      "transliteration": "hētubhirbahubhiścaikō jvarō rūkṣādibhirbhavēt।\nrūkṣādibhirjvarādyāśca vyādhayaḥ sambhavanti hi॥26॥",
+      "transliteration_generated": false,
+      "english": "Jwara alone may be caused by a combination of several causative factors including but not limited to ruksha(dry) etc. and many causes like, ruksha (dry, rough) etc. may lead to several diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "Fever is produced by dryness and many similar causative factors;, and fever and many other diseases are produced by dryness and many similar causative factors",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Diagnostic aspect of symptoms",
+      "sanskrit": "लिङ्गं चैकमनेकस्य तथैवैकस्य लक्ष्यते ।\nबहून्येकस्य च व्याधेर्बहूनां स्युर्बहूनि च ॥२७॥",
+      "transliteration": "liṅgaṁ caikamanēkasya tathaivaikasya lakṣyatē।\nbahūnyēkasya ca vyādhērbahūnāṁ syurbahūni ca॥27॥",
+      "transliteration_generated": false,
+      "english": "Similarly, one symptom may be common to many diseases, one symptom may be related to only one disease, many symptoms may be associated with only one disease, and many symptoms may be common to many diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "There is one symptom common to many diseases and there may be one symptom pathognomic of one disease alone. There may be many symptoms of one disease and there may be many symptoms of one disease and there may be many symptoms common to many diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.71,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v028-028",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_label": "28",
+      "section": "Diagnostic aspect of symptoms",
+      "sanskrit": "विषमारम्भमूलानां लिङ्गमेकं ज्वरो मतः ।\nज्वरस्यैकस्य चाप्येकः सन्तापो लिङ्गमुच्यते ॥२८॥",
+      "transliteration": "viṣamārambhamūlānāṁ liṅgamēkaṁ jvarō mataḥ।\njvarasyaikasya cāpyēkaḥ santāpō liṅgamucyatē॥28॥",
+      "transliteration_generated": false,
+      "english": "One symptom i.e. jwara can be considered common to many diseases that have irregular onset, while santapa (elevated temperature) is considered a symptom of only one disease i.e. jwara.",
+      "english_source": "carakaonline",
+      "english_alt": "One symptom, i.e. fever, is considered the common symptom for many diseases which have an irregular onset; and genaral heating is considered the pathognomic symptom of one disease-fever.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28"
+        ],
+        "wisdomlib": [
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.67,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v029-029",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 29,
+      "verse_label": "29",
+      "section": "Diagnostic aspect of symptoms",
+      "sanskrit": "विषमारम्भमूलैश्च ज्वर एको निरुच्यते ।\nलिङ्गैरेतैर्ज्वरश्वासहिक्काद्याः सन्ति चामयाः ॥२९॥",
+      "transliteration": "viṣamārambhamūlaiśca jvara ēkō nirucyatē।\nliṅgairētairjvaraśvāsahikkādyāḥ santi cāmayāḥ॥29॥",
+      "transliteration_generated": false,
+      "english": "Irregular onset (and similar other symptoms) appear in the case of jwara, while similar symptoms also occur in shwasa (dyspnea), hikka (hiccups), and other similar diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "Irregular onset and similar other symptoms appear as the signs of the disease-fever, while similar symptoms also occur in severe dyspnea, hiccup and other similar diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29"
+        ],
+        "wisdomlib": [
+          "29"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.62,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v030-030",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 30,
+      "verse_label": "30",
+      "section": "Therapeutic considerations",
+      "sanskrit": "एका शान्तिरनेकस्य तथैवैकस्य लक्ष्यते ।\nव्याधेरेकस्य चानेका बहूनां बह्व्य एव च ॥३०॥",
+      "transliteration": "ēkā śāntiranēkasya tathaivaikasya lakṣyatē।\nvyādhērēkasya cānēkā bahūnāṁ bahvya ēva ca॥30॥",
+      "transliteration_generated": false,
+      "english": "A single therapy can subside many diseases as well as a single disease. Multiple therapies may be needed to subside many diseases, whereas one disease could require multiple therapies to cure.",
+      "english_source": "carakaonline",
+      "english_alt": "A single remedy may alleviate many diseases or there may be only one remedy for one particular disease. There may be many remedies for one disease, and many remedies for many diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30"
+        ],
+        "wisdomlib": [
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v031-031",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_label": "31",
+      "section": "Therapeutic considerations",
+      "sanskrit": "शान्तिरामाशयोत्थानां व्याधीनां लङ्घनक्रिया ।\nज्वरस्यैकस्य चाप्येका शान्तिर्लङ्घनमुच्यते ॥३१॥",
+      "transliteration": "śāntirāmāśayōtthānāṁ vyādhīnāṁ laṅghanakriyā।\njvarasyaikasya cāpyēkā śāntirlaṅghanamucyatē॥31॥",
+      "transliteration_generated": false,
+      "english": "The diseases originating from amashaya are cured by langhana (fasting), only whereas only a single disease entity jwara also can be treated by the single therapy of langhana (fasting).",
+      "english_source": "carakaonline",
+      "english_alt": "The lightening therapy may alleviate many gastrogenous diseases, while again, the lightening therapy is considered the only remedy for fever.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31"
+        ],
+        "wisdomlib": [
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v032-032",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 32,
+      "verse_label": "32",
+      "section": "Therapeutic considerations",
+      "sanskrit": "तथा लघ्वशनाद्याश्च ज्वरस्यैकस्य शान्तयः ।\nएताश्चैव ज्वरश्वासहिक्कादीनां प्रशान्तयः ॥३२॥",
+      "transliteration": "tathā laghvaśanādyāśca jvarasyaikasya śāntayaḥ।\nētāścaiva jvaraśvāsahikkādīnāṁ praśāntayaḥ॥32॥",
+      "transliteration_generated": false,
+      "english": "For treating a single disease like jwara, multiple therapies like light diet, etc. are needed and the same multiple therapies like light diet etc. are needed to subside many diseases like jwara(fever), shwasa(dyspnea), hikka(hiccups) etc.",
+      "english_source": "carakaonline",
+      "english_alt": "Also lightening and other therapeutic measures are used for the alleviation of fever; aud all these measures may be used for the alleviation of a number of diseases like fever, dyspnea, hiccup and similar conditions",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32"
+        ],
+        "wisdomlib": [
+          "32"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v033-035",
+      "pada": null,
+      "verse_start": 33,
+      "verse_end": 35,
+      "verse_label": "33-35",
+      "section": "Prognostic aspect in therapy",
+      "sanskrit": "सुखसाध्यः सुखोपायः कालेनाल्पेन साध्यते ।\nसाध्यते कृच्छ्रसाध्यस्तु यत्नेन महता चिरात् ॥३३॥\nयाति नाशेषतां व्याधिरसाध्यो याप्यसञ्ज्ञितः ।\nपरोऽसाध्यः क्रियाः सर्वाः प्रत्याख्येयोऽतिवर्तते ॥३४॥\nनासाध्यः साध्यतां याति साध्यो याति त्वसाध्यताम् ।\nपादापचाराद्दैवाद्वा यान्ति भावान्तरं गदाः ॥३५॥",
+      "transliteration": "sukhasādhyaḥ sukhōpāyaḥ kālēnālpēna sādhyatē।\nsādhyatē kr̥cchrasādhyastu yatnēna mahatā cirāt॥33॥\nyāti nāśēṣatāṁ vyādhirasādhyō yāpyasañjñitaḥ।\nparō'sādhyaḥ kriyāḥ sarvāḥ pratyākhyēyō'tivartatē॥34॥\nnāsādhyaḥ sādhyatāṁ yāti sādhyō yāti tvasādhyatām।\npādāpacārāddaivādvā yānti bhāvāntaraṁ gadāḥ॥35॥",
+      "transliteration_generated": false,
+      "english": "Easily curable diseases can be managed in a short time by simple measures. Diseases which are difficult to cure may require more effort and time to cure. The palliable variety of incurable diseases can never be cured, but can be alleviated. Incurable diseases are not amenable to any type of treatment.\nConversely, incurable diseases never become curable, while the curable varieties may become incurable due to factors like incompetence of the four components of health management (the physician, the medicine, the attendant and the patient) and/or misfortune. The easily curable kinds may also become difficult to cure, if not incurable, while diseases that are difficult to cure may become palliable and palliable variety may become incurable.",
+      "english_source": "carakaonline",
+      "english_alt": "An easily curable disease is cured by easy measures and in a short period, while formidable diseases are cured only by great efforts and after a long period.\n\nThe disease which does not completely disappear on treatment, belongs to the palliable class of incurable disease, while the other class of incurable diseases where no treatment is of any avail, is called irremediable.\n\nIncurable diseases never become curable, while curable diseases may pass into the stage of iucurability on account of the shortcomings in any of the four basic therapeutic factors, or as the result of destiny.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "33-35"
+        ],
+        "wisdomlib": [
+          "33",
+          "34",
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 116
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v036-036",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 36,
+      "verse_label": "36",
+      "section": "Examination of stages of disease",
+      "sanskrit": "वृद्धिस्थानक्षयावस्थां रोगाणामुपलक्षयेत् ।\nसुसूक्ष्मामपि च प्राज्ञो देहाग्निबलचेतसाम् ॥३६॥",
+      "transliteration": "vr̥ddhisthānakṣayāvasthāṁ rōgāṇāmupalakṣayēt ।\nsusūkṣmāmapi ca prājñō dēhāgnibalacētasām॥36॥",
+      "transliteration_generated": false,
+      "english": "A wise physician should carefully observe the subtle changes in the state of diseases (aggravated, normal and diminished) while properly assessing the patient's body strength, digestive power and mental ability.",
+      "english_source": "carakaonline",
+      "english_alt": "The wise physician should carefully investigate even the minutest changes in the hypertrophy, normality and the atrophy of the morbid element as well as the strength of the body, gastric fire, vitality and mind.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36"
+        ],
+        "wisdomlib": [
+          "36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v037-037",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 37,
+      "verse_label": "37",
+      "section": "Examination of stages of disease",
+      "sanskrit": "व्याध्यवस्थाविशेषान् हि ज्ञात्वा ज्ञात्वा विचक्षणः ।\nतस्यां तस्यामवस्थायां चतुःश्रेयः प्रपद्यते ॥३७॥",
+      "transliteration": "vyādhyavasthāviśēṣān hi jñātvā jñātvā vicakṣaṇaḥ।\ntasyāṁ tasyāmavasthāyāṁ catuḥśrēyaḥ prapadyatē॥37॥",
+      "transliteration_generated": false,
+      "english": "The physician, who is keenly observing variations in disease stages in the patient, should know it (the disease) well and prescribe such a treatment that would be helpful in attaining the fourfold effect of therapeutics.",
+      "english_source": "carakaonline",
+      "english_alt": "The circumspect physician, constantly observing the variations, in the stages of the diseases should prescribe such treatment as is helpful in attaining the fourfold blessing of therapeusis",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37"
+        ],
+        "wisdomlib": [
+          "37"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.6,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v038-039",
+      "pada": null,
+      "verse_start": 38,
+      "verse_end": 39,
+      "verse_label": "38-39",
+      "section": "Examination of stages of disease",
+      "sanskrit": "प्रायस्तिर्यग्गता दोषाः क्लेशयन्त्यातुरांश्चिरम् ।\nतेषु न त्वरया कुर्याद्देहाग्निबलवित् क्रियाम् ॥३८॥\nप्रयोगैः क्षपयेद्वा तान् सुखं वा कोष्ठमानयेत् ।\nज्ञात्वा कोष्ठप्रपन्नांस्तान् यथासन्नं हरेद्बुधः ॥३९॥",
+      "transliteration": "prāyastiryaggatā dōṣāḥ klēśayantyāturāṁściram।\ntēṣu na tvarayā kuryāddēhāgnibalavit kriyām॥38॥\nprayōgaiḥ kṣapayēdvā tān sukhaṁ vā kōṣṭhamānayēt।\njñātvā kōṣṭhaprapannāṁstān yathāsannaṁ harēdbudhaḥ॥39॥",
+      "transliteration_generated": false,
+      "english": "Generally, doshas that are spread over obliquely (in the transverse direction) afflict the patient for a longer time. In that condition, treatment should not be initiated in a hurry without proper assessment of body strength and digestive power.\nThese doshas should be alleviated first by treatment, or they should be carefully be drawn to the koshtha (bowel). After knowing their status in koshtha, the wise physician should eliminate them through the nearest route.",
+      "english_source": "carakaonline",
+      "english_alt": "Generally, the morbid humors which have spread sideways, afflict the patient for a long time. In this condition the physician cognisant of the nature of the body, gastric fire and vitality should not be in a hurry to counteract the morbid elements.\n\nThese morbid humors should be eliminated by a slow course of treatment or drawn painlessly into the alimentary tract; and when they have returned to the alimentary tract, the wise physician should eliminate them through the nearest passage of exit.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "38-39"
+        ],
+        "wisdomlib": [
+          "38",
+          "39"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 73
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v040-040",
+      "pada": null,
+      "verse_start": 40,
+      "verse_end": 40,
+      "verse_label": "40",
+      "section": "Examination of stages of disease",
+      "sanskrit": "ज्ञानार्थं यानि चोक्तानि व्याधिलिङ्गानि सङ्ग्रहे ।\nव्याधयस्ते तदात्वे तु लिङ्गानीष्टानि नामयाः ॥४०॥",
+      "transliteration": "jñānārthaṁ yāni cōktāni vyādhiliṅgāni saṅgrahē।\nvyādhayastē tadātvē tu liṅgānīṣṭāni nāmayāḥ॥40॥",
+      "transliteration_generated": false,
+      "english": "In the Nidana Sthana, a compendium of symptomatology has been provided as a reckoner for the Ayurveda practitioner to gain adequate knowledge of some of the major classes of diseases and diagnose them effectively. But these symptoms may independently develop into diseases and create emergency situations.",
+      "english_source": "carakaonline",
+      "english_alt": "In this epitome of description of the diseases, some of those that have been mentioned as the symptoms of diseases appear as independent diseases. As long as they exist secondarily, they are called symptoms and not diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "40"
+        ],
+        "wisdomlib": [
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v041-041",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 41,
+      "verse_label": "41",
+      "section": "Examination of stages of disease",
+      "sanskrit": "विकारः प्रकृतिश्चैव द्वयं सर्वं समासतः ।\nतद्धेतुवशगं हेतोरभावान्नानुवर्तते ॥४१॥",
+      "transliteration": "vikāraḥ prakr̥tiścaiva dvayaṁ sarvaṁ samāsataḥ।\ntaddhētuvaśagaṁ hētōrabhāvānnānuvartatē॥41॥",
+      "transliteration_generated": false,
+      "english": "Everything can be categorized into being in a normal or an abnormal state. Both of these categories depend upon causes. Nothing can happen without a cause.",
+      "english_source": "carakaonline",
+      "english_alt": "In short everything in the world has only two conditions, abnormal and normal; both of them are dependant upon a cause. Nothing can happen in the absence of a cause.\nHere are the recapitulaory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41"
+        ],
+        "wisdomlib": [
+          "41"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "nidanasthana_ch08_v042-044",
+      "pada": null,
+      "verse_start": 42,
+      "verse_end": 44,
+      "verse_label": "42-44",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nहेतवः पूर्वरूपाणि रूपाण्युपशयस्तथा ।\nसम्प्राप्तिः पूर्वमुत्पत्तिः सूत्रमात्रं चिकित्सितात् ॥४२॥\nज्वरादीनां विकाराणामष्टानां साध्यता न च ।\nपृथगेकैकशश्चोक्ता हेतुलिङ्गोपशान्तयः ॥४३॥\nहेतुपर्यायनामानि व्याधीनां लक्षणस्य च ।\nनिदानस्थानमेतावत् सङ्ग्रहेणोपदिश्यते ॥४४॥",
+      "transliteration": "tatra ślōkāḥ-\nhētavaḥ pūrvarūpāṇi rūpāṇyupaśayastathā।\nsamprāptiḥ pūrvamutpattiḥ sūtramātraṁ cikitsitāt॥42॥\njvarādīnāṁ vikārāṇāmaṣṭānāṁ sādhyatā na ca।\npr̥thagēkaikaśaścōktā hētuliṅgōpaśāntayaḥ॥43॥\nhētuparyāyanāmāni vyādhīnāṁ lakṣaṇasya ca।\nnidānasthānamētāvat saṅgrahēṇōpadiśyatē॥44॥",
+      "transliteration_generated": false,
+      "english": "To sum up this chapter, etiological factors, premonitory symptoms, signs and symptoms, therapeutic relief, pathogenesis, historical origins and brief line of treatment of apasmara have been described in this section. Since this is the concluding chapter of the Nidana Sthana, a summary to the entire section has also been provided here, stating that starting from jwara all eight diseases have been dealt with separately in eight chapters, each with etiological factors, symptomatology, prognosis and brief line of management.\nA compendium of diseases with etiological factors, their synonyms, symptoms of the diseases have been provided as an epilogue to the chapter.",
+      "english_source": "carakaonline",
+      "english_alt": "Causative factors, premonitory symptoms, symptoms, homologation, course of the disease, primogenesis, mere outline of treatment;\n\ncurability or otherwise of the eight diseases, viz. fever and others, separate description of the causes, symptoms and treatment of each of these diseases;\n\nsynonyms of etiological factors, diseases and symptoms-these are, thus, concisely described in the Section on Pathology.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "42-44"
+        ],
+        "wisdomlib": [
+          "42",
+          "43",
+          "44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 100
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "8",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते निदानस्थाने अपस्मारनिदानं नामाष्टमोऽध्यायः ।\nनिदानस्थानं समाप्तम् ॥८॥",
+      "english": "Thus, ends the eighth chapter on the 'diagnosis of apasmara\" of the section \"Diagnosis of diseases\" (Nidana Sthana) of Agnivesha, as redacted by Charak."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "16",
+      "sanskrit": null,
+      "english": "Thus has been described, in toto, the excellent Section on Pathology. There are seen diseases which act as causative factors of other diseases."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "6",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Pathology in the treatise compiled by Agnivesha and revised by Caraka, the eighth chapter entitled \"The Pathology of Epilepsy (apasmara-nidana)\" is completed.\nThus ends the Section on Pathology."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 38,
+    "verses": 44,
+    "both_english": 37,
+    "carakaonline_english_only": 1,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 35,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 3,
+    "words_english": 1812,
+    "words_english_alt": 1742
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "sthana": "Kalpasthana",
+  "sthana_number": 7,
+  "chapter_number": 3,
+  "chapter_slug": "kalpasthana_ch03",
+  "chapter_title_english": "Pharmaceutical preparations of Ikshvaku",
+  "chapter_title_english_alt": "The Pharmaceutics of the Bottle Gourd (ikshvaku-kalpa)",
+  "chapter_title_sanskrit": "Ikshvaku Kalpa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Ikshvaku_Kalpa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083064.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Pharmaceutics of the Bottle Gourd (ikshvaku-kalpa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083064.html",
+        "verses": 21
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "kalpasthana_ch03_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथात इक्ष्वाकुकल्पं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athāta ikṣvākukalpaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Ikshvaku kalpa\"(Pharmaceutical preparations of Ikshvaku). Thus said Lord Atreya.\nNote: Ikshvaku is bottle gourd.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Pharmaceutics of the Bottle Gourd [ikshvaku-kalpa]'.\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.64,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "kalpasthana_ch03_v003-004",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 4,
+      "verse_label": "3-4",
+      "section": "Synonyms and qualities",
+      "sanskrit": "सिद्धं वक्ष्याम्यथेक्ष्वाकुकल्पं येषां प्रशस्यते।३।\nलम्बाऽथ कटुकालाबूस्तुम्बी पिण्डफला तथा॥३॥\nइक्ष्वाकुः फलिनी चैव प्रोच्यते तस्य कल्पना।४।\nकासश्वासविषच्छर्दिज्वरार्ते कफकर्षिते॥४॥\nप्रताम्यति नरे चैव वमनार्थं तदिष्यते।५।",
+      "transliteration": "siddhaṁ vakṣyāmyathēkṣvākukalpaṁ yēṣāṁ praśasyatē।3।\nlambā'tha kaṭukālābūstumbī piṇḍaphalā tathā॥3॥\nikṣvākuḥ phalinī caiva prōcyatē tasya kalpanā।4।\nkāsaśvāsaviṣacchardijvarārtē kaphakarṣitē॥4॥\npratāmyati narē caiva vamanārthaṁ tadiṣyatē।5।",
+      "transliteration_generated": false,
+      "english": "I shall now describe the proven preparation of the bottle gourd and the type of the patient for whom it is recommended. The bottle gourd is also known by the names of lamba,katukalabu, thumbi, pindaphala, ikshvaku and phalini.\n\nIt is recommended for purpose of emesis in patients suffering from cough, dyspnea, poisoning, vomiting and fever as well as in patients reduced due to diseases of kapha or fainting.",
+      "english_source": "carakaonline",
+      "english_alt": "I shall now describe the tested preparations of the bottle gourd and the type of the patient for whom it is recommended.\n\nHere we describe the pharmaceutics of the bottle gourd which is known also by the names of Lamba [lambā], Katukalabu [kaṭukālābū], Tumbi [tumbī], Pindaphala [piṇḍaphalā], Ikshvaku [ikṣvāku] and Phalini [phalinī].\n\nIt is recommended for purpose of emesis in patients afflicted with cough, dyspnea, toxicosis, vomiting and fever as well as in patients distressed with phlegm or tachycardia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-4",
+          "4"
+        ],
+        "wisdomlib": [
+          "2½",
+          "3-3½",
+          "4-4½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.66,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "2½",
+          "note": "edition difference: WisdomLib verse 2½ matches CarakaSamhitaOnline verse 3-4 (similarity 0.57 against 0.30); placed with it"
+        }
+      ],
+      "word_count": 68
+    },
+    {
+      "passage_id": "kalpasthana_ch03_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Various preparations",
+      "sanskrit": "अपुष्पस्य प्रवालानां मुष्टिं प्रादेशसम्मितम्॥५॥\nतेन तक्रं विपक्वं वा सक्षौद्रलवणं पिबेत्।११।",
+      "transliteration": "apuṣpasya pravālānāṁ muṣṭiṁ prādēśasammitam॥5॥\ntēna takraṁ vipakvaṁ vā sakṣaudralavaṇaṁ pibēt।11।",
+      "transliteration_generated": false,
+      "english": "A large fistful of the sprouts of the plant (leaves) that has not yet put forth flowers should be boiled in 64 tolas (768ml) of milk and given in the fever of the kapha type, with pitta provocation.",
+      "english_source": "carakaonline",
+      "english_alt": "A large fistful of the sprouts of the plant that has not yet put forth blossoms should be boiled in 64 tolas of milk and given in the fever of the Kapha type, where the Pitta is also provoked,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5-5½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.84,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "kalpasthana_ch03_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Various preparations",
+      "sanskrit": "क्षीरप्रस्थे शृतं दद्यात् पित्तोद्रिक्ते कफज्वरे।\nपुष्पादिषु च चत्वारः क्षीरे जीमूतके यथा॥६॥",
+      "transliteration": "kṣīraprasthē śr̥taṁ dadyāt pittōdriktē kaphajvarē।\npuṣpādiṣu ca catvāraḥ kṣīrē jīmūtakē yathā॥6॥",
+      "transliteration_generated": false,
+      "english": "As per the description of the recipes of jimutaka in the earlier chapter, four types of milk preparations are to be made out of its flowers etc.(Milk should be prepared with its flowers, milky gruel with freshly appeared fruits, milk cream with hairy fruits, curd with non hairy one and sour curd from milk boiled with the pale green fruit).The fifth one is made by soaking green - pale fruits in suramanda.",
+      "english_source": "carakaonline",
+      "english_alt": "Pour milk preparations can be made of its blossoms etc., as in the case of the bristly luffa and a fifth preparation in the supernatant part of wine made with its greenish yellow fruits.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6-6½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 72
+    },
+    {
+      "passage_id": "kalpasthana_ch03_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Various preparations",
+      "sanskrit": "योगा हरितपाण्डूनां सुरामण्डेन पञ्चमः।\nफलस्वरसभागं च त्रिगुणक्षीरसाधितम्॥७॥",
+      "transliteration": "yōgā haritapāṇḍūnāṁ surāmaṇḍēna pañcamaḥ।\nphalasvarasabhāgaṁ ca triguṇakṣīrasādhitam॥7॥",
+      "transliteration_generated": false,
+      "english": "One part of the expressed juice of the fruits should be boiled with three parts milk. This is to be administered in accumulation of kapha in the chest, in hoarseness of voice and chronic coryza.",
+      "english_source": "carakaonline",
+      "english_alt": "The expressed juice of its fruity prepared in thrice its quantity of milk, is to be administered in accumulation of phlegm in the chest, in alteration of voice and in coryza.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7-7½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "kalpasthana_ch03_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Various preparations",
+      "sanskrit": "उरःस्थिते कफे दद्यात् स्वरभेदे च पीनसे।\nजीर्णे मध्योद्धृते क्षीरं प्रक्षिपेत्तद्यदा दधि॥८॥",
+      "transliteration": "uraḥsthitē kaphē dadyāt svarabhēdē ca pīnasē।\njīrṇē madhyōddhr̥tē kṣīraṁ prakṣipēttadyadā dadhi॥8॥",
+      "transliteration_generated": false,
+      "english": "The pulp of a ripe fruit of ikshvaku should be removed and in this shell, milk should be kept till it becomes curd. This curd should be given as potion in cough with expectoration, dyspnea and vomiting.",
+      "english_source": "carakaonline",
+      "english_alt": "The curds prepared from the milk in which the pulp of its old fruits have been cast, should be given as potion in cough, dyspnea and vomiting associated with kapha provocation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8-8½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "kalpasthana_ch03_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Various preparations",
+      "sanskrit": "जातं स्यात् सकफे कासे श्वासे वम्यां च तत् पिबेत्।\nअजाक्षीरेण बीजानि भावयेत् पाययेत् च॥९॥",
+      "transliteration": "jātaṁ syāt sakaphē kāsē śvāsē vamyāṁ ca tat pibēt।\najākṣīrēṇa bījāni bhāvayēt pāyayēt ca॥9॥",
+      "transliteration_generated": false,
+      "english": "The seeds of bottle gourd impregnated with goats milk should be taken as potion in poisoning, gulma (abdominal lump), abdominal diseases, tumors of glandular enlargement and in elephantiasis.",
+      "english_source": "carakaonline",
+      "english_alt": "The seeds of bottle gourd [ikshvaku] impregnated with goat's milk should be taken as potion in toxicosis, Gulma, abdominal diseases, tumors of glandular enlargement and in elephantiasis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9-9½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.82,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "kalpasthana_ch03_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Various preparations",
+      "sanskrit": "विषगुल्मोदरग्रन्थिगण्डेषु श्लीपदेषु च।\nमस्तुना वा फलान्मध्यं पाण्डुकुष्ठविषार्दितः॥१०॥",
+      "transliteration": "viṣagulmōdaragranthigaṇḍēṣu ślīpadēṣu ca।\nmastunā vā phalānmadhyaṁ pāṇḍukuṣṭhaviṣārditaḥ॥10॥",
+      "transliteration_generated": false,
+      "english": "The pulp of the bottle gourd fruit mixed with whey should be taken as potion in anemia, dermatosis and poisoning or a potion of butter milk prepared with its pulp may be taken mixed with honey and rock salt.",
+      "english_source": "carakaonline",
+      "english_alt": "The pulp of the bottle gourd fruit mixed with whey should be taken as potion in anemia, dermatosis and toxicosis, or a potion of butter-milk prepared with its pulp may be taken mixed with honey and rock-salt.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10-10½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.94,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "kalpasthana_ch03_v011-014",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 14,
+      "verse_label": "11-14",
+      "section": "Various preparations",
+      "sanskrit": "तुम्ब्या फलरसैः शुष्कैः सपुष्पैरवचूर्णितम्॥११॥\nछर्दयेन्माल्यमाघ्राय गन्धसम्पत्सुखोचितः\nभक्षयेत् फलमध्यं वा गुडेन पललेन च ॥12॥\nइक्ष्वाकुफलतैलं वा सिद्धं वा पूर्ववद्घृतम्।१३। ।\nपञ्चाशद्दशवृद्धानि फलादीनां यथोत्तरम्॥१३॥\nपिबेद्विमृद्य बीजानि कषायेष्वाशतं पृथक्।\nयष्ट्याह्वकोविदाराद्यैर्मुष्टिमन्तर्नखं पिबेत्॥१४॥\nकषायैः कोविदाराद्यैर्मात्राश्च फलवत् स्मृताः।१५।",
+      "transliteration": "tumbyā phalarasaiḥ śuṣkaiḥ sapuṣpairavacūrṇitam॥11॥\nchardayēnmālyamāghrāya gandhasampatsukhōcitaḥ\nbhakṣayēt phalamadhyaṁ vā guḍēna palalēna ca॥12॥\nikṣvākuphalatailaṁ vā siddhaṁ vā pūrvavadghr̥tam।13।\npañcāśaddaśavr̥ddhāni phalādīnāṁ yathōttaram॥13॥\npibēdvimr̥dya bījāni kaṣāyēṣvāśataṁ pr̥thak।\nyaṣṭyāhvakōvidārādyairmuṣṭimantarnakhaṁ pibēt॥14॥\nkaṣāyaiḥ kōvidārādyairmātrāśca phalavat smr̥tāḥ।15।",
+      "transliteration_generated": false,
+      "english": "The person habituated to pleasant smell should be made to vomiting by smelling a flower which has been sprinkled over with the fruit -juice and the powder of the dried flowers of the bottle gourd.\n\nFor the purpose of easy emesis to delicate patients, the juice of pulp of the bottle gourd with dried powder of its flowers, should be used to inhale, or be eaten with jaggery and tila paste or the bottle gourd oil and ghee prepared as in the case of jimutaka,may also be taken as an emetic.\n\nThe seeds of the bottle gourd beginning with fifty in number and increased in each time by ten till one hundred is reached,(50,60,70,80,90,100) should be crushed and put into the decoctions of the emetic nuts (jimutaka, ikshvaku, dhamargava, vastaka and kritavedhana) taking each in its successive order.\nTable 1: Formulations of Ikshwaku for emesis:\nSuccessive Order | Ikshwaku seed vamaka yoga with decoction of other 6 vamaka yoga\n1 | 50 seeds of ikshwaku + madana Phala decoction\n2 | 60 seeds of ikshwaku + jimutaka decoction\n3 | 70 seeds of ikshwaku + ikshwaku decoction\n4 | 80 seeds of ikshwaku + dhamargava decoctionn\n5 | 90 seeds of ikshwaku + indrayava (vatsaka seeds) decoction\n6 | 100 seeds of ikshwaku + kritavedhana decoction\nA fistful ( with inside nails) of its seeds mixed with the decoction of Yashtimadhu, Kovidara, Karburdar, Neepa, Vidula, Bimbi, Sanapushpi, Sadapushpi and Pratyakpushpi(nine drugs) may be taken for emesis.\n\nQuantity and size of the pills (the pills should be prepared in the size of haritaki, vibhitaki and amalaki with the addition of drugs of kovidara group as suggested for madanaphala with the addition of any one of kovidara group of drugs used for emesis.\nKovidara:Bauhinia Purpurina\nBauhinia variegate\nBauhinia variegata",
+      "english_source": "carakaonline",
+      "english_alt": "The person habituated to pleasant smell should be made to vomit by smelling a flower which has been sprinkled over with the fruit-juice and the powder of the dried flowers of the bottle gourd.\n\nThe pulp of the bottle gourd should be eaten with gur and til paste; or, the bottle gourd oil add ghee prepared as in the case of bristly luffa, may also be taken as an emetic.\n\nThe seeds of the bottle gourd [ikshvaku] beginning with fifty in number and increased each time by ten till one hundred is reached, should be crushed and put into the decoctions of the emetic nut or any other drug of its group, taking each in successive order.\n\nA fistful of its seeds mixed with the decoction of liquorice and the variegated mountain ebony or other drugs of its group may be taken as emetic dose.\n\nThe size of the pills in the case of the decoctions of the variegated mountain ebony and other drugs of its group is the same as that of the emetic nut.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11",
+          "11-13",
+          "13-14",
+          "14"
+        ],
+        "wisdomlib": [
+          "11-11½",
+          "12-12½",
+          "13-13½",
+          "14",
+          "14½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.63,
+      "notes": [],
+      "word_count": 297
+    },
+    {
+      "passage_id": "kalpasthana_ch03_v015-018",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 18,
+      "verse_label": "15-18",
+      "section": "Various preparations",
+      "sanskrit": "बिल्वमूलकषायेण तुम्बीबीजाञ्जलिं पचेत्॥१५॥\nपूतस्यास्य त्रयो भागाश्चतुर्थः फाणितस्य तु।\nसघृतो बीजभागश्च पिष्टानर्धांशिकांस्तथा ॥१६॥\nमहाजालिनिजीमूतकृतवेधनवत्सकान्।\nतं लेहं साधयेद्दर्व्या घट्टयन्मृदुनाऽग्निना॥१७॥\nयावत् स्यात्तन्तुमत्तोये पतितं तु न शीर्यते।\nतं लिहन्मात्रया लेहं प्रमथ्यां च पिबेदनु॥१८॥\nकल्प एषोऽग्निमन्थादौ चतुष्के पृथगुच्यते।१९।",
+      "transliteration": "bilvamūlakaṣāyēṇa tumbībījāñjaliṁ pacēt॥15॥\npūtasyāsya trayō bhāgāścaturthaḥ phāṇitasya tu।\nsaghr̥tō bījabhāgaśca piṣṭānardhāṁśikāṁstathā ॥16॥\nmahājālinijīmūtakr̥tavēdhanavatsakān।\ntaṁ lēhaṁ sādhayēddarvyā ghaṭṭayanmr̥dunā'gninā॥17॥\nyāvat syāttantumattōyē patitaṁ tu na śīryatē।\ntaṁ lihanmātrayā lēhaṁ pramathyāṁ ca pibēdanu॥18॥\nkalpa ēṣō'gnimanthādau catuṣkē pr̥thagucyatē।19।",
+      "transliteration_generated": false,
+      "english": "One anjali (192 grams) of the bottle gourd seeds should be boiled in the decoction of the roots of bilva and strained. Take three parts of these decoction, one part of phanita (half boiled sugarcane juice), one part of ghee, half part of each of the pastes of the seeds of sponge gourd, bristly luffa and kurchi. This should be prepared into a linctus on a gentle fire stirring the stuff with a ladle till it has obtained the consistency of forming threads which do not snap when put into water.This linctus should be taken in proper dose followed by a potion of the digestive stimulant decoction. Similarly, linctus recipes of ikshvaku seeds can be prepared with the decoction of roots of agnimantha, shyonaka, patala and gambhari.",
+      "english_source": "carakaonline",
+      "english_alt": "16 tolas of the bottle gourd seeds should be cooked in the decoction of the roots of bael and strained. Take three parts of this decoction, one part of treacle, one part of ghee, half part of each of the pastes of the seeds of sponge gourd, bristly luffa, bitter luffa and kurchi. This should be prepared into a linctus on a gentle fire stirring the stuff with a ladle till it has obtained the consistency of forming into threads which do not snap when put into water. This linctus should be taken in proper dose followed by a potion of the digestive stimulant decoction. This same preparation in the case of the tetrad of wind-killer etc., is described separately.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15-18"
+        ],
+        "wisdomlib": [
+          "15-18½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.75,
+      "notes": [],
+      "word_count": 127
+    },
+    {
+      "passage_id": "kalpasthana_ch03_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Various preparations",
+      "sanskrit": "शक्तुभिर्वा पिबेन्मन्थं तुम्बीस्वरसभावितैः॥१९॥\nनरः साधु वमत्येवं न च दौर्बल्यमश्नुते।",
+      "transliteration": "śaktubhirvā pibēnmanthaṁ tumbīsvarasabhāvitaiḥ।\nkaphajē'tha jvarē kāsē kaṇṭharōgēṣvarōcakē ॥ 19॥",
+      "transliteration_generated": false,
+      "english": "The demulcent drink with the extracted juice of the bottle gourd and saktu (roasted paddy powder) should be taken as potion in fever due to kapha, cough, throat diseases and anorexia.",
+      "english_source": "carakaonline",
+      "english_alt": "The demulcent drink with the expressed juice of the bottle gourd and roasted paddy powder should be taken as potion in fever, cough, throat diseases and anorexia due to Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19-19½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.91,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "kalpasthana_ch03_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Various preparations",
+      "sanskrit": "कफजेऽथ ज्वरे कासे कण्ठरोगेष्वरोचके।\nगुल्मे मेहे प्रसेके च कल्कं मांसरसैः पिबेत्॥ २०॥",
+      "transliteration": "gulmē mēhē prasēkē ca kalkaṁ māṁsarasaiḥ pibēt।\nnaraḥ sādhu vamatyēvaṁ na ca daurbalyamaśnutē॥20॥",
+      "transliteration_generated": false,
+      "english": "A portion of the paste of the bottle gourd seeds mixed with meat soup should be taken in gulma, meha and praseka. By this, person vomits well without getting exhausted.",
+      "english_source": "carakaonline",
+      "english_alt": "A potion of the paste of the bottle gourd [ikshvaku] seeds mixed with meatjuices should be taken in Gulma, urinary anomalies and ptyalism. As a result of this, the person vomits well-without getting exhausted.\nHere are the recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.64,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "kalpasthana_ch03_v021-023",
+      "pada": null,
+      "verse_start": 21,
+      "verse_end": 23,
+      "verse_label": "21-23",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nपयस्यष्टौ सुरामण्ड-मस्तु-तक्रेषु च त्रयः।\nघ्रेयं सपललं तैलं वर्धमानाः फलेषु षट्॥२१॥\nघृतमेकं कषायेषु नवान्ये मधुकादिषु।\nअष्टौ वर्तिक्रिया लेहाः पञ्च मन्थो रसस्तथा॥२२॥\nयोगा इक्ष्वाकुकल्पे ते चत्वारिंशच्च पञ्च च।\nउक्ता महर्षिणा सम्यक् प्रजानां हितकाम्यया॥२३॥",
+      "transliteration": "tatra ślōkāḥ-\npayasyaṣṭau surāmaṇḍa-mastu-takrēṣu ca trayaḥ।\nghrēyaṁ sapalalaṁ tailaṁ vardhamānāḥ phalēṣu ṣaṭ॥21॥\nghr̥tamēkaṁ kaṣāyēṣu navānyē madhukādiṣu।\naṣṭau vartikriyā lēhāḥ pañca manthō rasastathā॥22॥\nyōgā ikṣvākukalpē tē catvāriṁśacca pañca ca।\nuktā maharṣiṇā samyak prajānāṁ hitakāmyayā॥23॥",
+      "transliteration_generated": false,
+      "english": "Eight milk preparations, three preparations consisting of one in supernatant part of wine, one in whey and one in butter milk, one in snuff, one preparation with tila paste, one of oil and six preparation of successively increasing dose of seeds with emetic nut etc., one of ghee, nine with decoctions of liquorice etc., eight of pills, five of linctuses, one of demulcent drink and one of meat-juice -thus these forty-five preparations of the bottle gourd have been fully described by the grate sage, desirous of the welfare of humanity.",
+      "english_source": "carakaonline",
+      "english_alt": "Eight milk preparations, three preparations consisting of one in supernatant part of wine, one in whey and one in butter-milk, one of snuffy one preparation with til paste, one of oil and six preparations of successively increasing dose of seeds with emetic nut etc., one of ghee, nine with decoctions of liquorice etc., eight of pills, five of linctuses, one of demulcent drink and one of meat-juice-thus these forty-five preparations of the bottle gourd [ikshvaku] have been fully described by the great sage, desirous of the welfare of humanity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "21-23"
+        ],
+        "wisdomlib": [
+          "21-23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.93,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "21-23",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 90
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "23",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृतेऽप्राप्ते दृढबलसम्पूरिते कल्पस्थाने इक्ष्वाकुकल्पो नाम तृतीयोऽध्यायः॥३॥",
+      "english": "Thus, in the section on ikshvaku kalpa pharmaceutics, in the treatise compiled by Agnivesha and redacted by Charaka, the third chapter entitled 'The Pharmaceutics of the bottle gourd' not being available, the same as restored by Dridhabala is completed."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "3",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Pharmaceutics, in the treatise compiled by Agnivesha and revised by Caraka, the third chapter entitled 'The Pharmaceutics of the Bottle Gourd [ikshvaku-kalpa]' not being available, the same as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [
+    {
+      "wisdomlib": "2½",
+      "moved_to": "3-4",
+      "pada": null,
+      "similarity_own": 0.3,
+      "similarity_new": 0.57,
+      "text": "I shall now describe the tested preparations of the bottle gourd and the type of the patient for who"
+    }
+  ],
+  "merge_stats": {
+    "passages": 13,
+    "verses": 23,
+    "both_english": 13,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 13,
+    "alignment_doubtful": 0,
+    "realigned": 1,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 912,
+    "words_english_alt": 751
+  }
+}

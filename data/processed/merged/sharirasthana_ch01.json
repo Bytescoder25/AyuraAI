@@ -1,0 +1,2492 @@
+{
+  "sthana": "Sharirasthana",
+  "sthana_number": 4,
+  "chapter_number": 1,
+  "chapter_slug": "sharirasthana_ch01",
+  "chapter_title_english": "Knowledge of holistic human being",
+  "chapter_title_english_alt": "The classifications of man (purusha)",
+  "chapter_title_sanskrit": "Katidhapurusha Sharira Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Katidhapurusha_Sharira_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083002.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The classifications of man (purusha)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083002.html",
+        "verses": 128
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sharirasthana_ch01_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः कतिधापुरुषीयं शारीरं व्याख्यास्यामः॥१॥ इति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ katidhāpuruṣīyaṁ śārīraṁ vyākhyāsyāmaḥ॥1॥ iti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Katidhapurusheeyam Shariram\" (Knowledge of holistic human being). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter on the Human Embodiment entitled \"Into how many categories is man [puruṣa-purusha] divided?\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 17
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v003-015",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 15,
+      "verse_label": "3-15",
+      "section": "Questions by Agnivesha",
+      "sanskrit": "कतिधा पुरुषो धीमन्! धातुभेदेन भिद्यते।\nपुरुषः कारणं कस्मात्, प्रभवः पुरुषस्य कः॥३॥\nकिमज्ञो ज्ञः, स नित्यः किं किमनित्यो निदर्शितः।\nप्रकृतिः का, विकाराः के, किं लिङ्गं पुरुषस्य च॥४॥\nनिष्क्रियं च स्वतन्त्रं च वशिनं सर्वगं विभुम्।\nवदन्त्यात्मानमात्मज्ञाः क्षेत्रज्ञं साक्षिणं तथा॥५॥\nनिष्क्रियस्य क्रिया तस्य भगवन्! विद्यते कथम्।\nस्वतन्त्रश्चेदनिष्टासु कथं योनिषु जायते॥६॥\nवशी यद्यसुखैः कस्माद्भावैराक्रम्यते बलात्।\nसर्वाः सर्वगतत्वाच्च वेदनाः किं न वेत्ति सः॥७॥\nन पश्यति विभुः कस्माच्छैलकुड्यतिरस्कृतम्।\nक्षेत्रज्ञः क्षेत्रमथवा किं पूर्वमिति संशयः॥८॥\nज्ञेयं क्षेत्रं विना पूर्वं क्षेत्रज्ञो हि न युज्यते।\nक्षेत्रं च यदि पूर्वं स्यात् क्षेत्रज्ञः स्यादशाश्वतः॥९॥\nसाक्षिभूतश्च कस्यायं कर्ता ह्यन्यो न विद्यते।\nस्यात् कथं चाविकारस्य विशेषो वेदनाकृतः॥१०॥\nअथ चार्तस्य भगवंस्तिसृणां कां चिकित्सति।\nअतीतां वेदनां वैद्यो वर्तमानां भविष्यतीम्॥११॥\nभविष्यन्त्या असम्प्राप्तिरतीताया अनागमः।\nसाम्प्रतिक्या अपि स्थानं नास्त्यर्तेः संशयो ह्यतः॥१२॥\nकारणं वेदनानां किं, किमधिष्ठानमुच्यते।\nक्व चैता वेदनाः सर्वा निवृत्तिं यान्त्यशेषतः॥१३॥\nसर्ववित् सर्वसन्न्यासी सर्वसंयोगनिःसृतः।\nएकः प्रशान्तो भूतात्मा कैर्लिङ्गैरुपलभ्यते॥१४॥\nइत्यग्निवेशस्य वचः श्रुत्वा मतिमतां वरः।\nसर्वं यथावत् प्रोवाच प्रशान्तात्मा पुनर्वसुः॥१५॥",
+      "transliteration": "katidhā puruṣō dhīman! dhātubhēdēna bhidyatē।\npuruṣaḥ kāraṇaṁ kasmāt, prabhavaḥ puruṣasya kaḥ॥3॥\nkimajñō jñaḥ, sa nityaḥ kiṁ kimanityō nidarśitaḥ।\nprakr̥tiḥ kā, vikārāḥ kē, kiṁ liṅgaṁ puruṣasya ca॥4॥\nniṣkriyaṁ ca svatantraṁ ca vaśinaṁ sarvagaṁ vibhum।\nvadantyātmānamātmajñāḥ kṣētrajñaṁ sākṣiṇaṁ tathā॥5॥\nniṣkriyasya kriyā tasya bhagavan! vidyatē katham।\nsvatantraścēdaniṣṭāsu kathaṁ yōniṣu jāyatē॥6॥\nvaśī yadyasukhaiḥ kasmādbhāvairākramyatē balāt।\nsarvāḥ sarvagatatvācca vēdanāḥ kiṁ na vētti saḥ॥7॥\nna paśyati vibhuḥ kasmācchailakuḍyatiraskr̥tam।\nkṣētrajñaḥ kṣētramathavā kiṁ pūrvamiti saṁśayaḥ॥8॥\njñēyaṁ kṣētraṁ vinā pūrvaṁ kṣētrajñō hi na yujyatē।\nkṣētraṁ ca yadi pūrvaṁ syāt kṣētrajñaḥ syādaśāśvataḥ॥9॥\nsākṣibhūtaśca kasyāyaṁ kartā hyanyō na vidyatē।\nsyāt kathaṁ cāvikārasya viśēṣō vēdanākr̥taḥ॥10॥\natha cārtasya bhagavaṁstisr̥ṇāṁ kāṁ cikitsati।\natītāṁ vēdanāṁ vaidyō vartamānāṁ bhaviṣyatīm॥11॥\nbhaviṣyantyā asamprāptiratītāyā anāgamaḥ।\nsāmpratikyā api sthānaṁ nāstyartēḥ saṁśayō hyataḥ॥12॥\nkāraṇaṁ vēdanānāṁ kiṁ, kimadhiṣṭhānamucyatē।\nkva caitā vēdanāḥ sarvā nivr̥ttiṁ yāntyaśēṣataḥ॥13॥\nsarvavit sarvasannyāsī sarvasaṁyōganiḥsr̥taḥ।\nēkaḥ praśāntō bhūtātmā kairliṅgairupalabhyatē॥14॥\nityagnivēśasya vacaḥ śrutvā matimatāṁ varaḥ।\nsarvaṁ yathāvat prōvāca praśāntātmā punarvasuḥ॥15॥",
+      "transliteration_generated": false,
+      "english": "Agnivesha requested Punarvasu to explain the following:\nWhat are the divisions of the purusha according to the division of the dhatu (elements)?\nWhy is this purusha considered as the karana (karta/doer)? Is the Purusha considered to be the cause of the body?\nWhat is the origin of Purusha?\nIs the Purusha a sentient or an insentient entity?\nIs the Purusha eternal or ephemeral?\nWhat is the primordial source of creation and what are its byproducts?\nwhat are the characteristic features of the purusha?\nThose proficient in spiritual science describe the Purusha to be devoid of action, independent, absolutely free, all pervasive, knower of the body and a witness. When is the Purusha devoid of action? How does action emanate from it?\nIf the Purusha is independent, how does it take birth among the undesirable species?\nIf the Purusha is absolutely free, how does it get overpowered by miserable ideas?\nBeing omnipresent, why is it not aware of all miseries in its surroundings?\nIf it is ubiquitous, how does it not visualize things interrupted by hills and walls?\nWhich comes first - the body or the knower of the body (soul)? In the absence of the body, the object that perceives, emergence of the Purusha does not appear to be appropriate. But then if the body comes first, the Purusha would not be deemed eternal.\nWhat is it of which the Purusha is considered to be a witness?\nCan the same Purusha be a creator as well as a witness at the same time?\nIf the Purusha is derived from any modification, how does it subject itself to specific situations arising out of miseries (diseases)?\nOut of the three types of miseries of a patient, which one is treatable by the physician - the past one, the present one or the future one?\nThe future one is in fact not in existence;\nthe past one has already ceased to exist; and\neven the present one is, in a sense, momentary and so in the absence of continuity, it is non manageable to any treatment. Hence the dilemma.\nWhat are the common causative factors of all miseries (diseases)?\nWhat are the sites of their manifestation?\nWhere do all these miseries completely get merged after their cure?\nWhat are the signs that help in recognizing the Purusha which is omnipresent, all renouncing, devoid of all contacts, only one and tranquil?\nAfter listening questions by the most intelligent (disciple) Agnivesh, Punarvasu replied all of them one by one in a tranquilized state.",
+      "english_source": "carakaonline",
+      "english_alt": "(Agniveśa asked the wise sage-)\"O, wise one! into how many categories is man [purusha] divided in view of the diversity of the elements that compose him? Wherefore is he said to be the cause? What is his origin?\n\nIs he ignorant or endowed with knowledge? Is he proven to be eternal or non eternal? What is Prakrti, the primal matter? What are its modifications? What is, the mark of Purusha, the man [purusha]?\n\nThe knowers of the self declare the spirit to be non-active, free, endowed with lordship, all-pervading infinite, the knower of the field and the witness likewise\n\nO, worshiped one! if the spirit is thus non-active, how, then, is activity predicated of it? And if it is free, how is it that it is born of undesirable wombs?\n\nIf it is endowed with lordship, wherefore is it drawn perforce into suffering? And if it be all-pervading, why does it not experience the totality of sensations at once?\n\nAnd wherefore does the infinite one not perceive what is hidden behind a hill or a wall? There is also the doubt as to which is prior, the knower of the field or the field itself?\n\nOn the one hand there can be no knower of the field unless the field as the object of knowledge is already there. On the other hand if the field is the prior of the two, then the knower of the field cannot be said to be eternal.\n\nAnd of whose activity is the spirit the witness, since there is no agent other than itself? And how can there be in the immutable Spirit the changes wrought by sensations?\n\nAnd, O, worshipful one! which of the three types of ailments of the patient does the physician treat-the past ailment, the present one or the future one?\n\nAs for the future ailment, it has not yet arrived; the past, too, having gone does not return; and even of what is said to be the present one, there is no abiding place since the present is never the same from one moment to another. Hence arises the, doubt.\n\nWhat is the cause of sensations? What is their resort? Where do all sensations cease completely?\n\nAnd by what marks is that Universal Spirit known, which is omniscient; which transcends everything, which is freed from all attachments, which is the One and which is tranquil?\"\n\nHaving heard these words of Agnivesha, Punarvasu, the foremost of the wise, and the self-composed, explained everything in its true light.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-15"
+        ],
+        "wisdomlib": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "3-15",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 418
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Details about purusha",
+      "sanskrit": "खादयश्चेतनाषष्ठा धातवः पुरुषः स्मृतः।\nचेतनाधातुरप्येकः स्मृतः पुरुषसञ्ज्ञकः॥१६॥",
+      "transliteration": "khādayaścētanāṣaṣṭhā dhātavaḥ puruṣaḥ smr̥taḥ।\ncētanādhāturapyēkaḥ smr̥taḥ puruṣasañjñakaḥ॥16॥",
+      "transliteration_generated": false,
+      "english": "Purusha comprises of six dhatu (elements), viz. five mahabhuta (in their subtle form) and consciousness. The element of consciousness alone could also be considered purusha.",
+      "english_source": "carakaonline",
+      "english_alt": "Man [purusha] is said to be the sum of the six elements namely, ether and the four other proto-elements, the sixth being the element of consciousness. By some The conscious element alone is said to constitute Man [purusha].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Details about purusha",
+      "sanskrit": "पुनश्च धातुभेदेन चतुर्विंशतिकः स्मृतः।\nमनो दशेन्द्रियाण्यर्थाः प्रकृतिश्चाष्टधातुकी॥१७॥",
+      "transliteration": "punaśca dhātubhēdēna caturviṁśatikaḥ smr̥taḥ।\nmanō daśēndriyāṇyarthāḥ prakr̥tiścāṣṭadhātukī॥17॥",
+      "transliteration_generated": false,
+      "english": "According to another classification, Purusha comprises of twenty four dhatu, i.e. mana (mind), ten indriya (sensory and motor organs), five objects of sense organs and prakriti (consisting of eight dhatu, viz. five mahabhuta (in their subtle form), ahamkara (ego), mahat (intellect) and avyakta (primordial element)",
+      "english_source": "carakaonline",
+      "english_alt": "Again, in consequence of the elemental modifications, man is said to be composed of twenty-four elements, viz., the mind, the ten organs (five cognitive and the five conative), the five sense-objects, and the eightfold Prakrti or evolutes of nature.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v018-019",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 19,
+      "verse_label": "18-19",
+      "section": "Description of Manas (mind)",
+      "sanskrit": "लक्षणं मनसो ज्ञानस्याभावो भाव एव च।\nसति ह्यात्मेन्द्रियार्थानां सन्निकर्षे न वर्तते॥१८॥\nवैवृत्त्यान्मनसो ज्ञानं सान्निध्यात्तच्च वर्तते।\nअणुत्वमथ चैकत्वं द्वौ गुणौ मनसः स्मृतौ॥१९॥",
+      "transliteration": "lakṣaṇaṁ manasō jñānasyābhāvō bhāva ēva ca।\nsati hyātmēndriyārthānāṁ sannikarṣē na vartatē॥18॥\nvaivr̥ttyānmanasō jñānaṁ sānnidhyāttacca vartatē।\naṇutvamatha caikatvaṁ dvau guṇau manasaḥ smr̥tau॥19॥",
+      "transliteration_generated": false,
+      "english": "Sometimes one understands a thing and sometimes one does not. This proves the existence of the mind as a separate sense organ. That is why, when there is no contact of the mind with sense organs and their objects, no understanding of things can occur. It is only when the required mental contact is there that one can understand things. Atomicity and oneness are considered to be the two characteristic qualities of the mind.",
+      "english_source": "carakaonline",
+      "english_alt": "The presence of cognition as well as the absence of cognition constitute an indication of mind. Thus if the spirit, the senses and sense-objects are apposite but the mind is. elsewhere there is no cognition, but with the mind present there is cognition. The mind is said to have two properties-atomic dimension and indivisible, unity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18-19"
+        ],
+        "wisdomlib": [
+          "18-19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "18-19",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 74
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v020-021",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 21,
+      "verse_label": "20-21",
+      "section": "Description of Manas (mind)",
+      "sanskrit": "चिन्त्यं विचार्यमूह्यं च ध्येयं सङ्कल्प्यमेव च।\nयत्किञ्चिन्मनसो ज्ञेयं तत् सर्वं ह्यर्थसञ्ज्ञकम्॥२०॥\nइन्द्रियाभिग्रहः कर्म मनसः स्वस्य निग्रहः।\nऊहो विचारश्च, ततः परं बुद्धिः प्रवर्तते॥२१॥",
+      "transliteration": "cintyaṁ vicāryamūhyaṁ ca dhyēyaṁ saṅkalpyamēva ca।\nyatkiñcinmanasō jñēyaṁ tat sarvaṁ hyarthasañjñakam॥20॥\nindriyābhigrahaḥ karma manasaḥ svasya nigrahaḥ।\nūhō vicāraśca, tataḥ paraṁ buddhiḥ pravartatē॥21॥",
+      "transliteration_generated": false,
+      "english": "Things requiring thought, consideration, hypothesis, attention, determination or whatever can be perceived by the mind, are regarded as its objects. Control of sense organs, self restraint, hypothesis and consideration represent the action of the mind. Beyond that flourishes the domain and intellect",
+      "english_source": "carakaonline",
+      "english_alt": "Whatever admits of being thought about, considered, speculated about, meditated upon, imagined-in fact whatever can be known by the mind-all that goes by the name of the 'Object'.\n\nThe functions of the mind are-direction of the senses, control of itself, reasoning and deliberations. Beyond this is the field of the intellect.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20-21"
+        ],
+        "wisdomlib": [
+          "20",
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "20-21",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 42
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v022-023",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 23,
+      "verse_label": "22-23",
+      "section": "Role of buddhi (intellect)",
+      "sanskrit": "इन्द्रियेणेन्द्रियार्थो हि समनस्केन गृह्यते।\nकल्प्यते मनसा तूर्ध्वं गुणतो दोषतोऽथवा॥२२॥\nजायते विषये तत्र या बुद्धिर्निश्चयात्मिका।\nव्यवस्यति तया वक्तुं कर्तुं वा बुद्धिपूर्वकम्॥२३॥",
+      "transliteration": "indriyēṇēndriyārthō hi samanaskēna gr̥hyatē।\nkalpyatē manasā tūrdhvaṁ guṇatō dōṣatō'thavā॥22॥\njāyatē viṣayē tatra yā buddhirniścayātmikā।\nvyavasyati tayā vaktuṁ kartuṁ vā buddhipūrvakam॥23॥",
+      "transliteration_generated": false,
+      "english": "Objects are perceived with the help of sense organs and the mind. This perception is purely mental in the beginning, while the practical advantages or disadvantages are ascertained thereafter. The intellect which determines the specific properties of the object impels the (same) individual to speak or act intelligently.",
+      "english_source": "carakaonline",
+      "english_alt": "The sense-object is cognised by the sense which is in conact [contact?] with the mind. Thereafter, it sense object) is interpreted or understood by the mind with reference to its merits and demerits. Guided by whatever conclusive judgment thus formed regarding the matter in hand, one endeavors to speak or act fully aware of the nature of one's action.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22-23"
+        ],
+        "wisdomlib": [
+          "22-23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 48
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Role of buddhi (intellect)",
+      "sanskrit": "एकैकाधिकयुक्तानि खादीनामिन्द्रियाणि तु।\nपञ्च कर्मानुमेयानि येभ्यो बुद्धिः प्रवर्तते॥२४॥",
+      "transliteration": "ēkaikādhikayuktāni khādīnāmindriyāṇi tu।\npañca karmānumēyāni yēbhyō buddhiḥ pravartatē॥24॥",
+      "transliteration_generated": false,
+      "english": "The five sense faculties, made of the five mahabhutas (each sense faculty has one dominant mahabhuta), are inferred from their five respective actions which serve as agents for the manifestation of the intellect",
+      "english_source": "carakaonline",
+      "english_alt": "The five cognitive senses, each succeeding one of which has one more of the elements beginning with ether, are to be inferred from their respective functions from which proceeds understanding.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v025-026",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 26,
+      "verse_label": "25-26",
+      "section": "Functions of karmendriya (motor organs)",
+      "sanskrit": "हस्तौ पादौ गुदोपस्थं वागिन्द्रियमथापि च।\nकर्मेन्द्रियाणि पञ्चैव पादौ गमनकर्मणि॥२५॥\nपायूपस्थं विसर्गार्थं हस्तौ ग्रहणधारणे।\nजिह्वा वागिन्द्रियं वाक् च सत्या ज्योतिस्तमोऽनृता॥२६॥",
+      "transliteration": "hastau pādau gudōpasthaṁ vāgindriyamathāpi ca।\nkarmēndriyāṇi pañcaiva pādau gamanakarmaṇi॥25॥\npāyūpasthaṁ visargārthaṁ hastau grahaṇadhāraṇē।\njihvā vāgindriyaṁ vāk ca satyā jyōtistamō'nr̥tā॥26॥",
+      "transliteration_generated": false,
+      "english": "Motor organs are of five categories, viz. hands, feet, anus, phallus and the organ of speech (tongue). Feet are useful in locomotion, anus and phallus for passing body waste while the hands are for collecting and holding. The tongue represents the organ of speech which speaks in two ways, viz. truth and false. The truth can be compared with light, that illuminates (the knowledge of worldly life and life after death). The false creates darkness (that creates confusion).",
+      "english_source": "carakaonline",
+      "english_alt": "The conative organs are five-the two hands, the two feet, the anus, the genitals, and the organ of speech. The feet are employed in locomotion, the anus and genitals in excretion, the hands in seizing and holding, the organ of speech-the tongue, in speaking. Now speech which is true is illuminating and speech which is false is obscuring.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25-26"
+        ],
+        "wisdomlib": [
+          "25-26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "25-26",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 78
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v027-027",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_label": "27",
+      "section": "Mahabhuta (five fundamental elements)",
+      "sanskrit": "महाभूतानि खं वायुरग्निरापः क्षितिस्तथा।\nशब्दः स्पर्शश्च रूपं च रसो गन्धश्च तद्गुणाः॥२७॥",
+      "transliteration": "mahābhūtāni khaṁ vāyuragnirāpaḥ kṣitistathā।\nśabdaḥ sparśaśca rūpaṁ ca rasō gandhaśca tadguṇāḥ॥27॥",
+      "transliteration_generated": false,
+      "english": "The five mahabhuta are akasha, vayu, agni, jala and prithvi (in this order). Their attributes are sound, touch, vision, taste and smell respectively.",
+      "english_source": "carakaonline",
+      "english_alt": "The five proto-elements are the ether, air, fire, water and earth. Sound, touch, color, taste and smell respectively are the characteristics of the five proto-elements.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27"
+        ],
+        "wisdomlib": [
+          "27"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v028-028",
+      "pada": null,
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_label": "28",
+      "section": "Mahabhuta (five fundamental elements)",
+      "sanskrit": "तेषामेकगुणः पूर्वो गुणवृद्धिः परे परे।\nपूर्वः पूर्वगुणश्चैव क्रमशो गुणिषु स्मृतः॥२८॥",
+      "transliteration": "tēṣāmēkaguṇaḥ pūrvō guṇavr̥ddhiḥ parē parē।\npūrvaḥ pūrvaguṇaścaiva kramaśō guṇiṣu smr̥taḥ॥28॥",
+      "transliteration_generated": false,
+      "english": "The order of mahabhutas mentioned above is important because, starting with akasha, the number of attributes per mahabhuta increases in the above order. This increase in number of attributes is cumulative, i.e., the attribute of the preceding mahabhutas is added to the succeeding one. This process of gunantara vriddhi in mahabhutas is also known as bhutanipravesha",
+      "english_source": "carakaonline",
+      "english_alt": "Of these elements, the first has only one quality; while in each succeeding one there is a corresponding increase of qualities. Thus in each succeeding element, there are found the preceding elements and their qualities too",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "28"
+        ],
+        "wisdomlib": [
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 56
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v029-030",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 30,
+      "verse_label": "29-30",
+      "section": "Mahabhuta (five fundamental elements)",
+      "sanskrit": "खरद्रवचलोष्णत्वं भूजलानिलतेजसाम्।\nआकाशस्याप्रतीघातो दृष्टं लिङ्गं यथाक्रमम्॥२९॥\nलक्षणं सर्वमेवैतत् स्पर्शनेन्द्रियगोचरम्।\nस्पर्शनेन्द्रियविज्ञेयः स्पर्शो हि सविपर्ययः॥३०॥",
+      "transliteration": "kharadravacalōṣṇatvaṁ bhūjalānilatējasām।\nākāśasyāpratīghātō dr̥ṣṭaṁ liṅgaṁ yathākramam॥29॥\nlakṣaṇaṁ sarvamēvaitat sparśanēndriyagōcaram।\nsparśanēndriyavijñēyaḥ sparśō hi saviparyayaḥ॥30॥",
+      "transliteration_generated": false,
+      "english": "Prithvi, jala, agni/tejas, vayu and akasha are characterized by kharatva (roughness), dravatva (liquidity), ushnatva (heat), chalatva (mobility) and apratighatatva (unobstructibility) respectively. All these attributes are perceptible by the tactile sense organ. Touch, together with its absence, is perceived by the tactile sense organ.",
+      "english_source": "carakaonline",
+      "english_alt": "Hardness, fluidity, motion and heat are respectively the attributes of the earth, water, air and fire. The characteristic of ether is non-resistance.\n\nAll these characteristics are perceived by the tactile sense; for the tangible, together with its opposite, is apprehended by the sense of touch.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29-30"
+        ],
+        "wisdomlib": [
+          "29",
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "29-30",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 43
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v031-031",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_label": "31",
+      "section": "Mahabhuta (five fundamental elements)",
+      "sanskrit": "गुणाः शरीरे गुणिनां निर्दिष्टाश्चिह्नमेव च। ३१।\nअर्थाः शब्दादयो ज्ञेया गोचरा विषया गुणाः॥३१॥",
+      "transliteration": "guṇāḥ śarīrē guṇināṁ nirdiṣṭāścihnamēva ca।\narthāḥ śabdādayō jñēyā gōcarā viṣayā guṇāḥ॥31॥",
+      "transliteration_generated": false,
+      "english": "Thus the attributes and characteristics of the five physical elements are described.\n\nThe objects of sense organs are sound, touch, vision, taste and smell, which constitute the attributes of gross mahabhuta.",
+      "english_source": "carakaonline",
+      "english_alt": "The existence of properties in the body is regarded as the indication of the existence of substances possessing those properties. The senseobjects such as sound etc., are to be known as perceptions, sense-data and properties.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31-1",
+          "31"
+        ],
+        "wisdomlib": [
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v032-034",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 34,
+      "verse_label": "32-34",
+      "section": "Process of perception",
+      "sanskrit": "या यदिन्द्रियमाश्रित्य जन्तोर्बुद्धिः प्रवर्तते।\nयाति सा तेन निर्देशं मनसा च मनोभवा॥३२॥\nभेदात् कार्येन्द्रियार्थानां बह्व्यो वै बुद्धयः स्मृताः।\nआत्मेन्द्रियमनोर्थानामेकैका सन्निकर्षजा॥३३॥\nअङ्गुल्यङ्गुष्ठतलजस्तन्त्रीवीणानखोद्भवः।\nदृष्टः शब्दो यथा बुद्धिर्दृष्टा संयोगजा तथा॥३४॥",
+      "transliteration": "yā yadindriyamāśritya jantōrbuddhiḥ pravartatē।\nyāti sā tēna nirdēśaṁ manasā ca manōbhavā॥32॥\nbhēdāt kāryēndriyārthānāṁ bahvyō vai buddhayaḥ smr̥tāḥ।\nātmēndriyamanōrthānāmēkaikā sannikarṣajā॥33॥\naṅgulyaṅguṣṭhatalajastantrīvīṇānakhōdbhavaḥ।\ndr̥ṣṭaḥ śabdō yathā buddhirdr̥ṣṭā saṁyōgajā tathā॥34॥",
+      "transliteration_generated": false,
+      "english": "The perceptual faculty of living beings shapes itself depending upon the contact it has with the various sense faculties. Mental perception like anxiety or sorrow is also based on the contact of perceptual faculty with the mental faculty.\nPerceptual faculties are of several types, depending upon the variations in action and objects of sense organs.\nJust as the same sound differs according to how it is produced out of friction in the finger and the thumb, and the veena (musical instrument with strings) and nail, so does the perceptual faculty differ according to its production from out of the mutual contacts with the soul, sense organs, mind and objects of sense organs.",
+      "english_source": "carakaonline",
+      "english_alt": "A person's perception is qualified by the name of that particular sense-organ through whose agency that perception is born. And a perception born of the mind is styled a mental conception.\n\nThe perceptions are said to be many in consequence of the diversity of the results, senses and the senseobjects.\n\nEach perception arises from the fusion of the spirit, sense, mind and sense-object with each other; just as sound is born of friction, as for instance, when a finger and the base of the thumb are snapped together, or the strings of a lute?are struck with the nails, in the same manner perception is born of conjunction.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32-34"
+        ],
+        "wisdomlib": [
+          "32",
+          "33",
+          "34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "32-34",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 112
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v035-035",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 35,
+      "verse_label": "35",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "बुद्धीन्द्रियमनोर्थानां विद्याद्योगधरं परम्।\nचतुर्विंशतिको ह्येष राशिः पुरुषसञ्ज्ञकः॥३५॥",
+      "transliteration": "buddhīndriyamanōrthānāṁ vidyādyōgadharaṁ param।\ncaturviṁśatikō hyēṣa rāśiḥ puruṣasañjñakaḥ॥35॥",
+      "transliteration_generated": false,
+      "english": "Among the various types of Purusha described in the first few verses of this chapter, rashipurusha is one form that consists of 24 tattvas i.e. avyakata, mahat, ahankara, five tanmatras five mahabhuta and ten [indriya]] and manas. Since this specific combination is considered superior, a purusha of this type is called rashipurusha in Ayurvedic science. Of these tattvas, avyakta serves as an excellent coordinator of perceptual faculties, sense organs, mind and the objects of the senses.\nThus a combination of the above mentioned (verses 17-35) twenty four elements is known as Purusha.",
+      "english_source": "carakaonline",
+      "english_alt": "That is to be known as transcendental element which upholds this union of the understanding, senses, mind and the sense-objects. This conglomeration of the twenty-four primary elements is known by the sign of Purusha i.e. the embodied one.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35"
+        ],
+        "wisdomlib": [
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 92
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v036-036",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 36,
+      "verse_label": "36",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "रजस्तमोभ्यां युक्तस्य संयोगोऽयमनन्तवान्।\nताभ्यां निराकृताभ्यां तु सत्त्ववृद्ध्या निवर्तते॥३६॥",
+      "transliteration": "rajastamōbhyāṁ yuktasya saṁyōgō'yamanantavān।\ntābhyāṁ nirākr̥tābhyāṁ tu sattvavr̥ddhyā nivartatē॥36॥",
+      "transliteration_generated": false,
+      "english": "The association of purusha with the 24 tattvas continues so long as it is influenced by rajas and tamas. If it is freed from this influence (of rajas and tamas) by dominance of sattva, the purusha is said to be liberated (and free from its association with the tattvas).",
+      "english_source": "carakaonline",
+      "english_alt": "This conglomeration goes on occurring endlessly in the case of one who is linked to passion and delusion; when, however, these two have been subjugated by the increase of the Sattva quality of mind, the conglomeration ceases",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36"
+        ],
+        "wisdomlib": [
+          "36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.07,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v037-038",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 38,
+      "verse_label": "37-38",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "अत्र कर्म फलं चात्र ज्ञानं चात्र प्रतिष्ठितम्।\nअत्र मोहः सुखं दुःखं जीवितं मरणं स्वता॥३७॥\nएवं यो वेद तत्त्वेन स वेद प्रलयोदयौ।\nपारम्पर्यं चिकित्सां च ज्ञातव्यं यच्च किञ्चन॥३८॥",
+      "transliteration": "atra karma phalaṁ cātra jñānaṁ cātra pratiṣṭhitam।\natra mōhaḥ sukhaṁ duḥkhaṁ jīvitaṁ maraṇaṁ svatā॥37॥\nēvaṁ yō vēda tattvēna sa vēda pralayōdayau।\npāramparyaṁ cikitsāṁ ca jñātavyaṁ yacca kiñcana॥38॥",
+      "transliteration_generated": false,
+      "english": "It is within this combination of 24 elements (known as the Purusha), that action, fruit or consequence of the action, knowledge, ignorance, happiness, misery, life, death and ownership are established. One who duely knows this, knows life, death, continuity of the body, treatment (physical and spiritual) and all other knowable objects.\nAyurveda believes that this rashipurusha is responsible for all deeds in life and has to face the consequences of these deeds. It is also responsible for the (creation/gaining of) knowledge, pleasure, sorrow, and joy. A term for the rashipurusha is karma purusha and physicians call it chikitsa adhikrita purusha. The person who knows this rashipurusha in its true sense also understands the whole process of the genesis and destruction of life. Such an intellectual person becomes well aware of chikitsa and nothing else remains for him to be learnt.",
+      "english_source": "carakaonline",
+      "english_alt": "In Purusha is established action and the fruit of action; in him likewise are delusion, pleasure, pain, life, death and self-love established. He who understands him thus truly, indeed knows dissolution and creation, continuity of the life-process and its cure and whatever else there is to be known.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37-38"
+        ],
+        "wisdomlib": [
+          "37-38"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "37-38",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 140
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v039-042",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 42,
+      "verse_label": "39-42",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "भास्तमः सत्यमनृतं वेदाः कर्म शुभाशुभम्।\nन स्युः कर्ता च बोद्धा च पुरुषो न भवेद्यदि॥३९॥\nनाश्रयो न सुखं नार्तिर्न गतिर्नागतिर्न वाक्।\nन विज्ञानं न शास्त्राणि न जन्म मरणं न च॥४०॥\nन बन्धो न च मोक्षः स्यात् पुरुषो न भवेद्यदि।\nकारणं पुरुषस्तस्मात् कारणज्ञैरुदाहृतः॥४१॥\nन चेत् कारणमात्मा स्याद्भादयः स्युरहेतुकाः।\nन चैषु सम्भवेज् ज्ञानं न च तैः स्यात् प्रयोजनम्॥४२॥",
+      "transliteration": "bhāstamaḥ satyamanr̥taṁ vēdāḥ karma śubhāśubham।\nna syuḥ kartā ca bōddhā ca puruṣō na bhavēdyadi॥39॥\nnāśrayō na sukhaṁ nārtirna gatirnāgatirna vāk।\nna vijñānaṁ na śāstrāṇi na janma maraṇaṁ na ca॥40॥\nna bandhō na ca mōkṣaḥ syāt puruṣō na bhavēdyadi।\nkāraṇaṁ puruṣastasmāt kāraṇajñairudāhr̥taḥ॥41॥\nna cēt kāraṇamātmā syādbhādayaḥ syurahētukāḥ।\nna caiṣu sambhavēj jñānaṁ na ca taiḥ syāt prayōjanam॥42॥",
+      "transliteration_generated": false,
+      "english": "While describing the reason for existence, (Charak says that) for anyone not accepting purusha as the cause or reason for existence (of life), there will be no existence of knowledge, ignorance, truth or falsehood, the vedas, auspicious and non-auspicious deeds, and the agents of action and knowledge. There would be no support, happiness, misery, movement, immobility, speech, knowledge, scriptures, birth, death, bondage or salvation. Thus, the Purusha is recognized as a cause (of creation) by those well versed in the theory of causation. If Purusha is not recognized as a chief cause, then everything mentioned above will be considered as causeless. Then the theory of cause and effect which is a fundamental tenet of Ayurveda will fail and no one will put any effort in understanding the cause of any effect.",
+      "english_source": "carakaonline",
+      "english_alt": "If there were no Purusha, there would be neither light nor darkness, neither truth nor falsehood, no vedas, neither good nor evil action, neither a doer nor a knower.\n\nIf there were no Purusha, there would be no embodiment, no pleasure and pain, no coming and going, no speech, no sciences, no scripture, no birth and death, no bondage and no liberation. Therefore, the knowers of causation have declared the Purusha to be the cause.\n\nFor, if the Spirit is not the cause, then light etc, would become causeless; nor can any knowledge of these things arise nor will they serve any purpose.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39-42"
+        ],
+        "wisdomlib": [
+          "39",
+          "40-41",
+          "42"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "39-42",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 131
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v043-044",
+      "pada": null,
+      "verse_start": 43,
+      "verse_end": 44,
+      "verse_label": "43-44",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "कृतं मृद्दण्डचक्रैश्च कुम्भकारादृते घटम्।\nकृतं मृत्तृणकाष्ठैश्च गृहकाराद्विना गृहम्॥४३॥\nयो वदेत् स वदेद्देहं सम्भूय करणैः कृतम्।\nविना कर्तारमज्ञानाद्युक्त्यागमबहिष्कृतः॥४४॥",
+      "transliteration": "kr̥taṁ mr̥ddaṇḍacakraiśca kumbhakārādr̥tē ghaṭam।\nkr̥taṁ mr̥ttr̥ṇakāṣṭhaiśca gr̥hakārādvinā gr̥ham॥43॥\nyō vadēt sa vadēddēhaṁ sambhūya karaṇaiḥ kr̥tam।\nvinā kartāramajñānādyuktyāgamabahiṣkr̥taḥ॥44॥",
+      "transliteration_generated": false,
+      "english": "In support of the causativity of Purusha, author has given few practical examples of world where existence of karta (doer) becomes mandatory.\nWithout a potter, can a pitcher be constructed with materials like mud, rod, and wheel alone? Can a house be constructed with mud, straw, and beams, if there is no mason? If the answer is \"no\" in both these cases, how can we expect the body to be created just by virtue of the combination of different sense organs, without a conscious agent? It is only an ignorant person devoid of rational outlook and scriptural knowledge who can assume otherwise.",
+      "english_source": "carakaonline",
+      "english_alt": "'The pitcher is fashioned by means of clay, turning rod and wheel, even in the absence of the potter. The wigwam is built by clay, straw and wood without even a housebuilder.' Let one who is prepared to make such a statement declare equally foolishly, bereft of both reason and revelation, that the embodiment is brought about by the concourse of the elements, without the intervention of an agent.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "43-44"
+        ],
+        "wisdomlib": [
+          "43-44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "43-44",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 102
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v045-045",
+      "pada": null,
+      "verse_start": 45,
+      "verse_end": 45,
+      "verse_label": "45",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "कारणं पुरुषः सर्वैः प्रमाणैरुपलभ्यते।\nयेभ्यः प्रमेयं सर्वेभ्य आगमेभ्यः प्रमीयते॥४५॥",
+      "transliteration": "kāraṇaṁ puruṣaḥ sarvaiḥ pramāṇairupalabhyatē।\nyēbhyaḥ pramēyaṁ sarvēbhya āgamēbhyaḥ pramīyatē॥45॥",
+      "transliteration_generated": false,
+      "english": "All the sources of knowledge, including scriptures that serve as an instrument for acquiring knowledge of various kinds, establish the causality of Purusha.",
+      "english_source": "carakaonline",
+      "english_alt": "However, Purusha, the self, is seen to be the cause according to all forms of testimony, including scripture, whereby the knowable is tested and recognised.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "45"
+        ],
+        "wisdomlib": [
+          "45"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v046-047",
+      "pada": null,
+      "verse_start": 46,
+      "verse_end": 47,
+      "verse_label": "46-47",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "न ते तत्सदृशास्त्वन्ये पारम्पर्यसमुत्थिताः।\nसारूप्याद्ये त एवेति निर्दिश्यन्ते नवा नवाः॥४६॥\nभावास्तेषां समुदयो निरीशः सत्त्वसञ्ज्ञकः।\nकर्ता भोक्ता न स पुमानिति केचिद्व्यवस्थिताः॥४७॥",
+      "transliteration": "na tē tatsadr̥śāstvanyē pāramparyasamutthitāḥ।\nsārūpyādyē ta ēvēti nirdiśyantē navā navāḥ॥46॥\nbhāvāstēṣāṁ samudayō nirīśaḥ sattvasañjñakaḥ।\nkartā bhōktā na sa pumāniti kēcidvyavasthitāḥ॥47॥",
+      "transliteration_generated": false,
+      "english": "Here, the author has given his opinion on other philosophies that do not accept the causality of Purusha but rather believe that there is always a new doer with every birth. They opine that there is no permanent Purusha as such. They believe that the Purusha is merely a combination of ephemeral elements devoid of any permanent controlling agent or consciousness. Certain schools of thought, including schools within Buddhism share this view. In their opinion, it is sattva and not the Aatma (Purusha) that becomes the doer and sufferer of its previous deeds. (This is also known as kshanabhangavada)",
+      "english_source": "carakaonline",
+      "english_alt": "Phenomena are never the same but are continually in a state of flux; whenever they are of a similar nature they are said to be the same, although, in fact, they are produced anew. The soul-less conglomeration of phenomena is, by some, said to constitute the organism. They do not believe in a Self who is the doer and the enjoyer.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "46-47"
+        ],
+        "wisdomlib": [
+          "46-47"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.07,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "46-47",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 99
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v048-048",
+      "pada": null,
+      "verse_start": 48,
+      "verse_end": 48,
+      "verse_label": "48",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "तेषामन्यैः कृतस्यान्ये भावा भावैर्नवाः फलम्।\nभुञ्जते सदृशाः प्राप्तं यैरात्मा नोपदिश्यते॥४८॥",
+      "transliteration": "tēṣāmanyaiḥ kr̥tasyānyē bhāvā bhāvairnavāḥ phalam।\nbhuñjatē sadr̥śāḥ prāptaṁ yairātmā nōpadiśyatē॥48॥",
+      "transliteration_generated": false,
+      "english": "Those who subscribe to the above theory do not accept the soul as the cause or reason for existence. To them, the results of actions performed by one would be enjoyed by some other similar (momentary) entities.",
+      "english_source": "carakaonline",
+      "english_alt": "Those who do not accept the existence of the seif, preach in effect, that the effects of the actions of one are enjoyed by a new another who is similar.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "48"
+        ],
+        "wisdomlib": [
+          "48"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v049-049",
+      "pada": null,
+      "verse_start": 49,
+      "verse_end": 49,
+      "verse_label": "49",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "करणान्यान्यता दृष्टा कर्तुः कर्ता स एव तु।\nकर्ता हि करणैर्युक्तः कारणं सर्वकर्मणाम्॥४९॥",
+      "transliteration": "karaṇānyānyatā dr̥ṣṭā kartuḥ kartā sa ēva tu।\nkartā hi karaṇairyuktaḥ kāraṇaṁ sarvakarmaṇām॥49॥",
+      "transliteration_generated": false,
+      "english": "The bodily organs of a living being might be different but the soul i.e. the agent of action (deeds) is one and the same. The agent (doer) of action (deed) like a sculptor is an efficient cause of all actions (viz. sculpture etc.) by virtue of his possession of the various karana (equipment).",
+      "english_source": "carakaonline",
+      "english_alt": "The instruments of the doer are many and varied but the agent is always the same. The agent with his instruments is the cause of all activity.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "49"
+        ],
+        "wisdomlib": [
+          "49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 53
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v050-051",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 51,
+      "verse_label": "50-51",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "निमेषकालाद्भावानां कालः शीघ्रतरोऽत्यये।\nभग्नानां न पुनर्भावः कृतं नान्यमुपैति च॥५०॥\nमतं तत्त्वविदामेतद्यस्मात्तस्मात् स कारणम्।\nक्रियोपभोगे भूतानां नित्यः पुरुषसञ्ज्ञकः॥५१॥",
+      "transliteration": "nimēṣakālādbhāvānāṁ kālaḥ śīghratarō'tyayē।\nbhagnānāṁ na punarbhāvaḥ kr̥taṁ nānyamupaiti ca॥50॥\nmataṁ tattvavidāmētadyasmāttasmāt sa kāraṇam।\nkriyōpabhōgē bhūtānāṁ nityaḥ puruṣasañjñakaḥ॥51॥",
+      "transliteration_generated": false,
+      "english": "Physical elements can get destroyed at a rate faster than the twinkling of an eye. Those destroyed do not come back to their original form again and the results of the deeds (like yagna) of one individual may not be enjoyable to another individual. The learned are, therefore, of the view that there is a permanent entity known as Purusha (soul) who is the causative factor for the action as well as for the enjoyment of the result of deeds.",
+      "english_source": "carakaonline",
+      "english_alt": "Phenomena are destroyed in a shorter tims than the winking of the eye Those that are destroyed can never recur and the action of one cannot cling to another; This is the opinion of the knowers of truth; what is known as the eternal self is the cause both of action and its enjoyment in all creatures.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50-51"
+        ],
+        "wisdomlib": [
+          "50-51"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "50-51",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 80
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v052-052",
+      "pada": null,
+      "verse_start": 52,
+      "verse_end": 52,
+      "verse_label": "52",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "अहङ्कारः फलं कर्म देहान्तरगतिः स्मृतिः।\nविद्यते सति भूतानां कारणे देहमन्तरा॥५२॥",
+      "transliteration": "ahaṅkāraḥ phalaṁ karma dēhāntaragatiḥ smr̥tiḥ।\nvidyatē sati bhūtānāṁ kāraṇē dēhamantarā॥52॥",
+      "transliteration_generated": false,
+      "english": "In living beings, a factor other than the body (i.e. the soul) is responsible for ego, enjoyment of the result of deeds, engagement in deeds, transmigration from one body to another body, and keeping the memory of the individual alive.",
+      "english_source": "carakaonline",
+      "english_alt": "The ego or the sense of selfhood, fruit of action, action, reincarnation and memory exist in the absence of the physical body, because of the existence of the self in creatures.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "52"
+        ],
+        "wisdomlib": [
+          "52"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v053-053",
+      "pada": null,
+      "verse_start": 53,
+      "verse_end": 53,
+      "verse_label": "53",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "प्रभवो न ह्यनादित्वाद्विद्यते परमात्मनः।\nपुरुषो राशिसञ्ज्ञस्तु मोहेच्छाद्वेषकर्मजः॥५३॥",
+      "transliteration": "prabhavō na hyanāditvādvidyatē paramātmanaḥ।\npuruṣō rāśisañjñastu mōhēcchādvēṣakarmajaḥ॥53॥",
+      "transliteration_generated": false,
+      "english": "answering the question of Agnivesha about the origin of soul, teacher said:\nAs the supreme soul is without a beginning (i.e., is eternal), no birth can be ascribed to it. Of course, the Purusha who represents the combination of 24 elements (rashipurusha) certainly has its origin born out of its deeds in the previous life due to its delusion, desire and aversion.",
+      "english_source": "carakaonline",
+      "english_alt": "The transcendental self, being beginningless, has no birth; while.the embodied being is, the product of the fruit of actions performed through delusion, desire and aversion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "53"
+        ],
+        "wisdomlib": [
+          "53"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 62
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v054-055",
+      "pada": null,
+      "verse_start": 54,
+      "verse_end": 55,
+      "verse_label": "54-55",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "आत्मा ज्ञः करणैर्योगाज् ज्ञानं त्वस्य प्रवर्तते।\nकरणानामवैमल्यादयोगाद्वा न वर्तते॥५४॥\nपश्यतोऽपि यथाऽऽदर्शे सङ्क्लिष्टे नास्ति दर्शनम्।\nतत्त्वं जले वा कलुषे चेतस्युपहते तथा॥५५॥",
+      "transliteration": "ātmā jñaḥ karaṇairyōgāj jñānaṁ tvasya pravartatē।\nkaraṇānāmavaimalyādayōgādvā na vartatē॥54॥\npaśyatō'pi yathādarśē saṅkliṣṭē nāsti darśanam।\ntattvaṁ jalē vā kaluṣē cētasyupahatē tathā॥55॥",
+      "transliteration_generated": false,
+      "english": "The Purusha is endowed with the power of perception. It perceives things when it is associated with the mind, intellect and sense faculties. If these instruments of perception are either absent (i.e., detached from the Purusha or not associated with it) or impeded, then there will be no perception. One cannot get the true reflection of an image from a mirror that is covered with dirt or from dirty water. Similar is the case when the mind gets afflicted.",
+      "english_source": "carakaonline",
+      "english_alt": "The self is the knower. Its knowledge proceeds from its contact with the instruments of knowledge, viz., the senses, mind and understanding. But in the absence of the contact of organs, or in case they are defective, there is no cognition.\n\nJust as one cannot catch a clear reflection in a mirror or water, if either is clouded, so is the case if the mind is obscured.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "54-55"
+        ],
+        "wisdomlib": [
+          "54",
+          "55"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "54-55",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 79
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v056-057",
+      "pada": null,
+      "verse_start": 56,
+      "verse_end": 57,
+      "verse_label": "56-57",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "करणानि मनो बुद्धिर्बुद्धिकर्मेन्द्रियाणि च।\nकर्तुः संयोगजं कर्म वेदना बुद्धिरेव च॥५६॥\nनैकः प्रवर्तते कर्तुं भूतात्मा नाश्नुते फलम्।\nसंयोगाद्वर्तते सर्वं तमृते नास्ति किञ्चन॥५७॥",
+      "transliteration": "karaṇāni manō buddhirbuddhikarmēndriyāṇi ca।\nkartuḥ saṁyōgajaṁ karma vēdanā buddhirēva ca॥56॥\nnaikaḥ pravartatē kartuṁ bhūtātmā nāśnutē phalam।\nsaṁyōgādvartatē sarvaṁ tamr̥tē nāsti kiñcana॥57॥",
+      "transliteration_generated": false,
+      "english": "The instruments of knowledge are mind, intellect and cognitive and conative organs. Their association with the doer (Purusha) results in action, sensation and understanding. The Purusha alone (soul in the absence of manas and indriyas) does neither initiate deeds nor enjoy the result of deeds. Combination of all these factors is responsible for the manifestation of every effect and without that nothing exists nor happens.",
+      "english_source": "carakaonline",
+      "english_alt": "The instruments are the mind, the understanding, the five cognitive and the five conative organs. When these associate with the doer or the self, then action, sensation and understanding result.\n\nBy itself the self can neither act nor enjoy the fruits of action. Everything proceeds from the union of the several factors; in its absence there is nothing whatever.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "56-57"
+        ],
+        "wisdomlib": [
+          "56",
+          "57"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.51,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "53",
+          "note": "number out of sequence on the website; fitted between its neighbours"
+        },
+        {
+          "source": "carakaonline",
+          "label": "56-57",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 65
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v058-058",
+      "pada": null,
+      "verse_start": 58,
+      "verse_end": 58,
+      "verse_label": "58",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "न ह्येको वर्तते भावो वर्तते नाप्यहेतुकः।\nशीघ्रगत्वात्स्वभावात्त्वभावो न व्यतिवर्तते॥५८॥",
+      "transliteration": "na hyēkō vartatē bhāvō vartatē nāpyahētukaḥ।\nśīghragatvātsvabhāvāttvabhāvō na vyativartatē॥58॥",
+      "transliteration_generated": false,
+      "english": "The Purusha, not alone but accompanied with manass and indriyas, is responsible for the manifestation of things. The process of decay on the other hand being too quick in succession does not need any cause as such.",
+      "english_source": "carakaonline",
+      "english_alt": "Nothing can exist singly or unrelated to a cause. Being transient by nature, it cannot escape destruction,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "58"
+        ],
+        "wisdomlib": [
+          "58"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.08,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v059-059",
+      "pada": null,
+      "verse_start": 59,
+      "verse_end": 59,
+      "verse_label": "59",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "अनादिः पुरुषो नित्यो विपरीतस्तु हेतुजः।\nसदकारणवन्नित्यं दृष्टं हेतुजमन्यथा॥५९॥",
+      "transliteration": "anādiḥ puruṣō nityō viparītastu hētujaḥ।\nsadakāraṇavannityaṁ dr̥ṣṭaṁ hētujamanyathā॥59॥",
+      "transliteration_generated": false,
+      "english": "Thus, the absolute soul is without a beginning or an end, but the Purusha (i.e. the combination of 24 elements) being caused by something is not so i.e. it has a beginning and is ephemeral.\nAll that exists without cause is eternal. Anything produced from a cause is ephemeral.",
+      "english_source": "carakaonline",
+      "english_alt": "That self which has no beginning in time is eternal; the contrary is the case with the self who is caused. An entity that has no beginning is regarded as eternal while a thing that has a beginning is regarded otherwise.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "59"
+        ],
+        "wisdomlib": [
+          "59"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v060-062",
+      "pada": null,
+      "verse_start": 60,
+      "verse_end": 62,
+      "verse_label": "60-62",
+      "section": "Rashi purusha (Holistic human being)",
+      "sanskrit": "तदेव भावादग्राह्यं नित्यत्व न कुतश्चन।\nभावाज्ज्ञेयं तदव्यक्तमचिन्त्यं व्यक्तमन्यथा॥६०॥\nअव्यक्तमात्मा क्षेत्रज्ञः शाश्वतो विभुरव्ययः।\nतस्माद्यदन्यत्तद्व्यक्तं, वक्ष्यते चापरं द्वयम्॥६१॥\nव्यक्तमैन्द्रियकं चैव गृह्यते तद्यदिन्द्रियैः।\nअतोऽन्यत् पुनरव्यक्तं लिङ्गग्राह्यमतीन्द्रियम्॥६२॥",
+      "transliteration": "tadēva bhāvādagrāhyaṁ nityatva na kutaścana।\nbhāvājjñēyaṁ tadavyaktamacintyaṁ vyaktamanyathā॥60॥\navyaktamātmā kṣētrajñaḥ śāśvatō vibhuravyayaḥ।\ntasmādyadanyattadvyaktaṁ, vakṣyatē cāparaṁ dvayam॥61॥\nvyaktamaindriyakaṁ caiva gr̥hyatē tadyadindriyaiḥ।\natō'nyat punaravyaktaṁ liṅgagrāhyamatīndriyam॥62॥",
+      "transliteration_generated": false,
+      "english": "The absolute soul cannot be perceived by anything, for eternity is not caused by anything. So, the absolute soul is unmanifested and imperceptible. The manifested creation is, of course, otherwise.\nThe absolute soul is unmanifested, knower of creation, eternal, universal and indestructible. The manifested creation (Purusha) is, of course, otherwise. Another way of distinguishing manifested things from the unmanifested ones is that the former can be perceived by sense faculties. The latter is transcendental in nature and is not perceptible with the senses. It can only be inferred (rather than perceived).",
+      "english_source": "carakaonline",
+      "english_alt": "That higher self does not come under the category of anything; being eternal it cannot be grasped. It is unmanifest and unthinkable. The manifest is otherwise.\n\nThe unmanifest is the self, the knower of the field, ever-lasting, all-pervading and unchanging. Other than such is the manifest, Now this duality will be explained in another way.\n\nWhatever is perceptible, being apprehendable by the senses, is the manifest; but what is imperceptible and is beyond the senses and can be known only by inference is the unmanifest.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "60-62"
+        ],
+        "wisdomlib": [
+          "60",
+          "61",
+          "62"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "60-62",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 91
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v063-064",
+      "pada": null,
+      "verse_start": 63,
+      "verse_end": 64,
+      "verse_label": "63-64",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "खादीनि बुद्धिरव्यक्तमहङ्कारस्तथाऽष्टमः।\nभूतप्रकृतिरुद्दिष्टा विकाराश्चैव षोडश॥६३॥\nबुद्धीन्द्रियाणि पञ्चैव पञ्च कर्मेन्द्रियाणि च।\nसमनस्काश्च पञ्चार्था विकारा इति सञ्ज्ञिताः॥६४॥",
+      "transliteration": "khādīni buddhiravyaktamahaṅkārastathā'ṣṭamaḥ।\nbhūtaprakr̥tiruddiṣṭā vikārāścaiva ṣōḍaśa॥63॥\nbuddhīndriyāṇi pañcaiva pañca karmēndriyāṇi ca।\nsamanaskāśca pañcārthā vikārā iti sañjñitāḥ॥64॥",
+      "transliteration_generated": false,
+      "english": "The five subtle elements (viz. shabdatanmantra, sparshatanmantra, rupatanmantra, rasatanmatra and gandhatanmatra), buddhi (intellect), avyakta (prakriti or nature) and ahamkara (ego) are the eight sources of creation. Transformed and bio-transformed elements (vikara) are sixteen in number, viz. five sense faculties, five motor faculties, mind and five mahabhutas.",
+      "english_source": "carakaonline",
+      "english_alt": "The five elements beginning with ether, as also the understanding, the unmanifest self, and ego the eighth, constitute the eightfold nature of all beings. The modifications are sixteen. The five cognitive organs, the five conative organs and the five sense-objects, together with the mind, are styled the modifications.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "63-64"
+        ],
+        "wisdomlib": [
+          "63-64"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "63-64",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 46
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v065-065",
+      "pada": null,
+      "verse_start": 65,
+      "verse_end": 65,
+      "verse_label": "65",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "इति क्षेत्रं समुद्दिष्टं सर्वमव्यक्तवर्जितम्।\nअव्यक्तमस्य क्षेत्रस्य क्षेत्रज्ञमृषयो विदुः॥६५॥",
+      "transliteration": "iti kṣētraṁ samuddiṣṭaṁ sarvamavyaktavarjitam।\navyaktamasya kṣētrasya kṣētrajñamr̥ṣayō viduḥ॥65॥",
+      "transliteration_generated": false,
+      "english": "As explained by wise ones, all this taken together, except the unmanifested one (avyakta), is known as kshetra i.e. corpus (body). The unmanifested (soul) one is known as kshetragna (knower of the corpus) which adjoins the body.",
+      "english_source": "carakaonline",
+      "english_alt": "All this, with the. exception of the unmanifest, is spoken of as the field; while the unmanifest is regarded by the seers as the knower of the field.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "65"
+        ],
+        "wisdomlib": [
+          "65"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v066-069",
+      "pada": null,
+      "verse_start": 66,
+      "verse_end": 69,
+      "verse_label": "66-69",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "जायते बुद्धिरव्यक्ताद्बुद्ध्याऽहमिति मन्यते।\nपरं खादीन्यहङ्कारादुत्पद्यन्ते यथाक्रमम्॥६६॥\nततः सम्पूर्णसर्वाङ्गो जातोऽभ्युदित उच्यते।\nपुरुषः प्रलये चेष्टैः पुनर्भावैर्वियुज्यते॥६७॥\nअव्यक्ताद्व्यक्ततां याति व्यक्तादव्यक्ततां पुनः।\nरजस्तमोभ्यामाविष्टश्चक्रवत् परिवर्तते॥६८॥\nयेषां द्वन्द्वे परा सक्तिरहङ्कारपराश्च ये।\nउदयप्रलयौ तेषां न तेषां ये त्वतोऽन्यथा॥६९॥",
+      "transliteration": "jāyatē buddhiravyaktādbuddhyā'hamiti manyatē।\nparaṁ khādīnyahaṅkārādutpadyantē yathākramam॥66॥\ntataḥ sampūrṇasarvāṅgō jātō'bhyudita ucyatē।\npuruṣaḥ pralayē cēṣṭaiḥ punarbhāvairviyujyatē॥67॥\navyaktādvyaktatāṁ yāti vyaktādavyaktatāṁ punaḥ।\nrajastamōbhyāmāviṣṭaścakravat parivartatē॥68॥\nyēṣāṁ dvandvē parā saktirahaṅkāraparāśca yē।\nudayapralayau tēṣāṁ na tēṣāṁ yē tvatō'nyathā॥69॥",
+      "transliteration_generated": false,
+      "english": "Buddhi originates from avyakta, ahamkara from buddhi, and the five subtle mahabhutas (Tanmatras), viz. akashatanmatra etc. from ahamkara. These, along with the five gross mahabhutas (in the right sequence) and the bio-transformed five indriyas, constitute the Purusha. Thus, with this Purusha manifested in its entirety, the body (life) with its all constituents is said to be born (living life).\n\nAt the time of destruction of life, the Purusha (soul) again dissociates itself from all the manifestations meant for its enjoyment, viz. buddhi etc. The universe accompanied with rajas and tamas cycles between the unmanifested and the manifested stages.\nThose who are attached to rajas and tamas and those who are egoistic undergo the process of birth and rebirth. Others that are not, get liberation.",
+      "english_source": "carakaonline",
+      "english_alt": "From The unmanifest is born the intellect, from the intellect arises the ego Thereafter from the ego are evolved ether etc., in orderly succession. Then the whole man possessed of all the faculties springs into view and is said to be born. Then, again, in the final dissolution, he gets disjoined from these desired associations\n\nOut of the unmanifest, man rises to the manifest stage and again sinks into the unmanifest. Passion and delusion having taken possession of him, man revolves from birth to death like a wheel.\n\nThose who are attached to the pairs of opposites and to egoism, are subject to creation and dissolution; but not those who are not so attached.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "66-67",
+          "67-69"
+        ],
+        "wisdomlib": [
+          "66-67",
+          "68",
+          "69"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "67-69",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 124
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v070-074",
+      "pada": null,
+      "verse_start": 70,
+      "verse_end": 74,
+      "verse_label": "70-74",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "प्राणापानौ निमेषाद्या जीवनं मनसो गतिः।\nइन्द्रियान्तरसञ्चारः प्रेरणं धारणं च यत्॥७०॥\nदेशान्तरगतिः स्वप्ने पञ्चत्वग्रहणं तथा।\nदृष्टस्य दक्षिणेनाक्ष्णा सव्येनावगमस्तथा॥७१॥\nइच्छा द्वेषः सुखं दुःखं प्रयत्नश्चेतना धृतिः।\nबुद्धिः स्मृतिरहङ्कारो लिङ्गानि परमात्मनः॥७२॥\nयस्मात् समुपलभ्यन्ते लिङ्गान्येतानि जीवतः।\nन मृतस्यात्मलिङ्गानि तस्मादाहुर्महर्षयः॥७३॥\nशरीरं हि गते तस्मिञ् शून्यागारमचेतनम्।\nपञ्चभूतावशेषत्वात् पञ्चत्वं गतमुच्यते॥७४॥",
+      "transliteration": "prāṇāpānau nimēṣādyā jīvanaṁ manasō gatiḥ।\nindriyāntarasañcāraḥ prēraṇaṁ dhāraṇaṁ ca yat॥70॥\ndēśāntaragatiḥ svapnē pañcatvagrahaṇaṁ tathā।\ndr̥ṣṭasya dakṣiṇēnākṣṇā savyēnāvagamastathā॥71॥\nicchā dvēṣaḥ sukhaṁ duḥkhaṁ prayatnaścētanā dhr̥tiḥ।\nbuddhiḥ smr̥tirahaṅkārō liṅgāni paramātmanaḥ॥72॥\nyasmāt samupalabhyantē liṅgānyētāni jīvataḥ।\nna mr̥tasyātmaliṅgāni tasmādāhurmaharṣayaḥ॥73॥\nśarīraṁ hi gatē tasmiñ śūnyāgāramacētanam।\npañcabhūtāvaśēṣatvāt pañcatvaṁ gatamucyatē॥74॥",
+      "transliteration_generated": false,
+      "english": "In response to the question on the signs and symptoms of a soul in the living body, as well as the proofs of existence of the soul in living animates, Lord Atreya mentions the following as proof:\nInspiration and expiration;\nTwinkling of the eye;\nSign and symptoms of living life;\nAbility to mentally teleport oneself (e.g. arriving at a distant place like Pataliputra in imagination or dream);\nShift from one object of sense organ to another (e.g. shift from visual perception to tactile perception);\nInspiration and controlling mind and indriyas\nJourney to another country in dreams;\nAnticipation of death;\nKnowledge of something visualized in right eye by the left eye;\nDesire, envy, happiness, misery, effort, consciousness, stability, intellect, memory and ego.\nAll these are signs of a living person. These signs are not available in a dead body. So, they are considered to be proof of existence of the soul till the living life. When that soul, with all its associates (indriyas, manas and four subtle mahabhutas) departs, the body becomes vacant and is deprived of consciousness. Only the five mahabhutas remain. So, a dead body is said to have attained the state of five mahabhutas (panchtatva)",
+      "english_source": "carakaonline",
+      "english_alt": "The signs of the self are:-respiration, winking etc., animation, mental activity, inter-communication of sense-perceptions, impelling, upholding, travelling to far countries in dreams, likewise experience of death in dreams, recognition by the left eye of what is seen by the right eye, desire, hate, pleasure, pain, effort, awareness, resolution, understanding, recollection and the sense of ego. Since these signs are observed in the living organism alone and not in the dead, therefore the great sages have declared them to be indicative of the Self.\n\nThe Self having left the lifeless body, like an untenanted house, man is said to be reduced to a pentad, because of the five residual elements.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "70-74"
+        ],
+        "wisdomlib": [
+          "70-73",
+          "74"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "70-74",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 197
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v075-076",
+      "pada": null,
+      "verse_start": 75,
+      "verse_end": 76,
+      "verse_label": "75-76",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "अचेतनं क्रियावच्च मनश्चेतयिता परः।\nयुक्तस्य मनसा तस्य निर्दिश्यन्ते विभोः क्रियाः॥७५॥\nचेतनावान् यतश्चात्मा ततः कर्ता निरुच्यते।\nअचेतनत्वाच्च मनः क्रियावदपि नोच्यते॥७६॥",
+      "transliteration": "acētanaṁ kriyāvacca manaścētayitā paraḥ।\nyuktasya manasā tasya nirdiśyantē vibhōḥ kriyāḥ॥75॥\ncētanāvān yataścātmā tataḥ kartā nirucyatē।\nacētanatvācca manaḥ kriyāvadapi nōcyatē॥76॥",
+      "transliteration_generated": false,
+      "english": "Mind is active, but devoid of consciousness. The omnipresent soul becomes active only when it coordinates with mind. Though the soul is not active, it is conscious and is considered a doer, or an actor, or an agent of deeds. The mind is not considered as actor, because it is devoid of Consciousness, though it is responsible for activity.\nThus, the ability to \"cause\" or \"act\" resides in the conscious and not in unconscious.",
+      "english_source": "carakaonline",
+      "english_alt": "The mind is unconscious but active. The impeller, however, is the self, of which when yoked to the mind, all activity is predicated.\n\nBecause the self is the conscious element, therefore is it called the agent or doer; while the mind, though actually performing, is not called the doer, because it is devoid of consciousness.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "75-76"
+        ],
+        "wisdomlib": [
+          "75",
+          "76"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "75-76",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 74
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v077-078",
+      "pada": null,
+      "verse_start": 77,
+      "verse_end": 78,
+      "verse_label": "77-78",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "यथास्वेनात्मनाऽऽत्मानं सर्वः सर्वासु योनिषु।\nप्राणैस्तन्त्रयते प्राणी नह्यन्योऽस्त्यस्य तन्त्रकः॥७७॥\nवशी तत् कुरुते कर्म यत् कृत्वा फलमश्नुते।\nवशी चेतः समाधत्ते वशी सर्वं निरस्यति॥७८॥",
+      "transliteration": "yathāsvēnātmanātmānaṁ sarvaḥ sarvāsu yōniṣu।\nprāṇaistantrayatē prāṇī nahyanyō'styasya tantrakaḥ॥77॥\nvaśī tat kurutē karma yat kr̥tvā phalamaśnutē।\nvaśī cētaḥ samādhattē vaśī sarvaṁ nirasyati॥78॥",
+      "transliteration_generated": false,
+      "english": "The soul can independently enter any animate body. There is no other controller of soul, hence, it is considered a self controller. It is to said that the soul is free and independent to do its deeds but it is not free to get result of its deeds as per its own wish. Here it can be understood that the control of its activities and its entry into the body is governed by the result of its deeds.\nThe soul is absolutely free to act as it pleases. It is however obliged to enjoy the results of its own deeds. It is also free to control the mind associated with it. And the free soul, when meditates, get rid of the results of good or bad acts of its own.",
+      "english_source": "carakaonline",
+      "english_alt": "In as much as all living beings cause themselves to be linked to all kinds of bodies by their own free will, there is no question of another and external administrator.\n\nBeing its own master, the self performs those actions, whereof it subsequently enjoys the fruits; of its own accord, too, the self composes the mind; of its own accord also, it withdraws from everything.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "77-78"
+        ],
+        "wisdomlib": [
+          "77",
+          "78"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 130
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v079-079",
+      "pada": null,
+      "verse_start": 79,
+      "verse_end": 79,
+      "verse_label": "79",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "देही सर्वगतोऽप्यात्मा स्वे स्वे संस्पर्शनेन्द्रिये।\nसर्वाः सर्वाश्रयस्थास्तु नात्माऽतो वेत्ति वेदनाः॥७९॥",
+      "transliteration": "dēhī sarvagatō'pyātmā svē svē saṁsparśanēndriyē।\nsarvāḥ sarvāśrayasthāstu nātmā'tō vētti vēdanāḥ॥79॥",
+      "transliteration_generated": false,
+      "english": "Even though the soul is all pervasive, it can perceive sensations in its associated physical body through the contact of sense organs with their respective objects. (Being limited by the contacts of the bodily sense organs with their objects), the soul cannot have all sensations",
+      "english_source": "carakaonline",
+      "english_alt": "The self, although omnipresent, is localized in its organs of sense. When embodied, and so cannot apprehend all sensations occurring in all bodies.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "79"
+        ],
+        "wisdomlib": [
+          "79"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v080-081",
+      "pada": null,
+      "verse_start": 80,
+      "verse_end": 81,
+      "verse_label": "80-81",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "विभुत्वमत एवास्य यस्मात् सर्वगतो महान्।\nमनसश्च समाधानात् पश्यत्यात्मा तिरस्कृतम्॥८०॥\nनित्यानुबन्धं मनसा देहकर्मानुपातिना।\nसर्वयोनिगतं विद्यादेकयोनावपि स्थितम्॥८१॥",
+      "transliteration": "vibhutvamata ēvāsya yasmāt sarvagatō mahān।\nmanasaśca samādhānāt paśyatyātmā tiraskr̥tam॥80॥\nnityānubandhaṁ manasā dēhakarmānupātinā।\nsarvayōnigataṁ vidyādēkayōnāvapi sthitam॥81॥",
+      "transliteration_generated": false,
+      "english": "When the omnipresent, supreme soul gets combined with manas and other senses, it becomes kshetragya i.e., one that has the power to go anywhere in the universe and become a knower of that body. It can perceive objects inspite of (spatial, temporal or material) obstructions. Even though it is located in one body when associated with the mind through physical actions, it is still present in all other bodies. Conversely, in spite of it being present in all bodies, its field of action is limited to one body alone because of its contact with the mind.",
+      "english_source": "carakaonline",
+      "english_alt": "The self is infinite for the very reason that it is omnipresent and supreme. By concentrating the mind, the self is able to perceive even the hidden.\n\nYoked Io the mind which cleaves to it by virtue of the acts performed through the instrumentality of the body, the self, though present in all bodies, is for all practical purposes to be regarded as localized in one particular body,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "80-81"
+        ],
+        "wisdomlib": [
+          "80",
+          "81"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "80-81",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 96
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v082-082",
+      "pada": null,
+      "verse_start": 82,
+      "verse_end": 82,
+      "verse_label": "82",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "आदिर्नास्त्यात्मनः क्षेत्रपारम्पर्यमनादिकम्।\nअतस्तयोरनादित्वात् किं पूर्वमिति नोच्यते॥८२॥",
+      "transliteration": "ādirnāstyātmanaḥ kṣētrapāramparyamanādikam।\natastayōranāditvāt kiṁ pūrvamiti nōcyatē॥82॥",
+      "transliteration_generated": false,
+      "english": "Aatma (soul) does not have a beginning, and similarly, the corpus (combination of ayu elements) also does not have a beginning. The continuity of kshetra and kshetragya is so long that it is not possible to say which came earlier (kshetra or kshetragya)",
+      "english_source": "carakaonline",
+      "english_alt": "The self has no beginning, and likewise, the succession of bodies is without a beginning. Both being thus beginningless, neither can be the antecedent of the other.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "82"
+        ],
+        "wisdomlib": [
+          "82"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.08,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v083-083",
+      "pada": null,
+      "verse_start": 83,
+      "verse_end": 83,
+      "verse_label": "83",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "ज्ञः साक्षीत्युच्यते नाज्ञः साक्षी त्वात्मा यतः स्मृतः।\nसर्वे भावा हि सर्वेषां भूतानामात्मसाक्षिकाः॥८३॥",
+      "transliteration": "jñaḥ sākṣītyucyatē nājñaḥ sākṣī tvātmā yataḥ smr̥taḥ।\nsarvē bhāvā hi sarvēṣāṁ bhūtānāmātmasākṣikāḥ॥83॥",
+      "transliteration_generated": false,
+      "english": "It is only he who knows things that can stand as a witness. So, all attributes, actions etc., of bhutas are witnessed by the soul (who alone is the knower of things). Things cannot be witnessed by unconscious objects (like stone).",
+      "english_source": "carakaonline",
+      "english_alt": "It is the knower and not the non-knower that is called the witness. Hence the self is said to be the witness, The vicissitudes of all creatures have the self, for their witness",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "83"
+        ],
+        "wisdomlib": [
+          "83"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v084-085",
+      "pada": null,
+      "verse_start": 84,
+      "verse_end": 85,
+      "verse_label": "84-85",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "नैकः कदाचिद्भूतात्मा लक्षणैरुपलभ्यते।\nविशेषोऽनुपलभ्यस्य तस्य नैकस्य विद्यते॥८४॥\nसंयोगपुरुषस्येष्टो विशेषो वेदनाकृतः।\nवेदना यत्र नियता विशेषस्तत्र तत्कृतः॥८५॥",
+      "transliteration": "naikaḥ kadācidbhūtātmā lakṣaṇairupalabhyatē।\nviśēṣō'nupalabhyasya tasya naikasya vidyatē॥84॥\nsaṁyōgapuruṣasyēṣṭō viśēṣō vēdanākr̥taḥ।\nvēdanā yatra niyatā viśēṣastatra tatkr̥taḥ॥85॥",
+      "transliteration_generated": false,
+      "english": "The absolute soul is unity and singular. It does not have signs or symptoms. Since it is inaccessible, it has no sensation. It is only the samyoga purusha (24 tattvatmaka purusha) that has sensations. These sensations do not constitute the attributes of the soul as such, but arise out of contact (of the sense organs with their objects).",
+      "english_source": "carakaonline",
+      "english_alt": "The self, when by itself, is not inferrable by any indication; for the imperceptible and pure self has no attribute whatsoever;\n\nIt is with reference to the embodied self that changes brought about by sensations are predicated; for only that which is affected by sensations is modified",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "84-85"
+        ],
+        "wisdomlib": [
+          "84",
+          "85"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.06,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "84-85",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 58
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v086-094",
+      "pada": null,
+      "verse_start": 86,
+      "verse_end": 94,
+      "verse_label": "86-94",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "चिकित्सति भिषक् सर्वास्त्रिकाला वेदना इति।\nयया युक्त्या वदन्त्येके सा युक्तिरुपधार्यताम्॥८६॥\nपुनस्तच्छिरसः शूलं ज्वरः स पुनरागतः।\nपुनः स कासो बलवांश्छर्दिः सा पुनरागता॥८७॥\nएभिः प्रसिद्धवचनैरतीतागमनं मतम्।\nकालश्चायमतीतानामर्तीनां पुनरागतः॥८८॥\nतमर्तिकालमुद्दिश्य भेषजं यत् प्रयुज्यते।\nअतीतानां प्रशमनं वेदनानां तदुच्यते॥८९॥\nआपस्ताः पुनरागुर्मा याभिः शस्यं पुरा हतम्।\nयथा प्रक्रियते सेतुः प्रतिकर्म तथाऽऽश्रये॥९०॥\nपूर्वरूपं विकाराणां दृष्ट्वा प्रादुर्भविष्यताम्।\nया क्रिया क्रियते सा च वेदनां हन्त्यनागताम्॥९१॥\nपारम्पर्यानबन्धस्तु दुःखानां विनिवर्तते।\nसुखहेतूपचारेण सुखं चापि प्रवर्तते॥९२॥\nन समा यान्ति वैषम्यं विषमाः समतां न च।\nहेतुभिः सदृशा नित्यं जायन्ते देहधातवः॥९३॥\nयुक्तिमेतां पुरस्कृत्य त्रिकालां वेदनां भिषक्।\nहन्तीत्युक्तं चिकित्सा तु नैष्ठिकी या विनोपधाम्॥९४॥",
+      "transliteration": "cikitsati bhiṣak sarvāstrikālā vēdanā iti।\nyayā yuktyā vadantyēkē sā yuktirupadhāryatām॥86॥\npunastacchirasaḥ śūlaṁ jvaraḥ sa punarāgataḥ।\npunaḥ sa kāsō balavāṁśchardiḥ sā punarāgatā॥87॥\nēbhiḥ prasiddhavacanairatītāgamanaṁ matam।\nkālaścāyamatītānāmartīnāṁ punarāgataḥ॥88॥\ntamartikālamuddiśya bhēṣajaṁ yat prayujyatē।\natītānāṁ praśamanaṁ vēdanānāṁ taducyatē॥89॥\nāpastāḥ punarāgurmā yābhiḥ śasyaṁ purā hatam।\nyathā prakriyatē sētuḥ pratikarma tathāśrayē॥90॥\npūrvarūpaṁ vikārāṇāṁ dr̥ṣṭvā prādurbhaviṣyatām।\nyā kriyā kriyatē sā ca vēdanāṁ hantyanāgatām॥91॥\npāramparyānabandhastu duḥkhānāṁ vinivartatē।\nsukhahētūpacārēṇa sukhaṁ cāpi pravartatē॥92॥\nna samā yānti vaiṣamyaṁ viṣamāḥ samatāṁ na ca।\nhētubhiḥ sadr̥śā nityaṁ jāyantē dēhadhātavaḥ॥93॥\nyuktimētāṁ puraskr̥tya trikālāṁ vēdanāṁ bhiṣak।\nhantītyuktaṁ cikitsā tu naiṣṭhikī yā vinōpadhām॥94॥",
+      "transliteration_generated": false,
+      "english": "The following logic is given here while responding to the question on the management of illnesses of the past, the present and the future.\nRecurrence of headache, fever, cough and vomiting establishes the fact that diseases of the past do relapse. That is to say, the time of occurrence of the various diseases in the past repeats itself. The therapeutic devices meant for alleviating such recurring diseases verily take the past history (of such diseases) into consideration.\nIn order that flood waters may not damage crops as they did in the past, a dam is constructed as a preventive measure. By observing premonitory symptoms, some therapies are prescribed to prevent certain diseases which are likely to attack living beings in future. This treatment relates to prevention of future diseases.\nA continuity of ailments is checked by treatments that are conducive to the continuity of happiness.\nThe state of equilibrium of dhatu is not disturbed nor is the imbalanced state brought to normalcy without some causative factors. It is the causative factors which determine the equilibrium or imbalance of the dhatu.\nSo a physician treats the diseases pertaining to the past, present and future. The treatment that is devoid of desires (upadha) is called as complete treatment or supreme treatment (naishthiki chikitsa).",
+      "english_source": "carakaonline",
+      "english_alt": "Listen now to the argument advanced by those who assert that the physician treats all ailments, whether present, past or future.\n\nThe headache has returned again, there is a relapse of fever, the violent cough has reappeared, there is recurrence of vomiting: such common remarks show the recurrence of past diseases.\n\nThe time of the relapse of these subjugated diseases has approached. Therefore treatment which is given, keeping in view the period of relapse of a disease, is to be understood as the therapeutics of the past ailment.\n\nJust as a dam is raised so that the floods may not destroy the crops as they did during a previous season, so is treatment in the body\n\nHaving in mind the past symptoms, prophylactic measures taken in view of future symptoms will avert disease\n\nThe use of whatsoever promotes\nwell-being, stops the causal chain of suffering and induces happiness.\n\nNo discord can ensue from harmonious elements, nor any concord from discordant elements; from like causes, like effects are always produced in the body-element.\n\nIt is for such reasons as set forth above, that the physician is said to remove all disease, whether past, present or future. That is the supreme therapeusis, which is devoid of passions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "86-94"
+        ],
+        "wisdomlib": [
+          "86",
+          "87-87½",
+          "88-89",
+          "90",
+          "91",
+          "92",
+          "93",
+          "94"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "86-94",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 211
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v095-097",
+      "pada": null,
+      "verse_start": 95,
+      "verse_end": 97,
+      "verse_label": "95-97",
+      "section": "Ashta bhuta prakriti (eight sources of creation) and Shodash vikara (sixteen elements)",
+      "sanskrit": "उपधा हि परो हेतुर्दुःखदुःखाश्रयप्रदः।\nत्यागः सर्वोपधानां च सर्वदुःखव्यपोहकः॥९५॥\nकोषकारो यथा ह्यंशूनुपादत्ते वधप्रदान् ।\nउपादत्ते तथाऽर्थेभ्यस्तृष्णामज्ञः सदाऽऽतुरः॥९६॥\nयस्त्वग्निकल्पानर्थाञ् ज्ञो ज्ञात्वा तेभ्यो निवर्तते।\nअनारम्भादसंयोगात्तं दुःखं नोपतिष्ठते॥९७॥",
+      "transliteration": "upadhā hi parō hēturduḥkhaduḥkhāśrayapradaḥ।\ntyāgaḥ sarvōpadhānāṁ ca sarvaduḥkhavyapōhakaḥ॥95॥\nkōṣakārō yathā hyaṁśūnupādattē vadhapradān ।\nupādattē tathā'rthēbhyastr̥ṣṇāmajñaḥ sadāturaḥ॥96॥\nyastvagnikalpānarthāñ jñō jñātvā tēbhyō nivartatē।\nanārambhādasaṁyōgāttaṁ duḥkhaṁ nōpatiṣṭhatē॥97॥",
+      "transliteration_generated": false,
+      "english": "Absolute eradication of miseries is obtained by the elimination of desires. Desire is the root cause of all miseries. Elimination of desires leads to the eradication of all miseries. A silk worm provides for itself suicidal threads. So, does an ignorant person. Bound by worldly miseries, he provides for himself desires arising out of the various objects. A wise person who abstains from the objects of senses, considering them as dangerous as burning fire, does not subject himself to any wishful acts and attachments with the result that miseries never overcome him.",
+      "english_source": "carakaonline",
+      "english_alt": "For, the passions are the cause of suffering and are the producers of pain and its resort, the body. The renunciation of all passions is the means of removing all miseries.\n\nJust as the silk worm builds its own tomb viz. the cocoon, similarly the ignorant worldling clings to the thirst for sense-objects and is ever miserable.\n\nThe wise one, who, viewing sense-objects like fire, withdraws from them, is not touched by pain, by Reason of abstention from action and attachment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "95-97"
+        ],
+        "wisdomlib": [
+          "95",
+          "96",
+          "97"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "95-97",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 92
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v098-098",
+      "pada": null,
+      "verse_start": 98,
+      "verse_end": 98,
+      "verse_label": "98",
+      "section": "Basic causes of miseries in life",
+      "sanskrit": "धीधृतिस्मृतिविभ्रंशः सम्प्राप्तिः कालकर्मणाम्।\nअसात्म्यार्थागमश्चेति ज्ञातव्या दुःखहेतवः॥९८॥",
+      "transliteration": "dhīdhr̥tismr̥tivibhraṁśaḥ samprāptiḥ kālakarmaṇām।\nasātmyārthāgamaścēti jñātavyā duḥkhahētavaḥ॥98॥",
+      "transliteration_generated": false,
+      "english": "Impairment of intellect (grasping and keeping power), dhriti (controlling power) and memory (recalling power), ageing/advent of maturity, deeds and unwholesome contact with objects of senses could be counted as factors responsible for causing miseries.",
+      "english_source": "carakaonline",
+      "english_alt": "the derangement of the,understanding, will and memory, the onset of adverse season and effect of past action, and contact with unwholesome sense-objects-these, should be known as the causes of suffering.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "98"
+        ],
+        "wisdomlib": [
+          "98"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v099-099",
+      "pada": null,
+      "verse_start": 99,
+      "verse_end": 99,
+      "verse_label": "99",
+      "section": "Basic causes of miseries in life",
+      "sanskrit": "विषमाभिनिवेशो यो नित्यानित्ये हिताहिते।\nज्ञेयः स बुद्धिविभ्रंशः समं बुद्धिर्हि पश्यति॥९९॥",
+      "transliteration": "viṣamābhinivēśō yō nityānityē hitāhitē।\njñēyaḥ sa buddhivibhraṁśaḥ samaṁ buddhirhi paśyati॥99॥",
+      "transliteration_generated": false,
+      "english": "If something eternal is viewed as ephemeral and something harmful as useful, and vice versa, this is indicative of the impairment of intellect. For, the normal intellect views things as they are.",
+      "english_source": "carakaonline",
+      "english_alt": "That is called derangement of understanding whereby the eternal and the non-eternal, good and evil, are mistaken, one for the other, for, true understanding always perceives rightly.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "99"
+        ],
+        "wisdomlib": [
+          "99"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.08,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v100-100",
+      "pada": null,
+      "verse_start": 100,
+      "verse_end": 100,
+      "verse_label": "100",
+      "section": "Basic causes of miseries in life",
+      "sanskrit": "विषयप्रवणं सत्त्वं धृतिभ्रंशान्न शक्यते।\nनियन्तुमहितादर्थाद्धृतिर्हि नियमात्मिका॥१००॥",
+      "transliteration": "viṣayapravaṇaṁ sattvaṁ dhr̥tibhraṁśānna śakyatē।\nniyantumahitādarthāddhr̥tirhi niyamātmikā॥100॥",
+      "transliteration_generated": false,
+      "english": "A mind indulging in worldly enjoyments cannot be restrained from harmful objects due to the impairment of dhriti (controlling power). It is dhriti that can restrain the mind (from its harmful objects).",
+      "english_source": "carakaonline",
+      "english_alt": "In the event of the derangement of the will, the mind which is always reaching out for its objects, is incapable of being restrained from undesirable objects, for the will is the controller.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "100"
+        ],
+        "wisdomlib": [
+          "100"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v101-101",
+      "pada": null,
+      "verse_start": 101,
+      "verse_end": 101,
+      "verse_label": "101",
+      "section": "Basic causes of miseries in life",
+      "sanskrit": "तत्त्वज्ञाने स्मृतिर्यस्य रजोमोहावृतात्मनः।\nभ्रश्यते स स्मृतिभ्रंशः स्मर्तव्यं हि स्मृतौ स्थितम्॥१०१॥",
+      "transliteration": "tattvajñānē smr̥tiryasya rajōmōhāvr̥tātmanaḥ।\nbhraśyatē sa smr̥tibhraṁśaḥ smartavyaṁ hi smr̥tau sthitam॥101॥",
+      "transliteration_generated": false,
+      "english": "If the memory is impaired due to a person being overcome by rajas and tamas, the recollection of knowledge of reality or self is impaired. This is known as the impairment of smriti. Normally smriti contains everything memorable.",
+      "english_source": "carakaonline",
+      "english_alt": "When, on account of the mind being clouded with passion and delusion, the retention of true knowledge is destroyed, that is called the derangement of memory; for indeed the memorable abides in the memory.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "101"
+        ],
+        "wisdomlib": [
+          "101"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v102-108",
+      "pada": null,
+      "verse_start": 102,
+      "verse_end": 108,
+      "verse_label": "102-108",
+      "section": "Prajnaparadha (intellectual defect) and its consequences",
+      "sanskrit": "धीधृतिस्मृतिविभ्रष्टः कर्म यत् कुरुतेऽशुभम्।\nप्रज्ञापराधं तं विद्यात् सर्वदोषप्रकोपणम्॥१०२॥\nउदीरणं गतिमतामुदीर्णानां च निग्रहः।\nसेवनं साहसानां च नारीणां चातिसेवनम्॥१०३॥\nकर्मकालातिपातश्च मिथ्यारम्भश्च कर्मणाम्।\nविनयाचारलोपश्च पूज्यानां चाभिधर्षणम्॥१०४॥\nज्ञातानां स्वयमर्थानामहितानां निषेवणम्।\nपरमौन्मादिकानां च प्रत्ययानां निषेवणम्॥१०५॥\nअकालादेशसञ्चारौ मैत्री सङ्क्लिष्टकर्मभिः।\nइन्द्रियोपक्रमोक्तस्य सद्वृत्तस्य च वर्जनम्॥१०६॥\nईर्ष्यामानभयक्रोधलोभमोहमदभ्रमाः।\nतज्जं वा कर्म यत् क्लिष्टं क्लिष्टं यद्देहकर्म च॥१०७॥\nयच्चान्यदीदृशं कर्म रजोमोहसमुत्थितम्।\nप्रज्ञापराधं तं शिष्टा ब्रुवते व्याधिकारणम् ॥१०८॥",
+      "transliteration": "dhīdhr̥tismr̥tivibhraṣṭaḥ karma yat kurutē'śubham।\nprajñāparādhaṁ taṁ vidyāt sarvadōṣaprakōpaṇam॥102॥\nudīraṇaṁ gatimatāmudīrṇānāṁ ca nigrahaḥ।\nsēvanaṁ sāhasānāṁ ca nārīṇāṁ cātisēvanam॥103॥\nkarmakālātipātaśca mithyārambhaśca karmaṇām।\nvinayācāralōpaśca pūjyānāṁ cābhidharṣaṇam॥104॥\njñātānāṁ svayamarthānāmahitānāṁ niṣēvaṇam।\nparamaunmādikānāṁ ca pratyayānāṁ niṣēvaṇam॥105॥\nakālādēśasañcārau maitrī saṅkliṣṭakarmabhiḥ।\nindriyōpakramōktasya sadvr̥ttasya ca varjanam॥106॥\nīrṣyāmānabhayakrōdhalōbhamōhamadabhramāḥ।\ntajjaṁ vā karma yat kliṣṭaṁ kliṣṭaṁ yaddēhakarma ca॥107॥\nyaccānyadīdr̥śaṁ karma rajōmōhasamutthitam।\nprajñāparādhaṁ taṁ śiṣṭā bruvatē vyādhikāraṇam ॥108॥",
+      "transliteration_generated": false,
+      "english": "When a person's dhi (ability to comprehend), dhriti (controlling power), and smriti (power to recall memories, or reminisce) get impaired, he performs inauspicious deeds that lead to aggravation of all dosha. This is called prajnaparadha (mistake of the intellect, knowingly committing crime or unwholesome/sinful acts).\nForcible stimulation of natural urges and suppression of the manifested ones, exhibition of undue strength, over indulgence in sexual acts, negligence of the time and method of administering of treatment (i.e. non utilization, excessive utilization, and impaired utilization of therapies), initiation of action in improper time, loss of modesty and good conduct, disrespecting those that deserve respect, enjoyment of harmful objects, resorting to the factors that are responsible for the causation of madness, walking and travelling at improper time and places, friendship with persons of bad character, avoidance of sadvritta (noble code of conduct) described in Indriyopakramaniya Adhyaya (Sutra Sthana 8th chapter) or harboring malice, vanity, fear, anger, greed, ignorance, intoxication and bewilderment or bad actions arising out of any of them, and/or physical evil acts arising out of rajas and tamas constitute prajnaparadha, the root cause of several diseases told by learned seers of Ayurveda.",
+      "english_source": "carakaonline",
+      "english_alt": "Whatever act is done by one who is deranged of understanding, will or memory, is to be regarded as volitional transgression. It is the inducer of all pathological conditions.\n\nPremature expulsion of excreta or the suppression of natural urges, indulgence in rash acts, overindulgence in women, procrastination of treatment, wrongful undertaking of notions, disregard of modesty and custom, disrespect towards the venerable, indulgence in things which one knows to be harmful or highly intoxicating, moving at improper times and in improper places, friendship with evil-doers, the abandoning of the good habits inculcated in the chapter on the regimentation of the senses, envy, pride, fear, anger, greed, folly, arrogance, delusion, or injurious acts emanating from these, or any act that is harmful to the body, or any similar act arising out of passion and delusion-all these, are said by the sages to be volitional transgressions causative of disease",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "102-108"
+        ],
+        "wisdomlib": [
+          "102",
+          "103-108"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "102-108",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 191
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v109-109",
+      "pada": null,
+      "verse_start": 109,
+      "verse_end": 109,
+      "verse_label": "109",
+      "section": "Prajnaparadha (intellectual defect) and its consequences",
+      "sanskrit": "बुद्ध्या विषमविज्ञानं विषमं च प्रवर्तनम्।\nप्रज्ञापराधं जानीयान्मनसो गोचरं हि तत्॥१०९॥",
+      "transliteration": "buddhyā viṣamavijñānaṁ viṣamaṁ ca pravartanam।\nprajñāparādhaṁ jānīyānmanasō gōcaraṁ hi tat॥109॥",
+      "transliteration_generated": false,
+      "english": "Understanding the subjects in improper way due to the impairment of intellect and, at the same time, executing this improper knowledge in the wrong way is also termed as prajnaparadha which makes improper cognition of manasa, indriya with their objects and subjects.",
+      "english_source": "carakaonline",
+      "english_alt": "Misconception by the intellect, and misconduct are to be understood as volitional transgressions, because they come under the ken of the mind.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "109"
+        ],
+        "wisdomlib": [
+          "109"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [],
+      "word_count": 42
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v110-112",
+      "pada": null,
+      "verse_start": 110,
+      "verse_end": 112,
+      "verse_label": "110-112",
+      "section": "Importance of Kala (time factor)",
+      "sanskrit": "निर्दिष्टा कालसम्प्राप्तिर्व्याधीनां व्याधिसङ्ग्रहे।\nचयप्रकोपप्रशमाः पित्तादीनां यथा पुरा॥११०॥\nमिथ्यातिहीनलिङ्गाश्च वर्षान्ता रोगहेतवः।\nजीर्णभुक्तप्रजीर्णान्नकालाकालस्थितिश्च या॥१११॥\nपूर्वमध्यापराह्णाश्च रात्र्या यामास्त्रयश्च ये।\nएषु कालेषु नियता ये रोगास्ते च कालजाः॥११२॥",
+      "transliteration": "nirdiṣṭā kālasamprāptirvyādhīnāṁ vyādhisaṅgrahē।\ncayaprakōpapraśamāḥ pittādīnāṁ yathā purā॥110॥\nmithyātihīnaliṅgāśca varṣāntā rōgahētavaḥ।\njīrṇabhuktaprajīrṇānnakālākālasthitiśca yā॥111॥\npūrvamadhyāparāhṇāśca rātryā yāmāstrayaśca yē।\nēṣu kālēṣu niyatā yē rōgāstē ca kālajāḥ॥112॥",
+      "transliteration_generated": false,
+      "english": "Ailments due to the advent of the season are already described in Sutra 17:114. It has been explained there, how pitta and other doshas get accumulated, aggravated and alleviated (depending on seasonal variation).\nThis category includes causative factors of diseases marked by wrong manifestation, over manifestation and under manifestation of their symptoms during seasons ending with the rains; during various stages of digestion viz. time of final digestion, time of intake of food and time of initial digestion; during different times of the day, viz. forenoon, mid-day and afternoon and during different hours of the night, viz. pre-midnight, midnight and post mid night. Diseases which as a rule manifest themselves during these times are also known as kalaja diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "In the chapter on the 'Compendium of Diseases', we have already laid down the periodicity and incidence of disease and also the accumulation, irritation and subsidence of Pitta and other humors in due order.\n\nAlso the causes of diseases coming under the categories of unusual, extreme and subnormal seasonal variations; the right and wrong time for food to be taken, digested or assimilated; the forenoon, mid-day and afternoon and the three periods of the night; and the diseases which occur at these stated times-all these, are periodical diseases.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "110-112"
+        ],
+        "wisdomlib": [
+          "110",
+          "111-112"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "110-112",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 119
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v113-113",
+      "pada": null,
+      "verse_start": 113,
+      "verse_end": 113,
+      "verse_label": "113",
+      "section": "Importance of Kala (time factor)",
+      "sanskrit": "अन्येद्युष्को द्व्यहग्राही तृतीयकचतुर्थकौ।\nस्वे स्वे काले प्रवर्तन्ते काले ह्येषां बलागमः॥११३॥",
+      "transliteration": "anyēdyuṣkō dvyahagrāhī tr̥tīyakacaturthakau।\nsvē svē kālē pravartantē kālē hyēṣāṁ balāgamaḥ॥113॥",
+      "transliteration_generated": false,
+      "english": "Diseases like anyedyushka (quotidian fever which occurs at a fixed time every day), dvyahagrahi (reverse quotidian fever), tritiyaka (tertian fever which occurs at an interval of one day) and chaturthaka (quartan fever which occurs at an interval of two days) manifest themselves at fixed hours in as much as they get strength only at such hours.",
+      "english_source": "carakaonline",
+      "english_alt": "The fevers that recur on alternate days or the third and fourth days are all periodical, for at stated intervals they become active",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "113"
+        ],
+        "wisdomlib": [
+          "113"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.07,
+      "notes": [],
+      "word_count": 56
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v114-114",
+      "pada": null,
+      "verse_start": 114,
+      "verse_end": 114,
+      "verse_label": "114",
+      "section": "Importance of Kala (time factor)",
+      "sanskrit": "एते चान्ये च ये केचित् कालजा विविधा गदाः।\nअनागते चिकित्स्यास्ते बलकालौ विजानता॥११४॥",
+      "transliteration": "ētē cānyē ca yē kēcit kālajā vividhā gadāḥ।\nanāgatē cikitsyāstē balakālau vijānatā॥114॥",
+      "transliteration_generated": false,
+      "english": "A physician acquainted with the knowledge of dosha bala and kala bala should treat this and other similar diseases prior to their actual manifestations.",
+      "english_source": "carakaonline",
+      "english_alt": "These and other maladies of various kinds, which are periodic in their occurrence, are to be treated by the physician who is conversant with their intensity and periodicity, before they actually manifest themselves.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "114"
+        ],
+        "wisdomlib": [
+          "114"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.08,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v115-115",
+      "pada": null,
+      "verse_start": 115,
+      "verse_end": 115,
+      "verse_label": "115",
+      "section": "Importance of Kala (time factor)",
+      "sanskrit": "कालस्य परिणामेन जरामृत्युनिमित्तजाः।\nरोगाः स्वाभाविका दृष्टाः स्वभावो निष्प्रतिक्रियः॥११५॥",
+      "transliteration": "kālasya pariṇāmēna jarāmr̥tyunimittajāḥ।\nrōgāḥ svābhāvikā dr̥ṣṭāḥ svabhāvō niṣpratikriyaḥ॥115॥",
+      "transliteration_generated": false,
+      "english": "The diseases arising out of temporal factors that bring about old age and death are to be considered as natural ones, which affect everyone, and these such natural manifestations are irremediable.",
+      "english_source": "carakaonline",
+      "english_alt": "Those infirmities which come, about in the natural course of time, as the result of senility and completion of the life-span, are to be regarded as natural or terminal conditions and are irremediable.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "115"
+        ],
+        "wisdomlib": [
+          "115"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v116-116",
+      "pada": null,
+      "verse_start": 116,
+      "verse_end": 116,
+      "verse_label": "116",
+      "section": "Daiva (fate/destiny)",
+      "sanskrit": "निर्दिष्टं दैवशब्देन कर्म यत् पौर्वदेहिकम्।\nहेतुस्तदपि कालेन रोगाणामुपलभ्यते॥११६॥",
+      "transliteration": "nirdiṣṭaṁ daivaśabdēna karma yat paurvadēhikam।\nhētustadapi kālēna rōgāṇāmupalabhyatē॥116॥",
+      "transliteration_generated": false,
+      "english": "The deeds performed in the previous life or past time are known as daiva (fate) also constitutes in due course causative factors for the manifestation of diseases. In other words it could be also said that some causes do not produce disease at the same time because they have less strength (karmaja roga).",
+      "english_source": "carakaonline",
+      "english_alt": "The influence of actions done in the past birth, known as destiny, is also seen in the fulness of time to be a causative factor of disease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "116"
+        ],
+        "wisdomlib": [
+          "116"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 53
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v117-117",
+      "pada": null,
+      "verse_start": 117,
+      "verse_end": 117,
+      "verse_label": "117",
+      "section": "Daiva (fate/destiny)",
+      "sanskrit": "न हि कर्म महत् किञ्चित् फलं यस्य न भुज्यते।\nक्रियाघ्नाः कर्मजा रोगाः प्रशमं यान्ति तत्क्षयात्॥११७॥",
+      "transliteration": "na hi karma mahat kiñcit phalaṁ yasya na bhujyatē।\nkriyāghnāḥ karmajā rōgāḥ praśamaṁ yānti tatkṣayāt॥117॥",
+      "transliteration_generated": false,
+      "english": "There is no such major action/deed (performed in the previous life/past time) which does not lead to the corresponding results. Diseases arising out of such actions/deeds are not amenable to any therapeutic measures. They are cured only after the effects of past actions/deeds are exhausted i.e. fully enjoyed.",
+      "english_source": "carakaonline",
+      "english_alt": "There is no action, worth the name, which does not produce a result; the diseases brought on by past actions, counteract the treatment and end only when the force of those actions is spent out.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "117"
+        ],
+        "wisdomlib": [
+          "117"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 48
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v118-127",
+      "pada": null,
+      "verse_start": 118,
+      "verse_end": 127,
+      "verse_label": "118-127",
+      "section": "Asatmya indriyartha samyoga (improper use of senses)",
+      "sanskrit": "अत्युग्रशब्दश्रवणाच्छ्रवणात् सर्वशो न च।\nशब्दानां चातिहीनानां भवन्ति श्रवणाज्जडाः॥११८॥\nपरुषोद्भीषणाशस्ताप्रियव्यसनसूचकैः।\nशब्दैः श्रवणसंयोगो मिथ्यासंयोग उच्यते॥११९॥\nअसंस्पर्शोऽतिसंस्पर्शो हीनसंस्पर्श एव च।\nस्पृश्यानां सङ्ग्रहेणोक्तः स्पर्शनेन्द्रियबाधकः॥१२०॥\nयो भूतविषवातानामकालेनागतश्च यः।\nस्नेहशीतोष्णसंस्पर्शो मिथ्यायोग स उच्यते॥१२१॥\nरूपाणां भास्वतां दृष्टिर्विनश्यत्यतिदर्शनात्।\nदर्शनाच्चातिसूक्ष्माणां सर्वशश्चाप्यदर्शनात्॥१२२॥\nद्विष्टभैरवबीभत्सदूरातिश्लिष्टदर्शनात् ।\nतामसानां च रूपाणां मिथ्यासंयोग उच्यते॥१२३॥\nअत्यादानमनादानमोकसात्म्यादिभिश्च यत्।\nरसानां विषमादानमल्पादानं च दूषणम्॥१२४॥\nअतिमृद्वतितीक्ष्णानां गन्धानामुपसेवनम्।\nअसेवनं सर्वशश्च घ्राणेन्द्रियविनाशनम्॥१२५॥\nपूतिभूतविषद्विष्टा गन्धा ये चाप्यनार्तवाः।\nतैर्गन्धैर्घ्राणसंयोगो मिथ्यायोगः स उच्यते॥१२६॥\nइत्यसात्म्यार्थसंयोगस्त्रिविधो दोषकोपनः।\nअसात्म्यमिति तद्विद्याद्यन्न याति सहात्मताम्॥१२७॥",
+      "transliteration": "atyugraśabdaśravaṇācchravaṇāt sarvaśō na ca।\nśabdānāṁ cātihīnānāṁ bhavanti śravaṇājjaḍāḥ॥118॥\nparuṣōdbhīṣaṇāśastāpriyavyasanasūcakaiḥ।\nśabdaiḥ śravaṇasaṁyōgō mithyāsaṁyōga ucyatē॥119॥\nasaṁsparśō'tisaṁsparśō hīnasaṁsparśa ēva ca।\nspr̥śyānāṁ saṅgrahēṇōktaḥ sparśanēndriyabādhakaḥ॥120॥\nyō bhūtaviṣavātānāmakālēnāgataśca yaḥ।\nsnēhaśītōṣṇasaṁsparśō mithyāyōga sa ucyatē॥121॥\nrūpāṇāṁ bhāsvatāṁ dr̥ṣṭirvinaśyatyatidarśanāt।\ndarśanāccātisūkṣmāṇāṁ sarvaśaścāpyadarśanāt॥122॥\ndviṣṭabhairavabībhatsadūrātiśliṣṭadarśanāt ।\ntāmasānāṁ ca rūpāṇāṁ mithyāsaṁyōga ucyatē॥123॥\natyādānamanādānamōkasātmyādibhiśca yat।\nrasānāṁ viṣamādānamalpādānaṁ ca dūṣaṇam॥124॥\natimr̥dvatitīkṣṇānāṁ gandhānāmupasēvanam।\nasēvanaṁ sarvaśaśca ghrāṇēndriyavināśanam॥125॥\npūtibhūtaviṣadviṣṭā gandhā yē cāpyanārtavāḥ।\ntairgandhairghrāṇasaṁyōgō mithyāyōgaḥ sa ucyatē॥126॥\nityasātmyārthasaṁyōgastrividhō dōṣakōpanaḥ।\nasātmyamiti tadvidyādyanna yāti sahātmatām॥127॥",
+      "transliteration_generated": false,
+      "english": "The auditory sense faculty is impaired by the hearing of excessively loud or low sound (even by not hearing excessively loud sound) or by the absolute non - utilization of this sense faculty. Auditory contact with sounds indicating roughness, terror, inauspiciousness, distate and misery constitute the wrong utilization of the auditory sense organ.\nThe tactual sense is impaired, briefly speaking by the nonutilization, excessive utilization, and inadequate utilization of the touchable (including massage, unction etc).\nUntimely contact with poisonous germs, poisonous wind; unctuous, cold and hot substances constitute wrong utilization of tactual sensation.\nVision gets impaired by the excessive contact with dazzling objects or by contact with extremely subtle elements or by absolute nonutilization of visual faculty.\nVisual contact with undesirable, terrific, despicable objects and objects placed at a distance or in close proximity constitutes the wrong utilization of visual faculty. Vision is also impaired by the contact of the visual faculty with faint objects.\nExcessive intake, absence of intake, intake in utter disregard to the wholesomeness of addiction and inadequate intake of rasas (tastes) vitiate the gustatory faculty.\nOlfactory faculty also gets impaired by the enjoyment of smells too mild and too sharp or by absolute nonutilization of this faculty.\nInhalation of the smell of putrified objects, germs and poisonous as well as unseasonal smells constitutes wrong utilization of olfactory faculty.\nThese are the three types of unwholesome contact of sense with their respective objects which aggravate the doshas. A thing which is not conducive to the body is regarded as asatmya or unwholesome and which becomes responsible to provoke all the doshas.",
+      "english_source": "carakaonline",
+      "english_alt": "By the hearing of very loud sounds or by the total avoidance of all sounds, or by straining the ear to catch very low sounds, the sense of audition becomes impaired.\n\nTo lend the ear to sounds which are harsh, alarming, vile, unpleasing or mournful is said to be the abuse of the auditory sense\n\nAbsence, excess and insufficiency of contact with those objects that are to be contacted, are, in short, said to be the mis-use of the sense of touch.\n\nContact with evil spirits and poisonous winds or untimely damp, heat and cold, is said to be the abuse of the sense of touch.\n\nBy the excessive gazing at glaring objects, or by looking for very minute objects, or by never seeing them at all the sense of vision is destroyed, The seeing of hateful, terrifying, disgusting, distant or too close or obscure objects is said to be the abuse of the visual organ.\n\nEpicurean indulgence, ascetic abstention and indulgence in tastes that are disagreeable to one's system although they are made homologatory by constant use etc., or very sparing indulgence in taste, are said to be the abuse of the organ of taste.\n\nThe smelling of odors that are either too pungent or too delicate, or the total avoidance of all smell, is said to be harmful to the organ of smell. The inhaling of smells that are putrid, polluted by evil spirits, poisons, or gases or that are unseasonal; is said to be the abuse of the olfactory sense. Thus, the non-homologous contact of the sense with the sense-object is to be regarded as threefold and as provocative of all morbid conditions\n\nThat is improper co-ordination, which does not agree with one's system.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "118-127"
+        ],
+        "wisdomlib": [
+          "118",
+          "119",
+          "120",
+          "121",
+          "122-123",
+          "124",
+          "125-126½",
+          "127"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "118-127",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 264
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v128-128",
+      "pada": null,
+      "verse_start": 128,
+      "verse_end": 128,
+      "verse_label": "128",
+      "section": "Asatmya indriyartha samyoga (improper use of senses)",
+      "sanskrit": "मिथ्यातिहीनयोगेभ्यो यो व्याधिरुपजायते।\nशब्दादीनां स विज्ञेयो व्याधिरैन्द्रियको बुधैः॥१२८॥",
+      "transliteration": "mithyātihīnayōgēbhyō yō vyādhirupajāyatē।\nśabdādīnāṁ sa vijñēyō vyādhiraindriyakō budhaiḥ॥128॥",
+      "transliteration_generated": false,
+      "english": "When a disease is caused by wrong utilization, excessive, utilization and inadequate utilization (non - utilization) of sense faculties, viz. auditory etc, it is known as Aindriyaka(sensorial diseases) i.e. a disease caused by the impairment of senses.",
+      "english_source": "carakaonline",
+      "english_alt": "Whatever disease of the ear etc, arises as the result of excessive, inadequate or non contact of the sense and its objects, is said to be the disease of the sense-organ.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "128"
+        ],
+        "wisdomlib": [
+          "128"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v129-129",
+      "pada": null,
+      "verse_start": 129,
+      "verse_end": 129,
+      "verse_label": "129",
+      "section": "Asatmya indriyartha samyoga (improper use of senses)",
+      "sanskrit": "वेदनानामशान्तानामित्येते हेतवः स्मृताः।\nसुखहेतुः समस्त्वेकः समयोगः सुदुर्लभः॥१२९॥",
+      "transliteration": "vēdanānāmaśāntānāmityētē hētavaḥ smr̥tāḥ।\nsukhahētuḥ samastvēkaḥ samayōgaḥ sudurlabhaḥ॥129॥",
+      "transliteration_generated": false,
+      "english": "These are the causative factors of the diseases which do not subside easily. But for a blissful life or a life without misery i.e. samayoga i.e. very much proper contact of the sensory organ with their objects is needed though it is very difficult to keep in practice. These are the factors responsible for miseries. Equitable utilization (of time, intellect and objects of sense faculties) brings about happiness. This equitable utilization is difficult to attain.",
+      "english_source": "carakaonline",
+      "english_alt": "These are described to be the causative factors of painful sensations; the causative factor of pleasurable sensation is proper sense-contact. Such proper contact of the sense aud its object is indeed difficult to achieve.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "129"
+        ],
+        "wisdomlib": [
+          "129"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 75
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v130-131",
+      "pada": null,
+      "verse_start": 130,
+      "verse_end": 131,
+      "verse_label": "130-131",
+      "section": "Causes of happiness and miseries",
+      "sanskrit": "नेन्द्रियाणि न चैवार्थाः सुखदुःखस्य हेतवः।\nहेतुस्तु सुखदुःखस्य योगो दृष्टश्चतुर्विधः॥१३०॥\nसन्तीन्द्रियाणि सन्त्यर्था योगो न च न चास्ति रुक्।\nन सुखं, कारणं तस्माद्योग एव चतुर्वधः॥१३१॥",
+      "transliteration": "nēndriyāṇi na caivārthāḥ sukhaduḥkhasya hētavaḥ।\nhētustu sukhaduḥkhasya yōgō dr̥ṣṭaścaturvidhaḥ॥130॥\nsantīndriyāṇi santyarthā yōgō na ca na cāsti ruk।\nna sukhaṁ, kāraṇaṁ tasmādyōga ēva caturvadhaḥ॥131॥",
+      "transliteration_generated": false,
+      "english": "Neither the sense organs nor their objects alone can bring about happiness or miseries. The latter are in fact caused by the fourfold contacts mentioned above (viz., proper utilization, wrong utilization, excessive utilization and non-utilization). Even if there are sense organs and their objects present, there would be no disease, nor any happiness unless the fourfold combination is involved. So, this contact itself constitutes a causative factor for happiness and miseries.",
+      "english_source": "carakaonline",
+      "english_alt": "It is neither the senses nor their objects that are the causes of pleasure and pain. The real cause of pleasure and pain is seen to be these four kinds of contact.\n\nGranting that there are the senses and the sense-objects, yet if there is no co-ordination there is neither pain nor pleasure; therefore the cause is the fourfold contact alone.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "130-131"
+        ],
+        "wisdomlib": [
+          "130",
+          "131"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "130-131",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 71
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v132-132",
+      "pada": null,
+      "verse_start": 132,
+      "verse_end": 132,
+      "verse_label": "132",
+      "section": "Causes of happiness and miseries",
+      "sanskrit": "नात्मेन्द्रियं मनो बुद्धिं गोचरं कर्म वा विना।\nसुखदुःखं, यथा यच्च बोद्धव्यं तत्तथोच्यते॥१३२॥",
+      "transliteration": "nātmēndriyaṁ manō buddhiṁ gōcaraṁ karma vā vinā।\nsukhaduḥkhaṁ, yathā yacca bōddhavyaṁ tattathōcyatē॥132॥",
+      "transliteration_generated": false,
+      "english": "As a matter of fact, no happiness or misery can be caused without the soul, the sense organs, mind, intellect, objects of sense organs and results of past action/deeds. But in the context of the science of medicine, it is only the fourfold contact which is relevant as a causative factor of happiness and miseries, that is to say the wholesome contact is required to be adhered to and the unwholesome one to be given up for the maintenance of good health.",
+      "english_source": "carakaonline",
+      "english_alt": "Without the self, the senses, the mind, the.intellect, the object and the action, there can be no pleasure or pain. Each of these is defined in the manner in which it has to be understood.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "132"
+        ],
+        "wisdomlib": [
+          "132"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 82
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v133-133",
+      "pada": null,
+      "verse_start": 133,
+      "verse_end": 133,
+      "verse_label": "133",
+      "section": "Causes of happiness and miseries",
+      "sanskrit": "स्पर्शनेन्द्रियसंस्पर्शः स्पर्शो मानस एव च।\nद्विविधः सुखदुःखानां वेदनानां प्रवर्तकः॥१३३॥",
+      "transliteration": "sparśanēndriyasaṁsparśaḥ sparśō mānasa ēva ca।\ndvividhaḥ sukhaduḥkhānāṁ vēdanānāṁ pravartakaḥ॥133॥",
+      "transliteration_generated": false,
+      "english": "Tactual contact and mental contact are two types of contacts which bring about happiness and miseries.",
+      "english_source": "carakaonline",
+      "english_alt": "The sense of touch in the skin and also the corresponding faculty in the mind are the dual cause which yields pleasurable and painful sensations.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "133"
+        ],
+        "wisdomlib": [
+          "133"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v134-135",
+      "pada": null,
+      "verse_start": 134,
+      "verse_end": 135,
+      "verse_label": "134-135",
+      "section": "Causes of happiness and miseries",
+      "sanskrit": "इच्छाद्वेषात्मिका तृष्णा सुखदुःखात् प्रवर्तते।\nतृष्णा च सुखदुःखानां कारणं पुनरुच्यते॥१३४॥\nउपादत्ते हि सा भावान् वेदनाश्रयसञ्ज्ञकान्।\nस्पृश्यते नानुपादाने नास्पृष्टो वेत्ति वेदनाः॥१३५॥",
+      "transliteration": "icchādvēṣātmikā tr̥ṣṇā sukhaduḥkhāt pravartatē।\ntr̥ṣṇā ca sukhaduḥkhānāṁ kāraṇaṁ punarucyatē॥134॥\nupādattē hi sā bhāvān vēdanāśrayasañjñakān।\nspr̥śyatē nānupādānē nāspr̥ṣṭō vētti vēdanāḥ॥135॥",
+      "transliteration_generated": false,
+      "english": "Happiness and miseries bring about desire in the form of likes and dislikes respectively. Then again this desire is responsible cause for happiness and miseries. It is desire which gathers several factors, which serve as substrata for happiness and misery. Unless such factors are gathered, there will be no contact whatsoever and there can be no happiness or miseries without such contacts (Cause for such type of contact is again purusha).",
+      "english_source": "carakaonline",
+      "english_alt": "Passion which is of the nature both of desire and hate, proceeds from pleasure and pain; again, passion is said to be the originator of pleasure and pain.\n\nDesire it is, that acquires the apparatus of sensation; if there is no apparatus, there is no contact; and if unaffected by contact, one does not experience sensations.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "134-135"
+        ],
+        "wisdomlib": [
+          "134",
+          "135"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "134-135",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 71
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v136-136",
+      "pada": null,
+      "verse_start": 136,
+      "verse_end": 136,
+      "verse_label": "136",
+      "section": "Causes of happiness and miseries",
+      "sanskrit": "वेदनानामधिष्ठानं मनो देहश्च सेन्द्रियः।\nकेशलोमनखाग्रान्नमलद्रवगुणैर्विना॥१३६॥",
+      "transliteration": "vēdanānāmadhiṣṭhānaṁ manō dēhaśca sēndriyaḥ।\nkēśalōmanakhāgrānnamaladravaguṇairvinā॥136॥",
+      "transliteration_generated": false,
+      "english": "The mind and the body together with the sense organs exclusive of kesha (hair), loma (body hair), tip of the nail, ingested food, excreta, excretory fluids and objects of senses are the sites of manifestation of happiness and miseries.",
+      "english_source": "carakaonline",
+      "english_alt": "The apparatus of sensation is the mind and the body together with the sense-organs, with the exclusion of hair of the head and of the body, the tips of the nails, the ingested food, feces, excretory fluids and the sense-objects.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "136"
+        ],
+        "wisdomlib": [
+          "136"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.57,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v137-137",
+      "pada": null,
+      "verse_start": 137,
+      "verse_end": 137,
+      "verse_label": "137",
+      "section": "Importance of Yoga (union with self)",
+      "sanskrit": "योगे मोक्षे च सर्वासां वेदनानामवर्तनम्।\nमोक्षे निवृत्तिर्निःशेषा योगो मोक्षप्रवर्तकः॥१३७॥",
+      "transliteration": "yōgē mōkṣē ca sarvāsāṁ vēdanānāmavartanam।\nmōkṣē nivr̥ttirniḥśēṣā yōgō mōkṣapravartakaḥ॥137॥",
+      "transliteration_generated": false,
+      "english": "Recurrence of all sensation is checked through yoga and moksha. The absolute eradication of sensation is attained through moksha. The yoga is a means to attain moksha.",
+      "english_source": "carakaonline",
+      "english_alt": "Both in yoga (a state of meditation) and final liberation, there is no existence of sensation; in final liberation there is absolute cessation, while yoga leads to that liberation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "137"
+        ],
+        "wisdomlib": [
+          "137"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v138-139",
+      "pada": null,
+      "verse_start": 138,
+      "verse_end": 139,
+      "verse_label": "138-139",
+      "section": "Importance of Yoga (union with self)",
+      "sanskrit": "आत्मेन्द्रियमनोर्थानां सन्निकर्षात् प्रवर्तते।\nसुखदुःखमनारम्भादात्मस्थे मनसि स्थिरे॥१३८॥\nनिवर्तते तदुभयं वशित्वं चोपजायते।\nसशरीरस्य योगज्ञास्तं योगमृषयो विदुः॥१३९॥",
+      "transliteration": "ātmēndriyamanōrthānāṁ sannikarṣāt pravartatē।\nsukhaduḥkhamanārambhādātmasthē manasi sthirē॥138॥\nnivartatē tadubhayaṁ vaśitvaṁ cōpajāyatē।\nsaśarīrasya yōgajñāstaṁ yōgamr̥ṣayō viduḥ॥139॥",
+      "transliteration_generated": false,
+      "english": "Happiness and miseries are felt due to the contact of the soul with the sense organs, mind and the objects of senses. Both these types of sensations disappear when the mind is concentrated and contained in the soul and the super natural powers in the mind and body are attained. This state is known as yoga according to sages well versed in this science.",
+      "english_source": "carakaonline",
+      "english_alt": "From the contact of the self, the senses, the mind and the sense-objects arise pleasure and pain; these two cease to be, as the result of the inaction of the mind which is firmly fixed in the self. Then, while embodied, it acquires the psychic powers, and such a state, the seers who are conversant with yoga, know to be as yoga i.e. beatitude.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "138-139"
+        ],
+        "wisdomlib": [
+          "138-139"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "138-139",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 64
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v140-141",
+      "pada": null,
+      "verse_start": 140,
+      "verse_end": 141,
+      "verse_label": "140-141",
+      "section": "Importance of Yoga (union with self)",
+      "sanskrit": "आवेशश्चेतसो ज्ञानमर्थानां छन्दतः क्रिया।\nदृष्टिः श्रोत्रं स्मृतिः कान्तिरिष्टतश्चाप्यदर्शनम्॥१४०॥\nइत्यष्टविधमाख्यातं योगिनां बलमैश्वरम्।\nशुद्धसत्त्वसमाधानात्तत् सर्वमुपजायते॥१४१॥",
+      "transliteration": "āvēśaścētasō jñānamarthānāṁ chandataḥ kriyā।\ndr̥ṣṭiḥ śrōtraṁ smr̥tiḥ kāntiriṣṭataścāpyadarśanam॥140॥\nityaṣṭavidhamākhyātaṁ yōgināṁ balamaiśvaram।\nśuddhasattvasamādhānāttat sarvamupajāyatē॥141॥",
+      "transliteration_generated": false,
+      "english": "(1) Entering others body, (2) thought reading (3) doing things at will, (4) Super natural vision (5) super natural audition (6) miraculous memory (7) uncommon brilliance and (8) invisibility when so desired - these are the eight supernatural powers attained by those who practice yoga. All this is achieved through the purity of the mind. (free from rajas and tamas)",
+      "english_source": "carakaonline",
+      "english_alt": "The entering into other bodies, telepathy, the doing of things according to one's own will, clairvoyance, clairaudience, omniscience, effulgence, vanishing from sight at will-these eight are said to be the sovereign powers of the yogis. All this accrues from the concentration of the pure mind.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "140-141"
+        ],
+        "wisdomlib": [
+          "140-141"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "140-141",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 60
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v142-142",
+      "pada": null,
+      "verse_start": 142,
+      "verse_end": 142,
+      "verse_label": "142",
+      "section": "Moksha (salvation) and means for its attainment",
+      "sanskrit": "मोक्षो रजस्तमोऽभावात् बलवत्कर्मसङ्क्षयात्।\nवियोगः सर्वसंयोगैरपुनर्भव उच्यते॥१४२॥",
+      "transliteration": "mōkṣō rajastamō'bhāvāt balavatkarmasaṅkṣayāt।\nviyōgaḥ sarvasaṁyōgairapunarbhava ucyatē॥142॥",
+      "transliteration_generated": false,
+      "english": "This is the stage of salvation in which there is detachment of sharira, manas, indriya and Aatma.\nMoksha or salvation is nothing but an absolute detachment of all contacts by virtue of absence of rajas and tamas in the mind and annihilation of effects of potent past actions/deeds. This is a state after which there is no more physical or mental contacts. Further there is no process of rebirth.",
+      "english_source": "carakaonline",
+      "english_alt": "The final liberation, without a return, is said to be the dissolution of all ties resulting from the cessation of passion and delusion, and the wearing away of the influence of powerful past actions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "142"
+        ],
+        "wisdomlib": [
+          "142"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [],
+      "word_count": 69
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v143-146",
+      "pada": null,
+      "verse_start": 143,
+      "verse_end": 146,
+      "verse_label": "143-146",
+      "section": "Moksha (salvation) and means for its attainment",
+      "sanskrit": "सतामुपासनं सम्यगसतां परिवर्जनम्।\nव्रतचर्योपवासौ च नियमाश्च पृथग्विधाः॥१४३॥\nधारणं धर्मशास्त्राणां विज्ञानं विजने रतिः।\nविषयेष्वरतिर्मोक्षे व्यवसायः परा धृतिः॥१४४॥\nकर्मणामसमारम्भः कृतानां च परिक्षयः।\nनैष्क्रम्यमनहङ्कारः संयोगे भयदर्शनम्॥१४५॥\nमनोबुद्धिसमाधानमर्थतत्त्वपरीक्षणम्।\nतत्त्वस्मृतेरुपस्थानात् सर्वमेतत् प्रवर्तते॥१४६॥",
+      "transliteration": "satāmupāsanaṁ samyagasatāṁ parivarjanam।\nvratacaryōpavāsau ca niyamāśca pr̥thagvidhāḥ॥143॥\ndhāraṇaṁ dharmaśāstrāṇāṁ vijñānaṁ vijanē ratiḥ।\nviṣayēṣvaratirmōkṣē vyavasāyaḥ parā dhr̥tiḥ॥144॥\nkarmaṇāmasamārambhaḥ kr̥tānāṁ ca parikṣayaḥ।\nnaiṣkramyamanahaṅkāraḥ saṁyōgē bhayadarśanam॥145॥\nmanōbuddhisamādhānamarthatattvaparīkṣaṇam।\ntattvasmr̥tērupasthānāt sarvamētat pravartatē॥146॥",
+      "transliteration_generated": false,
+      "english": "The following serve as means to the attainment of moksha.\nDue devotion to noble person;\nShunning of the company of the wicked;\nObserving sacred vows and fast;\nPursuit of the rules of good conduct;\nCompliance with scriptural prescriptions;\nScriptural knowledge;\nLiking for lonely living;\nDetachment from the objects of senses;\nStriving for moksha (salvation);\nAbsolute mental control;\nAbstinence from performing the acts(leading to any effect);\nAnnihilation of the effects of past actions/deeds;\nDesire to get away from the worldly trap;\nAbsence of egoistic disposition;\nBeing afraid of contacts of the soul, the mind and the body;\nConcentration of the mind and intellect in the soul; and\nReview of spiritual facts.\nAll this can be attained by virtue of the constant remembering of the fact that the soul is different from the body, mind and senses and the latter has nothing to do with the former.",
+      "english_source": "carakaonline",
+      "english_alt": "From the accession of the pure understanding all these proceed; the right seeking of the company of the good; the total avoidance of the wicked, continence and abstinence and various austerities, the study of the sacred scriptures, meditation, love of solitude, aversion to sense-pleasures, perseverance in the path of liberation, supreme determination, the non-beginning of actions and the complete annihilation of those already done, the desire to quit the world, humility, dreading attachment, the fixing of the mind and understanding in the self and the investigation of the true nature of things-all this proceeds from the recollection of the true nature of the self.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "143-146"
+        ],
+        "wisdomlib": [
+          "143-146"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "143-146",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 145
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v147-149",
+      "pada": null,
+      "verse_start": 147,
+      "verse_end": 149,
+      "verse_label": "147-149",
+      "section": "Smriti (memory)",
+      "sanskrit": "स्मृतिः सत्सेवनाद्यैश्च धृत्यन्तैरुपजायते।\nस्मृत्वा स्वभावं भावानां स्मरन् दुःखात् प्रमुच्यते॥१४७॥\nवक्ष्यन्ते कारणान्यष्टौ स्मृतिर्यैरुपजायते।\nनिमित्तरूपग्रहणात् सादृश्यात् सविपर्ययात्॥१४८॥\nसत्त्वानुबन्धादभ्यासाज्ज्ञानयोगात् पुनः श्रुतात्।\nदृष्टश्रुतानुभूतानां स्मारणात् स्मृतिरुच्यते॥१४९॥",
+      "transliteration": "smr̥tiḥ satsēvanādyaiśca dhr̥tyantairupajāyatē।\nsmr̥tvā svabhāvaṁ bhāvānāṁ smaran duḥkhāt pramucyatē॥147॥\nvakṣyantē kāraṇānyaṣṭau smr̥tiryairupajāyatē।\nnimittarūpagrahaṇāt sādr̥śyāt saviparyayāt॥148॥\nsattvānubandhādabhyāsājjñānayōgāt punaḥ śrutāt।\ndr̥ṣṭaśrutānubhūtānāṁ smāraṇāt smr̥tirucyatē॥149॥",
+      "transliteration_generated": false,
+      "english": "A memory is nothing but the remembrance of things directly perceived, heard (from scriptures) or experienced earlier. The regimen prescribed in verses above, beginning with devotion to the noble persons and ending with absolute mental control (items 1-10) serve as an aid to good memory. If one only remembers the real nature of thing he gets rid of miseries.\nThe following are the eight factors that bring about a good memory:\nKnowledge of cause (of a thing and event etc.);\nKnowledge of form (e.g. after seeing gavaya in the forest one remembers a cow having a similar form);\nKnowledge of similarity (e.g. on seeing a son one remembers his father having similar form);\nKnowledge of contrast (e.g. having seen an ugly form one remembers a beautiful form);\nConcentration of mind;\nPractice;\nAttainment of metaphysical knowledge; and\nSubsequent repeated visualization and hearing (of a thing or an event).",
+      "english_source": "carakaonline",
+      "english_alt": "The true recollection comes from the acts beginning with the right seeking of the company of the good and ending with supreme determination. Having recollected in mind the true nature of all things, man gets relieved from suffering\n\nThe methods of inducing recollection are said to be rightly recalling the circumstances and the appearance by comparison and contrast, by concentration of the mind, by practice, by the acquisition of knowledge and by re-hearing.\n\nRecollection is so called because, by dwelling upon what was seen, heard or otherwise experienced, it Collects again the fullness of past experience in the mind,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "147-149"
+        ],
+        "wisdomlib": [
+          "147",
+          "148-148½",
+          "149"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "147-149",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 147
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v150-151",
+      "pada": null,
+      "verse_start": 150,
+      "verse_end": 151,
+      "verse_label": "150-151",
+      "section": "Smriti (memory)",
+      "sanskrit": "एतत्तदेकमयनं मुक्तैर्मोक्षस्य दर्शितम्।\nतत्त्वस्मृतिबलं, येन गता न पुनरागताः॥१५०॥\nअयनं पुनराख्यातमेतद्योगस्य योगिभिः।\nसङ्ख्यातधर्मैः साङ्ख्यैश्च मुक्तैर्मोक्षस्य चायनम्॥१५१॥",
+      "transliteration": "ētattadēkamayanaṁ muktairmōkṣasya darśitam।\ntattvasmr̥tibalaṁ, yēna gatā na punarāgatāḥ॥150॥\nayanaṁ punarākhyātamētadyōgasya yōgibhiḥ।\nsaṅkhyātadharmaiḥ sāṅkhyaiśca muktairmōkṣasya cāyanam॥151।",
+      "transliteration_generated": false,
+      "english": "The power of metaphysical memory constitutes the best way of liberation, as shown by the liberated ones. Persons following this way do not get rebirth after death. This is again the best way to the attainment of yoga (communion with God) as well as moksha (salvation). This is what the yogins, the virtous ones, the followers of the Sankhya system, and the liberated ones say.",
+      "english_source": "carakaonline",
+      "english_alt": "This is the only road, consisting of the power, of true recollection which has been indicated for final liberation by those who have attained liberation. Those who set out on this road do not return. This road has been described by the yogis as the path of yoga, and by the liberated seers who have had all the knowledge of philosophy, as the path of liberation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "150-151"
+        ],
+        "wisdomlib": [
+          "150-151"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "150-151",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "150-551",
+          "note": "range ran past the next verse on the website; ended it before the next verse"
+        }
+      ],
+      "word_count": 65
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v152-153",
+      "pada": null,
+      "verse_start": 152,
+      "verse_end": 153,
+      "verse_label": "152-153",
+      "section": "Smriti (memory)",
+      "sanskrit": "सर्वं कारणवद्दुःखमस्वं चानित्यमेव च।\nन चात्मकृतकं तद्धि तत्र चोत्पद्यते स्वता॥१५२॥\nयावन्नोत्पद्यते सत्या बुद्धिर्नैतदहं यया।\nनैतन्ममेति विज्ञाय ज्ञः सर्वमतिवर्तते॥१५३॥",
+      "transliteration": "sarvaṁ kāraṇavadduḥkhamasvaṁ cānityamēva ca।\nna cātmakr̥takaṁ taddhi tatra cōtpadyatē svatā॥152॥\nyāvannōtpadyatē satyā buddhirnaitadahaṁ yayā।\nnaitanmamēti vijñāya jñaḥ sarvamativartatē॥153॥",
+      "transliteration_generated": false,
+      "english": "Any thing that has a cause constitutes misery; it is not one's own and ephemeral. It is not produced by the soul (Aatma); but one has got a feeling of its ownership until one has got a real knowledge to the effect that this is something different from him; and is not his own. As soon as one knows it, he gets rid of all miseries.",
+      "english_source": "carakaonline",
+      "english_alt": "All that results from causes, is pain-giving, is other than the self and transitory. Such is not the offspring of the self; yet the self-sense obtains there so long as the true understanding is not born; but the sage, knowing 'I am not this and this is not mine', transcends everything.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "152-153"
+        ],
+        "wisdomlib": [
+          "152-153"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "152-153",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 66
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v154-154",
+      "pada": null,
+      "verse_start": 154,
+      "verse_end": 154,
+      "verse_label": "154",
+      "section": "Smriti (memory)",
+      "sanskrit": "तस्मिंश्चरमसन्न्यासे समूलाः सर्ववेदनाः।\nससञ्ज्ञाज्ञानविज्ञाना निवृत्तिं यान्त्यशेषतः॥१५४॥",
+      "transliteration": "tasmiṁścaramasannyāsē samūlāḥ sarvavēdanāḥ।\nsasañjñājñānavijñānā nivr̥ttiṁ yāntyaśēṣataḥ॥154॥",
+      "transliteration_generated": false,
+      "english": "As soon as the final renunciation in respect of all subsequent actions is attained, the very consciousness together with its final causes in the form of indeterminate, determinate or scriptural knowledge is completely eradicated.",
+      "english_source": "carakaonline",
+      "english_alt": "In that final renunciation all sensations together with their root cause, as also cogitation, contemplation and resolution, come to an absolute termination",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "154"
+        ],
+        "wisdomlib": [
+          "154"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v155-155",
+      "pada": null,
+      "verse_start": 155,
+      "verse_end": 155,
+      "verse_label": "155",
+      "section": "Process of knowledge of self",
+      "sanskrit": "अतः परं ब्रह्मभूतो भूतात्मा नोपलभ्यते।\nनिःसृतः सर्वभावेभ्यश्चिह्नं यस्य न विद्यते।\nगतिर्ब्रह्मविदां ब्रह्म तच्चाक्षरमलक्षणम्।\nज्ञानं ब्रह्मविदां चात्र नाज्ञस्तज्ज्ञातुमर्हति॥१५५॥",
+      "transliteration": "ataḥ paraṁ brahmabhūtō bhūtātmā nōpalabhyatē।\nniḥsr̥taḥ sarvabhāvēbhyaścihnaṁ yasya na vidyatē।\njñānaṁ brahmavidāṁ cātra nājñastajjñātumarhati॥155॥",
+      "transliteration_generated": false,
+      "english": "Thereafter, one identifies himself with supreme soul and the Purusha ceases to exist. He is easily distinguishable form all other manifestations. He does not even leave any indication (inspiration, expiration etc.) of his existence. This is what those well versed in the bramajnana say. It is impossible for an ignorant person to know this. Later on when the soul (jivatma) attains the state of Brahma (supreme soul), then state of bhutatma get lost and this supreme soul gets detached by all associated factors and also gets freed from all those signs and symptoms of jeevatma (verses 70-72). This is a state of bragyana which could be achieved by few intellectual one (brahmgyani) not by ignorant one.",
+      "english_source": "carakaonline",
+      "english_alt": "Thereafter the individual self having become one with the universal self is no longer seen as particularised, being rid of all qualities. He has no longer any distinguishing mark The knowers of Brahma alone have knowledge of this; the ignorant cannot understand it.\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "155"
+        ],
+        "wisdomlib": [
+          "155"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.1,
+      "notes": [],
+      "word_count": 116
+    },
+    {
+      "passage_id": "sharirasthana_ch01_v156-156",
+      "pada": null,
+      "verse_start": 156,
+      "verse_end": 156,
+      "verse_label": "156",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nप्रश्नाः पुरुषमाश्रित्य त्रयोविंशतिरुत्तमाः।\nकतिधापुरुषीयेऽस्मिन्निर्णीतास्तत्त्वदर्शिना॥१५६॥",
+      "transliteration": "tatra ślōkaḥ-\npraśnāḥ puruṣamāśritya trayōviṁśatiruttamāḥ।\nkatidhāpuruṣīyē'sminnirṇītāstattvadarśinā॥156॥",
+      "transliteration_generated": false,
+      "english": "To sum up:\nIn this chapter, the various constituents of the Purusha etc., conducive to the understanding of the human physiology, 23 important questions regarding the Purusha and the supreme soul have been answered by the enlightened Seer.",
+      "english_source": "carakaonline",
+      "english_alt": "Twenty-three foremost questions concerning the embodied self are dealt with in this chapter on the divisions of man by the knower of Truth,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "156"
+        ],
+        "wisdomlib": [
+          "156"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.14,
+      "notes": [],
+      "word_count": 38
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "1",
+      "sanskrit": null,
+      "english": "Thus in the Section on Human Embodiment, in the treatise compiled by Agnivesha and revised by Caraka, the first chapter entitled \"Into how many categories is man [purusha] divided\" is completed"
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 75,
+    "verses": 156,
+    "both_english": 75,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 73,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 5654,
+    "words_english_alt": 4428
+  }
+}

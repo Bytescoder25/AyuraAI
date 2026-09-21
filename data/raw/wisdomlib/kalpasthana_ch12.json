@@ -5,14 +5,14 @@
   "chapter_number": 12,
   "chapter_title": "The Pharmaceutics of the Physic nut [danti-dravanti-kalpa]",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083073.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "split": "pages",
   "pages": [
     {
       "page": "a",
       "title": "The Pharmaceutics of the Physic nut [danti-dravanti-kalpa]",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083073.html",
-      "verses": 25
+      "verses": 28
     },
     {
       "page": "b",
@@ -41,10 +41,21 @@
     },
     {
       "verse_number": "2",
-      "text": "Thus declared the worshipful Atreya.\n3 Danti [dantī] (red physic nut) is also known by its synonyms Udumbaraparni [udumbaraparṇī], Nikumbha and Mukulaka [mukūlaka], Dravanti [dravantī] (physic nut) is known also as Citra [citrā], Nyagrodhi [nyagrodhī] and Mushikahvaya [mūṣikāhvayā]. It is also known as Mushikaparni [mūṣikaparṇī], Upacitra [upacitrā] and Shambari [śambarī], Pratyakshreni [pratyakśreṇī], Sutashreni [sutaśreṇī], Danti [dantī] and Randa [raṇḍā] (or Caṇḍā [caṇḍā]).",
+      "text": "Thus declared the worshipful Atreya.",
       "section": "",
       "verse_start": 2,
       "verse_end": 2,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "a"
+    },
+    {
+      "verse_number": "3",
+      "text": "Danti [dantī] (red physic nut) is also known by its synonyms Udumbaraparni [udumbaraparṇī], Nikumbha and Mukulaka [mukūlaka], Dravanti [dravantī] (physic nut) is known also as Citra [citrā], Nyagrodhi [nyagrodhī] and Mushikahvaya [mūṣikāhvayā]. It is also known as Mushikaparni [mūṣikaparṇī], Upacitra [upacitrā] and Shambari [śambarī], Pratyakshreni [pratyakśreṇī], Sutashreni [sutaśreṇī], Danti [dantī] and Randa [raṇḍā] (or Caṇḍā [caṇḍā]).",
+      "section": "Synonyms, parts used and Qualities",
+      "verse_start": 3,
+      "verse_end": 3,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -118,10 +129,21 @@
     },
     {
       "verse_number": "12-14",
-      "text": "The roots of the red physic nut and the physic nut should be decocted in the juice of the emblic myrobalan. Three parts of that decoction and two parts of treacle should be cooked in hot ghee or oil and the paste of equal parts of red physic nut, physic nut and the drugs of the black turpeth group should be added to it. The linctus, thug prepared and taken, causes easeful purgation.\n15 Linctuses may be prepared in this manner in the juice of each of the decaradices or of beleric myrobalans or of emblic myrobalans-",
+      "text": "The roots of the red physic nut and the physic nut should be decocted in the juice of the emblic myrobalan. Three parts of that decoction and two parts of treacle should be cooked in hot ghee or oil and the paste of equal parts of red physic nut, physic nut and the drugs of the black turpeth group should be added to it. The linctus, thug prepared and taken, causes easeful purgation.",
       "section": "Various Preparations",
       "verse_start": 12,
       "verse_end": 14,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "a"
+    },
+    {
+      "verse_number": "15",
+      "text": "Linctuses may be prepared in this manner in the juice of each of the decaradices or of beleric myrobalans or of emblic myrobalans-",
+      "section": "Various Preparations",
+      "verse_start": 15,
+      "verse_end": 15,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -254,10 +276,21 @@
     },
     {
       "verse_number": "33",
-      "text": "A medicated wine of gur may likewise be prepared with the decoction of red physic nut and physic nut and wild carrot, or with the two former drugs and Ajashringi [ajaśṛṅgī]. It acts as an easy purgative.\n34 The medicated wine prepared from the powder of the decoction of the red physic nut and physic nut mixed with black-gram water and the solution of yeast, is curative of morbid Kapha; Gulma, weakness of the gastric fire and rigidity of the sides and waist.",
+      "text": "A medicated wine of gur may likewise be prepared with the decoction of red physic nut and physic nut and wild carrot, or with the two former drugs and Ajashringi [ajaśṛṅgī]. It acts as an easy purgative.",
       "section": "Various Preparations",
       "verse_start": 33,
       "verse_end": 33,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "page": "a"
+    },
+    {
+      "verse_number": "34",
+      "text": "The medicated wine prepared from the powder of the decoction of the red physic nut and physic nut mixed with black-gram water and the solution of yeast, is curative of morbid Kapha; Gulma, weakness of the gastric fire and rigidity of the sides and waist.",
+      "section": "Various Preparations",
+      "verse_start": 34,
+      "verse_end": 34,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false,
@@ -832,7 +865,7 @@
       "verse_end": 107,
       "verse_part": null,
       "source_label": "108-107",
-      "label_note": "fixed by hand (manual_fixes.json item 014)",
+      "label_note": "fixed by hand (manual_fixes.json item 004)",
       "is_colophon": false,
       "verse_uncertain": false,
       "page": "a",
@@ -851,6 +884,6 @@
       "page": "a"
     }
   ],
-  "total_verses": 74,
-  "word_count": 3557
+  "total_verses": 77,
+  "word_count": 3554
 }

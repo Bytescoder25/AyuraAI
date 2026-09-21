@@ -1,0 +1,442 @@
+{
+  "sthana": "Vimanasthana",
+  "sthana_number": 3,
+  "chapter_number": 5,
+  "chapter_slug": "vimanasthana_ch05",
+  "chapter_title_english": "Specific features of channels of transport and transformation",
+  "chapter_title_english_alt": "Body-channels (srotas-vimana)",
+  "chapter_title_sanskrit": "Sroto Vimana Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Sroto_Vimana_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730012.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "Body-channels (srotas-vimana)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730012.html",
+        "verses": 38
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "vimanasthana_ch05_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः स्रोतसां विमानं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ srōtasāṁ vimānaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Sroto Vimana\" (Specific features of channels of transport and transformation). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound \"The Specific Determination of the Measure of the Systems of Circulation (srotas-vimana)\".\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "vimanasthana_ch05_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Srotas (channels of transport and transformation)",
+      "sanskrit": "यावन्तः पुरुषे मूर्तिमन्तो भावविशेषास्तावन्त एवास्मिन् स्रोतसां प्रकारविशेषाः। सर्वे हि भावा पुरुषे नान्तरेण स्रोतांस्यभिनिर्वर्तन्ते, क्षयं वाऽप्यभिगच्छन्ति। स्रोतांसि खलु परिणाममापद्यमानानां धातूनामभिवाहीनि भवन्त्ययनार्थेन॥३॥",
+      "transliteration": "yāvantaḥ puruṣē mūrtimantō bhāvaviśēṣāstāvanta ēvāsmin srōtasāṁprakāraviśēṣāḥ। sarvē hi bhāvā puruṣē nāntarēṇasrōtāṁsyabhinirvartantē, kṣayaṁ vā'pyabhigacchanti। srōtāṁsi khalu pariṇāmamāpadyamānānāṁ dhātūnāmabhivāhīni bhavantyayanārthēna॥3॥",
+      "transliteration_generated": false,
+      "english": "There are as many types of srotas as there are corporeal entities. All such entities do not arise or decay in the absence of srotas. Srotamsi are defined as inner transporting channels of dhatu undergoing transformation.",
+      "english_source": "carakaonline",
+      "english_alt": "There is as much functional diversity in the systems of circulation [i.e., srotas] in the human body as there is elemental diversity in the structural composition of the body. None of the elements in the body can flourish or decay independently of the channels of circulation. It is indeed these channels that by conveying the body-elements, which are undergoing metabolic processes, subserve the purpose of circulation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "vimanasthana_ch05_v004-005",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 5,
+      "verse_label": "4-5",
+      "section": "Srotas (channels of transport and transformation)",
+      "sanskrit": "अपि चैके स्रोतसामेव समुदयंपुरुषमिच्छन्ति, सर्वगतत्वात् सर्वसरत्वाच्च दोषप्रकोपणप्रशमनानाम्। न त्वेतदेवं, यस्य हि स्रोतांसि, यच्च वहन्ति, यच्चावहन्ति,यत्र चावस्थितानि, सर्वं तदन्यत्तेभ्यः॥४॥ अतिबहुत्वात् खलु केचिदपरिसङ्ख्येयान्याचक्षते स्रोतांसि, परिसङ्ख्येयानि पुनरन्ये॥५॥",
+      "transliteration": "api caikē srōtasāmēva samudayaṁ puruṣamicchanti, sarvagatatvāt sarvasaratvācca dōṣaprakōpaṇapraśamanānām। na tvētadēvaṁ, yasya hi srōtāṁsi, yaccavahanti, yaccāvahanti, yatra cāvasthitāni, sarvaṁ tadanyattēbhyaḥ॥4॥\natibahutvāt khalu kēcidaparisaṅkhyēyānyācakṣatē srōtāṁsi, parisaṅkhyēyāni punaranyē॥5॥",
+      "transliteration_generated": false,
+      "english": "Some experts opine that an individual is just the aggregate of innumerable srotamsi because of their pervasiveness and the diffusiveness of agents that aggravate or pacify dosha. However, it is not correct because that which srotas belongs to, which they carry, nourish and where they are situated, all that is different from srotamsi themselves. Some experts hold that srotamsi are innumerable because they are many while others consider them as definite in number.",
+      "english_source": "carakaonline",
+      "english_alt": "There are some who go to the extent of saying that man is nothing but a mass of circulatory channels since they pervade the whole body and also since they are the carriers of what excites and what allays the humors But this is without doubt an over-statement; for, obviously, there are other things in the body than the channels alone; thus, there are the elements of which the channels are made, the elements which they carry, and the tissues to which they serve as carriers and the regions they cover; all this is something apart from channels.\n\nBecause of their multitudinousness, some are inclined to believe that they are innumerable; others again think that they are definitely numerable.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4-5"
+        ],
+        "wisdomlib": [
+          "4",
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.09,
+      "notes": [],
+      "word_count": 73
+    },
+    {
+      "passage_id": "vimanasthana_ch05_v006-007",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 7,
+      "verse_label": "6-7",
+      "section": "Srotas (channels of transport and transformation)",
+      "sanskrit": "तेषां तु खलु स्रोतसां यथास्थूलं कतिचित्प्रकारान्मूलतश्च प्रकोपविज्ञानतश्चानुव्याख्यास्यामः; ये भविष्यन्त्यलमनुक्तार्थज्ञानाय ज्ञानवतां, विज्ञानाय चाज्ञानवताम्॥६॥\nतद्यथा प्राणोदकान्नरसरुधिरमांसमेदोस्थिमज्जशुक्रमूत्रपुरीषस्वेदवहानीति वातपित्तश्लेष्मणां पुनः सर्वशरीरचराणां सर्वाणि स्रोतांस्ययनभूतानि, तद्वदतीन्द्रियाणां पुनः सत्त्वादीनां केवलं चेतनावच्छरीरमयनभूतमधिष्ठानभूतं च। तदेतत् स्रोतसां प्रकृतिभूतत्वान्न विकारैरुपसृज्यते शरीरम्॥७॥",
+      "transliteration": "tēṣāṁ tu khalu srōtasāṁ yathāsthūlaṁ katicitprakārānmūlataśca prakōpavijñānataścānuvyākhyāsyāmaḥ; yē bhaviṣyantyalamanuktārthajñānāya jñānavatāṁ, vijñānāya cājñānavatām॥6॥\ntadyathā prāṇōdakānnarasarudhiramāṁsamēdōsthimajjaśukramūtrapurīṣasvēdavahānīti; vātapittaślēṣmaṇāṁ punaḥ sarvaśarīracarāṇāṁ sarvāṇi srōtāṁsyayanabhūtāni, tadvadatīndriyāṇāṁ punaḥ sattvādīnāṁ kēvalaṁ cētanāvaccharīramayanabhūtamadhiṣṭhānabhūtaṁ ca। tadētat srōtasāṁ prakr̥tibhūtatvānna vikārairupasr̥jyatē śarīram॥7॥",
+      "transliteration_generated": false,
+      "english": "I will give examples of some types of srotas according to their origin and abnormalities, which will suffice for the learned to know about those not mentioned here and for the mediocre to grasp them fully. Some of the major srotas include those carrying prana i.e. vital breath, udaka or water, anna or food, rasa dhatu or plasma, rakta dhatu or red blood, mamsa dhatu or muscle, meda dhatu or adipose, asthi dhatu or bone, majja dhatu or marrow, shukra dhatu i.e. reproductive elements, mutra or urine, purisha or feces and sweda or sweat. As regards vata-pitta-kapha, they move all over the body with all the srotamsi serving as their passages. Similarly, for mind etc. which transcend sense organs, the entire sentient body serves as a passage as well as its location. As long as these srotamsi are normal, the body is not inflicted with any disorder.",
+      "english_source": "carakaonline",
+      "english_alt": "From among these channels of circulation [i.e., srotas] we shall single out some that are the most prominent and describe them with reference to their extension and pathological characteristics. This will serve as guidance to the intelligent physician for inferring what is left unmentioned and. will be quite, sufficient for the ordinary practitioner.\n\nIt is in this way. These, then, are the prominent channels, carrying severally the currents of life-breaths, water, food, nutritional juice blood, flesh, fat, bone-forming element, marrow, semen, urine, feces and sweat. As regards the three humors, Vata, Pitta and Kapha which traverse the whole body they move through all these systems of circulation [i.e., srotas]; while with regard to intellection etc., which unlike the humors are not perceivable by the senses, the whole of the sentient body is both the vehicle and the field of operation.\n\nAs long as these channels are in a condition of health, so long the whole body is free from disorders.\n\nAmong the prominent channels, the region enclosing the heart and the central cavity is the zone of the channels that carry the life-breaths. When diseased, these passages evince the following characteristic symptoms. Thus, if the respiration is too long, restricted, agitated or becomes shallow or short, or is frequently stertorous and painful, it should be concluded that the respiratory passages have undergone pathological changes.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6-7"
+        ],
+        "wisdomlib": [
+          "6-1",
+          "6-2",
+          "6",
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 147
+    },
+    {
+      "passage_id": "vimanasthana_ch05_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Roots of transportation channels and signs of their vitiation",
+      "sanskrit": "तत्र प्राणवहानां स्रोतसां हृदयं मूलं महास्रोतश्च, प्रदुष्टानां तु खल्वेषामिदं विशेषविज्ञानं भवति;तद्यथा- अतिसृष्टमतिबद्धं कुपितमल्पाल्पमभीक्ष्णं वा सशब्दशूलमुच्छ्वसन्तं दृष्ट्वा प्राणवहान्यस्य स्रोतांसि प्रदुष्टानीति विद्यात्।\nउदकवहानां स्रोतसां तालुमूलं क्लोम च, प्रदुष्टानां तु खल्वेषामिदं विशेषविज्ञानं भवति; तद्यथा- जिह्वाताल्वोष्ठकण्ठक्लोमशोषं पिपासां चातिप्रवृद्धां दृष्ट्वोदकवहान्यस्य स्रोतांसि प्रदुष्टानीति विद्यात्।\nअन्नवहानां स्रोतसामामाशयो मूलं वामं च पार्श्वं, प्रदुष्टानां तु खल्वेषामिदं विशेषविज्ञानं भवति;तद्यथा- अनन्नाभिलषणमरोचकविपाकौ छर्दिं च दृष्ट्वाऽन्नवहान्यस्य स्रोतांसि प्रदुष्टानीति विद्यात्।\nरसवहानां स्रोतसां हृदयं मूलं दश च धमन्यः।\nशोणितवहानां स्रोतसां यकृन्मूलं प्लीहा च।\nमांसवहानां च स्रोतसां स्नायुर्मूलं त्वक् च।\nमेदोवहानां स्रोतसां वृक्कौ मूलं वपावहनं च।\nअस्थिवहानां स्रोतसां मेदो मूलं जघनं च।\nमज्जवहानां स्रोतसामस्थीनि मूलं सन्धयश्च।\nशुक्रवहानां स्रोतसां वृषणौ मूलं शेफश्च।\nप्रदुष्टानां तु खल्वेषां रसादिवहस्रोतसां विज्ञानान्युक्तानि विविधाशितपीतीये; यान्येव हि धातूनां प्रदोषविज्ञानानि तान्येव यथास्वं प्रदुष्टानां धातुस्रोतसाम्।\nमूत्रवहानां स्रोतसां बस्तिर्मूलं वङ्क्षणौ च, प्रदुष्टानां तु खल्वेषामिदं विशेषविज्ञानं भवति; तद्यथा- अतिसृष्टमतिबद्धं प्रकुपितमल्पाल्पमभीक्ष्णं वा बहलं सशूलं मूत्रयन्तं दृष्ट्वा मूत्रवहान्यस्य स्रोतांसि प्रदुष्टानीति विद्यात्।\nपुरीषवहानां स्रोतसां पक्वाशयो मूलं स्थूलगुदं च, प्रदुष्टानां तु खल्वेषामिदं विशेषविज्ञानं भवति; तद्यथा- कृच्छ्रेणाल्पाल्पं\nसशब्दशूलमतिद्रवमतिग्रथितमतिबहु चोपविशन्तं दृष्ट्वा पुरीषवहान्यस्य स्रोतांसि प्रदुष्टानीति विद्यात्।\nस्वेदवहानां स्रोतसां मेदो मूलं लोमकूपाश्च, प्रदुष्टानां तु खल्वेषामिदं विशेषविज्ञानं भवति; तद्यथा-अस्वेदनमतिस्वेदनं पारुष्यमतिश्लक्ष्णतामङ्गस्य परिदाहं लोमहर्षं च दृष्ट्वा स्वेदवहान्यस्य स्रोतांसि प्रदुष्टानीति विद्यात्॥८॥",
+      "transliteration": "tatra prāṇavahānāṁ srōtasāṁ hr̥dayaṁ mūlaṁ mahāsrōtaśca, praduṣṭānāṁ tu khalvēṣāmidaṁ viśēṣavijñānaṁ bhavati; tadyathā- atisr̥ṣṭamatibaddhaṁ kupitamalpālpamabhīkṣṇaṁ vā saśabdaśūlamucchvasantaṁ dr̥ṣṭvā prāṇavahānyasya srōtāṁsi praduṣṭānītividyāt। udakavahānāṁ srōtasāṁ tālumūlaṁ klōma ca, praduṣṭānāṁ tu khalvēṣāmidaṁ viśēṣavijñānaṁ bhavati;tadyathā- jihvātālvōṣṭhakaṇṭhaklōmaśōṣaṁ pipāsāṁ cātipravr̥ddhāṁ dr̥ṣṭvōdakavahānyasya srōtāṁsi praduṣṭānīti vidyāt। annavahānāṁ srōtasāmāmāśayō mūlaṁ vāmaṁca pārśvaṁ, praduṣṭānāṁ tu khalvēṣāmidaṁ viśēṣavijñānaṁ bhavati;tadyathā- anannābhilaṣaṇamarōcakavipākau chardiṁ c dr̥ṣṭvā'nnavahānyasya srōtāṁsi praduṣṭānīti vidyāt। rasavahānāṁ srōtasāṁ hr̥dayaṁ mūlaṁ daśa ca dhamanyaḥ। śōṇitavahānāṁ srōtasāṁ yakr̥nmūlaṁ plīhā ca। māṁsavahānāṁ ca srōtasāṁ snāyurmūlaṁ tvak ca। mēdōvahānāṁ srōtasāṁ vr̥kkaumūlaṁ vapāvahanaṁ ca। asthivahānāṁ srōtasāṁ mēdō mūlaṁ jaghanaṁ ca। majjavahānāṁ srōtasāmasthīni mūlaṁ sandhayaśca। śukravahānāṁ srōtasāṁ vr̥ṣaṇau mūlaṁ śēphaśca। praduṣṭānāṁ tu khalvēṣāṁ rasādivahasrōtasāṁ vijñānānyuktāni vividhāśitapītīyē; yānyēva hi dhātūnāṁ pradōṣavijñānāni tānyēva yathāsvaṁ praduṣṭānāṁ dhātusrōtasām। mūtravahānāṁ srōtasāṁ bastirmūlaṁ vaṅkṣaṇau ca, praduṣṭānāṁ tu khalvēṣāmidaṁ viśēṣavijñānaṁbhavati; tadyathā- atisr̥ṣṭamatibaddhaṁ prakupitamalpālpamabhīkṣṇaṁ vā bahalaṁ saśūlaṁ mūtrayantaṁ dr̥ṣṭvā mūtravahānyasya srōtāṁsi praduṣṭānīti vidyāt। purīṣavahānāṁ srōtasāṁ pakvāśayō mūlaṁ sthūlagudaṁ ca, praduṣṭānāṁ tu khalvēṣāmidaṁ viśēṣavijñānaṁ bhavati; tadyathā- kr̥cchrēṇālpālpaṁ saśabdaśūlamatidravamatigrathitamatibahu cōpaviśantaṁ dr̥ṣṭvā purīṣavahānyasya srōtāṁsi praduṣṭānīti vidyāt। svēdavahānāṁ srōtasāṁ mēdō mūlaṁ lōmakūpāśca, praduṣṭānāṁ tu khalvēṣāmidaṁ viśēṣavijñānaṁ bhavati; tadyathā- asvēdanamatisvēdanaṁ pāruṣyamatiślakṣṇatāmaṅgasya paridāhaṁ lōmaharṣaṁ ca dr̥ṣṭvā svēdavahānyasya srōtāṁsi praduṣṭānīti vidyāt॥8॥",
+      "transliteration_generated": false,
+      "english": "For pranavaha srotas, the origin is the hridaya as well as the mahasrotas, The symptoms appearing when they are afflicted include too long, too short, aggravated, shallow or frequent breaths with sound and pain. This indicates the affliction of pranavaha srotas.\nFor udakavaha srotas, the origin is talu and kloma i.e. throat and the palate. The symptoms of an afflicted udakavaha srotas include dryness of tongue, palate, lips, throat and kloma (oropharynx) and excessive thirst. By observing these symptoms, one should know that the udakavaha srotas is affected.\nAnnavaha srotamsi have their origin in stomach and the left side of the trunk. The symptoms of their afflictions include lack of appetite, anorexia, indigestion and vomiting.\nThe rasa dhatuvaha srotamsi have their origin in hridaya i.e. heart and dashadhamanis i.e. ten major arterial trunks. The rakta dhatu vaha srotamsi have their origin in liver and spleen. Mamsa dhatuvaha srotamsi have their root in ligaments and the skin. Meda dhatuvaha srotas has its root in the vrikka i.e. kidney and omentum.Asthi dhatuvaha srotamsiarise from medas i.e. fat and buttocks.Majja dhatuvaha srotas has its origin in bones and joints while the shukra dhatuvaha srotas has its roots in testicles and penis. As regards their morbidities, the same has been described in the chapter on various foods and drinks. The symptoms of the affected srotamsi carrying dhatu are the same as those of the respective dhatu.\nThe mutravaha srotas i.e. the channels carrying urine originate from basti and vankshana (pelvic region including kidneys and the urinary bladder). The symptoms of their affliction include excessive excretion, excessive obstruction or suppression of urine, vitiated, diminished or frequent, thick urine with pain.\nPurishavaha srotas, the channels carrying feces, have their origin in colon and anorectal region. Symptoms of their morbidity include difficulty in evacuating bowels, scanty stools, passage with sound and pain, loose motions, or irritable/irregular bowels.\nSwedavaha srotamsi carrying the sweat has their root in the adipose tissue and hair follicles. The symptoms of their affliction are loss of perspiration, excessive perspiration, coarseness, excessive smoothness, excessive burning sensation and horripilation.",
+      "english_source": "carakaonline",
+      "english_alt": "Of the channels that carry the aqueous element, the zone, is the region extending from the palate to the Kloman; when affected with morbidity they evince the following characteristic symptoms Thus, on observing the dryness of the tongue, palate, lips, the throat and the Kloman, and the inordinate nature of the thirst, it should be concluded that the water-carrying channels have undergone pathological changes.\n\nOf the channels that carry the ingested food, the zone is the region comprising the gastrum and the left side When affected with morbidity, they present the following characteristic symptoms Thus, on observing disinclination for food, inappetence and mis-digestion and a tendency to vomit, it should be concluded that the channels carrying ingested food have undergone pathological changes\n8 (3). Of the channels that carry the nutrient body-fluid, the heart and the ten arteries comprise the zone Of the channels that convey the blood, the liver and the spleen comprise the zone. Of the channels that carry the flesh-forming element, the muscles and the skin comprise the zone. Of the channels that carry the fat-forming element the kidneys and the Vapa vahana comprise the zone. Of the channels that carry the bone-forming element, the adipose tissues and buttocks comprise the zone Of the channels that carry the marrow, the bones. and the joints comprise the zone, Of the channels that carry the semen, the testes and the phallus comprise the zone. As regards the characteristic symptoms produced, when the channels carrying the body nutrient fluid etc., are affected with morbidity, they have been described in the chapter on the various kinds of foods and drinks (chapter XXV Sūtrasthāna; for whatever characteristic symptoms are laid down with reference to morbidity of the body elements, are also observed in the morbid condition of the corresponding body channels. Of the urinary passages, the bladder and the kidneys comprise the zone. When affected with morbidity, they evince the following characteristic symptoms. Thus, on observing a man passing excessive or obsterpated, provoked scanty, constantly dribbling or thick urine, or micturiting painfully, one should conclude that the urinary passages have undergone pathological changes\n\nOf the channels carrying the fecal matter, the colon and the rectum comprise the zone. When these are affected with morbidity, the following characteristic symptoms are produced. On observing the patient passing scanty stools with sound and pain, or stools that are very watery or scybalous or copious, one should conclude that the channels carrying\n\nOf the channels carrying perspiration, the adipose tissue and the hair-follicles comprise the zone. When these are affected with morbidity, the following characteristic symptoms are produced. On observing anhydrosis, hyper-hydrosis, roughness or excessive smoothness of the body, general burning sensation and horripilation, one should conclude the sweat channels to have undergone pathological changes.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8-1",
+          "8-2",
+          "8-4",
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 344
+    },
+    {
+      "passage_id": "vimanasthana_ch05_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Synonyms of srotasa",
+      "sanskrit": "स्रोतांसि, सिराः, धमन्यः,रसायन्यः, रसवाहिन्यः, नाड्यः, पन्थानः,मार्गाः, शरीरच्छिद्राणि, संवृतासंवृतानि, स्थानानि, आशयाः, निकेताश्चेति शरीरधात्ववकाशानां लक्ष्यालक्ष्याणां नामानि भवन्ति। तेषां प्रकोपात् स्थानस्थाश्चैव मार्गगाश्च शरीरधातवःप्रकोपमापद्यन्ते, इतरेषां प्रकोपादितराणि च। स्रोतांसि स्रोतांस्येव, धातवश्च धातूनेव प्रदूषयन्ति प्रदुष्टाः। तेषां सर्वेषामेव वातपित्तश्लेष्माणः प्रदुष्टा दूषयितारो भवन्ति, दोषस्वभावादिति॥९॥",
+      "transliteration": "srōtāṁsi,sirāḥ, dhamanyaḥ, rasāyanyaḥ,rasavāhinyaḥ, nāḍyaḥ, panthānaḥ, mārgāḥ, śarīracchidrāṇi,saṁvr̥tāsaṁvr̥tāni,sthānāni, āśayāḥ, nikētāścēti śarīradhātvavakāśānāṁ lakṣyālakṣyāṇāṁ nāmāni bhavanti। tēṣāṁ prakōpāt sthānasthāścaiva mārgagāśca śarīradhātavaḥ prakōpamāpadyantē, itarēṣāṁ prakōpāditarāṇica। srōtāṁsi srōtāṁsyēva, dhātavaśca dhātūnēva pradūṣayanti praduṣṭāḥ। tēṣāṁ sarvēṣāmēva vātapittaślēṣmāṇaḥ praduṣṭā dūṣayitārō bhavanti, dōṣasvabhāvāditi॥9॥",
+      "transliteration_generated": false,
+      "english": "Srotas, sira, dhamani, rasayani, rasavahini, nadi, pantha, marga, sharirachhidra, samritasavritta, sthana, ashaya and niketa are the names of visible and invisible spaces within the sharira dhatu (body tissues). Due to morbidity of these channels related to sharira dhatu, any passage that is undergoing transformation or is in a fully transformed state of respective sharira dhatu also gets affected. Likewise, morbidity of other srotamsi affects the respective contents. The srotamsi affect related srotas and so do the dhatu. Because of their nature, vitiated vata-pitta-kapha tend to infect all that they come in contact with.",
+      "english_source": "carakaonline",
+      "english_alt": "Channels (srotas);\nVeins (sira-sirā);\nArteries (dhamani-dhamanī);\nDucts (rasayani-rasāyanī);\nCapillaries (rasavahin/rasavahini-rasavāhin/rasavāhinī);\nTubes (nadi-nāḍī);\nPassages (pathin);\nTracts (marga-mārga),\nLacunae (shariracchidra-śarīracchidra);\nGlands (open or closed) (samvrita-asamvrita-saṃvṛtāsaṃvṛta);\nBladders (sthana-sthāna);\nRepertories (ashaya-āśaya);\nResorts (niketa).\n-Such are the names by which the visible and invisible spaces occurring in the body-elements are known.\n\nIn the event of their vitiation, both the stationary and mobile elements of the body get vitiated, the vitiation spreading from the one to the other. The vitiated body-channels spread the corruption to other bodychannels alone and the vitiated bodyelements to other body-elements whereas the three humors-Vata, Pitta and Kapha if vitiated pollute the entire organism, being, as they are of a vitiating nature.\nHere are verses again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9-1",
+          "9-2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 93
+    },
+    {
+      "passage_id": "vimanasthana_ch05_v010-022",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 22,
+      "verse_label": "10-22",
+      "section": "Causes of vitiation of srotasa",
+      "sanskrit": "भवन्ति चात्र-\nक्षयात् सन्धारणाद्रौक्ष्याद्व्यायामात् क्षुधितस्य च। प्राणवाहीनि दुष्यन्ति स्रोतांस्यन्यैश्च दारुणैः॥१०॥\nऔष्ण्यादामाद्भयात् पानादतिशुष्कान्नसेवनात्। अम्बुवाहीनि दुष्यन्ति तृष्णायाश्चातिपीडनात्॥११॥\nअतिमात्रस्य चाकाले चाहितस्य च भोजनात्। अन्नवाहीनि दुष्यन्ति वैगुण्यात् पावकस्य च॥१२॥\nगुरुशीतमतिस्निग्धमतिमात्रं समश्नताम्। रसवाहीनि दुष्यन्ति चिन्त्यानां चातिचिन्तनात्॥१३॥\nविदाहीन्यन्नपानानि स्निग्धोष्णानि द्रवाणि च। रक्तवाहीनि दुष्यन्ति भजतां चातपानलौ॥१४॥\nअभिष्यन्दीनि भोज्यानि स्थूलानि च गुरूणि च। मांसवाहीनि दुष्यन्ति भुक्त्वा च स्वपतां दिवा॥१५॥\nअव्यायामाद्दिवास्वप्नान्मेद्यानां चातिभक्षणात्। मेदोवाहीनि दुष्यन्ति वारुण्याश्चातिसेवनात्॥१६॥\nव्यायामादतिसङ्क्षोभादस्थ्नामतिविघट्टनात्। अस्थिवाहीनि दुष्यन्ति वातलानां च सेवनात्॥१७॥\nउत्पेषादत्यभिष्यन्दादभिघातात् प्रपीडनात्। मज्जवाहीनि दुष्यन्ति विरुद्धानां च सेवनात्॥१८॥\nअकालयोनिगमनान्निग्रहादतिमैथुनात्। शुक्रवाहीनि दुष्यन्ति शस्त्रक्षाराग्निभिस्तथा॥१९॥\nमूत्रितोदकभक्ष्यस्त्रीसेवनान्मूत्रनिग्रहात्। मूत्रवाहीनि दुष्यन्ति क्षीणस्याभिक्षतस्य च॥२०॥\nसन्धारणादत्यशनादजीर्णाध्यशनात्तथा। वर्चोवाहीनि दुष्यन्ति दुर्बलाग्नेः कृशस्य च॥२१॥\nव्यायामादतिसन्तापाच्छीतोष्णाक्रमसेवनात् । स्वेदवाहीनि दुष्यन्ति क्रोधशोकभयैस्तथा॥२२॥",
+      "transliteration": "bhavanti cātra-\nkṣayāt sandhāraṇādraukṣyādvyāyāmāt kṣudhitasya ca। prāṇavāhīni duṣyanti srōtāṁsyanyaiśca dāruṇaiḥ॥10॥\nauṣṇyādāmādbhayāt pānādatiśuṣkānnasēvanāt। ambuvāhīni duṣyanti tr̥ṣṇāyāścātipīḍanāt॥11॥\natimātrasya cākālē cāhitasya ca bhōjanāt। annavāhīni duṣyanti vaiguṇyāt pāvakasya ca॥12॥\nguruśītamatisnigdhamatimātraṁ samaśnatām। rasavāhīni duṣyanti cintyānāṁ cāticintanāt॥13॥\nvidāhīnyannapānāni snigdhōṣṇāni dravāṇi ca। raktavāhīni duṣyanti bhajatāṁ cātapānalau॥14॥\nabhiṣyandīni bhōjyāni sthūlāni ca gurūṇi ca। māṁsavāhīni duṣyanti bhuktvā ca svapatāṁ divā॥15॥\navyāyāmāddivāsvapnānmēdyānāṁ cātibhakṣaṇāt। mēdōvāhīni duṣyanti vāruṇyāścātisēvanāt॥16॥\nvyāyāmādatisaṅkṣōbhādasthnāmativighaṭṭanāt। asthivāhīni duṣyanti vātalānāṁ ca sēvanāt॥17॥\nutpēṣādatyabhiṣyandādabhighātāt prapīḍanāt। majjavāhīni duṣyanti viruddhānāṁ ca sēvanāt॥18॥\nakālayōnigamanānnigrahādatimaithunāt। śukravāhīni duṣyanti śastrakṣārāgnibhistathā॥19॥\nmūtritōdakabhakṣyastrīsēvanānmūtranigrahāt। mūtravāhīni duṣyanti kṣīṇasyābhikṣatasya ca॥20॥\nsandhāraṇādatyaśanādajīrṇādhyaśanāttathā। varcōvāhīni duṣyanti durbalāgnēḥ kr̥śasya ca॥21॥\nvyāyāmādatisantāpācchītōṣṇākramasēvanāt svēdavāhīni duṣyanti krōdhaśōkabhayaistathā॥22॥",
+      "transliteration_generated": false,
+      "english": "So, the verses:\nPranavaha srotamsi are affected due to wasting, suppression of urges, roughness, physical exercise during hunger and affection of other srotas.\nThe udakavah srotamsi are affected due to heat, ama, fear, excessive alcohol drinking, consumption of dry food and suppression of thirst.\nAnnavaha srotamsi are affected due to overeating, untimely eating, unwholesome food and derangement of digestive fire.\nThose who eat food that is heavy, cold, over-unctuous and in excessive quantity and perform excessive mental work suffer from disorders of rasa dhatuvaha srotas.\nThose who consume food and drinks which may cause a sensation of burning and those who consume unctuous, hot and liquid food and get exposed to Sun or fire, are afflicted by disorders of rakta dhatuvaha srotas.\nThose who consume lot of channel-blocking, bulky and heavy food and also sleep during the day suffer from disorders of mamsa dhatuvaha srotas.\nThe meda dhatuvaha srotas is afflicted due to lack of physical exercise, sleeping during the day, and excessive intake of fatty food and alcoholic drinks.\nThe asthi dhatuvaha srotamsi are affected due to excessive physical exercise, excessive jerks to the body, excessive rubbing of bones and constant use of vata-aggravating material.\nThe majja dhatuvaha srotamsi are afflicted due to crushing, excessive discharge, trauma, compression and repeated consumption of incompatible foods.\nShukra dhatuvaha srotamsi are affected due to sexual acts at inappropriate hours and through non-vaginal tract, suppression of discharge of semen, excessive coitus and faulty surgical procedures, or if kshara and agni karma procedures are administered for cauterization.\nThe mutravaha srotamsi are affected due to the consumption of water, food and coitus during the urge for micturition, suppression of the urge of micturition specially in persons who are suffering from wasting and trauma.\nPurishavaha srotas are afflicted due to suppression of urge of defecation, over eating, eating during indigestion, especially in persons with poor digestion and who are emaciated.\nSwedavaha srotas are affected due to excessive physical exercise, excessive heat, inappropriate use of hot and cold substances, or emotions such as anxiety, anger, grief and fear.",
+      "english_source": "carakaonline",
+      "english_alt": "The channels carrying the lifebreaths get vitiated as the result of wasting, suppression of the body-urges, dehydration, exercise done while hungry, starvation and other violations of the laws of health.\n\nThe channels carrying the aqueous element get vitiated as the result of heat, indigestion, fright, excessive drinking, eating of very dry foods and excessive thirst.\n\nThe alimentary canal gets vitiated as the result of over-eating, eating untimely or unwholesome meals and from impairment of the digestive fire.\n\nThe channels of assimilation or of the nutritional juice get vitiated in consequence of eating heavy, cold and very unctuous substances in immoderate quantities and by worrying over-much.\n\nThe channels carrying the blood get vitiated as the result of indulgence in foods and drinks that are irritant, unctuous, hot and liquid, aud of. excessive exposure to the heat of the sun and fire the fecal matter have undergone pathological changes.\n\nThe channels conveying the flesh-forming element get vitiated in consequence of taking deliquescent, large and heavy articles of diet and by sleeping in the day after meals.\n\nThe channels conveying the fat-forming element get vitiated in consequence of lack of exercise, sleeping in the day, excessive consumption of fats ana over-indulgence in Varuni wine.\n\nThe channels conveying the bone-forming element get vitiated as the result of over-exercise, concussion and violent flexions and from indulgence in Vata-promoting factors.\n\nThe channels carrying the marrow-forming element get vitiated in consequence of the crushing of bones, liquefaction, injuries and compression, and from indulgence in incompatible diet.\n\nThe channels conveying the semen get vitiated as the result of untimely coitus or unnatural sex-act, suppression of the sexual urge, excessive indulgence in the sex-act and from the effects of surgical instruments, alkali and heat.\n\nThe channels conveying the urine get vitiated from the drinking water and indulging in eatables and women while under the urge to urinate, from the retention of urine by one is emaciated or injured in the urinary passages.\n\nThe channels concerning the feces get vitiated by suppression of the urge for defecation, by eating in excess anu eating pre-digestion meals aud in one whose digestive power is weak or who is emaciated.\n\nThe channels conveying the sweat get vitiated by over-exercise, by excessive exposure to heat, by indiscriminate indulgence in cold and heat, and from auger grief and fear.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10-22"
+        ],
+        "wisdomlib": [
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 341
+    },
+    {
+      "passage_id": "vimanasthana_ch05_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "General etiology of vitiation",
+      "sanskrit": "आहारश्च विहारश्च यः स्याद्दोषगुणैः समः।\nधातुभिर्विगुणश्चापि स्रोतसां स प्रदूषकः॥२३॥",
+      "transliteration": "āhāraśca vihāraśca yaḥ syāddōṣaguṇaiḥ samaḥ।\ndhātubhirviguṇaścāpi srōtasāṁ sa pradūṣakaḥ॥23॥",
+      "transliteration_generated": false,
+      "english": "Diet and lifestyle that are suitable to dosha (similar in properties of dosha) and unsuitable to dhatu (dis-similar in properties of dhatu)in their properties cause morbidity in srotamsi.",
+      "english_source": "carakaonline",
+      "english_alt": "In general all food and activity that are promotive of the morbid tendencies of the humors and deleterious to the body-elements are vitiative of the body-channels.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.0,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "vimanasthana_ch05_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Four features of srotas morbidity",
+      "sanskrit": "अतिप्रवृत्तिः सङ्गो वा सिराणां ग्रन्थयोऽपि वा।\nविमार्गगमनं चापि स्रोतसां दुष्टिलक्षणम्॥२४॥",
+      "transliteration": "atipravr̥ttiḥ saṅgō vā sirāṇāṁ granthayō'pi vā।\nvimārgagamanaṁ cāpi srōtasāṁ duṣṭilakṣaṇam॥24॥",
+      "transliteration_generated": false,
+      "english": "Increased flow or obstruction or formation of nodules and flow of bodily fluids or contents in the wrong or opposite direction are the features of morbidity of srotas.",
+      "english_source": "carakaonline",
+      "english_alt": "The characteristics of the morbidity of the body-channels are the increase or decrease of the flow of their contents, knotted condition of the passages, or flow of their contents in abnormal channels.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "vimanasthana_ch05_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Characteristics of srotas",
+      "sanskrit": "स्वधातुसमवर्णानि वृत्तस्थूलान्यणूनि च।\nस्रोतांसि दीर्घाण्याकृत्या प्रतानसदृशानि च॥२५॥",
+      "transliteration": "svadhātusamavarṇāni vr̥ttasthūlānyaṇūni ca।\nsrōtāṁsi dīrghāṇyākr̥tyā pratānasadr̥śāni ca ॥25॥",
+      "transliteration_generated": false,
+      "english": "Srotamsi have color similar to those of the dhatu they carry and are tubular, large or small, long and tendril-like in shape.",
+      "english_source": "carakaonline",
+      "english_alt": "The body-channels when normal are in every case of the color of the element they carry, tubular, either large or minute, elongated or reticulated in appearance.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.31,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "vimanasthana_ch05_v026-028",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 28,
+      "verse_label": "26-28",
+      "section": "General principles of management",
+      "sanskrit": "प्राणोदकान्नवाहानां दुष्टानां श्वासिकी क्रिया। कार्या तृष्णोपशमनी तथैवामप्रदोषिकी॥२६॥\nविविधाशितपीतीये रसादीनां यदौषधम्। रसादिस्रोतसां कुर्यात्तद्यथास्वमुपक्रमम्॥२७॥\nमूत्रविट्स्वेदवाहानां चिकित्सा मौत्रकृच्छ्रिकी। तथाऽतिसारिकी कार्या तथा ज्वरचिकित्सिकी॥२८॥",
+      "transliteration": "prāṇōdakānnavāhānāṁ duṣṭānāṁ śvāsikī kriyā। kāryā tr̥ṣṇōpaśamanī tathaivāmapradōṣikī॥26॥\nvividhāśitapītīyē rasādīnāṁ yadauṣadham। rasādisrōtasāṁ kuryāttadyathāsvamupakramam॥27॥\nmūtraviṭsvēdavāhānāṁ cikitsā mautrakr̥cchrikī। tathā'tisārikī kāryā tathā jvaracikitsikī॥28॥",
+      "transliteration_generated": false,
+      "english": "The treatment of vitiated pranavaha, udakavaha and annavaha srotas are the same as those described for treating shwasa, trishna and amapradosha. In disorders of rasa dhatuvaha srotas, the treatment described in chapter on various foods and drinks(28th of Sutra Sthana) should be used in respective diseases. In the morbidities of mutravaha srotas, purishavaha srotas and swedavaha srotas, the treatment indicated should be the same as mentioned for dysuria, diarrhea and fever respectively.",
+      "english_source": "carakaonline",
+      "english_alt": "In the vitiated condition of the channels that carry the life-breaths, water and food, the line of treatment is, in due order, that indicated for diseases of the respiratory organs, disorders of thirst and chyme disorders.\n\nIn the vitiated condition of the channels that carry the other body-elements, the line of treatment is that laid down in the section on dietetics with reference to the body-elements themselves.\n\nAs regards the vitiated condition of the channels that convey the urine feces and sweat, the line of treatment is, in due order that indicated for dysuria, diarrhea and fever.\nHere are the recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26-28"
+        ],
+        "wisdomlib": [
+          "26",
+          "27",
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.23,
+      "notes": [],
+      "word_count": 72
+    },
+    {
+      "passage_id": "vimanasthana_ch05_v029-031",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 31,
+      "verse_label": "29-31",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकाः-\nत्रयोदशानां मूलानि स्रोतसां दुष्टिलक्षणम्। सामान्यं नामपर्यायाः कोपनानि परस्परम्॥२९॥\nदोषहेतुः पृथक्त्वेन भेषजोद्देश एव च। स्रोतोविमाने निर्दिष्टस्तथा चादौ विनिश्चयः॥३०॥\nकेवलं विदितं यस्य शरीरं सर्वभावतः। शारीराः सर्वरोगाश्च स कर्मसु न मुह्यति॥३१॥",
+      "transliteration": "tatra ślōkāḥ-\ntrayōdaśānāṁ mūlāni srōtasāṁ duṣṭilakṣaṇam। sāmānyaṁ nāmaparyāyāḥ kōpanāni parasparam॥29॥\ndōṣahētuḥ pr̥thaktvēna bhēṣajōddēśa ēva ca। srōtōvimānē nirdiṣṭastathā cādau viniścayaḥ॥30॥\nkēvalaṁ viditaṁ yasya śarīraṁ sarvabhāvataḥ। śārīrāḥ sarvarōgāśca sa karmasu na muhyati॥31॥",
+      "transliteration_generated": false,
+      "english": "To sum up the verses thus far, roots of the thirteen srotamsi, general symptoms of their vitiation, synonyms, morbidity of srotas and dhatu, etiological factors of the various afflictions and their treatment, and basic descriptions of the srotas are the subject of study in this chapter on srotas. One who knows the body from all aspects and also all the bodily diseases does not get confused when treating it.",
+      "english_source": "carakaonline",
+      "english_alt": "The zones of the thirteen main channels of the body; the general indication of their vitiation; their synonyms in the medical science, the manner in which the body-channels and body elements vitiate each other on contact.\n\nThe causes of vitiation in each case; the line of treatment in brief, as also at the outset, the truth concerning man as a conglomeration of channels-all this, is laid down in this chapter on Specific Determination of the Measure of the Systems of Circulation.\n\nHe, who understands the entire body in all its aspects and all the bodily disorders, is never confused in the matter of treatment.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29-31"
+        ],
+        "wisdomlib": [
+          "29",
+          "30",
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "23",
+          "note": "number out of sequence on the website; fitted between its neighbours"
+        }
+      ],
+      "word_count": 69
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "5",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते विमानस्थाने स्रोतोविमानं नाम पञ्चमोऽध्यायः॥५॥",
+      "english": "Thus ends the fifth chapter - on the specific features of the srotas - of the Vimana Sthana in the treatise composed by Agnivesha and redacted by Charak."
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "5",
+      "sanskrit": null,
+      "english": "Thus, in the section on Specific Determination of Measure in the treatise compiled by Agnivesha and revised by Caraka, the fifth chapter entitled \"The Specific Determination of the Measure of the Systems of Circulation (srotas-vimana)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 12,
+    "verses": 31,
+    "both_english": 12,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 12,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 1273,
+    "words_english_alt": 1677
+  }
+}

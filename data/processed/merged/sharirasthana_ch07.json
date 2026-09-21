@@ -1,0 +1,609 @@
+{
+  "sthana": "Sharirasthana",
+  "sthana_number": 4,
+  "chapter_number": 7,
+  "chapter_slug": "sharirasthana_ch07",
+  "chapter_title_english": "Numerological account of human body constituents",
+  "chapter_title_english_alt": "The Enumeration of the Parts of the Body (sharira-sankhya)",
+  "chapter_title_sanskrit": "Sharira Sankhya Sharira Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Sharira_Sankhya_Sharira_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083008.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The Enumeration of the Parts of the Body (sharira-sankhya)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083008.html",
+        "verses": 23
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sharirasthana_ch07_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः शरीरसङ्ख्याशारीरं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ śarīrasaṅkhyāśārīraṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Sharira Sankhya Sharira\" (Numerological account of human body constituents). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled, 'The Enumeration of the Parts of the Body [i.e., sharira-sankhya]' in the Section on Human Embodiment.\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.56,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Agnivesha's questions on the human anatomy",
+      "sanskrit": "शरीरसङ्ख्यामवयवशःकृत्स्नंशरीरंप्रविभज्य सर्वशरीरसङ्ख्यानप्रमाणज्ञानहेतोर्भगवन्तमात्रेयमग्निवेशः पप्रच्छ॥३॥",
+      "transliteration": "śarīrasaṅkhyāmavayavaśaḥkr̥tsnaṁśarīraṁ pravibhajyasarvaśarīrasaṅkhyānapramāṇajñānahētōrbhagavantamātrēyamagnivēśaḥ papraccha॥3॥",
+      "transliteration_generated": false,
+      "english": "Agnivesha asked a question to Lord Atreya, for the sake of gaining knowledge on the human body's organisation into divisions, subdivisions, structures and organs, so that one can understand the number and magnitude of the organs and structures.",
+      "english_source": "carakaonline",
+      "english_alt": "With the object of learning the enumeration and measurement of the whole body divided according to the various constituents of the body [sharira], Agnivesha questioned the teacher concerning anatomy. To him the worshipful Atreya replied:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v004-004",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_label": "4",
+      "section": "Six layers of skin",
+      "sanskrit": "तमुवाच भगवानात्रेयः- शृणु मत्तोऽग्निवेश! सर्वशरीरमाचक्षाणस्य यथा प्रश्नमेकमना यथावत्\nशरीरे षट् त्वचः; तद्यथा- उदकधरा त्वग्बाह्या, द्वितीया त्वसृग्धरा, तृतीया सिध्मकिलाससम्भवाधिष्ठाना, चतुर्थीदद्रूकुष्ठसम्भवाधिष्ठाना, पञ्चमी त्वलजीविद्रधिसम्भवाधिष्ठाना, षष्ठी तु यस्यां छिन्नायां ताम्यत्यन्ध इव च तमः प्रविशतियां चाप्यधिष्ठायारूंषि जायन्ते पर्वसु कृष्णरक्तानि स्थूलमूलानि दुश्चिकित्स्यतमानि च; इति षट् त्वच:;\nएताः षडङ्गं शरीरमवतत्य तिष्ठन्ति॥४॥",
+      "transliteration": "tamuvāca bhagavānātrēyaḥ- śr̥ṇu mattō'gnivēśa! sarvaśarīramācakṣāṇasya yathā praśnamēkamanāyathāvat।\nśarīrē ṣaṭ tvacaḥ; tadyathā- udakadharā tvagbāhyā, dvitīyā tvasr̥gdharā, tr̥tīyāsidhmakilāsasambhavādhiṣṭhānā, caturthī dadrūkuṣṭhasambhavādhiṣṭhānā, pañcamītvalajīvidradhisambhavādhiṣṭhānā, ṣaṣṭhī tu yasyāṁ chinnāyāṁ tāmyatyandha iva ca tamaḥ praviśati yāṁcāpyadhiṣṭhāyārūṁṣi jāyantē parvasu kr̥ṣṇaraktāni sthūlamūlāni duścikitsyatamāni ca; iti ṣaṭ tvacaḥ।\nētāḥ ṣaḍaṅgaṁ śarīramavatatya tiṣṭhanti॥4॥",
+      "transliteration_generated": false,
+      "english": "Lord Atreya replied, \"Agnivesha! As you have asked, I am clearly describing the details of the whole body. You may want to focus on these. To start with, there are six layers of skin, i.e.\nUdakadhara, the outermost layer, this specially holds water.\nSecond is asragdhara, which holds blood.\nThird is seat of sidhma (fungal infection like ptyriasis versicolor) and kilas (vitiligo), a type of kushtha (skin diseases)\nFourth is that from which dadru (ring worm infestation) and kushtha originate.\nFifth is that in which alaji (dermoid cyst) and vidradhi(abscess) are formed, and\nSixth is that which causes severe pain when it is cut, and the person feels like he is sinking in dark. Ulcers are caused in this layer and red-and-black colored boils with hard roots are caused at the unions of the structures (connective tissues), which are very difficult to treat.\nThese six layers of skin cover up the underlying shadanga sharira (body of six divisions).",
+      "english_source": "carakaonline",
+      "english_alt": "\"Learn from me with one-mindedness, O, Agnivesa! as O describe accurately, the entire anatomy of the human body.\n\nThere are six layers of skin in the body. These are as follows-the first is the external one or epidermis. The second is the Asrigdhara [asṛgdharā] which holds the capillary vessels. The third is the layer which is the seat of Sidhma dermatosis and leprous lesions. The fourth is the seat of ringworm and other similar types of dermatosis. The fifth is the seat of dry gangrene and abscesses. The sixth is that layer of skin which on being excised, one suffers violent shock and falls into a swoon and which is the seat of boils extending to the joints, dark-red in color, thick-rooted and most difficult of treatment These are the six layers of skin that cover the entire body comprising its six parts.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4"
+        ],
+        "wisdomlib": [
+          "4-1",
+          "4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 158
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Subdivisions of body",
+      "sanskrit": "तत्रायं शरीरस्याङ्गविभागः; तद्यथा- द्वौ बाहू, द्वे सक्थिनी, शिरोग्रीवम्, अन्तराधिः, इति षडङ्गमङ्गम्॥५॥",
+      "transliteration": "tatrāyaṁ śarīrasyāṅgavibhāgaḥ; tadyathā- dvau bāhū, dvē sakthinī, śirōgrīvam, antarādhiḥ, itiṣaḍaṅgamaṅgam॥5॥",
+      "transliteration_generated": false,
+      "english": "The body can be divided into six divisions (shadanga sharira), i.e., two upper limbs (bahu), two lower limbs (sakthi), head and the neck (shira and griva), and the torso (antaradhi).",
+      "english_source": "carakaonline",
+      "english_alt": "The body [sharira] consists of the following parts:-the two arms, the two legs, the head and neck, and the trunk. These make up the hexa-partite body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 30
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Number of bones",
+      "sanskrit": "त्रीणि सषष्टीनि शतान्यस्थ्नां सह दन्तोलूखलनखेन । तद्यथा-द्वात्रिंशद्दन्ताः, द्वात्रिंशद्दन्तोलूखलानि, विंशतिर्नखाः, षष्टिः पाणिपादाङ्गुल्यस्थीनि, विंशतिःपाणिपादशलाकाः, चत्वारि पाणिपादशलाकाधिष्ठानानि, द्वे पार्ष्ण्योरस्थिनी, चत्वारः पादयोर्गुल्फाः, द्वौ मणिकौ हस्तयोः, चत्वार्यरत्न्योरस्थीनि, चत्वारि जङ्घयोः, द्वे जानुनी, द्वे जानुकपालिके, द्वावूरुनलकौ, द्वौ बाहुनलकौ, द्वावंसौ,द्वे अंसफलके, द्वावक्षकौ, एकं जत्रु, द्वे तालुके, द्वे श्रोणिफलके, एकं भगास्थि, पञ्चचत्वारिंशत् पृष्ठगतान्यस्थीनि,पञ्चदश ग्रीवायां, चतुर्दशोरसि, द्वयोः पार्श्वयोश्चतुर्विंशतिः पर्शुकाः, तावन्ति स्थालकानि, तावन्ति चैव स्थालकार्बुदानि, एकंहन्वस्थि, द्वे हनुमूलबन्धने, एकास्थि नासिकागण्डकूटललाटं, द्वौ शङ्खौ, चत्वारि शिरःकपालानीति; एवं त्रीणि सषष्टीनिशतान्यस्थ्नां सह दन्तोलूखलनखेनेति॥६॥",
+      "transliteration": "trīṇi saṣaṣṭīni śatānyasthnāṁ saha dantōlūkhalanakhēna ।\ntadyathā- dvātriṁśaddantāḥ, dvātriṁśaddantōlūkhalāni, viṁśatirnakhāḥ, ṣaṣṭiḥ pāṇipādāṅgulyasthīni,viṁśatiḥ pāṇipādaśalākāḥ, catvāri pāṇipādaśalākādhiṣṭhānāni, dvē pārṣṇyōrasthinī, catvāraḥpādayōrgulphāḥ, dvau maṇikau hastayōḥ, catvāryaratnyōrasthīni, catvāri jaṅghayōḥ, dvē jānunī, dvējānukapālikē, dvāvūrunalakau, dvau bāhunalakau, dvāvaṁsau, dvē aṁsaphalakē, dvāvakṣakau, ēkaṁjatru, dvē tālukē, dvē śrōṇiphalakē, ēkaṁ bhagāsthi, pañcacatvāriṁśat pr̥ṣṭhagatānyasthīni, pañcadaśagrīvāyāṁ, caturdaśōrasi, dvayōḥ pārśvayōścaturviṁśatiḥ parśukāḥ, tāvanti sthālakāni, tāvanti caivasthālakārbudāni, ēkaṁ hanvasthi, dvē hanumūlabandhanē, ēkāsthi nāsikāgaṇḍakūṭalalāṭaṁ, dvauśaṅkhau, catvāri śiraḥkapālānīti; ēvaṁ trīṇi saṣaṣṭīni śatānyasthnāṁ saha dantōlūkhalanakhēnēti॥6॥",
+      "transliteration_generated": false,
+      "english": "Including teeth, teeth sockets and the nails, the human bones are 360 in number. A breakdown of this number is as follows:\nTeeth (danta) are 32, teeth sockets (danta udukhal) are 32\nNails (nakha) are 20\nBones of fingers (angulyasthi) in upper and lower limb are 60\nMetacarpals and metatarsals (shalakasthi) are 20\nDistal carpal and distal tarsals (shalakashraya) are 4\nCalcaneus (parshni) are 2\nAnkle bones/talus and navicular (gulphasthi) are 4\nProximal carpal bones (manikasthi) in the hands are 2\nForearm bones (aratni) are 4\nLeg bones (janghasthi) are 4\nKnee bones (janvasthi) are 2\nPatella (janukapal) are 2\nFemur (urunalaka) are 2\nHumerus (bahunalaka) are 2\nClavicle (ansasthi) are 2\nScapula (ansaphalakasthi) are 2\nClavicular articular disc (akshakasthi) are 2\nXiphisternum (jatru) is 1\nPalatines (talvasthi) are 2\nIlium (shroniphalaka) are 2\nPubis (bhagasthi) is 1\nBones of the back (prashthagata asthi) are 45\nBones of the neck (grivagat asthi) are 15\nBones of the chest (uroasthi) are 14\nBoth sides ribs (parshuka) are 24\nBoth sides rib sockets (parshukasthalaka) are 24\nBoth sides rib tubercles (parshukarbuda) are 24\nMandible (hanvasthi) is 1\nMandibular articular disc (hanumoolabandhanasthi) are 2\nNasal (nasikasthi) is 1\nZygomatic (gandakutasthi) is 1\nFrontal (lalatasthi) is 1\nTemporal (shamkhasthi) are 2 and\nSkull bones (shirakapalasthi) are 4.",
+      "english_source": "carakaonline",
+      "english_alt": "Inclusive of the teeth and nails, it has three hundred and sixty bones. These are-(1) Thirty-two teeth, (2) thirty-two sockets of the teeth. (3) twenty nails, (4} sixty phalanges in the hands and feet, (5) twenty long bones of the hands and feet, (6) four bases of the long bones, (7) two heels, (8) four ankle-bones of the two feet, (9) two wrist-bones of the two hands, (10) four bones of the two fore-arms, (11) four bones of the two legs, (12) two knees, (13) two knee-caps, (14) two hollow bones of the two thighs, (15) two hollow bones of the two arms, (16a) two shoulders, (16b) two shoulder blades, (17) two collar-bones, (18) one wind-pipe, (19) two palatal cavities, (20) two hip blades, (21) one pubic bone, (22) forty-five back-bones, (23) fifteen bones of the neck, (24) fourteen bones of the breast, (25a) twenty-four ribs in the two sides, (25b) twenty-four sockets of the ribs, (25c) twenty-four tubercles fitting into the sockets, (26) one (lower) jaw-bone of the chin, (27) two basal-tie bones of the (lower) jaw, (28) one bone constituting the nose, prominences of the cheeks and brows, (29) two temples (30) four cranial pan-shaped bones. These are the three hundred and sixty bones Inclusive of the teeth, sockets of teeth and nails.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 213
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Five indriyadhishthana, five buddhindriya and five karmendriya",
+      "sanskrit": "पञ्चेन्द्रियाधिष्ठानानि; तद्यथा- त्वग्, जिह्वा, नासिका, अक्षिणी, कर्णौ च।\nपञ्च बुद्धीन्द्रियाणि; तद्यथा- स्पर्शनं, रसनं, घ्राणं, दर्शनं, श्रोत्रमिति।\nपञ्च कर्मेन्द्रियाणि; तद्यथा- हस्तौ, पादौ, पायुः, उपस्थः, जिह्वा चेति॥७॥",
+      "transliteration": "pañcēndriyādhiṣṭhānāni; tadyathā- tvag, jihvā, nāsikā, akṣiṇī, karṇau ca।\npañca buddhīndriyāṇi; tadyathā- sparśanaṁ, rasanaṁ, ghrāṇaṁ, darśanaṁ, śrōtramiti।\npañca karmēndriyāṇi; tadyathā- hastau, pādau, pāyuḥ, upasthaḥ, jihvā cēti॥7॥",
+      "transliteration_generated": false,
+      "english": "Five indriyadhishthana (seats of indriya) are skin (twacha), tongue (jihva), nose (nasika), eyes (netra) and ears (karna).\nFive buddhindriya (senses) are touch (sparshana), taste (rasana), smell (ghrana), vision (darshana) and hearing (shrotra).\nFive karmendriya (motor organs) are hands (hasta), feet (pada), anus (payu), penis (upastha) and tongue (jihva).",
+      "english_source": "carakaonline",
+      "english_alt": "There are five seats of the sense organs. They are skin, the tongue, the nose, eyes and ears. There are five cognitive senses. They are the faculties of touch, taste, smell, sight and hearing. There are five conative senses. They are the hands, the feet, the rectum, the sex-organ and the tongue.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 48
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Seat of chetana (consciousness)",
+      "sanskrit": "हृदयं चेतनाधिष्ठानमेकम्॥८॥",
+      "transliteration": "hr̥dayaṁ cētanādhiṣṭhānamēkam॥8॥",
+      "transliteration_generated": false,
+      "english": "Hridaya (heart) alone is the seat of chetana, or consciousness.",
+      "english_source": "carakaonline",
+      "english_alt": "There is but a single Scat of consciousness viz., the heart.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 10
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Ten vital seats",
+      "sanskrit": "दश प्राणायतनानि; तद्यथा- मूर्धा, कण्ठः, हृदयं, नाभिः, गुदं, बस्तिः, ओजः, शुक्रं, शोणितं, मांसमिति।\nतेषु षट् पूर्वाणि मर्मसङ्ख्यातानि॥९॥",
+      "transliteration": "daśa prāṇāyatanāni; tadyathā-mūrdhā, kaṇṭhaḥ, hr̥dayaṁ, nābhiḥ, gudaṁ, bastiḥ, ōjaḥ, śukraṁ, śōṇitaṁ,māṁsamiti।\ntēṣu ṣaṭ pūrvāṇi marmasaṅkhyātāni॥9॥",
+      "transliteration_generated": false,
+      "english": "There are ten pranayatana in the body, i.e. murdha (head), kantha (throat), hridaya (heart), nabhi (umbilicus), guda (anus), basti (urinary bladder), ojas (essence of vitality), shukra (semen, ovum), shonita (blood), and mamsa (muscle tissue). Of these, the first six are the marmas.\nCross-reference: In Dashapranayataneeya Adhyaya, Shankha (the temples) are listed instead of nabhi and mamsa.[Cha.Sa.Sutra Sthana 29/3-4]",
+      "english_source": "carakaonline",
+      "english_alt": "The resorts of life are ten. They are the head, the throat, the heart, the umbilicus, the rectum the bladder, the vital essence, the semen, the blood and the flesh. Of these ten, the first six are considered to be vital organs.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 58
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v010-010",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 10,
+      "verse_label": "10",
+      "section": "Koshthanga",
+      "sanskrit": "पञ्चदश कोष्ठाङ्गानि; तद्यथा- नाभिश्च, हृदयं च, क्लोम च, यकृच्च, प्लीहा च, वृक्कौ च, बस्तिश्च, पुरीषाधारश्च,आमाशयश्च, पक्वाशयश्च, उत्तरगुदं च, अधरगुदं च, क्षुद्रान्त्रं च, स्थूलान्त्रं च, वपावहनं चेति॥१०॥",
+      "transliteration": "pañcadaśa kōṣṭhāṅgāni; tadyathā-nābhiśca, hr̥dayaṁ ca, klōma ca, yakr̥cca, plīhā ca, vr̥kkau ca, bastiśca,purīṣādhāraśca, āmāśayaśca, pakvāśayaśca, uttaragudaṁ ca, adharagudaṁ ca, kṣudrāntraṁ ca,sthūlāntraṁ ca, vapāvahanaṁ cēti॥10॥",
+      "transliteration_generated": false,
+      "english": "There are fifteen koshthangas, i.e. nabhi (umbilicus, mesentery), hridaya (heart), kloma (pancreas), yakrita (liver), pleeha (spleen), vrikka ( two kidneys), basti (urinary bladder), purishadhara (sigmoid colon), amashaya (stomach), pakvashaya (cecum), uttaraguda (rectum), adharaguda (anus), kshudrantra (small intestine), sthulantra (large intestine), and vapavahana (omentum).",
+      "english_source": "carakaonline",
+      "english_alt": "The parts of the alimentary tract are fifteen They are the umbilicus, the heart, the Kloman, the liver, the spleen, the two kidneys, the bladder, the pelvic colon, the stomach, the colon, the rectum, the anus, the small intestine, the large intestine and the omentum.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10"
+        ],
+        "wisdomlib": [
+          "10"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.56,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v011-011",
+      "pada": null,
+      "verse_start": 11,
+      "verse_end": 11,
+      "verse_label": "11",
+      "section": "Pratyanga varnana",
+      "sanskrit": "षट्पञ्चाशत् प्रत्यङ्गानि षट्स्वङ्गेषूपनिबद्धानि, यान्यपरिसङ्ख्यातानि पूर्वमङ्गेषु परिसङ्ख्यायमानेषु, तान्यन्यैःपर्यायैरिह प्रकाश्यानि भवन्ति।\nतद्यथा- द्वे जङ्घापिण्डिके, द्वे ऊरुपिण्डिके, द्वौ स्फिचौ, द्वौ वृषणौ, एकं शेफः, द्वे उखे, द्वौ वङ्क्षणौ, द्वौ कुकुन्दरौ, एकंबस्तिशीर्षम्, एकमुदरं, द्वौ स्तनौ, द्वौ श्लेष्मभुवौ, द्वे बाहुपिण्डिके, चिबुकमेकं, द्वावोष्ठौ, द्वे सृक्कण्यौ, द्वौदन्तवेष्टकौ, एकं तालु, एका गलशुण्डिका, द्वे उपजिह्विके, एका गोजिह्विका, द्वौ गण्डौ, द्वे कर्णशष्कुलिके, द्वौ कर्णपुत्रकौ,द्वे अक्षिकूटे, चत्वार्यक्षिवर्त्मानि, द्वे अक्षिकनीनिके, द्वे भ्रुवौ, एकाऽवटुः, चत्वारि पाणिपादहृदयानि॥११॥",
+      "transliteration": "ṣaṭpañcāśat pratyaṅgāni ṣaṭsvaṅgēṣūpanibaddhāni, yānyaparisaṅkhyātāni pūrvamaṅgēṣuparisaṅkhyāyamānēṣu, tānyanyaiḥ paryāyairiha prakāśyāni bhavanti।\ntadyathā- dvē jaṅghāpiṇḍikē, dvē ūrupiṇḍikē, dvau sphicau, dvau vr̥ṣaṇau, ēkaṁ śēphaḥ, dvē ukhē, dvauvaṅkṣaṇau, dvau kukundarau, ēkaṁ bastiśīrṣam, ēkamudaraṁ, dvau stanau, dvau ślēṣmabhuvau, dvēbāhupiṇḍikē, cibukamēkaṁ, dvāvōṣṭhau, dvē sr̥kkaṇyau, dvau dantavēṣṭakau, ēkaṁ tālu, ēkā galaśuṇḍikā,dvē upajihvikē, ēkā gōjihvikā, dvau gaṇḍau, dvē karṇaśaṣkulikē, dvau karṇaputrakau, dvē akṣikūṭē,catvāryakṣivartmāni, dvē akṣikanīnikē, dvē bhruvau, ēkā'vaṭuḥ, catvāri pāṇipādahr̥dayāni॥11॥",
+      "transliteration_generated": false,
+      "english": "The shadanga sharira could be divided further into fifty-six pratyangas (subdivisions). These include constituents or structures that were not described earlier. The fifty-six pratyangas include\nTwo janghanapindaka (calf regions),\nTwo urupindaka (thigh regions),\nTwo sphik (gluteal regions),\nTwo vrishana (testicles),\nOne shepha (penis),\nTwo ukha (axillae),\nTwo vankshana (inguinal regions),\nTwo kukundara (ischial regions),\nOne bastishirsha (mons pubis),\nOne udara (abdomen),\nTwo stana (breasts),\nTwo sleshmabhuvou (thoracobrachial regions),\nTwo bahupindaka (forearms),\nOne chibuka (chin),\nTwo oshtha (lips),\nTwo srakkani (margins of lips),\nTwo dantaveshtaka (gums),\nOne talu (palate),\nOne galashundika (uvula),\nTwo upajihvika (Tonsils),\nOne gojihvika (glottis),\nTwo ganda (cheek regions),\nTwo karnashashkuli (auricles of ear),\nTwo karnaputraka (tregus),\nTwo akshikuta (orbits),\nFour akshivartma (eye lids),\nTwo akshikaninika (pupils),\nTwo bhruva (eye brows),\nOne avatu (nucha),\nFour panipadahridaya (two palmar heart and two plantar hearts).",
+      "english_source": "carakaonline",
+      "english_alt": "There are fifty-six subsidiary members attached to the six main members of the body [sharira]. These have not been enumerated in the foregoing description of limbs. They will be described according to a different method of classification.\n\nThey are:-two calves, two thigh musculatures, two buttocks, two testes, one phallus, two axilla, two groins, two flanks, one pelvis, one belly, two breasts, two shoulders, two arm musculatures, one chin, two lips, two corners of the mouth, two gums, one palate, one uvula, two tonsils, one tongue, two cheeks, two pinnae of the ears (hollow part of the external ear), two ears, two orbits of the eye, tragus and antitragus, four eyelids, two pupils of the eye, two eyebrows, one nape, two palms and two soles.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "11"
+        ],
+        "wisdomlib": [
+          "11-1",
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 135
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "External orifice of the body",
+      "sanskrit": "नव महन्ति छिद्राणि- सप्त शिरसि, द्वे चाधः॥१२॥",
+      "transliteration": "nava mahanti chidrāṇi- sapta śirasi, dvē cādhaḥ॥12॥",
+      "transliteration_generated": false,
+      "english": "There are nine major orifices or openings in the body, seven of which are located in the head region (two ocular, two nasal, two auditory and one oral) and two in the lower part of the body (one anal and one urethral).",
+      "english_source": "carakaonline",
+      "english_alt": "Nine major orifices:-seven in the head and two in the lower part of the trunk.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.6,
+      "notes": [],
+      "word_count": 42
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v013-013",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 13,
+      "verse_label": "13",
+      "section": "Pratyaksha sharira",
+      "sanskrit": "एतावद्दृश्यं शक्यमपि निर्देष्टुम्॥१३॥",
+      "transliteration": "ētāvaddr̥śyaṁ śakyamapi nirdēṣṭum॥13॥",
+      "transliteration_generated": false,
+      "english": "As apparent (from skin to palm of the hands and soles of the feet), this is the only demonstrable topographical anatomy (pratyaksha sharira) which can be visualized by the normal eyes, and counted with certainty.",
+      "english_source": "carakaonline",
+      "english_alt": "So much is perceptible and easy of description.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13"
+        ],
+        "wisdomlib": [
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v014-014",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_label": "14",
+      "section": "Rationally computable shira, dhamani, snayu, etc.",
+      "sanskrit": "अनिर्देश्यमतः परं तर्क्यमेव।\nतद्यथा- नव स्नायुशतानि, सप्त सिराशतानि, द्वे धमनीशते, चत्वारि पेशीशतानि, सप्तोत्तरं मर्मशतं, द्वे सन्धिशते,एकोनत्रिंशत्सहस्राणि नव च शतानि षट्पञ्चाशत्कानि सिराधमनीनामणुशः प्रविभज्यमानानां मुखाग्रपरिमाणं, तावन्ति चैवकेशश्मश्रुलोमानीति।\nएतद्यथावत्सङ्ख्यातं त्वक्प्रभृति दृश्यं, तर्क्यमतः परम्।\nएतदुभयमपि न विकल्पते, प्रकृतिभावाच्छरीरस्य॥१४॥",
+      "transliteration": "anirdēśyamataḥ paraṁ tarkyamēva।\ntadyathā- nava snāyuśatāni, sapta sirāśatāni, dvē dhamanīśatē, catvāri pēśīśatāni, saptōttaraṁmarmaśataṁ, dvē sandhiśatē, ēkōnatriṁśatsahasrāṇi nava ca śatāni ṣaṭpañcāśatkānisirādhamanīnāmaṇuśaḥ pravibhajyamānānāṁ mukhāgraparimāṇaṁ, tāvanti caiva kēśaśmaśrulōmānīti।\nētadyathāvatsaṅkhyātaṁ tvakprabhr̥ti dr̥śyaṁ, tarkyamataḥ param।\nētadubhayamapi na vikalpatē, prakr̥tibhāvāccharīrasya॥14॥",
+      "transliteration_generated": false,
+      "english": "Starting this verse, the given anatomical descriptions will only be based on logic and reasoning, as the fixity of the count of the \"rationally computable\" constituents of the body is not possible. These include tissues like ligaments, muscles, veins and arteries. For example, the estimated count of snayu (ligaments) in this text has been put at 900, shira (veins) at 700, dhamani (arteries) at 200, peshi (muscles) at 400, marmas (vital parts) at 107, sandhi (joints) at 200, shira dhamani anuroopmukh (capillaries) at 29,956 and the same count (29,956) has been put for the number of kesh (hair), smashru (beard) and loma (body hair). Thus, an attempt has been made to enumerate all visible structures within the body - from the skin to the limbs down to all the \"rationally computable\" (anumangamya) structures. As described, these two types (drashya and tarkamat) of numbers do not change in status until an anomaly occurs.",
+      "english_source": "carakaonline",
+      "english_alt": "Beyond this what is not demonstrated here is to be inferred. Thus, for instance, there are 900 sinews in the body, 700 vessels, 200 arteries, 400 muscles. 107 vital parts, 200 joints, 29956 terminal ramifications of the arteries and capillaries; and the same number (29956) of hairs of the head, beard and body. Thus, the body-parts which have been described here correctly are visible as far as the skin; parts interior to the skin are to be only inferred. Both classes of body-parts (those which are visible and those which are established by inference) co not reveal individual variation so long as the body remains normal.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14"
+        ],
+        "wisdomlib": [
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 152
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Anjali pramana (quantum of rasadi dhatu)",
+      "sanskrit": "यत्त्वञ्जलिसङ्ख्येयं तदुपदेक्ष्यामः; तत् परं प्रमाणमभिज्ञेयं, तच्च वृद्धिह्रासयोगि, तर्क्यमेव।\nतद्यथा- दशोदकस्याञ्जलयः शरीरे स्वेनाञ्जलिप्रमाणेन, यत्तु प्रच्यवमानं पुरीषमनुबध्नात्यतियोगेन तथा मूत्रं रुधिरमन्यांश्चशरीरधातून्, यत्तु सर्वशरीरचरं बाह्या त्वग्बिभर्ति, यत्तु त्वगन्तरे व्रणगतं लसीकाशब्दं लभते, यच्चोष्मणाऽनुबद्धं लोमकूपेभ्योनिष्पतत् स्वेदशब्दमवाप्नोति, तदुदकं दशाञ्जलिप्रमाणं; नवाञ्जलयः पूर्वस्याहारपरिणामधातोः, यं 'रस' इत्याचक्षते; अष्टौशोणितस्य, सप्त पुरीषस्य, षट् श्लेष्मणः, पञ्च पित्तस्य, चत्वारो मूत्रस्य, त्रयो वसायाः, द्वौ मेदसः, एको मज्जायाः,मस्तिष्कस्यार्धाञ्जलिः, शुक्रस्य तावदेव प्रमाणं, तावदेव श्लैष्मिकस्यौजस इति। एतच्छरीरतत्त्वमुक्तम्॥१५॥",
+      "transliteration": "yattvañjalisaṅkhyēyaṁ tadupadēkṣyāmaḥ; tat paraṁ pramāṇamabhijñēyaṁ, tacca vr̥ddhihrāsayōgi,tarkyamēva।\ntadyathā- daśōdakasyāñjalayaḥ śarīrē svēnāñjalipramāṇēna, yattu pracyavamānaṁpurīṣamanubadhnātyatiyōgēna tathā mūtraṁ rudhiramanyāṁśca śarīradhātūn, yattu sarvaśarīracaraṁbāhyā tvagbibharti, yattu tvagantarē vraṇagataṁ lasīkāśabdaṁ labhatē, yaccōṣmaṇā'nubaddhaṁlōmakūpēbhyō niṣpatat svēdaśabdamavāpnōti, tadudakaṁ daśāñjalipramāṇaṁ; navāñjalayaḥpūrvasyāhārapariṇāmadhātōḥ, yaṁ 'rasa' ityācakṣatē; aṣṭau śōṇitasya, sapta purīṣasya, ṣaṭ ślēṣmaṇaḥ,pañca pittasya, catvārō mūtrasya, trayō vasāyāḥ, dvau mēdasaḥ, ēkō majjāyāḥ, mastiṣkasyārdhāñjaliḥ,śukrasya tāvadēva pramāṇaṁ, tāvadēva ślaiṣmikasyaujasa iti।\nētaccharīratattvamuktam॥15॥",
+      "transliteration_generated": false,
+      "english": "Now we will describe the anjali pramana (literally, measurable by joining both palms. The quantity in it is anjali of one's hand) by which bodily constituents or rasadi dhatu, could be quantified in our body. The quantity of dhatus given here are the maximum quantity of respective constituents in the body and it may increase or decrease. Their variability could be measured logically. Water within a body is equal to ten anjalis of the person. The elimination of water in feces and sweat is (because of) excess quantity of water. Similarly, water is present in a specific proportion in urine, blood and other dhatus in the body. Jala within the whole body is stored in the external layer of the twacha (udakadhara). Water designated as lasika, in the condition of a wound in the skin, is excreted through the hair pockets (sweat glands) as sweda (sweat). The quantum of water is equal to ten anjalis. After the digestion of food, rasa (or rasa dhatu) is equal to nine anjalis, rakta (blood) is eight anjalis, seven anjalis is purisha (feces), six anjalis is shleshma, five anjalis is pitta, four anjalis is mutra, three anjalis is vasa, two anjalis is meda, one anjali is majja, half anjali is mastishka, half anjali is shukra and half anjali is slaeshmic ojas. This concludes the measurement of body constituents.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now describe those substances in the body [sharira] which are measured in \"Anjalis\" [añjalis] (a measure formed by joining both hands in the manner of a cup). The measures here laid down relate to the ideal standard. These measures accordingly admit of increase and decrease; these, too, are to be only inferred. Thus, the measure of the aqueous element in the body is ten Anjalis measured with one's own hands This aqueous element is distributed in various ways; thus firstly it is found in association with fecal matter that is being excessively eliminated as also with urine, blood and other elements of the body; secondly, it is found all over the surface of the body, its seat being the external skin; thirdly, it is found below the skin as in an abscess, when it is given the name of lymph; and fourthly, it is found exuding from the hair-follicles driven by the body-heat, when it takes on the name of 'perspiration'; all these kinds of the aqueous element are of the measures of the Anjalis. There are nine Anjalis of the first metabolic product of the inges ed food, which is spoken of as 'the body-nutrient fluid.' There are eight Anjalis of the blood; seven of fecal matter; six of mucus-secretion; five of bile; four of urine; three of flesh-marrow; two of fat; one of bone-marrow; half an Anjali of cerebrospinal fluid; the same measure of seminal fluid and the same measure also of the vital essence. Thus we have set forth the basic factors concerning the body [sharira].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 224
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "Panchamahabhautic (basic elemental) consideration of the body constituents",
+      "sanskrit": "तत्र यद्विशेषतः स्थूलं स्थिरं मूर्तिमद्गुरुखरकठिनमङ्गं नखास्थिदन्तमांसचर्मवर्चःकेशश्मश्रुलोमकण्डरादि तत् पार्थिवं गन्धोघ्राणं च; यद्द्रवसरमन्दस्निग्धमृदुपिच्छिलं रसरुधिरवसाकफपित्तमूत्रस्वेदादि तदाप्यं रसो रसनं च; यत् पित्तमूष्मा च यो या चभाः शरीरे तत् सर्वमाग्नेयं रूपं दर्शनं च; यदुच्छ्वासप्रश्वासोन्मेषनिमेषाकुञ्चनप्रसारणगमनप्रेरणधारणादि तद्वायवीयं स्पर्शःस्पर्शनं च; यद्विविक्तं यदुच्यते महान्ति चाणूनि स्रोतांसि तदान्तरीक्षं शब्दः श्रोत्रं च; यत् प्रयोक्तृ तत् प्रधानं बुद्धिर्मनश्च।\nइति शरीरावयवसङ्ख्या यथास्थूलभेदेनावयवानां निर्दिष्टा॥१६॥",
+      "transliteration": "tatrayadviśēṣataḥsthūlaṁsthiraṁ mūrtimadgurukharakaṭhinamaṅgaṁnakhāsthidantamāṁsacarmavarcaḥkēśaśmaśrulōmakaṇḍarādi tat pārthivaṁ gandhō ghrāṇaṁ ca;yaddravasaramandasnigdhamr̥dupicchilaṁ rasarudhiravasākaphapittamūtrasvēdādi tadāpyaṁ rasōrasanaṁ ca; yat pittamūṣmā ca yō yā ca bhāḥ śarīrē tat sarvamāgnēyaṁ rūpaṁ darśanaṁ ca;yaducchvāsapraśvāsōnmēṣanimēṣākuñcanaprasāraṇagamanaprēraṇadhāraṇādi tadvāyavīyaṁ sparśaḥsparśanaṁ ca; yadviviktaṁ yaducyatē mahānti cāṇūni srōtāṁsi tadāntarīkṣaṁ śabdaḥ śrōtraṁ ca; yatprayōktr̥ tat pradhānaṁ buddhirmanaśca।\niti śarīrāvayavasaṅkhyā yathāsthūlabhēdēnāvayavānāṁ nirdiṣṭā॥16॥",
+      "transliteration_generated": false,
+      "english": "Specific expressions, structures, and organs of the body could be attributed to specific fundamental elements (mahabhutas) that they are made up of and, thus, display the properties of those elements. This verse lists them thus:\nBhavas (expressions) of the body, specifically, sthula (solid), sthira (fixed), moortimana (visible), guru (heavy), khara (rough) and kathina (hard) are parthiva (prithvi tattva pradhan, or prithvi predominant properties), and are the qualities of nakha (nails), asthi (bones), danta (teeth), mamsa (muscle), charma (skin), varchas (feces), kesha (hair), smashru (beard), loma (body hair), kandara (tendons). All gandha (smells, olfactory senses) are parthiva (prithvi guna pradhan, i.e., of the qualities of prithvi).\nDravyas, especially drava (liquid), sara (slight movable), manda (slow), snigdha (unctuous), mridu (soft), and pichchhil (viscous), are all apya bhava (jala tattva pradhan, or jala predominant properties), and are the properties of bodily constituents such as rasa (plasma), rakta (blood), vasa (muscle fat), kapha, pitta, mutra (urine) and sweda (sweat). Taste (rasa) and all gustatory senses are apya (jala guna pradhan, i.e., are predominantly of the qualities of jala).\nThose which are in the form of pitta, and possess properties such as ushma (hot, warm), bha (shine or aura around the body), possess rupa (with a visible form) and are associated with vision sense organs are agneya (agni guna pradhan, or predominantly of the qualities of agni).\nFunctions such as uchhwas (inspiration, or breathing in), prashwas (expiration, or breathing out), unmesh (opening of eyes), nimesh (closing of eyes), akunchan (flexion), prasarana (extension), gamana (movement), prerana (expulsion), dharana (retention) and all tactile senses are vayaviya bhava (vayu predominant expressions).\nThose that are vivikta avayava (structures with space and openings), major and minor srotasas, sound and hearing sensory organs are all akashiya bhava.\nThat which is the owner of all the bhavas and is the user of them, the jeevatma, which is the head (pradhana), the soul. Including the buddhi and manas, these three are the systemic sources for perception of information and development of knowledge in the body.\nThus, the key organizing/governing components of body have been described briefly.",
+      "english_source": "carakaonline",
+      "english_alt": "Whatever in the body is predominantly made up of the following is referable to the proto-element earth-parts that are gross; firm, solid, heavy, rough and hard, viz., nails, bones, teeth, fleshy skin, feces, hairs of the head, face and body, tendons as well as odor and the sense of smell. Whatever in the body is predominantly made up of the following is referable to the proto-element water. Parts that are fluid, mobile, slow, unctuous, soft and viscid, viz., body nutrient fluid, blood, fat, mucus, bile, urine and sweat etc., likewise taste and the sense of taste. Whatever in the body is of the nature of Pitta, heat and radiating lustre as well as color and appearance, is referable to the proto-element fire. Whatever in the body is of the nature of inhalation and exhalation, opening and closing the eyes, contraction and extension, movement, impelling, holding etc as well as touch and the sense of touch are referable to the proto-element air. Whatever in the body [sharira] is of the nature of porosity, utterance and the channels that are gross and minute, as well as sound and the sense of hearing, are referable to the proto-element ether. The conscious principle, as also the mind and understanding; are referable to the primordial element-Pradhana. Thus have been indicated the broad divisions of the body-parts as well their number.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 343
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "Innumerability of the organic constituents of the body",
+      "sanskrit": "शरीरावयवास्तु परमाणुभेदेनापरिसङ्ख्येया भवन्ति, अतिबहुत्वादतिसौक्ष्म्यादतीन्द्रियत्वाच्च।\nतेषां संयोगविभागे परमाणूनां कारणं वायुः कर्मस्वभावश्च॥१७॥",
+      "transliteration": "śarīrāvayavāstu paramāṇubhēdēnāparisaṅkhyēyā bhavanti, atibahutvādatisaukṣmyādatīndriyatvācca।\ntēṣāṁ saṁyōgavibhāgē paramāṇūnāṁ kāraṇaṁ vāyuḥ karmasvabhāvaśca॥17॥",
+      "transliteration_generated": false,
+      "english": "The structures and components of body, if differentiated at micro level (paramanu bheda), are innumerable (aparisankhyeya) because of abundance (atibahuta), highly subtleness (atisukshma), and imperceptibility(atindriya). The conjoining or cell combination or unification (samyoga) and the split or cell division (vibhaga) of deha paramanu - both are caused by vayu and karmaswabhava.",
+      "english_source": "carakaonline",
+      "english_alt": "The constituent parts of the body, if further divided into the atoms, are sure to become innumerable, since such cells or atoms are exceedingly numerous, very minute, and ultra-sensory. In the conjunction and disjunction of cells, the activating factors are Vata and the nature of action.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.08,
+      "notes": [],
+      "word_count": 51
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "Importance of the knowledge of the organs and structures of the body",
+      "sanskrit": "तदेतच्छरीरं सङ्ख्यातमनेकावयवं दृष्टमेकत्वेन सङ्गः, पृथक्त्वेनापवर्गः।\nतत्र प्रधानमसक्तं सर्वसत्तानिवृत्तौ निवर्तते इति॥१८॥",
+      "transliteration": "tadētaccharīraṁ saṅkhyātamanēkāvayavaṁ dr̥ṣṭamēkatvēna saṅgaḥ, pr̥thaktvēnāpavargaḥ।\ntatra pradhānamasaktaṁ sarvasattānivr̥ttau nivartatē iti॥18॥",
+      "transliteration_generated": false,
+      "english": "The body can be considered as an organization of organs and systems. The conjunction of all the organs within the body is known as sanga (attachment) and their detachment is apavarga (to go away). As such when the owner of the body sees himself detached from the material world and observes his own body as a detached observer, he is free from all passions, emotions and attachments with the creature comforts and the trappings of the material world, and is said to be on the path to salvation. In other words, when the cycle of sanyoga and vibhaga, or unification and division, comes to an end, the holder (pradhan) of the body naturally finds ultimate salvation.",
+      "english_source": "carakaonline",
+      "english_alt": "This embodiment which has thus been described and consists of many parts, when viewed as an individuality, gives rise to bondage; when contemplated with the analytical outlook, it leads to salvation. The primordial element of the Spirit is not attached to this conglomeration. When all the motivating factors good and ill) have ceased to operate, the process of Samsara [saṃsāra] (the cycle of birth and death), comes to an end.\nHere are the two recapitulatory verses-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.08,
+      "notes": [],
+      "word_count": 116
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकौ-\nशरीरसङ्ख्यां यो वेद सर्वावयवशो भिषक्।\nतदज्ञाननिमित्तेन स मोहेन न युज्यते॥१९॥",
+      "transliteration": "tatra ślōkau-\nśarīrasaṅkhyāṁ yō vēda sarvāvayavaśō bhiṣak।\ntadajñānanimittēna sa mōhēna na yujyatē॥19॥",
+      "transliteration_generated": false,
+      "english": "The physician who knows the body as an organization of organs and systems, along with all their constituents, never falls into any moha (attachment, lure of the body) caused due to ignorance.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician who knows the anatomical enumeration of the body together with a description of all its different members, is never a victim to the confusion arising from the ignorance thereof.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "sharirasthana_ch07_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "Summary",
+      "sanskrit": "अमूढो मोहमूलैश्च न दोषैरभिभूयते।\nनिर्दोषो निःस्पृहः शान्तः प्रशाम्यत्यपुनर्भवः॥२०॥",
+      "transliteration": "amūḍhō mōhamūlaiśca na dōṣairabhibhūyatē।\nnirdōṣō niḥspr̥haḥ śāntaḥ praśāmyatyapunarbhavaḥ॥20॥",
+      "transliteration_generated": false,
+      "english": "A truly wise person, one who knows of every aspect of the body, does not fall into the afflictions of doshas caused due to ignorance. Moreover, after knowing the secrets of life and after becoming free from the trappings of raga and dvesha (attachment and detachment), as well as after becoming nirdushta (fair, neutral, free from the qualities of raja and tama) and sprasharahit (unflappable, calm), he becomes free from the cycle of birth and death and gains ultimate lasting peace.",
+      "english_source": "carakaonline",
+      "english_alt": "The wise man does not come under the sway the vitiating influences which give rise to delusion. Thus, freed of vitiating tendencies, devoid of desire, and established in tranquility, he attains pence and has no future birth.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.07,
+      "notes": [],
+      "word_count": 81
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "7",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Human Embodiment in the treatise compiled by Agnivesha and revised by Caraka, the seventh chapter entitled \"The Enumeration of the Parts of the Body [i.e., sharira-sankhya]\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 19,
+    "verses": 20,
+    "both_english": 19,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 17,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 1828,
+    "words_english_alt": 1526
+  }
+}

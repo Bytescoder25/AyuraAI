@@ -1,0 +1,544 @@
+{
+  "sthana": "Indriyasthana",
+  "sthana_number": 5,
+  "chapter_number": 5,
+  "chapter_slug": "indriyasthana_ch05",
+  "chapter_title_english": "Predicting prognosis of diseases by prodromal symptoms",
+  "chapter_title_english_alt": "Prognosis from premonitory symptoms (purvarupa)",
+  "chapter_title_sanskrit": "Purvarupeeyam Indriyam Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Purvarupeeyam_Indriyam_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083015.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "Prognosis from premonitory symptoms (purvarupa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083015.html",
+        "verses": 46
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "indriyasthana_ch05_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः पूर्वरूपीयमिन्द्रियं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ pūrvarūpīyamindriyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Purvarupeeyam Indriyam \"(Predicting prognosis of diseases by prodromal symptoms).Thus said Lord Atreya.\nNote: This chapter deals with of premonitory symptoms related to signs of death.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"The Sensorial (indriya) Prognosis by the examination of Premonitory Symptoms (purvarupa)\".\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v003-005",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 5,
+      "verse_label": "3-5",
+      "section": "Incurable prodromal signs of Jwara leading to death",
+      "sanskrit": "पूर्वरूपाण्यसाध्यानां विकाराणां पृथक् पृथक्।\nभिन्नाभिन्नानि वक्ष्यामो भिषजां ज्ञानवृद्धये॥३॥\nपूर्वरूपाणि सर्वाणि ज्वरोक्तान्यतिमात्रया।\nयं विशन्ति विशत्येनं मृत्युर्ज्वरपुरःसरः॥४॥\nअन्यस्यापि च रोगस्य पूर्वरूपाणि यं नरम्।\nविशन्त्यनेन कल्पेन तस्यापि मरणं ध्रुवम्॥५॥",
+      "transliteration": "pūrvarūpāṇyasādhyānāṁ vikārāṇāṁ pr̥thak pr̥thak।\nbhinnābhinnāni vakṣyāmō bhiṣajāṁ jñānavr̥ddhayē॥3॥\npūrvarūpāṇi sarvāṇi jvarōktānyatimātrayā।\nyaṁ viśanti viśatyēnaṁ mr̥tyurjvarapuraḥsaraḥ॥4॥\nanyasyāpi ca rōgasya pūrvarūpāṇi yaṁ naram।\nviśantyanēna kalpēna tasyāpi maraṇaṁ dhruvam॥5॥",
+      "transliteration_generated": false,
+      "english": "For enhancing the knowledge of physicians, we will distinctly explain the general and fatal prodromal symptoms of diseases.\nIf all prodromal symptoms of jwara manifests in severe degree, the person will die. If prodromal symptoms of any other disease also appear in the same way as described above, death of the patient is certain.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall declare for the increase of the knowledge of the physicians, the premonitory symptoms [purvarupa], general and particular, of irremediable diseases, one by one\n\nIf all the premonitory symptoms of fever, as have been already spoken of, are seen in a man with excessive intensity, then surely death makes its entry into him preceded by fever.\n\nIf all the premonitory symptoms of any other disease find a place in a man, similarly with excessive intensity, death is certain to befall him consequent upon that particular disease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-5"
+        ],
+        "wisdomlib": [
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 54
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v006-009",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 9,
+      "verse_label": "6-9",
+      "section": "Incurable prodromal signs of Rajayakshma leading to death",
+      "sanskrit": "पूर्वरूपैकदेशांस्तु वक्ष्यामोऽन्यान् सुदारुणान्।\nये रोगाननुबध्नन्ति मृत्युर्यैरनुबध्यते ॥६॥\nबलं च हीयते यस्य प्रतिश्यायश्च वर्धते।\nतस्य नारीप्रसक्तस्य शोषोऽन्तायोपजायते॥७॥\nश्वभिरुष्ट्रैः खरैर्वाऽपि याति यो दक्षिणां दिशम्।\nस्वप्ने यक्ष्माणमासाद्य जीवितं स विमुञ्चति॥८॥\nप्रेतैः सह पिबेन्मद्यं स्वप्ने यः कृष्यते शुना।\nसुघोरं ज्वरमासाद्य जीवितं स विमुञ्चति॥९॥",
+      "transliteration": "pūrvarūpaikadēśāṁstu vakṣyāmō'nyān sudāruṇān।\nyē rōgānanubadhnanti mr̥tyuryairanubadhyatē ॥6॥\nbalaṁ ca hīyatē yasya pratiśyāyaśca vardhatē।\ntasya nārīprasaktasya śōṣō'ntāyōpajāyatē॥7॥\nśvabhiruṣṭraiḥ kharairvā'pi yāti yō dakṣiṇāṁ diśam।\nsvapnē yakṣmāṇamāsādya jīvitaṁ sa vimuñcati॥8॥\nprētaiḥ saha pibēnmadyaṁ svapnē yaḥ kr̥ṣyatē śunā।\nsughōraṁ jvaramāsādya jīvitaṁ sa vimuñcati॥9॥",
+      "transliteration_generated": false,
+      "english": "Now we shall discuss certain severe premonitory symptoms which are associated with certain diseases.\nThe consumption which is associated with continuously decreasing strength, worsening rhinitis and over indulgence in sex in prodromal stage will turn out to be incurable.\nA man, who in his dreams, is dragged by dog, camel or a donkey towards south, leaves his life as by consumption.\nA person who in his dreams takes alcohol with demons and who is dragged by a dog leaves his life getting affected with severe fever.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now declare some of the most serious premonitory symptoms [purvarupa] which are followed by diseases which in turn, are followed by death.\n\nConsumption in a person whose strength is waning, whose catarrhal condition is aggravated and who passionately is addicted to women, will hasten him to his death.\n\nThe person that in his dreams travels south mounted on dogs, camels, or asses, will depart from life soon, being afflicted with consumption.\n\nHe who drinks in his dreams, intoxicating drinks in the company of shades or is dragged by dogs, dies getting an attack of the most severe type of fever.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6-9"
+        ],
+        "wisdomlib": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 86
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v010-011",
+      "pada": null,
+      "verse_start": 10,
+      "verse_end": 11,
+      "verse_label": "10-11",
+      "section": "Incurable prodromal signs of Raktapitta leading to death",
+      "sanskrit": "लाक्षारक्ताम्बराभं यः पश्यत्यम्बरमन्तिकात्।\nस रक्तपित्तमासाद्य तेनैवान्ताय नीयते॥१०॥\nरक्तस्रग्रक्तसर्वाङ्गो रक्तवासा मुहुर्हसन्।\nयः स्वप्ने ह्रियते नार्या स रक्तं प्राप्य सीदति॥११॥",
+      "transliteration": "lākṣāraktāmbarābhaṁ yaḥ paśyatyambaramantikāt।\nsa raktapittamāsādya tēnaivāntāya nīyatē॥10॥\nraktasragraktasarvāṅgō raktavāsā muhurhasan।\nyaḥ svapnē hriyatē nāryā sa raktaṁ prāpya sīdati॥11॥",
+      "transliteration_generated": false,
+      "english": "He who sees clothes as if dyed with red lac, leaves his life if he gets affected with severe bleeding disorders.\nIn his dream, the man who sees himself adorned with red garlands, clad in red clothes, anointed with red dye and dragged by a continuously laughing woman will succumb to severe bleeding disorders.",
+      "english_source": "carakaonline",
+      "english_alt": "He who sees the sky near at hand like a lac-colored cloth, will suffer from hemothermia and die.\n\nHe who finds himself in his dreams wearing red garlands and his whole body tinted red and clad in red garments, and while in a fit of laughter, finds himself being dragged by a woman, dies afflicted with hemothermia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "10-11"
+        ],
+        "wisdomlib": [
+          "10",
+          "11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 54
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v012-013",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 13,
+      "verse_label": "12-13",
+      "section": "Incurable prodromal signs of Gulma leading to death",
+      "sanskrit": "शूलाटोपान्त्रकूजाश्च दौर्बल्यं चातिमात्रया।\nनखादिषु च वैवर्ण्यं गुल्मेनान्तकरो ग्रहः॥१२॥\nलता कण्टकिनी यस्य दारुणा हृदि जायते।\nस्वप्ने गुल्मस्तमन्ताय क्रूरो विशति मानवम्॥१३॥",
+      "transliteration": "śūlāṭōpāntrakūjāśca daurbalyaṁ cātimātrayā।\nnakhādiṣu ca vaivarṇyaṁ gulmēnāntakarō grahaḥ॥12॥\nlatā kaṇṭakinī yasya dāruṇā hr̥di jāyatē।\nsvapnē gulmastamantāya krūrō viśati mānavam॥13॥",
+      "transliteration_generated": false,
+      "english": "A man who experiences severe pain, gurgling sounds in abdomen, intestinal peristalsis, excessive debility, discoloration of nails and other body parts is going to die if he is affected with gulma.\nA person, who in his dreams sees hard and thorny creepers grown on his chest and then gets afflicted by gulma, is surely going to die soon.",
+      "english_source": "carakaonline",
+      "english_alt": "Colicky pain, meteorism and intestinal gurgling, excessive debility and discoloration of the nails-these are the premonitory symptoms [purvarupa] of Gulma that terminates fatally.\n\nHe, in whose dreams a vicious thorny creeper is seen to spring from his cardiac region, dies affected by a severe type of Gulma which ends fatally.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12-13"
+        ],
+        "wisdomlib": [
+          "12",
+          "13"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 58
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v014-015",
+      "pada": null,
+      "verse_start": 14,
+      "verse_end": 15,
+      "verse_label": "14-15",
+      "section": "Incurable prodromal signs of Kushtha leading to death",
+      "sanskrit": "कायेऽल्पमपि संस्पृष्टं सुभृशं यस्य दीर्यते।\nक्षतानि च न रोहन्ति कुष्ठैर्मृत्युर्हिनस्ति तम्॥१४॥\nनग्नस्याज्यावसिक्तस्य जुह्वतोऽग्निमनर्चिषम्।\nपद्मान्युरसि जायन्ते स्वप्ने कुष्ठैर्मरिष्यतः॥१५॥",
+      "transliteration": "kāyē'lpamapi saṁspr̥ṣṭaṁ subhr̥śaṁ yasya dīryatē।\nkṣatāni ca na rōhanti kuṣṭhairmr̥tyurhinasti tam॥14॥\nnagnasyājyāvasiktasya juhvatō'gnimanarciṣam।\npadmānyurasi jāyantē svapnē kuṣṭhairmariṣyataḥ॥15॥",
+      "transliteration_generated": false,
+      "english": "A person whose body even if touched gently leads to deep cuts and whose injuries never heal will be killed by severe skin diseases.\nIn his dream, a man who sees himself naked, anointed with ghee, offering the oblations without the fire being lit, who has lotuses grown on his chest, will be taken away by death as afflicted by skin diseases.",
+      "english_source": "carakaonline",
+      "english_alt": "The man, on whose body even a small bruise breaks open into a big, wound and in whose body cuts and scratches do not heal, him does death overtake preceded by dermatosis.\n\nHe who sees himself in his dreams naked and besmeared over with ghee and pouring libation on a flame-less fire, or who dreams of lotuses growing from his chest, dies affected with dermatosis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "14-15"
+        ],
+        "wisdomlib": [
+          "14",
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 62
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v016-017",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 17,
+      "verse_label": "16-17",
+      "section": "Incurable prodromal signs of Prameha leading to death",
+      "sanskrit": "स्नातानुलिप्तगात्रेऽपि यस्मिन् गृध्नन्ति मक्षिकाः।\nस प्रमेहेण संस्पर्शं प्राप्य तेनैव हन्यते॥१६॥\nस्नेहं बहुविधं स्वप्ने चण्डालैः सह यः पिबेत्।\nबध्यते स प्रमेहेण स्पृश्यतेऽन्ताय मानवः॥१७॥",
+      "transliteration": "snātānuliptagātrē'pi yasmin gr̥dhnanti makṣikāḥ।\nsa pramēhēṇa saṁsparśaṁ prāpya tēnaiva hanyatē॥16॥\nsnēhaṁ bahuvidhaṁ svapnē caṇḍālaiḥ saha yaḥ pibēt।\nbadhyatē sa pramēhēṇa spr̥śyatē'ntāya mānavaḥ॥17॥",
+      "transliteration_generated": false,
+      "english": "Even after taking bath and getting anointed with scents, flies are attracted towards person, he will certainly die, if affected with prameha.\nOne who sees in his dreams, drinking various kinds of oily substances with Chandalas becomes affected by prameha and will die.",
+      "english_source": "carakaonline",
+      "english_alt": "He, on whose body flies swarm though he has bathed and painted his limbs with fragrant substances, will be affected with urinary disorders and will perish of that very disease.\n\nHe, who in his dreams drinks various kinds of unctuous preparations in the company of Candalas (the untouchable class of people) will be affected with urinary disorders which will lead to his end.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16-17"
+        ],
+        "wisdomlib": [
+          "16",
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v018-023",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 23,
+      "verse_label": "18-23",
+      "section": "Incurable prodromal signs of Unmada and Apasmara leading to death",
+      "sanskrit": "ध्यानायासौ तथोद्वेगौ मोहश्चास्थानसम्भवः।\nअरतिर्बलहानिश्च मृत्युरुन्मादपूर्वकः॥१८॥\nआहारद्वेषिणं पश्यन् लुप्तचित्तमुदर्दितम्।\nविद्याद्धीरो मुमूर्षुं तमुन्मादेनातिपातिना॥१९॥\nक्रोधनं त्रासबहुलं सकृत्प्रहसिताननम्।\nमूर्च्छापिपासाबहुलं हन्त्युन्मादः शरीरिणम्॥२०॥\nनृत्यन् रक्षोगणैः साकं यः स्वप्नेऽम्भसि सीदति ।\nस प्राप्य भृशमुन्मादं याति लोकमतः परम्॥२१॥\nअसत्तमः पश्यति यः शृणोत्यप्यसतः स्वनान्।\nबहून् बहुविधान् जाग्रत् सोऽपस्मारेण बध्यते॥२२॥\nमत्तं नृत्यन्तमाविध्य प्रेतो हरति यं नरम्।\nस्वप्ने हरति तं मृत्युरपस्मारपुरःसरः॥२३॥",
+      "transliteration": "dhyānāyāsau tathōdvēgau mōhaścāsthānasambhavaḥ।\naratirbalahāniśca mr̥tyurunmādapūrvakaḥ॥18॥\nāhāradvēṣiṇaṁ paśyan luptacittamudarditam।\nvidyāddhīrō mumūrṣuṁ tamunmādēnātipātinā॥19॥\nkrōdhanaṁ trāsabahulaṁ sakr̥tprahasitānanam।\nmūrcchāpipāsābahulaṁ hantyunmādaḥ śarīriṇam॥20॥\nnr̥tyan rakṣōgaṇaiḥ sākaṁ yaḥ svapnē'mbhasi sīdati ।\nsa prāpya bhr̥śamunmādaṁ yāti lōkamataḥ param॥21॥\nasattamaḥ paśyati yaḥ śr̥ṇōtyapyasataḥ svanān।\nbahūn bahuvidhān jāgrat sō'pasmārēṇa badhyatē॥22॥\nmattaṁ nr̥tyantamāvidhya prētō harati yaṁ naram।\nsvapnē harati taṁ mr̥tyurapasmārapuraḥsaraḥ॥23॥",
+      "transliteration_generated": false,
+      "english": "He who is affected with disturbing thoughts, anxiety, stupefaction without any specific cause, restlessness, loss of strength will succumb to death as affected with insanity.\nThe person who feels excess anger, fear, always smiles and who is suffering from severe stupor and thirst will be certainly killed by insanity.\nThe man who in his dreams dances with evil spirits and sinks in water leaves the world.\nHe who sees darkness even when he is awake and hears sounds when there is no real sound, will be killed by epilepsy.\nIn dream, a person who sees himself dancing with ghosts while in intoxication with his head upside down, will be taken away by death getting affected with epilepsy.",
+      "english_source": "carakaonline",
+      "english_alt": "Reverie, weariness, inopportune excitement and delusion, indifference to things and loss of strength-these are the premonitory symptoms [purvarupa] of insanity which is to end fatally.\n\nSeeing a man who has detestation for food, who has lost his wits and is affected with urticaria, the wise physician should know him as destined to die by a violent attack of insanity.\n\nThe man who suffers from extreme irritability, great terror or sudden\n\nsmiles, and who often faints and feels great thirst, him docs insanity seize and destroy.\n2L He who dancing in his dreams with crowds of demons, gets drowned in water, will be affected with violent insanity and die.\n\nThe man, who, when fully awake, perceives darkness which does not exist, and hears many and varied noises that are non-existent, dies afflicted with epilepsy.\n\nThe man, who dreams, that while he is intoxicated with drink and dancing, a shade turns him topsyturvy and carries him away, him does death carry away afflicting with epilepsy.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18-23"
+        ],
+        "wisdomlib": [
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "21",
+          "note": "unnumbered paragraph on the website, printed under verse 20; numbered from CarakaSamhitaOnline verse 18-23 (word overlap 0.4, lead 0.3)"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "21",
+          "note": "verse number set by carakaonline"
+        }
+      ],
+      "word_count": 117
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v024-025",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 25,
+      "verse_label": "24-25",
+      "section": "Incurable prodromal signs of bahirayama leading to death",
+      "sanskrit": "स्तभ्येते प्रतिबुद्धस्य हनू मन्ये तथाऽक्षिणी।\nयस्य तं बहिरायामो गृहीत्वा हन्त्यसंशयम्॥२४॥\nशष्कुलीर्वाऽप्यपूपान् वा स्वप्ने खादति यो नरः।\nस चेत्तादृक् छर्दयति प्रतिबुद्धो न जीवति॥२५॥",
+      "transliteration": "stabhyētē pratibuddhasya hanū manyē tathā'kṣiṇī।\nyasya taṁ bahirāyāmō gr̥hītvā hantyasaṁśayam॥24॥\nśaṣkulīrvā'pyapūpān vā svapnē khādati yō naraḥ।\nsa cēttādr̥k chardayati pratibuddhō na jīvati॥25॥",
+      "transliteration_generated": false,
+      "english": "If individual is found with bahirayama(a disease with feature of opisthotonus or bending of body backwards) soon after awaking from sleep along with lock jaw, neck stiffness, stale eyes and paralysis is going to lose life soon.\nSuch an individual in his dream sees himself taking cakes of sesame seeds and apupa ( a dietary item) and vomits the same when he is awake.",
+      "english_source": "carakaonline",
+      "english_alt": "If a man's jaws, sides of the neck and eyes get stiffened on awaking, him does tetanus seize and kill without doubt.\n\nThe man who in his dreams eats sweet coils or sweet cakes and on waking vomits the stuff, does not survive.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24-25"
+        ],
+        "wisdomlib": [
+          "24",
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 64
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "General prodromal features and prognosis",
+      "sanskrit": "एतानि पूर्वरूपाणि यः सम्यगवबुध्यते।\nस एषामनुबन्धं च फलं च ज्ञातुमर्हति॥२६॥",
+      "transliteration": "ētāni pūrvarūpāṇi yaḥ samyagavabudhyatē।\nsa ēṣāmanubandhaṁ ca phalaṁ ca jñātumarhati॥26॥",
+      "transliteration_generated": false,
+      "english": "One who (physician) understands these premonitory symptoms thoroughly, also deserves the knowledge of associated diseases and their result i.e. death.",
+      "english_source": "carakaonline",
+      "english_alt": "He, who is well conversant with these premonitory symptoms [purvarupa], can forecast the consequent disease and its prognosis",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v027-040",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 40,
+      "verse_label": "27-40",
+      "section": "General prodromal features and prognosis",
+      "sanskrit": "इमांश्चाप्यपरान् स्वप्नान् दारुणानुपलक्षयेत्।\nव्याधितानां विनाशाय क्लेशाय महतेऽपि वा॥२७॥\nयस्योत्तमाङ्गे जायन्ते वंशगुल्मलतादयः।\nवयांसि च विलीयन्ते स्वप्ने मौण्ड्यमियाच्च यः॥२८॥\nगृध्रोलूकश्वकाकाद्यैः स्वप्ने यः परिवार्यते।\nरक्षःप्रेतपिशाचस्त्रीचण्डालद्रविडान्ध्रकैः ॥२९॥\nवंशवेत्रलतापाशतृणकण्टकसङ्कटे।\nसंसज्जति हि यः स्वप्ने यो गच्छन् प्रपतत्यपि॥३०॥\nभूमौ पांशूपधानायां वल्मीके वाऽथ भस्मनि।\nश्मशानायतने श्वभ्रे स्वप्ने यः प्रपतत्यपि ॥३१॥\nकलुषेऽम्भसि पङ्के वा कूपे वा तमसाऽऽवृते।\nस्वप्ने मज्जति शीघ्रेण स्रोतसा ह्रियते च यः॥३२॥\nस्नेहपानं तथाऽभ्यङ्गः प्रच्छर्दनविरेचने।\nहिरण्यलाभः कलहः स्वप्ने बन्धपराजयौ॥३३॥\nउपानद्युगनाशश्च प्रपातः पादचर्मणोः।\nहर्षः स्वप्ने प्रकुपितैः पितृभिश्चावभर्त्सनम्॥३४॥\nदन्तचन्द्रार्कनक्षत्रदेवतादीपचक्षुषाम् ।\nपतनं वा विनाशो वा स्वप्ने भेदो नगस्य वा॥३५॥\nरक्तपुष्पं वनं भूमिं पापकर्मालयं चिताम्।\nगुहान्धकारसम्बाधं स्वप्ने यः प्रविशत्यपि॥३६॥\nरक्तमाली हसन्नुच्चैर्दिग्वासा दक्षिणां दिशम्।\nदारुणामटवीं स्वप्ने कपियुक्तेन याति वा॥३७॥\nकाषायिणामसौम्यानां नग्नानां दण्डधारिणाम्।\nकृष्णानां रक्तनेत्राणां स्वप्ने नेच्छन्ति दर्शनम्॥३८॥\nकृष्णा पापा निराचारा दीर्घकेशनखस्तनी।\nविरागमाल्यवसना स्वप्ने कालनिशा मता॥३९॥\nइत्येते दारुणाः स्वप्ना रोगी यैर्याति पञ्चताम्।\nअरोगः संशयं गत्वा कश्चिदेव प्रमुच्यते॥४०॥",
+      "transliteration": "imāṁścāpyaparān svapnān dāruṇānupalakṣayēt।\nvyādhitānāṁ vināśāya klēśāya mahatē'pi vā॥27॥\nyasyōttamāṅgē jāyantē vaṁśagulmalatādayaḥ।\nvayāṁsi ca vilīyantē svapnē mauṇḍyamiyācca yaḥ॥28॥\ngr̥dhrōlūkaśvakākādyaiḥ svapnē yaḥ parivāryatē।\nrakṣaḥprētapiśācastrīcaṇḍāladraviḍāndhrakaiḥ ॥29॥\nvaṁśavētralatāpāśatr̥ṇakaṇṭakasaṅkaṭē।\nsaṁsajjati hi yaḥ svapnē yō gacchan prapatatyapi॥30॥\nbhūmau pāṁśūpadhānāyāṁ valmīkē vā'tha bhasmani।\nśmaśānāyatanē śvabhrē svapnē yaḥ prapatatyapi ॥31॥\nkaluṣē'mbhasi paṅkē vā kūpē vā tamasāvr̥tē।\nsvapnē majjati śīghrēṇa srōtasā hriyatē ca yaḥ॥32॥\nsnēhapānaṁ tathā'bhyaṅgaḥ pracchardanavirēcanē।\nhiraṇyalābhaḥ kalahaḥ svapnē bandhaparājayau॥33॥\nupānadyuganāśaśca prapātaḥ pādacarmaṇōḥ।\nharṣaḥ svapnē prakupitaiḥ pitr̥bhiścāvabhartsanam॥34॥\ndantacandrārkanakṣatradēvatādīpacakṣuṣām ।\npatanaṁ vā vināśō vā svapnē bhēdō nagasya vā॥35॥\nraktapuṣpaṁ vanaṁ bhūmiṁ pāpakarmālayaṁ citām।\nguhāndhakārasambādhaṁ svapnē yaḥ praviśatyapi॥36॥\nraktamālī hasannuccairdigvāsā dakṣiṇāṁ diśam।\ndāruṇāmaṭavīṁ svapnē kapiyuktēna yāti vā॥37॥\nkāṣāyiṇāmasaumyānāṁ nagnānāṁ daṇḍadhāriṇām।\nkr̥ṣṇānāṁ raktanētrāṇāṁ svapnē nēcchanti darśanam॥38॥\nkr̥ṣṇā pāpā nirācārā dīrghakēśanakhastanī।\nvirāgamālyavasanā svapnē kālaniśā matā॥39॥\nityētē dāruṇāḥ svapnā rōgī yairyāti pañcatām।\narōgaḥ saṁśayaṁ gatvā kaścidēva pramucyatē॥40॥",
+      "transliteration_generated": false,
+      "english": "Certain other dreams which are fierce should also be analyzed as they indicate the approaching death of the diseased and grave sufferings for those who are going to be affected.\nHe, who in his dreams sees bamboos, shrubs and creepers etc. growing in his head, birds coming to them and his scalp been shaved.\nOr who in his dreams sees himself surrounded by vultures, owls, dogs, crows and other birds or by Rakshasa, dead men, pishachas, women, chandalas, and inhabitants of Dravida and Andhra regions.\nOr who in his dreams finds himself surrounded by pathless forests of bamboo, canes, creepers, grass and prickly plants and finds himself lost in the midst and falling down while trying to come out.\nOr who in his dreams, falls down on the bare ground covered with dust or upon an anthill or upon ashes, or upon a crematorium or in to a hole.\nOr who sinks in a ditch or pond of dirty water or into mire or in a dark well or who is carried away by a rapid current.\nOr who in his dreams drinks oily substances or anoints his body with oil, vomits, defecates, or gets gold, engages in quarrel, gets defeated and captured.\nOr who lose his sandals, has skin of feet peeling off or feels excited or who is rebuked by his angry ancestors.\nOr who sees in his dreams the fall or destruction of his own tooth or the moon or the sun or the stars or the burning lamps or his own eyes or the cracking of a mountain.\nOr who in his dreams, enters a forest of trees with red flowers or a place where sinful activities are done or a funeral place (crematorium), a dark cave.\nOr who in his dreams sees himself proceeding towards south, finds himself adorned with garlands of red flowers, laughing aloud and naked.\nThe sight of a woman who is dark in complexion, who is sinful, who has long hair and nails, hanging breasts, or who is clad in garlands of red flowers and red garments is regarded to be as fatal as a fatal night.\nThese are severe dreams which indicate death of a patient.\nIf a healthy man sees such dreams, his life becomes doubtful, rarely does he escape.",
+      "english_source": "carakaonline",
+      "english_alt": "These and other such ominous dreams are to be taken note of as foreboding death to ailing men and great distress to the unailing\n\nThe man on whose head, in dreams grow bamboo and other shrubs, creepers and other similar herbage and in whose hair birds hide, or who has his bead clean shaven,\n\nor the man that is surrounded in dreams by vultures, owls, dogs, crows and such other birds or by demons, shades, ghosts, women, untouchables, Dravidas and Andhrakas,\n\nor the man that is caught in the meshes of bamboo, wild grass, creeper-meshes, ropes, grass or thorns, or the man, that in dreams while walking, falls down,\n\nor he who in dreams falls on the ground or on a heap of dust or on an ant-hill or into ash or on a cremation ground or on a mound or into a pit,\n\nor the man that, in dreams, dips in dirty waters, slush, or in a dark well, or is carried away by a swift-flowing stream,\n\nor the man, that in dreams, drinks unctuous substances or inuncts himself or vomits or purges, finds gold, quarrels or is bound or defeated,\n\nor the man, that in dreams, loses his pair of sandals or the skin of whose feet falls off or who feels delight or sees his ancestor in an enraged mood threatening him,\n\nor the man, who sees in his dreams, the falling either of his teeth, or of the sun or the moon, stars, gods, lamps, or his eyes, or their destruction or the breaking of a mountain,\n\nor the man, who dreams of entering into a forest of red flowers, or the earth or a place of sin, or the funeral pyre or a cave full of awful darkness,\n\nor the man, who in his dreams, goes towards the south wearing garlands of red flowers laughing loud and naked, or goes into a fearful forest in a carriage driven by a monkey,\n\nor the man who sees, in his dream, people wearing brown clothes or cruel-looking men, naked men or those carrying staves, black men or men with blood shot eyes, all of which are undesirable sights,\n\n39 or the min, that sees, in his dreams, a woman who is black, sinful and unclean, with long hair, nails, and breasts, wearing very red garlands and clothes and who is like the very night of destruction;\n\nthe man who perceives such fearful dreams, if he be ailing, will die. If he is in good health he will be afflicted with such diseases as from which only a few can escape.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27-40"
+        ],
+        "wisdomlib": [
+          "27",
+          "28",
+          "29",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "39",
+          "note": "unnumbered paragraph on the website, printed under verse 38; numbered from CarakaSamhitaOnline verse 27-40 (word overlap 0.73, lead 0.47)"
+        },
+        {
+          "source": "wisdomlib",
+          "label": "39",
+          "note": "verse number set by carakaonline"
+        }
+      ],
+      "word_count": 381
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v041-042",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 42,
+      "verse_label": "41-42",
+      "section": "Dreams",
+      "sanskrit": "मनोवहानां पूर्णत्वाद्दोषैरतिबलैस्त्रिभिः।\nस्रोतसां दारुणान् स्वप्नान् काले पश्यति दारुणे॥४१॥\nनातिप्रसुप्तः पुरुषः सफलानफलांस्तथा।\nइन्द्रियेशेन मनसा स्वप्नान् पश्यत्यनेकधा॥४२॥",
+      "transliteration": "manōvahānāṁ pūrṇatvāddōṣairatibalaistribhiḥ।\nsrōtasāṁ dāruṇān svapnān kālē paśyati dāruṇē॥41॥\nnātiprasuptaḥ puruṣaḥ saphalānaphalāṁstathā।\nindriyēśēna manasā svapnān paśyatyanēkadhā॥42॥",
+      "transliteration_generated": false,
+      "english": "When the channels associated with the mind are saturated by the excessively vitiated dosha, such terrible dreams appear in his sleep. The person who is not in deep sleep (subconscious state), sees various fruitful (meaningful) or fruitless (meaningless) dreams in association with sense organs.",
+      "english_source": "carakaonline",
+      "english_alt": "As the channels of the mind are filled with the highly vitiated triad of humors, when the fatal time approaches, the man sees these fearful dreams.\n\nWhen the man is not in profound sleep, he perceives with the mind which is the lord of senses, many kinds of dreams, of which some become fruitful and some not.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41-42"
+        ],
+        "wisdomlib": [
+          "41",
+          "42"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v043-043",
+      "pada": null,
+      "verse_start": 43,
+      "verse_end": 43,
+      "verse_label": "43",
+      "section": "Types of dreams",
+      "sanskrit": "दृष्टं श्रुतानुभूतं च प्रार्थितं कल्पितं तथा।\nभाविकं दोषजं चैव स्वप्नं सप्तविधं विदुः॥४३॥",
+      "transliteration": "dr̥ṣṭaṁ śrutānubhūtaṁ ca prārthitaṁ kalpitaṁ tathā।\nbhāvikaṁ dōṣajaṁ caiva svapnaṁ saptavidhaṁ viduḥ॥43॥",
+      "transliteration_generated": false,
+      "english": "It is known that there are seven kinds of dreams: seen, heard, felt, desired, imagined, prognosticating and faulty by nature.",
+      "english_source": "carakaonline",
+      "english_alt": "Dreams are known to be of seven kinds:-those pertaining to things that are seen, heard, experienced, pictured from inner desires, created by the fancy and things that presage the coming good or evil, and lastly dreams that are born of morbid humors.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "43"
+        ],
+        "wisdomlib": [
+          "43"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.37,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v044-046",
+      "pada": null,
+      "verse_start": 44,
+      "verse_end": 46,
+      "verse_label": "44-46",
+      "section": "Consequences of dreams",
+      "sanskrit": "तत्र पञ्चविधं पूर्वमफलं भिषगादिशेत्।\nदिवास्वप्नमतिह्रस्वमतिदीर्घं च बुद्धिमान्॥४४॥\nदृष्टः प्रथमरात्रे यः स्वप्नः सोऽल्पफलो भवेत्।\nन स्वपेद्यं पुनर्दृष्ट्वा स सद्यः स्यान्महाफलः॥४५॥\nअकल्याणमपि स्वप्नं दृष्ट्वा तत्रैव यः पुनः।\nपश्येत् सौम्यं शुभाकारं तस्य विद्याच्छुभं फलम्॥४६॥",
+      "transliteration": "tatra pañcavidhaṁ pūrvamaphalaṁ bhiṣagādiśēt।\ndivāsvapnamatihrasvamatidīrghaṁ ca buddhimān॥44॥\ndr̥ṣṭaḥ prathamarātrē yaḥ svapnaḥ sō'lpaphalō bhavēt।\nna svapēdyaṁ punardr̥ṣṭvā sa sadyaḥ syānmahāphalaḥ॥45॥\nakalyāṇamapi svapnaṁ dr̥ṣṭvā tatraiva yaḥ punaḥ।\npaśyēt saumyaṁ śubhākāraṁ tasya vidyācchubhaṁphalam।46॥",
+      "transliteration_generated": false,
+      "english": "Amongst these the first five (viz.seen, heard, felt, desired and imagined) are fruitless (meaningless), and also those seen during daytime, and those which are too short or too long.\nThe dream that is seen during the first part of night is partially fruitful. He, however who having seen a dream does not sleep after it, will be realizing the dream completely.\nIt should be known that if a person having seen an inauspicious dream, sees without waking up another dream that is auspicious and of beneficial form just afterwards, he meets with good results.",
+      "english_source": "carakaonline",
+      "english_alt": "The wise physician should regard the first five of them as fruitless as also those born of day-sleep, and those that are either too short or too long\n\nThe dream that is dreamt in the first part of the night has only a small degree of fulfilment. But having dreamt, if a man does not sleep again, it gets immediately fulfilled with great consequences.\n\nBut if a man, having seen in his dream inauspicious things, sees in it again good and auspicious things, its fruits are to be regarded as good.\nHere is the recapitulatory verse-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "44-46"
+        ],
+        "wisdomlib": [
+          "44",
+          "45",
+          "46"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 94
+    },
+    {
+      "passage_id": "indriyasthana_ch05_v047-047",
+      "pada": null,
+      "verse_start": 47,
+      "verse_end": 47,
+      "verse_label": "47",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकः-\nपूर्वरूपाण्यथ स्वप्नान् य इमान् वेत्ति दारुणान्।\nन स मोहादसाध्येषु कर्माण्यारभते भिषक्॥४७॥",
+      "transliteration": "tatra ślōkaḥ-\npūrvarūpāṇyatha svapnān ya imān vētti dāruṇān।\nna sa mōhādasādhyēṣu karmāṇyārabhatē bhiṣak॥47॥",
+      "transliteration_generated": false,
+      "english": "A physician who is conversant with those premonitory symptoms which are associated with such terrible dreams never starts the treatment for incurable diseases out of his ignorance.",
+      "english_source": "carakaonline",
+      "english_alt": "The physician who knows these premonitory symptoms and the science of oneiordlogy, specially with reference to grave dreams, will never begin treatment of an incurable case by mistake.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "47"
+        ],
+        "wisdomlib": [
+          "47"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 27
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "5",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Sensorial Prognosis in the treatise compiled by Agnivesha and revised by Caraka, the fifth chapter entitled \"The Sensorial (indriya) Prognosis by the examination of Premonitory Symptoms (purvarupa)\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 15,
+    "verses": 47,
+    "both_english": 15,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 15,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 1,
+    "words_english": 1155,
+    "words_english_alt": 1327
+  }
+}

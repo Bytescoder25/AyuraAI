@@ -5,7 +5,7 @@
   "chapter_number": 29,
   "chapter_title": "The therapeutics of Rheumatic Conditions (vata-shonita-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083058.html",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -269,7 +269,17 @@
     },
     {
       "verse_number": "41",
-      "text": "The patient should first be oleated and then purged by means of unctuous purgative medications or by dry but mild purgative medications and then, frequent enemata should be administered-\n41¾. Affusion, inunction, applications, diet and unctuous substances that are non-irritant are recommended in rheumatic conditions",
+      "text": "The patient should first be oleated and then purged by means of unctuous purgative medications or by dry but mild purgative medications and then, frequent enemata should be administered-",
+      "section": "Contra-indication for Blood-letting",
+      "verse_start": 41,
+      "verse_end": 41,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "41¾",
+      "text": "Affusion, inunction, applications, diet and unctuous substances that are non-irritant are recommended in rheumatic conditions",
       "section": "Contra-indication for Blood-letting",
       "verse_start": 41,
       "verse_end": 41,
@@ -469,10 +479,20 @@
     },
     {
       "verse_number": "71",
-      "text": "Or, the patient may take with sugar-candy the medicated ghee prepared of cow's ghee, with the decoction of grapes and liquorice, or the medicated milk prepared with the expressed juice of guduch.\n72 75. Prepare a medicated ghee-cum-oil, taking cow's ghee and til oil and cooking it with four times the quantity of milk, adding the fat and marrow of whatever may be available of Jangala, gallinaceous and pecker group of creatures along with the decoction and paste of Jivaka, Rishabhaka, Meda, evening mallow, climbing asparagus, liquorice, thorny staff tree, two Kakolis, wild green gram, wild black gram, decaradices, hog's weed, heart-leaved sida, guduch, white yam, winter cherry and. Indian rockfoil. This is curative of rheumatic condition [vata-shonita] and severe diseases due to Vata-provocation, affecting the whole body.",
+      "text": "Or, the patient may take with sugar-candy the medicated ghee prepared of cow's ghee, with the decoction of grapes and liquorice, or the medicated milk prepared with the expressed juice of guduch.",
       "section": "Treatment in Extenso",
       "verse_start": 71,
       "verse_end": 71,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "72-75",
+      "text": "Prepare a medicated ghee-cum-oil, taking cow's ghee and til oil and cooking it with four times the quantity of milk, adding the fat and marrow of whatever may be available of Jangala, gallinaceous and pecker group of creatures along with the decoction and paste of Jivaka, Rishabhaka, Meda, evening mallow, climbing asparagus, liquorice, thorny staff tree, two Kakolis, wild green gram, wild black gram, decaradices, hog's weed, heart-leaved sida, guduch, white yam, winter cherry and. Indian rockfoil. This is curative of rheumatic condition [vata-shonita] and severe diseases due to Vata-provocation, affecting the whole body.",
+      "section": "Treatment in Extenso",
+      "verse_start": 72,
+      "verse_end": 75,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -789,10 +809,20 @@
     },
     {
       "verse_number": "133",
-      "text": "The application, made of til, Buchanan's mango, liquorice, lotus-rhizomes and root of country willow, pounded with goat s milk, is curative of redness and burning.\n134-134¾. The application made of lotus-rhizomes, madder, Indian berberry, liquorice, sandal wood, sugar candy, elephant grass, powder of roasted paddy, lentils, cuscus-grass and Himalayan cherry, is curative of pain, burning, acute spreading affection, redness and swelling. These applications are used in rheumatic conditions associated with predominant morbidity of Pitta and blood",
+      "text": "The application, made of til, Buchanan's mango, liquorice, lotus-rhizomes and root of country willow, pounded with goat s milk, is curative of redness and burning.",
       "section": "Treatment in Extenso",
       "verse_start": 133,
       "verse_end": 133,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "134-134¾",
+      "text": "The application made of lotus-rhizomes, madder, Indian berberry, liquorice, sandal wood, sugar candy, elephant grass, powder of roasted paddy, lentils, cuscus-grass and Himalayan cherry, is curative of pain, burning, acute spreading affection, redness and swelling. These applications are used in rheumatic conditions associated with predominant morbidity of Pitta and blood",
+      "section": "Treatment in Extenso",
+      "verse_start": 134,
+      "verse_end": 134,
       "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
@@ -1008,14 +1038,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 100,
-  "word_count": 4884,
+  "total_verses": 103,
+  "word_count": 4880,
   "pages": [
     {
       "page": "-",
       "title": "The therapeutics of Rheumatic Conditions (vata-shonita-cikitsa)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083058.html",
-      "verses": 100
+      "verses": 103
     }
   ]
 }

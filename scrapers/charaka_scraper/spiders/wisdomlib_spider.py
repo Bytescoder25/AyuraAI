@@ -20,12 +20,44 @@ from charaka_scraper.verse_numbers import normalise_labels
 CHAPTER_TITLE_RE = re.compile(r"^Chapter\s+(\d+)([a-z]?)\s*[-–—:]\s*(.+)$", re.I)
 
 # Leading verse marker of a paragraph. The translation is inconsistent about it:
-# "1.", "1.We", "1, We", "4-5.", "8-14½." and "8-(10)." all occur.
+# "1.", "1.We", "1, We", "33; Enema", "4-5.", "8-14½.", "106-106¼." and
+# "8-(10)." all occur.
 VERSE_MARKER_RE = re.compile(
-    r"^\s*(\d+½?(?:\s*[-–—]\s*\(?\d+½?\)?)?)\s*[.,]\s*"
+    r"^\s*(\d+[½¼¾]?(?:\s*[-–—]\s*\(?\d+[½¼¾]?\)?)?)\s*[.,;]\s*"
 )
 # A few chapters open with no punctuation at all: "1 We shall now expound".
 VERSE_OPENER_RE = re.compile(r"^\s*(\d+)\s+(?=We shall now expound)", re.I)
+# Many verses are marked more loosely still. A bare number is also how
+# quantities and list items start ("16 tolas of ..."), so these forms count
+# only when the number continues the sequence (see _loose_marker):
+#   "23 The nutrient fluid"   "104-105½ If the patient"   "35a If after"
+#   "70-74- Take 128 tolas"   "69- In impairment"         "26' In the vitiated"
+#   "124-125 (1) White flowered lead-wort"
+LOOSE_MARKER_RE = re.compile(
+    r"^\s*(\d+[½¼¾]?(?:\s*[-–—]\s*\(?\d+[½¼¾]?\)?)?)[ab]?\s*[-'’]?\s+(?=[A-Z\"'(])"
+)
+#   "54 56. Hereafter"  "66 66½. The ghee"  "59 60, Prepare": a range with a space
+SPACED_RANGE_RE = re.compile(r"^\s*(\d+)\s+(\d+[½¼¾]?)\s*[.,;]\s*")
+#   "2 2 What are the indications" (verse 22)
+SPLIT_DIGITS_RE = re.compile(r"^\s*(\d)\s(\d)\s+(?=[A-Z])")
+#   "196497 Owing to" (196-197 with the separator lost): read as the next verse
+GLUED_RE = re.compile(r"^\s*(\d{4,})\s+(?=[A-Z])")
+# Typing slips in the website's markers, repaired before matching:
+#   "8-(l)" (letter l for 1), "I95-195½." (letter I for 1),
+#   "13-14J." (J for ½), "91-91 ½." (space before the half)
+OCR_FIXES = [
+    (re.compile(r"^(\s*\d+\s*-?\s*\()l(\))"), r"\g<1>1\2"),
+    (re.compile(r"^(\s*)I(\d)"), r"\g<1>1\2"),
+    (re.compile(r"^(\s*\d+(?:\s*-\s*\d+)?)J(?=[.,;])"), r"\1½"),
+    (re.compile(r"^(\s*\d+(?:\s*-\s*\d+)?)\s+([½¼¾])"), r"\1\2"),
+]
+# How far past the previous verse a bare number may jump.
+MAX_LOOSE_JUMP = 6
+# The longest range a single label covers (Sutrasthana 1 has "8-14½"; 40 is generous).
+MAX_RANGE = 40
+# A part number printed after the verse number: "7.-(1) There are five modes",
+# "4.-3. 60 Preparations" — verse 7 part 1, verse 4 part 3.
+PART_PREFIX_RE = re.compile(r"^-\s*\(?(\d+)\)?\s*[.,;]?\s*")
 # Fully bracketed paragraphs are section labels: "[Cf. Previous chapter]".
 SECTION_LABEL_RE = re.compile(r"^\[[^\]]+\]$")
 
@@ -61,6 +93,47 @@ def _continues_a_list(label: str, body: str, previous: str) -> bool:
     if n == 1:
         return previous.rstrip().endswith((":", ":-", "-"))
     return bool(re.search(rf"(?<!\d){n - 1}\s*[.,]?\s+[A-Za-z]", previous[-300:]))
+
+
+def _last_verse(label: str) -> int | None:
+    """The last verse a label covers: "8-14½" -> 14, "3-1" (verse 3, part 1) -> 3.
+
+    "65-651" is the website's garbled "65-65½" (see verse_numbers.py), and no
+    range runs on for dozens of verses, so both read as the first number.
+    """
+    numbers = [int(n) for n in re.findall(r"\d+", label)]
+    if not numbers:
+        return None
+    first = numbers[0]
+    if len(numbers) > 1 and first <= numbers[1] <= first + MAX_RANGE and str(numbers[1]) != f"{first}1":
+        return numbers[1]
+    return first
+
+
+def _continues_sequence(label: str, previous_label: str) -> bool:
+    """Is a bare "23" the next verse after "22", rather than a quantity or list item?"""
+    previous = _last_verse(previous_label)
+    first = int(re.match(r"\d+", label).group())
+    return previous is not None and previous < first <= previous + MAX_LOOSE_JUMP
+
+
+def _loose_marker(text: str, previous_label: str) -> tuple[str, int] | None:
+    """(label, end of marker) for a loosely marked verse that continues the sequence."""
+    candidates = []
+    if match := SPACED_RANGE_RE.match(text):
+        if int(re.match(r"\d+", match.group(2)).group()) >= int(match.group(1)):
+            candidates.append((f"{match.group(1)}-{match.group(2)}", match.end()))
+    if match := LOOSE_MARKER_RE.match(text):
+        candidates.append((re.sub(r"[ ()]", "", match.group(1)), match.end()))
+    if match := SPLIT_DIGITS_RE.match(text):
+        candidates.append((match.group(1) + match.group(2), match.end()))
+    if (match := GLUED_RE.match(text)) and (previous := _last_verse(previous_label)):
+        digits = match.group(1)
+        for step in range(1, MAX_LOOSE_JUMP + 1):
+            if digits.startswith(str(previous + step)):
+                candidates.append((str(previous + step), match.end()))
+                break
+    return next(((label, end) for label, end in candidates if _continues_sequence(label, previous_label)), None)
 
 
 class WisdomLibSpider(scrapy.Spider):
@@ -162,25 +235,43 @@ class WisdomLibSpider(scrapy.Spider):
                 section = text.strip("[]")
                 continue
 
-            marker = VERSE_MARKER_RE.match(text) or VERSE_OPENER_RE.match(text)
-            if marker and verses and _continues_a_list(marker.group(1), text[marker.end():], verses[-1]["text"]):
-                marker = None  # "31 Metallic taste, 32 Fetor Oris, ..." is list item 31, not verse 31
-            if marker:
-                verses.append(
-                    {
-                        "verse_number": re.sub(r"[ ()]", "", marker.group(1)),
-                        "text": text[marker.end():].strip(),
-                        "section": section,
-                    }
-                )
-            elif verses:
-                verses[-1]["text"] += "\n" + text
-            else:
-                # Text before the first numbered verse is a chapter subtitle,
-                # e.g. "The first quarter of the chapter on Vitalization".
-                section = text
+            # A paragraph can hold several verses separated by <br>: "... bandage
+            # the wound.<br>66 66½. When they are replaced ...". A line after the
+            # first starts a verse only if its number continues the sequence,
+            # since such lines are also how numbered lists are printed.
+            lines = text.split("\n") if tag == "p" else [text]
+            for index, line in enumerate(lines):
+                section = self._add_paragraph(verses, line, section, within_paragraph=index > 0)
 
         return verses
+
+    @staticmethod
+    def _add_paragraph(verses: list[dict], text: str, section: str, within_paragraph: bool) -> str:
+        """Start a new verse or continue the last one; returns the current section."""
+        for pattern, replacement in OCR_FIXES:
+            text = pattern.sub(replacement, text)
+        found = None
+        if marker := VERSE_MARKER_RE.match(text) or VERSE_OPENER_RE.match(text):
+            found = (re.sub(r"[ ()]", "", marker.group(1)), marker.end())
+        elif verses:
+            found = _loose_marker(text, verses[-1]["verse_number"])
+        if found and verses and within_paragraph and not _continues_sequence(found[0], verses[-1]["verse_number"]):
+            found = None
+        if found and verses and _continues_a_list(found[0], text[found[1]:], verses[-1]["text"]):
+            found = None  # "31 Metallic taste, 32 Fetor Oris, ..." is list item 31, not verse 31
+        if found:
+            label, body = found[0], text[found[1]:].strip()
+            part = PART_PREFIX_RE.match(body) if label.isdigit() else None
+            if part:
+                label, body = f"{label}-{part.group(1)}", body[part.end():]
+            verses.append({"verse_number": label, "text": body, "section": section})
+        elif verses:
+            verses[-1]["text"] += "\n" + text
+        else:
+            # Text before the first numbered verse is a chapter subtitle,
+            # e.g. "The first quarter of the chapter on Vitalization".
+            section = text
+        return section
 
     def _node_text(self, node, tag):
         """Flatten one block element to text, keeping tables and lists readable."""

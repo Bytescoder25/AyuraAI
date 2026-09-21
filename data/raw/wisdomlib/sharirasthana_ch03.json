@@ -5,7 +5,7 @@
   "chapter_number": 3,
   "chapter_title": "The Formation of the Fetus (garbha-avakranti)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083004.html",
-  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "scraped_at": "2026-09-21T12:49:53+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -199,11 +199,21 @@
     },
     {
       "verse_number": "8-3",
-      "text": "The mere transition of an existent thing into another state is styled \"birth\" with reference to that new state or that new condition. Thus, for instance, prior to their union, spermatazoa, ovum and the spirit, though existing all the time, do not attain the status of the embryo, but acquire it only after their union. Thus also prior to the birth of a child, a man though existing all the time, has no claim to paternity, but it comes to him after the birth of the child. In the same manner, it is of the embryo, existing all the time, that the conditions of \"having been born\" and \"having yet to be born\" are predicated with reference to a given situation.\n9 (1). However, neither the mother, nor the father, nor yet the spirit is in the total sense, an autonomous agent in the formation of the embryo. They (the mother etc.) act to some extent by themselves and to some extent under the compulsion of actions done iu a former life; again sometimes they are equipped with the means and sometimes they are not.",
+      "text": "The mere transition of an existent thing into another state is styled \"birth\" with reference to that new state or that new condition. Thus, for instance, prior to their union, spermatazoa, ovum and the spirit, though existing all the time, do not attain the status of the embryo, but acquire it only after their union. Thus also prior to the birth of a child, a man though existing all the time, has no claim to paternity, but it comes to him after the birth of the child. In the same manner, it is of the embryo, existing all the time, that the conditions of \"having been born\" and \"having yet to be born\" are predicated with reference to a given situation.",
       "section": "The Spermo-plasmic traits",
       "verse_start": 8,
       "verse_end": 8,
       "verse_part": 3,
+      "is_colophon": false,
+      "verse_uncertain": false
+    },
+    {
+      "verse_number": "9",
+      "text": "(1). However, neither the mother, nor the father, nor yet the spirit is in the total sense, an autonomous agent in the formation of the embryo. They (the mother etc.) act to some extent by themselves and to some extent under the compulsion of actions done iu a former life; again sometimes they are equipped with the means and sometimes they are not.",
+      "section": "The Spermo-plasmic traits",
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_part": null,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -488,14 +498,14 @@
       "verse_uncertain": false
     }
   ],
-  "total_verses": 48,
-  "word_count": 3149,
+  "total_verses": 49,
+  "word_count": 3148,
   "pages": [
     {
       "page": "-",
       "title": "The Formation of the Fetus (garbha-avakranti)",
       "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083004.html",
-      "verses": 48
+      "verses": 49
     }
   ]
 }

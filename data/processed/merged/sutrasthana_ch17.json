@@ -1,0 +1,2558 @@
+{
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 17,
+  "chapter_slug": "sutrasthana_ch17",
+  "chapter_title_english": "Diseases of three vital organs including Head and other conditions",
+  "chapter_title_english_alt": "The diseases of the head (shiroroga) and of the heart (hridroga)",
+  "chapter_title_sanskrit": "Kiyanta Shiraseeya Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Kiyanta_Shiraseeya_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627527.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The diseases of the head (shiroroga) and of the heart (hridroga)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627527.html",
+        "verses": 99
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "sutrasthana_ch17_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": "Description of ojas",
+      "sanskrit": "अथातः कियन्तःशिरसीयमध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "Athātaḥ kiyantaḥśirasīyamadhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Kiyanta Shiraseeya\" (Diseases of three vital organs including Head and other conditions). Thus said Lord Atreya.\n\n(As honey is collected by bees from various fruits and flowers, similarly ojas is collected by the inherent vital qualities of a man from the various physiological processes that take place in the body)",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled \"How many are the diseases of the head (Shiroroga-śiroroga)?\"\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2",
+          "1"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 56
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v003-004",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 4,
+      "verse_label": "3-4",
+      "section": "Questions by Agnivesha",
+      "sanskrit": "कियन्तः शिरसि प्रोक्ता रोगा हृदि च देहिनाम्।\nकति चाप्यनिलादीनां रोगा मानविकल्पजाः॥३॥\nक्षयाः कति समाख्याताः पिडकाः कति चानघ!।\nगतिः कतिविधा चोक्ता दोषाणां दोषसूदन!॥४॥",
+      "transliteration": "kiyantaḥ śirasi prōktā rōgā hr̥di ca dēhinām।\nkati cāpyanilādīnāṁ rōgā mānavikalpajāḥ॥3॥\nkṣayāḥ kati samākhyātāḥ piḍakāḥ kati cānagha!।\ngatiḥ katividhā cōktā dōṣāṇāṁ dōṣasūdana!॥4॥",
+      "transliteration_generated": false,
+      "english": "(Agnivesha asked the questions) \"Oh God! How many are the diseases of head and heart of human beings? How many are the disorders caused by the varied combinations of discordant vata and other dosha? How many are the disorders caused by kshaya? How many are the papules (pidika)? O Holy One and Dispeller of Dosha! How many types of gati of dosha are there?",
+      "english_source": "carakaonline",
+      "english_alt": "How many are said to be the diseases of the head (Shiroroga-śiroroga) and of the heart (Hridroga-hṛdroga) afflicting humanity and how many are the disorders produced by the varied combinations of discordant Vata and other humors? How many are the wasting diseases enumerated, and how many are the inflammatory swellings? O, holy one! and how many are said to be the courses of the humors, O, dispeller of morbid humors!",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3-4"
+        ],
+        "wisdomlib": [
+          "3-4"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 64
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v005-005",
+      "pada": null,
+      "verse_start": 5,
+      "verse_end": 5,
+      "verse_label": "5",
+      "section": "Explanation by Atreya",
+      "sanskrit": "हुताशवेशस्य वचस्तच्छ्रुत्वा गुरुरब्रवीत्।\nपृष्टवानसि यत् सौम्य! तन्मे शृणु सविस्तरम्॥५॥",
+      "transliteration": "hutāśavēśasya vacastacchrutvā gururabravīt।\npr̥ṣṭavānasi yat saumya! tanmē śr̥ṇu savistaram॥5॥",
+      "transliteration_generated": false,
+      "english": "On hearing the above questions of Agnivesha, Guru Atreya said \"O gentle one! Hear me for the detailed description\"",
+      "english_source": "carakaonline",
+      "english_alt": "Having heard these words of Agnivesha, the Master said, \"O, gentle one! hear me describe in detail all that you have asked.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "5"
+        ],
+        "wisdomlib": [
+          "5"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v006-006",
+      "pada": null,
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_label": "6",
+      "section": "Number of diseases",
+      "sanskrit": "दृष्टाः पञ्च शिरोरोगाः पञ्चैव हृदयामयाः।\nव्याधीनां ह्यधिका षष्टिर्दोषमानविकल्पजा॥६॥",
+      "transliteration": "dr̥ṣṭāḥ pañca śirōrōgāḥ pañcaiva hr̥dayāmayāḥ।\nvyādhīnāṁ hyadhikā ṣaṣṭirdōṣamānavikalpajā॥6॥",
+      "transliteration_generated": false,
+      "english": "\"There are five shiroroga (diseases of head) and five hridroga (diseases of heart). On the basis of permutations and combinations of dosha, there are sixty-two disorders\"",
+      "english_source": "carakaonline",
+      "english_alt": "Five types of diseases of the head (shiroroga) are observed to exist and five of the heart; there are sixty-two disorders classified according to minute pathological variations in the humors.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "6"
+        ],
+        "wisdomlib": [
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.51,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v007-007",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 7,
+      "verse_label": "7",
+      "section": "Number of diseases",
+      "sanskrit": "दशाष्टौ च क्षयाः सप्त पिडका माधुमेहिकाः।\nदोषाणां त्रिविधा चोक्ता गतिर्विस्तरतः शृणु॥७॥",
+      "transliteration": "daśāṣṭau ca kṣayāḥ sapta piḍakā mādhumēhikāḥ।\ndōṣāṇāṁ trividhā cōktā gatirvistarataḥ śr̥ṇu॥7॥",
+      "transliteration_generated": false,
+      "english": "\"There are eighteen varieties of kshaya, seven varieties of pidika (pustule/carbuncles) caused due to madhumeha and three courses (gati) of dosha. These are being described in detail henceforth\"",
+      "english_source": "carakaonline",
+      "english_alt": "There are eighteen varieties of wasting diseases, seven inflammatory swellings caused by diabetes, and three are the courses of the humors. Now hear them in detail.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7"
+        ],
+        "wisdomlib": [
+          "7"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v008-011",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 11,
+      "verse_label": "8-11",
+      "section": "Causes of diseases of head",
+      "sanskrit": "सन्धारणाद्दिवास्वप्नाद्रात्रौ जागरणान्मदात्।\nउच्चैर्भाष्यादवश्यायात् प्राग्वातादतिमैथुनात्॥८॥\nगन्धादसात्म्यादाघ्राताद्रजोधूमहिमातपात्।\nगुर्वम्लहरितादानादति शीताम्बुसेवनात्॥९॥\nशिरोऽभिघाताद्दुष्टामाद्रोदनाद्बाष्पनिग्रहात् ।\nमेघागमान्मनस्तापाद्देशकालविपर्ययात्॥१०॥\nवातादयः प्रकुप्यन्ति शिरस्यस्रं च दुष्यति।\nततः शिरसि जायन्ते रोगा विविधलक्षणाः॥११॥",
+      "transliteration": "sandhāraṇāddivāsvapnādrātrau jāgaraṇānmadāt।\nuccairbhāṣyādavaśyāyāt prāgvātādatimaithunāt॥8॥\ngandhādasātmyādāghrātādrajōdhūmahimātapāt।\ngurvamlaharitādānādati śītāmbusēvanāt॥9॥\nśirō'bhighātādduṣṭāmādrōdanādbāṣpanigrahāt ।\nmēghāgamānmanastāpāddēśakālaviparyayāt॥10॥\nvātādayaḥ prakupyanti śirasyasraṁ ca duṣyati।\ntataḥ śirasi jāyantē rōgā vividhalakṣaṇāḥ॥11॥",
+      "transliteration_generated": false,
+      "english": "Suppression of natural urges, day-sleep, insomnia, intoxication, talking too loudly, exposure to frost, exposure to wind from the front, excessive sex, inhalation of unwholesome (or toxic) smell, exposure to dust, smoke, cold and sun, over eating of heavy, sour and green food, use of very cold water, trauma to the head, formation of products of improper digestion and metabolism in the body (i.e., ama), excessive weeping or suppression of tears, cloudy weather, irritation of mind/anxiety (manastapa), and anomalous climate/season are the general causative factors of shiroroga. The above factors provoke or vitiate vata, affecting rakta (blood circulation) in the head leading to shiroroga with various symptoms",
+      "english_source": "carakaonline",
+      "english_alt": "By suppression of the natural urges, by day-sleep, waking at night, intoxication, talking too loud, exposure to frost, and facing headwinds, excess of the sex-act, inhalation of unwholesome odors, by dust, smoke, cold, heat, over-eating of heavy and sour articles and greens, by the use of very cold water, by trauma of the head, morbid chyme, excessive weeping, supression of tears, onset of rains, mental affliction and abnormal clime and season, the Vata and other humors are provoked and the blood in the head gets vitiated. Consequently diseases with various symptoms afflict the head.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8-11"
+        ],
+        "wisdomlib": [
+          "8-11"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 106
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Importance of the Head",
+      "sanskrit": "प्राणाः प्राणभृतां यत्र श्रिताः सर्वेन्द्रियाणि च।\nयदुत्तमाङ्गमाङ्गानां शिरस्तदभिधीयते॥१२॥",
+      "transliteration": "prāṇāḥ prāṇabhr̥tāṁ yatra śritāḥ sarvēndriyāṇi ca।\nyaduttamāṅgamāṅgānāṁ śirastadabhidhīyatē॥12॥",
+      "transliteration_generated": false,
+      "english": "Shira (head) is foremost among all organs as it is the region of the body where the vital centres and all the senses (indriya) of a living-being are located It is vital (uttama) amongst all the other organs of the body",
+      "english_source": "carakaonline",
+      "english_alt": "The limb wherein are situated the vital centres of living creatures, which is the seat of all senses and which is the best of all the limbs of the body, is named the Head.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 41
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v013-014",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 14,
+      "verse_label": "13-14",
+      "section": "Diseases of the Head",
+      "sanskrit": "अर्धावभेदको वा स्यात् सर्वं वा रुज्यते शिरः।\nप्रतिश्यामुखनासाक्षिकर्णरोगशिरोभ्रमाः॥१३॥\nअर्दितं शिरसः कम्पो गलमन्याहनुग्रहः।\nविविधाश्चापरे रोगा वातादिक्रिमिसम्भवाः॥१४॥",
+      "transliteration": "ardhāvabhēdakō vā syāt sarvaṁ vā rujyatē śiraḥ।\npratiśyāmukhanāsākṣikarṇarōgaśirōbhramāḥ॥13॥\narditaṁ śirasaḥ kampō galamanyāhanugrahaḥ।\nvividhāścāparē rōgā vātādikrimisambhavāḥ॥14॥",
+      "transliteration_generated": false,
+      "english": "Hemicrania (ardhavabhedaka), headache (sarvam va rujyate shiraḥ) (i.e., that which may involve whole of head), coryza (pratishyaya), disorders of mouth, nose, eyes, and ears (mukhanasakshikarṇaroga), giddiness/vertigo (shirobhramaḥ), facial paralysis (ardita), tremors of the head (shirasaḥ kampa), stiffness of the neck, nape and jaw (galamanyāhanugrahah) and other such diseases of the head are caused by dosha and micro-organisms/worms (krimi).",
+      "english_source": "carakaonline",
+      "english_alt": "Hemicrania, aching of the whole head, coryza, diseases of the mouth, nose, eyes and ears, giddness [giddiness?],\n\nfacial paralysis, head-tremor, spasm of throat, neck or of jaws-these and various others are the diseases born of morbid Vata and other humors and of parasitic infection.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13-14"
+        ],
+        "wisdomlib": [
+          "13",
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 58
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "Types of Diseases of Head",
+      "sanskrit": "पृथग्दिष्टास्तु ये पञ्च सङ्ग्रहे परमर्षिभिः।\nशिरोगदांस्ताञ्छृणु मे यथास्वैर्हेतुलक्षणैः॥१५॥",
+      "transliteration": "pr̥thagdiṣṭāstu yē pañca saṅgrahē paramarṣibhiḥ।\nśirōgadāṁstāñchr̥ṇu mē yathāsvairhētulakṣaṇaiḥ॥15॥",
+      "transliteration_generated": false,
+      "english": "As mentioned in Ashtodariya Adhyaya, there are five types of shiroroga that are described here with their etiological factors, signs and symptoms",
+      "english_source": "carakaonline",
+      "english_alt": "Listen as I describe the five head-diseases with their particular causes and symytoms and which are described by the great sages separately in the chapter entitled \"Enumeration of Diseases.\"",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.15,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v016-018",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 18,
+      "verse_label": "16-18",
+      "section": "Vata - dominant diseases of the Head",
+      "sanskrit": "उच्चैर्भाष्यातिभाष्याभ्यां तीक्ष्णपानात् प्रजागरात्।\nशीतमारुतसंस्पर्शाद्व्यवायाद्वेगनिग्रहात्॥१६॥\nउपवासादभीघाताद्विरेकाद्वमनादति।\nबाष्पशोकभयत्रासाद्भारमार्गातिकर्शनात्॥१७॥\nशिरोगताः सिरा वृद्धो वायुराविश्य कुप्यति।\nततः शूलं महत्तस्य वातात् समुपजायते॥१८॥",
+      "transliteration": "uccairbhāṣyātibhāṣyābhyāṁ tīkṣṇapānāt prajāgarāt।\nśītamārutasaṁsparśādvyavāyādvēganigrahāt॥16॥\nupavāsādabhīghātādvirēkādvamanādati।\nbāṣpaśōkabhayatrāsādbhāramārgātikarśanāt॥17॥\nśirōgatāḥ sirā vr̥ddhō vāyurāviśya kupyati।\ntataḥ śūlaṁ mahattasya vātāt samupajāyatē॥18॥",
+      "transliteration_generated": false,
+      "english": "Indulgence in loud speech, excessive talk, strong drinks, awaking till late night, exposure to cold wind, excessive sexual act, suppression of natural physical urges, fasting, trauma, excessive/strong vamana or virechana, excessive weeping, grief, fear, terror, excessive-load carrying, way-faring, severe emaciation leads to provocation of vata which by affecting the vessels of the head gets further provoked and produces severe pain in head",
+      "english_source": "carakaonline",
+      "english_alt": "By loud speech, excessive talk, strong drinks, waking at night, excessive sex-act, suppression of natural urges, fasting, trauma, severe purgation and vomiting and by excessive weeping, grief, fear, terror, loadcarrying, way-faring and severe emaciation, when the increased Vata entering the vessels of the head, gets provoked, there occurs severe aching pain in the head due to morbid Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16-18"
+        ],
+        "wisdomlib": [
+          "16-18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.65,
+      "notes": [],
+      "word_count": 62
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v019-021",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 21,
+      "verse_label": "19-21",
+      "section": "Symptoms of vata- dominant diseases of head",
+      "sanskrit": "निस्तुद्येते भृशं शङ्कौ घाटा सम्भिद्यते तथा।\nसभ्रूमध्यं ललाटं च तपतीवातिवेदनम्॥१९॥\nवध्येते स्वनतः श्रोत्रे निष्कृष्येते इवाक्षिणी।\nघूर्णतीव शिरः सर्वं सन्धिभ्य इव मुच्यते॥२०॥\nस्फुरत्यति सिराजालं स्तभ्यते च शिरोधरा।\nस्निग्धोष्णमुपशेते च शिरोरोगेऽनिलात्मके॥२१॥",
+      "transliteration": "nistudyētē bhr̥śaṁ śaṅkau ghāṭā sambhidyatē tathā।\nsabhrūmadhyaṁ lalāṭaṁ ca tapatīvātivēdanam॥19॥\nvadhyētē svanataḥ śrōtrē niṣkr̥ṣyētē ivākṣiṇī।\nghūrṇatīva śiraḥ sarvaṁ sandhibhya iva mucyatē॥20॥\nsphuratyati sirājālaṁ stabhyatē ca śirōdharā।\nsnigdhōṣṇamupaśētē ca śirōrōgē'nilātmakē॥21॥",
+      "transliteration_generated": false,
+      "english": "Intense pain in both the temples, splitting sensation in the nape, excessive heat and pain in forehead and between the eyebrows region, severe cutting pain and dissonances in ear, feeling as if the eyes are being gouged out, dizziness, sense of separateness in all the joints, excessive throbs in blood vasculature, stiffness of neck are the symptoms of vataja shiroroga. Use of hot and unctuous things provides relief in vata type of headache",
+      "english_source": "carakaonline",
+      "english_alt": "There is intense pain in both the temples, splitting sensation in the nape, excessive heat and pain in the forehead and in the inter-superciliary region; there occur pain and noises in the ear, a feeling in the eyes as of being extracted, whirling in the head and a sense of separatedness in all the joints. The vessels throb excessively and the neck becomes stiffened; and unctuous and hot things become homologatory in the headache of the Vata type.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19-21"
+        ],
+        "wisdomlib": [
+          "19-21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.58,
+      "notes": [],
+      "word_count": 73
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "Pitta- dominant diseases of the Head",
+      "sanskrit": "कट्वम्ललवणक्षारमद्यक्रोधातपानलैः।\nपित्तं शिरसि सन्दुष्टं शिरोरोगाय कल्पते॥२२॥",
+      "transliteration": "kaṭvamlalavaṇakṣāramadyakrōdhātapānalaiḥ।\npittaṁ śirasi sanduṣṭaṁ śirōrōgāya kalpatē॥22॥",
+      "transliteration_generated": false,
+      "english": "Excessive use of pungent, sour, salty and alkali substances and wine, exposure to sun (or heat) and anger leads to provocation of pitta, which by lodging in the head produces pitta dominant diseases of head",
+      "english_source": "carakaonline",
+      "english_alt": "The Pitta lodged in the head, being much vitiated by the use of pungent and acid articles, salt, alkali, wine and by anger, heat and fire, causes disorders of the head.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "Symptoms of pitta dominant diseases of head",
+      "sanskrit": "दह्यते रुज्यते तेन शिरः शीतं सुषूयते ।\nदह्येते चक्षुषी तृष्णा भ्रमः स्वेदश्च जायते॥२३॥",
+      "transliteration": "dahyatē rujyatē tēna śiraḥ śītaṁ suṣūyatē ।\ndahyētē cakṣuṣī tr̥ṣṇā bhramaḥ svēdaśca jāyatē॥23॥",
+      "transliteration_generated": false,
+      "english": "Burning sensation and pain in the head, desire for cold things, burning sensation in the eyes, thirst, giddiness and perspiration are the symptoms of pitta dominant diseases of head",
+      "english_source": "carakaonline",
+      "english_alt": "In this condition, there is heat and pain in the head, a desire for cold things, burning sensation in the eyes, and there occur also thirst, giddiness and perspiration.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.76,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "Kapha-dominant diseases of head",
+      "sanskrit": "आस्यासुखैः स्वप्नसुखैर्गुरुस्निग्धातिभोजनैः।\nश्लेष्मा शिरसि सन्दुष्टः शिरोरोगाय कल्पते॥२४॥",
+      "transliteration": "āsyāsukhaiḥ svapnasukhairgurusnigdhātibhōjanaiḥ।\nślēṣmā śirasi sanduṣṭaḥ śirōrōgāya kalpatē॥24॥",
+      "transliteration_generated": false,
+      "english": "Due to sedentary life-style, excessive sleep, indulgence in intake of heavy and unctuous meals or excessive food intake, kapha gets provoked in the head and produces kapha dominant diseases of head.",
+      "english_source": "carakaonline",
+      "english_alt": "As a consequence of indulgence in a sedentary life and sleep and the it take of a heavy, unctuous and excessive diet, the Kapha gets vitiated and provoked in the head and causes general diseases of the head (shiroroga).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.65,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "Symptoms of kapha dominant diseases of head",
+      "sanskrit": "शिरो मन्दरुजं तेन सुप्तं स्तिमितभारिकम्।\nभवत्युत्पद्यते तन्द्रा तथाऽऽलस्यमरोचकः॥२५॥",
+      "transliteration": "śirō mandarujaṁ tēna suptaṁ stimitabhārikam।\nbhavatyutpadyatē tandrā tathālasyamarōcakaḥ॥25॥",
+      "transliteration_generated": false,
+      "english": "Dull headache, numbness, stiffness and heaviness in head, drowsiness, laziness and anorexia are the symptoms of kapha doinant diseases of head",
+      "english_source": "carakaonline",
+      "english_alt": "In this condition there occur mild pain, numbness, stiffness and heaviness in the head as also torpor, indolence and anorexia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Three dosha-dominant disease of head",
+      "sanskrit": "वाताच्छूलं भ्रमः कम्पः पिताद्दाहो मदस्तृषा।\nकफाद्गुरुत्वं तन्द्रा च शिरोरोगे त्रिदोषजे॥२६॥",
+      "transliteration": "vātācchūlaṁ bhramaḥ kampaḥ pitāddāhō madastr̥ṣā।\nkaphādgurutvaṁ tandrā ca śirōrōgē tridōṣajē॥26॥",
+      "transliteration_generated": false,
+      "english": "In tridoshaja shiroroga aching pain, giddiness and tremors occur due to vata, burning sensation, intoxication and thirst occur due to pitta', and heaviness and drowsiness occur due to kapha",
+      "english_source": "carakaonline",
+      "english_alt": "In the diseases of the head paused by tridiscordance, aching pain, giddiness and tremors occur due to Vata, burning sensation, intoxication and thirst due to Pitta, and heaviness and torpor due to Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.77,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v027-028",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 28,
+      "verse_label": "27-28",
+      "section": "Etiological factors and pathogenesis of krimija shiroroga (disease of head due to parasites/micro-organisms)",
+      "sanskrit": "तिलक्षीरगुडाजीर्णपूतिसङ्कीर्णभोजनात्।\nक्लेदोऽसृक्कफमांसानां दोषलस्योपजायते॥२७॥\nततः शिरसि सङ्क्लेदात् क्रिमयः पापकर्मणः।\nजनयन्ति शिरोरोगं जाता बीभत्सलक्षणम्॥२८॥",
+      "transliteration": "tilakṣīraguḍājīrṇapūtisaṅkīrṇabhōjanāt।\nklēdō'sr̥kkaphamāṁsānāṁ dōṣalasyōpajāyatē॥27॥\ntataḥ śirasi saṅklēdāt krimayaḥ pāpakarmaṇaḥ।\njanayanti śirōrōgaṁ jātā bībhatsalakṣaṇam॥28॥",
+      "transliteration_generated": false,
+      "english": "When a person with provoked dosha indulges in excessive intake of sesame, milk, molasses,takes meals even when previous meal has not properly digested, eats putrefied or promiscuous food, and/or takes incompatible diet - it causes pathological discharges of rakta, kapha and mamsa, wherein parasites are produced, leading to krimija shiroroga with dreadful symptoms",
+      "english_source": "carakaonline",
+      "english_alt": "By taking til, milk and gur in excess by taking predigestion-meal of eating putrified or promiscuous food, there occurs pathological softening of blood Kapha and flesh in the body of one whose humor is already vitiated\n\nThen, the parasites born in the pabulum of the pathologically soft, ened tissues in the head of this sinful man; give rise to diseases of the head (shiroroga), attended with dreadful symptoms.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27-28"
+        ],
+        "wisdomlib": [
+          "27",
+          "28"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 53
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v029-029",
+      "pada": null,
+      "verse_start": 29,
+      "verse_end": 29,
+      "verse_label": "29",
+      "section": "Symptoms of krimija shiroroga",
+      "sanskrit": "व्यधच्छेदरुजाकण्डूशोफदौर्गत्यदुःखितम् ।\nक्रिमिरोगातुरं विद्यात् क्रिमीणां दर्शनेन च॥२९॥",
+      "transliteration": "vyadhacchēdarujākaṇḍūśōphadaurgatyaduḥkhitam ।\nkrimirōgāturaṁ vidyāt krimīṇāṁ darśanēna ca॥29॥",
+      "transliteration_generated": false,
+      "english": "The patient of krimija shiroroga suffers from piercing, cutting or aching pains in the head with itching, swelling and foul smelling and detectable parasites",
+      "english_source": "carakaonline",
+      "english_alt": "The patient with parasitic infection of the head is to be recognised by the piercing, cutting or aching pains, by itching swelling, and fetor and by the presence of parasites,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "29"
+        ],
+        "wisdomlib": [
+          "29"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.62,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v030-030",
+      "pada": null,
+      "verse_start": 30,
+      "verse_end": 30,
+      "verse_label": "30",
+      "section": "Etiological factors and pathogenesis of vata-dominant disease of heart (vataja hridroga)",
+      "sanskrit": "शोकोपवासव्यायामरूक्षशुष्काल्पभोजनैः ।\nवायुराविश्य हृदयं जनयत्युत्तमां रुजम्॥३०॥",
+      "transliteration": "śōkōpavāsavyāyāmarūkṣaśuṣkālpabhōjanaiḥ ।\nvāyurāviśya hr̥dayaṁ janayatyuttamāṁ rujam॥30॥",
+      "transliteration_generated": false,
+      "english": "Grief, fasting, over-exercise, intake of rough (non oily or ununctuous) or dry food articles, or food items of low nutritional value are the key etiological factors of vata dominant diseases of heart. Provoked vata, due to these causes, produces severe chest pain by affecting the heart.",
+      "english_source": "carakaonline",
+      "english_alt": "Owing to grief, fasting and over-exercise and un-unctuous, dry and scanty meals, the Vata enters the heart and causes severe pain.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "30"
+        ],
+        "wisdomlib": [
+          "30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v031-031",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 31,
+      "verse_label": "31",
+      "section": "Symptoms of vata-dominant disease of heart",
+      "sanskrit": "वेपथुर्वेष्टनं स्तम्भः प्रमोहः शून्यता दरः ।\nहृदि वातातुरे रूपं जीर्णे चात्यर्थवेदना॥३१॥",
+      "transliteration": "vēpathurvēṣṭanaṁ stambhaḥ pramōhaḥ śūnyatā daraḥ ।\nhr̥di vātāturē rūpaṁ jīrṇē cātyarthavēdanā॥31॥",
+      "transliteration_generated": false,
+      "english": "The symptoms of vata-dominant disease of heart are extra systole/ fibrillation, cardiac cramps, pauses in cardiac beats, stupor, sensation of emptiness in the cardiac region, and murmur (dara). The patient suffers from severe chest pain at the time of completion of digestion of the meal",
+      "english_source": "carakaonline",
+      "english_alt": "Tremors, cardiac cramps, pauses in cardiac beats, stupor, sensation of a void in the cardiac region, tachycardia and exceedingly severe pain on completion of digestion are the symptoms of cardiac disease due to Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31"
+        ],
+        "wisdomlib": [
+          "31"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.64,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v032-032",
+      "pada": null,
+      "verse_start": 32,
+      "verse_end": 32,
+      "verse_label": "32",
+      "section": "Etiological factors and pathogenesis of pitta-dominant heart diseases (pittaja hridroga)",
+      "sanskrit": "उष्णाम्ललवणक्षारकटुकाजीर्णभोजनैः।\nमद्यक्रोधातपैश्चाशु हृदि पित्तं प्रकुप्यति॥३२॥",
+      "transliteration": "uṣṇāmlalavaṇakṣārakaṭukājīrṇabhōjanaiḥ।\nmadyakrōdhātapaiścāśu hr̥di pittṁ prakupyati॥32॥",
+      "transliteration_generated": false,
+      "english": "Excessive intake of hot, sour, pungent, salty and alkaline food articles, alcohol, exposure to sun, and anger are the etiological factors of pitta-dominant heart diseases",
+      "english_source": "carakaonline",
+      "english_alt": "The Pitta is quickly provoked in the heart by the intake of hot, acid, salt, alkaline and pungent articles of diet, by eating predigestionmeal, by alcohol, anger and exposure to the heat of the sun.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "32"
+        ],
+        "wisdomlib": [
+          "32"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v033-033",
+      "pada": null,
+      "verse_start": 33,
+      "verse_end": 33,
+      "verse_label": "33",
+      "section": "Symptoms of pitta-dominant heart diseases",
+      "sanskrit": "हृद्दाहस्तिक्तता वक्रे तिक्ताम्लोद्गिरणं क्लमः।\nतृष्णा मूर्च्छा भ्रमः स्वेदः पित्तहृद्रोगलक्षणम्॥३३॥",
+      "transliteration": "hr̥ddāhastiktatā vakrē tiktāmlōdgiraṇaṁ klamaḥ।\ntr̥ṣṇā mūrcchā bhramaḥ svēdaḥ pittahr̥drōgalakṣaṇam॥33॥",
+      "transliteration_generated": false,
+      "english": "Burning sensation in the precordial region, bitter taste in mouth, sour eructation, exhaustion, thirst, fainting, giddiness and perspiration are the symptoms of pitta-dominant heart diseases",
+      "english_source": "carakaonline",
+      "english_alt": "Heart-burn (Hriddaha-hṛddāha), bitter taste in the mouth, bitter and acid eructations, exhaustion, thirst, fainting, giddiness, and perspiration are the symptoms of cardiac disease due to Pitta [pitta-hṛdroga].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "33"
+        ],
+        "wisdomlib": [
+          "33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.59,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v034-034",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 34,
+      "verse_label": "34",
+      "section": "Etiological factors and pathogenesis of kapha-dominant heart diseases (kaphaja hridroga)",
+      "sanskrit": "अत्यादानं गुरुस्निग्धमचिन्तनमचेष्टनम्।\nनिद्रासुखं चाभ्यधिकं कफहृद्रोगकारणम्॥३४॥",
+      "transliteration": "atyādānaṁ gurusnigdhamacintanamacēṣṭanam।\nnidrāsukhaṁ cābhyadhikaṁ kaphahr̥drōgakāraṇam॥34॥",
+      "transliteration_generated": false,
+      "english": "Over-eating, intake of heavy and fatty food substances, worry-free and sedentary lifestyle, excessive sleep are the etiological factors of kapha-dominant heart diseases",
+      "english_source": "carakaonline",
+      "english_alt": "Over-eating, heavy and fatty meals, care-free life, sedentary habits and over-indulgence in sleep are the causes of cardiac disease due to Kapha [kapha-hṛdroga].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34"
+        ],
+        "wisdomlib": [
+          "34"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v035-035",
+      "pada": null,
+      "verse_start": 35,
+      "verse_end": 35,
+      "verse_label": "35",
+      "section": "Symptoms of kapha-dominant heart diseases",
+      "sanskrit": "हृदयं कफहृद्रोगे सुप्तं स्तिमितभारिकम्।\nतन्द्रारुचिपरीतस्य भवत्यश्मावृतं यथा॥३५॥\nहेतुलक्षणसंसर्गादुच्यते सान्निपातिकः।\n(हृद्रोगः कष्टदः कष्टसाध्य उक्तो महर्षिभिः)",
+      "transliteration": "hr̥dayaṁ kaphahr̥drōgē suptaṁ stimitabhārikam।\ntandrāruciparītasya bhavatyaśmāvr̥taṁ yathā॥35॥\nhētulakṣaṇasaṁsargāducyatē sānnipātikaḥ।\n(hr̥drōgaḥ kaṣṭadaḥ kaṣṭasādhya uktō maharṣibhiḥ)",
+      "transliteration_generated": false,
+      "english": "Numbness, stiffness and heaviness in the precordial area, a stony sensation in the heart region, drowsiness and anorexia are the symptoms of 'kapha-dominant heart diseases\n\nIn tridoshaja hridroga, the etiological factors and symptoms of all the three dosha dominant types of the heart diseases are present. (tridoshaja hridroga is considered a most troublesome disease by great sages)",
+      "english_source": "carakaonline",
+      "english_alt": "In cardiac affection due to Kapha there occur numbness, stiffness, heaviness, and a sensation of pressure on all sides of the cardiac region as if pressed by a stone, while the person is afflicted with torpor and anorexia.\n\nCardiac disease is said to be due to tridiscordance when there is a combination of the above causes and the symptoms. (This cardiac disease is said to be very troublesome and formidable, by the great sages.)",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "35-1",
+          "35-2"
+        ],
+        "wisdomlib": [
+          "35",
+          "35½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 57
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v036-038",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 38,
+      "verse_label": "36-38",
+      "section": "Etiological factors and pathogenesis of krimija hridroga",
+      "sanskrit": "त्रिदोषजे तु हृद्रोगे यो दुरात्मा निषेवते॥३६॥\nतिलक्षीरगुडादीनि ग्रन्थिस्तस्योपजायते।\nमर्मैकदेशे सङ्क्लेदं रसश्चास्योपगच्छति॥३७॥\nसङ्क्लेदात् क्रिमयश्चास्य भवन्त्युपहतात्मनः।\nमर्मैकदेशे ते जाताः सर्पन्तो भक्षयन्ति च॥३८॥",
+      "transliteration": "tridōṣajē tu hr̥drōgē yō durātmā niṣēvatē॥36॥\ntilakṣīraguḍādīni granthistasyōpajāyatē।\nmarmaikadēśē saṅklēdaṁ rasaścāsyōpagacchati॥37॥\nsaṅklēdāt krimayaścāsya bhavantyupahatātmanaḥ।\nmarmaikadēśē tē jātāḥ sarpantō bhakṣayanti ca॥38॥",
+      "transliteration_generated": false,
+      "english": "An unfortunate person already suffering from tridoshaja hridroga, if further indulges in excessive intake of sesame, milk, and molasses, then he develops swelling (granthi) in the channels carrying nutrient fluid (rasavaha srotas) of the heart, leading to softening of the affected area and making it vulnerable to worm infestations. This infestation then spreads and consumes (bhakṣyanti) the heart tissues. It is krimija hridroga.",
+      "english_source": "carakaonline",
+      "english_alt": "If the unfortunate man, lacking self-control and already affected by cardiac disease due to tridiscordance, uses til, milk, gur and similar articles in excess, there arises an excrescent growth in some region of his heart.\n\nThis becomes softened and from the softened tissue in this vital organ are formed worm-like things (emboli) which spread in the entire body of this suicidal man and consume him.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36-38"
+        ],
+        "wisdomlib": [
+          "36-37",
+          "38"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 63
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v039-040",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 40,
+      "verse_label": "39-40",
+      "section": "Symptoms of krimija hridroga",
+      "sanskrit": "तुद्यमानं स हृदयं सूचीभिरिव मन्यते।\nछिद्यमानं यथा शस्त्रैर्जातकण्डूं महारुजम्॥३९॥\nहृद्रोगं क्रिमिजं त्वेतैर्लिङ्गैर्बुद्ध्वा सुदारुणम्।\nत्वरेत जेतुं तं विद्वान् विकारं शीघ्रकारिणम्॥४०॥",
+      "transliteration": "tudyamānaṁ sa hr̥dayaṁ sūcībhiriva manyatē।\nchidyamānaṁ yathā śastrairjātakaṇḍūṁ mahārujam॥39॥\nhr̥drōgaṁ krimijaṁ tvētairliṅgairbuddhvā sudāruṇam।\ntvarēta jētuṁ taṁ vidvān vikāraṁ śīghrakāriṇam॥40॥",
+      "transliteration_generated": false,
+      "english": "The patient of krimija hridroga feels severe pain in the precordial region and complains of itching, as if the heart is being pricked and pierced with needles or cut open by weapons. Krimija hridroga is a very grave heart condition and may lead to immediate death. Therefore it should be promptly diagnosed and managed",
+      "english_source": "carakaonline",
+      "english_alt": "He feels as if the heart is pierced by needles or cut by weapons, and experiences great irritation and pain in the heart.\n\nDiagnosing by the help of these symptoms the very serious cardiac affection (hridroga) caused by worm-like emboli, the wise physician should hasten to subdue this fulminating disease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39-40"
+        ],
+        "wisdomlib": [
+          "39",
+          "40"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 54
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v041-042",
+      "pada": null,
+      "verse_start": 41,
+      "verse_end": 42,
+      "verse_label": "41-42",
+      "section": "(I). Thirteen types of sannipata",
+      "sanskrit": "द्व्युल्बणैकोल्बणैः षट् स्युर्हीनमध्याधिकैश्च षट्।\nसमैश्चैको विकारास्ते सन्निपातास्त्रयोदश॥४१॥\nसंसर्गे नव षट् तेभ्य एकवृद्ध्या समैस्त्रयः।\nपृथक् त्रयश्च तैर्वृद्धैर्व्याधयः पञ्चविंशतिः॥४२॥\nयथा वृद्धैस्तथा क्षीणैर्दोषेः स्युः पञ्चविंशतिः।",
+      "transliteration": "dvyulbaṇaikōlbaṇaiḥ ṣaṭ syurhīnamadhyādhikaiśca ṣaṭ।\nsamaiścaikō vikārāstē sannipātāstrayōdaśa॥41॥\nsaṁsargē nava ṣaṭ tēbhya ēkavr̥ddhyā samaistrayaḥ।\npr̥thak trayaśca tairvr̥ddhairvyādhayaḥ pañcaviṁśatiḥ॥42॥\nyathā vr̥ddhaistathā kṣīṇairdōṣēḥ syuḥ pañcaviṁśatiḥ।",
+      "transliteration_generated": false,
+      "english": "There are 13 conditions of sannipata of dosha (combination of all three dosha), out of these, three conditions are with a dominance of two dosha (other one dosha comparatively less increased), three conditions are with dominance of only one dosha (others two dosha comparatively less increased), six conditions with diminished, moderate and dominant dosha, and one condition with equal aggravation of all three dosha\n\nSamsarga means a combination of two provoked dosha and there are nine such combinations or samsargas. Of these, six samsargas have one dosha more provoked than the other. In the remaining three cases, both dosha are equally increased\n\nSimilar to the combinations of increased dosha mentioned above, there are 25 conditions of kshina (decreased) dosha",
+      "english_source": "carakaonline",
+      "english_alt": "There are thirteen conditions of tri-discordance caused by the increase of morbid humors; there are three conditions where two humors are excessively increased; there are three conditions where one humor is excessively increased; there are six conditions where one humor is slightly, another moderately and the third excessively increased; and a condition where all the three humors are equally increased. There are nine conditions of bidiscordance with morbid increase of two humors; six conditions where one of the two humors is excessively increased, and three conditions where both are equally increased. There are three conditions of monodiscordance with morbid increase of one humor only; there are three conditions where only one humor is excessively increased. All these discordances, with morbid increase of humors, make twenty-five conditions in all.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "41",
+          "42-1",
+          "42-2"
+        ],
+        "wisdomlib": [
+          "41-42"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.26,
+      "notes": [],
+      "word_count": 119
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v043-044",
+      "pada": null,
+      "verse_start": 43,
+      "verse_end": 44,
+      "verse_label": "43-44",
+      "section": "(IV). Twelve sannipata of normal, increased and decreased dosha",
+      "sanskrit": "वृद्धिक्षयकृतश्चान्यो विकल्प उपदेक्ष्यते॥४३॥\nवृद्धिरेकस्य समता चैकस्यैकस्य सङ्क्षयः।\nद्वन्द्ववृद्धिः क्षयश्चैकस्यैकवृद्धिर्द्वयोः क्षयः ॥४४॥",
+      "transliteration": "vr̥ddhikṣayakr̥taścānyō vikalpa upadēkṣyatē॥43॥\nvr̥ddhirēkasya samatā caikasyaikasya saṅkṣayaḥ।\ndvandvavr̥ddhiḥ kṣayaścaikasyaikavr̥ddhirdvayōḥ kṣayaḥ ॥44॥",
+      "transliteration_generated": false,
+      "english": "There is another form of sannipata where the dosha are present in normal, decreased or increased combinations, and such cases are of 12 types there. Out of these, six conditions are where one dosha is increased, the second is normal and the third is decreased. In three types of combinations, two dosha are increased and the third decreased. Finally, there are three types of combinations where one dosha is increased and the other two are decreased.",
+      "english_source": "carakaonline",
+      "english_alt": "Just as with morbid increase of humors, so with morbid decrease of humors, it will make again twenty-five conditions of discordance. Now we shall describe another class of discordant condition which is different from the former class, where there is increase or decrease of one humor only.\n\nThere are six conditions where one humor is increased, another is normal and the third is diminished; another group of three conditions where two humors are increased and the third is diminished and one more group of three, where one humor is increased and two others are diminished. (These groups of mixed discordances make twelve disorders, so twenty-five of increase, twenty-five of decrease and twelve of mixed discordances form sixty-two of them in all.)",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "43-44"
+        ],
+        "wisdomlib": [
+          "43",
+          "44"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 76
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v045-046",
+      "pada": null,
+      "verse_start": 45,
+      "verse_end": 46,
+      "verse_label": "45-46",
+      "section": "1. Normal pitta, decreased kapha and increased vata sannipata",
+      "sanskrit": "प्रकृतिस्थं यदा पित्तं मारुतः श्लेष्मणः क्षये।\nस्थानादादाय गात्रेषु यत्र यत्र विसर्पति॥४५॥\nतदा भेदश्च दाहश्च तत्र तत्रानवस्थितः।\nगात्रदेशे भवत्यस्य श्रमो दौर्बल्यमेव च॥४६॥",
+      "transliteration": "prakr̥tisthaṁ yadā pittaṁ mārutaḥ ślēṣmaṇaḥ kṣayē।\nsthānādādāya gātrēṣu yatra yatra visarpati॥45॥\ntadā bhēdaśca dāhaśca tatra tatrānavasthitaḥ।\ngātradēśē bhavatyasya śramō daurbalyamēva ca॥46॥",
+      "transliteration_generated": false,
+      "english": "In a condition where kapha is decreased, vata that takes out normal pitta from its site and spreads it within the body. Wherever this pitta is placed, there is intermittent breaking pain and burning sensation as well as fatigue and weakness",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition where Pitta is normal, Kapha is decreased and Vata. is increased, whenever the increased Vata, attracting the normal Pitta from its seat, carries it and spreads it in the body, there will be unstable breaking and burning, as also fatigue and weakness of the region which has been affected thus.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "45-46"
+        ],
+        "wisdomlib": [
+          "45-46"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.59,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "45-46",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 41
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v047-047",
+      "pada": null,
+      "verse_start": 47,
+      "verse_end": 47,
+      "verse_label": "47",
+      "section": "2.Normal kapha, increased vata and decreased pitta sannipata",
+      "sanskrit": "प्रकृतिस्थं कफं वायुः क्षीणे पित्ते यदा बली।\nकर्षेत् कुर्यात्तदा शूलं सशैत्यस्तम्भगौरवम्॥४७॥",
+      "transliteration": "prakr̥tisthaṁ kaphaṁ vāyuḥ kṣīṇē pittē yadā balī।\nkarṣēt kuryāttadā śūlaṁ saśaityastambhagauravam॥47॥",
+      "transliteration_generated": false,
+      "english": "In a condition of decreased pitta, the increased vata that takes out normal kapha from its site and spreads it within the body. Wherever this kapha is placed, there is coliky pain, coldness, stiffness and heaviness",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition where Kapha is normal, Vata is increased and Pitta is decreased, if the increased Vata attracts Kapha, it produces colicky pain, cold, stiffness and heaviness.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "47"
+        ],
+        "wisdomlib": [
+          "47"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.61,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v048-048",
+      "pada": null,
+      "verse_start": 48,
+      "verse_end": 48,
+      "verse_label": "48",
+      "section": "3. Normal vata, decreased kapha, and increased pitta sannipata",
+      "sanskrit": "यदाऽनिलं प्रकृतिगं पित्तं कफपरिक्षये।\nसंरुणद्धि तदा दाहः शूलं चास्योपजायते॥४८॥",
+      "transliteration": "yadā'nilaṁ prakr̥tigaṁ pittaṁ kaphaparikṣayē।\nsaṁruṇaddhi tadā dāhaḥ śūlaṁ cāsyōpajāyatē॥48॥",
+      "transliteration_generated": false,
+      "english": "In a condition of grossly decreased kapha, when increased pitta obstructs the pathway of normal vata, causing burning sensation and coliky pain (shula)",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition where Vata is normal, Pitta has increased, and Kapha is decreased, if the increased Pitta obstructs Vata, it then produces burning and colicky pain.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "48"
+        ],
+        "wisdomlib": [
+          "48"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.72,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v049-049",
+      "pada": null,
+      "verse_start": 49,
+      "verse_end": 49,
+      "verse_label": "49",
+      "section": "4. Normal kapha, decreased vata, and increased pitta sannipata",
+      "sanskrit": "श्लेष्माणं हि समं पित्तं यदा वातपरिक्षये।\nसन्निरुन्ध्यात्तदा कुर्यात् सतन्द्रागौरवं ज्वरम्॥४९॥",
+      "transliteration": "ślēṣmāṇaṁ hi samaṁ pittaṁ yadā vātaparikṣayē।\nsannirundhyāttadā kuryāt satandrāgauravaṁ jvaram॥49॥",
+      "transliteration_generated": false,
+      "english": "In case of a grossly decreased vata, increased pitta obstructs the normal kapha, causing fever accompanied with a feeling of heaviness and drowsiness",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition where Kapha is normal, Pitta is increased and Vata is decreased, if the increased Pitta obstructs Kapha, it causes fever attended with torpor and heaviness.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "49"
+        ],
+        "wisdomlib": [
+          "49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.64,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v050-050",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 50,
+      "verse_label": "50",
+      "section": "5. Normal vata, decreased pitta, and increased kapha sannipata",
+      "sanskrit": "प्रवृद्धो हि यदा श्लेष्मा पित्ते क्षीणे समीरणम्।\nरुन्ध्यात्तदा प्रकुर्वीत शीतकं गौरवं रुजम् ॥५०॥",
+      "transliteration": "pravr̥ddhō hi yadā ślēṣmā pittē kṣīṇē samīraṇam।\nrundhyāttadā prakurvīta śītakaṁ gauravaṁ rujam ॥50॥",
+      "transliteration_generated": false,
+      "english": "In the case of decreased pitta, if increased kapha obstructs the normal vata leading to a sensation of cold, heaviness and pain",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition where Kapha is increased, Pitta is decreased and Vata is normal, if the increased Kapha obstructs Vata, it cause chill, heaviness and pain.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50"
+        ],
+        "wisdomlib": [
+          "50"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.72,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v051-052",
+      "pada": null,
+      "verse_start": 51,
+      "verse_end": 52,
+      "verse_label": "51-52",
+      "section": "6. Increased kapha, normal pitta, and decreased vata sannipata",
+      "sanskrit": "समीरणे परिक्षीणे कफः पित्तं समत्वगम्।\nकुर्वीत सन्निरुन्धानो मृद्वग्नित्वं शिरोग्रहम् ॥५१॥\nनिद्रां तन्द्रां प्रलापं च हृद्रोगं गात्रगौरवम्।\nनखादीनां च पीतत्वं ष्ठीवनं कफपित्तयोः॥५२॥",
+      "transliteration": "samīraṇē parikṣīṇē kaphaḥ pittaṁ samatvagam।\nkurvīta sannirundhānō mr̥dvagnitvaṁ śirōgraham ॥51॥\nnidrāṁ tandrāṁ pralāpaṁ ca hr̥drōgaṁ gātragauravam।\nnakhādīnāṁ ca pītatvaṁ ṣṭhīvanaṁ kaphapittayōḥ॥52॥",
+      "transliteration_generated": false,
+      "english": "In case of decreased vata, if increased kapha obstructs the normal pitta then it causes slow digestion,stiffness of head, excessive sleep, drowsiness, delirium, cardiac diseases, heaviness in the body, yellowness in nails etc and excess discharge of kapha-pitta",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition where Vata is decreased, Pitta is normal and Kapha is increased, if the increased Kapha obstructs Pitta, it causes lowering of the gastric fire, stiffness of the head, excessive sleep, torpor, delirium, cardiac disorders (hridroga), heaviness of limbs, icteric tinge of nails etc., and spitting of mucus and bile.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "51-52"
+        ],
+        "wisdomlib": [
+          "51-52"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.59,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v053-054",
+      "pada": null,
+      "verse_start": 53,
+      "verse_end": 54,
+      "verse_label": "53-54",
+      "section": "7. Decreased vata,increased kapha, and pitta sannipata",
+      "sanskrit": "हीनवातस्य तु श्लेष्मा पित्तेन सहितश्चरन्।\nकरोत्यरोचकापाकौ सदनं गौरवं तथा॥५३॥\nहृल्लासमास्यस्रवणं पाण्डुतां दूयनं मदम्।\nविरेकस्य च वैषम्यं वैषम्यमनलस्य च॥५४॥",
+      "transliteration": "hīnavātasya tu ślēṣmā pittēna sahitaścaran।\nkarōtyarōcakāpākau sadanaṁ gauravaṁ tathā॥53॥\nhr̥llāsamāsyasravaṇaṁ pāṇḍutāṁ dūyanaṁ madam।\nvirēkasya ca vaiṣamyaṁ vaiṣamyamanalasya ca॥54॥",
+      "transliteration_generated": false,
+      "english": "In case of decreased vata when increased kapha, pitta spreads in the body causing anorexia, indigestion, asthenia, heaviness, nausea, salivation, anaemia, fumes sensation of mouth, throat and palate (dūyana), intoxication and irregularity of bowels and digestion",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition where Vata is decreased, and Pitta and Kapha are increased, the increased Pitta and Kapha, spreading together in the body, produce anorexia, indigestion, asthenia, heaviness, nausea, salivation, anemia, burning, intoxication, irregularity of bowels and irregularity of gastric fire.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "53-54"
+        ],
+        "wisdomlib": [
+          "53-54"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.61,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v055-056",
+      "pada": null,
+      "verse_start": 55,
+      "verse_end": 56,
+      "verse_label": "55-56",
+      "section": "8. Decreased pitta, increased kapha, and vata sannipata",
+      "sanskrit": "हीनपित्तस्य तु श्लेष्मा मारुतेनोपसंहितः।\nस्तम्भं शैत्यं च तोदं च जनयत्यनवस्थितम्॥५५॥\nगौरवं मृदुतामग्नेर्भक्ताश्रद्धां प्रवेपनम्।\nनखादीनां च शुक्लत्वं गात्रपारुष्यमेव च॥५६॥",
+      "transliteration": "hīnapittasya tu ślēṣmā mārutēnōpasaṁhitaḥ।\nstambhaṁ śaityaṁ ca tōdaṁ ca janayatyanavasthitam॥55॥\ngauravaṁ mr̥dutāmagnērbhaktāśraddhāṁ pravēpanam।\nnakhādīnāṁ ca śuklatvaṁ gātrapāruṣyamēva ca॥56॥",
+      "transliteration_generated": false,
+      "english": "In case of decreased pitta, the increased kapha and vata combine together, causing stiffness, coldness, unstable pricking pain, heaviness, diminution of digestion, disinclination for food, tremors, pallor of nails etc., and roughness of the body parts",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition where Pitta is decreased and Kapha and Vata are increased, the increasad Kapha and Vata combined together will produce stiffness, coldness, unstable pricking pain, heaviness, lowering of gastric fire, disinclination for food, tremors, pallor of nails etc., and roughness of the limb.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "55-56"
+        ],
+        "wisdomlib": [
+          "55-56"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.71,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "55-56",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v057-058",
+      "pada": null,
+      "verse_start": 57,
+      "verse_end": 58,
+      "verse_label": "57-58",
+      "section": "9. Decreased kapha, increased vata and pitta sannipata",
+      "sanskrit": "मारुतस्तु कफे हीने पित्तं च कुपितं द्वयम्।\nकरोति यानि लिङ्गानि शृणु तानि समासतः॥५७॥\nभ्रममुद्वेष्टनं तोदं दाहं स्फुटनवेपने।\nअङ्गमर्दं परीशोषं दूयनं धूपनं तथा॥५८॥",
+      "transliteration": "mārutastu kaphē hīnē pittaṁ ca kupitaṁ dvayam।\nkarōti yāni liṅgāni śr̥ṇu tāni samāsataḥ॥57॥\nbhramamudvēṣṭanaṁ tōdaṁ dāhaṁ sphuṭanavēpanē।\naṅgamardaṁ parīśōṣṁ dūyanaṁ dhūpanaṁ tathā॥58॥",
+      "transliteration_generated": false,
+      "english": "In case of decreased kapha and an increased vata and pitta combine together, causing giddiness, cramps, pricking pain, burning sensation, disruption, tremors, body-ache, dehydration, burning of mouth, throat and palate and smoke from mouth",
+      "english_source": "carakaonline",
+      "english_alt": "Listen as I describe in brief, the symptoms produced by the provocation of Vata and Pitta in a condition where Kapha is decreased and Vata and Pitta are increased.\n\nThey are-giddiness, cramps, pricking pain, burning pain, disruption, tremors, body-ache, dehydration, burning and steaming.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "57-58"
+        ],
+        "wisdomlib": [
+          "57",
+          "58"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.64,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v059-059",
+      "pada": null,
+      "verse_start": 59,
+      "verse_end": 59,
+      "verse_label": "59",
+      "section": "10. Decreased vata and pitta and increased kapha sannipata",
+      "sanskrit": "वातपित्तक्षये श्लेष्मा स्रोतांस्यपिदधद्भृशम्।\nचेष्टाप्रणाशं मूर्च्छां च वाक्सङ्गं च करोति हि॥५९॥",
+      "transliteration": "vātapittakṣayē ślēṣmā srōtāṁsyapidadhadbhr̥śam।\ncēṣṭāpraṇāśaṁ mūrcchāṁ ca vāksaṅgaṁ ca karōti hi॥59॥",
+      "transliteration_generated": false,
+      "english": "In case of decreased vata and pitta and an increased kapha, obstruction of srotas causes complete loss of movement, loss of speech and fainting",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition where there is decrease of Vata and Pitta, and Kapha is increased, the increased Kapha, filling and thus obstructing the channels greatly, produces complete loss of movement and fainting, as also loss of speech.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "59"
+        ],
+        "wisdomlib": [
+          "59"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.6,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v060-060",
+      "pada": null,
+      "verse_start": 60,
+      "verse_end": 60,
+      "verse_label": "60",
+      "section": "11. Decreased vata and kapha and increased pitta sannipata",
+      "sanskrit": "वातश्लेष्मक्षये पित्तं देहौजः स्रंसयच्चरेत्।\nग्लानिमिन्द्रियदौर्बल्यं तृष्णां मूर्च्छां क्रियाक्षयम्॥६०॥",
+      "transliteration": "vātaślēṣmakṣayē pittaṁ dēhaujaḥ sraṁsayaccarēt।\nglānimindriyadaurbalyaṁ tr̥ṣṇāṁ mūrcchāṁ kriyākṣayam॥60॥",
+      "transliteration_generated": false,
+      "english": "In case of decreased vata and kapha with an increased pitta, by affecting the ojas causes malaise (glani), asthenia of senses, thirst, fainting and decreased physiological functions",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition where Vata and Kapha are decreased and Pitta is increased, the increased Pitta while pervading the whole body causes loss of vital essence and produces depression, asthenia of sense organs, thirst, fainting and loss of movement.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "60"
+        ],
+        "wisdomlib": [
+          "60"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.48,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v061-061",
+      "pada": null,
+      "verse_start": 61,
+      "verse_end": 61,
+      "verse_label": "61",
+      "section": "12. Decreased pitta and kapha and increased vata sannipata",
+      "sanskrit": "पित्तश्लेष्मक्षये वायुर्मर्माण्यतिनिपीडयन्।\nप्रणाशयति सञ्ज्ञां च वेपयत्यथवा नरम्॥६१॥",
+      "transliteration": "pittaślēṣmakṣayē vāyurmarmāṇyatinipīḍayan।\npraṇāśayati sañjñāṁ ca vēpayatyathavā naram॥61॥",
+      "transliteration_generated": false,
+      "english": "In case of decreased pitta and kapha, an increased vata causes compression of the vital centres, adversely impacts consciousness, or leads to severe tremors throughout the whole body",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition where Pitta and Kapha are decreased, the increased Vata, compressing the vital centres, destroys consciousness or convulses the whole body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "61"
+        ],
+        "wisdomlib": [
+          "61"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.61,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v062-062",
+      "pada": null,
+      "verse_start": 62,
+      "verse_end": 62,
+      "verse_label": "62",
+      "section": "General principle of symptoms of increased and decreased dosha",
+      "sanskrit": "दोषाः प्रवृद्धाः स्वं लिङ्गं दर्शयन्ति यथाबलम्।\nक्षीणा जहति लिङ्गं स्वं, समाः स्वं कर्म कुवेते॥६२॥",
+      "transliteration": "dōṣāḥ pravr̥ddhāḥ svaṁ liṅgaṁ darśayanti yathābalam।\nkṣīṇā jahati liṅgaṁ svaṁ, samāḥ svaṁ karma kuvētē॥62॥",
+      "transliteration_generated": false,
+      "english": "An increase in dosha causes a consequent provocation, to the same extent as the increase, of a symptom of a disease. On the other hand a decrease of dosha leads to decreased or reduced functions. In normal conditions, dosha are in an equilibrium",
+      "english_source": "carakaonline",
+      "english_alt": "The humors when increased, manifest their pathognomic symptoms in proportion to the intensity of their morbidity; when decreased, they cease manifesting their characteristic qualities and when normal they perform the normal functions of the body.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "62"
+        ],
+        "wisdomlib": [
+          "62"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v063-063",
+      "pada": null,
+      "verse_start": 63,
+      "verse_end": 63,
+      "verse_label": "63",
+      "section": "Types of kshaya (decrease)",
+      "sanskrit": "वातादीनां रसादीनां मलानामोजसस्तथा।\nक्षयास्तत्रानिलादीनामुक्तं सङ्क्षीणलक्षणम् ॥६३॥",
+      "transliteration": "vātādīnāṁ rasādīnāṁ malānāmōjasastathā।\nkṣayāstatrānilādīnāmuktaṁ saṅkṣīṇalakṣaṇam ॥63॥",
+      "transliteration_generated": false,
+      "english": "Now the symptoms of decrease of dosh,dhatu, mala(i.e., excreta such as urine, feces,and excreta of nose, ears, eyes and mouth, as well as body hair) and ojas will be described. The symptoms of decreased dosha have already been described.",
+      "english_source": "carakaonline",
+      "english_alt": "There are eighteen conditions of wasting viz., three of the humors, seven of body-elements, seven of body-excrements, and one of vital essence. Of these the conditions of decrease of Vata and other humors and their symptoms have been already described.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "63"
+        ],
+        "wisdomlib": [
+          "63"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v064-064",
+      "pada": null,
+      "verse_start": 64,
+      "verse_end": 64,
+      "verse_label": "64",
+      "section": "Decrease of rasa dhatu",
+      "sanskrit": "घट्टते सहते शब्दं नोच्चैर्द्रवति शूल्यते।\nहृदयं ताम्यति स्वल्पचेष्टस्यापि रसक्षये॥६४॥",
+      "transliteration": "ghaṭṭatē sahatē śabdaṁ nōccairdravati śūlyatē।\nhr̥dayaṁ tāmyati svalpacēṣṭasyāpi rasakṣayē॥64॥",
+      "transliteration_generated": false,
+      "english": "Symptoms of diminution of rasa dhatu include restlessness (or feeling as if the heart is being churned), intolerance to loud sounds, acceleration of flow (tachycardia), pain and distress even with the slightest exertion",
+      "english_source": "carakaonline",
+      "english_alt": "The symptoms of loss of the nutrient fluid are restlessness, intolerance to loud sounds, acceleration of flow, tachy-cardiac pain and distress even on the slightest exertion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "64"
+        ],
+        "wisdomlib": [
+          "64"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.63,
+      "notes": [],
+      "word_count": 33
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v065-065",
+      "pada": null,
+      "verse_start": 65,
+      "verse_end": 65,
+      "verse_label": "65",
+      "section": "Decrease of rakta dhatu",
+      "sanskrit": "परुषा स्फुटिता म्लाना त्वग्रूक्षा रक्तसङ्क्षये।\nमांसक्षये विशेषेण स्फिग्ग्रीवोदरशुष्कता॥६५॥",
+      "transliteration": "paruṣā sphuṭitā mlānā tvagrūkṣā raktasaṅkṣayē।\nmāṁsakṣayē viśēṣēṇa sphiggrīvōdaraśuṣkatā॥65॥",
+      "transliteration_generated": false,
+      "english": "Symptoms of decrease of rakta dhatu include roughness, cracks, withering and dryness of skin.\n\nSymptoms of decrease in mamsa dhatu include thinning specially of hips, neck and belly",
+      "english_source": "carakaonline",
+      "english_alt": "The symptoms of loss of blood are roughness, cracks, withering and dryness of skin; the symptoms of loss of flesh are thinning in general and specially on the hips, neck and belly.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "65-1",
+          "65-2"
+        ],
+        "wisdomlib": [
+          "65"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.71,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v066-066",
+      "pada": null,
+      "verse_start": 66,
+      "verse_end": 66,
+      "verse_label": "66",
+      "section": "Decrease of meda dhatu",
+      "sanskrit": "सन्धीनां स्फुटनं ग्लानिरक्ष्णोरायास एव च।\nलक्षणं मेदसि क्षीणे तनुत्वं चोदरस्य च॥६६॥",
+      "transliteration": "sandhīnāṁ sphuṭanaṁ glānirakṣṇōrāyāsa ēva ca।\nlakṣaṇaṁ mēdasi kṣīṇē tanutvaṁ cōdarasya ca॥66॥",
+      "transliteration_generated": false,
+      "english": "Symptoms of decrease of meda dhatu include cracking of the joints, lassitude of eyes, exhaustion and thinning of the abdomen",
+      "english_source": "carakaonline",
+      "english_alt": "The symptoms of loss of fat are the cracking of the joints, lassitude in the eyes, exhaustion and thinning of the abdomen.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "66"
+        ],
+        "wisdomlib": [
+          "66"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.77,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v067-067",
+      "pada": null,
+      "verse_start": 67,
+      "verse_end": 67,
+      "verse_label": "67",
+      "section": "Decrease of asthi dhatu",
+      "sanskrit": "केशलोमनखश्मश्रुद्विजप्रपतनं श्रमः।\nज्ञेयमस्थिक्षये लिङ्गं सन्धिशैथिल्यमेव च॥६७॥",
+      "transliteration": "kēśalōmanakhaśmaśrudvijaprapatanaṁ śramaḥ।\njñēyamasthikṣayē liṅgaṁ sandhiśaithilyamēva ca॥67॥",
+      "transliteration_generated": false,
+      "english": "Symptoms of decrease of asthi dhatu are loss of scalp and body-hair, beard, nails and teeth, fatigue and loose joints",
+      "english_source": "carakaonline",
+      "english_alt": "The symptoms of the atrophy of osteo-tissues are the falling of hair, nail and teeth, fatigue and looseness of joints.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "67"
+        ],
+        "wisdomlib": [
+          "67"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 20
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v068-068",
+      "pada": null,
+      "verse_start": 68,
+      "verse_end": 68,
+      "verse_label": "68",
+      "section": "Decrease of majja dhatu",
+      "sanskrit": "शीर्यन्त इव चास्थीनि दुर्बलानि लघूनि च।\nप्रततं वातरोगीणि क्षीणे मज्जनि देहिनाम्॥६८॥",
+      "transliteration": "śīryanta iva cāsthīni durbalāni laghūni ca।\npratataṁ vātarōgīṇi kṣīṇē majjani dēhinām॥68॥",
+      "transliteration_generated": false,
+      "english": "Symptoms of decrease of majja dhatu are atrophy of bone tissues, weakness and lightness of bones and the patients suffers frequently from vata disorders",
+      "english_source": "carakaonline",
+      "english_alt": "The symptoms of loss of marrow are the atrophy of bone-tissue which becomes weak and light; and the patient is afflicted with chronic Vata disorders.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "68"
+        ],
+        "wisdomlib": [
+          "68"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.35,
+      "notes": [],
+      "word_count": 24
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v069-069",
+      "pada": null,
+      "verse_start": 69,
+      "verse_end": 69,
+      "verse_label": "69",
+      "section": "Decrease of shukra dhatu",
+      "sanskrit": "दौर्बल्यं मुखशोषश्च पाण्डुत्वं सदनं श्रमः।\nक्लैब्यं शुक्राविसर्गश्च क्षीणशुक्रस्य लक्षणम्॥६९॥",
+      "transliteration": "daurbalyaṁ mukhaśōṣaśca pāṇḍutvaṁ sadanaṁ śramaḥ।\nklaibyaṁ śukrāvisargaśca kṣīṇaśukrasya lakṣaṇam॥69॥",
+      "transliteration_generated": false,
+      "english": "Symptoms of decrease in shukra dhatu include debility, dryness of mouth, pallor, asthenia, fatigue, impotency and absence of ejaculation",
+      "english_source": "carakaonline",
+      "english_alt": "The symptoms of wasting of semen are debility, dryness of the mouth, pallor, asthenia, fatigue, impotency and non-emission.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "69"
+        ],
+        "wisdomlib": [
+          "69"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.64,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v070-070",
+      "pada": null,
+      "verse_start": 70,
+      "verse_end": 70,
+      "verse_label": "70",
+      "section": "Decrease in purisha",
+      "sanskrit": "क्षीणे शकृति चान्त्राणि पीडयन्निव मारुतः।\nरूक्षस्योन्नमयन् कुक्षिं तिर्यगूर्ध्वं च गच्छति॥७०॥",
+      "transliteration": "kṣīṇē śakr̥ti cāntrāṇi pīḍayanniva mārutaḥ।\nrūkṣasyōnnamayan kukṣiṁ tiryagūrdhvaṁ ca gacchati॥70॥",
+      "transliteration_generated": false,
+      "english": "In decrease of purisha, provoked vata causes painful peristalsis in the intestine which spreads upwards and oblique, causing distension of belly and dryness",
+      "english_source": "carakaonline",
+      "english_alt": "In a condition of deficient formation of feces (acoprosis), the Vata, causing painful peristalsis in the intestines and distending the stomach, spreads upwards and obliquely, in a dehydrated person.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "70"
+        ],
+        "wisdomlib": [
+          "70"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v071-071",
+      "pada": null,
+      "verse_start": 71,
+      "verse_end": 71,
+      "verse_label": "71",
+      "section": "Decrease of mutra",
+      "sanskrit": "मूत्रक्षये मूत्रकृच्छ्रं मूत्रवैवर्ण्यमेव च।\nपिपासा बाधते चास्य मुखं च परिशुष्यति॥७१॥",
+      "transliteration": "mūtrakṣayē mūtrakr̥cchraṁ mūtravaivarṇyamēva ca।\npipāsā bādhatē cāsya mukhaṁ ca pariśuṣyati॥71॥",
+      "transliteration_generated": false,
+      "english": "Symptoms of decrease of mutra include dysuria, discoloration of urine, excessive thirst and dryness of mouth",
+      "english_source": "carakaonline",
+      "english_alt": "The symptoms of deficient formation of urine are dysuria, discoloration of urine, oppressive thirst and dryness of the entire month.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "71"
+        ],
+        "wisdomlib": [
+          "71"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.55,
+      "notes": [],
+      "word_count": 16
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v072-072",
+      "pada": null,
+      "verse_start": 72,
+      "verse_end": 72,
+      "verse_label": "72",
+      "section": "Decrease of malayana",
+      "sanskrit": "मलायनानि चान्यानि शून्यानि च लघूनि च।\nविशुष्काणि च लक्ष्यन्ते यथास्वं मलसङ्क्षये॥७२॥",
+      "transliteration": "malāyanāni cānyāni śūnyāni ca laghūni ca।\nviśuṣkāṇi ca lakṣyantē yathāsvaṁ malasaṅkṣayē॥72॥",
+      "transliteration_generated": false,
+      "english": "There are five other minor mala(associated with minor orifices) viz. mala of nose, ears, eyes, mouth and skin. Their deficiencies lead to feeling of emptiness, lightness and dryness of the respective receptacle of that mala",
+      "english_source": "carakaonline",
+      "english_alt": "The symptoms of the deficient formation of the other excretions are emptiness, lightness and dryness of the receptacles of each of the excretions.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "72"
+        ],
+        "wisdomlib": [
+          "72"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 35
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v073-073",
+      "pada": null,
+      "verse_start": 73,
+      "verse_end": 73,
+      "verse_label": "73",
+      "section": "Decrease of ojas",
+      "sanskrit": "बिभेति दुर्बलोऽभीक्ष्णं ध्यायति व्यथितेन्द्रियः।\nदुश्छायो दुर्मना रूक्षः क्षामश्चैवौजसः क्षये॥७३॥",
+      "transliteration": "bibhēti durbalō'bhīkṣṇaṁ dhyāyati vyathitēndriyaḥ।\nduśchāyō durmanā rūkṣaḥ kṣāmaścaivaujasaḥ kṣayē॥73॥",
+      "transliteration_generated": false,
+      "english": "The symptoms of decrease of ojas include timidity, debility, constant worry, discomfort of the senses, loss of lustre, neurasthenia, dryness and emaciation",
+      "english_source": "carakaonline",
+      "english_alt": "The symptoms of lose of the. vital essence are timidity, debility, constant worry, discomfort of the senses, loss of lustre, neurasthenia, dryness and emaciation.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "73"
+        ],
+        "wisdomlib": [
+          "73"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.8,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v074-074",
+      "pada": null,
+      "verse_start": 74,
+      "verse_end": 74,
+      "verse_label": "74",
+      "section": "Description of ojas",
+      "sanskrit": "हृदि तिष्ठति यच्छुद्धं रक्तमीषत्सपीतकम्।\nओजः शरीरे सङ्ख्यातं तन्नाशान्ना विनश्यति॥७४॥",
+      "transliteration": "hr̥di tiṣṭhati yacchuddhaṁ raktamīṣatsapītakam।\nōjaḥ śarīrē saṅkhyātaṁ tannāśānnā vinaśyati॥74॥",
+      "transliteration_generated": false,
+      "english": "The clear and slightly red-yellowish substance situated in the heart is known as ojas. Its destruction leads to death",
+      "english_source": "carakaonline",
+      "english_alt": "The white and slightly red yellowish fluid which is lodged in the heart is called the Vital essence of the body. Owing to its loss, a man dies.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "74"
+        ],
+        "wisdomlib": [
+          "74"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.25,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v075-075",
+      "pada": null,
+      "verse_start": 75,
+      "verse_end": 75,
+      "verse_label": "75",
+      "section": "Description of ojas",
+      "sanskrit": "प्रथमं जायते ह्योजः शरीरेऽस्मिञ्छरीरिणाम्।\nसर्पिर्वर्णं मधुरसं लाजगन्धि प्रजायते॥७५॥\n(भ्रमरैः फलपुष्पेभ्यो यथा सम्भ्रियते मधु।\nतद्वदोजः स्वकर्मभ्यो गुणैः सम्भ्रियते नृणाम्॥१॥)",
+      "transliteration": "prathamaṁ jāyatē hyōjaḥ śarīrē'smiñcharīriṇām।\nsarpirvarṇaṁ madhurasaṁ lājagandhi prajāyatē॥75॥\n(bhramaraiḥ phalapuṣpēbhyō yathā sambhriyatē madhu।\ntadvadōjaḥ svakarmabhyō guṇaiḥ sambhriyatē nr̥ṇām॥1॥)",
+      "transliteration_generated": false,
+      "english": "Ojas is the very first substance created in the body of all living beings. Its color resembles that of ghee, tastes like honey and smells like roasted paddy",
+      "english_source": "carakaonline",
+      "english_alt": "The vital essence is the first thing created in the body of all living beings; its color is like that of ghee, its taste is like that of honey, and its smell is like that of roasted paddy.\n(1. As honey is collected by bees from various fruits and flowers, so is the vital essence collected by the inherent vital qualities of man from the various physiological processes which take place in the body.)",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "75"
+        ],
+        "wisdomlib": [
+          "75"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.51,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v076-077",
+      "pada": null,
+      "verse_start": 76,
+      "verse_end": 77,
+      "verse_label": "76-77",
+      "section": "General etiological factors of ojas kshaya(i.e., depletion of ojas)",
+      "sanskrit": "व्यायामोऽनशनं चिन्ता रूक्षाल्पप्रमिताशनम्।\nवातातपौ भयं शोको रूक्षपानं प्रजागरः॥७६॥\nकफशोणितशुक्राणां मलानां चातिवर्तनम्।\nकालो भूतोपघातश्च ज्ञातव्याः क्षयहेतवः॥७७॥",
+      "transliteration": "vyāyāmō'naśanaṁ cintā rūkṣālpapramitāśanam।\nvātātapau bhayaṁ śōkō rūkṣapānaṁ prajāgaraḥ॥76॥\nkaphaśōṇitaśukrāṇāṁ malānāṁ cātivartanam।\nkālō bhūtōpaghātaśca jñātavyāḥ kṣayahētavaḥ॥77॥",
+      "transliteration_generated": false,
+      "english": "Excessive exercising, fasting, worrying, fear, grief, taking dry, scanty and limited meals, dry beverages, exposure to wind and sun, insomnia, excessive excretion of mucus, blood, semen and excretions, adverse season or old age, major mental illness (Bhuta-Upaghāta) are the general causative factors for kshaya(depletion) of ojas",
+      "english_source": "carakaonline",
+      "english_alt": "Over-exercise, fasting, worries, taking dry, scanty and limited meals, exposure to wind and sun, fear, grief, dry beverages, excessive waking, excessive discharge of mucus, blood, semen and excretion, season or age and possession by spirits are to be known as the causes of wasting.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "76-77"
+        ],
+        "wisdomlib": [
+          "76-77"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.57,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v078-080",
+      "pada": null,
+      "verse_start": 78,
+      "verse_end": 80,
+      "verse_label": "78-80",
+      "section": "Etiological factors and pathogenesis of avrita madhumeha (diabetes due to obstructive pathogenesis)",
+      "sanskrit": "गुरुस्निग्धाम्ललवणान्यतिमात्रं समश्नताम्।\nनवमन्नं च पानं च निद्रामास्यासुखानि च॥७८॥\nत्यक्तव्यायामचिन्तानां संशोधनमकुर्वताम्।\nश्लेष्मा पित्तं च मेदश्च मांसं चातिप्रवर्धते॥७९॥\nतैरावृतगतिर्वायुरोज आदाय गच्छति।\nयदा बस्तिं तदा कृच्छ्रो मधुमेहः प्रवर्तते॥८०॥",
+      "transliteration": "gurusnigdhāmlalavaṇānyatimātraṁ samaśnatām।\nnavamannaṁ ca pānaṁ ca nidrāmāsyāsukhāni ca॥78॥\ntyaktavyāyāmacintānāṁ saṁśōdhanamakurvatām।\nślēṣmā pittaṁ ca mēdaśca māṁsaṁ cātipravardhatē॥79॥\ntairāvr̥tagatirvāyurōja ādāya gacchati।\nyadā bastiṁ tadā kr̥cchrō madhumēhaḥ pravartatē॥80॥",
+      "transliteration_generated": false,
+      "english": "Excessive taking of heavy, unctuous, sour, and salty articles, eating of newly harvested cereals and newly prepared wines/drinks, excessive sleep, sedentary habits, avoidance of exercise or thinking/worry and not doing śhodhana(purification) lead to excessive increase in kapha, pitta, meda dhatu and mamsa dhatu. These obstruct the pathways of vata leading to aavrita vata condition. Thus, provoked vata takes out ojas from its sites and brings it to basti causing madhumeha which is difficult to treat",
+      "english_source": "carakaonline",
+      "english_alt": "By taking in excess heavy, unctuous, acid and salt articles, by using fresh eats and drinks, by over-indulgence in sleep and sedentary habits, by avoidance of all exercise and worry, by not doing seasonal purification, the Kapha, Pitta, fat and flesh increase excessively.\n\nWhen the Vata, getting obstructed by them in its course, attracts the vital essence and carries it to the renal region, then the formidable disorder of diabetes is born.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "78-80"
+        ],
+        "wisdomlib": [
+          "78-79",
+          "80"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 75
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v081-081",
+      "pada": null,
+      "verse_start": 81,
+      "verse_end": 81,
+      "verse_label": "81",
+      "section": "Symptoms of avrita madhumeha",
+      "sanskrit": "स मारुतस्य पित्तस्य कफस्य च मुहुर्मुहुः।\nदर्शयत्याकृतिं गत्वा क्षयमाप्यायते पुनः॥८१॥",
+      "transliteration": "sa mārutasya pittasya kaphasya ca muhurmuhuḥ।\ndarśayatyākr̥tiṁ gatvā kṣayamāpyāyatē punaḥ॥81॥",
+      "transliteration_generated": false,
+      "english": "In this condition of madhumeha, the symptoms of vata, pitta and kapha are frequently manifested. The symptoms subside for some time, but again reappear later",
+      "english_source": "carakaonline",
+      "english_alt": "There occurs frequent manifestation of symptoms of Vata, Pitta and Kapha and. the force of the disease becomes lessened for a time and becomes aggravated again.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "81"
+        ],
+        "wisdomlib": [
+          "81"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.44,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v082-083",
+      "pada": null,
+      "verse_start": 82,
+      "verse_end": 83,
+      "verse_label": "82-83",
+      "section": "Sapta pidika (seven papules/pustules/carbuncles)",
+      "sanskrit": "उपेक्षयाऽस्य जायन्ते पिडकाः सप्त दारुणाः।\nमांसलेष्ववकाशेषु मर्मस्वपि च सन्धिषु॥८२॥\nशराविका कच्छपिका जालिनी सर्षपी तथा।\nअलजी विनताख्या च विद्रधी चेति सप्तमी॥८३॥",
+      "transliteration": "upēkṣayā'sya jāyantē piḍakāḥ sapta dāruṇāḥ।\nmāṁsalēṣvavakāśēṣu marmasvapi ca sandhiṣu॥82॥\nśarāvikā kacchapikā jālinī sarṣapī tathā।\nalajī vinatākhyā ca vidradhī cēti saptamī॥83॥",
+      "transliteration_generated": false,
+      "english": "If the diabetic condition is neglected, seven types of pidika (pustules) are produced. These pidika occur in fleshy spaces, vital parts (marma) and joints. The names of these seven pidikā are sharavika, kacchapika, jalini, sarshapi, alaji, vinata and vidhradi",
+      "english_source": "carakaonline",
+      "english_alt": "If this diabetic condition is neglected, seven kinds of serious inflammatory swellings are produced in the fleshy spaces, vital organs and in the joints.\n\nTheir names are Sharavika [Śarāvikā], Kacchapika [Kacchapikā], Jalini [Jālinī], Sarshapi [Sarṣapī], Alaji [Alajī], Vinata [Vinatā] and the seventh, Vidradhi [Vidradhī].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "82-83"
+        ],
+        "wisdomlib": [
+          "82",
+          "83"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.63,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v084-084",
+      "pada": null,
+      "verse_start": 84,
+      "verse_end": 84,
+      "verse_label": "84",
+      "section": "1. Sharavika",
+      "sanskrit": "अन्तोन्नता मध्यनिम्ना श्यावा क्लेदरुगन्विता।\nशराविका स्यात् पिडका शरावाकृतिसंस्थिता॥८४॥",
+      "transliteration": "antōnnatā madhyanimnā śyāvā klēdaruganvitā।\nśarāvikā syāt piḍakā śarāvākr̥tisaṁsthitā॥84॥",
+      "transliteration_generated": false,
+      "english": "The edges of sharavika pidika are raised and middle part is depressed, and its colour is dusky-red. It is accompanied by slough (kleda) and pain. As its shape is like that of an earthen saucer (sharavika), hence its name",
+      "english_source": "carakaonline",
+      "english_alt": "Sharavika or the crateriform ulcer is that where the edges are raised, surface is depressed, color is dusky-red and which is accompanied with slough and pain; it is called Sharavika because of its resemblanc to a Sharava [Śarāva]-earthen saucer, in shape.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "84"
+        ],
+        "wisdomlib": [
+          "84"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.63,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v085-085",
+      "pada": null,
+      "verse_start": 85,
+      "verse_end": 85,
+      "verse_label": "85",
+      "section": "2. Kacchapika",
+      "sanskrit": "अवगाढार्तिनिस्तोदा महावास्तुपरिग्रहा।\nश्लक्ष्णा कच्छपपृष्ठाभा पिडका कच्छपी मता॥८५॥",
+      "transliteration": "avagāḍhārtinistōdā mahāvāstuparigrahā।\nślakṣṇā kacchapapr̥ṣṭhābhā piḍakā kacchapī matā॥85॥",
+      "transliteration_generated": false,
+      "english": "Kacchapika (carbuncle) is deeply and extensively infiltrated, with distress and pricking pain. It has a smooth surface like that of tortoise (Kacchapa), therefore, its name",
+      "english_source": "carakaonline",
+      "english_alt": "The Kacchapika or carbuncle is that which is deeply infiltrated, painful, pricking and very extensive in size and shining; it is called Kacchapika because of its resemblance to the back of a \"Kacchapa\" or a tortoise.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "85"
+        ],
+        "wisdomlib": [
+          "85"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.52,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v086-086",
+      "pada": null,
+      "verse_start": 86,
+      "verse_end": 86,
+      "verse_label": "86",
+      "section": "3. Jalini",
+      "sanskrit": "स्तब्धा सिराजालवती स्निग्धास्रावा महाशया।\nरुजानिस्तोदबहुला सूक्ष्मच्छिद्रा च जालिनी॥८६॥",
+      "transliteration": "stabdhā sirājālavatī snigdhāsrāvā mahāśayā।\nrujānistōdabahulā sūkṣmacchidrā ca jālinī॥86॥",
+      "transliteration_generated": false,
+      "english": "Jalini pidika is extensive, hard, covered with a network of vessels with unctous discharge, having severe pricking type pain and having minute openings on the surface. It is called jalini because it resembles a net or a web",
+      "english_source": "carakaonline",
+      "english_alt": "Jalini or the cribriform condition of swelling is that where the swelling is hard, is covered with a net-work of vessels, has thick discharge, is extensive, very painful and pricking, containing minute openings over the surface. It is called Jalini because of its resemblance to a \"Jala\" [Jāla]-a net-work.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "86"
+        ],
+        "wisdomlib": [
+          "86"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.56,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v087-087",
+      "pada": null,
+      "verse_start": 87,
+      "verse_end": 87,
+      "verse_label": "87",
+      "section": "4. Sarshapi",
+      "sanskrit": "पिडका नातिमहती क्षिप्रपाका महारुजा।\nसर्षपी सर्षपाभाभिः पिडकाभिश्चिता भवेत्॥८७॥",
+      "transliteration": "piḍakā nātimahatī kṣiprapākā mahārujā।\nsarṣapī sarṣapābhābhiḥ piḍakābhiścitā bhavēt॥87॥",
+      "transliteration_generated": false,
+      "english": "Sarshapi pidika is not very big but very painful and suppurates quickly and is surrounded by mustard seed-like boils",
+      "english_source": "carakaonline",
+      "english_alt": "Sarshapi or boil is that which is not very big, quickly suppurating, very painful and surrounded by secondary boils of the appearance of rapeseeds. It is called Sarshapi because it is surrounded by secondary boils of the appearance of Sarshapa [Sarṣapa]-a rape-seed.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "87"
+        ],
+        "wisdomlib": [
+          "87"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v088-088",
+      "pada": null,
+      "verse_start": 88,
+      "verse_end": 88,
+      "verse_label": "88",
+      "section": "5. Alaji",
+      "sanskrit": "दहति त्वचमुत्थाने तृष्णामोहज्वरप्रदा।\nविसर्पत्यनिशं दुःखाद्दहत्यग्निरिवालजी॥८८॥",
+      "transliteration": "dahati tvacamutthānē tr̥ṣṇāmōhajvarapradā।\nvisarpatyaniśaṁ duḥkhāddahatyagnirivālajī॥88॥",
+      "transliteration_generated": false,
+      "english": "Alaji pidika commences with a burning sensation in the skin accompanied by fever and thirst. It steadily spreads all over the body and causes severe distress with a fire-like burning sensation",
+      "english_source": "carakaonline",
+      "english_alt": "Alaji or dry gangrene is that which commences with burning of the skin and is accompanied with thirst, delusion and fever, aud which steadily spreads in the body aud causes burning. It is said to be Alaji because the world Alaji is derived from \"√laj\" meaning to fry.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "88"
+        ],
+        "wisdomlib": [
+          "88"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.69,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v089-089",
+      "pada": null,
+      "verse_start": 89,
+      "verse_end": 89,
+      "verse_label": "89",
+      "section": "6. Vinata",
+      "sanskrit": "अवगाढरुजाक्लेदा पृष्ठे वाऽप्युदरेऽपि वा।\nमहती विनता नीला पिडका विनता मता॥८९॥",
+      "transliteration": "avagāḍharujāklēdā pr̥ṣṭhē vā'pyudarē'pi vā।\nmahatī vinatā nīlā piḍakā vinatā matā॥89॥",
+      "transliteration_generated": false,
+      "english": "Vinatā pidika is extremely painful form of pustule. It is soft, situated either on back or abdomen, very extensive and depressed in the middle and bluish in colour. It is known as vinata because it is depressed or deep",
+      "english_source": "carakaonline",
+      "english_alt": "Vinata or moist gangrene is that which is deeply painful, softened, situated either on the back or on the abdomen, extensive, depressed and blue. It is said to be Vinata because it is Vi-nata [Vi-natā] which means \"depressed\" or \"deep\".",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "89"
+        ],
+        "wisdomlib": [
+          "89"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.52,
+      "notes": [],
+      "word_count": 39
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v090-090",
+      "pada": null,
+      "verse_start": 90,
+      "verse_end": 90,
+      "verse_label": "90",
+      "section": "7. Vidradhi-(1) bahya vidradhi",
+      "sanskrit": "विद्रधिं द्विविधामाहुर्बाह्यामाभ्यन्तरीं तथा।\nबाह्या त्वक्स्नायुमांसोत्था कण्डराभा महारुजा॥९०॥",
+      "transliteration": "vidradhiṁ dvividhāmāhurbāhyāmābhyantarīṁ tathā।\nbāhyā tvaksnāyumāṁsōtthā kaṇḍarābhā mahārujā॥90॥",
+      "transliteration_generated": false,
+      "english": "Vidradhi (abscess) is of two types viz. external and internal. External abscess occurs on skin and flesh. It looks like tendon and can cause severe pain",
+      "english_source": "carakaonline",
+      "english_alt": "Vidradhi or abscess is described to be of two kinds-external abscess and internal abscess. The external one forms in the skin, muscle and flesh. It is of the appearance of Kandara [Kaṇḍarā], a muscular swelling and is very painful.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "90"
+        ],
+        "wisdomlib": [
+          "90"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.43,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v091-094",
+      "pada": null,
+      "verse_start": 91,
+      "verse_end": 94,
+      "verse_label": "91-94",
+      "section": "Etiology and pathogenesis of internal abscess",
+      "sanskrit": "शीतकान्नविदाह्युष्णरूक्षशुष्कातिभोजनात्।\nविरुद्धाजीर्णसङ्क्लिष्टविषमासात्म्यभोजनात्॥९१॥\nव्यापन्नबहुमद्यत्वाद्वेगसन्धारणाच्छ्रमात्।\nजिह्मव्यायामशयनादतिभाराध्वमैथुनात्॥९२॥\nअन्तःशरीरे मांसासृगाविशन्ति यदा मलाः।\nतदा सञ्जायते ग्रन्थिर्गम्भीरस्थः सुदारुणः॥९३॥\nहृदये क्लोम्नि यकृति प्लीह्नि कुक्षौ च वृक्कयोः।\nनाभ्यां वङ्क्षणयोर्वाऽपि बस्तौ वा तीव्रवेदनः॥९४॥",
+      "transliteration": "śītakānnavidāhyuṣṇarūkṣaśuṣkātibhōjanāt।\nviruddhājīrṇasaṅkliṣṭaviṣamāsātmyabhōjanāt॥91॥\nvyāpannabahumadyatvādvēgasandhāraṇācchramāt।\njihmavyāyāmaśayanādatibhārādhvamaithunāt॥92॥\nantaḥśarīrē māṁsāsr̥gāviśanti yadā malāḥ।\ntadā sañjāyatē granthirgambhīrasthaḥ sudāruṇaḥ॥93॥\nhr̥dayē klōmni yakr̥ti plīhni kukṣau ca vr̥kkayōḥ।\nnābhyāṁ vaṅkṣaṇayōrvā'pi bastau vā tīvravēdanaḥ॥94॥",
+      "transliteration_generated": false,
+      "english": "Excessive use of cold/stale, irritant, hot, un-unctuous and dry food articles, diet with incompatible or unwholesome articles, indigestion, spoiled foods, irregular eating, imbibing spoiled and excessive wines, suppression of natural urges, fatigue, exercise in distorted postures, excessive sleep, carrying heavy loads, excessive wayfaring and excessive sex-activity are the etiological factors of internal abscess.\nThe dosha provoked by the above-mentioned factors, when it enters the flesh and blood of the internal organs of the body, gives rise to deep-rooted nodule-like swellings with severe pain. It is a severe condition that occurs in the heart, pharynx (kloma), liver, spleen, stomach, kidney, navel, groin and bladder",
+      "english_source": "carakaonline",
+      "english_alt": "By excessive use of cold, irritant, hot, dry and dehydrated articles of diet, by antagonistic diet, by eating pre-digestion meals and by vitiated or irregular or unwholesome diet, by taking in excess strong wines, by suppression of natural urges, by fatigue, distorted postures in exercise and in bed, by carrying heavy loads, by excessive wayfaring and excessive sex-activity, when the vitiated humors enter the muscular tissue and the blood of the internal parts of the body, they give rise to serious swelling in the deep regions of the body; and this circular acutely painful inflammatory swelling may occur in the heart, pharynx, liver, spleen, stomach, kidney, navel, groin or bladder.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "91-94"
+        ],
+        "wisdomlib": [
+          "91-94"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.58,
+      "notes": [],
+      "word_count": 103
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v095-095",
+      "pada": null,
+      "verse_start": 95,
+      "verse_end": 95,
+      "verse_label": "95",
+      "section": "Etymology of vidradhi",
+      "sanskrit": "दुष्टरक्तातिमात्रत्वात् स वै शीघ्रं विदह्यते।\nततः शीघ्रविदाहित्वाद्विद्रधीत्यभिधीयते॥९५॥",
+      "transliteration": "duṣṭaraktātimātratvāt sa vai śīghraṁ vidahyatē।\ntataḥ śīghravidāhitvādvidradhītyabhidhīyatē॥95॥",
+      "transliteration_generated": false,
+      "english": "Excessively provoked rakta causes quick softening and formation of pus. Owing to its quickly suppurating (vidahi) characteristic, it is called vidradhi",
+      "english_source": "carakaonline",
+      "english_alt": "Owing to excess of vitiated blood, this swelling quickly softens and suppurates and hence owing to its quickly suppurating characteristics it is called Vidradhi.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "95"
+        ],
+        "wisdomlib": [
+          "95"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v096-097",
+      "pada": null,
+      "verse_start": 96,
+      "verse_end": 97,
+      "verse_label": "96-97",
+      "section": "Three types of vidradhi",
+      "sanskrit": "व्यधच्छेदभ्रमानाहशब्दस्फुरणसर्पणैः।\nवातिकीं, पैत्तिकीं तृष्णादाहमोहमदज्वरैः॥९६॥\nजृम्भोत्क्लेशारुचिस्तम्भशीतकैः श्लैष्मिकीं विदुः।\nसर्वासु च महच्छूलं विद्रधीषूपजायते॥९७॥",
+      "transliteration": "vyadhacchēdabhramānāhaśabdasphuraṇasarpaṇaiḥ।\nvātikīṁ, paittikīṁ tr̥ṣṇādāhamōhamadajvaraiḥ॥96॥\njr̥mbhōtklēśārucistambhaśītakaiḥ ślaiṣmikīṁ viduḥ।\nsarvāsu ca mahacchūlaṁ vidradhīṣūpajāyatē॥97॥",
+      "transliteration_generated": false,
+      "english": "All types of abscesses are very painful. Besides pain, the following symptoms may occur depending upon the dosha.\nVataja vidradhi: A vata type of an abscess is marked by a sensation of piercing or cutting pain. It can spread all over the body and exhibits various other symptoms such as giddiness, distension of abdomen, gurgling sound and throbbing.\nPittaja vidradhi: Thirst, burning pain, stupefaction, intoxication and fever are the symptoms of pittaja vidradhi.\nKaphaja vidradhi: Yawning, retching, anorexia, rigidity and chills are the symptoms of kapha type of vidradhi",
+      "english_source": "carakaonline",
+      "english_alt": "It should be known to be an abscess of Vata type if there is piercing or cutting pain, giddiness, constipation, sound, throbbing or spreading tendency; to be of Pitta type if there is thirst, burning pain, stupefaction, toximia and fever; and to be of Kapha type if there is yawning, retching, anorexia rigidity and chill; while in the abscesses of all types there is intense pain.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "96-97"
+        ],
+        "wisdomlib": [
+          "96-97"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.58,
+      "notes": [],
+      "word_count": 89
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v098-098",
+      "pada": null,
+      "verse_start": 98,
+      "verse_end": 98,
+      "verse_label": "98",
+      "section": "Symptoms of ripened abscess",
+      "sanskrit": "शस्त्रास्त्रैर्भिद्यत इव चोल्मुकैरिव दह्यते।\nविद्रधी व्यम्लता याता वृश्चिकैरिव दश्यते॥९८॥",
+      "transliteration": "śastrāstrairbhidyata iva cōlmukairiva dahyatē।\nvidradhī vyamlatā yātā vr̥ścikairiva daśyatē॥98॥",
+      "transliteration_generated": false,
+      "english": "On ripening of the abscess, the patient feels pain as if cut by a weapon or as if burnt by coal or as if stung by a scorpion",
+      "english_source": "carakaonline",
+      "english_alt": "When the abscess is ripening, there occurs pain as if cut by a weapon or as if burnt by a live coal or as if stung by a scorpion.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "98"
+        ],
+        "wisdomlib": [
+          "98"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.8,
+      "notes": [],
+      "word_count": 28
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v099-100",
+      "pada": null,
+      "verse_start": 99,
+      "verse_end": 100,
+      "verse_label": "99-100",
+      "section": "Pus discharge according to type of abscess",
+      "sanskrit": "तनु रूक्षारुणं श्यावं फेनिलं वातविद्रधी।\nतिलमाषकुलत्थोदसन्निभं पित्तविद्रधी॥९९॥\nश्लैष्मिकी स्रवति श्वेतं पिच्छिलं बहलं बहु।\nलक्षणं सर्वमेवैतद्भजते सान्निपातिकी॥१००॥",
+      "transliteration": "tanu rūkṣāruṇaṁ śyāvaṁ phēnilaṁ vātavidradhī।\ntilamāṣakulatthōdasannibhaṁ pittavidradhī॥99॥\nślaiṣmikī sravati śvētaṁ picchilaṁ bahalaṁ bahu।\nlakṣaṇaṁ sarvamēvaitadbhajatē sānnipātikī॥100॥",
+      "transliteration_generated": false,
+      "english": "In vata type of abscess, the discharge is thin, ununctuous, dusky-red and frothy.\nIn pitta type of abscess, the discharge resembles decocted water of sesame, black-gram or horse-gram.\nIn kapha type of abscess, the colour of the discharge is whitish, slimy, thick and profuse.\nIn sannipata type of vidradhi, a mix of symptoms of all the three dosha type can be found in the abscess",
+      "english_source": "carakaonline",
+      "english_alt": "The discharge in an abscess of Vata is thin, un-unctuous, dusky red and frothy. In an abscess of Pitta type it is of the appearance of the decocted w?ter of til or black gram, and in that of Kapha type it is whitish, slimy, thick and profuse, and in that of tridiscordance type all the above characteristics appear combined.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "99-100"
+        ],
+        "wisdomlib": [
+          "99-100"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.63,
+      "notes": [],
+      "word_count": 65
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v101-101",
+      "pada": null,
+      "verse_start": 101,
+      "verse_end": 101,
+      "verse_label": "101",
+      "section": "Symptoms of vidradhi according to organ involved",
+      "sanskrit": "अथासां विद्रधीनां साध्यासाध्यत्वविशेषज्ञानार्थं स्थानकृतं लिङ्गविशेषमुपदेक्ष्यामः-तत्र प्रधानमर्मजायां विद्रध्यांहृद्धट्टनतमकप्रमोहकासश्वासाः, क्लोमजायां पिपासामुखशोषगलग्रहाः, यकृज्जायां श्वासः, प्लीहजायामुच्छ्वासोपरोधः,कुक्षिजायां कुक्षिपार्श्वान्तरांसशूलं, वृक्कजायां पृष्ठकटिग्रहः, नाभिजायां हिक्का, वङ्क्षणजायां सक्थिसादः, बस्तिजायांकृच्छ्रपूतिमूत्रवर्चसत्वं चेति॥१०१॥",
+      "transliteration": "athāsāṁ vidradhīnāṁ sādhyāsādhyatvaviśēṣajñānārthaṁ sthānakr̥taṁ liṅgaviśēṣamupadēkṣyāmaḥ- tatrapradhānamarmajāyāṁ vidradhyāṁ hr̥ddhaṭṭanatamakapramōhakāsaśvāsāḥ, klōmajāyāṁpipāsāmukhaśōṣagalagrahāḥ, yakr̥jjāyāṁ śvāsaḥ, plīhajāyāmucchvāsōparōdhaḥ, kukṣijāyāṁkukṣipārśvāntarāṁsaśūlaṁ, vr̥kkajāyāṁ pr̥ṣṭhakaṭigrahaḥ, nābhijāyāṁ hikkā, vaṅkṣaṇajāyāṁsakthisādaḥ, bastijāyāṁ kr̥cchrapūtimūtravarcasatvaṁ cēti॥101॥",
+      "transliteration_generated": false,
+      "english": "Now the curability-incurability, and the symptoms of abscesses in specific bodily organs are described as follows:\nSymptoms of vidradhi in the heart: Cardiac flutter, dyspnoea, stupefaction, cough and breathlessness are the symptoms of abscess in the heart.\nSymptoms of vidradhi in the kloma: thirst, dryness of mouth and sore throat are the symptoms of abscess in the kloma.\nSymptoms of vidradhi in the liver: Breathlessness is the symptom of abscess in the liver.\nSymptoms of vidradhi in the spleen: Impediment of breathing is the symptom of abscess in the spleen.\nSymptoms of vidradhi in the stomach (kukshi): Pain localized to the region between stomach and a side of the body (extending up to the shoulder) are the symptoms of abscess in in the stomach (kukshi).\nSymptoms of vidradhi in the kidney: Rigidity of back and waist is the symptom of abscess in the kidney.\nSymptoms of vidradhi in the navel (nabhi): Hiccups is the symptom of abscess in the umbilical region (nabhi).\nSymptoms of vidradhi in the groin: Weakness of the thigh is the symptom of abscess in groin.\nSymptoms of vidradhi in the urinary bladder: Painful micturition and defecation and putrid urine and faeces are the symptoms of abscess in the urinary bladder",
+      "english_source": "carakaonline",
+      "english_alt": "For the differential diagnosis of curability or incurability of these abscesses we shall describe characteristic symptoms according to the site of the abscess.\n\nIn an absce'ss occurring in the principal vital organ, the heart, there will be cardiac flutter, asthma, stupefaction, cough and dyspnea. In the abscess occurring in the pharynx there will be thirst, dryness of mouth and throat-spasm. In an abscess of the liver, there will be dyspnea, In the abscess of the spleen, there will be impediment to breathing In the abscess of the stomachy there will be pain referred to the region between the stomach and the side extending upto the shoulder. In the abscess occurring in the kidneys, there will be rigidity of the back and waist. In the abscess occurring in the umbilical region, there will be hiccup. In the abscess occurring In the groins, there will be weakness of the thigh. In the abscess occurring in the bladder there will be painful micturition and defecation, and putrid urine and feces.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "101"
+        ],
+        "wisdomlib": [
+          "101-1",
+          "101"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.63,
+      "notes": [],
+      "word_count": 204
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v102-102",
+      "pada": null,
+      "verse_start": 102,
+      "verse_end": 102,
+      "verse_label": "102",
+      "section": "Route of discharge",
+      "sanskrit": "पक्वप्रभिन्नासूर्ध्वजासु मुखात् स्रावः स्रवति, अधोजासु गुदात्, उभयतस्तु नाभिजासु॥१०२॥",
+      "transliteration": "pakvaprabhinnāsūrdhvajāsu mukhāt srāvaḥ sravati, adhōjāsu gudāt, ubhayatastu nābhijāsu॥102॥",
+      "transliteration_generated": false,
+      "english": "Suppurated internal abscesses burst and the pus is discharged. The discharge of the abscesses situated in the organs above the navel comes out from mouth, of situated below the umbilicus comes out from anus and of around the navel may come from either of the routes",
+      "english_source": "carakaonline",
+      "english_alt": "When the abscesses situated in the upper part of the body are ripe and burst open, they discharge through the mouth. The abscesses occurring in the lower part do so through the anus, and those situated in the middle part may discharge through either of the channels.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "102"
+        ],
+        "wisdomlib": [
+          "102"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 46
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v103-103",
+      "pada": null,
+      "verse_start": 103,
+      "verse_end": 103,
+      "verse_label": "103",
+      "section": "Prognosis of abscesses",
+      "sanskrit": "आसां हृन्नाभिबस्तिजाः परिपक्वाः सान्निपातिकी च मरणाय; शेषाः पुनः कुशलमाशुप्रतिकारिणंचिकित्सकमासाद्योपशाम्यन्ति।\nतस्मादचिरोत्थितां विद्रधीं शस्त्रसर्पविद्युदग्नितुल्यां स्नेहविरेचनैराश्वेवोपक्रमेत् सर्वशो गुल्मवच्चेति॥१०३॥",
+      "transliteration": "āsāṁ hr̥nnābhibastijāḥ paripakvāḥ sānnipātikī ca maraṇāya; śēṣāḥ punaḥ kuśalamāśupratikāriṇaṁcikitsakamāsādyōpaśāmyanti।\ntasmādacirōtthitāṁ vidradhīṁ śastrasarpavidyudagnitulyāṁ snēhavirēcanairāśvēvōpakramēt sarvaśōgulmavaccēti॥103॥",
+      "transliteration_generated": false,
+      "english": "The abscesses occurring in the heart, umbilicus and urinary bladder as well as of sannipātika type, if suppurated, have bad prognosis and may lead to death. The remaining types of abscess, if treated immediately by an expert physician, are curable.\nTherefore immediately on appearance of the internal abscess, it should be managed promptly with effective measures that can act quickly, else it may harm just like an injury caused by a weapon, bite by a snake and burning by lightening or fire. These abscesses may be managed by oleation and purgation therapies as well as all the measures of gulma",
+      "english_source": "carakaonline",
+      "english_alt": "Out of these, the abscesses of the heart, umbilicus and the bladder and those born of tridiscordance, if they suppurate, prove fatal. The remaining ones, treated immediately by an expert will be cured.\n\nTherefore, immediately on appearance, au abscess which is just like a weapon, serpent, lightning or fire in action, should be prepared instantaneously with oleation and sudation procedures and should be treated like a Gulma in all respects.\nHere are verses again-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "103"
+        ],
+        "wisdomlib": [
+          "103-1",
+          "103"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 100
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v104-104",
+      "pada": null,
+      "verse_start": 104,
+      "verse_end": 104,
+      "verse_label": "104",
+      "section": "Possibility of Pidika without prameha",
+      "sanskrit": "भवन्ति चात्र-\nविना प्रमेहमप्येता जायन्ते दुष्टमेदसः।\nतावच्चैता न लक्ष्यन्ते यावद्वास्तुपरिग्रहः॥१०४॥",
+      "transliteration": "bhavanti cātra-\nvinā pramēhamapyētā jāyantē duṣṭamēdasaḥ।\ntāvaccaitā na lakṣyantē yāvadvāstuparigrahaḥ॥104॥",
+      "transliteration_generated": false,
+      "english": "Here are verses again-\nPustules (pidika) can also occur due to vitiation of meda dhatu in a person who is not suffering from prameha. Such pustules do not become visible till they become extensive in size",
+      "english_source": "carakaonline",
+      "english_alt": "Even without diabetes, such abscesses may occur in a person owing to vitiation of his adipose tissue. These are not observable till they become extensive in size,",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "104"
+        ],
+        "wisdomlib": [
+          "104"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v105-105",
+      "pada": null,
+      "verse_start": 105,
+      "verse_end": 105,
+      "verse_label": "105",
+      "section": "Prognosis of pidika",
+      "sanskrit": "शराविका कच्छपिका जालिनी चेति दुःसहाः।\nजायन्ते ता ह्यतिबलाः प्रभूतश्लेष्ममेदसः॥१०५॥",
+      "transliteration": "śarāvikā kacchapikā jālinī cēti duḥsahāḥ।\njāyantē tā hyatibalāḥ prabhūtaślēṣmamēdasaḥ॥105॥",
+      "transliteration_generated": false,
+      "english": "Sharavika, kacchapika and jalini types of pidika are formed due to excessive kapha and meda dhatu, and therefore can become very severe and cause unbearable pain",
+      "english_source": "carakaonline",
+      "english_alt": "The crateriform, tortoise-form and cribriform inflammatory swellings develop very intensively in persons with excessive Kahpa and fat, and become unbearable.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "105"
+        ],
+        "wisdomlib": [
+          "105"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.21,
+      "notes": [],
+      "word_count": 26
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v106-106",
+      "pada": null,
+      "verse_start": 106,
+      "verse_end": 106,
+      "verse_label": "106",
+      "section": "Prognosis of pidika",
+      "sanskrit": "सर्षपी चालजी चैव विनता विद्रधी च याः।\nसाध्यः पित्तोल्बणास्तास्तु सम्भवन्त्यल्पमेदसः॥१०६॥",
+      "transliteration": "sarṣapī cālajī caiva vinatā vidradhī ca yāḥ।\nsādhyaḥ pittōlbaṇāstāstu sambhavantyalpamēdasaḥ॥106॥",
+      "transliteration_generated": false,
+      "english": "Sarshapi, alaji, vinata and vidradhi occur due to dominance of pitta in a person having less quantity of meda dhatu and are curable",
+      "english_source": "carakaonline",
+      "english_alt": "Boils, dry gangrene, moist gangrene and abscess occur in persons with meagre fat and are curable. They are caused by excess of Pitta.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "106"
+        ],
+        "wisdomlib": [
+          "106"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 23
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v107-107",
+      "pada": null,
+      "verse_start": 107,
+      "verse_end": 107,
+      "verse_label": "107",
+      "section": "Bad prognostic pidika",
+      "sanskrit": "मर्मस्वंसे गुदे पाण्योः स्तने सन्धिषु पादयोः।\nजायन्ते यस्य पिडिकाः स प्रमेही न जीवति॥१०७॥",
+      "transliteration": "marmasvaṁsē gudē pāṇyōḥ stanē sandhiṣu pādayōḥ।\njāyantē yasya piḍikāḥ sa pramēhī na jīvati॥107॥",
+      "transliteration_generated": false,
+      "english": "A diabetic person does not survive if he gets pidika in vital-parts, shoulder, anus, hands, breast, joints, and feet",
+      "english_source": "carakaonline",
+      "english_alt": "A diabetic getting inflammatory swelling in his vital parts, shoulder, rectum, hands, breast, joints and feet, does not survive.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "107"
+        ],
+        "wisdomlib": [
+          "107"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.69,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v108-109",
+      "pada": null,
+      "verse_start": 108,
+      "verse_end": 109,
+      "verse_label": "108-109",
+      "section": "Miscellanous pidika",
+      "sanskrit": "तथाऽन्याः पिडकाः सन्ति रक्तपीतासितारुणाः।\nपाण्डुराः पाण्डुवर्णाश्च भस्माभा मेचकप्रभाः॥१०८॥\nमृद्व्यश्च कठिनाश्चान्याः स्थूलाः सूक्ष्मास्तथाऽपराः।\nमन्दवेगा महावेगाः स्वल्पशूला महारुजः॥१०९॥",
+      "transliteration": "tathā'nyāḥ piḍakāḥ santi raktapītāsitāruṇāḥ।\npāṇḍurāḥ pāṇḍuvarṇāśca bhasmābhā mēcakaprabhāḥ॥108॥\nmr̥dvyaśca kaṭhināścānyāḥ sthūlāḥ sūkṣmāstathā'parāḥ।\nmandavēgā mahāvēgāḥ svalpaśūlā mahārujaḥ॥109॥",
+      "transliteration_generated": false,
+      "english": "There are some other types of papules or pustules (pidika) with the following characteristics:\nColour: There may be some types of pidika having red, yellow, dark, dusky-red, grey, yellowish, white, ash-colour and blackish appearance.\nTexture: Some pustules are soft and others are hard\nSize: Some pustules are big and others are minute\nTime to grow: Some pustules are slow developing while others develop quickly\nAssociated pain: Some pustules are slightly painful while others are very painful.",
+      "english_source": "carakaonline",
+      "english_alt": "There are also some other varieties of inflammatory swellings. They may be red, yellow, dark, dusky-red, grey, yellowish, white, ash-colored or blackish in appearance. Some are soft and some are indurated. Some are very big and some are minute. Some are quickly developing and some are slowly developing. Some are attended with severe pain and some are attended with mild pain.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "108-109"
+        ],
+        "wisdomlib": [
+          "108-109"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 76
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v110-110",
+      "pada": null,
+      "verse_start": 110,
+      "verse_end": 110,
+      "verse_label": "110",
+      "section": "Miscellanous pidika",
+      "sanskrit": "ता बुद्ध्वा मारुतादीनां यथास्वैर्हेतुलक्षणैः।\nब्रूयादुपचरेच्चाशु प्रागुपद्रवदर्शनात्॥११०॥",
+      "transliteration": "tā buddhvā mārutādīnāṁ yathāsvairhētulakṣaṇaiḥ।\nbrūyādupacarēccāśu prāgupadravadarśanāt॥110॥",
+      "transliteration_generated": false,
+      "english": "The wise physician should diagnose the above pustules on the basis of the causative factors and characteristics of involved dosha and treat these appropriately (and quickly) before these advance into complications",
+      "english_source": "carakaonline",
+      "english_alt": "Diagnosing them by their respective causative factors and characteristic symptoms of Vata and other humors, one should declare their nature and treat them quickly before the development of complications.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "110"
+        ],
+        "wisdomlib": [
+          "110"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.32,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v111-111",
+      "pada": null,
+      "verse_start": 111,
+      "verse_end": 111,
+      "verse_label": "111",
+      "section": "Complications of pustules (pidika)",
+      "sanskrit": "तृट्श्वासमांससङ्कोथमोहहिक्कामदज्वराः।\nवीसर्पमर्मसंरोधाः पिडकानामुपद्रवाः॥१११॥",
+      "transliteration": "tr̥ṭśvāsamāṁsasaṅkōthamōhahikkāmadajvarāḥ।\nvīsarpamarmasaṁrōdhāḥ piḍakānāmupadravāḥ॥111॥",
+      "transliteration_generated": false,
+      "english": "Thirst, dyspnoea, sloughing of flesh, stupor, hiccup, toxaemia, fever, spreading inflammatory swelling and obstruction in function of the vital organs are the complications of pustules",
+      "english_source": "carakaonline",
+      "english_alt": "Thirst, dyspnea, sloughing of flesh, stupor, hiccup, toximia, fever, acute spreading affections and obstruction of the functions of vital organs are the complications of inflammatory swellings.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "111"
+        ],
+        "wisdomlib": [
+          "111"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.69,
+      "notes": [],
+      "word_count": 25
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v112-113",
+      "pada": null,
+      "verse_start": 112,
+      "verse_end": 113,
+      "verse_label": "112-113",
+      "section": "States (gati) of dosha",
+      "sanskrit": "क्षयः स्थानं च वृद्धिश्च दोषाणां त्रिविधा गतिः।\nऊर्ध्वं चाधश्च तिर्यक्च विज्ञेया त्रिविधाऽपरा॥११२॥\nत्रिविधा चापरा कोष्ठशाखामर्मास्थिसन्धिषु।\nइत्युक्ता विधिभेदेन दोषाणां त्रिविधा गतिः॥११३॥",
+      "transliteration": "kṣayaḥ sthānaṁ ca vr̥ddhiśca dōṣāṇāṁ trividhā gatiḥ।\nūrdhvaṁ cādhaśca tiryakca vijñēyā trividhā'parā॥112॥\ntrividhā cāparā kōṣṭhaśākhāmarmāsthisandhiṣu।\nityuktā vidhibhēdēna dōṣāṇāṁ trividhā gatiḥ॥113॥",
+      "transliteration_generated": false,
+      "english": "Decrease, normalcy and increase are the three states of dosha. Other three courses of dosha are upward, downward and oblique/transverse movement. Yet another set of three states of dosha are by their movement to koshtha (thoraco-abdominal cavity), shakha (tvak and dhatu except rasa dhatu) and vital-organs, bones and joints. Thus are described various states of dosha",
+      "english_source": "carakaonline",
+      "english_alt": "Decrease, normality and increase are the three courses of the humors. Again upward, downward and transverse are to be regarded as the other three courses of the humors.\n\nThere are three courses from another point of view. Alimentary tract or the Central, secondly Peripheral and thirdly the Vital organs, bones and joints. Thus have been described the threefold courses of the humors, according to different modes of classification.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "112-113"
+        ],
+        "wisdomlib": [
+          "112",
+          "113"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 56
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v114-114",
+      "pada": null,
+      "verse_start": 114,
+      "verse_end": 114,
+      "verse_label": "114",
+      "section": "Seasonal course of dosha",
+      "sanskrit": "चयप्रकोपप्रशमाः पित्तादीनां यथाक्रमम्।\nभवन्त्येकैकशः षट्सु कालेष्वभ्रागमादिषु॥११४॥\nगतिः कालकृता चैषा चयाद्या पुनरुच्यते।११५।",
+      "transliteration": "cayaprakōpapraśamāḥ pittādīnāṁ yathākramam।\nbhavantyēkaikaśaḥ ṣaṭsu kālēṣvabhrāgamādiṣu॥114॥\ngatiḥ kālakr̥tā caiṣā cayādyā punarucyatē।115।",
+      "transliteration_generated": false,
+      "english": "Accumulation, provocation and pacification of pitta,vata and kapha respectively occur individually and sequentially in the six seasons beginning with the rainy season (e.g., pitta accumulation in rainy season, etc). These courses (of accumulation, provocation and/or pacification) of dosha are known as seasonal courses of dosha.",
+      "english_source": "carakaonline",
+      "english_alt": "Accumulation, provocation and sedation of Pitta and other humors occur individually and respectively in the six seasons beginning with the rainy season. These courses of accumulation etc., are described to be seasonal.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "114"
+        ],
+        "wisdomlib": [
+          "114-114½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.73,
+      "notes": [],
+      "word_count": 45
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v115-118",
+      "pada": null,
+      "verse_start": 115,
+      "verse_end": 118,
+      "verse_label": "115-118",
+      "section": "Physiological and pathological course of dosha",
+      "sanskrit": "गतिश्च द्विविधा दृष्टा प्राकृती वैकृती च या॥११५॥\nपित्तादेवोष्मणः पक्तिर्नराणामुपजायते।\nतच्च पित्तं प्रकुपितं विकारान् कुरुते बहून्॥११६॥\nप्राकृतस्तु बलं श्लेष्मा विकृतो मल उच्यते।\nस चैवौजः स्मृतः काये स च पाप्मोपदिश्यते॥११७॥\nसर्वा हि चेष्टा वातेन स प्राणः प्राणीनां स्मृतः।\nतेनैव रोगा जायन्ते तेन चैवोपरुध्यते॥११८॥",
+      "transliteration": "gatiśca dvividhā dr̥ṣṭā prākr̥tī vaikr̥tī ca yā॥115॥\npittādēvōṣmaṇaḥ paktirnarāṇāmupajāyatē।\ntacca pittaṁ prakupitaṁ vikārān kurutē bahūn॥116॥\nprākr̥tastu balaṁ ślēṣmā vikr̥tō mala ucyatē।\nsa caivaujaḥ smr̥taḥ kāyē sa ca pāpmōpadiśyatē॥117॥\nsarvā hi cēṣṭā vātēna sa prāṇaḥ prāṇīnāṁ smr̥taḥ।\ntēnaiva rōgā jāyantē tēna caivōparudhyatē॥118॥",
+      "transliteration_generated": false,
+      "english": "Another set of courses of dosha are physiological and pathological. Normally, heat generated by pitta digests the food but when the same pitta is in a provoked state, it causes various disorders. Similarly, normal kapha contributes to body-strength but when vitiated, it becomes waste material (mala). Normal kapha is also responsible for ojas, however on provocation, it could cause various ailments in the body.\nVata is responsible for all types of movements in living beings and represents life of living-beings, but vitiated vata causes many diseases and is even responsible for causing death",
+      "english_source": "carakaonline",
+      "english_alt": "The courses are seen to be of two kinds-physiological and pathological. It is by the heat of Pitta that digestion takes place in men, and when that very Pitta is in a provoked condition, it causes various diseases. The normal Kapha constitutes the body-strength while the morbidised Kapha becomes a vitiated element. It is said to be the vital essence of the body when normal, while it is described to be the source of ailment when morbid. All the life-activities of the body are performed by the normal Vata which is said to be the very life of living beings. Diseases are caused by that very Vata when morbidized and even the cessation of life is caused by such Vata.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "115-118"
+        ],
+        "wisdomlib": [
+          "115-118"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 93
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v119-119",
+      "pada": null,
+      "verse_start": 119,
+      "verse_end": 119,
+      "verse_label": "119",
+      "section": "Physiological and pathological course of dosha",
+      "sanskrit": "नित्यं सन्निहितामित्रं समीक्ष्यात्मानमात्मवान्।\nनित्यं युक्तः परिचरेदिच्छन्नायुरनित्वरम्॥११९॥",
+      "transliteration": "nityaṁ sannihitāmitraṁ samīkṣyātmānamātmavān।\nnityaṁ yuktaḥ paricarēdicchannāyuranitvaram॥119॥",
+      "transliteration_generated": false,
+      "english": "A person desiring to live the full span of life should remain self controlled and live with great caution assuming that he is constantly surrounded by the foes to his health",
+      "english_source": "carakaonline",
+      "english_alt": "The self-controlled man desiring to live the full span of life should live with great caution knowing himself to be constantly surrounded by forces hostile to his health.\nHere are the two recapitulatory verses:-",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "119"
+        ],
+        "wisdomlib": [
+          "119"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.69,
+      "notes": [],
+      "word_count": 31
+    },
+    {
+      "passage_id": "sutrasthana_ch17_v120-121",
+      "pada": null,
+      "verse_start": 120,
+      "verse_end": 121,
+      "verse_label": "120-121",
+      "section": "Summary",
+      "sanskrit": "तत्र श्लोकौ-\nशिरोरोगाः सहृद्रोगा रोगा मानविकल्पजाः।\nक्षयाः सपिडकाश्चोक्ता दोषाणां गतिरेव च॥१२०॥\nकियन्तःशिरसीयेऽस्मिन्नध्याये तत्त्वदर्शिना।\nज्ञानार्थं भिषजां चैव प्रजानां च हितैषिणा॥१२१॥",
+      "transliteration": "tatra ślōkau-\nśirōrōgāḥ sahr̥drōgā rōgā mānavikalpajāḥ।\nkṣayāḥ sapiḍakāścōktā dōṣāṇāṁ gatirēva ca॥120॥\nkiyantaḥśirasīyē'sminnadhyāyē tattvadarśinā।\njñānārthaṁ bhiṣajāṁ caiva prajānāṁ ca hitaiṣiṇā॥121॥",
+      "transliteration_generated": false,
+      "english": "Here are two recapitulate verses:\nThe diagnosis of diseases of the head, diseases of the heart, diseases caused by minute pathological conditions of the dosha, conditions caused by decreased dosha, inflammatory swellings and various courses of dosha have been described in this chapter entitled 'how many are the diseases of the head', by the well-wisher of mankind, the great sage Atreya, for the enlightenment of the physicians",
+      "english_source": "carakaonline",
+      "english_alt": "The diseases of the head (shiroroga), the diseases of the heart, diseases caused by minute pathological conditions of humors, wasting, inflammatory swellings and courses of the humors: all these are described in this chapter entitled \"How many are the diseases of the head\", by the well-wisher of mankind and the great seer, for the enlightenment of the physicians.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "120-121"
+        ],
+        "wisdomlib": [
+          "120-121"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.76,
+      "notes": [],
+      "word_count": 67
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "17",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने कियन्तःशिरसीयो नाम सप्तदशोऽध्यायः॥१७॥",
+      "english": "Thus seventeenth chapter of Sutra Sthana compiled by Agnivesha and revised by Charak entitled Kiyanta Shiraseeya Adhyaya is completed"
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "17",
+      "sanskrit": null,
+      "english": "Thus, in the Section on General Principles in the treatise compiled by Agnivesha and revised by Caraka, the seventeenth chapter entitled,\"How many are the Diseases of the Head (shiroroga),\" is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 85,
+    "verses": 121,
+    "both_english": 85,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 85,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 3632,
+    "words_english_alt": 3766
+  }
+}

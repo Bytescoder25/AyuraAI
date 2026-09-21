@@ -1,0 +1,1109 @@
+{
+  "sthana": "Chikitsasthana",
+  "sthana_number": 6,
+  "chapter_number": 16,
+  "chapter_slug": "chikitsasthana_ch16",
+  "chapter_title_english": "Management of Pandu(Anemia and diseases due to blood deficiency)",
+  "chapter_title_english_alt": "The therapeutics of Anemia (panduroga-cikitsa)",
+  "chapter_title_sanskrit": "Pandu Chikitsa Adhyaya",
+  "quarters": null,
+  "sources": {
+    "carakaonline": "https://www.carakasamhitaonline.com/index.php?title=Pandu_Chikitsa_Adhyaya",
+    "wisdomlib": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083045.html",
+    "wisdomlib_pages": [
+      {
+        "page": "-",
+        "title": "The therapeutics of Anemia (panduroga-cikitsa)",
+        "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083045.html",
+        "verses": 77
+      }
+    ],
+    "niimh": null,
+    "manual": false
+  },
+  "source_version": "aaff375+dirty",
+  "passages": [
+    {
+      "passage_id": "chikitsasthana_ch16_v001-002",
+      "pada": null,
+      "verse_start": 1,
+      "verse_end": 2,
+      "verse_label": "1-2",
+      "section": null,
+      "sanskrit": "अथातः पाण्डुरोगचिकित्सितं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "athātaḥ pāṇḍurōgacikitsitaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
+      "transliteration_generated": false,
+      "english": "Now we shall expound the chapter \"Pandu Chikitsa\" (Management of Anemia and diseases due to blood deficiency). Thus said Lord Atreya.",
+      "english_source": "carakaonline",
+      "english_alt": "We shall now expound the chapter entitled 'The Therapeutics of Anemia [panduroga-cikitsa]'.\n\nThus declared the worshipful Atreya.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "1-2"
+        ],
+        "wisdomlib": [
+          "1",
+          "2"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.38,
+      "notes": [],
+      "word_count": 21
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v003-003",
+      "pada": null,
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_label": "3",
+      "section": "Five types of pandu",
+      "sanskrit": "पाण्डुरोगाः स्मृताः पञ्च वातपित्तकफैस्त्रयः।\nचतुर्थः सन्निपातेन पञ्चमो भक्षणान्मृदः॥३॥",
+      "transliteration": "pāṇḍurōgāḥ smr̥tāḥ pañca VātaPittaKaphaistrayaḥ।\ncaturthaḥ sannipātēna pañcamō bhakṣaṇānmr̥daḥ॥3॥",
+      "transliteration_generated": false,
+      "english": "Pandu roga is classified into five types as vatika, paittika, kaphaja, tridoshaja and mrittika bhakshhana janya pandu",
+      "english_source": "carakaonline",
+      "english_alt": "Anemia [pandu-roga] is considered to be of five kinds viz., the three due to the provocation of Vata, Pitta and Kapha individually, the fourth due to the provocation of all these three combined, and the fifth due to geophagism (earth-eating).",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "3"
+        ],
+        "wisdomlib": [
+          "3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 17
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v004-006",
+      "pada": null,
+      "verse_start": 4,
+      "verse_end": 6,
+      "verse_label": "4-6",
+      "section": "Pathogenesis of pandu",
+      "sanskrit": "दोषाः पित्तप्रधानास्तु यस्य कुप्यन्ति धातुषु।\nशैथिल्यं तस्य धातूनां गौरवं चोपजायते॥४॥\nततो वर्णबलस्नेहा ये चान्येऽप्योजसो गुणाः।\nव्रजन्ति क्षयमत्यर्थं दोषदूष्यप्रदूषणात्॥५॥\nसोऽल्परक्तोऽल्पमेदस्को निःसारः शिथिलेन्द्रियः।\nवैवर्ण्यं भजते, तस्य हेतुं शृणु सलक्षणम्॥६॥",
+      "transliteration": "dōṣāḥ Pittapradhānāstu yasya kupyanti Dhātuṣu।\nśaithilyaṁ tasya dhātūnāṁ gauravaṁ cōpajāyatē॥4॥\ntatō varṇabalasnēhā yē cānyē'pyōjasō guṇāḥ।\nvrajanti kṣayamatyarthaṁ dōṣadūṣyapradūṣaṇāt॥5॥\nsō'lparaktō'lpamēdaskō niḥsāraḥ śithilēndriyaḥ।\nvaivarṇyaṁ bhajatē, tasya hētuṁ śr̥ṇu salakṣaṇam॥6॥",
+      "transliteration_generated": false,
+      "english": "Aggravated pitta predominant dosha vitiates the dhatu. This vitiation of dhatu cause sluggishnesss (shithilata) and heaviness (gaurava) in the dhatu resulting in diminution of complexion (varna), strength (bala), unctuousness (sneha) and the qualities of ojas. Thus, the person develops diminished blood (rakta) and the fatty tissue (meda dhatu) and absence of the vitality of all the tissues (nihsara) decreases functional status of sense organs (sithilendriyah) and discoloration of the body. Hetu (etiological factors and pathogenesis) and the sign and symptoms of the disease will be explained hereafter",
+      "english_source": "carakaonline",
+      "english_alt": "The man in whose body elements the morbid humors get provoked, with Pitta in predominance, in that mau those body-elements grow flabby and heavy.\n\nThereafter the complexion, vitality, unctuousness and other qualities of the vital essence become excessively diminished as a result of the morbidity of humors as well as of the body-elements.\n\nIn consequence, the person becomes depleted in blood and fat and devitalized and suffers from asthenia of the sense-organs and discoloration of the skin. Now listen to a description of the etiology and signs and symptoms of anemia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4-6"
+        ],
+        "wisdomlib": [
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 87
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v007-011",
+      "pada": null,
+      "verse_start": 7,
+      "verse_end": 11,
+      "verse_label": "7-11",
+      "section": "General etio-pathogenesis of pandu",
+      "sanskrit": "क्षाराम्ललवणात्युष्णविरुद्धासात्म्यभोजनात्।\nनिष्पावमाषपिण्याकतिलतैलनिषेवणात्॥७॥\nविदग्धेऽन्ने दिवास्वप्नाद्व्यायामान्मैथुनात्तथा।\nप्रतिकर्मर्तुवैषम्याद्वेगानां च विधारणात्॥८॥\nकामचिन्ताभयक्रोधशोकोपहतचेतसः।\nसमुदीर्णं यदा पित्तं हृदये समवस्थितम्॥९॥\nवायुना बलिना क्षिप्तं सम्प्राप्य धमनीर्दश।\nप्रपन्नं केवलं देहं त्वङ्मांसान्तरमाश्रितम्॥१०॥\nप्रदूष्य कफवातासृक्त्वङ्मांसानि करोति तत्।\nपाण्डुहारिद्रहरितान् वर्णान् बहुविधांस्त्वचि॥११॥\nस पाण्डुरोग इत्युक्तः...।१२।",
+      "transliteration": "kṣārāmlalavaṇātyuṣṇaviruddhāsātmyabhōjanāt।\nniṣpāvamāṣapiṇyākatilatailaniṣēvaṇāt॥7॥\nvidagdhē'nnē divāsvapnādvyāyāmānmaithunāttathā।\npratikarmartuvaiṣamyādvēgānāṁ ca vidhāraṇāt॥8॥\nkāmacintābhayakrōdhaśōkōpahatacētasaḥ।\nsamudīrṇaṁ yadā Pittaṁ hr̥dayē samavasthitam॥9॥\nvāyunā balinā kṣiptaṁ samprāpya dhamanīrdaśa।\nprapannaṁ kēvalaṁ dēhaṁ tvaṅmāṁsāntaramāśritam॥10॥\npradūṣya Kaphavātāsr̥ktvaṅmāṁsāni karōti tat।\npāṇḍuhāridraharitān varṇān bahuvidhāṁstvaci॥11॥\nsa pāṇḍurōga ityuktaḥ...।12।",
+      "transliteration_generated": false,
+      "english": "Followings are the etiological factors of pandu:\nThe (excessive) intake of alkaline, sour, saline, hot and mutually contradictory foods, unwholesome food, nishpava (a type of pulses), masha, pinyaka (oil cake) and tila oil;\nIndulging in day sleep, performing exercise and sex before digestion of the food;\nImproper administration of Panchakarma measures (pratikarma vaishamya) and the disobedience of the seasonal regimens (ritu vaishamya)\nSuppression of the natural urges\nAffliction of mind with passion, worry, fear, anger, grief\nIndulgence in the above factors aggravates pitta seated in the cardiac region and then this pitta is forcefully propelled by the vata into the ten dhamanis (attached to the heart) and further into the whole body. There, it gets located in between the tvacha (skin) and the mamsa dhatu (flesh) and additionally vitiates the kapha, vata, rakta, tvacha and mamsa dhatu resulting in the development of various discolorations in the body like pandu (pale), haridra (yellow),and harita (green). This is called as pandu roga",
+      "english_source": "carakaonline",
+      "english_alt": "By indulgence in alkaline acid, salt, very hot, antagonistic and unwholesome diet, by habitual indulgence in legumes, black gram, oilcake and til oil; by resorting to day sleep, physical exercise and sexual congress while the food is still undigested; by irregular performance of the quinary purificatory procedures, by abnormality of the seasons, and by suppression of natural urges, the Pitta which is in the normal condition in the heart gets provoked; it also occurs in persons whose minds have been affected with passion, anxiety, fright, wrath or grief. This Pitta, being expelled by the powerful Vata and passing into the ten main arteries, spreads through them in the entire body and becomes lodged in the space between the skin and the flesh. Then, by vitiating the Kapha, Vata, blood, skin and flesh, it produces whitish, yellowish or greenish or various other discolorations of the skin. This condition is called anemia[panduroga].",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "7-11"
+        ],
+        "wisdomlib": [
+          "7-11½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 160
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v012-012",
+      "pada": null,
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_label": "12",
+      "section": "Premonitory symptoms",
+      "sanskrit": ".. तस्य लिङ्गं भविष्यतः।\nहृदयस्पन्दनं रौक्ष्यं स्वेदाभावः श्रमस्तथा॥१२॥",
+      "transliteration": "... tasya liṅgaṁ bhaviṣyataḥ।\nhr̥dayaspandanaṁ raukṣyaṁ svēdābhāvaḥ śramastathā॥12॥",
+      "transliteration_generated": false,
+      "english": "The premonitory symptoms of the disease are palpitations, ununctuousness, absence of sweating and fatigue",
+      "english_source": "carakaonline",
+      "english_alt": "Its premonitory symptoms are-cardiac palpitation, dryness, anidrosis and fatigue",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "12"
+        ],
+        "wisdomlib": [
+          "12"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "too_short_to_check",
+      "alignment_score": null,
+      "notes": [],
+      "word_count": 14
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v013-016",
+      "pada": null,
+      "verse_start": 13,
+      "verse_end": 16,
+      "verse_label": "13-16",
+      "section": "General symptoms of pandu",
+      "sanskrit": "सम्भूतेऽस्मिन् भवेत् सर्वः कर्णक्ष्वेडी हतानलः।\nदुर्बलः सदनोऽन्नद्विट् श्रमभ्रमनिपीडितः॥१३॥\nगात्रशूलज्वरश्वासगौरवारुचिमान्नरः।\nमृदितैरिव गात्रैश्च पीडितोन्मथितैरिव॥१४॥\nशूनाक्षिकूटो हरितः शीर्णलोमा हतप्रभः।\nकोपनः शिशिरद्वेषी निद्रालुः ष्ठीवनोऽल्पवाक्॥१५॥\nपिण्डिकोद्वेष्टकट्यूरुपादरुक्सदनानि च।\nभवन्त्यारोहणायासैर्विशेषश्चास्य वक्ष्यते॥१६॥",
+      "transliteration": "sambhūtē'smin bhavēt sarvaḥ karṇakṣvēḍī hatānalaḥ।\ndurbalaḥ sadanō'nnadviṭ śramabhramanipīḍitaḥ॥13॥\ngātraśūlajvaraśvāsagauravārucimānnaraḥ।\nmr̥ditairiva gātraiśca pīḍitōnmathitairiva॥14॥\nśūnākṣikūṭō haritaḥ śīrṇalōmā hataprabhaḥ।\nkōpanaḥ śiśiradvēṣī nidrāluḥ ṣṭhīvanō'lpavāk॥15॥\npiṇḍikōdvēṣṭakaṭyūrupādaruksadanāni ca।\nbhavantyārōhaṇāyāsairviśēṣaścāsya vakṣyatē॥16॥",
+      "transliteration_generated": false,
+      "english": "On developing pandu roga the patients have the symptoms of tinnitus, low digestion, weakness, prostration, disliking for food, fatigue, giddiness, pain in the body, fever, dyspnea, heaviness and anorexia. The patient feels as if the limbs are being kneaded, pressed or churned; develops peri-orbital swelling, greenish complexion and falling of body hair. The person loses his body luster, becomes irritable, dislikes cold things, feels sleepy, spits in excess, avoids speaking, suffers from cramps in the calf region and experiences excessive fatigue as well as pain and weakness in the lumbar region, thighs and feet specifically by exertion while climbing\nThe signs and symptoms specific to each variety of pandu will be described henceforth.",
+      "english_source": "carakaonline",
+      "english_alt": "When the disease has fully manifested itself, there occur all the following symptoms-the patient becomes afflicted with tinnitus, loss of gastric fire, weakness, asthenia, repugnance for food, fatigue, giddiness, pain in the limbs, fever, dyspnea, heaviness and anorexia He feels as though his limbs have been kneaded, squeezed and pounded; his eyelids are swollen; he is greenish in bodytinge, his hair falls off, he suffers loss of body-lustre, he becomes irritable, dislikes cold things, develops sleepiness, ptyalism, and taciturnity, complains of cramps in the legs and pain and flabbiness in the waist, thighs and feet when climbing or exerting himself in other ways. We shall now give a detailed description of this disease.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "13-16"
+        ],
+        "wisdomlib": [
+          "13-16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.46,
+      "notes": [],
+      "word_count": 113
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v017-018",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 18,
+      "verse_label": "17-18",
+      "section": "Vatika pandu",
+      "sanskrit": "आहारैरुपचारैश्च वातलैः कुपितोऽनिलः।\nजनयेत्कृष्णपाण्डुत्वं तथा रूक्षारुणाङ्गताम्॥१७॥\nअङ्गमर्दं रुजं तोदं कम्पं पार्श्वशिरोरुजम्।\nवर्चःशोषास्यवैरस्यशोफानाहबलक्षयान्॥१८॥",
+      "transliteration": "āhārairupacāraiśca Vātalaiḥ kupitō'nilaḥ।\njanayētkr̥ṣṇapāṇḍutvaṁ tathā rūkṣāruṇāṅgatām॥17॥\naṅgamardaṁ rujaṁ tōdaṁ kampaṁ pārśvaśirōrujam।\nvarcaḥśōṣāsyavairasyaśōphānāhabalakṣayān॥18॥",
+      "transliteration_generated": false,
+      "english": "Indulging in vata increasing diet and regimens aggravates vata leading to vatika pandu roga. The skin of the patient becomes blackish dawn colored and ununctuous. Its other symptoms are malaise, ache, pricking pain, tremor, pain in both the sides of the chest, headache; dried feces, distaste in the mouth; swelling, gaseous distention of the abdomen and weakness",
+      "english_source": "carakaonline",
+      "english_alt": "The Vata, getting provoked by Vata-promoting diet and behaviour causes the swarthy type of pallor, dry-brown coloration of the limbs, body-ache, pain, pricking pain, tremors, pain in the side of the body and in the head, dehydration of feces, dysgeusia, edema, constipation and loss of vitality.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17-18"
+        ],
+        "wisdomlib": [
+          "17-18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.19,
+      "notes": [],
+      "word_count": 57
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v019-022",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 22,
+      "verse_label": "19-22",
+      "section": "Paittika pandu",
+      "sanskrit": "पित्तलस्याचितं पित्तं यथोक्तैः स्वैः प्रकोपणैः।\nदूषयित्वा तु रक्तादीन् पाण्डुरोगाय कल्पते॥१९॥\nस पीतो हरिताभो वा ज्वरदाहसमन्वितः।\nतृष्णामूर्च्छापिपासार्तः पीतमूत्रशकृन्नरः॥२०॥\nस्वेदनः शीतकामश्च न चान्नमभिनन्दति।\nकटुकास्यो न चास्योष्णमुपशेतेऽम्लमेव च॥२१॥\nउद्गारोऽम्लो विदाहश्च विदग्धेऽन्नेऽस्य जायते।\nदौर्गन्ध्यं भिन्नवर्चस्त्वं दौर्बल्यं तम एव च॥२२॥",
+      "transliteration": "Pittalasyācitaṁ Pittaṁ yathōktaiḥ svaiḥ prakōpaṇaiḥ।\ndūṣayitvā tu raktādīn pāṇḍurōgāya kalpatē॥19॥\nsa pītō haritābhō vā jvaradāhasamanvitaḥ।\ntr̥ṣṇāmūrcchāpipāsārtaḥ pītamūtraśakr̥nnaraḥ॥20॥\nsvēdanaḥ śītakāmaśca na cānnamabhinandati।\nkaṭukāsyō na cāsyōṣṇamupaśētē'mlamēva ca॥21॥\nudgārō'mlō vidāhaśca vidagdhē'nnē'sya jāyatē।\ndaurgandhyaṁ bhinnavarcastvaṁ daurbalyaṁ tama ēva ca॥22॥",
+      "transliteration_generated": false,
+      "english": "Pitta gets aggravated by indulging in pitta vitiating nidanas (diet and regimens) which by involving the blood etc. causes pittaja pandu. Its symptoms are, change in complexion to yellowish/greenish, fever, burning sensation; morbid thirst and fainting; excessive perspiration and longing for cold things and environment. The person does not relish food, develops pungent taste, disfavors hot and sour things; gets sour eructations associated with burning sensation due to impaired digestion of food; emits foul smell from mouth; the urine and stool become yellow in color, has loose motions and develops weakness and fainting",
+      "english_source": "carakaonline",
+      "english_alt": "The Pitta getting provoked by the particular Pitta-provoking factors and getting accumulated in the body of the person of the Pittahabitus, vitiates the blood and other body-elements and causes [anemia?].\n\nThe person becomes yellowish or greenish in tinge, afflicted with fever and burning, has craving for fluids, fainting and thirst; he passes yellowish urine and feces, perspires excessively, craves for cold things, does not relish food and has a pungent taste in the mouth. Hot as well as acid things are not homo-logatory to him, and he suffers from acid eructations and heart-burn due to the misdigestion of food, and also from body-fetor, looseness of stools, prostration and faintness.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19-22"
+        ],
+        "wisdomlib": [
+          "19",
+          "20-22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 93
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v023-025",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 25,
+      "verse_label": "23-25",
+      "section": "Kaphaja pandu",
+      "sanskrit": "विवृद्धः श्लेष्मलैः श्लेष्मा पाण्डुरोगं स पूर्ववत्।\nकरोति गौरवं तन्द्रा छर्दिं श्वेतावभासताम्॥२३॥\nप्रसेकं लोमहर्षं च सादं मूर्च्छां भ्रमं क्लमम्।\nश्वासं कासं तथाऽऽलस्यमरुचिं वाक्स्वरग्रहम्॥२४॥\nशुक्लमूत्राक्षिवर्चस्त्वं कटुरूक्षोष्णकामताम्।\nश्वयथुं मधुरास्यत्वमिति पाण्ड्वामयः कफात्॥२५॥",
+      "transliteration": "vivr̥ddhaḥ ślēṣmalaiḥ ślēṣmā pāṇḍurōgaṁ sa pūrvavat।\nkarōti gauravaṁ tandrā chardiṁ śvētāvabhāsatām॥23॥\nprasēkaṁ lōmaharṣaṁ ca sādaṁ mūrcchāṁ bhramaṁ klamam।\nśvāsaṁ kāsaṁ tathālasyamaruciṁ vāksvaragraham॥24॥\nśuklamūtrākṣivarcastvaṁ kaṭurūkṣōṣṇakāmatām।\nśvayathuṁ madhurāsyatvamiti pāṇḍvāmayaḥ kaphāt॥25॥",
+      "transliteration_generated": false,
+      "english": "Aggravated kapha by indulging in kapha increasing diet and regimen gives rise to kaphaja pandu roga through the pathogenesis described earlier. The sign and symptoms of kaphaja pandu are heaviness, drowsiness, vomiting, whitish complexion, salivation, horripilation, prostration, fainting, giddiness, mental fatigue, dyspnea, cough, laziness, anorexia, obstruction in speech and voice, whitish coloration of the eyes, urine and feces; longing for pungent, ununctuous and hot things; and develops edema and sweet taste in the mouth",
+      "english_source": "carakaonline",
+      "english_alt": "Similarly, the Kapha getting increased by Kapha-promoting factors, causes anemia[pandu-roga] having the following symptoms-heaviness, torpor, vomiting, sallow complexion, ptyalism, horripilation, asthenia, fainting, giddiness, exhaustion, dyspnea, cough, lethargy, anorexia, loss of speech and voice, whiteness of urine, eyes and feces; craving for pungent, dry and hot things, edema and sweet taste in the mouth. This is the anemia due to Kapha.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23-25"
+        ],
+        "wisdomlib": [
+          "23-25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [],
+      "word_count": 74
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "Tridoshaja pandu",
+      "sanskrit": "सर्वान्नसेविनः सर्वे दुष्टा दोषास्त्रिदोषजम्।\nत्रिदोषलिङ्गं कुर्वन्ति पाण्डुरोगं सुदुःसहम्॥२६॥",
+      "transliteration": "sarvānnasēvinaḥ sarvē duṣṭā dōṣāstridōṣajam।\ntridōṣaliṅgaṁ kurvanti pāṇḍurōgaṁ suduḥsaham॥26॥",
+      "transliteration_generated": false,
+      "english": "Indulging in the etiological factors of all the three types of pandu leads to aggravation of the three dosha resulting in tridoshaja pandu with the features of all the three types of pandu roga. This type of pandu causes much distress to the patient.",
+      "english_source": "carakaonline",
+      "english_alt": "In a person who indulges in all varieties of food, all the three humors get simultaneously provoked and cause a very severe type of anemia[panduroga] having a syndrome of the symptoms of tridiscordance.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26"
+        ],
+        "wisdomlib": [
+          "26"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 44
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v027-030",
+      "pada": null,
+      "verse_start": 27,
+      "verse_end": 30,
+      "verse_label": "27-30",
+      "section": "Mrittika bhakshana pandu",
+      "sanskrit": "मृत्तिकादनशीलस्य कुप्यत्यन्यतमो मलः।\nकषाया मारुतं, पित्तमूषरा, मधुरा कफम्॥२७॥\nकोपयेन्मृद्रसादींश्च रौक्ष्याद्भुक्तं विरूक्षयेत् ।\nपूरयत्यविपक्वैव स्रोतांसि निरुणद्धि च॥२८॥\nइन्द्रियाणां बलं हत्वा तेजो वीर्यौजसी तथा।\nपाण्डुरोगं करोत्याशु बलवर्णाग्निनाशनम्॥२९॥\nशूनगण्डाक्षिकूटभ्रूः शूनपान्नाभिमेहनः।\nक्रिमिकोष्ठोऽतिसार्येत मलं सासृक् कफान्वितम्॥३०॥",
+      "transliteration": "mr̥ttikādanaśīlasya kupyatyanyatamō malaḥ।\nkaṣāyā mārutaṁ, Pittamūṣarā, madhurā Kapham॥27॥\nkōpayēnmr̥drasādīṁśca raukṣyādbhuktaṁ virūkṣayēt ।\npūrayatyavipakvaiva srōtāṁsi niruṇaddhi ca॥28॥\nindriyāṇāṁ balaṁ hatvā tējō vīryaujasī tathā।\npāṇḍurōgaṁ karōtyāśu balavarṇāgnināśanam॥29॥\nśūnagaṇḍākṣikūṭabhrūḥ śūnapānnābhimēhanaḥ।\nkrimikōṣṭhō'tisāryēta malaṁ sāsr̥k kaphānvitam॥30॥",
+      "transliteration_generated": false,
+      "english": "Person indulging in the habitual consumption of clay (mrittika) gets dosha aggravated according to the taste of mud viz. astringent mud aggravates vata, saline and alkaline mud aggravates pitta and sweet mud aggravates kapha dosha. The clay further because of its ununctuousness causes dryness in the rasa (nutrients of the digested food). The clay due to its undigestable nature fills and blocks the channels of circulation leading to decrease in the sharpness of the senses, luster, energy and ojas (vital essence of the tissues). This quickly manifesting pandu results in the loss of strength, complexion and digestive power. Its clinical features are edema of the cheeks, peri orbital edema and edema on the eyebrows area, feet, umbilical region and the pudendum; infestation of worms in the koshtha (gastrointestinal tract) and loose motions, the stool associated with blood and mucus.",
+      "english_source": "carakaonline",
+      "english_alt": "In one who is addicted to earth-eating, any of three three humors may become provoked. Earth of the atsringent taste provokes Vata; that of saltish taste provokes Pitta and that of sweet taste provokes Kapha. Earth when eaten, dehydrates the nutrient fluid and the other body-elements on account of its quality of dryness, and not being digested in the body, it (the earth) fills the body-channels and causes obstruction. Then, impairing the tone of the senses, secretory system, lustre, and vital essence, it causes anemia and soon diminishes vitality, complexion and the gastric fire. The patient develops edema of the cheek, eyelid and brow; his feet, navel aud genitals become edematous; he develops intestinal worms and diarrhea and his stools are mixed with mucus and blood.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "27-30"
+        ],
+        "wisdomlib": [
+          "27-30"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 139
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v031-033",
+      "pada": null,
+      "verse_start": 31,
+      "verse_end": 33,
+      "verse_label": "31-33",
+      "section": "Prognosis of pandu",
+      "sanskrit": "पाण्डुरोगश्चिरोत्पन्नः खरीभूतो न सिध्यति।\nकालप्रकर्षाच्छूनो ना यश्च पीतानि पश्यति॥३१॥\nबद्धाल्पविट्कं सकफं हरितं योऽतिसार्यते।\nदीनः श्वेतातिदिग्धाङ्गश्छर्दिमूर्च्छातृषार्दितः॥३२॥\nस नास्त्यसृक्क्षयाद्यश्च पाण्डुः श्वेतत्वमाप्नुयात्।\nइति पञ्चविधस्योक्तं पाण्डुरोगस्य लक्षणम्॥३३॥",
+      "transliteration": "pāṇḍurōgaścirōtpannaḥ kharībhūtō na sidhyati।\nkālaprakarṣācchūnō nā yaśca pītāni paśyati॥31॥\nbaddhālpaviṭkaṁ saKaphaṁ haritaṁ yō'tisāryatē।\ndīnaḥ śvētātidigdhāṅgaśchardimūrcchātr̥ṣārditaḥ॥32॥\nsa nāstyasr̥kkṣayādyaśca pāṇḍuḥ śvētatvamāpnuyāt।\niti pañcavidhasyōktaṁ pāṇḍurōgasya lakṣaṇam॥33॥",
+      "transliteration_generated": false,
+      "english": "Chronic pandu roga is incurable. Other symptoms indicating the incurability are appearance of excessive dryness and edema; patient visualizes everything as yellow; passes very hard stool or less amount of stool or passes loose stool associated with mucus and green in color; feels exceedingly prostrated; body becomes excessively white as if be smeared with whiteness; has vomiting, fainting and excessive thirst and when the patient develops excessive whiteness in the body as a result of loss of blood.\nThus, the signs and symptoms of all the five type of pandu roga have been described.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient in whom the anemia[pandu-roga] has been of long duration and has led to excessive dehydration of the body, or the patient who has developed edema on account of the long duration of the disease and whose vision has become yellow, or the patient who passes frequent, yellow, hardened and scanty stools mixed with mucus, or the patient who has become depressed in spirit and pale and whose body has become excessively clammy and who is afflicted with vomiting, fainting and thirst, or the patient, who, in consequence of loss of blood, has developed pronounced pallor-all these types of anemia do not get cured. Thus have been described the signs and symptoms of 'The five varieties of Anemia'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "31-33"
+        ],
+        "wisdomlib": [
+          "31-33"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.42,
+      "notes": [],
+      "word_count": 94
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v034-036",
+      "pada": null,
+      "verse_start": 34,
+      "verse_end": 36,
+      "verse_label": "34-36",
+      "section": "Koshthashakhashraya kamala",
+      "sanskrit": "पाण्डुरोगी तु योऽत्यर्थं पित्तलानि निषेवते।\nतस्य पित्तमसृग्मांसं दग्ध्वा रोगाय कल्पते॥३४॥\nहारिद्रनेत्रः स भृशं हारिद्रत्वङ्नखाननः।\nरक्तपीतशकृन्मूत्रो भेकवर्णो हतेन्द्रियः॥३५॥\nदाहाविपाकदौर्बल्यसदनारुचिकर्षितः।\nकामला बहुपित्तैषा कोष्ठशाखाश्रया मता॥३६॥\nकालान्तरात् खरीभूता कृच्छ्रा स्यात् कुम्भकामला। 36½ ।",
+      "transliteration": "pāṇḍurōgī tu yō'tyarthaṁ Pittalāni niṣēvatē।\ntasya Pittamasr̥gmāṁsaṁ dagdhvā rōgāya kalpatē॥34॥\nhāridranētraḥ sa bhr̥śaṁ hāridratvaṅnakhānanaḥ।\nRakta pītaśakr̥nmūtrō bhēkavarṇō hatēndriyaḥ॥35॥\ndāhāvipākadaurbalyasadanārucikarṣitaḥ।\nkāmalā bahuPittaiṣā kōṣṭhaśākhāśrayā matā॥36॥\nkālāntarāt kharībhūtā kr̥cchrā syāt kumbhakāmalā। 36½।",
+      "transliteration_generated": false,
+      "english": "If a patient of pandu roga excessively follows pitta vitiating diet and regimen, the pitta so aggravated by involving the rakta and the mamsa dhatu causes kamala. Its clinical features are the eyes, skin, nails and face of the patient become exceedingly yellow; stool and urine become reddish-yellow in color; complexion develops a color similar to that of a frog (found in rainy season); the senses get impaired; has burning sensation, indigestion, weakness, prostration and anorexia. This kamala is caused by excess of pitta is known as koshthashakhashrita\n\nWith the due course of time the disease (kamala) becomes deep seated (kharibhuta) resulting in excessive dryness of the body or afflicted tissue and thus becomes difficult to cure. This condition is called kumbha kamala",
+      "english_source": "carakaonline",
+      "english_alt": "If the anemic person indulges inordinately in Pitta-promoting things, the Pitta in him gets aggravated and consuming the blood and flesh in his body, leads to further disease.\n\nThus, his eyes become extremely yellow and likewise his skin, nails and face become yellow; he passes urine and feces of reddish or yellowish color; his skin-color is yellow like that of a frog; his senses are impaired and he is afflicted with burning, mis-digestion, prostration, asthenia and anorexia. This condition known as Kamala or jaundice is caused by the excess of Pitta and its seats of affection are both the gastro-intestinal tract and the peripheral tissues. In course of time, the jaundice becomes deep-seated and formidable; this is called Kumbha-Kamala.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "34-36",
+          "36"
+        ],
+        "wisdomlib": [
+          "34",
+          "35-36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 123
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v037-038",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 38,
+      "verse_label": "37-38",
+      "section": "Bad prognostic symptoms of kamala",
+      "sanskrit": "कृष्णपीतशकृन्मूत्रो भृशं शूनश्च मानवः॥३७॥\nसरक्ताक्षिमुखच्छर्दिविण्मूत्रो यश्च ताम्यति।\nदाहारुचितृषानाहतन्द्रामोहसमन्वितः॥३८॥\nनष्टाग्निसञ्ज्ञः क्षिप्रं हि कामलावान् विपद्यते।38½।",
+      "transliteration": "kr̥ṣṇapītaśakr̥nmūtrō bhr̥śaṁ śūnaśca mānavaḥ॥37॥\nsaraktākṣimukhacchardiviṇmūtrō yaśca tāmyati।\ndāhārucitr̥ṣānāhatandrāmōhasamanvitaḥ॥38॥\nnaṣṭāgnisañjñaḥ kṣipraṁ hi kāmalāvān vipadyatē।38½।",
+      "transliteration_generated": false,
+      "english": "If the stool and urine of the patient (of kamala) become black and yellow; develops excessive edema; eyes and face becomes red colored; vomit, stool and urine are mixed with blood; the patient feels like going in darkness; has burning sensation, anorexia, morbid thirst, constipation, drowsiness and fainting; and the person looses his agni and consciousness; such patient may succumb to death quickly",
+      "english_source": "carakaonline",
+      "english_alt": "The patient passes feces and urine of dark yellow color and develops severe edema; his eyes and face appear red and his vomit, feces and urine are tinged with blood; he has tremors; he is afflicted with burning, anorexia, thirst, constipation, torpor and faintness; he suffers from loss of the gastric fire as well as of consciousness; such a subject of jaundice will soon die.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37-38"
+        ],
+        "wisdomlib": [
+          "37-38½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 63
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v039-043",
+      "pada": null,
+      "verse_start": 39,
+      "verse_end": 43,
+      "verse_label": "39-43",
+      "section": "Principles of treatment",
+      "sanskrit": "साध्यानामितरेषां तु प्रवक्ष्यामि चिकित्सितम्॥३९॥\nतत्र पाण्ड्वामयी स्निग्धस्तीक्ष्णैरूर्ध्वानुलोमिकैः।\nसंशोध्यो मृदुभिस्तिक्तैः कामली तु विरेचनैः॥४०॥\nताभ्यां संशुद्धकोष्ठाभ्यां पथ्यान्यन्नानि दापयेत्।\nशालीन् सयवगोधूमान् पुराणान् यूषसंहितान्॥४१॥\nमुद्गाढकीमसूरैश्च जाङ्गलैश्च रसैर्हितैः।\nयथादोषं विशिष्टं च तयोर्भैषज्यमाचरेत्॥४२॥\nपञ्चगव्यं महातिक्तं कल्याणकमथापि वा।\nस्नेहनार्थं घृतं दद्यात् कामलापाण्डुरोगिणे॥४३॥",
+      "transliteration": "sādhyānāmitarēṣāṁ tu pravakṣyāmi cikitsitam॥39॥\ntatra pāṇḍvāmayī snigdhastīkṣṇairūrdhvānulōmikaiḥ।\nsaṁśōdhyō mr̥dubhistiktaiḥ kāmalī tu virēcanaiḥ॥40॥\ntābhyāṁ saṁśuddhakōṣṭhābhyāṁ pathyānyannāni dāpayēt।\nśālīn sayavagōdhūmān purāṇān yūṣasaṁhitān॥41॥\nmudgāḍhakīmasūraiśca jāṅgalaiśca rasairhitaiḥ।\nyathādōṣaṁ viśiṣṭaṁ ca tayōrbhaiṣajyamācarēt॥42॥\npañcagavyaṁ mahātiktaṁ kalyāṇakamathāpi vā।\nsnēhanārthaṁ ghr̥taṁ dadyāt kāmalāpāṇḍurōgiṇē॥43॥",
+      "transliteration_generated": false,
+      "english": "Now, the treatment for the curable types of pandu roga is being described here:\nThe patient suffering from the pandu should first be given strong (tikshna) emetic and purgation therapies after the administration of internal oleation (snehana) for cleansing of the body (shodhana).\nOn the other hand, patient of kamala should be given mild purgation therapy with bitter drugs. After the cleansing of the koshtha by the above procedures the patient of both of these diseases should be given wholesome food consisting of old shali rice, barley and wheat mixed with the yusha (vegetable soup) of mudga, adhaki and masura, and the rasa (meat soup) of animals inhabiting the arid zone.\nOn the basis of the aggravated dosha specific medicines are to be administered to the patients of these two categories (which will be described later in the chapter). For the oleation of the patient of pandu and kamala panchagavya ghrita, mahatikta ghrita and kalyanaka ghrita should be given",
+      "english_source": "carakaonline",
+      "english_alt": "Now we shall describe the treatment of the remaining conditions which are curable.\n\nThe patient suffering from anemia[panduroga] should be made to undergo oleation procedure and then be cleansed with strong emesis and purgation. The patient suffering from jaundice should be cleansed with mild and bitter purgative remedies\n\nAfter the alimentary system has thus been cleansed by these procedures, he should be given wholesome food, namely, old rice, barley br wheat, either with soup prepared of green gram, pigeon-pea or lentils, or with wholesome meat juice of Jangala creatures.\n\nAccording to the particular morbidity in each of these two conditions, medication should be carried out. The medicated ghees viz., Pancagavya (chap. X Cik.), Mahatikta (chap. VII Cik.) or Kalyanaka (Chap. IX Cik.) may be given for oleation purposes in the patient suffering from jaundice and anemia.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "39-43"
+        ],
+        "wisdomlib": [
+          "39",
+          "40",
+          "41-41½",
+          "42-43"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 159
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v044-046",
+      "pada": null,
+      "verse_start": 44,
+      "verse_end": 46,
+      "verse_label": "44-46",
+      "section": "Dadimadya ghritam",
+      "sanskrit": "दाडिमात् कुडवो धान्यात् कुडवार्धं पलं पलम्।\nचित्रकाच्छृङ्गवेराच्च पिप्पल्यष्टमिका तथा॥४४॥\nतैः कल्कैर्विंशतिपलं घृतस्य सलिलाढके।\nसिद्धं हृत्पाण्डुगुल्मार्शःप्लीहवातकफार्तिनुत्॥४५॥\nदीपनं श्वासकासघ्नं मूढवाते च शस्यते।\nदुःखप्रसविनीनां च वन्ध्यानां चैव गर्भदम्॥४६॥\nइति दाडिमाद्यं घृतम्।",
+      "transliteration": "dāḍimāt kuḍavō dhānyāt kuḍavārdhaṁ palaṁ palam।\ncitrakācchr̥ṅgavērācca pippalyaṣṭamikā tathā॥44॥\ntaiḥ kalkairviṁśatipalaṁ ghr̥tasya salilāḍhakē।\nsiddhaṁ hr̥tpāṇḍugulmārśaḥplīhaVātakaphārtinut॥45॥\ndīpanaṁ śvāsakāsaghnaṁ mūḍhavātē ca śasyatē।\nduḥkhaprasavinīnāṁ ca vandhyānāṁ caiva garbhadam॥46॥\niti dāḍimādyaṁ ghr̥tam।",
+      "transliteration_generated": false,
+      "english": "Take twenty pala of ghee, one adhaka of water and add to it the paste prepared of one kudava of dadima, half kudava of dhanya, one pala each of chitraka and sringavera and one ashtamika (two karsha) of pippali and prepare ghee as per method of sneha paka.This medicated ghee stimulates the power of digestion. It cures heart disease, anemia, gulma, hemorrhoids, spleenomegaly and disorders of vata and kapha.It is also useful for curing asthma, bronchitis, mudha-vata (claudication of vata) and duhkha-prasava (difficult labor). It also helps a sterile woman to get offspring.\nThus, ends the description of dadimadyaghrita",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated ghee prepared of eighty tolas of cow's ghee, in 256 tolas of water, with the paste\n16 tolas of pomegranate, 8 tolas of coriander, 4 tolas of white*flowered leadwort, 4 tolas of dry ginger and 2 tolas of long pepper, is curative of gastric disorders, anemia, Gulma, piles, splenic disorder and disorders due to Vata and Kapha. It is digestive-stimulant, curative of dyspnea and cough; it is recommended in claudication of Vata and in difficult labour (dystocia); it endows fertility on sterile women. Thus has been described 'The compound Pomegranate Ghee'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "44-46"
+        ],
+        "wisdomlib": [
+          "44-46"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 99
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v047-049",
+      "pada": null,
+      "verse_start": 47,
+      "verse_end": 49,
+      "verse_label": "47-49",
+      "section": "Katukadyam ghritam",
+      "sanskrit": "कटुका रोहिणी मुस्तं हरिद्रे वत्सकात् पलम्।\nपटोलं चन्दनं मूर्वा त्रायमाणा दुरालभा॥४७॥\nकृष्णा पर्पटको निम्बो भूनिम्बो देवदारु च।\nतैः कार्षिकैर्घृतप्रस्थः सिद्धः क्षीरचतुर्गुणः॥४८॥\nरक्तपित्तं ज्वरं दाहं श्वयथुं स भगन्दरम्।\nअर्शांस्यसृग्दरं चैव हन्ति विस्फोटकांस्तथा॥४९॥\nइति कटुकाद्यं घृतम्।",
+      "transliteration": "kaṭukā rōhiṇī mustaṁ haridrē vatsakāt palam।\npaṭōlaṁ candanaṁ mūrvā trāyamāṇā durālabhā॥47॥\nkr̥ṣṇā parpaṭakō nimbō bhūnimbō dēvadāru ca।\ntaiḥ kārṣikairghr̥taprasthaḥ siddhaḥ kṣīracaturguṇaḥ॥48॥\nRakta Pittaṁ jvaraṁ dāhaṁ śvayathuṁ sa bhagandaram।\narśāṁsyasr̥gdaraṁ caiva hanti visphōṭakāṁstathā॥49॥\niti Kaṭukādyam Ghritam।",
+      "transliteration_generated": false,
+      "english": "One pala each of katukarohini, musta, haridra, daruharidra, vatsaka in paste form, one karsha of each of patola, chandana, murva, trayamana, duralabha, krishna, parpataka, nimba, bhūnimba, devadaru should be added to one prastha of ghrita and four prasthas of milk. This medicated ghee cures raktapitta, jwara, daha, svayathu, bhagandara, arsha, asrigadara and visphotaka. Thus described katukadya ghritam",
+      "english_source": "carakaonline",
+      "english_alt": "Take four tolas of each of kurroa, nut-grass, turmeric and Indian berberry, kurchi-seeds, wild snake-gourd, sandal-wood, trilobed virgin's bower, zalil, cretan prickly elover, long pepper, trailing rungia, neem, chiretta and deodar, and obtain 64 tolas of medicated ghee decocting all these in four times that quantity of cow's milk. This medicated ghee is curative of hemothermia, fever, burning, edema, fistula-in-ano, piles, menorrhagia and likewise of eruptions. Thus has been described 'The compound Kurroa Ghee'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "47-49"
+        ],
+        "wisdomlib": [
+          "47-49"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.12,
+      "notes": [],
+      "word_count": 57
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v050-050",
+      "pada": null,
+      "verse_start": 50,
+      "verse_end": 50,
+      "verse_label": "50",
+      "section": "Pathya ghritam",
+      "sanskrit": "पथ्याशतरसे पथ्यावृन्तार्धशतकल्कवान्।\nप्रस्थः सिद्धो घृतात् पेयः स पाण्ड्वामयगुल्मनुत्॥५०॥\nइति पथ्याघृतम्।",
+      "transliteration": "pathyāśatarasē pathyāvr̥ntārdhaśatakalkavān।\nprasthaḥ siddhō ghr̥tāt pēyaḥ sa pāṇḍvāmayagulmanut॥50॥\niti pathyāghr̥tam।",
+      "transliteration_generated": false,
+      "english": "The decoction of one hundred fruits of haritaki and the paste of fifty stalks of haritaki fruits should be added to one prastha of ghee and cooked. This medicated ghee cures pandu and gulma",
+      "english_source": "carakaonline",
+      "english_alt": "Prepare a medicated ghee with the decoction of a hundred chebulic myrobalans to which has been added the paste of the stalks of fifty che-Italic myrobalans and 64 tolas of ghee.\nThis taken as potion is curative of anemia[pandu-roga] and Gulma. Thus has been described 'The Chebulic Myrobalan Ghee'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "50"
+        ],
+        "wisdomlib": [
+          "50"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.55,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v051-051",
+      "pada": null,
+      "verse_start": 51,
+      "verse_end": 51,
+      "verse_label": "51",
+      "section": "Danti ghritam",
+      "sanskrit": "दन्त्याश्चतुष्पलरसे पिष्टैर्दन्तीशलाटुभिः।\nतद्वत्प्रस्थो घृतात्सिद्धः प्लीहपाण्ड्वर्तिशोफजित्॥५१॥\nइति दन्तीघृतम्।",
+      "transliteration": "dantyāścatuṣpalarasē piṣṭairdantīśalāṭubhiḥ।\ntadvatprasthō ghr̥tātsiddhaḥ plīhapāṇḍvartiśōphajit॥51॥\niti dantīghr̥tam।",
+      "transliteration_generated": false,
+      "english": "One prastha of ghee should be cooked by adding (one prastha of) the decoction of four palas of danti and the paste of the green fruits of danti. Intake of this medicated ghee cures pleeha (splenic disorders), pandu and edema",
+      "english_source": "carakaonline",
+      "english_alt": "Prepare a medicated ghee taking 64 tolas of ghee and sixteen tolas of the decoction of the red physic nut along with the paste of green fruits of red physic nut. This is curative of splenic disorders, anemia and edema. Thus has been described 'The Red Physic nut Ghee.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "51"
+        ],
+        "wisdomlib": [
+          "51"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.49,
+      "notes": [],
+      "word_count": 40
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v052-052",
+      "pada": null,
+      "verse_start": 52,
+      "verse_end": 52,
+      "verse_label": "52",
+      "section": "Drakshaghritam",
+      "sanskrit": "पुराणसर्पिषः प्रस्थो द्राक्षार्धप्रस्थसाधितः।\nकामलागुल्मपाण्ड्वर्तिज्वरमेहोदरापहः॥५२॥\nइति द्राक्षाघृतम्।",
+      "transliteration": "purāṇasarpiṣaḥ prasthō drākṣārdhaprasthasādhitaḥ।\nkāmalāgulmapāṇḍvartijvaramēhōdarāpahaḥ॥52॥\niti drākṣāghr̥tam।",
+      "transliteration_generated": false,
+      "english": "One prastha of old ghee should be added to half a prastha of draksha and cooked. This medicated ghee cures kamala, gulma, pandu, jwara, meha (polyuria) and udara roga (generalized abdominal enlargement)",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated ghee, made from 64 tolas of old ghee cooked with 32 tolas of the paste of grapes, is curative of jaundice, Gulma, anemia [panduroga], fever, urinary disorders and abdominal affections. Thus has been described 'The Grape Ghee.'",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "52"
+        ],
+        "wisdomlib": [
+          "52"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.27,
+      "notes": [],
+      "word_count": 32
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v053-053",
+      "pada": null,
+      "verse_start": 53,
+      "verse_end": 53,
+      "verse_label": "53",
+      "section": "Haridradi ghritam",
+      "sanskrit": "हरिद्रात्रिफलानिम्बबलामधुकसाधितम्।\nसक्षीरं माहिषं सर्पिः कामलाहरमुत्तमम्॥५३॥\nइति हरिद्रादिघृतम्।",
+      "transliteration": "haridrātriphalānimbabalāmadhukasādhitam।\nsakṣīraṁ māhiṣaṁ sarpiḥ kāmalāharamuttamam॥53॥\niti haridrādighr̥tam।",
+      "transliteration_generated": false,
+      "english": "Ghrita prepared with haridra, triphala, nimba, balā, madhuka and buffalo's milk and ghee is an excellent cure for kamala",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated ghee prepared from buffalo's ghee cooked with cow's milk, turmeric, the three myrobalans, neem, heart-leaved sida and liquorice is an excellent cure for jaundice. Thus has been described 'The compound Turmeric Ghee'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "53"
+        ],
+        "wisdomlib": [
+          "53"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.4,
+      "notes": [],
+      "word_count": 19
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v054-069",
+      "pada": null,
+      "verse_start": 54,
+      "verse_end": 69,
+      "verse_label": "54-69",
+      "section": "Darvyadi ghritam",
+      "sanskrit": "गोमूत्रे द्विगुणे दार्व्याः कल्काक्षद्वयसाधितः।\nदार्व्याः पञ्चपलक्वाथे कल्के कालीयके परः॥५४॥\nमाहिषात् सर्पिषः प्रस्थः पूर्वः पूर्वे परे परः।५५।\nस्नेहैरेभिरुपक्रम्य स्निग्धं मत्वा विरेचयेत्॥५५॥\nपयसा मूत्रयुक्तेन बहुशः केवलेन वा।\nदन्तीफलरसे कोष्णे काश्मर्याञ्जलिना शृतम्॥५६॥\nद्राक्षाञ्जलिं मृदित्वा वा दद्यात् पाण्ड्वामयापहम्।\nद्विशर्करं त्रिवृच्चूर्णं पलार्धं पैत्तिकः पिबेत्॥५७॥\nकफपाण्डुस्तु गोमूत्रक्लिन्नयुक्तां हरीतकीम्।\nआरग्वधं रसेनेक्षोर्विदार्यामलकस्य च॥५८॥\nसत्र्यूषणं बिल्वपत्रं पिबेन्ना कामलापहम्।\nदन्त्यर्धपलकल्कं वा द्विगुडं शीतवारिणा॥५९॥\nकामली त्रिवृतां वाऽपि त्रिफलाया रसैः पिबेत्।\nविशालात्रिफलामुस्तकुष्ठदारुकलिङ्गकान्॥६०॥\nकार्षिकानर्धकर्षांशां कुर्यादतिविषां तथा।\nकर्षौ मधुरसाया द्वौ सर्वमेतत् सुखाम्बुना॥६१॥\nमृदितं तं रसं पूतं पीत्वा लिह्याच्च मध्वनु।\nकासं श्वासं ज्वरं दाहं पाण्डुरोगमरोचकम्॥६२॥\nगुल्मानाहामवातांश्च रक्तपित्तं च नाशयेत्।\nत्रिफलाया गुडूच्या वा दार्व्या निम्बस्य वा रसम्॥६३॥\nशीतं मधुयुतं प्रातः कामलार्तः पिबेन्नरः।\nक्षीरमूत्रं पिबेत् पक्षं गव्यं माहिषमेव वा॥६४॥\nपाण्डुर्गोमूत्रयुक्तं वा सप्ताहं त्रिफलारसम्।\nतरुजान् ज्वलितान्मूत्रे निर्वाप्यामृद्य चाङ्कुरान्॥६५॥\nमातुलुङ्गस्य तत् पूतं पाण्डुशोथहरं पिबेत्।\nस्वर्णक्षीरी त्रिवृच्छ्यामे भद्रदारु सनागरम्॥६६॥\nगोमूत्राञ्जलिना पिष्टं मूत्रे वा क्वथितं पिबेत्।\nक्षीरमेभिः शृतं वाऽपि पिबेद्दोषानुलोमनम्॥६७॥\nहरीतकीं प्रयोगेण गोमूत्रेणाथवा पिबेत्।\nजीर्णे क्षीरेण भुञ्जीत रसेन मधुरेण वा॥६८॥\nसप्तरात्रं गवां मूत्रे भावितं वाऽप्ययोरजः।\nपाण्डुरोगप्रशान्त्यर्थं पयसा पाययेद्भिषक्॥६९॥",
+      "transliteration": "gōmūtrē dviguṇē dārvyāḥ kalkākṣadvayasādhitaḥ।\ndārvyāḥ pañcapalakvāthē kalkē kālīyakē paraḥ॥54॥\nmāhiṣāt sarpiṣaḥ prasthaḥ pūrvaḥ pūrvē parē paraḥ।55।\nsnēhairēbhirupakramya snigdhaṁ matvā virēcayēt॥55॥\npayasā mūtrayuktēna bahuśaḥ kēvalēna vā।\ndantīphalarasē kōṣṇē kāśmaryāñjalinā śr̥tam॥56॥\ndrākṣāñjaliṁ mr̥ditvā vā dadyāt pāṇḍvāmayāpaham।\ndviśarkaraṁ trivr̥ccūrṇaṁ palārdhaṁ paittikaḥ pibēt॥57॥\nKaphapāṇḍustu gōmūtraklinnayuktāṁ harītakīm।\nāragvadhaṁ rasēnēkṣōrvidāryāmalakasya ca॥58॥\nsatryūṣaṇaṁ bilvapatraṁ pibēnnā kāmalāpaham।\ndantyardhapalakalkaṁ vā dviguḍaṁ śītavāriṇā॥59॥\nkāmalī trivr̥tāṁ vā'pi triphalāyā rasaiḥ pibēt।\nviśālātriphalāmustakuṣṭhadārukaliṅgakān॥60॥\nkārṣikānardhakarṣāṁśāṁ kuryādativiṣāṁ tathā।\nkarṣau madhurasāyā dvau sarvamētat sukhāmbunā॥61॥\nmr̥ditaṁ taṁ rasaṁ pūtaṁ pītvā lihyācca madhvanu।\nkāsaṁ śvāsaṁ jvaraṁ dāhaṁ pāṇḍurōgamarōcakam॥62॥\ngulmānāhāmavātāṁśca Rakta Pittaṁ ca nāśayēt।\ntriphalāyā guḍūcyā vā dārvyā nimbasya vā rasam॥63॥\nśītaṁ madhuyutaṁ prātaḥ kāmalārtaḥ pibēnnaraḥ।\nkṣīramūtraṁ pibēt pakṣaṁ gavyaṁ māhiṣamēva vā॥64॥\npāṇḍurgōmūtrayuktaṁ vā saptāhaṁ triphalārasam।\ntarujān jvalitānmūtrē nirvāpyāmr̥dya cāṅkurān॥65॥\nmātuluṅgasya tat pūtaṁ pāṇḍuśōthaharaṁ pibēt।\nsvarṇakṣīrī trivr̥cchyāmē bhadradāru sanāgaram॥66॥\ngōmūtrāñjalinā piṣṭaṁ mūtrē vā kvathitaṁ pibēt।\nkṣīramēbhiḥ śr̥taṁ vā'pi pibēddōṣānulōmanam॥67॥\nharītakīṁ prayōgēṇa gōmūtrēṇāthavā pibēt।\njīrṇē kṣīrēṇa bhuñjīta rasēna madhurēṇa vā॥68॥\nsaptarātraṁ gavāṁ mūtrē bhāvitaṁ vā'pyayōrajaḥ।\npāṇḍurōgapraśāntyarthaṁ payasā pāyayēdbhiṣak॥69॥",
+      "transliteration_generated": false,
+      "english": "One prastha of buffalo's ghee prepared by adding two prasthas of cow's urine and the paste of two aksha of the paste of darvi as per sneha kalpana cures pandu roga.\nOne prastha of buffalo's ghee prepared by adding with the decoction of five palas of darvi and the paste of kaleeyaka as per sneha kalpana cures kamala\n\nAfter proper oleation of the patient with the internal administration of the above described medicated ghrita, the patient should be given frequent medication with the following recipes:\nMilk with cow's urine or milk alone or lukewarm infusion of danti sprinkled with the powder of one anjali of kashmarya or mixed with the paste of one anjali (handful) of draksha; all these drugs cure pandu roga in general.\nThe patient suffering from paittika pandu should take half pala of trivitta mixed with one pala of sugar;\nKaphaja type of pandu patient should take haritaki churna immersed in cow's urine.\nKamala patient should take aragvadha along with the juice of sugarcane, vidari, amalaki to which sunthi, maricha, pippali and bilva leaves have been added; or may take the paste of half pala of danti mixed with one pala of jaggery along with cold water; or may take trivritta along with decoction of triphala.\nVishaladi phanta - One karsha each of vishala, haritaki, bibhitaka, amalaki, musta, kushtha, devadaru and kalingaka; half karsha of ativisha, two karsha of madhurasa (murva) should be made to a paste by triturating with lukewarm water and strained. The patient should take honey after taking this infusion. This phanta cures cough, dyspnea, fever, burning sensation, pandu roga, anorexia, gulma (lumps in abdomen), anaha (gaseous distention of the abdomen), amavata (joint disorders caused by ama), and raktapitta (bleeding disorders).\nOther drugs which are useful for these ailments are as follows:\nKamala patients should take the decoction of triphala, guduchi, devadaru, or nimba after cooling and adding honey in the morning.\nPandu patient may take the milk or urine of either cow or buffalo for one fortnight.\nPandu patient may drink the decoction of triphala along with cow's urine for one week.\nPatient suffering from pandu and sopha (edema) should drink the liquid obtained by straining the paste of tender branches of matulunga set afire and then immersed in cow's urine.\nSuvarnakshiri, trivritta, syama-trivritta, bhadradaru and nagara should be triturated by adding one anjali of cow's urine or should be made to a decoction by adding cow's urine. The above mentioned drugs may also be boiled with milk. The drinking of these drugs brings about the downward motion of the doshas causing pandu.\nThen again, the patient suffering from pandu roga should take a course of haritaki with cow's urine (for seven days) and then should take food either with milk or sweetened meat soup, and\nPhysicians should give lauha bhasma impregnated for seven nights with cow's urine along with milk for the alleviation of pandu roga",
+      "english_source": "carakaonline",
+      "english_alt": "Prepare a medicated ghee by cooking 2 tolas of the paste of Indian berberry in 64 tolas of buffalo's ghee and twice that amount of cow's urine. Prepare also another medicated ghee from the decoction of twenty tolas of Indian berberry, two tolas of the paste of yellow sandalwood and 64 tolas of buffalo's ghee. The first ghee is indicated in anemia and the second one in jaundice.\n\nIf as the result of treatment by the aforesaid unctuous remedies, the anemia-patient is found to be rendered sufficiently unctuous, he should thereafter be subjected to frequent purgation by means of pure cow's milk or cow's milk mixed with cow's urine. The patient may be given a purgative which is also curative of anemia consisting of the lukewarm decoction of red physic nut, either cooked with 16 tolas of white teak or mixed with 16 tolas of triturated grapes. The anemia-patient with provoked Pitta should take a potion of 2 tolas of turpeth with twice that measure of sugar, while the anemia-patient with an excess of Kapha should take with cow's urine the powder of chebulic myrobalans soaked in cow's urine. The patient may take purging cassia, the three spices and bael leaves mixed with the juice of the sugar-cane, white yam and emblic myrobalan for the cure of jaundice. The jaundice-patient may take either the paste of red physic nut ½ tola with twice the quantity of gur, in cold water or the powder of turpeth in the juice of the three myrobalans.\n\nTake one tola each of colocynth, the three myrobalans, nutgrass, costus, deodar and kurchi seeds half a tola of atees and two tolas of trilobed virgin's bower, and crushing the whole in sufficient quantity of water, reduce to paste and strain. This as potion should be taken and immediately after, honey should be licked. This medicament cures cough, dyspnea, fever,. burning, anemia[pandu-roga], anorexia, Gulma, constipation, chyme and Vata disorders, as also hemothermia.\n\nThe patient suffering from jaundice should take early in the morning the cold infusion of the three myrobalans or guduch or Indian berberry or neem mixed with honey.\n\nThe anemia-patient should take for a period of a fortnight the course of cow's or buffalo's urine cum milk; or he may take for a period of seven days the decoction of the three myrobalans mixed with cow's urine.\n\nTake tender sprouts of pomelo and having roasted them on the fire, quench and crush them up in cow's urine. A potion of its filtered solution i« curative of edema induced by anemia[panduroga].\n\nThe patient may take the yellow milk plant, white and black turpeths, deodar and dried ginger either reduced to paste in 16 tolas of cows urine or decocted in the cow's urine or boiled in cow's milk. This medicament is promotive of the elimination of the waste products in the body.\n\nOr, the patient may take a course of the chebulic myrobalan in conjunction with cow's urine. On the dose being digested, he should take his meals mixed either with milk or with sweet meat-juices.\n\nOr, the physician should cause the patient to drink, for the cure of anemia[pandu-roga], the iron-powder soaked in cows urine along with milk, for a period of seven days.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "54-55",
+          "55-69"
+        ],
+        "wisdomlib": [
+          "54-54½",
+          "55-59½",
+          "60-62½",
+          "63-63½",
+          "64-64½",
+          "65-65½",
+          "66-67",
+          "68",
+          "69"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 484
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v070-071",
+      "pada": null,
+      "verse_start": 70,
+      "verse_end": 71,
+      "verse_label": "70-71",
+      "section": "Navayasa churnam",
+      "sanskrit": "त्र्यूषणत्रिफलामुस्तविडङ्गचित्रकाः समाः।\nनवायोरजसो भागास्तच्चूर्णं क्षौद्रसर्पिषा॥७०॥\nभक्षयेत् पाण्डुहृद्रोगकुष्ठार्शःकामलापहम्।\nनवायसमिदं चूर्णं कृष्णात्रेयेण भाषितम्॥७१॥\nइति नवायसचूर्णम्।",
+      "transliteration": "tryūṣaṇatriphalāmustaviḍaṅgacitrakāḥ samāḥ।\nnavāyōrajasō bhāgāstaccūrṇaṁ kṣaudrasarpiṣā॥70॥\nbhakṣayēt pāṇḍuhr̥drōgakuṣṭhārśaḥkāmalāpaham।\nnavāyasamidaṁ cūrṇaṁ kr̥ṣṇātrēyēṇa bhāṣitam॥71॥\niti navāyasacūrṇam।",
+      "transliteration_generated": false,
+      "english": "Take sunthi, pippali, maricha, haritaki, bibhitaki, amalaki, musta, vidanga and chitraka in one part each and nine parts of lauha bhasma and mix together. Intake of this recipe along with honey and ghee cures anemia, heart diseases, kushtha (group of skin diseases), arsha (hemorrhoids) and kamala. This medicine propounded by krishnatreya is called navayasa churna",
+      "english_source": "carakaonline",
+      "english_alt": "Take one part of the powder of the three spices, the three myrobalans, nut-grass, embelia and white-flowered leadwort, and 9 parts of iron powder and mix them with honey and ghee This is curative of anemia[panduroga], gastric disorders, dermatosis, piles and jaundice. This nine-fold iron preparation is highly valued by Krishna Atreya. Thus hag been described 'The-Ninefold Iron-powder'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "70-71"
+        ],
+        "wisdomlib": [
+          "70-71"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.2,
+      "notes": [],
+      "word_count": 55
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v072-077",
+      "pada": null,
+      "verse_start": 72,
+      "verse_end": 77,
+      "verse_label": "72-77",
+      "section": "Mandura vataka",
+      "sanskrit": "गुडनागरमण्डूरतिलांशान्मानतः समान्।\nपिप्पलीद्विगुणां कुर्याद्गुटिकां पाण्डुरोगिणे॥७२॥\nत्र्यूषणं त्रिफला मुस्तं विडङ्गं चव्यचित्रकौ।\nदार्वीत्वङ्माक्षिको धातुर्ग्रन्थिकं देवदारु च॥७३॥\nएतान् द्विपलिकान्भागांश्चूर्णं कुर्यात् पृथक् पृथक्।\nमण्डूरं द्विगुणं चूर्णाच्छुद्धमञ्जनसन्निभम्॥७४॥\nगोमूत्रेऽष्टगुणे पक्त्वा तस्मिंस्तत् प्रक्षिपेत्ततः।\nउदुम्बरसमान्कृत्वा वटकांस्तान् यथाग्नि ना॥७५॥\nउपयुञ्जीत तक्रेण सात्म्यं जीर्णे च भोजनम्।\nमण्डूरवटका ह्येते प्राणदाः पाण्डुरोगिणाम्॥७६॥\nकुष्ठान्यजीर्णकं शोथमूरुस्तम्भं कफामयान्।\nअर्शांसि कामलां मेहं प्लीहानं शमयन्ति च॥७७॥\nइति मण्डूरवटकाः।",
+      "transliteration": "guḍanāgaramaṇḍūratilāṁśānmānataḥ samān।\npippalīdviguṇāṁ kuryādguṭikāṁ pāṇḍurōgiṇē॥72॥\ntryūṣaṇaṁ triphalā mustaṁ viḍaṅgaṁ cavyacitrakau।\ndārvītvaṅmākṣikō Dhāturgranthikaṁ dēvadāru ca॥73॥\nētān dvipalikānbhāgāṁścūrṇaṁ kuryāt pr̥thak pr̥thak।\nmaṇḍūraṁ dviguṇaṁ cūrṇācchuddhamañjanasannibham॥74॥\ngōmūtrē'ṣṭaguṇē paktvā tasmiṁstat prakṣipēttataḥ।\nudumbarasamānkr̥tvā vaṭakāṁstān yathāgni nā॥75॥\nupayuñjīta takrēṇa sātmyaṁ jīrṇē ca bhōjanam।\nmaṇḍūravaṭakā hyētē prāṇadāḥ pāṇḍurōgiṇām॥76॥\nkuṣṭhānyajīrṇakaṁ śōthamūrustambhaṁ kaphāmayān।\narśāṁsi kāmalāṁ mēhaṁ plīhānaṁ śamayanti ca॥77॥\niti maṇḍūravaṭakāḥ।",
+      "transliteration_generated": false,
+      "english": "Mandura vataka - jaggery, shunthi, mandura and tila in one part each along with two parts of pippali should be triturated and made in the form of pills. This medicine is suitable for the treatment of the patients with pandu roga.\nShunthi, pippali, maricha, haritaki, bibhitaki, amalaki, musta, vidanga, chavya, chitraka, bark of daruharidra, makshika (copper pyrite), pippalimoola and devadaru in the quantity of two pala each should be made to powders separately.\nMandura bhasma which is dark in color like collyrium, should be cooked by adding eight times of cow's urine and the powders of the above drugs should be mixed to this. Vatakas (large sized pills) of the size of udumbara should be made out of this combination. This should be taken by the patient in the appropriate doses according to his agni (power of digestion and metabolism) along with butter milk. The patient should take wholesome food after its digestion. These pills named as mandura vataka are the life givers for the patients of pandu. It also cures kushtha, ajeerna (indigestion), sotha (edema), urustambha (stiffening of the thighs), disease caused by aggravation of the kapha, arsha (hemorrhoids), kamala (jaundice), meha (polyuria) and pleeha (splenic diseases).\nThus ends the description of two types of mandura vataka.",
+      "english_source": "carakaonline",
+      "english_alt": "Take equal parts of gur, dry ginger, iron rust and til, and double that of long pepper. Pills may be prepared from this for the patient Suffering from anemia.\n\nTake 8 tolas of each of the three spices, the three myrobalans, ^ut grass, embelia, chaba pepper, white-flowered leadwort, Indian berberry, yellow pyrites, piper root and deodar and pulverise them. Take double this quantity of iron rust which is purified and of a color as black as antimony. Boil it in 8 times its quantity of cow's urine and then add the above powder to it; prepare pills, each of one tola in weight. The patient may take these pills with butter-milk according to the strength of his gastric fire, and when it is digested, he should take a wholesome meal. These iron-rust pills give new life to the patient suffering from anemia. They also alleviate dermatosis, indigestion, edema, spastic paraplegia, disorders of Kapha, piles, jaundice and urinary anomalies. Thus have been described 'The Iron-rust Pills'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "72-77"
+        ],
+        "wisdomlib": [
+          "72",
+          "73-77"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 208
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v078-086",
+      "pada": null,
+      "verse_start": 78,
+      "verse_end": 86,
+      "verse_label": "78-86",
+      "section": "Tapayadi lauha",
+      "sanskrit": "ताप्याद्रिजतुरूप्यायोमलाः पञ्चपलाः पृथक्।\nचित्रकत्रिफलाव्योषविडङ्गैः पलिकैः सह॥७८॥\nशर्कराष्टपलोन्मिश्राश्चूर्णिता मधुनाऽऽप्लुताः।\nअभ्यस्यास्त्वक्षमात्रा हि जीर्णे हितमिताशिना॥७९॥\nकुलत्थकाकमाच्यादिकपोतपरिहारिणा।८०।\nत्रिफलायास्त्रयो भागास्त्रयस्त्रिकटुकस्य च॥८०॥\nभागश्चित्रकमूलस्य विडङ्गानां तथैव च।\nपञ्चाश्मजतुनो भागास्तथा रूप्यमलस्य च॥८१॥\nमाक्षिकस्य च शुद्धस्य लौहस्य रजसस्तथा।\nअष्टौ भागाः सितायाश्च तत्सर्वं सूक्ष्मचूर्णितम्॥८२॥\nमाक्षिकेणाप्लुतं स्थाप्यमायसे भाजने शुभे।\nउदुम्बरसमां मात्रां ततः खादेद्यथाग्नि ना॥८३॥\nदिने दिने प्रयुञ्जीत जीर्णे भोज्यं यथेप्सितम्।\nवर्जयित्वा कुलत्थानि काकमाचीं कपोतकम्॥८४॥\nयोगराज इति ख्यातो योगोऽयममृतोपमः।\nरसायनमिदं श्रेष्ठं सर्वरोगहरं शिवम्॥८५॥\nपाण्डुरोगं विषं कासं यक्ष्माणं विषमज्वरम्।\nकुष्ठान्यजीर्णकं मेहं शोषं श्वासमरोचकम्॥८६॥\nविशेषाद्धन्त्यपस्मारं कामलां गुदजानि च।\nइति योगराजः।",
+      "transliteration": "tāpyādrijaturūpyāyōmalāḥ pañcapalāḥ pr̥thak।\ncitrakatriphalāvyōṣaviḍaṅgaiḥ palikaiḥ saha॥78॥\nśarkarāṣṭapalōnmiśrāścūrṇitā madhunāplutāḥ।\nabhyasyāstvakṣamātrā hi jīrṇē hitamitāśinā॥79॥\nkulatthakākamācyādikapōtaparihāriṇā।80।\ntriphalāyāstrayō bhāgāstrayastrikaṭukasya ca॥80॥\nbhāgaścitrakamūlasya viḍaṅgānāṁ tathaiva ca।\npañcāśmajatunō bhāgāstathā rūpyamalasya ca॥81॥\nmākṣikasya ca śuddhasya lauhasya rajasastathā।\naṣṭau bhāgāḥ sitāyāśca tatsarvaṁ sūkṣmacūrṇitam॥82॥\nmākṣikēṇāplutaṁ sthāpyamāyasē bhājanē śubhē।\nudumbarasamāṁ mātrāṁ tataḥ khādēdyathāgni nā॥83॥\ndinē dinē prayuñjīta jīrṇē bhōjyaṁ yathēpsitam।\nvarjayitvā kulatthāni kākamācīṁ kapōtakam॥84॥\nyōgarāja iti khyātō yōgō'yamamr̥tōpamaḥ।\nrasāyanamidaṁ śrēṣṭhaṁ sarvarōgaharaṁ śivam॥85॥\npāṇḍurōgaṁ viṣaṁ kāsaṁ yakṣmāṇaṁ viṣamajvaram।\nkuṣṭhānyajīrṇakaṁ mēhaṁ śōṣaṁ śvāsamarōcakam॥86॥\nviśēṣāddhantyapasmāraṁ kāmalāṁ gudajāni ca।\niti yōgarājaḥ।",
+      "transliteration_generated": false,
+      "english": "Tapyadi yoga - Tapya, shilajatu, silver, mandura in the amount of five pala each should be added to one pala each of chitraka, haritaki, bibhitaka, amalaki, sunthi, pippali, maricha and vidanga; and eight pala of sugar. This recipe should be taken by the patient habitually (by a pandu rogi) in the dose of one karsha along with adequate amount of honey. After the digestion of this drug the patient should take wholesome food in small quantity and should avoid using kulattha, kakamachi etc. and pigeon meat\n\nYogaraja - harītaki, bibhitaki, amalaki, shunthi, pippali, maricha, chitraka moola (root) and vidanga in the amount of one part each; five parts each of shilajatu, raupya mala (silver), purified makshika and lauha bhasma; eight parts of sugar - all should be made to a fine powder and mixed with adequate amount of honey and kept in clean iron jar. This recipe should be taken by the patient in a quantity equal to a fruit of udumbara according to the power of digestion every day and should be given the desired food excluding kulattha, kakamachi etc. and pigeon meat; only after the digestion of the taken drug. This ambrosia like recipe is called yogaraja. It is an excellent rejuvenative recipe which cures all diseases and bestows auspiciousness. It specially cures pandu, poisoning, kasa, yakshma, vishama jwara (irregular fevers), ajeerna, meha, soshha, swasa, aruchi, apasmara (epilepsy), kamala and arsha.\nThus ends the description of yogaraja",
+      "english_source": "carakaonline",
+      "english_alt": "Take 20 tolas of iron pyrites, mineral pitch, silver andiron-rust and 4 tolas of white flowered leadwort, the three myrobalans, the three spices, embelia and 32 tolas of sugar; pulverise and mix them together. This powder should be habitually taken in a dose of 1 tola, mixed liberally with honey. The patient should avoid horse-gram, black night-shade and the flesh of pigeon and should resort to a wholesome and moderate diet after the dose is digested.\n\nTake three parts of the three myrobalans and three parts of the three spices, one part of white flowered leadwort and of embelia, 5 parts of mineral pitch and similarly of silver rust and yellow pyrites and pure iron powder, and 8 parts of sugar; make a very fine powder of all these and mixing it liberally with honey, put it in a clean metallic receptacle. The person may take from it a dose of one tola, according to his digestive power. It should be habitually taken and when the dose is digested, he should take his food ad libitum, avoiding horsegram, black nightshade and flesh of pigeon. This recipe is called Yogaraja or sovereign recipe and is comparable to ambrosia in its effects.\n\nThis is a supreme vitalizer, panacea and blessing. It cures anemia [panduroga], toxicosis, cough, consumption, irregular fever, dermatosis, indigestion, urinary disorders, dehydration, dyspnea and anorexia, and it cures particularly epilepsy, jaundice and piles. Thus has been described 'The Yogaraja, the sovereign recipe'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "78-80",
+          "80-86"
+        ],
+        "wisdomlib": [
+          "78-79½",
+          "80-84½",
+          "85-86½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 239
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v087-092",
+      "pada": null,
+      "verse_start": 87,
+      "verse_end": 92,
+      "verse_label": "87-92",
+      "section": "Shilajatu Vataka",
+      "sanskrit": "कौटजत्रिफलानिम्बपटोलघननागरैः॥८७॥\nभावितानि दशाहानि रसैर्द्वित्रिगुणानि वा।\nशिलाजतुपलान्यष्टौ तावती सितशर्करा॥८८॥\nत्वक्क्षीरी पिप्पली धात्री कर्कटाख्या पलोन्मिता।\nनिदिग्ध्याः फलमूलाभ्यां पलं युक्त्या त्रिगन्धकम्।\nचूर्णितं मधुनः कुर्यात् त्रिपलेनाक्षिकान् गुडान्।\nदाडिमाम्बुपयःपक्षिरसतोयसुरासवान्॥९०॥\nतान् भक्षयित्वाऽनुपिबेन्निरन्नो भुक्त एव वा।\nपाण्डुकुष्ठज्वरप्लीहतमकार्शोभगन्दरान्॥९१॥\nपूतिहृच्छुक्रमूत्राग्निदोषशोषगरोदरान् ।\nकासासृग्दरपित्तासृक्शोथगुल्मगलामयान्॥९२॥\nते च सर्वव्रणान् हन्युः सर्वरोगहराः शिवाः।\nइति शिलाजतुवटकाः।",
+      "transliteration": "kauṭajatriphalānimbapaṭōlaghananāgaraiḥ॥87॥\nbhāvitāni daśāhāni rasairdvitriguṇāni vā।\nśilājatupalānyaṣṭau tāvatī sitaśarkarā॥88॥\ntvakkṣīrī pippalī dhātrī karkaṭākhyā palōnmitā।\nnidigdhyāḥ phalamūlābhyāṁ palaṁ yuktyā trigandhakam।\ncūrṇitaṁ madhunaḥ kuryāt tripalēnākṣikān guḍān।\ndāḍimāmbupayaḥpakṣirasatōyasurāsavān॥90॥\ntān bhakṣayitvā'nupibēnnirannō bhukta ēva vā।\npāṇḍukuṣṭhajvaraplīhatamakārśōbhagandarān॥91॥\npūtihr̥cchukramūtrāgnidōṣaśōṣagarōdarān ।\nkāsāsr̥gdarapittāsr̥kśōthagulmagalāmayān॥92॥\ntē ca sarvavraṇān hanyuḥ sarvarōgaharāḥ śivāḥ।\niti śilājatuvaṭakāḥ।",
+      "transliteration_generated": false,
+      "english": "Shilajatu vataka - Eight pala of shilajatu impregnated for ten, twenty or thirty days with the decoction of fruit of kutaja, haritaki, bibhitaka, amalaki, nimba, patola, ghana and nagara. Eight pala of sugar and one pala each of tvakakshiri, pippali, dhatri and karkatashringi; half pala each of the fruit and root of nidigdhika and adequate powder of tvaka, ela and patra should be added to this shilajatu. Vataka (large sized pills) of one aksha each should be prepared by adding three pala of honey to this powder. These pills can be taken on either empty stomach or after having food. The patient should drink the juice of dadima (pomegranate), milk, meat soup of birds, water, alcohol, asava (medicated wine) after taking this medicine. It cures pandu, kushtha, jwara, pleeha, tamaka svasa, arsha, bhagandara (fistula in ano), puti (putrified ulcers), hridroga (heart diseases), shukra dosha (diseases of semen), mutra dosha (diseases of urine), and agni dosha (diseases of digestion), sosha (consumption), gara (poisoning), udara, kasa, asrigdara (menorrhagia), raktapitta (bleeding disorders), sotha, gulma, galamayana (diseases of the throats) and all types of vrana (wounds). It cures all types of diseases and bestows auspiciousness. Thus, ends the description of shilajatu vataka.",
+      "english_source": "carakaonline",
+      "english_alt": "Take 32 tolas of mineral pitch, impregnate it with the juices of kurchi seeds, the three myrobalans, neem, snake gourd, nut grass and dry ginger for 10, 20 or 30 days; add to it 32 tolas of white sugar and 4 tolas of each of bamboo manna, long pepper, emblic myrobalans and galls, and 4 tola, of the entire plant of Indian-nightshade and the powder of the three fragrant substances-cinnamon, cardamom and mace; pulverise all of them and mix with 12 tolas of honey and prepare into pills of one tola each. The patient may take them on an empty stomach or after meals followed by a drink of the juice of pomegranate or of milk or meat-juice of birds, or of water, or Sura or other wines.\n\nThese pills cure anemia [pandu-roga], dermatosis, fever, splenic disorders, asthma, piles, fistula-in-ano, fetor-oris, gastric disorders, disorders of semen urine and of the gastric fire, consumption, chronic poisoning, abdominal diseases, cough, menorrhagia, hemothermia, edema, Gulma, diseases of the throat and all kinds of wounds. These pills are a panacea for all diseases and are a blessing. Thus has been described 'The Mineral Bitch Pills'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "87-92"
+        ],
+        "wisdomlib": [
+          "87-90½",
+          "91-92½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [],
+      "word_count": 198
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v093-096",
+      "pada": null,
+      "verse_start": 93,
+      "verse_end": 96,
+      "verse_label": "93-96",
+      "section": "Punarnava Mandura",
+      "sanskrit": "पुनर्नवा त्रिवृद्व्योषविडङ्गं दारु चित्रकम्॥९३॥\nकुष्ठं हरिद्रे त्रिफला दन्ती चव्यं कलिङ्गकाः।\nपिप्पली पिप्पलीमूलं मुस्तं चेति पलोन्मितम्॥९४॥\nमण्डूरं द्विगुणं चूर्णाद्गोमूत्रे द्व्याढके पचेत्।\nकोलवद्गुटिकाः कृत्वा तक्रेणालोड्य ना पिबेत्॥९५॥\nताः पाण्डुरोगान् प्लीहानमर्शांसि विषमज्वरम्।\nश्वयथुं ग्रहणीदोषं हन्युः कुष्ठं क्रिमींस्तथा॥९६॥\nइति पुनर्नवामण्डूरम्।",
+      "transliteration": "punarnavā trivr̥dvyōṣaviḍaṅgaṁ dāru citrakam॥93॥\nkuṣṭhaṁ haridrē triphalā dantī cavyaṁ kaliṅgakāḥ।\npippalī pippalīmūlaṁ mustaṁ cēti palōnmitam॥94॥\nmaṇḍūraṁ dviguṇaṁ cūrṇādgōmūtrē dvyāḍhakē pacēt।\nkōlavadguṭikāḥ kr̥tvā takrēṇālōḍya nā pibēt॥95॥\ntāḥ pāṇḍurōgān plīhānamarśāṁsi viṣamajvaram।\nśvayathuṁ grahaṇīdōṣaṁ hanyuḥ kuṣṭhaṁ krimīṁstathā॥96॥\niti punarnavāmaṇḍūram।",
+      "transliteration_generated": false,
+      "english": "Powder of one pala each of punarnava, trivritta, sunthi, pippali, maricha, vidanga, devadaru, chitraka, kushtha, haridra, daruharidra, haritaki, bibhitaka, amalaki, danti, chavya, kālingaka, pippalī, pippalimoola and musta; and forty pala of mandura bhasma (rust of iron) coked in two adhaka of cow's urine and made in the form of gutika of the size of kola. These pills should be taken with butter milk. It cures pandu, pleeha, arsha, vishama jwara, sotha, grahanidosha (sprue syndrome, irritable bowel syndrome), kushtha and krimi (parasitic infestation). Thus, ends the description of punarnava mandura.",
+      "english_source": "carakaonline",
+      "english_alt": "Take 4 tolas of hog's weed, turpeth, the three spices, embelia, deodar, white flowered leadwort, costus, turmeric, Indian berberry, the three myrobalans, red physic-nut, chaba pepper, kurchi seeds, long pepper, roots of long pepper and nut-grass; take double this quantity of iron-rust and boil in 512 tolas of cow's urine and mix the aforesaid powder in it and prepare pills of half tola each. The patient may take well mixed with butter-milk.\n\nThese pills cure anemia [panduroga], splenic disorders, piles, irregular fever, edema, assimilation-disorders, dermatosis, and helminthiasis; thus has been described 'The Hog's weed Iron-rust'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "93-96"
+        ],
+        "wisdomlib": [
+          "93-95",
+          "96"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.13,
+      "notes": [],
+      "word_count": 89
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v097-099",
+      "pada": null,
+      "verse_start": 97,
+      "verse_end": 99,
+      "verse_label": "97-99",
+      "section": "Darvyadi leha and other two recipes",
+      "sanskrit": "दार्वीत्वक् त्रिफला व्योषं विडङ्गमयसो रजः।\nमधुसर्पिर्युतं लिह्यात् कामलापाण्डुरोगवान्॥९७॥\nतुल्या अयोरजःपथ्याहरिद्राः क्षौद्रसर्पिषा।\nचूर्णिताः कामली लिह्याद्गुडक्षौद्रेण वाऽभयाः॥९८॥\nत्रिफला द्वे हरिद्रे च कटुरोहिण्ययोरजः।\nचूर्णितं क्षौद्रसर्पिर्भ्यां स लेहः कामलापहः॥९९॥",
+      "transliteration": "dārvītvak triphalā vyōṣaṁ viḍaṅgamayasō rajaḥ।\nmadhusarpiryutaṁ lihyāt kāmalāpāṇḍurōgavān॥97॥\ntulyā ayōrajaḥpathyāharidrāḥ kṣaudrasarpiṣā।\ncūrṇitāḥ kāmalī lihyādguḍakṣaudrēṇa vā'bhayāḥ॥98॥\ntriphalā dvē haridrē ca kaṭurōhiṇyayōrajaḥ।\ncūrṇitaṁ kṣaudrasarpirbhyāṁ sa lēhaḥ kāmalāpahaḥ॥99॥",
+      "transliteration_generated": false,
+      "english": "Powder of the bark of daruharidra, haritaki, bibhitaka, amalaki, pippali, sunthi, maricha, vidanga and lauha bhasma mixed with ghee and honey, taken as a linctus by the patients suffering from pandu and kamala.\nTwo other recipes - Patients suffering from kamala should take the powder of one part each of lauha bhasma, haritaki and haridra along with honey and ghee and may also take the linctus of the powder of abhaya prepared by mixing with jaggery and honey.",
+      "english_source": "carakaonline",
+      "english_alt": "The patient suffering from jaundice and anemia may lick the powder prepared of the bark of Indian berberry, the three myrobalans, the three spices, embelia and iron-powder mixed with honey and ghee.\n\nThe patient suffering from jaundice may lick the powder prepared of equal quantity of iron-powder, chebulic myrobalan and turmeric, with honey and ghee, or the powder of chebulic myrobalan with gur and honey.\n\nThe linctus prepared of the powder of the three myrobalans, turmeric, Indian berberry, kurroa and iron-powder, mixed with honey and ghee, is curative of jaundice.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "97-99"
+        ],
+        "wisdomlib": [
+          "97",
+          "98",
+          "99"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 78
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v100-101",
+      "pada": null,
+      "verse_start": 100,
+      "verse_end": 101,
+      "verse_label": "100-101",
+      "section": "Dhatryavaleha",
+      "sanskrit": "द्विपलांशां तुगाक्षीरीं नागरं मधुयष्टिकाम्।\nप्रास्थिकीं पिप्पलीं द्राक्षां शर्करार्धतुलां शुभाम्॥१००॥\nधात्रीफलरसद्रोणे चूर्णितं लेहवत् पचेत्।\nशीतं मधुप्रस्थयुतं लिह्यात् पाणितलं ततः॥१०१॥\nहन्त्येष कामलां पित्तं पाण्डुं कासं हलीमकम्।\nइति धात्र्यवलेहः।",
+      "transliteration": "dvipalāṁśāṁ tugākṣīrīṁ nāgaraṁ madhuyaṣṭikām।\nprāsthikīṁ pippalīṁ drākṣāṁ śarkarārDhātulāṁ śubhām॥100॥\ndhātrīphalarasadrōṇē cūrṇitaṁ lēhavat pacēt।\nśītaṁ madhuprasthayutaṁ lihyāt pāṇitalaṁ tataḥ॥101॥\nhantyēṣa kāmalāṁ Pittaṁ pāṇḍuṁ kāsaṁ halīmakam।\niti dhātryavalēhaḥ।",
+      "transliteration_generated": false,
+      "english": "Dhatryavaleha - Vanshalochana, sunthi, maduyashti powders, each in two pala; one prastha each of pippali and draksha; and half a tula of sugar crystal added with one drona of amalaki fruit juice and cooked till it changes into linctus form. One prastha of honey is added to it after it cools down. Intake of one panitala of this linctus cures kamala, pitta vikaras, pandu, kasa and haleemaka",
+      "english_source": "carakaonline",
+      "english_alt": "Take 8 tolas of bamboo manna, dry ginger and liquorice, and 64 tolas of long pepper and grapes, and 200 tolas of white sugar. Prepare this powder into a linctus by boiling it in 1024 tolas of the juice of emblic myrobalan; when it is cold, add 64 tolas of honey. This should be taken as a linctus in the dose of one tola at a time. It cures jaundice, anemia, excess of Pitta, cough and Halimaka [halīmaka]. Thus has been described 'The linctus of the Emblic Myrobalan'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "100-101"
+        ],
+        "wisdomlib": [
+          "100-101½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.18,
+      "notes": [],
+      "word_count": 67
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v102-104",
+      "pada": null,
+      "verse_start": 102,
+      "verse_end": 104,
+      "verse_label": "102-104",
+      "section": "Mandura vatakah",
+      "sanskrit": "त्र्यूषणं त्रिफला चव्यं चित्रको देवदारु च॥१०२॥\nविडङ्गान्यथ मुस्तं च वत्सकं चेति चूर्णयेत्।\nमण्डूरतुल्यं तच्चूर्णं गोमूत्रेऽष्टगुणे पचेत्॥१०३॥\nशनैः सिद्धास्तथा शीताः कार्याः कर्षसमा गुडाः।\nयथाग्नि भक्षणीयास्ते प्लीहपाण्ड्वामयापहाः॥१०४॥\nग्रहण्यर्शोनुदश्चैव तक्रवाट्याशिनः स्मृताः।\nइति मण्डूरवटकाः।",
+      "transliteration": "tryūṣaṇaṁ triphalā cavyaṁ citrakō dēvadāru ca॥102॥\nviḍaṅgānyatha mustaṁ ca vatsakaṁ cēti cūrṇayēt।\nmaṇḍūratulyaṁ taccūrṇaṁ gōmūtrē'ṣṭaguṇē pacēt॥103॥\nśanaiḥ siddhāstathā śītāḥ kāryāḥ karṣasamā guḍāḥ।\nyathāgni bhakṣaṇīyāstē plīhapāṇḍvāmayāpahāḥ॥104॥\ngrahaṇyarśōnudaścaiva takravāṭyāśinaḥ smr̥tāḥ।\niti maṇḍūravaṭakāḥ।",
+      "transliteration_generated": false,
+      "english": "Mandura Vataka-II: Shunthi, pippali, maricha, haritaki, bibhitaka, amalaki, chavya, chitraka, devadaru, vidanga, musta and vatsaka in one part each, made in the form of powder and added to equal quantity (12 parts) of mandura bhasma, should then be boiled by adding eight times of cow's urine over mild fire. After the recipe cools pills of one aksha each should be prepared and taken according to the power of digestion. This cures pleeha, pandu, grahani, and arsha. The patient should take buttermilk and vatya (a roasted barley preperation) while taking this pill",
+      "english_source": "carakaonline",
+      "english_alt": "Take equal quantities of the three spices, the three myrobalans, chaba pepper, white-flowered leadwort, deodar, embelia, nutgrass and kurchi bark; pulverise all these and adding an equal quantity of iron-rust, boil the whole in eight times the quantity of cow's urine. The cooking should be done over a low fire and when the preparation is cooled, make pills of one tola each. These should be taken according to one's digestive power. They are curative of splenic disorders, anemia, assimilatiou-disorders and piles; the patient should take a diet of butter-milk and barley-meal during the course of treatment. Thus has been described 'The iron-rust Pill'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "102-104"
+        ],
+        "wisdomlib": [
+          "102-104½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [],
+      "word_count": 91
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v105-105",
+      "pada": null,
+      "verse_start": 105,
+      "verse_end": 105,
+      "verse_label": "105",
+      "section": "Gaudo arishta",
+      "sanskrit": "मञ्जिष्ठा रजनी द्राक्षा बलामूलान्ययोरजः॥१०५॥\nलोध्रं चैतेषु गौडः स्यादरिष्टः पाण्डुरोगिणाम्।\nइति गौडोऽरिष्टः।",
+      "transliteration": "mañjiṣṭhā rajanī drākṣā balāmūlānyayōrajaḥ॥105॥\nlōdhraṁ caitēṣu gauḍaḥ syādariṣṭaḥ pāṇḍurōgiṇām।\niti gauḍō'riṣṭaḥ।",
+      "transliteration_generated": false,
+      "english": "Manjishtha, rajani, draksha, bala moola (roots), lauha bhasma, and lodhra should be added to jaggery and processed according to the method prescribed for arishta. It is called gaudo-arishta and is useful for the patients suffering from pandu roga",
+      "english_source": "carakaonline",
+      "english_alt": "The medicated gur wine prepared with Indian madder, turmeric, grapes, roots of sida, iron-powder and lodh is beneficial for the patients suffering from anemia [pandu-roga]. Thus has been described 'The Medicated Gur-wine'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "105"
+        ],
+        "wisdomlib": [
+          "105-105½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.24,
+      "notes": [],
+      "word_count": 38
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v106-110",
+      "pada": null,
+      "verse_start": 106,
+      "verse_end": 110,
+      "verse_label": "106-110",
+      "section": "Beejakarishta",
+      "sanskrit": "बीजकात्षोडशपलं त्रिफलायाश्च विंशतिः॥१०६॥\nद्राक्षायाः पञ्च लाक्षायाः सप्त द्रोणे जलस्य तत्।\nसाध्यं पादावशेषे तु पूतशेषे समावपेत्॥१०७॥\nशर्करायास्तुलां प्रस्थं माक्षिकस्य च कार्षिकम्।\nव्योषं व्याघ्रनखोशीरं क्रमुकं सैलवालुकम्॥१०८॥\nमधुकं कुष्ठमित्येतच्चूर्णितं घृतभाजने।\nयवेषु दशरात्रं तद्ग्रीष्मे द्विः शिशिरे स्थितम्॥१०९॥\nपिबेत्तद्ग्रहणीपाण्डुरोगार्शःशोथगुल्मनुत्।\nमूत्रकृच्छ्राश्मरीमेहकामलासन्निपातजित्॥११०॥\nबीजकारिष्ट इत्येष आत्रेयेण प्रकीर्तितः।\nइति बीजकारिष्टः।",
+      "transliteration": "bījakātṣōḍaśapalaṁ triphalāyāśca viṁśatiḥ॥106॥\ndrākṣāyāḥ pañca lākṣāyāḥ sapta drōṇē jalasya tat।\nsādhyaṁ pādāvaśēṣē tu pūtaśēṣē samāvapēt॥107॥\nśarkarāyāstulāṁ prasthaṁ mākṣikasya ca kārṣikam।\nvyōṣaṁ vyāghranakhōśīraṁ kramukaṁ sailavālukam॥108॥\nmadhukaṁ kuṣṭhamityētaccūrṇitaṁ ghr̥tabhājanē।\nyavēṣu daśarātraṁ tadgrīṣmē dviḥ śiśirē sthitam॥109॥\npibēttadgrahaṇīpāṇḍurōgārśaḥśōthagulmanut।\nmūtrakr̥cchrāśmarīmēhakāmalāsannipātajit॥110॥\nbījakāriṣṭa ityēṣa ātrēyēṇa prakīrtitaḥ।\niti bījakāriṣṭaḥ।",
+      "transliteration_generated": false,
+      "english": "Beejaka taken in the amount of sixteen pala, twenty pala of triphala, five pala of draksha and seven pala of laksha are added to one drona of water and boiled till one fourth of water remains. Water should then be taken out by straining. One tula of sugar, one pala of honey and one pala powder of each of the shunthi, pippali, maricha, vyaghranakha, kramuka, elavaluka, madhuka and kushtha are added to the above made decoction and the potion be stored in a jar smeared with ghee kept inside a barley heap for ten nights during summer and for twenty nights in winter. Intake of this potion cures grahani, pandu, arsha, sotha, gulma, mutra krichha (dysuria), ashmari (stones in the urinary tract), meha, kamala and diseases caused by all the three dosha. This is called beejaka arishta and it was propounded by Atreya.\nThus, ends the description of beejaka arishta",
+      "english_source": "carakaonline",
+      "english_alt": "Decoct 64 tolas of the kino tree, 80 tolas of the three myrobalans, 20 tolas of grapes and 28 tolas of lac in 1024 tolas of water; when it is reduced to half its quantity, filter it and when cold add 64 tolas of honey and a tola of each of the three spices, shell, cuscus grass, betel nut, cherry tree, mahwa and costus and put the mixture in a pot saturated with ghee, under a heap of common barley for ten nights in summer, and double that number in the cold season and then it should be prescribed as potion. It is curative of assimilation-disorder, anemia, piles, edema, Gulma, dysuria, lithiasis, urinary disorders, jaundice and tridiscordance. The preparation of this medicated wine of the Indian kino tree has been propounded by Atreya. Thus has been described 'The Kinotree Medicated-wine'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "106-110"
+        ],
+        "wisdomlib": [
+          "106-110½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.22,
+      "notes": [],
+      "word_count": 150
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v111-113",
+      "pada": null,
+      "verse_start": 111,
+      "verse_end": 113,
+      "verse_label": "111-113",
+      "section": "Dhatryarishta",
+      "sanskrit": "धात्रीफलसहस्रे द्वे पीडयित्वा रसं तु तम्॥१११॥\nक्षौद्राष्टांशेन संयुक्तं कृष्णार्धकुडवेन च।\nशर्करार्धतुलोन्मिश्रं पक्षं स्निग्धघटे स्थितम्॥११२॥\nप्रपिबेन्मात्रया प्रातर्जीर्णे हितमिताशनः।\nकामलापाण्डुहृद्रोगवातासृग्विषमज्वरान्॥११३॥\nकासहिक्कारुचिश्वासांश्चैषोऽरिष्टः प्रणाशयेत्।\nइति धात्र्यरिष्टः",
+      "transliteration": "dhātrīphalasahasrē dvē pīḍayitvā rasaṁ tu tam॥111॥\nkṣaudrāṣṭāṁśēna saṁyuktaṁ kr̥ṣṇārdhakuḍavēna ca।\nśarkarārDhātulōnmiśraṁ pakṣaṁ snigdhaghaṭē sthitam॥112॥\nprapibēnmātrayā prātarjīrṇē hitamitāśanaḥ।\nkāmalāpāṇḍuhr̥drōgavātāsr̥gviṣamajvarān॥113॥\nkāsahikkāruciśvāsāṁścaiṣō'riṣṭaḥ praṇāśayēt।\niti dhātryariṣṭaḥ।",
+      "transliteration_generated": false,
+      "english": "Dhatryarishta - Two thousand fruits of amalaki should be crushed and the juice extracted should be mixed with one eighth the quantity of honey, half kudava of pippali and half tula of sugar. It should then be kept in an earthern jar smeared with ghee for one fortnight. It should be taken in appropriate dose in the morning and the patient should take wholesome food in small quantity after the digestion of the drug. This arishta cures kamala, pandu, hridroga, vatarakta, vishama jwara, kasa, hikka, aruchi and svasa. Thus, ends the description of dhatrya arishta",
+      "english_source": "carakaonline",
+      "english_alt": "Extract by pressure the juice of 2000 emblic myrobalans and then mix the juice with ½ its quantity of honey and 8 tolas of long pepper and 200 tolas of sugar, and then keep it in a ghee-pot for a fortnight. This should be drunk in proper dosage in the morning and the rules of beneficial dietetic regimen observed.\n\nThis is curative of jaundice, anemia [panduroga], cardiac diseases, rheumatic conditions, fevers of irregular type, cough, hiccup, anorexia and dyspnea. Thus has been described 'The Medicated Emblic Myrobalan Wine'.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "111-113"
+        ],
+        "wisdomlib": [
+          "111-112",
+          "113-113½"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "111-1124",
+          "note": "range ran past the next verse on the website; ended it before the next verse"
+        }
+      ],
+      "word_count": 95
+    },
+    {
+      "passage_id": "chikitsasthana_ch16_v114-139",
+      "pada": null,
+      "verse_start": 114,
+      "verse_end": 139,
+      "verse_label": "114-139",
+      "section": "Medicated water",
+      "sanskrit": "स्थिरादिभिः शृतं तोयं पानाहारे प्रशस्यते॥११४॥\nपाण्डूनां, कामलार्तानां मृद्वीकामलकीरसः।११५।\nपाण्डुरोगप्रशान्त्यर्थमिति प्रोक्तं महर्षिणा॥११५॥\nविकल्प्यमेतद्भिषजा पृथग्दोषबलं प्रति।\nवातिके स्नेहभूयिष्ठं, पैत्तिके तिक्तशीतलम्॥११६॥\nश्लैष्मिके कटुतिक्तोष्णं, विमिश्रं सान्निपातिके।११७।\nनिपातयेच्छरीरात्तु मृत्तिकां भक्षितां भिषक्॥११७॥\nयुक्तिज्ञः शोधनैस्तीक्ष्णैः प्रसमीक्ष्य बलाबलम्।\nशुद्धकायस्य सर्पींषि बलाधानानि योजयेत्॥११८॥\nव्योषं बिल्वं हरिद्रे द्वे त्रिफला द्वे पुनर्नवे।\nमुस्तान्ययोरजः पाठा विडङ्गं देवदारु च॥११९॥\nवृश्चिकाली च भार्गी च सक्षीरैस्तैः समैर्घृतम्।\nसाधयित्वा पिबेद्युक्त्या नरो मृद्दोषपीडितः॥१२०॥\nतद्वत् केशरयष्ट्याह्वपिप्पलीक्षारशाद्वलैः।\nमृद्भक्षणादातुरस्य लौल्यादविनिवर्तिनः॥१२१॥\nद्वेष्यार्थं भावितां कामं दद्यात्तद्दोषनाशनैः।\nविङ्गैलातिविषया निम्बपत्रेण पाठया॥१२२॥\nवार्ताकैः कटुरोहिण्या कौटजैर्मूर्वयाऽपि वा।१२३।\nयथादोषं प्रकुर्वीत भैषज्यं पाण्डुरोगिणाम्॥१२३॥\nक्रियाविशेष एषोऽस्य मतो हेतुविशेषतः।१२४।\nतिलपिष्टनिभं यस्तु वर्चः सृजति कामली॥१२४॥\nश्लेष्मणा रुद्धमार्गं तत् पित्तं कफहरैर्जयेत्।\nरूक्षशीतगुरुस्वादुव्यायामैर्वेगनिग्रहैः॥१२५॥\nकफसम्मूर्च्छितो वायुः स्थानात् पित्तं क्षिपेद्बली।\nहारिद्रनेत्रमूत्रत्वक् श्वेतवर्चास्तदा नरः॥१२६॥\nभवेत् साटोपविष्टम्भो गुरुणा हृदयेन च।\nदौर्बल्याल्पाग्निपार्श्वार्तिहिक्काश्वासारुचिज्वरैः॥१२७॥\nक्रमेणाल्पेऽनुसज्येत पित्ते शाखासमाश्रिते।१२८।\nबर्हितित्तिरिदक्षाणां रूक्षाम्लैः कटुकै रसैः॥१२८॥\nशुष्कमूलककौलत्थैर्यूषैश्चान्नानि भोजयेत्।\nमातुलुङ्गरसं क्षौद्रपिप्पलीमरिचान्वितम्॥१२९॥\nसनागरं पिबेत् पित्तं तथाऽस्यैति स्वमाशयम्।१३०।\nकटुतीक्ष्णोष्णलवणैर्भृशाम्लैश्चाप्युपक्रमः॥१३०॥\nआपित्तरागाच्छकृतो वायोश्चाप्रशमाद्भवेत्।\nस्वस्थानमागते पित्ते पुरीषे पित्तरञ्जिते॥१३१॥\nनिवृत्तोपद्रवस्य स्यात् पूर्वः कामलिको विधिः।१३२।\nयदा तु पाण्डोर्वर्णः स्याद्धरितश्यावपीतकः॥१३२॥\nबलोत्साहक्षयस्तन्द्रा मन्द्राग्नित्वं मृदुज्वरः।\nस्त्रीष्वहर्षोऽङ्गमर्दश्च श्वासस्तृष्णाऽरुचिर्भ्रमः॥१३३॥\nहलीमकं तदा तस्य विद्यादनिलपित्ततः।१३४।\nगुडूचीस्वरसक्षीरसाधितं माहिषं घृतम्॥१३४॥\nस पिबेत्त्रिवृतां स्निग्धो रसेनामलकस्य तु।\nविरिक्तो मधुरप्रायं भजेत् पित्तानिलापहम्॥१३५॥\nद्राक्षालेहं च पूर्वोक्तं सर्पींषि मधुराणि च।\nयापनान् क्षीरबस्तींश्च शीलयेत्सानुवासनान्॥१३६॥\nमार्द्वीकारिष्टयोगांश्च पिबेद्युक्त्याऽग्निवृद्धये।\nकासिकं चाभयालेहं पिप्पलीं मधुकं बलाम्॥१३७॥\nपयसा च प्रयुञ्जीत यथादोषं यथाबलम्।१३८।\nतत्र श्लोकौ-\nपाण्डोः पञ्चविधस्योक्तं हेतुलक्षणभेषजम्॥१३८॥\nकामला द्विविधा तेषां साध्यासाध्यत्वमेव च।\nतेषां विकल्पो यश्चान्यो महाव्याधिर्हलीमकः।\nतस्य चोक्तं समासेन व्यञ्जनं सचिकित्सितम्॥१३९॥",
+      "transliteration": "sthirādibhiḥ śr̥taṁ tōyaṁ pānāhārē praśasyatē॥114॥\npāṇḍūnāṁ, kāmalārtānāṁ mr̥dvīkāmalakīrasaḥ।115।\npāṇḍurōgapraśāntyarthamiti prōktaṁ maharṣiṇā॥115॥\nvikalpyamētadbhiṣajā pr̥thagdōṣabalaṁ prati।\nvātikē snēhabhūyiṣṭhaṁ, paittikē tiktaśītalam॥116॥\nślaiṣmikē kaṭutiktōṣṇaṁ, vimiśraṁ sānnipātikē।117।\nnipātayēccharīrāttu mr̥ttikāṁ bhakṣitāṁ bhiṣak॥117॥\nyuktijñaḥ śōdhanaistīkṣṇaiḥ prasamīkṣya balābalam।\nśuddhakāyasya sarpīṁṣi balādhānāni yōjayēt॥118॥\nvyōṣaṁ bilvaṁ haridrē dvē triphalā dvē punarnavē।\nmustānyayōrajaḥ pāṭhā viḍaṅgaṁ dēvadāru ca॥119॥\nvr̥ścikālī ca bhārgī ca sakṣīraistaiḥ samairghr̥tam।\nsādhayitvā pibēdyuktyā narō mr̥ddōṣapīḍitaḥ॥120॥\ntadvat kēśarayaṣṭyāhvapippalīkṣāraśādvalaiḥ।\nmr̥dbhakṣaṇādāturasya laulyādavinivartinaḥ॥121॥\ndvēṣyārthaṁ bhāvitāṁ kāmaṁ dadyāttaddōṣanāśanaiḥ।\nviṅgailātiviṣayā nimbapatrēṇa pāṭhayā॥122॥\nvārtākaiḥ kaṭurōhiṇyā kauṭajairmūrvayā'pi vā।123।\nyathādōṣaṁ prakurvīta bhaiṣajyaṁ pāṇḍurōgiṇām॥123॥\nkriyāviśēṣa ēṣō'sya matō hētuviśēṣataḥ।124।\ntilapiṣṭanibhaṁ yastu varcaḥ sr̥jati kāmalī॥124॥\nślēṣmaṇā ruddhamārgaṁ tat Pittaṁ Kaphaharairjayēt।\nrūkṣaśītagurusvāduvyāyāmairvēganigrahaiḥ॥125॥\nKaphasammūrcchitō vāyuḥ sthānāt Pittaṁ kṣipēdbalī।\nhāridranētramūtratvak śvētavarcāstadā naraḥ॥126॥\nbhavēt sāṭōpaviṣṭambhō guruṇā hr̥dayēna ca।\ndaurbalyālpāgnipārśvārtihikkāśvāsārucijvaraiḥ॥127॥\nkramēṇālpē'nusajyēta pittē śākhāsamāśritē।128।\nbarhitittiridakṣāṇāṁ rūkṣāmlaiḥ kaṭukai rasaiḥ॥128॥\nśuṣkamūlakakaulatthairyūṣaiścānnāni bhōjayēt।\nmātuluṅgarasaṁ kṣaudrapippalīmaricānvitam॥129॥\nsanāgaraṁ pibēt Pittaṁ tathā'syaiti svamāśayam।130।\nkaṭutīkṣṇōṣṇalavaṇairbhr̥śāmlaiścāpyupakramaḥ॥130॥\nāPittarāgācchakr̥tō vāyōścāpraśamādbhavēt।\nsvasthānamāgatē pittē purīṣē Pittarañjitē॥131॥\nnivr̥ttōpadravasya syāt pūrvaḥ kāmalikō vidhiḥ।132।\nyadā tu pāṇḍōrvarṇaḥ syāddharitaśyāvapītakaḥ॥132॥\nbalōtsāhakṣayastandrā mandrāgnitvaṁ mr̥dujvaraḥ।\nstrīṣvaharṣō'ṅgamardaśca śvāsastr̥ṣṇā'rucirbhramaḥ॥133॥\nhalīmakaṁ tadā tasya vidyādanilaPittataḥ।134।\nguḍūcīsvarasakṣīrasādhitaṁ māhiṣaṁ ghr̥tam॥134॥\nsa pibēttrivr̥tāṁ snigdhō rasēnāmalakasya tu।\nviriktō madhuraprāyaṁ bhajēt pittānilāpaham॥135॥\ndrākṣālēhaṁ ca pūrvōktaṁ sarpīṁṣi madhurāṇi ca।\nyāpanān kṣīrabastīṁśca śīlayētsānuvāsanān॥136॥\nmārdvīkāriṣṭayōgāṁśca pibēdyuktyā'gnivr̥ddhayē।\nkāsikaṁ cābhayālēhaṁ pippalīṁ madhukaṁ balām॥137॥\npayasā ca prayuñjīta yathādōṣaṁ yathābalam।138।\ntatra ślōkau-\npāṇḍōḥ pañcavidhasyōktaṁ hētulakṣaṇabhēṣajam॥138॥\nkāmalā dvividhā tēṣāṁ sādhyāsādhyatvamēva ca।\ntēṣāṁ vikalpō yaścānyō mahāvyādhirhalīmakaḥ।\ntasya cōktaṁ samāsēna vyañjanaṁ sacikitsitam॥139॥",
+      "transliteration_generated": false,
+      "english": "Water boiled with the drugs belonging to sthiradi group is useful for drinking and the preparation of foods for pandu rogi; while the patient of kamala should use the juice of draksha and amalaki rasa\n\nThe above mentioned drugs are described for the cure of pandu roga by the great sage (Punarvasu Atreya). The physician should make suitable changes (combinations and permutations) in the above depending upon the strength of the dosha in the patient.\nThe therapy should be dominated by unctuous drugs (oil, ghee etc) for vatika type of pandu; by bitter and cooling drugs for paittika type and by pungent, bitter and hot drugs for kaphaja type of pandu\n\nA physician well versed in therapeutics, should give the patient strong elimination therapy, keeping in view the strength of the patient, in order to remove the swallowed mud from the body. After the body is cleansed, different types of medicated ghee should be prescribed to the patient for promotion of strength.\nGhee prepared with shunthi, pippali, maricha, bilva, haridra, daruharidra, haritaki, bibhitaka, amalaki, sveta and rakta punarnava, musta, lauha bhasma, patha, vidanga, devadaru, vrishchikali, bhargi and milk should be appropriately taken by the patient who suffers from anemia because of eating clay.\nLikewise, ghee prepared with keshara, yashtamadhu, pippali, kshara (alkali preperation) and sadvala may be given to the patient suffering from mrittika bhakshana janya pandu.\nIf the patient is unable to give up his clay swallowing habits, he should be given clay impregnated with vidanga, ela, ativisha, neem leaves, patha, varataka, katurohini, kutaja or murva with a view of creating an aversion to clay. These drugs also counter act the adverse effects of eating clay.\n\nDifferent types of treatment should be given to the patient suffering from mrittika bhakshana janya pandu, according to the different types of dosha aggravated. However, due to the specific type of etiological factor involved (clay eating), this type of pandu needs special type of treatment\n\nA patient of kamala if passes stools of the color of sesame paste (tila pishta nibhama), then it denotes obstruction in the passage of pitta by the kapha. Therefore, the pitta of such patient should be won by administration of drugs which also eliminate kapha.\nThe excess usage of ununctuous, cold and sweet ingredients; excessive exercise; suppression of the natural urges leads to the the aggravation of vata infilterated with kapha and the displacement of pitta from its site, resulting in the development of the following features:\nThe eyes, skin and urine of the patient become yellow while his stools become white in color. Additionally, the patients suffer from atopa (tympanitis), vishtambha (constipation associated with flatulence),and heaviness in the cardiac region, due to the displacement of pitta in the peripheral tissues (shakha), there is diminution in the flow of pitta (to the gastrointestinal tract) resulting in the gradual development of weakness, agnimandya (low digestion), parshva (pain in the sides of chest), hikka (hiccups), shvasa (dyspnea), aruchi (anorexia) and jwara\n\nThe patient suffering from from shakhashrita kamala should be given food along with the soup of the meat of peacock, tittira (partridge), daksha (rooster) sizzled with ununctuous, sour and pungent articles; and vegetable soups of dry mulaka (radish) and kulattha. The patient should also be given the juice of matulunga mixed with honey, pippali, maricha and shunthi for bringing the pitta to its own course\n\nKatu (pungent), teekshna (sharp), ushna (hot), lavana (saline) and extremely amla (sour) drugs should be continued till the stool of the patient acquires the color of pitta and the vata gets alleviated. When the pitta returns to its own habitat, the stool gets colored with pitta and the patient is relieved of complications, then further, the line of treatment described earlier for the treatment of kamala (koshthashrita) should be used\n\nIf a patient suffering from pandu develops green, black or yellow color and suffers from diminution of strength and enthusiasm; drowsiness, agnimandya (low digestion), mild fever, lack of libido (strisu aharsho), angamarda (malaise/ body ache), dyspnea, trishna (morbid thirst), anorexia and giddiness, the ailment is called haleemaka and is caused by the aggravation of vata and pitta dosha\n\nPatients suffering from haleemaka should take the recipe prepared from buffalo ghee by adding the juice of guduchi and milk.\nAfter oleation with this oil the patient should take trivritta mixed with the juice of amalaki which causes purgation.\nThereafter food and drinks which are dominated by sweet taste and are alleviators of pitta and kapha should be given.\nThe patient should take drakshaleha described earlier (vide verse 100-102 in this chapter in the name of dhatryavaleha) and recipes of medicated ghee prepared by boiling with sweet drugs (vide verse 51-52). The patient should habitually indulge in taking different types of yapana basti (a type of medicated enema), kshara basti and anuvasana basti discussed in [ Cha. Sa. Siddhi Sthana]. He should also take different recipes of arishta prepared from grapes (draksharishta) for the promotion of power of digestion. Abhaya leha described in the treatment of kasa [Cha. Sa. Chikitsa Sthana 18/57-62] may also be taken. Alternatively the patient may also take pippali, madhuka and bala along with milk depending upon the dosha aggravated and the strength of the patient\n\nTo sum up, the topics discussed in this chapter are:\nFive types of pandu along with the etiology, signs and symptoms; and treatment\nTwo types of kamala and their curability as well as incurability\nDifferent varieties of kamala\nHaleemaka, which is a serious disease along with its signs and symptoms; and treatment",
+      "english_source": "carakaonline",
+      "english_alt": "The water decocted with the drugs of the ticktrefoil group is recommended for use in the dietary of the anemia-patients and as regards those suffering from jaundice, the juice of grapes and of emblic myrobalans is recommended.\n\nThus, the measures for the cure of anemia have been expounded by the great sage. The physician should administer these according to the predominant morbid humors and the vitality of the patient. In anemia due to predominance of Vata-provocation, the treatment must be chiefly by unctuous medications. In anemia due to predominance of Pitta, the treatment must be chiefly by bitter aud cooling medicaments. In anemia due to predominance of Kapha-provocation, the treatment must be chiefly by bitter, pungent and hot drugs. In tridiscordance condition it should be of the mixed nature.\n\nThe skilful physician should expel the ingested earth from the body by strong purificatory measures, after due consideration of the vitality of the patient.\n\nAnd when the body has been purified, strength-promoting ghees should be administered. The person suffering from the morbid effects of gophagism should drink, according to the prescribed procedure, the medicated ghee prepared with the three spices, bael, turmeric and Indian berberry, the three myrobalans, the two varieties of hog's weed, nut-grass, iron-powder, Patha, embelia, deodar, climbing nettle mercury and beetle killer, along with milk and ghee. Similarly, he may drink the medicated ghee prepared with fragrant poon, liquorice, long pepper, alkali and scutch grass.\n\nIf the patient is unable to leave off geophagism owing to loss of self-control, in order to make him averse to it, he should be given earth treated with drugs which have also the power to neutralise its bad effects. These drugs are embelia, atees, leaves of neem, Patha, brinjal, kurroa, kurchi seeds and roots of trilobed virgin's bower.\n\nThe patient suffering from anemia [pandu-roga] due to geophagism should be treated with medication indicated in anemia, according to the provoked humor. This special mode of treatment is indicated by the special etiological factors.\n\nIf the jaundice-patient is seen passing stools of the color of the paste of til (clay color), the physician should know that the Pitta in the body is occluded in its course and he should alleviate this condition by drugs curative of Kapha.\n\nThe pathogenosis of the above-mentioned condition is as follows: as the result of undue indulgence in dry, cold, heavy and sweet articles of diet and in exercise and suppression of natural urges, the Vata combined with Kapha gets provoked and expels the Pitta from its seat.\n\nThe patient then develops yellow coloration of the eyes, urine and skin, whitish stools, tympanites and intestinal torpor, and gradually becomes afflicted with heaviness of heart, debility, low digestive power, pain in the sides, hiccup, dyspnea, anorexia and fever on account of the Pitta having suffered diminution and receded to the peripheral system.\n\nIn such conditions, the physician should give the patient diet mixed with meat-juices of peacock, partridge and cock, seasoned with dry, acid and pungent articles, as also thin gruels prepared with dry radish or horse-gram.\n\nThe patient may take as potion the juice of pomelo mixed with honey, long pepper and dry ginger, in order to induce the provoked Pitta to return to its normal habitat.\n\nTreatment with pungent, strong, hot, saltish and very acid drugs should be persisted in, till the fecal matter acquires the coloration of Pitta and the Vata is alleviated.\n\nWhen the Pitta has returned to its habitat, the fecal matter becomes colored with Pitta and there is subsidence of complications, the line of treatment laid down earlier for jaundice, should be resumed.\n\nIf in an anemia-patient the physician marks green, black or yellow coloration of skin, together with lowered vitality and spirits, torpor, loss of gastric fire, low fever, insensitiveness to women, body-ache, dyspnea, thirst, anorexia and vertigo, he should recognise it as Halimaka-jaundice resulting from the provocation of Vata and Pitta.\n\nIn this condition, the patient may drink the medicated ghee prepared from buffalo's ghee with the juice of guduch and milk; when he is oleated sufficiently, he may take turpeth mixed with juice of emblic myrobalan, and on sufficient purgation, he may resort to articles mainly of the sweet taste, which are curative of Pitta and Vata.\n\nThe patient may use the aforesaid grape linctus, sweet ghees, palliative enemata, compound milk enemata and unctuous enemat. He may drink, in due manner, the medicated wine made from grapes, to promote the gastric fire.\n\nAccording to the morbid humor concerned and the patient's vitality, he may use the Chebulic Myrobalan Linctus prescribed in the treatment of cough, or long pepper, liquorice and heart-leaved sida mixed with milk.\nHere are the two recapitulatory verses-\n\nThe causes, symptoms and treatment of the five types of anemia [panduroga], and the two types of jaundice, their curability and incurability.\n\nTheir variations and the grave type of anemia known as Halimaka, together with its diagnosis and treatment in general, have been described herein.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "114-115",
+          "115-117",
+          "117-123",
+          "123-124",
+          "124-128",
+          "128-130",
+          "130-132",
+          "132-134",
+          "134-138",
+          "138-139"
+        ],
+        "wisdomlib": [
+          "114-114½",
+          "115-116½",
+          "117-117½",
+          "118-120½",
+          "121-122½",
+          "123-123½",
+          "124-124½",
+          "125-125½",
+          "126-127½",
+          "128-128½",
+          "129-129½",
+          "130-130½",
+          "131-131½",
+          "132-133½",
+          "134-135",
+          "136-136½",
+          "137-137½",
+          "138-138½",
+          "139"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.34,
+      "notes": [],
+      "word_count": 916
+    }
+  ],
+  "closing_lines": [
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "140",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रेऽप्राप्ते दृढबलसम्पूरिते चिकित्सास्थाने\nपाण्डुरोगचिकित्सितं नाम षोडशोऽध्यायः॥१४0॥",
+      "english": "Thus ends the sixteenth chapter in Chikitsa Sthana dealing with the treatment of pandu roga in the work of Agnivesha which was redacted by Charaka and because of its unavailability was supplemented by Dridhabala"
+    },
+    {
+      "source": "wisdomlib",
+      "kind": "colophon",
+      "pada": null,
+      "label": "16",
+      "sanskrit": null,
+      "english": "Thus, in the Section on Therapeutics in the treatise compiled by Agnivesha and revised by Caraka, the sixteenth chapter entitled 'The Therapeutics of Anemia [pandu-roga-cikitsa]' not being available, the game as restored by Dridhabala, is completed."
+    }
+  ],
+  "realigned": [],
+  "merge_stats": {
+    "passages": 34,
+    "verses": 139,
+    "both_english": 34,
+    "carakaonline_english_only": 0,
+    "wisdomlib_english_only": 0,
+    "no_english": 0,
+    "no_sanskrit": 0,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 33,
+    "alignment_doubtful": 0,
+    "realigned": 0,
+    "agreement_score": 1.0,
+    "closing_lines": 2,
+    "words_english": 4247,
+    "words_english_alt": 4226
+  }
+}
