@@ -1,0 +1,589 @@
+# Data Scrape — Phase 1, complete reference
+
+This document describes **everything Phase 1 produced and how**: the sources,
+the output files and every field in them, the pipeline and run order, each
+problem found in the source websites and how it was handled, the verification
+checks, the final numbers, and what is still open.
+
+It is written so that a developer or another LLM can pick up the data for
+Phase 2 (merge → chunk → tag) **without reading the scraper code**.
+
+- Project: AyuraAI, a RAG agent over the *Charaka Samhita* (see
+  [project-plan.md](project-plan.md), [decisions.md](decisions.md))
+- Phase 1 status: **complete and verified** (September 2026)
+- Code: [scrapers/](scrapers/) · Tests: [tests/](tests/) · Data: [data/](data/)
+
+---
+
+## 1. Summary
+
+| | |
+|---|---|
+| Chapters | **120 / 120** in each source, all 8 sthanas |
+| Distinct verse numbers covered | **9,537** (chapter-, quarter- and verse-level) |
+| Verses with English **and** Sanskrit | **9,537 (100% of numbered verses with text)** |
+| Verses with English but no Sanskrit | **0** |
+| Uncertain / guessed verse numbers left | **0** |
+| English words | WisdomLib 375,489 · CarakaOnline 369,776 |
+| Automated checks (`verify_scrape.py`) | **all pass** (exit 0) |
+| Unit tests | **68 / 68 pass** |
+| Sanskrit spot-check vs NIIMH | **20 / 20 match** (≥ 98% character similarity) |
+| Data size | 13 MB (`data/raw/`) |
+
+The earlier status figure "99.95%" counted 9,542 verse numbers, including 5
+numbers that no source prints text for (see §9). Those 5 are gaps in the
+numbering, not missing text.
+
+---
+
+## 2. The Charaka Samhita structure (what is being scraped)
+
+| # | Sthana (section) | Chapters | Notes |
+|---|---|---|---|
+| 1 | Sutrasthana | 30 | Ch 27 is very long (WisdomLib: 13 pages) |
+| 2 | Nidanasthana | 8 | |
+| 3 | Vimanasthana | 8 | |
+| 4 | Sharirasthana | 8 | |
+| 5 | Indriyasthana | 12 | |
+| 6 | Chikitsasthana | 30 | Ch 1 and 2 are split into **4 quarters (pada)** each; each quarter restarts verse numbering at 1 |
+| 7 | Kalpasthana | 12 | |
+| 8 | Siddhisthana | 12 | |
+
+A verse reference is therefore **(sthana, chapter, [pada], verse)**. `pada` is
+only set in Chikitsasthana 1 and 2 (values 1–4). Everywhere else it is absent
+or `null`.
+
+Canonical names and counts live in
+[scrapers/charaka_scraper/constants.py](scrapers/charaka_scraper/constants.py)
+(`STHANAS`, `normalize_sthana`, `slug`). The file name for a chapter is
+`slug(sthana, chapter)` → e.g. `sutrasthana_ch01.json`,
+`chikitsasthana_ch26.json`.
+
+---
+
+## 3. Sources
+
+| Source | Site | Role | How fetched | Output |
+|---|---|---|---|---|
+| **WisdomLib** | wisdomlib.org (`charaka-samhita-english`) | English translation (P.V. Sharma-style numbering), verse by verse | Scrapy spider `wisdomlib`, static HTML | `data/raw/wisdomlib/` (120 files) |
+| **CarakaSamhitaOnline** | carakasamhitaonline.com (MediaWiki) | **Sanskrit (Devanagari)** + IAST transliteration + a second, more scholarly English translation | Scrapy spider `carakaonline`, MediaWiki API (`api.php?action=parse&prop=text&redirects=1`) | `data/raw/carakaonline/` (120 files) |
+| **NIIMH e-Caraka** | niimh.nic.in/ebooks/ecaraka (Govt. of India, National Institute of Indian Medical Heritage) | Independent edition. Used to (a) **verify** our Sanskrit, (b) **fill** Sanskrit that CarakaOnline lacks, (c) **settle** verse numbers | Plain HTTP POSTs from `fill_from_niimh.py` / `verify_sanskrit_niimh.py`, cached | `data/raw/niimh/` (6 files, 57 verses) |
+| Internet Archive PDF | — | Backup only | **Not used** (not needed) | — |
+
+**Not collected:** the Chakrapani commentary (*Ayurveda Dipika*) and
+CarakaOnline's modern commentary sections (*Tattva Vimarsha*, *Vidhi
+Vimarsha*). The plan lists commentary as optional. The `commentary` field of
+later phases will be empty unless this is added.
+
+Crawling etiquette (both spiders, [settings.py](scrapers/charaka_scraper/settings.py)):
+`ROBOTSTXT_OBEY = True`, 3 s delay, 1 concurrent request, AutoThrottle on,
+User-Agent `CharakaSamhitaRAGBot/1.0 (+educational-project)`. NIIMH requests
+are also 2–3 s apart and cached on disk.
+
+---
+
+## 4. Output files and every field
+
+```
+data/
+├── raw/
+│   ├── wisdomlib/<sthana>_chNN.json      120 files — English
+│   ├── carakaonline/<sthana>_chNN.json   120 files — Sanskrit + IAST + English
+│   └── niimh/<sthana>_chNN.json            6 files — Sanskrit filling gaps
+├── reports/
+│   ├── scraping_report.json              all checks, per source (verify_scrape.py)
+│   ├── sanskrit_verification.json        NIIMH spot-check (verify_sanskrit_niimh.py)
+│   ├── verse_resolution.json             uncertain WisdomLib numbers settled (resolve_uncertain_verses.py)
+│   └── niimh_fill.json                   what NIIMH filled / settled / skipped (fill_from_niimh.py)
+└── manual_review/
+    └── manual_fixes.json                 human decisions, re-applied after every crawl
+```
+
+All text is UTF-8, **NFC-normalised**, free of HTML tags and entities. Smart
+quotes and dashes are changed to plain ASCII quotes and hyphens, footnote markers (`[1]`,
+`[[1]]`) are removed, and whitespace is collapsed
+([textutils.py](scrapers/charaka_scraper/textutils.py) `clean_text`).
+
+### 4.1 Verse-number model (shared by all sources)
+
+Every entry carries a structured number in addition to the website's label:
+
+| Field | Type | Meaning |
+|---|---|---|
+| `verse_start` | int | First verse the entry covers |
+| `verse_end` | int | Last verse (`== verse_start` for a single verse) |
+| `verse_part` | int \| null | Part of a verse that the source splits into pieces: WisdomLib "3-1" = verse 3 part 1; CarakaOnline "[12.1]" = verse 12 part 1 |
+| `pada` | int \| absent | Quarter 1–4, only in Chikitsasthana 1 and 2 |
+
+Label forms that were parsed: `12`, `4-5`, `8-14½` (→ 8..14), `135-36`
+(→ 135..136), `3-1` (part), `84-22` (part, when the neighbours are 84-21 / 84-23),
+`[6-7]`, `(1-2)`, `||38||`, `[12.1]`, `[7[2]]` (verse 7 carrying footnote 2).
+
+Rules to rely on:
+
+- In a chapter (or in a quarter), non-colophon entries are **ordered by verse number**
+  and never go backwards.
+- Entries can overlap. CarakaOnline often has one passage for `3-4` and
+  WisdomLib two entries, `3` and `4`. The two sources group verses differently,
+  so **ranges must be matched by overlap, not by equality**.
+- Several entries can share one number if each has a different `verse_part`.
+
+### 4.2 WisdomLib file (`data/raw/wisdomlib/*.json`)
+
+```json
+{
+  "source": "wisdomlib",
+  "sthana": "Chikitsasthana", "sthana_number": 6, "chapter_number": 1,
+  "chapter_title": "The Virtues of the Chebulic (abhaya) and Emblic Myrobalans (amalaki)",
+  "url": "https://www.wisdomlib.org/.../doc1083024.html",
+  "scraped_at": "2026-09-21T11:31:24+00:00",
+  "split": "quarters",            // only on multi-page chapters: "quarters" | "pages"
+  "pages": [ {"page": "a", "title": "...", "url": "...", "verses": 31}, ... ],
+  "content": [ { ...entry... } ],
+  "total_verses": 133, "word_count": 10842
+}
+```
+
+Entry fields (`content[]`, 7,997 entries):
+
+| Field | Always? | Meaning |
+|---|---|---|
+| `verse_number` | yes | Display label (the website's label, or the corrected one) |
+| `text` | yes | English translation of the verse(s) |
+| `verse_start`, `verse_end`, `verse_part` | yes | See §4.1 |
+| `section` | mostly (7,545) | Nearest heading above the verse on the page |
+| `is_colophon` | yes | Chapter or section closing line ("Thus, in the Section on …"). **Its number is the chapter number, not a verse.** Always placed last. |
+| `verse_uncertain` | yes | `true` if the number is doubtful. **Currently 0 are true.** |
+| `page`, `pada` | multi-page chapters | The page (`a`, `b`, …) it came from, and the quarter in quarter-split chapters |
+| `source_label` + `label_note` | when corrected (69) | The website's original label and what was done to it |
+| `number_source` | when set by a later step (16) | `"manual"`: number set by a human decision in `manual_fixes.json` |
+| `verse_confirmed` | rare (7) | Number confirmed by matching CarakaOnline's English |
+| `is_heading` | rare | Not a verse (e.g. a heading printed like a verse). Skip it when counting verses. |
+
+### 4.3 CarakaOnline file (`data/raw/carakaonline/*.json`)
+
+```json
+{
+  "source": "carakasamhitaonline",
+  "sthana": "Sutrasthana", "sthana_number": 1, "chapter_number": 1, "chapter_part": "",
+  "chapter_title_sanskrit": "Deerghanjiviteeya Adhyaya",
+  "chapter_title_english": "Longevity",
+  "wiki_page": "Deerghanjiviteeya Adhyaya",
+  "url": "https://www.carakasamhitaonline.com/index.php?title=Deerghanjiviteeya_Adhyaya",
+  "scraped_at": "...", "shlokas": [ { ...entry... } ],
+  "total_shlokas": 87, "word_count": 3553
+}
+```
+
+Entry fields (`shlokas[]`, 5,084 entries):
+
+| Field | Always? | Meaning |
+|---|---|---|
+| `shloka_number` | yes | Display label, e.g. `"1-2"`, `"12-3"` (verse 12 part 3) |
+| `verse_start`, `verse_end`, `verse_part`, `pada` | yes / quarters | See §4.1 |
+| `sanskrit` | 5,067 | Devanagari. One line per half-verse. Lines end in the site's verse markers: mostly ASCII `\|\|६\|\|` (4,663 entries) and some Devanagari `॥६॥` (287). Prose segments end `(२);`. **The markers are kept as printed.** Phase 2 should standardise them. |
+| `transliteration` | 5,002 | IAST (`athātō dīrghañjīvitīyam…`), same lines and markers as `sanskrit` |
+| `english` | 5,082 | English translation. The trailing verse markers (`[6-7]`, etc.) have been removed. |
+| `section` | 4,950 | Nearest heading above (e.g. "Synonyms of Bheshaja") |
+| `is_colophon` | yes (75 true) | Closing line of a chapter/quarter/section (`इत्यग्निवेशकृते तन्त्रे…`, or "Thus ends … chapter"). Numbered with the chapter, not a verse. |
+| `is_note` | yes (1 true) | An editor's note, not a verse |
+| `is_heading` | rare (1) | Not a verse (a heading, by manual decision) |
+| `verse_inferred` | yes (0 true now) | Number was guessed from neighbours. All guesses were later settled by NIIMH or by hand. |
+| `range_note` + `english_marked` | 187 | The range was corrected to the verse numbers printed in the Sanskrit. `english_marked` keeps the range the English bracket gave. |
+| `number_source` | 13 | `"niimh"` (10): number taken from NIIMH, which has the same Sanskrit. `"manual"` (3): a human decision. |
+| `source_label`, `label_note` | rare | Original label and the correction note |
+
+### 4.4 NIIMH file (`data/raw/niimh/*.json`)
+
+Only for chapters where CarakaOnline was missing Sanskrit for verses that
+WisdomLib translates.
+
+```json
+{
+  "source": "niimh", "sthana": "Chikitsasthana", "sthana_number": 6, "chapter_number": 3,
+  "url": "https://niimh.nic.in/ebooks/ecaraka/?mod=read",
+  "verses": [
+    {"verse": 90, "sanskrit": "सन्निपातज्वरस्योर्ध्वं … ॥९०॥", "checked_against": [89, 103]}
+  ]
+}
+```
+
+`checked_against` lists the neighbouring verse numbers whose NIIMH Sanskrit was
+compared with CarakaOnline's and found to match (§6.4). NIIMH files have no
+transliteration and no English. The English for these verses is in WisdomLib.
+
+The 57 verses are in: Sutrasthana 27 (32, 277), Nidanasthana 1 (16–44),
+Chikitsasthana 3 (90–102), Chikitsasthana 26 (149–154, 252–253, 258–259),
+Kalpasthana 2 (11), Kalpasthana 11 (18–19).
+
+### 4.5 `manual_fixes.json`
+
+Holds decisions that code cannot make safely. `build` writes the items;
+a human fills `your_fix`; `apply` writes the answers into `data/raw/`.
+Answers survive every re-crawl, because they live here rather than in `data/raw/`.
+
+Current file: **20 items, all answered.** 10 are `uncertain_verse_number`,
+6 are `verse_number_correction` and 4 are `inferred_verse_number`. 2 were
+decided by the user. 18 were **proposed by Claude from evidence** (CarakaOnline
+English overlap, NIIMH Sanskrit, neighbouring numbers). They are marked "proposed by
+Claude — please confirm or change". Each item has `why`, `verse_before`,
+`text`, `verse_after`, `hint`/`evidence`, a `check_on` URL, and `match` (the
+website label plus opening text, used to find the entry again after a re-crawl).
+
+Decisions given by the user:
+- Kalpasthana 12 WisdomLib "108" → **106-107**
+- Indriyasthana 1 WisdomLib "27" → **26**
+- Chikitsasthana 14 CarakaOnline "95-96" → **95**, and "102" → **96-102** (by the Sanskrit numbers)
+
+---
+
+## 5. Pipeline and run order
+
+```bash
+# one-time setup (Python 3.12 — the code uses `X | None` type syntax)
+uv venv --python 3.12 .venv
+uv pip install --python .venv/bin/python -r scrapers/requirements.txt
+
+cd scrapers
+../.venv/bin/scrapy crawl wisdomlib            # ~150 pages, ~10 min
+../.venv/bin/scrapy crawl carakaonline         # 120 chapters via api.php
+../.venv/bin/python resolve_uncertain_verses.py
+../.venv/bin/python fill_from_niimh.py
+../.venv/bin/python manual_review.py build
+../.venv/bin/python manual_review.py apply
+../.venv/bin/python verify_scrape.py           # exit 1 if any check fails
+../.venv/bin/python verify_sanskrit_niimh.py   # optional spot-check, --sample N --seed S
+cd .. && .venv/bin/python -m pytest tests
+```
+
+**The order matters.** Each step reads what the one before it wrote. Every step
+is safe to re-run. A crawl rewrites `data/raw/<source>/`, so after a crawl run
+all the steps that follow it again.
+
+Rebuilding from the HTTP cache while developing a parser (no requests to the site):
+
+```bash
+../.venv/bin/scrapy crawl carakaonline -s HTTPCACHE_ENABLED=1 \
+    -s HTTPCACHE_IGNORE_MISSING=1 -s DOWNLOAD_DELAY=0 -s AUTOTHROTTLE_ENABLED=0
+```
+
+Write these flags out in full. zsh does not word-split a `$VAR` holding
+them, so putting them in a variable silently runs the slow crawl.
+
+| Step | File | Reads | Writes |
+|---|---|---|---|
+| Crawl English | `charaka_scraper/spiders/wisdomlib_spider.py` | wisdomlib.org | `data/raw/wisdomlib/` |
+| Crawl Sanskrit + English | `charaka_scraper/spiders/carakaonline_spider.py` | carakasamhitaonline.com API | `data/raw/carakaonline/` |
+| Item pipelines | `charaka_scraper/pipelines.py` | items | Clean → Validate → Save. Joins WisdomLib multi-page chapters at close. |
+| Settle doubtful English numbers | `resolve_uncertain_verses.py` | both raw sources | WisdomLib in place, `reports/verse_resolution.json` |
+| NIIMH fill + settle | `fill_from_niimh.py` | both raw sources, NIIMH | `data/raw/niimh/`, CarakaOnline numbers in place, `reports/niimh_fill.json` |
+| Human decisions | `manual_review.py build/apply` | raw + reports | `manual_review/manual_fixes.json`; answers into raw |
+| Checklist | `verify_scrape.py` | raw | `reports/scraping_report.json` |
+| Sanskrit spot-check | `verify_sanskrit_niimh.py` | CarakaOnline + NIIMH | `reports/sanskrit_verification.json` |
+
+Library notes: Scrapy 2.19 needs `async def start()`, because the old `start_requests` is
+ignored. `indic-transliteration` converts NIIMH's text to Devanagari.
+
+---
+
+## 6. How each part works, and every problem handled
+
+### 6.1 WisdomLib spider
+
+1. **Table of contents.** The book index is one flat list: a sthana heading, then its
+   chapters, eight times. The spider tracks the current sthana while it walks the
+   list. Titles look like `Chapter 27a - The group of awned cereals`, so a chapter
+   is identified by its number plus an optional part letter.
+2. **A chapter missing from the index.** Siddhisthana 1 (`doc1083077`) is not
+   listed, and its page names Kalpasthana as its parent. It is requested
+   explicitly (`UNLISTED_CHAPTERS`).
+3. **Verse markers at the start of paragraphs.** These are inconsistent:
+   `1.`, `1.We`, `1, We`, `4-5.`, `8-14½.`, `8-(10).`, and
+   `1 We shall now expound` with no punctuation (`VERSE_MARKER_RE`,
+   `VERSE_OPENER_RE`).
+4. **Numbered lists inside a verse.** "31 Metallic taste, 32 Fetor oris…" (Sutrasthana 20)
+   is a list item, not verse 31. `_continues_a_list` treats a paragraph as a list
+   item when the next two numbers follow closely in its text and the paragraph
+   before ended the list so far.
+5. **Section labels.** A paragraph that is fully in brackets, like `[Cf. Previous chapter]`,
+   is a label, not a verse.
+6. **Verse-label typos on the website.** These are handled by
+   [verse_numbers.py](scrapers/charaka_scraper/verse_numbers.py) `normalise_labels`
+   in three passes:
+   - **Pass 1, each label on its own.** Lost separators: `1734731` → 173 (recovered
+     from its neighbours). A garbled half: `85-851` → 85–85½. Ranges running past
+     the next verse: `150-551` → 150–151. Backward ranges: the first verse is kept.
+     Abbreviated ranges: `135-36` → 135–136. Part numbers: `3-1`, `84-22`.
+   - **Pass 2, colophons.** Closing lines ("Thus, in the Section on…", "Thus ends the
+     tetrad…", "In the treatise compiled by Agnivesha … ends", and the OCR slip
+     "Thug") are marked `is_colophon`. They carry the chapter number and are
+     left out of the verse sequence.
+   - **Pass 3, single outliers.** Take "39, 49, 41": the 49 is fixed only
+     when exactly one reading leaves the run in order. If both readings fit, the
+     label is ambiguous, so it is flagged `verse_uncertain` rather than guessed.
+   - Every change keeps `source_label` and a `label_note`. **69 labels were repaired.**
+7. **Chapters on several pages** ([merge_parts.py](scrapers/charaka_scraper/merge_parts.py)).
+   These are joined into one file per chapter, in two ways:
+   - **Quarters** (Chikitsasthana 1 and 2, 4 pages each): each page restarts at
+     verse 1. The pages are kept in order and every verse gets `pada` 1–4.
+   - **One numbering over several pages** (Sutrasthana 27 has 13 pages,
+     Sutrasthana 30 has 2, Kalpasthana 1 has 2, Kalpasthana 12 has 3). Verses are
+     sorted by number and colophons go last. Kalpasthana 1 prints verses 1–2 on
+     its second page.
+   - The two cases are told apart automatically: pages that share more than 20% of their
+     verse numbers are quarters.
+   - Every verse keeps the `page` it came from, and the file lists `pages`.
+
+### 6.2 CarakaOnline spider
+
+The site is a MediaWiki, so the spider uses the API rather than the rendered HTML.
+`Adhyaya(chapters)` is the index of all 120 chapters. On each chapter page, the
+section "Sanskrit text, transliteration and English translation" repeats this
+pattern: a collapsible block of Devanagari (with the IAST hidden inside it),
+then the English paragraph or paragraphs.
+
+Problems handled, in processing order:
+
+1. **Loose layout.** Chapters nest the content differently, and one of them
+   (Sutrasthana 11) wrongly nests several shloka blocks inside another. The spider
+   walks headings h1–h6, paragraphs, tables, lists and bare-text divs in document
+   order, and **classifies each paragraph by its script** (more Devanagari than
+   Latin means Sanskrit), not by its position.
+2. **Several shlokas in one `<p>`** are split at `<br>`.
+3. **Positional pairing.** Each Sanskrit block is paired with the English that
+   follows it. The pairing goes by position, not number, because some blocks have
+   no number and unnumbered English paragraphs can come before the numbered one.
+4. **English verse markers** at the end of a paragraph: `[6-7]`, `(1-2)`,
+   `||38||`, `[12.1]` (→ verse 12 part 1), with an optional trailing `.`. There is
+   also the nested footnote `[7[2]]` in Indriyasthana 1, which means verse 7 plus
+   footnote 2. At first this looked like an unclosed bracket.
+5. **Sanskrit verse markers** `||६||` / `॥६॥` / `||१२-१४||`, and in prose chapters
+   `(२);` or `(१)|४३|` (Sutrasthana 26).
+6. **Quarters** (Chikitsasthana 1 and 2). A heading like `Part- I: Abhayamalakiya
+   Rasayana Pada` or `IV - … Vajikarana pada` sets `pada`. The Roman numeral must
+   come first and "pada" must be a separate word, so "Shlipada" is not a quarter.
+   `parse_labels` (pass 1 only) is used here, because the ordering passes
+   would wrongly "repair" a numbering that restarts at 1.
+7. **Missing numbers** are inferred from the neighbours in the same quarter
+   (`verse_inferred`). All of these were later settled by NIIMH or by hand; 0 remain.
+8. **English range vs Sanskrit numbers** (`_cover_printed_verses`). When the
+   Sanskrit prints `||70||…||72||` but the English says `[68-72]`, the range
+   follows the Sanskrit. It widens only for a clean, in-order run and
+   narrows only if the dropped verses are printed elsewhere. The English's
+   range is kept in `english_marked`, and 187 entries carry a `range_note`.
+9. **Sanskrit blocks with no English after them** (`_fold_untranslated_blocks`).
+   Such a block is folded into its neighbour when its verses are already covered,
+   when it is adjacent to one, or when it is a summary block plus a closing line.
+10. **Prose segments** are numbered from their `(N)` markers (`_number_prose_segments`).
+11. **A verse split across two blocks** is joined (`_join_split_verses`).
+12. **Colophons.** `इत्यग्निवेशकृते तन्त्रे…` closes a chapter or quarter, and a
+    closing line with an ordinal (`इति … द्वितीयः॥२॥`) closes a section. Both
+    are marked `is_colophon`. So is English "Thus ends … chapter" when there is no Sanskrit.
+    An ordinary verse that merely starts with "इति" (for example `इत्यग्निवेशवचः
+    श्रुत्वा`) is **not** marked.
+13. **Chapter heading inside the first block** (`सूत्रस्थानम् - १. …ध्यायः`)
+    is recognised and not treated as a verse.
+
+**Result:** no Sanskrit is attached to two entries (265 such cases before the
+fixes), no verse number repeats in a chapter, and ~51,000 words of English
+that were missing or attached to the wrong verse were recovered.
+
+### 6.3 `resolve_uncertain_verses.py`: settling doubtful WisdomLib numbers
+
+CarakaOnline is an independent translation with its own numbering. For each
+`verse_uncertain` WisdomLib verse, the script looks in the **same chapter and
+quarter** for the CarakaOnline passage with the most content words in common.
+Content words are words of 4 letters or more, minus stopwords. The match must
+score ≥ 0.35 and lead the runner-up by ≥ 0.12.
+
+- The match is used only when it **fits the gap between the neighbours**, which
+  is checked first, or when it confirms the verse's own label.
+- The first version of this rule order made wrong fixes, like "123-129". The
+  order was changed and those files were restored.
+- `_reflag` then blames the unconfirmed side of any backward step.
+- Anything weaker stays uncertain and goes to `manual_fixes.json`.
+
+### 6.4 `fill_from_niimh.py`: Sanskrit gaps and guessed numbers
+
+- **NIIMH quirks.** The page shows Devanagari rendered in the browser from
+  ITRANS words hidden in `<div id="sloka_trans_N">`. The ITRANS is a
+  site-specific dialect, mapped to standard ITRANS by `NIIMH_TO_ITRANS`:
+  `~g→~N`, `~j→~n`, `RU→R^I`, `Ru→R^i`, `~a→.a`, `C→Ch`. The script then
+  transliterates it with `indic_transliteration`.
+- **Chapter ids are numbered across the whole book**, not restarting in each
+  sthana, and quarters are listed as `1/1.`, `1/2.`. An early version silently
+  read chapter 1 for everything. Ids are now looked up from the chapter
+  dropdown (`CHAPTER_OPTION_RE`). The text is fetched in passages
+  (*adhikarana*) for each chapter.
+- **Splitting verses.** Verses are split at `॥N॥`. Consecutive passages are joined, so a
+  verse that crosses a passage boundary stays whole.
+- **Pass 1 settles guessed numbers.** A CarakaOnline entry with a guessed number
+  takes the number NIIMH gives to the same Sanskrit. 10 entries now have
+  `number_source: "niimh"`.
+- **Pass 2 fills gaps.** It finds verses that WisdomLib translates but
+  CarakaOnline has no Sanskrit for. Before filling a run of such verses, it
+  checks the **anchor verses on either side**. Is NIIMH's verse N the same text as
+  CarakaOnline's verse N? That proves the two editions number the stretch alike.
+  An anchor matches when **coverage ≥ 0.85** or when the two texts **share an
+  unbroken stretch of ≥ 20 Devanagari letters**. Unrelated verses never share
+  more than about 7. The stretch test was added because coverage alone could not
+  tell a half-verse from an unrelated verse. A run with no matching anchor is
+  skipped and reported.
+- **`difflib` must run with `autojunk=False` on Devanagari.** With the default
+  setting, common letters are treated as junk and similarity is badly
+  under-reported. This caused false "mismatch" alarms early on.
+- `_flag_beyond_chapter_end` reports WisdomLib verses numbered past NIIMH's last
+  verse: Indriyasthana 1 "27" (NIIMH ends at 26) and Kalpasthana 12 "108" (NIIMH
+  ends at 107). The user settled both in `manual_fixes.json`.
+- `_number_parts`: entries that end up sharing a verse number become parts of that verse.
+- NIIMH pages are cached in `scrapers/.scrapy/niimh_cache`, so a re-run makes no requests.
+
+### 6.5 `manual_review.py`
+
+`build` collects every decision that code could not make:
+
+| Item type | When it is raised |
+|---|---|
+| `uncertain_verse_number` | still `verse_uncertain` |
+| `inferred_verse_number` | still `verse_inferred` |
+| `missing_sanskrit` | verse has no Sanskrit anywhere (not for notes or colophons) |
+| `missing_english` | Sanskrit with no English (not for colophons) |
+| `sanskrit_gap` | a run NIIMH could not fill safely |
+| `verse_number_correction` | a number shown to be wrong (for example, past NIIMH's chapter end) |
+
+`build` keeps answered items, with `proposed_by`, `evidence` and `decided_by`.
+`apply` accepts `verse_start` / `verse_end` / `verse_part`, and `not_a_verse`,
+which sets `is_heading`. It re-numbers parts in CarakaOnline chapters, and writes
+`sanskrit_gap` answers to `data/raw/manual/`. That folder is not present now,
+because no such answers are pending.
+
+### 6.6 Verification (`verify_scrape.py`)
+
+These checks run on each source:
+
+- 8 sthanas are present, with 120 chapters and the correct count per sthana
+- there is one file per chapter
+- no chapter is empty
+- every entry has text (2 untranslated CarakaOnline closing lines are allowed)
+- every entry has a number, and every number is a valid range
+- numbers never go backwards unless flagged (checked per quarter)
+- CarakaOnline has Sanskrit on ≥ 90% of entries: it has **99.7%**, 5,067 of 5,084
+- no Sanskrit is attached to two entries
+- no verse number repeats in a chapter (colophons, inferred numbers, notes and headings excepted)
+- all Devanagari is NFC
+- there are no HTML artifacts
+- the total word count is between 300,000 and 600,000
+
+These checks look across sources:
+
+- both sources record the same chapters as quarters
+- NIIMH fills only real gaps
+- NIIMH Sanskrit agrees with the neighbouring verses and is Devanagari
+- Sanskrit added by hand is Devanagari
+
+`verify_sanskrit_niimh.py` compares a random sample of CarakaOnline shlokas with
+NIIMH, letter by letter, and flags anything under 98%. It understands quarters.
+**It reports; it does not decide.** Different recensions of the Sanskrit
+can differ legitimately. The latest run matched 20 out of 20. An earlier focused run
+on quarter chapters matched 8 out of 8 at 100%.
+
+### 6.7 Tests (`tests/`, 68 passing)
+
+| File | What it tests |
+|---|---|
+| `test_verse_numbers.py` | Label parsing, glued numbers, colophons, outlier repair and ambiguity |
+| `test_carakaonline_pairing.py` | Sanskrit/English pairing, markers, quarters, folding, nested footnotes |
+| `test_merge_parts.py` | Joining multi-page chapters: quarters vs shared numbering |
+| `test_resolve_uncertain.py` | Rule order for settling uncertain numbers |
+| `test_fill_from_niimh.py` | Anchor checks, splitting verses, numbering parts |
+| `test_manual_review.py` | build/apply round trip; answers survive a rebuild |
+| `test_wisdomlib_lists.py` | Numbered lists are not mistaken for verses |
+
+---
+
+## 7. Final numbers
+
+| Source | Files | Entries | English words | Sanskrit |
+|---|---|---|---|---|
+| WisdomLib | 120 | 7,997 (139 colophons) | 375,489 | — |
+| CarakaOnline | 120 | 5,084 (75 colophons) | 369,776 | on 5,067 entries (99.7%) |
+| NIIMH | 6 | 57 verses | — | 57 |
+
+Coverage by distinct verse number, across all 120 chapters and counting quarters separately:
+
+| | Verses |
+|---|---|
+| Verse numbers with English in either source | **9,537** |
+| … English in **both** sources | 9,066 |
+| … English only in CarakaOnline | 416 |
+| … English only in WisdomLib | 55 |
+| … with Sanskrit (CarakaOnline or NIIMH) | **9,537 (all)** |
+
+Entry sizes (English words per entry):
+
+| | median | 90th pct | 99th pct | max |
+|---|---|---|---|---|
+| WisdomLib | 35 | 88 | 200 | 525 |
+| CarakaOnline | 45 | 151 | 378 | 2,284 |
+
+26 CarakaOnline entries and 1 WisdomLib entry exceed 500 words. They are
+long prose passages. Chunking must split them.
+
+Verses per entry: WisdomLib median 1 (max 13), CarakaOnline median 1 (max 33).
+
+---
+
+## 8. Numbering agreement between the sources (important for Phase 2)
+
+The two English translations follow slightly different editions. To measure
+this, each WisdomLib verse was matched to the CarakaOnline passage with the most
+content words in common. Only clear winners counted: score ≥ 0.45 and a lead
+of ≥ 0.15. On those 2,090 clear matches, **95% have the same verse number in both
+sources.** Most of the other 5% are matching noise. A few chapters really are
+numbered differently:
+
+- **Nidanasthana 1.** CarakaOnline numbers the prose 1–14, with parts
+  12.1–12.5. WisdomLib and NIIMH number it 1–44, so NIIMH filled verses 16–44.
+- **Sharirasthana 6.** CarakaOnline ends at 31–34, WisdomLib at 30.
+- There are small ±1 shifts in a few long chapters, such as Chikitsasthana 3, 26 and 30.
+
+So in Phase 2, **joining by verse number is right for about 95% of the text.
+It must be checked by text similarity for each chapter**, and chunks of a few
+verses absorb small shifts. Where they disagree, **CarakaOnline's numbering
+wins**, because it matches the printed Sanskrit and NIIMH (plan §4.2.3).
+
+---
+
+## 9. Known limits and open items
+
+1. **18 manual answers proposed by Claude** need a human to confirm them
+   (`manual_fixes.json`, marked "proposed by Claude").
+2. **5 verse numbers have no text in any source.** Both editions skip these
+   numbers. This is most likely a numbering gap, not missing text.
+3. **Translation accuracy is not verified.** The checks confirm the text is
+   complete and attached to the right verse, not that the translation is correct.
+   That needs an Ayurveda expert.
+4. **No commentary** (Chakrapani or CarakaOnline's modern commentary) was collected.
+5. **82 CarakaOnline entries have no IAST transliteration**, and the NIIMH
+   verses have none either. It can be generated from the Devanagari with
+   `indic_transliteration` if it is needed.
+6. **Sanskrit verse markers are mixed.** 4,663 entries use `||N||` and 287 use `॥N॥`.
+   Standardise them in Phase 2.
+7. **Sutrasthana 27 in WisdomLib** is assembled from 13 pages, so its `page`
+   field is useful for citing the page.
+
+---
+
+## 10. Gotchas for whoever continues
+
+- Use the project venv with **Python 3.12**. The system `python3` is older and fails on
+  the `str | None` type syntax.
+- **Never compare verse ranges for equality across the sources.** Always use overlap,
+  within the same chapter **and the same `pada`**.
+- Leave out entries with `is_colophon`, `is_note` or `is_heading` when counting or
+  chunking verses. A colophon's number is the chapter number.
+- `data/raw/` is **source-faithful**: each file reflects one website plus the
+  documented repairs. Do the merging and restructuring in `data/processed/`
+  (Phase 2), never by editing `data/raw/` by hand. Any hand decision
+  belongs in `manual_fixes.json`.
+- A re-crawl rewrites `data/raw/<source>/`. After one, always run the full order in §5.
