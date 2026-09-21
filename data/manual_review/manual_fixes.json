@@ -6,6 +6,7 @@
     "uncertain_verse_number / inferred_verse_number: set verse_start and verse_end (same number for a single verse). To keep the current number, copy it in.",
     "missing_sanskrit: paste the Devanagari into 'sanskrit' (NIIMH e-Caraka is a good source), or set 'not_available' to true if no edition has it.",
     "missing_english: paste a translation into 'english', or set 'not_available' to true.",
+    "For the verse-number types you may also give 'verse_part' (verse 21, part 1), or set 'not_a_verse' to true for a heading that is not a verse at all.",
     "verse_number_correction: a number that looked fine but is wrong against the Sanskrit; 'your_fix' holds the corrected number (items marked 'proposed_by' were filled in for you to check).",
     "sanskrit_gap: WisdomLib translates these verses but no source has their Sanskrit (the editions number this stretch differently). Paste the Devanagari into 'sanskrit' and the verse numbers it covers into 'verse_start'/'verse_end', or set 'not_available' to true.",
     "Your answers are kept when this file is rebuilt, and 'apply' can be re-run after any crawl."
@@ -13,7 +14,7 @@
   "summary": {
     "uncertain_verse_number": 10,
     "inferred_verse_number": 4,
-    "verse_number_correction": 4
+    "verse_number_correction": 6
   },
   "items": [
     {
@@ -38,9 +39,11 @@
         "text_starts": "The oil prepared of the paste of sprouts, roots and bark of white Indian oleande"
       },
       "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
+        "verse_start": 106,
+        "verse_end": 107
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "Same passage as CarakaOnline 106-107: oil of white oleander (śvēta karavīra), kurchi, embelia, costus, mudar root"
     },
     {
       "id": "002",
@@ -64,9 +67,11 @@
         "text_starts": "There are three kinds of vomiting [chardi] each of which is caused by a single m"
       },
       "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
+        "verse_start": 6,
+        "verse_end": 6
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "Same as CarakaOnline 6: \"Chhardi is of five types; three caused by one dosha each…\"; WisdomLib has no 6"
     },
     {
       "id": "003",
@@ -90,9 +95,11 @@
         "text_starts": "Of these four kinds of proto-elemental combinations born of father, mother and p"
       },
       "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
+        "verse_start": 27,
+        "verse_end": 27
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "Second half of CarakaOnline 26-27 (\"Out of these factors … past deeds\"); the website number is right"
     },
     {
       "id": "004",
@@ -116,9 +123,11 @@
         "text_starts": "shall here prescribe the line of treatment to be followed in the case of both th"
       },
       "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
+        "verse_start": 27,
+        "verse_end": 27
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "Same as CarakaOnline 27: \"Now we shall expound the specific therapeutic courses…\""
     },
     {
       "id": "005",
@@ -142,9 +151,11 @@
         "text_starts": "The scores, the monads[?], the three triads, the eight dyads, the ten tetrads, t"
       },
       "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
+        "verse_start": 8,
+        "verse_end": 9
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "The chapter summary = CarakaOnline 8-9 (\"Summing up the contents…\")"
     },
     {
       "id": "006",
@@ -168,9 +179,11 @@
         "text_starts": "the difference between the wise and the ignorant man; what is wholesome for both"
       },
       "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
+        "verse_start": 48,
+        "verse_end": 48
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "Last line of the summary after 45, 46, 47 (CarakaOnline 45-48); NIIMH ends at 48"
     },
     {
       "id": "007",
@@ -194,9 +207,12 @@
         "text_starts": "The worshipful Atreya answered him, \"O Agnivesha! the deterioration affecting th"
       },
       "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
+        "verse_start": 20,
+        "verse_end": 20,
+        "verse_part": 1
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "A 9 typed for a 0: sits between 19 and 20-2 (confirmed by CarakaOnline 19-20)"
     },
     {
       "id": "008",
@@ -220,9 +236,11 @@
         "text_starts": "It is then that the seasons change adversely for these people, from whom the law"
       },
       "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
+        "verse_start": 20,
+        "verse_end": 20
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "A 9 typed for a 0: after 20-2 and before 21, WisdomLib writes a verse's parts, then the verse"
     },
     {
       "id": "009",
@@ -246,9 +264,11 @@
       "english": "The clinical features of eka kushtha are as follows:\nNature - resembles scales of fish\nLocation - Extensive",
       "sanskrit": "अस्वेदनं महावास्तु यन्मत्स्यशकलोपमम्|\nतदेककुष्ठ",
       "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
+        "verse_start": 21,
+        "verse_end": 21
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "\"…मत्स्यशकलोपमम्… तदेककुष्ठ\" is in NIIMH verse 21; first half of 21 (charmakhya is the second)"
     },
     {
       "id": "010",
@@ -272,9 +292,11 @@
       "english": "The clinical features of are as follows:\nColor - It is blackish brown\nNature - Rough similar to scar tissue and hard to touch\nTouch similar to the granulation process in wound.",
       "sanskrit": "श्यावं किणखरस्पर्शं परुषं किटिभं स्मृतम्|",
       "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
+        "verse_start": 22,
+        "verse_end": 22
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "\"श्यावं किणखरस्पर्शं…\" is in NIIMH verse 22; first half of 22 (vaipadika is the second)"
     },
     {
       "id": "011",
@@ -298,9 +320,11 @@
       "english": "Gentle look, serious, unassailable, unwrathful, having no desire for sleep and food, with decreased sweat, urine, stool and flatus, auspicious smell and face like blossomed lotus flower- are the characters of unmada caused due to affliction by gods.",
       "sanskrit": "तद्यथा-\nसौम्यदृष्टिं गम्भीरमधृष्यमकोपनमस्वप्नभोजनाभिलाषिणमल्पस्वेदमूत्रपुरीषवातं शुभगन्धंफुल्लपद्मवदनमिति देवोन्मत्तं विद्यात्;",
       "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
+        "verse_start": 20,
+        "verse_end": 20
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "First of the eight types of insanity in prose verse 20 (the other seven are 20-1 … 20-7)"
     },
     {
       "id": "012",
@@ -325,8 +349,11 @@
       "sanskrit": "दशप्राणायतनीयाध्यायोपक्रमः",
       "your_fix": {
         "verse_start": null,
-        "verse_end": null
-      }
+        "verse_end": null,
+        "not_a_verse": true
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "\"दशप्राणायतनीयाध्यायोपक्रमः\" = \"the chapter on the ten seats of life begins\": a heading, not a verse"
     },
     {
       "id": "013",
@@ -480,6 +507,56 @@
       "your_fix": {
         "verse_start": 24,
         "verse_end": 25
+      }
+    },
+    {
+      "id": "019",
+      "type": "verse_number_correction",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/chikitsasthana_ch07.json",
+      "chapter": "Chikitsasthana 7",
+      "website_label": "135",
+      "current": {
+        "verse_start": 135,
+        "verse_end": 135
+      },
+      "why": "numbered 135 between 102-104 and 106-107",
+      "text": "The oil, prepared of white-flowered leadwort and embelia in the juice of the white Indian oleander and cow's urine, is recommended by physicans as a cure for dermatosis [kushtha]. Thus has been described 'The compound white Indian Oleander Oil'.",
+      "evidence": "Same as CarakaOnline 105: oil with the juice of white oleander and cow's urine",
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083036.html",
+      "match": {
+        "label": "135",
+        "text_starts": "The oil, prepared of white-flowered leadwort and embelia in the juice of the whi"
+      },
+      "your_fix": {
+        "verse_start": 105,
+        "verse_end": 105
+      }
+    },
+    {
+      "id": "020",
+      "type": "verse_number_correction",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/sharirasthana_ch02.json",
+      "chapter": "Sharirasthana 2",
+      "website_label": "28",
+      "current": {
+        "verse_start": 28,
+        "verse_end": 28
+      },
+      "why": "numbered 28 between 25 and 27",
+      "text": "The fetus is composed of the four proto-elements derived from four sources viz., the father and the mother, the food taken by the mother during the fetal life and one's own past actions. All these exist in every one's body.",
+      "evidence": "First half of CarakaOnline 26-27: \"Foetus is made up of four sets of four mahabhutas…\"",
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083003.html",
+      "match": {
+        "label": "28",
+        "text_starts": "The fetus is composed of the four proto-elements derived from four sources viz.,"
+      },
+      "your_fix": {
+        "verse_start": 26,
+        "verse_end": 26
       }
     }
   ]

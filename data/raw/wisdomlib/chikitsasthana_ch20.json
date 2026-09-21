@@ -58,16 +58,18 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "9",
+      "verse_number": "6",
       "text": "There are three kinds of vomiting [chardi] each of which is caused by a single morbid humor; a fourth kind caused by the three morbid humors combined, and a fifth that results from contact with unpleasant sense-objects. Their premonitory symptoms are twisting in the stomach, excessive salivation and disgust for food.",
       "section": "Five varieties",
-      "verse_start": 9,
-      "verse_end": 9,
+      "verse_start": 6,
+      "verse_end": 6,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "9",
-      "label_note": "number out of sequence on the website; its neighbour is confirmed by CarakaSamhitaOnline, so this one is the typo"
+      "label_note": "fixed by hand (manual_fixes.json item 002)",
+      "verse_inferred": false,
+      "number_source": "manual"
     },
     {
       "verse_number": "7-9",

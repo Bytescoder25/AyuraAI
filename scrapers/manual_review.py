@@ -17,6 +17,10 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from fill_from_niimh import _number_parts  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 REVIEW_FILE = ROOT / "data" / "manual_review" / "manual_fixes.json"
@@ -32,6 +36,8 @@ INSTRUCTIONS = [
     "missing_sanskrit: paste the Devanagari into 'sanskrit' (NIIMH e-Caraka is a good source), "
     "or set 'not_available' to true if no edition has it.",
     "missing_english: paste a translation into 'english', or set 'not_available' to true.",
+    "For the verse-number types you may also give 'verse_part' (verse 21, part 1), or set "
+    "'not_a_verse' to true for a heading that is not a verse at all.",
     "verse_number_correction: a number that looked fine but is wrong against the Sanskrit; "
     "'your_fix' holds the corrected number (items marked 'proposed_by' were filled in for you to check).",
     "sanskrit_gap: WisdomLib translates these verses but no source has their Sanskrit (the "
@@ -309,15 +315,25 @@ def apply() -> int:
             continue
 
         if item["type"] in ("uncertain_verse_number", "inferred_verse_number", "verse_number_correction"):
+            if fix.get("not_a_verse"):
+                # A heading such as "दशप्राणायतनीयाध्यायोपक्रमः" ("the chapter ... begins").
+                entry["is_heading"] = True
+                entry["verse_uncertain"] = entry["verse_inferred"] = False
+                entry["label_note"] = f"not a verse, marked by hand (manual_fixes.json item {item['id']})"
+                applied += 1
+                continue
             start = fix["verse_start"]
             end = fix["verse_end"] if fix["verse_end"] is not None else start
             if start is None:  # only the end filled in: not answered yet
                 waiting += 1
                 continue
+            part = fix.get("verse_part")
             entry.setdefault("source_label", entry.get(label_field))
-            entry["verse_start"], entry["verse_end"] = start, end
-            entry[label_field] = str(start) if start == end else f"{start}-{end}"
+            entry["verse_start"], entry["verse_end"], entry["verse_part"] = start, end, part
+            label = str(start) if start == end else f"{start}-{end}"
+            entry[label_field] = f"{label}-{part}" if part else label
             entry["verse_uncertain"] = entry["verse_inferred"] = False
+            entry["number_source"] = "manual"
             entry["label_note"] = f"fixed by hand (manual_fixes.json item {item['id']})"
         elif item["type"] == "missing_sanskrit" and fix.get("sanskrit"):
             entry["sanskrit"] = fix["sanskrit"].strip()
@@ -330,6 +346,9 @@ def apply() -> int:
         applied += 1
 
     for relative, chapter in chapters.items():
+        if "shlokas" in chapter:
+            # A number set by hand can meet another entry's: pieces of one verse.
+            _number_parts(chapter)
         (ROOT / relative).write_text(json.dumps(chapter, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # Sanskrit supplied by hand lives in its own folder, rebuilt from the answers.

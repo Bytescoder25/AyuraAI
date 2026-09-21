@@ -471,16 +471,18 @@
       "verse_confirmed": true
     },
     {
-      "verse_number": "24-27",
+      "verse_number": "27",
       "text": "shall here prescribe the line of treatment to be followed in the case of both these abnormalities. As regards the first, the use of ghees, milks and embryonic foods such as eggs, which have been medicated with life-promoting, roborant, sweet and Vata-curative drugs will stimulate the growth of the fetus; similarly, the sumptuous use of dishes cooked in the ghees etc., prepared in this manner, v. ill ensure adequate nourishment. This should be supplemented by walking and carriage exercise, by a rub-down and by the inducing of pendiculation",
       "section": "The Nature of elephantine gestation",
-      "verse_start": 24,
+      "verse_start": 27,
       "verse_end": 27,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "24-27",
-      "label_note": "number out of sequence on the website; its neighbour is confirmed by CarakaSamhitaOnline, so this one is the typo"
+      "label_note": "fixed by hand (manual_fixes.json item 004)",
+      "verse_inferred": false,
+      "number_source": "manual"
     },
     {
       "verse_number": "28",

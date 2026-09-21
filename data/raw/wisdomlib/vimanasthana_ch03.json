@@ -228,16 +228,18 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "29-1",
+      "verse_number": "20-1",
       "text": "The worshipful Atreya answered him, \"O Agnivesha! the deterioration affecting the wind, etc., has its origin in transgression, or, in the alternative, in unrighteous deeds performed in a former existence; of both, the source is volitional transgression alone.",
       "section": "Causes for the Vitiation of wind etc.",
-      "verse_start": 29,
-      "verse_end": 29,
+      "verse_start": 20,
+      "verse_end": 20,
       "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "29-1",
-      "label_note": "number out of sequence on the website; its neighbour is confirmed by CarakaSamhitaOnline, so this one is the typo"
+      "label_note": "fixed by hand (manual_fixes.json item 007)",
+      "verse_inferred": false,
+      "number_source": "manual"
     },
     {
       "verse_number": "20-2",
@@ -253,16 +255,18 @@
       "verse_confirmed": true
     },
     {
-      "verse_number": "29",
+      "verse_number": "20",
       "text": "It is then that the seasons change adversely for these people, from whom the law has receded, whose actions have become unlawful and who are forsaken of the gods. On account of this, the heaven? do not rain in reason, or never at all, or abnormally the winds do not blow rightly; the earth is afflicted, the waters dry up, the herbs lose their true properties and suffer deterioration. In consequence, due people perish as the result of infectious contact or ingestion.",
       "section": "Causes for the Vitiation of wind etc.",
-      "verse_start": 29,
-      "verse_end": 29,
+      "verse_start": 20,
+      "verse_end": 20,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "29",
-      "label_note": "number out of sequence on the website; its neighbour is confirmed by CarakaSamhitaOnline, so this one is the typo"
+      "label_note": "fixed by hand (manual_fixes.json item 008)",
+      "verse_inferred": false,
+      "number_source": "manual"
     },
     {
       "verse_number": "21",

@@ -778,26 +778,32 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "135",
+      "verse_number": "105",
       "text": "The oil, prepared of white-flowered leadwort and embelia in the juice of the white Indian oleander and cow's urine, is recommended by physicans as a cure for dermatosis [kushtha]. Thus has been described 'The compound white Indian Oleander Oil'.",
       "section": "Some Specific Recipes",
-      "verse_start": 135,
-      "verse_end": 135,
+      "verse_start": 105,
+      "verse_end": 105,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "135",
+      "verse_inferred": false,
+      "number_source": "manual",
+      "label_note": "fixed by hand (manual_fixes.json item 019)"
     },
     {
-      "verse_number": "103-107",
+      "verse_number": "106-107",
       "text": "The oil prepared of the paste of sprouts, roots and bark of white Indian oleander, kurchi-bark, embelia, costus, roots of mudar, rape seeds, bark of drumstick, kurroa, the paste being one fourth of the quantity of oil, and cow's urine being four times the quantity of the oil-this oil, when used as inunction, is curative of dermatosis and pruritus. Thus has been described 'The compound white Indian Oleander sprouts Oil'.",
       "section": "Some Specific Recipes",
-      "verse_start": 103,
+      "verse_start": 106,
       "verse_end": 107,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "103-107",
-      "label_note": "number goes backwards on the website and could not be repaired from this source"
+      "label_note": "fixed by hand (manual_fixes.json item 001)",
+      "verse_inferred": false,
+      "number_source": "manual"
     },
     {
       "verse_number": "108-110",

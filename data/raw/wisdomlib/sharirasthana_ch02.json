@@ -218,14 +218,18 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "28",
+      "verse_number": "26",
       "text": "The fetus is composed of the four proto-elements derived from four sources viz., the father and the mother, the food taken by the mother during the fetal life and one's own past actions. All these exist in every one's body.",
       "section": "Resemblance of the child to the Father",
-      "verse_start": 28,
-      "verse_end": 28,
+      "verse_start": 26,
+      "verse_end": 26,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "28",
+      "verse_inferred": false,
+      "number_source": "manual",
+      "label_note": "fixed by hand (manual_fixes.json item 020)"
     },
     {
       "verse_number": "27",
@@ -235,9 +239,11 @@
       "verse_end": 27,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "27",
-      "label_note": "number goes backwards on the website and could not be repaired from this source"
+      "label_note": "fixed by hand (manual_fixes.json item 003)",
+      "verse_inferred": false,
+      "number_source": "manual"
     },
     {
       "verse_number": "28",

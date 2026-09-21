@@ -832,11 +832,12 @@
       "verse_end": 107,
       "verse_part": null,
       "source_label": "108-107",
-      "label_note": "fixed by hand (manual_fixes.json item 004)",
+      "label_note": "fixed by hand (manual_fixes.json item 014)",
       "is_colophon": false,
       "verse_uncertain": false,
       "page": "a",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "number_source": "manual"
     },
     {
       "verse_number": "12",

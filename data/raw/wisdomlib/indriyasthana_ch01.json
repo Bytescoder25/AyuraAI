@@ -238,7 +238,8 @@
       "verse_uncertain": false,
       "source_label": "22",
       "verse_inferred": false,
-      "label_note": "fixed by hand (manual_fixes.json item 015)"
+      "label_note": "fixed by hand (manual_fixes.json item 015)",
+      "number_source": "manual"
     },
     {
       "verse_number": "22",
@@ -251,7 +252,8 @@
       "verse_uncertain": false,
       "source_label": "23",
       "verse_inferred": false,
-      "label_note": "fixed by hand (manual_fixes.json item 016)"
+      "label_note": "fixed by hand (manual_fixes.json item 016)",
+      "number_source": "manual"
     },
     {
       "verse_number": "23",
@@ -264,7 +266,8 @@
       "verse_uncertain": false,
       "source_label": "24",
       "verse_inferred": false,
-      "label_note": "fixed by hand (manual_fixes.json item 017)"
+      "label_note": "fixed by hand (manual_fixes.json item 017)",
+      "number_source": "manual"
     },
     {
       "verse_number": "24-25",
@@ -277,7 +280,8 @@
       "verse_uncertain": false,
       "source_label": "25",
       "verse_inferred": false,
-      "label_note": "fixed by hand (manual_fixes.json item 018)"
+      "label_note": "fixed by hand (manual_fixes.json item 018)",
+      "number_source": "manual"
     },
     {
       "verse_number": "26",
@@ -289,8 +293,9 @@
       "is_colophon": false,
       "verse_uncertain": false,
       "source_label": "27",
-      "label_note": "fixed by hand (manual_fixes.json item 003)",
-      "verse_inferred": false
+      "label_note": "fixed by hand (manual_fixes.json item 013)",
+      "verse_inferred": false,
+      "number_source": "manual"
     },
     {
       "verse_number": "1",

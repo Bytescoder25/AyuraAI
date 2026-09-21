@@ -145,7 +145,8 @@ def check_source(source: str, chapters: list[dict]) -> dict:
             seen = defaultdict(int)
             for entry in chapter["shlokas"]:
                 # Guessed numbers are flagged and listed for manual review.
-                if not (entry.get("is_colophon") or entry.get("verse_inferred") or entry.get("is_note")):
+                if not (entry.get("is_colophon") or entry.get("verse_inferred") or entry.get("is_note")
+                        or entry.get("is_heading")):
                     seen[(entry.get("pada"), entry["shloka_number"])] += 1
             repeated += [
                 f"{chapter['sthana']} ch{chapter['chapter_number']}"

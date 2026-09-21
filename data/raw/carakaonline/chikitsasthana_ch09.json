@@ -193,23 +193,27 @@
       "is_note": false
     },
     {
-      "shloka_number": "20",
-      "verse_start": 20,
-      "verse_end": 20,
-      "verse_part": null,
-      "sanskrit": "तद्यथा-\nसौम्यदृष्टिं गम्भीरमधृष्यमकोपनमस्वप्नभोजनाभिलाषिणमल्पस्वेदमूत्रपुरीषवातं शुभगन्धंफुल्लपद्मवदनमिति देवोन्मत्तं विद्यात्;",
-      "transliteration": "tadyathā-\nsaumyadr̥ṣṭiṁgambhīramadhr̥ṣyamakōpanamasvapnabhōjanābhilāṣiṇamalpasvēdamūtrapurīṣavātaṁ śubhagandhaṁphullapadmavadanamiti dēvōnmattaṁ vidyāt;",
-      "english": "Gentle look, serious, unassailable, unwrathful, having no desire for sleep and food, with decreased sweat, urine, stool and flatus, auspicious smell and face like blossomed lotus flower- are the characters of unmada caused due to affliction by gods.",
-      "section": "Affliction by God",
-      "verse_inferred": true,
-      "is_colophon": false,
-      "is_note": false
-    },
-    {
       "shloka_number": "20-1",
       "verse_start": 20,
       "verse_end": 20,
       "verse_part": 1,
+      "sanskrit": "तद्यथा-\nसौम्यदृष्टिं गम्भीरमधृष्यमकोपनमस्वप्नभोजनाभिलाषिणमल्पस्वेदमूत्रपुरीषवातं शुभगन्धंफुल्लपद्मवदनमिति देवोन्मत्तं विद्यात्;",
+      "transliteration": "tadyathā-\nsaumyadr̥ṣṭiṁgambhīramadhr̥ṣyamakōpanamasvapnabhōjanābhilāṣiṇamalpasvēdamūtrapurīṣavātaṁ śubhagandhaṁphullapadmavadanamiti dēvōnmattaṁ vidyāt;",
+      "english": "Gentle look, serious, unassailable, unwrathful, having no desire for sleep and food, with decreased sweat, urine, stool and flatus, auspicious smell and face like blossomed lotus flower- are the characters of unmada caused due to affliction by gods.",
+      "section": "Affliction by God",
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false,
+      "source_label": "20",
+      "verse_uncertain": false,
+      "number_source": "manual",
+      "label_note": "fixed by hand (manual_fixes.json item 011)"
+    },
+    {
+      "shloka_number": "20-2",
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_part": 2,
       "sanskrit": "गुरुवृद्धसिद्धर्षीणामभिशापाभिचाराभिध्यानानुरूपचेष्टाहारव्याहारं तैरुन्मत्तंविद्यात्;",
       "transliteration": "guruvr̥ddhasiddharṣīṇāmabhiśāpābhicārābhidhyānānurūpacēṣṭāhāravyāhāraṁ tairunmattaṁ vidyāt;",
       "english": "One having movements, diet and speech corresponding to type of abhishapa (curse), abhichara (magical spell) or abhidhyana (desire to transform by willpower), meditation of teacher, elders, accomplished person (siddhas) and sages should be known as unmada caused due to affliction by them (rishis etc.) respectively.",
@@ -220,10 +224,10 @@
       "number_source": "niimh"
     },
     {
-      "shloka_number": "20-2",
+      "shloka_number": "20-3",
       "verse_start": 20,
       "verse_end": 20,
-      "verse_part": 2,
+      "verse_part": 3,
       "sanskrit": "अप्रसन्नदृष्टिमपश्यन्तं निद्रालुं प्रतिहतवाचमनन्नाभिलाषमरोचकाविपाकपरीतं च पितृभिरुन्मत्तं विद्यात्;",
       "transliteration": "aprasannadr̥ṣṭimapaśyantaṁ nidrāluṁ pratihatavācamanannābhilāṣamarōcakāvipākaparītaṁ capitr̥bhirunmattaṁ vidyāt;",
       "english": "Unhappy look, inability to see, drowsiness, interrupted speech, lack of desire for food, anorexia and indigestion are the characteristics of the person suffering from unmada caused due to affliction by pitris(manes).",
@@ -234,10 +238,10 @@
       "number_source": "niimh"
     },
     {
-      "shloka_number": "20-3",
+      "shloka_number": "20-4",
       "verse_start": 20,
       "verse_end": 20,
-      "verse_part": 3,
+      "verse_part": 4,
       "sanskrit": "(चण्डं साहसिकं तीक्ष्णं गम्भीरमधृष्यं)\nमुखवाद्यनृत्यगीतान्नपानस्नानमाल्यधूपगन्धरतिं रक्तवस्त्रबलिकर्महास्यकथानुयोगप्रियंशुभगन्धं च गन्धर्वोन्मत्तं विद्यात्;",
       "transliteration": "(caṇḍaṁ sāhasikaṁ tīkṣṇaṁ gambhīramadhr̥ṣyaṁ)\nmukhavādyanr̥tyagītānnapānasnānamālyadhūpagandharatiṁraktavastrabalikarmahāsyakathānuyōgapriyaṁ śubhagandhaṁ ca gandharvōnmattaṁ vidyāt;",
       "english": "Violent acts, over courageousness, sharpness, seriousness, invincibility, liking for vocal music, instrumental music played by mouth, dancing, singing, good food and drinks, garlands, incense, perfume, red apparels, bali (offerings of sacrifices), laughing, humorous talks and pleasant aroma from the body are the features of the patients suffering from unmada caused due to affliction by gandharvas (celestial musicians).",
@@ -248,10 +252,10 @@
       "number_source": "niimh"
     },
     {
-      "shloka_number": "20-4",
+      "shloka_number": "20-5",
       "verse_start": 20,
       "verse_end": 20,
-      "verse_part": 4,
+      "verse_part": 5,
       "sanskrit": "असकृत्स्वप्नरोदनहास्यं नृत्यगीतवाद्यपाठकथान्नपानस्नानमाल्यधूपगन्धरतिंरक्तविप्लुताक्षं द्विजातिवैद्यपरिवादिनं रहस्यभाषिणं च यक्षोन्मत्तं विद्यात्;",
       "transliteration": "asakr̥tsvapnarōdanahāsyaṁ nr̥tyagītavādyapāṭhakathānnapānasnānamālyadhūpagandharatiṁraktaviplutākṣaṁ dvijātivaidyaparivādinaṁ rahasyabhāṣiṇaṁ ca yakṣōnmattaṁ vidyāt;",
       "english": "Frequent sleep, cry and laugh, liking for dancing, singing, playing instruments, reciting sacred scriptures, liking for stories, good food and drinks, garlands, incense, perfume, red & tearful eyes,despising dvijas (persons of families of brahmana, kshatriya and vaishyas.) and physicians, disclosing the secrets are the features of the patients suffering from unmada caused due to affliction by yakshas (demigods, semi-divine celestial beings, attendants of Kubera, the celestial physician).",
@@ -262,10 +266,10 @@
       "number_source": "niimh"
     },
     {
-      "shloka_number": "20-5",
+      "shloka_number": "20-6",
       "verse_start": 20,
       "verse_end": 20,
-      "verse_part": 5,
+      "verse_part": 6,
       "sanskrit": "नष्टनिद्रमन्नपानद्वेषिणमनाहारमप्यतिबलिनं शस्त्रशोणितमांसरक्तमाल्याभिलाषिणं सन्तर्जकं च राक्षसोन्मत्तं विद्यात्;",
       "transliteration": "naṣṭanidramannapānadvēṣiṇamanāhāramapyatibalinaṁ śastraśōṇitamāṁsaraktamālyābhilāṣiṇaṁsantarjakaṁ ca rākṣasōnmattaṁ vidyāt;",
       "english": "Sleeplessness, hatred for food and drinks, and excessive strength in spite of aversion for food, liking for weapons, blood, meat and red garlands and ferociousness are the features of the patients suffering from unmada caused due to affliction by rakshasas (demons).",
@@ -276,10 +280,10 @@
       "number_source": "niimh"
     },
     {
-      "shloka_number": "20-6",
+      "shloka_number": "20-7",
       "verse_start": 20,
       "verse_end": 20,
-      "verse_part": 6,
+      "verse_part": 7,
       "sanskrit": "प्रहासनृत्यप्रधानं देवविप्रवैद्यद्वेषावज्ञाभिः स्तुतिवेदमन्त्रशास्त्रोदाहरणैः काष्ठादिभिरात्मपीडनेन च ब्रह्मराक्षसोन्मत्तंविद्यात्;",
       "transliteration": "prahāsanr̥tyapradhānaṁ dēvavipravaidyadvēṣāvajñābhiḥstutivēdamantraśāstrōdāharaṇaiḥ kāṣṭhādibhirātmapīḍanēna ca brahmarākṣasōnmattaṁ vidyāt;",
       "english": "Excessive laughter, dance, hatred and disobedience to Gods, brahmins and physicians, reciting sacred scriptures and illustrations from hymns, the Vedas and mantras (incantations), injuring himself by pieces of wood etc. are the features of the patients suffering from unmada caused due to affliction by brahma-rakshasas (a class of evil demons).",
@@ -290,10 +294,10 @@
       "number_source": "niimh"
     },
     {
-      "shloka_number": "20-7",
+      "shloka_number": "20-8",
       "verse_start": 20,
       "verse_end": 20,
-      "verse_part": 7,
+      "verse_part": 8,
       "sanskrit": "अस्वस्थचित्तं स्थानमलभमानं नृत्यगीतहासिनं बद्धाबद्धप्रलापिनंसङ्करकूटमलिनरथ्याचेलतृणाश्मकाष्ठाधिरोहणरतिं भिन्नरूक्षस्वरं नग्नं विधावन्तं नैकत्र तिष्ठन्तं दुःखान्यावेदयन्तंनष्टस्मृतिं च पिशाचोन्मत्तं विद्यात्||२०||",
       "transliteration": "asvasthacittaṁ sthānamalabhamānaṁ nr̥tyagītahāsinaṁ baddhābaddhapralāpinaṁsaṅkarakūṭamalinarathyācēlatr̥ṇāśmakāṣṭhādhirōhaṇaratiṁ bhinnarūkṣasvaraṁ nagnaṁ vidhāvantaṁnaikatra tiṣṭhantaṁ duḥkhānyāvēdayantaṁ naṣṭasmr̥tiṁ ca piśācōnmattaṁ vidyāt||20||",
       "english": "One who has impaired mind (fickle minded), does not find peace anywhere, dances, sings and laughs frequently, delirious with coherent or incoherent speech, fond of climbing on garbage, dirty lanes, cloth, grass, stone and wood, has hoarse and rough voice, remains naked, running and not standing at a place, always complaining of his miseries and sorrows before others and has lost his memory should be known as unmada caused due to affliction by pishacha (a class of demons).",

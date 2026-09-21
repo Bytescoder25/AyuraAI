@@ -198,16 +198,18 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "3-9",
+      "verse_number": "8-9",
       "text": "The scores, the monads[?], the three triads, the eight dyads, the ten tetrads, the twelve pentads, the four octads, the two hexads, and the three heptads of the classes of diseases are described in this chapter on \"The Eight abdominal affections.\"",
       "section": "Summary",
-      "verse_start": 3,
+      "verse_start": 8,
       "verse_end": 9,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "3-9",
-      "label_note": "number goes backwards on the website and could not be repaired from this source"
+      "label_note": "fixed by hand (manual_fixes.json item 005)",
+      "verse_inferred": false,
+      "number_source": "manual"
     },
     {
       "verse_number": "19",

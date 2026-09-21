@@ -95,7 +95,7 @@
         {
           "check": "Website label typos repaired or flagged",
           "passed": true,
-          "detail": "59 repaired, 8 flagged uncertain (see label_note)"
+          "detail": "69 repaired, 0 flagged uncertain (see label_note)"
         },
         {
           "check": "Word count in 300,000-600,000",

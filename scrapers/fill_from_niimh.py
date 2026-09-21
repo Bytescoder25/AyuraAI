@@ -351,6 +351,9 @@ def _pass(settle, keys, gaps, guessed, carakaonline, ids, report, written):
 def _number_parts(chapter: dict) -> None:
     """Entries that now share one verse number are pieces of that verse.
 
+    Applies where a number came from NIIMH or was set by hand; parts already
+    numbered are renumbered in page order to take the newcomer in.
+
     A passage NIIMH places in verse 23 sits beside CarakaOnline's own entry 23:
     the first half of the verse ("…गण्डैरलसकं चितम्|") and its close ("…||२३||").
     They become parts 1, 2 of verse 23, in page order.
@@ -361,7 +364,7 @@ def _number_parts(chapter: dict) -> None:
                                         or shloka.get("verse_inferred")):
             groups[(shloka.get("pada"), shloka["verse_start"], shloka["verse_end"])].append(shloka)
     for (_, start, end), members in groups.items():
-        if len(members) < 2 or not any(m.get("number_source") == "niimh" for m in members):
+        if len(members) < 2 or not any(m.get("number_source") in ("niimh", "manual") for m in members):
             continue
         label = str(start) if start == end else f"{start}-{end}"
         for part, shloka in enumerate(members, start=1):

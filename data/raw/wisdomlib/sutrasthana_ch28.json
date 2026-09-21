@@ -520,16 +520,18 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "43",
+      "verse_number": "48",
       "text": "the difference between the wise and the ignorant man; what is wholesome for both the healthy and the ailing-all this has has been set forth in this chapter on \"The Various kinds of food (ashita) and drink (pita)\".",
       "section": "Summary",
-      "verse_start": 43,
-      "verse_end": 43,
+      "verse_start": 48,
+      "verse_end": 48,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "43",
-      "label_note": "number goes backwards on the website and could not be repaired from this source"
+      "label_note": "fixed by hand (manual_fixes.json item 006)",
+      "verse_inferred": false,
+      "number_source": "manual"
     },
     {
       "verse_number": "28",

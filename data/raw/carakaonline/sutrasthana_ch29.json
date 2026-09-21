@@ -19,9 +19,12 @@
       "transliteration": "",
       "english": "The narration of the chapter on the ten seats of the life forces begins",
       "section": "",
-      "verse_inferred": true,
+      "verse_inferred": false,
       "is_colophon": false,
-      "is_note": false
+      "is_note": false,
+      "is_heading": true,
+      "verse_uncertain": false,
+      "label_note": "not a verse, marked by hand (manual_fixes.json item 012)"
     },
     {
       "shloka_number": "1-2",
