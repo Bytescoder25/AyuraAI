@@ -1,0 +1,1516 @@
+{
+  "instructions": [
+    "Each item below needs a decision the scraper could not make safely.",
+    "Fill in the fields under 'your_fix' and leave the rest as it is.",
+    "Leave a field null to decide later. Then run: python scrapers/manual_review.py apply",
+    "uncertain_verse_number / inferred_verse_number: set verse_start and verse_end (same number for a single verse). To keep the current number, copy it in.",
+    "missing_sanskrit: paste the Devanagari into 'sanskrit' (NIIMH e-Caraka is a good source), or set 'not_available' to true if no edition has it.",
+    "missing_english: paste a translation into 'english', or set 'not_available' to true.",
+    "Your answers are kept when this file is rebuilt, and 'apply' can be re-run after any crawl."
+  ],
+  "summary": {
+    "uncertain_verse_number": 10,
+    "missing_sanskrit": 27,
+    "inferred_verse_number": 22,
+    "missing_english": 2
+  },
+  "items": [
+    {
+      "id": "001",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/chikitsasthana_ch07.json",
+      "chapter": "Chikitsasthana 7",
+      "website_label": "103-107",
+      "current": {
+        "verse_start": 103,
+        "verse_end": 107
+      },
+      "why": "number goes backwards on the website and could not be repaired from this source",
+      "verse_before": "135: The oil, prepared of white-flowered leadwort and embelia in the juice of the white Indian oleander and cow's urine, is r",
+      "text": "The oil prepared of the paste of sprouts, roots and bark of white Indian oleander, kurchi-bark, embelia, costus, roots of mudar, rape seeds, bark of drumstick, kurroa, the paste being one fourth of the quantity of oil, and cow's urine being four times the quantity of the oil-this oil, when used as inunction, is curative of dermatosis and pruritus. Thus has been described 'The compound white Indian",
+      "verse_after": "108-110: Seeds of bitter bottle gourd, blue vitriol and calamina, oxbile, turmeric and Indian berberry, berries of yellow berried",
+      "hint": "closest CarakaOnline passage: 95 (word overlap 0.3, lead 0.04) — too weak to use",
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083036.html",
+      "match": {
+        "label": "103-107",
+        "text_starts": "The oil prepared of the paste of sprouts, roots and bark of white Indian oleande"
+      },
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "002",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/chikitsasthana_ch20.json",
+      "chapter": "Chikitsasthana 20",
+      "website_label": "9",
+      "current": {
+        "verse_start": 9,
+        "verse_end": 9
+      },
+      "why": "number out of sequence on the website; its neighbour is confirmed by CarakaSamhitaOnline, so this one is the typo",
+      "verse_before": "5: Hearing those words of Agnivesha and being pleased, the foremost among physicians spoke thus: 'Listen as I describe elab",
+      "text": "There are three kinds of vomiting [chardi] each of which is caused by a single morbid humor; a fourth kind caused by the three morbid humors combined, and a fifth that results from contact with unpleasant sense-objects. Their premonitory symptoms are twisting in the stomach, excessive salivation and disgust for food.",
+      "verse_after": "7-9: In a person extremely emaciated by exercise, acute medications, grief, disease, fear, or starvation, the Vata gets great",
+      "hint": null,
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083049.html",
+      "match": {
+        "label": "9",
+        "text_starts": "There are three kinds of vomiting [chardi] each of which is caused by a single m"
+      },
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "003",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/sharirasthana_ch02.json",
+      "chapter": "Sharirasthana 2",
+      "website_label": "27",
+      "current": {
+        "verse_start": 27,
+        "verse_end": 27
+      },
+      "why": "number goes backwards on the website and could not be repaired from this source",
+      "verse_before": "28: The fetus is composed of the four proto-elements derived from four sources viz., the father and the mother, the food tak",
+      "text": "Of these four kinds of proto-elemental combinations born of father, mother and past actions, whichever is most powerful is to be regarded as the determining factor of resemblance while the nature of the past actions alone determines the psychic composition of the child.",
+      "verse_after": "28: Why does a woman give birth to a deformed child having limbs and senses either deficient, or in excess or defective? How",
+      "hint": "closest CarakaOnline passage: 26-27 (word overlap 0.23, lead 0.04) — too weak to use",
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083003.html",
+      "match": {
+        "label": "27",
+        "text_starts": "Of these four kinds of proto-elemental combinations born of father, mother and p"
+      },
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "004",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/sharirasthana_ch08.json",
+      "chapter": "Sharirasthana 8",
+      "website_label": "24-27",
+      "current": {
+        "verse_start": 24,
+        "verse_end": 27
+      },
+      "why": "number out of sequence on the website; its neighbour is confirmed by CarakaSamhitaOnline, so this one is the typo",
+      "verse_before": "26: Similarly, the fetus of a woman who is riven to observances of fasts and austerities, to mal-nutrition, to avoidance of ",
+      "text": "shall here prescribe the line of treatment to be followed in the case of both these abnormalities. As regards the first, the use of ghees, milks and embryonic foods such as eggs, which have been medicated with life-promoting, roborant, sweet and Vata-curative drugs will stimulate the growth of the fetus; similarly, the sumptuous use of dishes cooked in the ghees etc., prepared in this manner, v. i",
+      "verse_after": "28: As regards the patient whose fetus, being dormant, does not quicken, she should be put on a diet of red Shali-rice in co",
+      "hint": null,
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083009.html",
+      "match": {
+        "label": "24-27",
+        "text_starts": "shall here prescribe the line of treatment to be followed in the case of both th"
+      },
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "005",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/sutrasthana_ch19.json",
+      "chapter": "Sutrasthana 19",
+      "website_label": "3-9",
+      "current": {
+        "verse_start": 3,
+        "verse_end": 9
+      },
+      "why": "number goes backwards on the website and could not be repaired from this source",
+      "verse_before": "7: Exogenous affections may occur consequent upon endogenous disorders and similarly, increased endogenous morbidity may co",
+      "text": "The scores, the monads[?], the three triads, the eight dyads, the ten tetrads, the twelve pentads, the four octads, the two hexads, and the three heptads of the classes of diseases are described in this chapter on \"The Eight abdominal affections.\"",
+      "verse_after": "19: Thus, in the section on General Principles in the treatise compiled by Agnivesha and revised by Caraka, the nineteenth c",
+      "hint": "closest CarakaOnline passage: 3 (word overlap 0.37, lead 0.0) — too weak to use",
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627529.html",
+      "match": {
+        "label": "3-9",
+        "text_starts": "The scores, the monads[?], the three triads, the eight dyads, the ten tetrads, t"
+      },
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "006",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/sutrasthana_ch20.json",
+      "chapter": "Sutrasthana 20",
+      "website_label": "15-1",
+      "current": {
+        "verse_start": 15,
+        "verse_end": 15
+      },
+      "why": "number goes backwards on the website and could not be repaired from this source",
+      "verse_before": "31: Metallic taste, 32 Fetor Oris, 33 polydypsia, 34. Acoria, 35. Stomatitis, 36, Pharyngitis, 37. Ophthalmitis, 38. Proctit",
+      "text": "In all the above mentioned Pitta-disorders and in those not mentioned too, the experts will make an undoubted diagnosis of Pitta-discordance in a particular organ, by observing all or some of the innate qualities of Pitta or the modified effects of the action of Pitta on the body.",
+      "verse_after": "15-2: For example, heat, acuteness, fluidity, slight unctuousness, color other than white and red, fleshy smell, pungent and a",
+      "hint": "closest CarakaOnline passage: 16 (word overlap 0.35, lead 0.06) — too weak to use",
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627530.html",
+      "match": {
+        "label": "15-1",
+        "text_starts": "In all the above mentioned Pitta-disorders and in those not mentioned too, the e"
+      },
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "007",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/sutrasthana_ch20.json",
+      "chapter": "Sutrasthana 20",
+      "website_label": "1",
+      "current": {
+        "verse_start": 1,
+        "verse_end": 1
+      },
+      "why": "number goes backwards on the website and could not be repaired from this source",
+      "verse_before": "17: Now we shall relate the twenty disorders of Kapha:-",
+      "text": "Inappetence, 2. Torpor 3. Hypersomnia 4. Stiffness, 5. Heaviness of limbs, 6. Indolence, 7. Sweet taste in the mouth, 8. Salivation 9. Mucous expectoration, 10. Hyper-excrteion, 11. Loss of strength, 12. Loss of digestion, 14. Increased secretion in the throat, 15. Dilatation of vessels, 16. Deradenoncus, 17. Excessive corpulence (orchidoptosis), 18. Subnormal temperature, 19. Urticaria, 20. Pallo",
+      "verse_after": "18-1: In all the above-mentioned Kapha-disorders and also in those not mentioned, the experts will make an indubitable diagnos",
+      "hint": "closest CarakaOnline passage: 17 (word overlap 0.34, lead 0.15) — too weak to use",
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627530.html",
+      "match": {
+        "label": "1",
+        "text_starts": "Inappetence, 2. Torpor 3. Hypersomnia 4. Stiffness, 5. Heaviness of limbs, 6. In"
+      },
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "008",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/sutrasthana_ch28.json",
+      "chapter": "Sutrasthana 28",
+      "website_label": "43",
+      "current": {
+        "verse_start": 43,
+        "verse_end": 43
+      },
+      "why": "number goes backwards on the website and could not be repaired from this source",
+      "verse_before": "47: the remedial measures for these diseases; how the morbid humors get provoked, spreading from the central to the peripher",
+      "text": "the difference between the wise and the ignorant man; what is wholesome for both the healthy and the ailing-all this has has been set forth in this chapter on \"The Various kinds of food (ashita) and drink (pita)\".",
+      "verse_after": "28: Thus in the Section on General Principles in the treatise compiled by Agnivesha and revised by Caraka, the twentyeighth ",
+      "hint": "closest CarakaOnline passage: 45-48 (word overlap 0.33, lead 0.07) — too weak to use",
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627550.html",
+      "match": {
+        "label": "43",
+        "text_starts": "the difference between the wise and the ignorant man; what is wholesome for both"
+      },
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "009",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/vimanasthana_ch03.json",
+      "chapter": "Vimanasthana 3",
+      "website_label": "29-1",
+      "current": {
+        "verse_start": 29,
+        "verse_end": 29
+      },
+      "why": "number out of sequence on the website; its neighbour is confirmed by CarakaSamhitaOnline, so this one is the typo",
+      "verse_before": "19: On being thus apprised of the causes that bring about mass-destruction of communities [i.e., janapada-uddhvamsa], Agnive",
+      "text": "The worshipful Atreya answered him, \"O Agnivesha! the deterioration affecting the wind, etc., has its origin in transgression, or, in the alternative, in unrighteous deeds performed in a former existence; of both, the source is volitional transgression alone.",
+      "verse_after": "20-2: Thus when the ruling authorities of the country, cities, trade-guilds etc., govern the people irresponsibly by transgres",
+      "hint": null,
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730010.html",
+      "match": {
+        "label": "29-1",
+        "text_starts": "The worshipful Atreya answered him, \"O Agnivesha! the deterioration affecting th"
+      },
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "010",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/vimanasthana_ch03.json",
+      "chapter": "Vimanasthana 3",
+      "website_label": "29",
+      "current": {
+        "verse_start": 29,
+        "verse_end": 29
+      },
+      "why": "number out of sequence on the website; its neighbour is confirmed by CarakaSamhitaOnline, so this one is the typo",
+      "verse_before": "20-2: Thus when the ruling authorities of the country, cities, trade-guilds etc., govern the people irresponsibly by transgres",
+      "text": "It is then that the seasons change adversely for these people, from whom the law has receded, whose actions have become unlawful and who are forsaken of the gods. On account of this, the heaven? do not rain in reason, or never at all, or abnormally the winds do not blow rightly; the earth is afflicted, the waters dry up, the herbs lose their true properties and suffer deterioration. In consequence",
+      "verse_after": "21: In the same manner, it is unrighteousness alone that is the cause of the destruction of peoples [i.e., janapada-uddhvams",
+      "hint": null,
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730010.html",
+      "match": {
+        "label": "29",
+        "text_starts": "It is then that the seasons change adversely for these people, from whom the law"
+      },
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "011",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch06.json",
+      "chapter": "Chikitsasthana 6",
+      "section": "Summary",
+      "verse_before": "59-61: Here are the recapulatory verses:\nThe causes, dosha, dushya, curability, characteristics of urine in prameha, two types ",
+      "verse_after": null,
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Prameha_Chikitsa_Adhyaya",
+      "match": {
+        "label": "6",
+        "text_starts": "Thus, ends the sixth chapter dealing with the treatment of prameha of Chikitsa S"
+      },
+      "verse": "6",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Thus, ends the sixth chapter dealing with the treatment of prameha of Chikitsa Sthana of Agnivesha's work as redacted by Charak.",
+      "hint": "look up Chikitsasthana 6, verse 6 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "012",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
+      "chapter": "Chikitsasthana 7",
+      "section": "1.Eka kuṣṭha",
+      "verse_before": "14-20: This ends the explanation of seven mahakushtha.",
+      "verse_after": "21: The clinical features of charmakhya are as follows:\nNature - skin is thick resembling elephant skin",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
+      "match": {
+        "label": "21",
+        "text_starts": "The clinical features of eka kushtha are as follows:\nNature - resembles scales o"
+      },
+      "current": {
+        "verse_start": 21,
+        "verse_end": 21
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "The clinical features of eka kushtha are as follows:\nNature - resembles scales of fish\nLocation - Extensive",
+      "sanskrit": "अस्वेदनं महावास्तु यन्मत्स्यशकलोपमम्|\nतदेककुष्ठ",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "013",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
+      "chapter": "Chikitsasthana 7",
+      "section": "3.Kitibha Kushtha",
+      "verse_before": "21: The clinical features of charmakhya are as follows:\nNature - skin is thick resembling elephant skin",
+      "verse_after": "22: The clinical features are as follows:\nLocation - Hand and legs\nNature - cracks in palms and sole\nAssociated symptoms - s",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
+      "match": {
+        "label": "22",
+        "text_starts": "The clinical features of are as follows:\nColor - It is blackish brown\nNature - R"
+      },
+      "current": {
+        "verse_start": 22,
+        "verse_end": 22
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "The clinical features of are as follows:\nColor - It is blackish brown\nNature - Rough similar to scar tissue and hard to touch\nTouch similar to the granulation process in wound.",
+      "sanskrit": "श्यावं किणखरस्पर्शं परुषं किटिभं स्मृतम्|",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "014",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
+      "chapter": "Chikitsasthana 7",
+      "section": "5.Alasaka Kuṣhtha",
+      "verse_before": "22: The clinical features are as follows:\nLocation - Hand and legs\nNature - cracks in palms and sole\nAssociated symptoms - s",
+      "verse_after": "23: The clinical features are as follows:\nColor - redness\nNature - Elevated circular patch with pidaka\nAssociated symptoms -",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
+      "match": {
+        "label": "23",
+        "text_starts": "The clinical features are as follows:\nNature - Nodules\nAssociated symptoms - Pru"
+      },
+      "current": {
+        "verse_start": 23,
+        "verse_end": 23
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "The clinical features are as follows:\nNature - Nodules\nAssociated symptoms - Pruritus\nColor - redness",
+      "sanskrit": "कण्डूमद्भिः सरागैश्च गण्डैरलसकं चितम्|",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "015",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
+      "chapter": "Chikitsasthana 7",
+      "section": "8.Pāmā kuṣṭha",
+      "verse_before": "24: The clinical features are as follows:\nColor - Redness\nNature - pustules, cracks in skin which are crusted\nAssociated sym",
+      "verse_after": "25: The clinical features are as follows:\nColor - white reddish in appearance\nNature - erruptions and pustules with thin ski",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
+      "match": {
+        "label": "25",
+        "text_starts": "The clinical features are as follows:\nColor - white, reddish, brownish blackish\n"
+      },
+      "current": {
+        "verse_start": 25,
+        "verse_end": 25
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "The clinical features are as follows:\nColor - white, reddish, brownish blackish\nNature - Itching\nAssociated symptoms -piḍakā (erruptions)",
+      "sanskrit": "पामाश्वेतारुणश्यावाः कण्डूलाः पिडका भृशम्|",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "016",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
+      "chapter": "Chikitsasthana 7",
+      "section": "10.Śatāru kuṣṭha",
+      "verse_before": "25: The clinical features are as follows:\nColor - white reddish in appearance\nNature - erruptions and pustules with thin ski",
+      "verse_after": "26: The clinical features are as follows:\nColor - blackish brown\nNature - excessive exudation, eruptions\nAssociated symptoms",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
+      "match": {
+        "label": "26",
+        "text_starts": "The clinical features are as follows:\nColor - reddish, blackish\nNature - ulcerat"
+      },
+      "current": {
+        "verse_start": 26,
+        "verse_end": 26
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "The clinical features are as follows:\nColor - reddish, blackish\nNature - ulcerated\nAssociated symptoms - burning sensation and pain",
+      "sanskrit": "रक्तं श्यावं सदाहार्ति शतारुः स्याद्बहुव्रणम्|",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "017",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
+      "chapter": "Chikitsasthana 9",
+      "section": "Affliction by God",
+      "verse_before": "19: As said earlier in the diagnosis -section, prodromal features coincide with the entry of celestial beings. Now listen ab",
+      "verse_after": "20: One having movements, diet and speech corresponding to type of abhishapa (curse), abhichara (magical spell) or abhidhyan",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
+      "match": {
+        "label": "20",
+        "text_starts": "Gentle look, serious, unassailable, unwrathful, having no desire for sleep and f"
+      },
+      "current": {
+        "verse_start": 20,
+        "verse_end": 20
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Gentle look, serious, unassailable, unwrathful, having no desire for sleep and food, with decreased sweat, urine, stool and flatus, auspicious smell and face like blossomed lotus flower- are the characters of unmada caused due to affliction by gods.",
+      "sanskrit": "तद्यथा-\nसौम्यदृष्टिं गम्भीरमधृष्यमकोपनमस्वप्नभोजनाभिलाषिणमल्पस्वेदमूत्रपुरीषवातं शुभगन्धंफुल्लपद्मवदनमिति देवोन्मत्तं विद्यात्;",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "018",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
+      "chapter": "Chikitsasthana 9",
+      "section": "Affliction by unmada due to affliction of guru etc.",
+      "verse_before": "20: Gentle look, serious, unassailable, unwrathful, having no desire for sleep and food, with decreased sweat, urine, stool ",
+      "verse_after": "20: Unhappy look, inability to see, drowsiness, interrupted speech, lack of desire for food, anorexia and indigestion are th",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
+      "match": {
+        "label": "20",
+        "text_starts": "One having movements, diet and speech corresponding to type of abhishapa (curse)"
+      },
+      "current": {
+        "verse_start": 20,
+        "verse_end": 20
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "One having movements, diet and speech corresponding to type of abhishapa (curse), abhichara (magical spell) or abhidhyana (desire to transform by willpower), meditation of teacher, elders, accomplished person (siddhas) and sages should be known as unmada caused due to affliction by them (rishis etc.) respectively.",
+      "sanskrit": "गुरुवृद्धसिद्धर्षीणामभिशापाभिचाराभिध्यानानुरूपचेष्टाहारव्याहारं तैरुन्मत्तंविद्यात्;",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "019",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
+      "chapter": "Chikitsasthana 9",
+      "section": "Unmada due to affliction of ancestors or forefathers",
+      "verse_before": "20: One having movements, diet and speech corresponding to type of abhishapa (curse), abhichara (magical spell) or abhidhyan",
+      "verse_after": "20: Violent acts, over courageousness, sharpness, seriousness, invincibility, liking for vocal music, instrumental music pla",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
+      "match": {
+        "label": "20",
+        "text_starts": "Unhappy look, inability to see, drowsiness, interrupted speech, lack of desire f"
+      },
+      "current": {
+        "verse_start": 20,
+        "verse_end": 20
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Unhappy look, inability to see, drowsiness, interrupted speech, lack of desire for food, anorexia and indigestion are the characteristics of the person suffering from unmada caused due to affliction by pitris(manes).",
+      "sanskrit": "अप्रसन्नदृष्टिमपश्यन्तं निद्रालुं प्रतिहतवाचमनन्नाभिलाषमरोचकाविपाकपरीतं च पितृभिरुन्मत्तं विद्यात्;",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "020",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
+      "chapter": "Chikitsasthana 9",
+      "section": "Unmada due to affliction of gandharva (celestial musicians)",
+      "verse_before": "20: Unhappy look, inability to see, drowsiness, interrupted speech, lack of desire for food, anorexia and indigestion are th",
+      "verse_after": "20: Frequent sleep, cry and laugh, liking for dancing, singing, playing instruments, reciting sacred scriptures, liking for ",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
+      "match": {
+        "label": "20",
+        "text_starts": "Violent acts, over courageousness, sharpness, seriousness, invincibility, liking"
+      },
+      "current": {
+        "verse_start": 20,
+        "verse_end": 20
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Violent acts, over courageousness, sharpness, seriousness, invincibility, liking for vocal music, instrumental music played by mouth, dancing, singing, good food and drinks, garlands, incense, perfume, red apparels, bali (offerings of sacrifices), laughing, humorous talks and pleasant aroma from the body are the features of the patients suffering from unmada caused due to affliction by gandharvas ",
+      "sanskrit": "(चण्डं साहसिकं तीक्ष्णं गम्भीरमधृष्यं)\nमुखवाद्यनृत्यगीतान्नपानस्नानमाल्यधूपगन्धरतिं रक्तवस्त्रबलिकर्महास्यकथानुयोगप्रियंशुभगन्धं च गन्धर्वोन्मत्तं विद्यात्;",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "021",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
+      "chapter": "Chikitsasthana 9",
+      "section": "Unmada due to affliction of yaksha",
+      "verse_before": "20: Violent acts, over courageousness, sharpness, seriousness, invincibility, liking for vocal music, instrumental music pla",
+      "verse_after": "20: Sleeplessness, hatred for food and drinks, and excessive strength in spite of aversion for food, liking for weapons, blo",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
+      "match": {
+        "label": "20",
+        "text_starts": "Frequent sleep, cry and laugh, liking for dancing, singing, playing instruments,"
+      },
+      "current": {
+        "verse_start": 20,
+        "verse_end": 20
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Frequent sleep, cry and laugh, liking for dancing, singing, playing instruments, reciting sacred scriptures, liking for stories, good food and drinks, garlands, incense, perfume, red & tearful eyes,despising dvijas (persons of families of brahmana, kshatriya and vaishyas.) and physicians, disclosing the secrets are the features of the patients suffering from unmada caused due to affliction by yaks",
+      "sanskrit": "असकृत्स्वप्नरोदनहास्यं नृत्यगीतवाद्यपाठकथान्नपानस्नानमाल्यधूपगन्धरतिंरक्तविप्लुताक्षं द्विजातिवैद्यपरिवादिनं रहस्यभाषिणं च यक्षोन्मत्तं विद्यात्;",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "022",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
+      "chapter": "Chikitsasthana 9",
+      "section": "Unmada due to affliction of rakshasa (demons)",
+      "verse_before": "20: Frequent sleep, cry and laugh, liking for dancing, singing, playing instruments, reciting sacred scriptures, liking for ",
+      "verse_after": "20: Excessive laughter, dance, hatred and disobedience to Gods, brahmins and physicians, reciting sacred scriptures and illu",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
+      "match": {
+        "label": "20",
+        "text_starts": "Sleeplessness, hatred for food and drinks, and excessive strength in spite of av"
+      },
+      "current": {
+        "verse_start": 20,
+        "verse_end": 20
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Sleeplessness, hatred for food and drinks, and excessive strength in spite of aversion for food, liking for weapons, blood, meat and red garlands and ferociousness are the features of the patients suffering from unmada caused due to affliction by rakshasas (demons).",
+      "sanskrit": "नष्टनिद्रमन्नपानद्वेषिणमनाहारमप्यतिबलिनं शस्त्रशोणितमांसरक्तमाल्याभिलाषिणं सन्तर्जकं च राक्षसोन्मत्तं विद्यात्;",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "023",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
+      "chapter": "Chikitsasthana 9",
+      "section": "Unmada due to affliction of brahma-rakshasa (a class of evil demons)",
+      "verse_before": "20: Sleeplessness, hatred for food and drinks, and excessive strength in spite of aversion for food, liking for weapons, blo",
+      "verse_after": "20: One who has impaired mind (fickle minded), does not find peace anywhere, dances, sings and laughs frequently, delirious ",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
+      "match": {
+        "label": "20",
+        "text_starts": "Excessive laughter, dance, hatred and disobedience to Gods, brahmins and physici"
+      },
+      "current": {
+        "verse_start": 20,
+        "verse_end": 20
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Excessive laughter, dance, hatred and disobedience to Gods, brahmins and physicians, reciting sacred scriptures and illustrations from hymns, the Vedas and mantras (incantations), injuring himself by pieces of wood etc. are the features of the patients suffering from unmada caused due to affliction by brahma-rakshasas (a class of evil demons).",
+      "sanskrit": "प्रहासनृत्यप्रधानं देवविप्रवैद्यद्वेषावज्ञाभिः स्तुतिवेदमन्त्रशास्त्रोदाहरणैः काष्ठादिभिरात्मपीडनेन च ब्रह्मराक्षसोन्मत्तंविद्यात्;",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "024",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
+      "chapter": "Chikitsasthana 9",
+      "section": "Summary",
+      "verse_before": "98: Now summing, up verses-\n(Punarvasu) the best of physician told about the etiology, symptoms and treatment of the types o",
+      "verse_after": null,
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
+      "match": {
+        "label": "9",
+        "text_starts": "Thus, ends ninth chapter on the treatment of unmada in Chikitsa Sthana in the tr"
+      },
+      "verse": "9",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Thus, ends ninth chapter on the treatment of unmada in Chikitsa Sthana in the treatise composed by Agnivesha, redacted by Charak and reconstructed by Dridhbala as it was unavailable.",
+      "hint": "look up Chikitsasthana 9, verse 9 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "025",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch10.json",
+      "chapter": "Chikitsasthana 10",
+      "section": "Protection of patients and precautionary measures",
+      "verse_before": "68: Etiological factors of epilepsy;\nthe mode of vitiation of doshas;\nsigns and symptoms in general and of different varieti",
+      "verse_after": null,
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Apasmara_Chikitsa_Adhyaya",
+      "match": {
+        "label": "69",
+        "text_starts": "Thus, ends the tenth Chapter dealing with the treatment of apasmara in the secti"
+      },
+      "verse": "69",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Thus, ends the tenth Chapter dealing with the treatment of apasmara in the section on therapeutics of Agnivesha's work as redacted by Charak, and not being available, restored by Dridhabala.",
+      "hint": "look up Chikitsasthana 10, verse 69 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "026",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch13.json",
+      "chapter": "Chikitsasthana 13",
+      "section": "Treatment of pittodara",
+      "verse_before": "66-67: The patient who is debilitated, aged, children, having delicate constitution, minimal morbidity of dosha and dominant vi",
+      "verse_after": "68-69: If the patient of pittodara is physically weak then he should be treated by purification by adapting kshirabasti (decoct",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Udara_Chikitsa_Adhyaya",
+      "match": {
+        "label": "68-69",
+        "text_starts": "Physically strong patients suffering from pittodara should be treated by virecha"
+      },
+      "current": {
+        "verse_start": 68,
+        "verse_end": 69
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Physically strong patients suffering from pittodara should be treated by virechana karma (therapeutic purgation) at the outset.",
+      "sanskrit": "पित्तोदरे तु बलिनं पूर्वमेव विरेचयेत्|",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "027",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch13.json",
+      "chapter": "Chikitsasthana 13",
+      "section": "Treatment of sannipatodara",
+      "verse_before": "73: Shamana (palliative) treatment is done in kaphodara by oral intake of gomutra (cow's urine), arishta (fermented decoctio",
+      "verse_after": "75-76: Association of symptoms like udavarta (anti peristalsis), abdominal pain and flatulence indicate dominance of vata in th",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Udara_Chikitsa_Adhyaya",
+      "match": {
+        "label": "74",
+        "text_starts": "Sannipatodara should be treated by the combination of treatment mentioned for do"
+      },
+      "current": {
+        "verse_start": 74,
+        "verse_end": 74
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Sannipatodara should be treated by the combination of treatment mentioned for doshaja udara depending upon the requirement.\nIf the patient presents with all the complications of udara then the physician should avoid treating such patients considering it as pratyakhyeya (near death).",
+      "sanskrit": "सन्निपातोदरे सर्वा यथोक्ताः कारयेत् क्रियाः|\nसोपद्रवं तु निर्वृत्तं प्रत्याख्येयं विजानता|७४|",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "028",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch14.json",
+      "chapter": "Chikitsasthana 14",
+      "section": "Churna (powder formulations)",
+      "verse_before": "62-64: If the patient suffers from edema and pain in the peri-anal region, and if there is suppression of the digestive power, ",
+      "verse_after": "65-71: Haritaki churna along with jaggery should be given before meal.\nTrivrita (operculina terpenthum) powder along with triph",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Arsha_Chikitsa_Adhyaya",
+      "match": {
+        "label": "65",
+        "text_starts": "The recipes for pachana (which help in the digestion of undigested food), which "
+      },
+      "verse": "65",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "The recipes for pachana (which help in the digestion of undigested food), which are described for the treatment of atisara (diarrhea) should be given to the patients of hemorrhoids.",
+      "hint": "look up Chikitsasthana 14, verse 65 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "029",
+      "type": "missing_english",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch25.json",
+      "chapter": "Chikitsasthana 25",
+      "section": "Summary",
+      "verse_before": "120-121: Now the summing up verses -\nTwo types of wounds, kinds of wounds, examination of wounds, defects, locations, odors, disc",
+      "verse_after": null,
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Dwivraniya_Chikitsa_Adhyaya",
+      "match": {
+        "label": "25",
+        "text_starts": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते दृढबलसम्पूरिते चिकित्सास्थाने द्विव्रणी"
+      },
+      "verse": "25",
+      "why": "the website has the Sanskrit here but no translation",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते दृढबलसम्पूरिते चिकित्सास्थाने द्विव्रणीयचिकित्सितं नाम पञ्चविंशोऽध्यायः ||२५||",
+      "your_fix": {
+        "english": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "030",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch26.json",
+      "chapter": "Chikitsasthana 26",
+      "section": "Signs and symptoms of urinary calculus",
+      "verse_before": "35-38: When the calculus resembles kadamba flower, stony, smooth, prismatic (having three layers) or soft and when it comes in ",
+      "verse_after": "39: When the calculus is broken into smaller particles due to vata aggravation, then such particles which comes out of the u",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Chikitsa_Adhyaya",
+      "match": {
+        "label": "39",
+        "text_starts": "If the passage or bladder is injured by calculus, then the urine is passed with "
+      },
+      "verse": "39",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "If the passage or bladder is injured by calculus, then the urine is passed with blood (hematuria). When calculus shifts from the passage, the patient passes urine with ease.",
+      "hint": "look up Chikitsasthana 26, verse 39 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "031",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch26.json",
+      "chapter": "Chikitsasthana 26",
+      "section": "In predominance of all three dosha (sannipata)",
+      "verse_before": "80: Darkness of vision/ blackout, giddiness, distress, burning sensation, confusion/unconsciousness, heat sensation, pyrexia",
+      "verse_after": "80: In heart disease caused by krimi (organisms):\nThere is intense discomfort/acute pain and piercing pain with itching.",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Chikitsa_Adhyaya",
+      "match": {
+        "label": "80",
+        "text_starts": "Bradycardia, heaviness, timidity of heart/ dullness associated with salivation, "
+      },
+      "verse": "80",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Bradycardia, heaviness, timidity of heart/ dullness associated with salivation, fever, cough and drowsiness are the specific features of kaphaja hridroga.\nAll of the above symptoms are manifested together.",
+      "hint": "look up Chikitsasthana 26, verse 80 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "032",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch26.json",
+      "chapter": "Chikitsasthana 26",
+      "section": "In predominance of all three dosha (sannipata)",
+      "verse_before": "80: Bradycardia, heaviness, timidity of heart/ dullness associated with salivation, fever, cough and drowsiness are the spec",
+      "verse_after": "86-89: Oil, sauviraka, mastu (curd water/whey), buttermilk, along with salt to be consumed in lukewarm form.\nMedicated oil prep",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Chikitsa_Adhyaya",
+      "match": {
+        "label": "80",
+        "text_starts": "In heart disease caused by krimi (organisms):\nThere is intense discomfort/acute "
+      },
+      "verse": "80",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "In heart disease caused by krimi (organisms):\nThere is intense discomfort/acute pain and piercing pain with itching.",
+      "hint": "look up Chikitsasthana 26, verse 80 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "033",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch26.json",
+      "chapter": "Chikitsasthana 26",
+      "section": "Treatment of non-cardiac chest pain",
+      "verse_before": "102: If pain aggravates on empty stomach (on digestion of food) unctuous purgative therapy should be administered. If pain ag",
+      "verse_after": "103: General Treatment for krimi hridroga (heart disease caused by micro organisms): all anthelmintic measures (all measures ",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Chikitsa_Adhyaya",
+      "match": {
+        "label": "103",
+        "text_starts": "Often vata gets aggravated due to the obstruction in its movement in the amashay"
+      },
+      "verse": "103",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Often vata gets aggravated due to the obstruction in its movement in the amashaya (stomach including small intestine). Hence purgative measures should be adopted along with langhana (fasting therapy) and pachana (carminative therapy).",
+      "hint": "look up Chikitsasthana 26, verse 103 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "034",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch26.json",
+      "chapter": "Chikitsasthana 26",
+      "section": "Classification and signs and symptoms of pratishyaya",
+      "verse_before": "106: Signs of pittaja-type pratishyaya:\nInflammation of the tip of nose, fever, dryness of mouth, thirst, hot and yellow disc",
+      "verse_after": "107: Signs of sannipatika pratishyaya (caused by aggregation of three dosha):\nAll the above symptoms along with intense pain ",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Chikitsa_Adhyaya",
+      "match": {
+        "label": "106",
+        "text_starts": "Signs of kaphaja-type pratishyaya:\nCough anorexia, thick discharge, excessive sa"
+      },
+      "verse": "106",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Signs of kaphaja-type pratishyaya:\nCough anorexia, thick discharge, excessive salivation, heaviness and itching in nasal passage.",
+      "hint": "look up Chikitsasthana 26, verse 106 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "035",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch26.json",
+      "chapter": "Chikitsasthana 26",
+      "section": "Etiopathogenesis and clinical features of other disorders of nose",
+      "verse_before": "111: Pathogenesis of sneezing (ksavathu):\nVata afflicting the vital organs and moving in random directions causes sneezing.",
+      "verse_after": "112: Pathogenesis of pratinaha (nasal obstruction):\nCondition where kapha along with vata blocks/obstructs the channel of exp",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Chikitsa_Adhyaya",
+      "match": {
+        "label": "111",
+        "text_starts": "Pathogenesis of dryness of nasal mucosa (nasa shosha):\nAggravated vata dries up "
+      },
+      "verse": "111",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Pathogenesis of dryness of nasal mucosa (nasa shosha):\nAggravated vata dries up kapha in the junction of nose with forehead (shranghataka marma) causes dry nose and results in loss of sense of smell.",
+      "hint": "look up Chikitsasthana 26, verse 111 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "036",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch26.json",
+      "chapter": "Chikitsasthana 26",
+      "section": "Etiopathogenesis and clinical features of other disorders of nose",
+      "verse_before": "112: Pathogenesis of pratinaha (nasal obstruction):\nCondition where kapha along with vata blocks/obstructs the channel of exp",
+      "verse_after": "113: Pathogenesis of putinasya (ozena):\nIf rhinitis is neglected then, the condition where, abnormal color and foul odor alon",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Chikitsa_Adhyaya",
+      "match": {
+        "label": "112",
+        "text_starts": "Pathogenesis of parisrava (nasal discharge):\nThe condition where thick, yellow a"
+      },
+      "verse": "112",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Pathogenesis of parisrava (nasal discharge):\nThe condition where thick, yellow and mature kapha (mucus) discharge comes out from the brain is called as parisrava.",
+      "hint": "look up Chikitsasthana 26, verse 112 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "037",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch26.json",
+      "chapter": "Chikitsasthana 26",
+      "section": "Etiopathogenesis and clinical features of other disorders of nose",
+      "verse_before": "115: Ghranapaka / nasa paka (suppurative rhinitis):\nIt is caused by the vitiation of rakta-pitta where burning sensation, red",
+      "verse_after": "116: Nasa arbuda (nasal tumor/ polyps):\nIt is caused due to the vitiation of muscle tissue and blood located in the nose, the",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Chikitsa_Adhyaya",
+      "match": {
+        "label": "115",
+        "text_starts": "Nasa-shotha (edematous rhinitis):\nThe aggravated dosha vitiate blood etc. locate"
+      },
+      "verse": "115",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Nasa-shotha (edematous rhinitis):\nThe aggravated dosha vitiate blood etc. located in the nose gives rise to nasa shotha.",
+      "hint": "look up Chikitsasthana 26, verse 115 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "038",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch26.json",
+      "chapter": "Chikitsasthana 26",
+      "section": "Etiopathogenesis and clinical features of other disorders of nose",
+      "verse_before": "116: Nasa arbuda (nasal tumor/ polyps):\nIt is caused due to the vitiation of muscle tissue and blood located in the nose, the",
+      "verse_after": "117: Arumshi (furunculosis):\nCaused by aggravated vata along with pitta which vitiate skin, etc. in the nose and which is ass",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Chikitsa_Adhyaya",
+      "match": {
+        "label": "116",
+        "text_starts": "Puya-rakta (purulent and sanguinous rhinitis):\nThe condition where blood mixed w"
+      },
+      "verse": "116",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Puya-rakta (purulent and sanguinous rhinitis):\nThe condition where blood mixed with pus (pitta) is discharged from nose, ear, or mouth.",
+      "hint": "look up Chikitsasthana 26, verse 116 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "039",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch26.json",
+      "chapter": "Chikitsasthana 26",
+      "section": "Etiopathogenesis and clinical features of other disorders of nose",
+      "verse_before": "117: Arumshi (furunculosis):\nCaused by aggravated vata along with pitta which vitiate skin, etc. in the nose and which is ass",
+      "verse_after": "118: In vata-predominant shiro-roga:Excruciating pain, severe head ache, and has pulsating throbbing sensation.\nIn pitta-pred",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Chikitsa_Adhyaya",
+      "match": {
+        "label": "117",
+        "text_starts": "Nasa dipta (burnt nose):\nThe condition where the person feels as if his nose is "
+      },
+      "verse": "117",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Nasa dipta (burnt nose):\nThe condition where the person feels as if his nose is burnt.\nThus ends the description of diagnosis of nasal ailments.",
+      "hint": "look up Chikitsasthana 26, verse 117 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "040",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch28.json",
+      "chapter": "Chikitsasthana 28",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_before": "191-192: If vata is associated with kapha, it should be eliminated by warm evacuative enema mixed with cow's urine. If vata is as",
+      "verse_after": "193: If after the elimination of pitta and kapha, there remains a residual morbidity of vata in the channels of the chest reg",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Vatavyadhi_Chikitsa_Adhyaya",
+      "match": {
+        "label": "192",
+        "text_starts": "In condition of vata located in the head and associated with kapha, inhalation a"
+      },
+      "verse": "192",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "In condition of vata located in the head and associated with kapha, inhalation and nasal medication should be given.",
+      "hint": "look up Chikitsasthana 28, verse 192 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "041",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch28.json",
+      "chapter": "Chikitsasthana 28",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_before": "194: If vata is occluded by blood, the line of treatment should be the same as indicated in vatashonita.",
+      "verse_after": "195: If vata is occluded by the flesh, than sudation, massage, meat juices, milk and unctuous medications are recommended.",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Vatavyadhi_Chikitsa_Adhyaya",
+      "match": {
+        "label": "194",
+        "text_starts": "In ama vata, treatment curative of prameha, vata and meda, should be given."
+      },
+      "verse": "194",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "In ama vata, treatment curative of prameha, vata and meda, should be given.",
+      "hint": "look up Chikitsasthana 28, verse 194 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "042",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch28.json",
+      "chapter": "Chikitsasthana 28",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_before": "195: If vata is occluded by the flesh, than sudation, massage, meat juices, milk and unctuous medications are recommended.",
+      "verse_after": "196: If vata is occluded by food, then emesis, digestives, carminatives and light diet are recommended.",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Vatavyadhi_Chikitsa_Adhyaya",
+      "match": {
+        "label": "195",
+        "text_starts": "If vata is occluded by the osseous tissue or the marrow, mahasneha should be giv"
+      },
+      "verse": "195",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "If vata is occluded by the osseous tissue or the marrow, mahasneha should be given. If occluded in the semen, the treatment has already been described.",
+      "hint": "look up Chikitsasthana 28, verse 195 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "043",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch28.json",
+      "chapter": "Chikitsasthana 28",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_before": "198: A morbid humor, while in its natural habitat, and when more powerful; it should be first subdued by its own suitable med",
+      "verse_after": "199: Oh Sinless Dear! I shall next describe the mutual obstruction between the five types of vata in detailed and concised ma",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Vatavyadhi_Chikitsa_Adhyaya",
+      "match": {
+        "label": "198",
+        "text_starts": "Thus has been described the treatment of conditions of occlusion of vata by pitt"
+      },
+      "verse": "198",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Thus has been described the treatment of conditions of occlusion of vata by pitta, etc.",
+      "hint": "look up Chikitsasthana 28, verse 198 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "044",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch30.json",
+      "chapter": "Chikitsasthana 30",
+      "section": "Dhwajabhangaja klaibya (impotency due to erectile dysfunction)",
+      "verse_before": "163-175: Lets us understand that (the impotency) due to erectile dysfunction.\nIntake of excess sour, salty, kshara (alkaline), in",
+      "verse_after": "176-180: The impotency due to senility is being described here for understanding.\nAge has been categorized in three groups - jagh",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Yonivyapat_Chikitsa_Adhyaya",
+      "match": {
+        "label": "174-175",
+        "text_starts": "It may take time to suppurate or may subside quickly or may get infected with pa"
+      },
+      "verse": "174-175",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "It may take time to suppurate or may subside quickly or may get infected with parasites; it becomes moist and has foul odor. The glans penis is necrosed or even the whole phallus and scrotum may slough out. This is description of the impotency due to erectile dysfunction. Some (other authors) consider five types of the same.",
+      "hint": "look up Chikitsasthana 30, verse 174-175 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "045",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/indriyasthana_ch01.json",
+      "chapter": "Indriyasthana 1",
+      "section": "Symptom based abnormalities",
+      "verse_before": "6: The pathological conditions are classified as:\nLakshana nimitta: pathological appearance based on symptoms\nLakshya nimit",
+      "verse_after": "7: The second type of pathological conditions are based on etiological factors which appear as per the etiopathogenesis des",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Varnasvariyam_Indriyam_Adhyaya",
+      "match": {
+        "label": "7",
+        "text_starts": "The first type of pathological conditions are based on symptoms, whose causative"
+      },
+      "current": {
+        "verse_start": 7,
+        "verse_end": 7
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "The first type of pathological conditions are based on symptoms, whose causative factors are pre-determined by destiny in the form of physiognomic signs. Some of these signs may be latent in the body, and appear at particular time in particular parts of body giving rise to particular related morbid conditions. [7",
+      "sanskrit": "तत्र लक्षणनिमित्ता नाम सा यस्याः शरीरे लक्षणान्येव हेतुभूतानि भवन्ति दैवात्; लक्षणानि हि कानिचिच्छरीरोपनिबद्धानि भवन्ति, यानि हि तस्मिंस्तस्मिन् काले तत्राधिष्ठानमासाद्य तां तां विकृतिमुत्पादयन्ति|७|",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "046",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/indriyasthana_ch01.json",
+      "chapter": "Indriyasthana 1",
+      "section": "Etiopathogenesis based abnormalities",
+      "verse_before": "7: The first type of pathological conditions are based on symptoms, whose causative factors are pre-determined by destiny i",
+      "verse_after": "7: The third type of pathological conditions is based upon the factors that resemble etiological factors, but in fact, they",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Varnasvariyam_Indriyam_Adhyaya",
+      "match": {
+        "label": "7",
+        "text_starts": "The second type of pathological conditions are based on etiological factors whic"
+      },
+      "current": {
+        "verse_start": 7,
+        "verse_end": 7
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "The second type of pathological conditions are based on etiological factors which appear as per the etiopathogenesis described (in Nidana Sthana section). [7",
+      "sanskrit": "लक्ष्यनिमित्ता तु सा यस्या उपलभ्यते निमित्तं यथोक्तं निदानेषु|७|",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "047",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/kalpasthana_ch03.json",
+      "chapter": "Kalpasthana 3",
+      "section": "Various preparations",
+      "verse_before": "10: The pulp of the bottle gourd fruit mixed with whey should be taken as potion in anemia, dermatosis and poisoning or a po",
+      "verse_after": "11-13: For the purpose of easy emesis to delicate patients, the juice of pulp of the bottle gourd with dried powder of its flow",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Ikshvaku_Kalpa_Adhyaya",
+      "match": {
+        "label": "11",
+        "text_starts": "The person habituated to pleasant smell should be made to vomiting by smelling a"
+      },
+      "verse": "11",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "The person habituated to pleasant smell should be made to vomiting by smelling a flower which has been sprinkled over with the fruit -juice and the powder of the dried flowers of the bottle gourd.",
+      "hint": "look up Kalpasthana 3, verse 11 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "048",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/kalpasthana_ch04.json",
+      "chapter": "Kalpasthana 4",
+      "section": "Different preparations",
+      "verse_before": "9: The fruit should be given mixed with food to alleviate vomiting and heart disease.",
+      "verse_after": "10: One after being saturated with meat soup, milk, gruel etc. vomits easily by inhaling the flowers of water lily etc. impr",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Dhamargava_Kalpa_Adhyaya",
+      "match": {
+        "label": "6",
+        "text_starts": "Note: Collection of fruits: Fruits of dhamargava are plucked in spring or autumn"
+      },
+      "verse": "6",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Note: Collection of fruits: Fruits of dhamargava are plucked in spring or autumn season when there are abundant flowers that are growing on flat, even lands that are well nurtured by the kusha and rohisa. These plants should not be grown directly in sun, and neither along the river bank nor has chasms and crevices or anthills. The fruits themselves ought to be fully developed, ripen and with their",
+      "hint": "look up Kalpasthana 4, verse 6 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "049",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/kalpasthana_ch05.json",
+      "chapter": "Kalpasthana 5",
+      "section": "Various preparations",
+      "verse_before": "7-8: The fruit (seeds) of both types when mature and dry should be collected in proper time. They should be crushed in quanti",
+      "verse_after": "9: The powder of these seeds should be impregnated with latex of arka for eight days and then should be taken in quantity o",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Vatsaka_Kalpa_Adhyaya",
+      "match": {
+        "label": "9",
+        "text_starts": "This excellent emetic should be taken to eliminate pitta and kapha."
+      },
+      "verse": "9",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "This excellent emetic should be taken to eliminate pitta and kapha.",
+      "hint": "look up Kalpasthana 5, verse 9 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "050",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/nidanasthana_ch01.json",
+      "chapter": "Nidanasthana 1",
+      "section": "Samkhya samprapti (numerical classification)",
+      "verse_before": "12: Samprapti can be further classified, depending upon certain specific characteristics, by sankhya (numerical classificati",
+      "verse_after": "12: Pradhanya (dominance) indicates the dominance or primacy of one particular dosha above other dosha. If two dosha get vit",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Jwara_Nidana_Adhyaya",
+      "match": {
+        "label": "12",
+        "text_starts": "Sankhya type of classification of samprapti numerically groups diseases by their"
+      },
+      "current": {
+        "verse_start": 12,
+        "verse_end": 12
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Sankhya type of classification of samprapti numerically groups diseases by their pathogenesis, such as, eight types of jwara(fever), five types of gulma (abdominal lump), seven types of kushtha (skin diseases), etc. [12.1].",
+      "sanskrit": "सङ्ख्या तावद्यथा- अष्टौ ज्वराः, पञ्च गुल्माः, सप्त कुष्ठान्येवमादिः|१२|",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "051",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/nidanasthana_ch01.json",
+      "chapter": "Nidanasthana 1",
+      "section": "Pradhanya samprapti (Classification on dominance)",
+      "verse_before": "12: Sankhya type of classification of samprapti numerically groups diseases by their pathogenesis, such as, eight types of j",
+      "verse_after": "12: Diseases are of two varieties - nija (endogenous) or agantu (exogenous). On the basis of vitiation of the doshas, diseas",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Jwara_Nidana_Adhyaya",
+      "match": {
+        "label": "12",
+        "text_starts": "Pradhanya (dominance) indicates the dominance or primacy of one particular dosha"
+      },
+      "current": {
+        "verse_start": 12,
+        "verse_end": 12
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Pradhanya (dominance) indicates the dominance or primacy of one particular dosha above other dosha. If two dosha get vitiated, the comparative term tara is used to indicate the predominant one. If, all the three dosha get vitiated then the superlative term tama is used to indicate the most predominant one. [12.2]",
+      "sanskrit": "प्राधान्यं पुनर्दोषाणां तरतमाभ्यामुपलभ्यते तत्र द्वयोस्तरः, त्रिषु तम इति|१२|",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "052",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/nidanasthana_ch01.json",
+      "chapter": "Nidanasthana 1",
+      "section": "Vidhi samprapti (Classification on prognosis)",
+      "verse_before": "12: Pradhanya (dominance) indicates the dominance or primacy of one particular dosha above other dosha. If two dosha get vit",
+      "verse_after": "12: Predominance of one or the other attribute of the three dosha (in the manifestation of the disease) is known as vikalpa ",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Jwara_Nidana_Adhyaya",
+      "match": {
+        "label": "12",
+        "text_starts": "Diseases are of two varieties - nija (endogenous) or agantu (exogenous). On the "
+      },
+      "current": {
+        "verse_start": 12,
+        "verse_end": 12
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Diseases are of two varieties - nija (endogenous) or agantu (exogenous). On the basis of vitiation of the doshas, diseases could be of three types; they could also be of four varieties, viz. sadhya (curable), asadhya (incurable), mrudu (mild), and daruna (severe). [12.3]",
+      "sanskrit": "विधिर्नाम- द्विविधा व्याधयो निजागन्तुभेदेन,त्रिविधास्त्रिदोषभेदेन, चतुर्विधाः साध्यासाध्यमृदुदारुणभेदेन|१२|",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "053",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/nidanasthana_ch01.json",
+      "chapter": "Nidanasthana 1",
+      "section": "Vikalpa samprapti (pathogenesis on fraction of dosha)",
+      "verse_before": "12: Diseases are of two varieties - nija (endogenous) or agantu (exogenous). On the basis of vitiation of the doshas, diseas",
+      "verse_after": "12: Specific time of aggravation and manifestation of diseases is determined on the basis of the variations in seasons, time",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Jwara_Nidana_Adhyaya",
+      "match": {
+        "label": "12",
+        "text_starts": "Predominance of one or the other attribute of the three dosha (in the manifestat"
+      },
+      "current": {
+        "verse_start": 12,
+        "verse_end": 12
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Predominance of one or the other attribute of the three dosha (in the manifestation of the disease) is known as vikalpa here. [12.4]",
+      "sanskrit": "समवेतानां पुनर्दोषाणामंशांशबलविकल्पो विकल्पोऽस्मिन्नर्थे|१२|",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "054",
+      "type": "missing_english",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/sutrasthana_ch05.json",
+      "chapter": "Sutrasthana 5",
+      "section": "Summary",
+      "verse_before": "105-111: Here are the verses:\nThe ideal quantity of food, the articles of food, determination of quantity with reference to their",
+      "verse_after": null,
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Matrashiteeya_Adhyaya",
+      "match": {
+        "label": "5",
+        "text_starts": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने मात्राशितीयो नाम पञ्चमोऽध्य"
+      },
+      "verse": "5",
+      "why": "the website has the Sanskrit here but no translation",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने मात्राशितीयो नाम पञ्चमोऽध्यायः समाप्तः||५||",
+      "your_fix": {
+        "english": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "055",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/sutrasthana_ch07.json",
+      "chapter": "Sutrasthana 7",
+      "section": "Indications to stop vyayama (exercise)",
+      "verse_before": "33: Exhaustion, fatigue, wasting (of body tissues), thirst, bleeding from different parts of the body (raktapitta), pratamak",
+      "verse_after": "34: Exercise, laughing, speaking, walking, sexual activities and staying awake at night should not be practiced in excess by",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Naveganadharaniya_Adhyaya",
+      "match": {
+        "label": "34",
+        "text_starts": "Perspiration, increase in respiratory rate, feeling of lightness of body, and co"
+      },
+      "current": {
+        "verse_start": 34,
+        "verse_end": 34
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Perspiration, increase in respiratory rate, feeling of lightness of body, and congestion in cardiac (heart) region and such other organs of the body are signs of reaching threshold of exercise and one should stop the exercise.(1) (Note: This verse seems to be added later and was not a part of original text.)",
+      "sanskrit": "(स्वेदागमः श्वासवृद्धिर्गात्राणां लाघवं तथा|\nहृदयाद्युपरोधश्च इति व्यायामलक्षणम्||१||)",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    },
+    {
+      "id": "056",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/sutrasthana_ch26.json",
+      "chapter": "Sutrasthana 26",
+      "section": "Summary",
+      "verse_before": "107-113: In summary, different views of the sages regarding rasa, drugs according to properties and actions, number of drugs acco",
+      "verse_after": null,
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Atreyabhadrakapyiya_Adhyaya",
+      "match": {
+        "label": "26",
+        "text_starts": "Thus, ends the twenty sixth chapter on Atreya Bhadrakapya etc. in Sutra Sthana i"
+      },
+      "verse": "26",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Thus, ends the twenty sixth chapter on Atreya Bhadrakapya etc. in Sutra Sthana in the treatise composed by Agnivesha and redacted by Charak.",
+      "hint": "look up Sutrasthana 26, verse 26 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "057",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/sutrasthana_ch27.json",
+      "chapter": "Sutrasthana 27",
+      "section": "Qualities of the legumes",
+      "verse_before": "31: All varieties of legumes are sweet, cold in potency, heavy, destructive of strength, and dehydrating. They should be tak",
+      "verse_after": "33: Pigeon-pea (Cajanus cajan Linn. Mill Sp) is useful in curing kapha and pitta and stimulates vata, while avalguja (bakuch",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Annapanavidhi_Adhyaya",
+      "match": {
+        "label": "32",
+        "text_starts": "The shimbi jataya (variety of legumes) is dry, astringent in taste, provokesvata"
+      },
+      "verse": "32",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "The shimbi jataya (variety of legumes) is dry, astringent in taste, provokesvata in the abdomen and is an anaphrodisiac. It also, is not good for the eye and causes slow and irregular digestion.",
+      "hint": "look up Sutrasthana 27, verse 32 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "058",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/sutrasthana_ch27.json",
+      "chapter": "Sutrasthana 27",
+      "section": "Class of mamsa (meat)",
+      "verse_before": "56-60: Next we talk of the general qualities of the flesh of these animals:\nThe tearer, the burrower, the wetland, the aquatic ",
+      "verse_after": "59-60: Now the general qualities of the quail and bustard families of gallinaceous birds, the pecker class of birds, and the ja",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Annapanavidhi_Adhyaya",
+      "match": {
+        "label": "58",
+        "text_starts": "The physician should prescribe the flesh of the tearer group of carnivorous anim"
+      },
+      "verse": "58",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "The physician should prescribe the flesh of the tearer group of carnivorous animals to patients suffering from chronic piles, assimilation disorders and consumption.",
+      "hint": "look up Sutrasthana 27, verse 58 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "059",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/sutrasthana_ch27.json",
+      "chapter": "Sutrasthana 27",
+      "section": "Class of mamsa (meat)",
+      "verse_before": "58: The physician should prescribe the flesh of the tearer group of carnivorous animals to patients suffering from chronic p",
+      "verse_after": "61: The flesh of the goat (capra hircus) is not very cold in potency, not heavy, and not unctuous. It helps keep the dosha i",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Annapanavidhi_Adhyaya",
+      "match": {
+        "label": "59-60",
+        "text_starts": "Now the general qualities of the quail and bustard families of gallinaceous bird"
+      },
+      "verse": "59-60",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Now the general qualities of the quail and bustard families of gallinaceous birds, the pecker class of birds, and the jangala antelopes. The flesh of the common quail family of gallinaceous birds, pecker family of birds and jangala animals is light, cold in potency, sweet, and slightly astringent in taste and is beneficial to those who suffer from vitiation of three dosha in which pitta is predomi",
+      "hint": "look up Sutrasthana 27, verse 59-60 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "060",
+      "type": "missing_sanskrit",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/sutrasthana_ch27.json",
+      "chapter": "Sutrasthana 27",
+      "section": "Class of cooked food preparations",
+      "verse_before": "276: The heaviness and lightness of preparations must be determined according to the combination of the above mentioned subst",
+      "verse_after": "278: The preparation called rasala (curds or puddings mixed sugar and spices) is nourishing, aphrodisiac, unctuous, strengthe",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Annapanavidhi_Adhyaya",
+      "match": {
+        "label": "277",
+        "text_starts": "Vimardaka (Cassia tora) prepared with ripe, unripe, softened and roasted substan"
+      },
+      "verse": "277",
+      "why": "the website has an English translation here but no Devanagari",
+      "english": "Vimardaka (Cassia tora) prepared with ripe, unripe, softened and roasted substances is heavy, cordial, aphrodisiac and well-suited to physically strong individuals.",
+      "hint": "look up Sutrasthana 27, verse 277 on https://niimh.nic.in/ebooks/ecaraka/",
+      "your_fix": {
+        "sanskrit": null,
+        "not_available": null
+      }
+    },
+    {
+      "id": "061",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/sutrasthana_ch29.json",
+      "chapter": "Sutrasthana 29",
+      "section": "",
+      "verse_before": null,
+      "verse_after": "1-2: Now we shall expound the chapter \"Dashapranayataneeya\" (Ten principal seats of the life forces). Thus said Lord Atreya.",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Dashapranayataneeya_Adhyaya",
+      "match": {
+        "label": "1-2",
+        "text_starts": "The narration of the chapter on the ten seats of the life forces begins"
+      },
+      "current": {
+        "verse_start": 1,
+        "verse_end": 2
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "The narration of the chapter on the ten seats of the life forces begins",
+      "sanskrit": "दशप्राणायतनीयाध्यायोपक्रमः",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null
+      }
+    }
+  ]
+}

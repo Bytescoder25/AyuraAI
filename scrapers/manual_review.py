@@ -1,0 +1,247 @@
+#!/usr/bin/env python3
+"""Items in the scraped data that need a human decision, and applying the answers.
+
+    python scrapers/manual_review.py build   # write data/manual_review/manual_fixes.json
+    python scrapers/manual_review.py apply   # copy your answers into data/raw/
+
+Fill in the ``your_fix`` fields of the JSON file, then run ``apply``. Answers
+live in that file, not in data/raw/, because every crawl rewrites data/raw/;
+``apply`` can be run again after any crawl to restore them. ``build`` keeps
+answers you have already written.
+
+Run order: crawl -> resolve_uncertain_verses.py -> manual_review.py apply -> verify_scrape.py
+"""
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+RAW = ROOT / "data" / "raw"
+REVIEW_FILE = ROOT / "data" / "manual_review" / "manual_fixes.json"
+RESOLUTION_REPORT = ROOT / "data" / "reports" / "verse_resolution.json"
+NIIMH = "https://niimh.nic.in/ebooks/ecaraka/"
+
+INSTRUCTIONS = [
+    "Each item below needs a decision the scraper could not make safely.",
+    "Fill in the fields under 'your_fix' and leave the rest as it is.",
+    "Leave a field null to decide later. Then run: python scrapers/manual_review.py apply",
+    "uncertain_verse_number / inferred_verse_number: set verse_start and verse_end "
+    "(same number for a single verse). To keep the current number, copy it in.",
+    "missing_sanskrit: paste the Devanagari into 'sanskrit' (NIIMH e-Caraka is a good source), "
+    "or set 'not_available' to true if no edition has it.",
+    "missing_english: paste a translation into 'english', or set 'not_available' to true.",
+    "Your answers are kept when this file is rebuilt, and 'apply' can be re-run after any crawl.",
+]
+
+
+# ----------------------------------------------------------------------
+# Locating an entry again after a re-crawl
+# ----------------------------------------------------------------------
+
+def _text_of(entry: dict) -> str:
+    return entry.get("text") or entry.get("english") or entry.get("sanskrit") or ""
+
+
+def _match_key(entry: dict, label_field: str) -> dict:
+    """What identifies an entry across crawls: its website label and opening text."""
+    return {
+        "label": entry.get("source_label") or entry.get(label_field) or "",
+        "text_starts": _text_of(entry)[:80],
+    }
+
+
+def _find(entries: list[dict], match: dict, label_field: str) -> dict | None:
+    for entry in entries:
+        key = _match_key(entry, label_field)
+        if key["label"] == match["label"] and key["text_starts"] == match["text_starts"]:
+            return entry
+    return None
+
+
+def _neighbour(entries, index, label_field, text_field):
+    if 0 <= index < len(entries):
+        e = entries[index]
+        return f"{e.get(label_field)}: {(e.get(text_field) or e.get('sanskrit') or '')[:120]}"
+    return None
+
+
+# ----------------------------------------------------------------------
+# build
+# ----------------------------------------------------------------------
+
+def build() -> int:
+    hints = {}
+    if RESOLUTION_REPORT.exists():
+        for decision in json.loads(RESOLUTION_REPORT.read_text(encoding="utf-8"))["decisions"]:
+            hints[(decision["chapter"], decision["website_label"])] = (
+                f"closest CarakaOnline passage: {decision['best_match']} "
+                f"(word overlap {decision['score']}, lead {decision['margin']}) — too weak to use"
+            )
+
+    items = []
+
+    for path in sorted((RAW / "wisdomlib").glob("*.json")):
+        chapter = json.loads(path.read_text(encoding="utf-8"))
+        content = chapter["content"]
+        pages = {p["page"]: p["url"] for p in chapter.get("pages", [])}
+        for index, verse in enumerate(content):
+            if not verse.get("verse_uncertain"):
+                continue
+            items.append({
+                "type": "uncertain_verse_number",
+                "source": "wisdomlib",
+                "file": str(path.relative_to(ROOT)),
+                "chapter": f"{chapter['sthana']} {chapter['chapter_number']}"
+                + (f", quarter {verse['pada']}" if verse.get("pada") else ""),
+                "website_label": verse.get("source_label", verse["verse_number"]),
+                "current": {"verse_start": verse["verse_start"], "verse_end": verse["verse_end"]},
+                "why": verse.get("label_note"),
+                "verse_before": _neighbour(content, index - 1, "verse_number", "text"),
+                "text": verse["text"][:400],
+                "verse_after": _neighbour(content, index + 1, "verse_number", "text"),
+                "hint": hints.get((path.stem, verse.get("source_label", verse["verse_number"]))),
+                "check_on": pages.get(verse.get("page"), chapter["url"]),
+                "match": _match_key(verse, "verse_number"),
+                "your_fix": {"verse_start": None, "verse_end": None},
+            })
+
+    for path in sorted((RAW / "carakaonline").glob("*.json")):
+        chapter = json.loads(path.read_text(encoding="utf-8"))
+        shlokas = chapter["shlokas"]
+        where = f"{chapter['sthana']} {chapter['chapter_number']}"
+        for index, shloka in enumerate(shlokas):
+            common = {
+                "source": "carakaonline",
+                "file": str(path.relative_to(ROOT)),
+                "chapter": where,
+                "section": shloka.get("section"),
+                "verse_before": _neighbour(shlokas, index - 1, "shloka_number", "english"),
+                "verse_after": _neighbour(shlokas, index + 1, "shloka_number", "english"),
+                "check_on": chapter["url"],
+                "match": _match_key(shloka, "shloka_number"),
+            }
+            if shloka.get("verse_inferred"):
+                items.append({
+                    "type": "inferred_verse_number", **common,
+                    "current": {"verse_start": shloka["verse_start"], "verse_end": shloka["verse_end"]},
+                    "why": "the website prints no verse number here; the scraper took the next "
+                           "number (or the gap between its neighbours)",
+                    "english": shloka["english"][:400],
+                    "sanskrit": shloka["sanskrit"][:300],
+                    "your_fix": {"verse_start": None, "verse_end": None},
+                })
+            if not shloka["sanskrit"].strip():
+                items.append({
+                    "type": "missing_sanskrit", **common,
+                    "verse": shloka["shloka_number"],
+                    "why": "the website has an English translation here but no Devanagari",
+                    "english": shloka["english"][:400],
+                    "hint": f"look up {where}, verse {shloka['shloka_number']} on {NIIMH}",
+                    "your_fix": {"sanskrit": None, "not_available": None},
+                })
+            if not shloka["english"].strip():
+                items.append({
+                    "type": "missing_english", **common,
+                    "verse": shloka["shloka_number"],
+                    "why": "the website has the Sanskrit here but no translation",
+                    "sanskrit": shloka["sanskrit"],
+                    "your_fix": {"english": None, "not_available": None},
+                })
+
+    # Keep answers already written in an earlier version of the file.
+    previous = {}
+    if REVIEW_FILE.exists():
+        for old in json.loads(REVIEW_FILE.read_text(encoding="utf-8")).get("items", []):
+            previous[(old["type"], old["file"], json.dumps(old["match"], ensure_ascii=False))] = old["your_fix"]
+    kept = 0
+    for number, item in enumerate(items, start=1):
+        item["id"] = f"{number:03d}"
+        answer = previous.get((item["type"], item["file"], json.dumps(item["match"], ensure_ascii=False)))
+        if answer and any(value is not None for value in answer.values()):
+            item["your_fix"] = answer
+            kept += 1
+
+    # id first, for readability
+    items = [{"id": item.pop("id"), **item} for item in items]
+    summary = {}
+    for item in items:
+        summary[item["type"]] = summary.get(item["type"], 0) + 1
+
+    REVIEW_FILE.parent.mkdir(parents=True, exist_ok=True)
+    REVIEW_FILE.write_text(
+        json.dumps({"instructions": INSTRUCTIONS, "summary": summary, "items": items},
+                   ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"Wrote {len(items)} items to {REVIEW_FILE.relative_to(ROOT)}: {summary}")
+    if kept:
+        print(f"Kept {kept} answers from the previous file.")
+    return 0
+
+
+# ----------------------------------------------------------------------
+# apply
+# ----------------------------------------------------------------------
+
+def apply() -> int:
+    if not REVIEW_FILE.exists():
+        print("No review file yet — run: python scrapers/manual_review.py build")
+        return 1
+    items = json.loads(REVIEW_FILE.read_text(encoding="utf-8"))["items"]
+
+    applied, waiting, missing = 0, 0, []
+    chapters: dict[str, dict] = {}
+    for item in items:
+        fix = item["your_fix"]
+        if all(value is None for value in fix.values()):
+            waiting += 1
+            continue
+        path = ROOT / item["file"]
+        chapter = chapters.setdefault(item["file"], json.loads(path.read_text(encoding="utf-8")))
+        entries = chapter.get("content") or chapter.get("shlokas")
+        label_field = "verse_number" if "content" in chapter else "shloka_number"
+        entry = _find(entries, item["match"], label_field)
+        if entry is None:
+            missing.append(item["id"])
+            continue
+
+        if item["type"] in ("uncertain_verse_number", "inferred_verse_number"):
+            start = fix["verse_start"]
+            end = fix["verse_end"] if fix["verse_end"] is not None else start
+            if start is None:  # only the end filled in: not answered yet
+                waiting += 1
+                continue
+            entry.setdefault("source_label", entry.get(label_field))
+            entry["verse_start"], entry["verse_end"] = start, end
+            entry[label_field] = str(start) if start == end else f"{start}-{end}"
+            entry["verse_uncertain"] = entry["verse_inferred"] = False
+            entry["label_note"] = f"fixed by hand (manual_fixes.json item {item['id']})"
+        elif item["type"] == "missing_sanskrit" and fix.get("sanskrit"):
+            entry["sanskrit"] = fix["sanskrit"].strip()
+            entry["sanskrit_note"] = f"added by hand (manual_fixes.json item {item['id']})"
+        elif item["type"] == "missing_english" and fix.get("english"):
+            entry["english"] = fix["english"].strip()
+            entry["english_note"] = f"added by hand (manual_fixes.json item {item['id']})"
+        elif fix.get("not_available"):
+            entry["not_available_note"] = f"checked by hand: not available (item {item['id']})"
+        applied += 1
+
+    for relative, chapter in chapters.items():
+        (ROOT / relative).write_text(json.dumps(chapter, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    print(f"Applied {applied}, waiting for an answer {waiting}.")
+    if missing:
+        print(f"Could not find items {missing} — the data changed since the file was built; "
+              "run 'build' again (your answers are kept).")
+    return 1 if missing else 0
+
+
+if __name__ == "__main__":
+    command = sys.argv[1] if len(sys.argv) > 1 else ""
+    if command == "build":
+        raise SystemExit(build())
+    if command == "apply":
+        raise SystemExit(apply())
+    print(__doc__)
+    raise SystemExit(2)
