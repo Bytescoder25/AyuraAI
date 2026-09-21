@@ -8,7 +8,7 @@
   "chapter_title_english": "Taste-based factors for the measurement of diseases and drugs",
   "wiki_page": "Rasa Vimana Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Rasa_Vimana_Adhyaya",
-  "scraped_at": "2026-09-21T08:10:46+00:00",
+  "scraped_at": "2026-09-21T09:39:10+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -19,7 +19,9 @@
       "transliteration": "athātō rasavimānaṁ vyākhyāsyāmaḥ||1||\niti ha smāha bhagavānātrēyaḥ||2||",
       "english": "Now we shall expound the chapter Rasa Vimana(Taste-based factors for the measurement of diseases and drugs). Thus said Lord Atreya.",
       "section": "",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "3",
@@ -30,7 +32,9 @@
       "transliteration": "iha khalu vyādhīnāṁ nimittapūrvarūparūpōpaśayasaṅkhyāprādhānyavidhivikalpa balakālaviśēṣānanupraviśyānantaraṁ dōṣabhēṣajadēśakālabalaśarīrasārāhārasātmyasattvaprakr̥tivayasāṁ mānamavahitamanasā yathāvajjñēyaṁ bhavati bhiṣajā, dōṣādimānajñānāyattatvāt kriyāyāḥ|\nna hyamānajñō dōṣādīnāṁ bhiṣag vyādhinigrahasamarthō bhavati|\ntasmāddōṣādimānajñānārthaṁ vimānasthānamupadēkṣyāmō'gnivēśa!||3||",
       "english": "After comprehending the features of a disease in terms of its etiology, prodromal features, signs and symptoms, suitability, number, predominance of morbid factor, classification, proportional variation, intensity and duration, the physician should assess carefully the features of the drugs, agents, and the constitution of the patient (dosha, drugs, place, time, strength, body, constitutional dominance of one or the other dhatu, diet, suitability, psyche, constitution and age) because the therapeutic interventions depend on the knowledge of the features of dosha, etc. A physician having no knowledge of the features of dosha is incapable of controlling the disease. Hence O Agnivesha! For the knowledge of the features of dosha, etc., we shall describe this section on vimana (specific features)",
       "section": "Importance and objective of vimana sthana",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "4",
@@ -41,7 +45,9 @@
       "transliteration": "tatrādau rasadravyadōṣavikāraprabhāvān vakṣyāmaḥ|\nrasāstāvat ṣaṭ- madhurāmlalavaṇakaṭutiktakaṣāyāḥ|\ntē samyagupayujyamānāḥ śarīraṁ yāpayanti, mithyōpayujyamānāstu khalu dōṣaprakōpāyōpakalpantē||4||",
       "english": "To start with, we shall talk about the effects of rasa, dravya (substance), dosha and vikara (disorder). Rasas, as we know, are six - sweet, sour, saline, pungent, bitter and astringent. These maintain the body in harmony if used appropriately otherwise vitiate the dosha.",
       "section": "Effect of Rasa",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "5",
@@ -52,7 +58,9 @@
       "transliteration": "dōṣāḥ punastrayō vātapittaślēṣmāṇaḥ|\ntē prakr̥tibhūtāḥ śarīrōpakārakā bhavanti, vikr̥timāpannāstu khalu nānāvidhairvikāraiḥ śarīramupatāpayanti||5||",
       "english": "Dosha are three - vata, pitta and kapha. In their normal state, these are beneficial to the body while in an abnormal state, these afflict the body with various disorders.",
       "section": "Effect of rasa on dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "6",
@@ -63,7 +71,9 @@
       "transliteration": "tatra dōṣamēkaikaṁ trayastrayō rasā janayanti, trayastrayaścōpaśamayanti|\ntadyathā- kaṭutiktakaṣāyā vātaṁ janayanti, madhurāmlalavaṇāstvēnaṁ śamayanti; kaṭvamlalavaṇāḥ pittaṁ janayanti, madhuratiktakaṣāyāstvēnacchmayanti; madhurāmlalavaṇāḥ ślēṣmāṇaṁ janayanti, kaṭutiktakaṣāyāstvēnaṁ śamayanti||6||",
       "english": "Three rasas aggravate one dosha while the other three pacify it. For example, pungent, bitter and astringent (rasa) aggravate vata while sweet, sour and saline pacify it. Likewise, pungent, sour and saline rasas aggravate pitta while sweet, bitter and astringent ones pacify it. Sweet, sour and saline rasa aggravate kapha while pungent, bitter and astringent pacify it.",
       "section": "Effect of rasa on dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "7",
@@ -74,7 +84,9 @@
       "transliteration": "rasadōṣasannipātē tu yē rasā yairdōṣaiḥ samānaguṇāḥ samānaguṇabhūyiṣṭhā vā bhavanti tē tānabhivardhayanti, viparītaguṇā viparītaguṇabhūyiṣṭhā vā śamayantyabhyasyamānā iti|\nētadvyavasthāhētōḥ ṣaṭtvamupadiśyatē rasānāṁ parasparēṇāsaṁsr̥ṣṭānāṁ, tritvaṁ ca dōṣāṇām||7||",
       "english": "In case of the conjunction of rasa and dosha, rasas aggravate those dosha sharing similar properties and pacify those that have opposing or antagonistic properties. This explains six rasas for the three dosha.",
       "section": "Effect of rasa on dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "8",
@@ -85,7 +97,9 @@
       "transliteration": "saṁsargavikalpavistarō hyēṣāmaparisaṅkhyēyō bhavati, vikalpabhēdāparisaṅkhyēyatvāt||8||",
       "english": "Details of mutual combinations and proportional variations with regard to them are innumerable because these variations are innumerable.",
       "section": "Effect of rasa on dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "9",
@@ -96,7 +110,9 @@
       "transliteration": "tatra khalvanēkarasēṣu dravyēṣvanēkadōṣātmakēṣu ca vikārēṣu rasadōṣaprabhāvamēkaikaśyēnābhisamīkṣya tatō dravyavikārayōḥ prabhāvatattvaṁ vyavasyēt||9||",
       "english": "Whether it is an agent (generically termed dravya in Sanskrit) with multiple rasas or a disorder having afflictions of various dosha, one should first critically analyze the role of each rasa or dosha individually and then determine the effect of the dravya and the disorder.",
       "section": "Effect of rasa on dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "10",
@@ -107,7 +123,9 @@
       "transliteration": "na tvēvaṁ khalu sarvatra|\nna hi vikr̥tiviṣamasamavētānāṁ nānātmakānāṁ parasparēṇa cōpahatānāmanyaiśca vikalpanairvikalpitānāmavayavaprabhāvānumānēnaiva samudāyaprabhāvatattvamadhyavasātuṁ śakyam||10||",
       "english": "But this rule is not applicable universally because in case of complex disorders (and dravya) where the effect is not exactly in accordance with the cause due to multiple causative factors operating, with differing (often conflicting) modes of operation, it is not possible to determine the effect of the dravya or the disease on the basis of the effect of individual rasa or dosha.",
       "section": "Effect of rasa on dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "11",
@@ -118,7 +136,9 @@
       "transliteration": "tathāyuktē hi samudayē samudāyaprabhāvatattvamēvamēvōpalabhya tatō dravyavikāraprabhāvatattvaṁ vyavasyēt||11||",
       "english": "In such cases, the effect of the dravya or the disease is ascertained on the basis of their cumulative action.",
       "section": "Effect of rasa on dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "12",
@@ -129,7 +149,9 @@
       "transliteration": "tasmādrasaprabhāvataśca dravyaprabhāvataśca dōṣaprabhāvataśca vikāraprabhāvataśca tattvamupadēkṣyāmaḥ||12||",
       "english": "Hence we shall describe the concept according to the effect of rasa (individual) and dravya (total) on one side and dosha (individual) and disease (total) on the other.",
       "section": "Effect of rasa on dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "13",
@@ -140,7 +162,9 @@
       "transliteration": "tatraiṣa rasaprabhāva upadiṣṭō bhavati|\ndravyaprabhāvaṁ punarupadēkṣyāmaḥ|\ntailasarpirmadhūni vātapittaślēṣmapraśamanārthāni dravyāṇi bhavanti||13||",
       "english": "The effects of the six types of rasa were described in an earlier verse. Now we shall describe the effect of dravya. Oil, ghee and honey are the substances capable of pacifying vata, pitta and kapha respectively.",
       "section": "Dravya prabhava (effect of dravya)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "14",
@@ -151,7 +175,9 @@
       "transliteration": "tatra tailaṁ snēhauṣṇyagauravōpapannatvādvātaṁ jayati satatamabhyasyamānaṁ; vātō hi raukṣyaśaityalāghavōpapannō viruddhaguṇō bhavati, viruddhaguṇasannipātē hi bhūyasā'lpamavajīyatē, tasmāttailaṁ vātaṁ jayati satatamabhyasyamānam|\nsarpiḥ khalvēvamēva pittaṁ jayati, mādhuryācchaityānmandatvācca; pittaṁ hyamadhuramuṣṇaṁ tīkṣṇaṁ ca|\nmadhu ca ślēṣmāṇaṁ jayati, raukṣyāttaikṣṇyāt kaṣāyatvācca; ślēṣmā hi snigdhō mandō madhuraśca |\nyaccānyadapi kiñciddravyamēvaṁ vātapittakaphēbhyō guṇatō viparītaṁ syāttaccaitāñjayatyabhyasyamānam||14||",
       "english": "Oil possesses the properties of unctuousness, hotness and heaviness and as such pacifies vata when used regularly. Vata possesses roughness, coldness and lightness and is thus pacified by the habitual use of oil. In the same way, ghee's sweetness, coldness and dullness overcomes pitta's non-sweet, hot and sharp properties. Finally, honey's roughness, sharpness and astringency neutralizes the effects of kapha's unctuous, dull and sweet properties. Any other substance which is antagonistic in properties to vata, pitta and kapha will similarly help in pacifying them when used regularly.",
       "section": "Dravya prabhava (effect of dravya)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "15",
@@ -162,7 +188,9 @@
       "transliteration": "atha khalu trīṇi dravyāṇi nātyupayuñjītādhikamanyēbhyō dravyēbhyaḥ; tadyathā- pippalī, kṣāraḥ, lavaṇamiti||15||",
       "english": "Now there are three substances whose excessive use is strictly prohibited in comparison to other ones - long pepper, alkali and salt.",
       "section": "Three substances contra-indicated for long term consumption and their effects on body",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "16",
@@ -173,7 +201,9 @@
       "transliteration": "pippalyō hi kaṭukāḥ satyō madhuravipākā gurvyōnātyarthaṁ snigdhōṣṇāḥ praklēdinyō bhēṣajābhimatāścatāḥ sadyaḥ; śubhāśubhakāriṇyō bhavanti; āpātabhadrāḥ, prayōgasamasādguṇyāt; dōṣasañcayānubandhāḥ;- satatamupayujyamānā hi gurupraklēditvācchlēṣmāṇamutklēśayanti, auṣṇyāt pittaṁ, na ca vātapraśamanāyōpakalpantē'lpasnēhōṣṇabhāvāt; yōgavāhinyastu khalu bhavanti; tasmāt pippalīrnātyupayuñjīta||16||",
       "english": "Long peppers are pungent but sweet in vipaka, heavy, not too unctuous, hot and moistening. They are considered to be among the most effective of drugs and exhibit their good or bad effect fairly quickly. If used properly and sparingly, they are beneficial but still lead to consequent accumulation of doshas. If used regularly, however, they aggravate kapha due to their heaviness and moistening properties, pitta due to their hotness while they are unable to pacify vata because of little unctuousness and hotness. Hence one should not use long peppers excessively.",
       "section": "Effect of long term consumption of long pepper",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "17",
@@ -184,7 +214,9 @@
       "transliteration": "kṣāraḥ punarauṣṇyataikṣṇayalāghavōpapannaḥ klēdayatyādau paścādviśōṣayati, sa pacanadahanabhēdanārthamupayujyatē; sō'tiprayujyamānaḥ kēśākṣihr̥dayapuṁstvōpaghātakaraḥ sampadyatē|\nyē hyēnaṁ grāmanagaranigamajanapadāḥ satatamupayuñjatē ta āndhyaṣāṇḍhyakhālityapālityabhājō hr̥dayāpakartinaśca bhavanti, tadyathā- prācyāścīnāśca; tasmāt kṣāraṁ nātyupayuñjīta||17||",
       "english": "Alkali, endowed with hotness, sharpness and lightness at first acts like a liquid, but dries up subsequently. It is used for digestion, burning, and tearing but if used excessively, damages hair, eyes, heart and virility. The people of villages, cities, communes and districts who use it continuously suffer from blindness, impotency, baldness and grey hair, and constricting pain in the cardiac region, such as the inhabitants of the eastern region and China. Hence one should not use alkali excessively.",
       "section": "Effect of long term consumption of alkali",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "18",
@@ -195,7 +227,9 @@
       "transliteration": "lavaṇaṁ punarauṣṇyataikṣṇyōpapannam, anatiguru, anatisnigdham, upaklēdi, visraṁsanasamartham, annadravyarucikaram, āpātabhadraṁ prayōgasamasādguṇyāt, dōṣasañcayānubandhaṁ, tadrōcanapācanōpaklēdanavisraṁsanārthamupayujyatē|\ntadatyarthamupayujyamānaṁ glāniśaithilyadaurbalyābhinirvr̥ttikaraṁ śarīrasya bhavati|\nyē hyēnadgrāmanagaranigamajanapadāḥ satatamupayuñjatē, tē bhūyiṣṭhaṁ glāsnavaḥ śithilamāṁsaśōṇitā apariklēśasahāśca bhavanti|\ntadyathā- bāhlīkasaurāṣṭrikasaindhavasauvīrakāḥ; tē hi payasā'pi saha lavaṇamaśnanti|\nyē'pīha bhūmēratyūṣarā dēśāstēṣvōṣadhivīrudvanaspativānaspatyā na jāyantē'lpatējasō vā bhavanti, lavaṇōpahatatvāt|\ntasmāllavaṇaṁ nātyupayuñjīta|\nyē hyatilavaṇasātmyāḥ puruṣāstēṣāmapi khālityapālityāni valayaścākālē bhavanti||18||",
       "english": "Salt is endowed with hotness, sharpness, moistening, laxative, and relishing qualities and is not much heavy to digest and unctuous. It gives immediate benefits when used proper course and combination. But when used habitually or excessively, it causes accumulation of dosha.\nIts excessive usage causes malaise, laxity and debility in the body. The people of villages, cities, communes and districts who use it continuously are exceedingly depressed, have loose muscles and blood and low tolerance for pain. Such inhabitants as those of Bahlika, Saurashtra, Sindhu and Sauveera (countries / regions in ancient times) even take salt with milk. Moreover, such regions of the world have barren, saline soil and plants - herbs, shrubs, trees and big trees - that do not grow or are stunted because of damage by salt. Hence one should not use salt too much. Even the persons who tend to use excessive salt fall victims to untimely baldness, graying of hair and wrinkles.",
       "section": "Effect of long term consumption of salt",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "19",
@@ -206,7 +240,9 @@
       "transliteration": "tasmāttēṣāṁ tatsātmyataḥ kramēṇāpagamanaṁ śrēyaḥ|\nsātmyamapi hi kramēṇōpanivartyamānamadōṣamalpadōṣaṁ vā bhavati||19||",
       "english": "Hence it is beneficial for them to wean themselves away gradually from the habit of using these substances. The habituated things, if given up gradually, cause no or little harm.",
       "section": "Effect of long term consumption of salt",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "20",
@@ -217,7 +253,9 @@
       "transliteration": "sātmyaṁ nāma tad yadātmanyupaśētē; sātmyārthō hyupaśayārthaḥ|\ntattrividhaṁ pravarāvaramadhyavibhāgēna; saptavidhaṁ tu rasaikaikatvēna sarvarasōpayōgācca|\ntatra sarvarasaṁ pravaram, avaramēkarasaṁ, madhyaṁ tu pravarāvaramadhyastham|\ntatrāvaramadhyābhyāṁ sātmyābhyāṁ kramēṇaiva pravaramupapādayēt sātmyam|\nsarvarasamapi ca sātmyamupapannaḥ prakr̥tyādyupayōktraṣṭamāni sarvāṇyāhāravidhiviśēṣāyatanānyabhisamīkṣya hitamēvānurudhyēta||20||",
       "english": "Satmya(habituation) means that which suits the self. Satmya and upashaya have the same meaning. Based on one's habitual usage of rasas, satmya could be categorized into three types- superior, inferior and medium/average. The use of all the rasas collectively is considered superior, those that use only one rasa are considered inferior, while all scenarios that lie between these two are considered medium. Effort should be made to gradually move up from the inferior and the medium types of satmya to the superior type. Even if one has achieved the superior satmya or is habituated of using all the rasas collectively, the individual should strive to abide by the factors of dietetics and nutrition as mentioned in the following verse.",
       "section": "Satmya(adaptation/habituation)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "21",
@@ -228,7 +266,9 @@
       "transliteration": "tatra khalvimānyaṣṭāvāhāravidhiviśēṣāyatanāni bhavanti; tadyathā- prakr̥tikaraṇasaṁyōgarāśidēśakālōpayōgasaṁsthōpayōktraṣṭamāni (bhavanti)||21||",
       "english": "These are eight specific factors of method of dieting - prakriti (nature), karana (processing), samyoga (combination), rashi (quantity), desha (place), kala (time/ stage of the disease), upayoga -samstha (rules for use) and upayoktra (consumer).",
       "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "22-1",
@@ -239,7 +279,9 @@
       "transliteration": "tatra prakétirucyate svabhÁvo yah, sa punarÁhÁrauÒadhadrvyÁÆÁm svÁbhÁviko gurvÁdi guÆayoga½, tadhythÁ - mÁÒamudgyo½, ÐÚkareÆayoÐca ||1||",
       "english": "Prakriti is swabhava, or the natural attribute or trait of a substance, such as heaviness, etc. For example, the prakriti of black gram or pork is heavy, while that of green gram or deer meat is light. [22.1]",
       "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "22-2",
@@ -250,7 +292,9 @@
       "transliteration": "karaÆam puna½ svÁbhÁvikÁnÁm dravyÁÆÁmabhisaÉskÁra½| SaÉskaro hi guÆÁntarÁdhÁnamucyate, te guÆÁstoyÁgnisannikarÒaÐaucamanthana deÐa kÁlavÁsanabhÁvanÁdibhi½ kÁlaprakarÒabhÁjanÁdibhiÐcÁ dhÍyante ||2||",
       "english": "Karana (processing) is the making or refinement of the dravya, or the samskara that are added to the properties of those substances. These properties are imparted by contact of water and fire, by cleansing, churning, place, time, infusing, steeping, etc. and also by the medium used for storage or processing (e.g., copper vessel, or earthen pot), etc. [22.2]",
       "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "22-3",
@@ -261,7 +305,9 @@
       "transliteration": "saÉyoga½ punardvayorbahÚnÁm vÁ dravyÁÆÁm saÉhatÍbhÁva½ sa viÐeÒamarabhate, yam punarnekaekaÐo drvyÁÆyÁrabhante, tadhyathÁ madhusarpiÒo½, madhumatsyapayasÁm ca saÉyoga½|| 3||",
       "english": "Samyoga (combination) is the aggregation or combination of two or more dravya. This exhibits peculiarities that are not seen in case of individual substances, such as combination of honey and ghee, and that of honey, fish and milk. [22.3]",
       "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "22-4",
@@ -272,7 +318,9 @@
       "transliteration": "rÁÐistu sarvagrahaparigrahav mÁtrÁmÁtraphalaviniÐcayÁrtha½, Tatra sarvasyÁhÁrasya PramÁÆagrahaÆamekapiÆÕena sarvagaha½, parigraha½ puna½ pramÁÆagrahaÆamekaekaÐ yenÁhÁradravyÁÆÁm, sarvasya hi graha½ sarvagrha½ sarvataÐca graha½ parigraha uryate ||4||",
       "english": "Rashi (quantity) consists of sarvagraha (account of a whole amount or unit) and parigraha (account of part of a substance, or of individual parts (in case the substance is a combination of multiple ingredients or parts)) which ascertain the effect of any food article taken in proper or improper quantity. [22.4]",
       "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "22-5",
@@ -283,7 +331,9 @@
       "transliteration": "deÒa½ puna½ sthÁnam, sa dravyÁÆÁmutpati pracÁrau deÐasÁtmyam cÁcaÒte || 5||",
       "english": "Desha denotes the geographic region relating that the substance(s) are local or endemic to, and thus, are suitable to. [22.5]",
       "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "22-6",
@@ -294,7 +344,9 @@
       "transliteration": "kÁlo hi NityagaÐcÁvasthikaÐca tatrÁvasthiko vikÁramapekÒate, Nityagastu ètusÁtmyÁpekÒa½ || 6||",
       "english": "Kala is time. It can be taken to be the ever moving time, as in seasons (e.g., suitable to seasons), or as duration from the standpoint of a condition (e.g., a condition that does not get treated within a specific duration becomes incurable). [22.6]",
       "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "22-7",
@@ -305,7 +357,9 @@
       "transliteration": "upayogasaÉsthÁ tÚpayoganiyama½, sa jÍrÆalakÒaÆÁ pekÒa½ ||7||",
       "english": "Upayogasamastha denotes the rules for dieting. This depends on the digestible features (of the food). [22.7]",
       "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "22-8",
@@ -316,7 +370,9 @@
       "transliteration": "UpayoktÁ punaryastamÁhÁramupayukte yadÁyattamo kasÁtmyam, ItyaÒÔÁvÁhÁravidhiviÐeÒÁyatanÁni vyÁkhyÁtanÍ Bhavanti || 22||",
       "english": "Upayokta is the one who consumes the food. On him depends the oka-satmya (i.e.,habituation developed by practice). Thus, are described the specific factors of the method of dieting.",
       "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "23",
@@ -327,7 +383,9 @@
       "transliteration": "ēṣāṁ viśēṣāḥ śubhāśubhaphalāḥ parasparōpakārakā bhavanti; tān bubhutsēta, buddhvā ca hitēpsurēva syāt; naca mōhāt pramādādvā priyamahitamasukhōdarkamupasēvyamāhārajātamanyadvā kiñcit||23||",
       "english": "The characteristics of the eight factors mentioned in the above verses are inter-dependent (for example, a substance of optimum quantity taken in the right season and in the right place). Any regimen prescribed should be done after gaining a thorough understanding of the food articles from these eight aspects for them to be wholesome. Food or any other dravya that is liked but is unwholesome and likely to result in unpleasant consequences should not be used by ignorance or carelessness.",
       "section": "Ashta vidha ahara visheshayatana ( eight specific factors for diet)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "24",
@@ -338,7 +396,9 @@
       "transliteration": "tatrēdamāhāravidhividhānamarōgāṇāmāturāṇāṁ cāpi kēṣāñcit kālē prakr̥tyaiva hitatamaṁ bhuñjānānāṁ bhavati- uṣṇaṁ, snigdhaṁ, mātrāvat, jīrṇē vīryāviruddham, iṣṭē dēśē, iṣṭasarvōpakaraṇaṁ, nātidrutaṁ, nātivilambitam, ajalpan, ahasan, tanmanā bhuñjīta, ātmānamabhisamīkṣya samyak||24||",
       "english": "The prescribed method of eating for the healthy and the sick (in certain cases) who take wholesome food timely and habitually is that one should eat warm, unctuous food in proper quantity, after the previously consumed food is digested. The food eaten should be non-antagonistic (i.e., not unsuitable to one's constitution or habit) and should be consumed in a favorable place, with all the favorable accessories, not too fast, not too slow, not while talking or laughing, and with full concentration.",
       "section": "Methods of taking meals (Ahara vidhi vidhana)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "25-1",
@@ -349,7 +409,9 @@
       "transliteration": "tasya sādguṇyamupadēkṣyāmaḥ- uṣṇamaśnīyāt; uṣṇaṁ hi bhujyamānaṁ svadatē, bhuktaṁ cāgnimaudaryamudīrayati, kṣipraṁ jarāṁ gacchati, vātamanulōmayati, ślēṣmāṇaṁ ca parihrāsasayati; tasmāduṣṇamaśnīyāt (1)|25|",
       "english": "(I will now explain their merits). One should eat warm (freshly cooked food) because it tastes well and the food consumed stimulates the digestive process, gets digested quickly, normalizes functions of vata dosha and reduces kapha dosha (which obstructs digestion process).[25.1]",
       "section": "Eat warm and freshly cooked food",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "25-2",
@@ -360,7 +422,9 @@
       "transliteration": "snigdhamaśnīyāt; snigdhaṁ hi bhujyamānaṁ svadatē, bhuktaṁ cānudīrṇamagnimudīrayati, kṣipraṁ jarāṁ gacchati, vātamanulōmayati, śarīramupacinōti, dr̥ḍhīkarōtīndriyāṇi, balābhivr̥ddhimupajanayati, varṇaprasādaṁ cābhinirvartayati; tasmāt snigdhamaśnīyāt (2)|25|",
       "english": "One should eat unctuous because it tastes well, the food consumed stimulates any dormant digestive process, gets digested quickly, normalizes functions of vata, nourishes body, provides firmness to sense organs, increases strength, and enhances complexion. [25.2]",
       "section": "Eat unctuous food",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "25-3",
@@ -371,7 +435,9 @@
       "transliteration": "mātrāvadaśnīyāt; mātrāvaddhi bhuktaṁ vātapittakaphānapīḍayadāyurēva vivardhayati kēvalaṁ, sukhaṁ gudamanuparyēti, na cōṣmāṇamupahanti, avyathaṁ ca paripākamēti; tasmānmātrāvadaśnīyāt (3)|25|",
       "english": "One should eat in proper quantity without disturbing vata, pitta and kapha because that only helps promote one's life-span, easily passes down the bowels, does not disturb the agni (digestive capacity), and gets digested without discomfort. [25.3]",
       "section": "Eat in proper quantity",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "25-4",
@@ -382,7 +448,9 @@
       "transliteration": "jīrṇē'śnīyāt; ajīrṇē hi bhuñjānasyābhyavahr̥tamāhārajātaṁ pūrvasyāhārasya rasamapariṇatamuttarēṇāhārarasēnōpasr̥jat sarvān dōṣān prakōpayatyāśu, jīrṇē tu bhuñjānasya svasthānasthēṣu dōṣēṣvagnau cōdīrṇē jātāyāṁ ca bubhukṣāyāṁ vivr̥tēṣu ca srōtasāṁ mukhēṣu viśuddhē cōdgārē hr̥dayē viśuddhē vātānulōmyē visr̥ṣṭēṣu ca vātamūtrapurīṣavēgēṣvabhyavahr̥tamāhārajātaṁ sarvaśarīradhātūnapradūṣayadāyurēvābhivardhayati kēvalaṁ; tasmājjīrṇē'śnīyāt (4)|25|",
       "english": "One should eat when the previous meal is digested because if one eats before earlier meal is digested, mixing with undigested food will vitiate all the dosha quickly. On the other hand, when one eats after the previous meal is well digested, the dosha do not get vitiated or unsettled from their natural locations, agni is stimulated, appetite is increased, entrances of the channels get cleared, eructation is pure, heart is normal, there are natural urges to pass bodily wastes and there is no obstruction to their passage, and the eaten food enhances one's life without afflicting any dhatu. [25.4]",
       "section": "Eat after complete digestion of previous meals",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "25-5",
@@ -393,7 +461,9 @@
       "transliteration": "vīryāviruddhamaśnīyāt; aviruddhavīryamaśnan hi viruddhavīryāhārajairvikārairnōpasr̥jyatē; tasmādvīryāviruddhamaśnīyāt (5)|25|",
       "english": "One should take food consisting of the items that are non-antagonistic in nature to ensure one is not afflicted with the disorders caused by food that is unsuitable to the individual. [25.5]",
       "section": "Eat suitable combination of food",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "25-6",
@@ -404,7 +474,9 @@
       "transliteration": "iṣṭē dēśē iṣṭasarvōpakaraṇaṁ cāśnīyāt; iṣṭē hi dēśē bhuñjānō nāniṣṭadēśajairmanōvighātakarairbhāvairmanōvighātaṁ prāpnōti, tathaivēṣṭaiḥ sarvōpakaraṇaiḥ; tasmādiṣṭē dēśē tathēṣṭasarvōpakaraṇaṁ cāśnīyāt (6)|25|",
       "english": "One should eat in a favorable place and with favorable accessories because it is important to feel comfortable and satisfied while eating. [25.6]",
       "section": "Eat at right place and with right accessories",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "25-7",
@@ -415,7 +487,9 @@
       "transliteration": "nātidrutamaśnīyāt; atidrutaṁ hi bhuñjānasyōtsnēhanamavasādanaṁ bhōjanasyāpratiṣṭhānaṁ ca, bhōjyadōṣasādgaṇyōpalabdhiśca na niyatā; tasmānnātidrutamaśnīyāt (7)|25|",
       "english": "One should not eat too quickly to ensure the food does not get into the wrong passage, and that the person is able to ascertain the qualities and taste of the food or even detect any defects in the food. [25.7]",
       "section": "Do not eat too fast",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "25-8",
@@ -426,7 +500,9 @@
       "transliteration": "nātivilambitamaśnīyāt; ativilambitaṁ hi bhuñjānō na tr̥ptimadhigacchati, bahu bhuṅktē, śītībhavatyāhārajātaṁ, viṣamaṁ ca pacyatē; tasmānnātivilambitamaśnīyāt (8)|25|",
       "english": "One should not eat too slow, because by eating too slow one does not get satisfaction, eats much, and the food becomes cold and is digested irregularly. [25.8]",
       "section": "Do not eat too slowly",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "25-9",
@@ -437,7 +513,9 @@
       "transliteration": "ajalpannahasan tanmanā bhuñjīta; jalpatō hasatō'nyamanasō vā bhuñjānasya ta ēva hi dōṣā bhavanti, ya ēvātidrutamaśnataḥ; tasmādajalpannahasaṁstanmanā bhuñjīta (9)|25|",
       "english": "One should eat with utmost concentration on the food, while not talking or laughing. By taking food while talking or laughing or with mind elsewhere, he is inflicted with the same defects as by eating too fast. [25.9]",
       "section": "Eat with proper concentration on eating and with normal mental state",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "25-10",
@@ -448,7 +526,9 @@
       "transliteration": "ātmānamabhisamīkṣya bhuñjīta samyak; idaṁ mamōpaśētē idaṁ nōpaśēta ityēvaṁ viditaṁ hyasyātmana ātmasātmyaṁ bhavati; tasmādātmānamabhisamīkṣya bhuñjīta samyagiti||25||",
       "english": "One should eat with due consideration to self, i.e., knowing one's own constitution and tastes. He/she should take food that is suitable to him/her.",
       "section": "Eat with self-awareness",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "26",
@@ -459,7 +539,9 @@
       "transliteration": "bhavati cātra-\nrasān dravyāṇi dōṣāṁśca vikārāṁśca prabhāvataḥ|\nvēda yō dēśakālau ca śarīraṁ ca sa nō bhiṣak||26||",
       "english": "He is (or should be) our physician who knows the rasas, dravyas, dosha, disorders, place, time and body.",
       "section": "Summary",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "27-28",
@@ -470,7 +552,9 @@
       "transliteration": "tatra ślōkau-\nvimānārthō rasadravyadōṣarōgāḥ prabhāvataḥ|\ndravyāṇi nātisēvyāni trividhaṁ sātmyamēva ca||27||\nāhārāyatanānyaṣṭau bhōjyasādguṇyamēva ca|\nvimānē rasasaṅkhyātē sarvamētat prakāśitam||28||",
       "english": "To sum up (all the verses of this chapter):\nThe meaning of vimana is to know the effects of rasa, dravya, dosha and disorders, substances not to be used excessively, the three forms or types of satmya, and the eight factors of diet and merits of food. All these have been briefly discussed in this chapter on Rasa Vimana",
       "section": "Summary",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "1",
@@ -481,7 +565,9 @@
       "transliteration": "ityagniveÐakrte tantre carakapratisanskéte vimÁnasthÁne rasavimÁnam nÁma prathamoadhyÁya½",
       "english": "Thus ends the first chapter on Rasa Vimana in Vimana Sthana in the treatise composed by Agnivesha and redacted by Charak.",
       "section": "Summary",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": true,
+      "is_note": false
     }
   ],
   "total_shlokas": 43,

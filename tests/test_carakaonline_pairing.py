@@ -207,3 +207,100 @@ def test_prose_segments_with_single_bar_verse():
         + block("कषायो रसः||४३||") + "<p>Kashaya rasa.</p>"
     )
     assert [(s["verse_start"], s["verse_part"]) for s in shlokas] == [(43, 1), (43, 2), (43, 3)]
+
+
+def heading(text):
+    return f'<h3><span class="mw-headline">{text}</span></h3>'
+
+
+def test_quarters_are_recorded_from_their_headings():
+    # Chikitsasthana 1: four quarters, each restarting at verse 1, each ending
+    # with a closing line numbered with the quarter.
+    shlokas = extract(
+        heading("Part- I: Abhayamalakiya Rasayana Pada")
+        + block("अथातोऽभयामलकीयं||१||", "इति ह स्माह||२||") + "<p>Now we shall expound. [1-2]</p>"
+        + heading("Summary") + block("इत्यभयामलकीयः पादः||१||") + "<p>Thus ends the first quarter.</p>"
+        + heading("Part II- Pranakamiyam Rasayana pada")
+        + block("अथातः प्राणकामीयं||१||", "इति ह स्माह||२||") + "<p>Now the second quarter. [1-2]</p>"
+    )
+    assert [(s["shloka_number"], s.get("pada")) for s in shlokas] == [("1-2", 1), ("1", 1), ("1-2", 2)]
+
+
+def test_words_ending_in_pada_are_not_quarters():
+    shlokas = extract(
+        heading("Shlipada (elephantiasis) and its management")
+        + block("श्लीपदम्||१||") + "<p>Elephantiasis. [1]</p>"
+    )
+    assert "pada" not in shlokas[0]
+
+
+def test_untranslated_block_does_not_join_across_quarters():
+    shlokas = extract(
+        heading("I- Samyogasharamuliya Vajikarana pada")
+        + block("अन्तिमः||५२||")
+        + heading("II-Asikta Ksheerika Vajikarana pada")
+        + block("आरम्भः||१||") + "<p>Beginning of the second quarter. [1-52]</p>"
+    )
+    assert [s.get("pada") for s in shlokas] == [1, 2]
+
+
+def test_closing_line_is_marked_but_similar_verse_is_not():
+    shlokas = extract(
+        block("इत्यग्निवेशवचः श्रुत्वा गुरुराह||५||") + "<p>Having heard Agnivesha, the teacher said. [5]</p>"
+        + block("इत्यग्निवेशकृते तन्त्रे करप्रचितीयो नाम रसायनपादस्तृतीयः||३||")
+        + "<p>Thus ends the third quarter.</p>"
+    )
+    assert [s["is_colophon"] for s in shlokas] == [False, True]
+
+
+def test_one_verse_split_over_two_blocks_becomes_two_parts():
+    # Chikitsasthana 5, verse 48: "…|४८|" then "…||४८||", each marked "[48]".
+    shlokas = extract(
+        block("अत ऊर्ध्वं हितं पानं||४७||", "शुद्धस्य तिक्तं सक्षौद्रं|४८|") + "<p>Ghee is beneficial. [48]</p>"
+        + block("शीतलैर्गुरुभिः स्निग्धैर्||४८||") + "<p>Kapha gulma. [48]</p>"
+    )
+    assert [(s["verse_start"], s["verse_part"]) for s in shlokas] == [(48, 1), (48, 2)]
+
+
+def test_translation_continued_without_sanskrit_is_joined():
+    shlokas = extract(
+        block("श्लोकः||३९||") + "<p>First half of the explanation. [39]</p>"
+        + heading("Details") + "<p>Rest of the explanation. [39]</p>"
+    )
+    assert len(shlokas) == 1
+    assert "First half" in shlokas[0]["english"] and "Rest" in shlokas[0]["english"]
+
+
+def test_section_closing_line_is_marked():
+    # Sutrasthana 27: "thus the third group, meats" numbered with the group.
+    shlokas = extract(
+        block("इति भौतिकधात्वन्नपक्तॄणां कर्म भाषितम्||३८||") + "<p>Thus ends the description. [38]</p>"
+        + block("इतिमांसवर्गस्तृतीयः॥३॥") + "<p>This concludes the third category.</p>"
+    )
+    assert [s["is_colophon"] for s in shlokas] == [False, True]
+
+
+def test_split_verse_with_guessed_entries_between():
+    # Nidanasthana 1, verse 12: "…|१२|", unnumbered explanations, "…||१२||".
+    shlokas = extract(
+        block("सङ्ख्याप्राधान्य|१२|") + "<p>Samprapti is classified. [12]</p>"
+        + block("सङ्ख्या") + "<p>Sankhya type of classification.</p>"
+        + block("बलकाल||१२||") + "<p>Time of aggravation. [12]</p>"
+    )
+    real = [s for s in shlokas if not s["verse_inferred"]]
+    assert [(s["verse_start"], s["verse_part"]) for s in real] == [(12, 1), (12, 2)]
+
+
+def test_iti_fused_with_next_word_still_closes_a_section():
+    shlokas = extract(block("इत्याहारयोगिवर्गोद्वादशः॥१२॥") + "<p>Thus ends the twelfth section.</p>")
+    assert shlokas[0]["is_colophon"]
+
+
+def test_note_without_sanskrit_is_marked():
+    shlokas = extract(
+        block("पेयाः कषायैः||६||") + "<p>Pills of tender leaves. [6]</p>"
+        + block("अपरः||७||") + "<p>Another preparation. [7]</p>"
+        + "<p>Note: Collection of fruits in spring. [6]</p>"
+    )
+    notes = [s for s in shlokas if s["is_note"]]
+    assert len(notes) == 1 and notes[0]["verse_start"] == 6

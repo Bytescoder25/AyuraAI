@@ -8,7 +8,7 @@
   "chapter_title_english": "Standard administration of purification procedures",
   "wiki_page": "Kalpana Siddhi Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Kalpana_Siddhi_Adhyaya",
-  "scraped_at": "2026-09-21T08:10:44+00:00",
+  "scraped_at": "2026-09-21T09:39:08+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -19,7 +19,9 @@
       "transliteration": "athātaḥ kalpanāsiddhiṁ vyākhyāsyāmaḥ||1||\niti ha smāha bhagavānātrēyaḥ||2||",
       "english": "Now we shall expound the chapter Kalpana Siddhi (Standard administration of purification procedures). Thus said Lord Atreya.",
       "section": "",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "3-5",
@@ -30,7 +32,9 @@
       "transliteration": "kā kalpanā pañcasu karmasūktā, kramaśca kaḥ, kiṁ ca kr̥tākr̥tēṣu|\nliḍgaṁ tathaivātikr̥tēṣu, saṅkhyā kā, kiṅguṇaḥ, kēṣu ca kaśca bastiḥ||3||\nkiṁ varjanīyaṁ pratikarmakālē, kr̥tē kiyān vā parihārakālaḥ|\npraṇīyamānaśca na yāti kēna, kēnaiti śīghraṁ, sucirācca bastiḥ||4||\nsādhyā gadāḥ svaiḥ śamanaiśca kēcit kasmāt prayuktairna śamaṁ vrajanti|\npracōditaḥ śiṣyavarēṇa samyagityagnivēśēna bhiṣagvariṣṭhaḥ||5||\npunarvasustantravidāha tasmai sarvaprajānāṁ hitakāmyayēdam|6|",
       "english": "Agnivesha, the foremost among the students of Punarvasu Atreya put forward some queries regarding Panchakarma therapies as follows:\nWhat are the procedures of Panchakarma therapies?\nWhat is the order of their administration?\nWhat are the signs of proper, improper and excess administration of these therapies?\nWhat is the number of basti (medicated enemas) to be given?\nWhat are the properties of basti?\nWhich basti is to be given and in whom?\nWhat are the restrictions during the course of treatment?\nWhat should be the interval between the administrations of different therapies?\nWhy during basti administration it does not enter rectum?\nWhy administered basti comes out earlier than the scheduled time?\nWhat is the cause of delay in evacuation of the administered basti?\nWhy some diseases though curable do not get cured with its proper medication? Thus, in the view of welfare of society, Punarvasu who is the foremost among the physicians and who is knowledgeable in his subject replied as follows.",
       "section": "Queries asked by Agnivesha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "6",
@@ -41,29 +45,35 @@
       "transliteration": "tryahāvaraṁ saptadinaṁ paraṁ tu snigdhō naraḥ svēdayitavya uktaḥ ||6||\nnātaḥ paraṁ snēhanamādiśanti sātmyībhavēt saptadināt paraṁ tu|7|",
       "english": "Minimum for three days and maximum for seven days the oleation therapy can be employed as after seven days sneha becomes satmya i.e. habituated.",
       "section": "Duration of oleation therapy",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "7",
+      "shloka_number": "7-1",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 1,
       "sanskrit": "स्नेहोऽनिलं हन्ति मृदूकरोति देहं मलानां विनिहन्ति सङ्गम्||७||",
       "transliteration": "snēhō'nilaṁ hanti mr̥dūkarōti dēhaṁ malānāṁ vinihanti saṅgam||7||",
       "english": "Sneha attenuates vata, makes body soft and disintegrates the morbid material.",
       "section": "Effect of oleation therapy",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "7",
+      "shloka_number": "7-2",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 2,
       "sanskrit": "स्निग्धस्य सूक्ष्मेष्वयनेषु लीनं स्वेदस्तु दोषं नयति द्रवत्वम्|८|",
       "transliteration": "snigdhasya sūkṣmēṣvayanēṣu līnaṁ svēdastu dōṣaṁ nayati dravatvam|8|",
       "english": "In the person who has undergone oleation therapy, fomentation liquefies the adhered morbid material in the fine channels of his body.",
       "section": "Effect of fomentation therapy",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "8",
@@ -74,7 +84,9 @@
       "transliteration": "grāmyaudakānūparasaiḥ samāṁsairutklēśanīyaḥ payasā ca vamyaḥ||8||\nrasaistathā jāṅgalajaiḥ sayūṣaiḥ snigdhaiḥ kaphāvr̥ddhikarairvirēcyaḥ|9|",
       "english": "The persons who is about to undergo vamana should take milk and meat as well as meat-soup of domesticated aquatic and wet-land inhabiting animals as food for the excitation of kapha.\nThose who are about to undergo [virechana]] should be given the soup of meat of animals inhabiting in arid area and vegetables-soup added with fat which do not cause aggravation of kapha.",
       "section": "Measures to be adopted before vamana and virechana",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "9",
@@ -85,7 +97,9 @@
       "transliteration": "ślēṣmōttaraśchardayati hyaduḥkhaṁ viricyatē mandakaphastu samyak||9||\nadhaḥ kaphē'lpē vamanaṁ virēcayēdvirēcanaṁ vr̥ddhakaphē tathōrdhvam|10|",
       "english": "Person with aggravated kapha vomits without any difficulty and the person having less aggravated kapha purges well. If there is less kapha, then emetic drug causes purgation and in aggravation of kapha purgative drug leads to emesis.",
       "section": "Reasons for vamana and virechana working in opposite ways",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "10",
@@ -96,7 +110,9 @@
       "transliteration": "snigdhāya dēyaṁ vamanaṁ yathōktaṁ vāntasya pēyādiranukramaśca||10||\nsnigdhasya susvinnatanōryathāvadvirēcanaṁ yōgyatamaṁ prayōjyam |11|",
       "english": "Oleated person should be given emesis as per given protocol and after emesis systematic dietary regimen with peya (thin gruel) etc. has to be followed. Thereafter, the person who has undergone oleation and fomentation therapies should be administered the best suited purgation therapy appropriately.",
       "section": "Order of administration of emesis and purgation",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "11",
@@ -107,7 +123,9 @@
       "transliteration": "pēyāṁ vilēpīmakr̥taṁ kr̥taṁ ca yūṣaṁ rasaṁ trirdvirathaikaśaśca||11||\nkramēṇa sēvēta viśuddhakāyaḥ pradhānamadhyāvaraśuddhiśuddhaḥ|12|",
       "english": "After the body is cleansed of the morbidities, the patient should be given as food peya (thin gruel), vilepi (thick gruel), akrita as well as krita yusha (plain and seasoned with fat vegetable juice) and akrita as well as krita rasa (plain meat soup seasoned with fat). Each of these dietary items should be given for three, two or one meal times to the persons whose body is cleansed in accordance with either pradhana (maximum), madhya (moderate) and avara (minimum) cleansing.",
       "section": "Post purificatory regimen (samsarjana krama)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "12",
@@ -118,7 +136,9 @@
       "transliteration": "yathā'ṇuragnistr̥ṇagōmayādyaiḥ sandhukṣyamāṇō bhavati kramēṇa||12||\nmahān sthiraḥ sarvapacastathaiva śuddhasya pēyādibhirantaragniḥ|13|",
       "english": "As a small spark of fire gets kindled into a big and stable flame when gradually provided with dry grass, cow dung etc. similarly agni i.e. digestive strength in a purified person becomes strong and stable, capable of digesting all types of food by sequential administration of peya (thin gruel) etc.",
       "section": "Post purificatory regimen (samsarjana krama)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "13-14",
@@ -129,7 +149,9 @@
       "transliteration": "jaghanyamadhyapravarē tu vēgāścatvāra iṣṭā vamanē ṣaḍaṣṭau||13||\ndaśaiva tē dvitriguṇā virēkē prasthastathā dvitricaturguṇaśca|\npittāntamiṣṭaṁ vamanaṁ virēkādardhaṁ kaphāntaṁ ca virēkamāhuḥ||14||\ndvitrān saviṭkānapanīya vēgānmēyaṁ virēkē vamanē tu pītam|15|",
       "english": "Regarding vamana and virechana, as per type of cleansing person gets vomiting or purgation as follows (while counting number of purges initial 2-3 purges having feces should be excluded)\nType of Cleansing | Maximum | Moderate | Minimum\nVamana (Emesis)\nNumbers of Emesis | 8 | 6 | 4\nQuantity of cleansing | 2 prastha (1280 ml approx.) | 1.5 prastha ( 960 ml approx.) | 1 prastha ( 640 ml approx.)\nEnd product of cleansing | pitta | pitta | pitta\nVirechana (Purgation)\nNumbers of Purges | 30 | 20 | 10\nQuantity of cleansing | 4 prastha (2560 ml approx.) | 3 prastha (1920 ml approx.) | 2 prastha (1280 ml approx.)\nEnd product of cleansing | kapha | kapha | kapha",
       "section": "Characteristics of three types of emesis and purgation",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "15",
@@ -140,29 +162,35 @@
       "transliteration": "kramāt kaphaḥ pittamathānilaśca yasyaiti samyagvamitaḥ sa iṣṭaḥ||15||\nhr̥tpārśvamūrdhēndriyamārgaśuddhau tathā laghutvē'pi ca lakṣyamāṇē|16|",
       "english": "In case of a person that gets kapha, pitta and vata in succession, who experiences clarity in epigastrium side of chest, head, sense organs and lightness in the body is considered to have undergone proper emesis.",
       "section": "Features of proper emesis",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "16",
+      "shloka_number": "16-1",
       "verse_start": 16,
       "verse_end": 16,
-      "verse_part": null,
+      "verse_part": 1,
       "sanskrit": "दुश्छर्दिते स्फोटककोठकण्डूहृत्खाविशुद्धिर्गुरुगात्रतां च||१६||",
       "transliteration": "duścharditē sphōṭakakōṭhakaṇḍūhr̥tkhāviśuddhirgurugātratāṁ ca||16||",
       "english": "If inappropriate emesis is administered then it gives rise to sphotaka (Vescicular eruptions), kotha (urticaria), kandu (itching), discomfort in epigastrium as well as in sense organs and heaviness of the body.",
       "section": "Features of insufficient emesis",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "16",
+      "shloka_number": "16-2",
       "verse_start": 16,
       "verse_end": 16,
-      "verse_part": null,
+      "verse_part": 2,
       "sanskrit": "तृण्मोहमूर्च्छानिलकोपनिद्राबलादिहानिर्वमनेऽति च स्यात्|१७|",
       "transliteration": "tr̥ṇmōhamūrcchānilakōpanidrābalādihānirvamanē'ti ca syāt|17|",
       "english": "If excess emesis is administered then it gives rise to thirst, unconsciousness, fainting, aggravation of vata, insomnia, debility etc.",
       "section": "Features of excess emesis",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "17",
@@ -173,7 +201,9 @@
       "transliteration": "srōtōviśuddhīndriyasamprasādau laghutvamūrjō'gniranāmayatvam||17||\nprāptiśca viṭpittakaphānilānāṁ samyagviriktasya bhavēt kramēṇa|18|",
       "english": "In case of proper purgation, a person experiences clarity in all channels of body, freshness in sense organs, lightness in the body, improvement in digestive strength and attains disease free status. Feces, pitta, kapha and vata are expelled in succession.",
       "section": "Features of proper purgation",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "18",
@@ -184,7 +214,9 @@
       "transliteration": "syācchlēṣmapittānilasamprakōpaḥ sādastathā'gnērgurutā pratiśyā||18||\ntandrā tathā cchardirarōcakaśca vātānulōmyaṁ na ca durviriktē|19|",
       "english": "When purgation is given improperly and inadequate then it causes vitiation of kapha, pitta, vata, suppression of digestive strength, heaviness in the body, coryza, drowsiness, vomiting, anorexia and absence of vatanulomana (reverse movement of vata).",
       "section": "Features of inadequate purgation",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "19",
@@ -195,7 +227,9 @@
       "transliteration": "kaphāsrapittakṣayajānilōtthāḥ suptyaṅgamardaklamavēpanādyāḥ||19||\nnidrābalābhāvatamaḥpravēśāḥ sōnmādahikkāśca virēcitē'ti|20|",
       "english": "Excess purgation leads to vata aggravation due to diminution of kapha and pitta that causes, numbness, body aches mental fatigue, tremor, insomnia, debility, black outs, insanity and hiccup.",
       "section": "Features of excess purgation",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "20-21",
@@ -206,7 +240,9 @@
       "transliteration": "saṁsr̥ṣṭabhaktaṁ navamē'hni sarpistaṁ pāyayētāpyanuvāsayēdvā||20||\ntailāktagātrāya tatō nirūhaṁ dadyātryahānnātibubhukṣitāya|\nprasyāgatē dhanvarasēna bhōjyaḥ samīkṣya vā dōṣabalaṁ yathārham||21||\nnarastatō niśyanuvāsanārhō nātyāśitaḥ syādanuvāsanīyaḥ |22|",
       "english": "After finishing diet regulations on ninth day (of emesis) the person should be given ghee (if subsequently purgation is intended). Similarly, on ninth day of purgation therapy unctuous enema should be given (if medicated enema is intended to be given subsequently). For three days thereafter, the body should be massaged with medicated oil and then niruha i.e. medicated decoction enema should be given when person is not much hungry. After evacuation of enema person should be given meat soup of animals inhabiting arid forest zone or any other appropriate diet depending upon the nature of dosha and the strength of digestion. Then the person should be given unctuous enema if he has not taken heavy meal, the night before and if he is fit for the same.",
       "section": "Follow up after purification",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "22",
@@ -217,7 +253,9 @@
       "transliteration": "śītē vasantē ca divā'nuvāsyō rātrau śaradgrīṣmaghanāgamēṣu||22||\ntānēva dōṣān parirakṣatā yē snēhasya pānē parikīrtitāḥ prāk|23|",
       "english": "In the winter and spring seasons, unctuous enema should be given during the day time. In autumn, summer and rainy seasons, it should be administered during the night time. Care should be taken to avoid mistakes as described earlier [Cha.Sa.Sutra Sthana 13/19-21] in respect of administration of oleation therapy.",
       "section": "Time of anuvasana (unctuous enema)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "23-24",
@@ -228,7 +266,9 @@
       "transliteration": "pratyāgatē cāpyanuvāsanīyē divā pradēyaṁ vyuṣitāya bhōjyam||23||\nsāyaṁ ca bhōjyaṁ paratō dvyahē vā tryahē'nuvāsyō'hani pañcamē vā |\ntryahē tryahē vā'pyatha pañcamē vā dadyānnirūhādanuvāsanaṁ ca||24||",
       "english": "After evacuation of unctuous enema, the person should not take any food in the night. On the next day, food should be given to him during the day time and in the evening. Thereafter, on the second, third or fifth day unctuous enema should be given followed by niruha. Thus on every third or fifth day unctuous enema should be given while giving niruha type of medicated enema.",
       "section": "Time of anuvasana (unctuous enema)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "25",
@@ -239,7 +279,9 @@
       "transliteration": "ēkaṁ tathā trīn kaphajē vikārē pittātmakē pañca tu sapta vā'pi|\nvātē navaikādaśa vā punarvā bastīnayugmān kuśalō vidadhyāt||25||",
       "english": "Unctuous enema should be given in odd set of numbers in following manner:\nType of Disorder | No. of Enema to be given\nKapha disorders | 1 - 3\nPitta disorders | 5 - 7\nVata disorders | 9 - 11\nNote: This number is related to anuvasana (unctuous enema).",
       "section": "Number of basti as per dosha dominance",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "26",
@@ -250,7 +292,9 @@
       "transliteration": "narō viriktastu nirūhadānaṁ vivarjayēt saptadinānyavaśyam|\nśuddhō nirūhēṇa virēcanaṁ ca taddhyasya śūnyaṁ vikasēccharīram||26||",
       "english": "A person who has undergone purgation should avoid niruha type of medicated enema for seven days and person who has taken niruha type of medicated enema should avoid purgation therapy for seven days because it will have deleterious effects on body which is evacuated (of dosha and nourishing material) by earlier cleansing process.",
       "section": "Sequence of niruha (decoction enema) and purgation",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "27-28",
@@ -261,7 +305,9 @@
       "transliteration": "bastirvayaḥsthāpayitā sukhāyurbalāgnimēdhāsvaravarṇakr̥cca|\nsarvārthakārī śiśuvr̥ddhayūnāṁ niratyayaḥ sarvagadāpahaśca||27||\nviṭślēṣmapittānilamūtrakarṣī dārḍhyāvahaḥ śukrabalapradaśca|\nviśvaksthitaṁ dōṣacayaṁ nirasya sarvān vikārān śamayēnnirūhaḥ||28||",
       "english": "Niruha type of medicated enema has following benefits:\nPrevents ageing\nPromotes happiness, longevity, strength, power of digestion, intellect, voice and complexion\nIt accomplishes all objects.\nIt is harmless for children, old persons and youth.\nCures all diseases\nEvacuates feces, kapha, pitta, vata and urine\nPromotes sturdiness of the body\nEnriches semen and promotes strength\nIt cures all the diseases by removing accumulated dosha from entire body.",
       "section": "Beneficial effects of basti",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "29-31",
@@ -272,7 +318,9 @@
       "transliteration": "dēhē nirūhēṇa viśuddhamārgē saṁsnēhanaṁ varṇabalapradaṁ ca|\nna tailadānāt paramasti kiñciddravyaṁ viśēṣēṇa samīraṇārtē ||29||\nsnēhēna raukṣyaṁ laghutāṁ gurutvādauṣṇyācca śaityaṁ pavanasya hatvā|\ntailaṁ dadātyāśu manaḥprasādaṁ vīryaṁ balaṁ varṇamathāgnipuṣṭim ||30||\nmūlē niṣiktō hi yathā drumaḥ syānnīlacchadaḥ kōmalapallavāgryaḥ|\nkālē mahān puṣpaphalapradaśca tathā naraḥ syādanuvāsanēna||31||",
       "english": "Unctuous enema promotes complexion and strength in persons of whom all the channels of the body are cleansed by niruha type of medicated enema. There is no therapy better than the administration of oil (unctuous enema) which is specifically useful for the patients afflicted with diseases caused by vata. The oil by its unctuousness, heaviness and warm properties counteracts the dryness, lightness and coldness properties of vata respectively. Administration of oil instantaneously improves complexion and digestive strength. Just as a tree irrigated with water at the root changes old blue leaves into beautiful with tender leaves and during the course of time grows to produce flowers and fruits, similarly a person changes by the administration of unctuous type of medicated enema.",
       "section": "Benefits of unctuous enema",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "32-34",
@@ -283,7 +331,9 @@
       "transliteration": "stabdhāśca yē saṅkucitāśca yē'pi yē paṅgavō yē'pi ca bhagnarugṇāḥ|\nyēṣāṁ ca śākhāsu caranti vātāḥ śastō viśēṣēṇa hi tēṣu bastiḥ||32||\nādhmāpanē vigrathitē purīṣē śūlē ca bhaktānabhinandanē ca|\nēvamprakārāśca bhavanti kukṣau yē cāmayāstēṣu ca bastiriṣṭaḥ||33||\nyāśca striyō vātakr̥tōpasargā garbhaṁ na gr̥hṇanti nr̥bhiḥ samētāḥ|\nkṣīṇēndriyā yē ca narāḥ kr̥śāśca bastiḥ praśastaḥ paramaṁ ca tēṣu||34||",
       "english": "Medicated enema in general is indicated in following cases,\nWhose limbs have become stiff with contractures\nWho suffer from lameness\nWho are afflicted with fractures and dislocations\nWhole limbs are afflicted by the movement of different types of aggravated vata\nIt is also effective in distension of abdomen by vata, hard stool, colic in abdomen, other such ailments affecting pelvic region.\nBasti is an excellent therapy for women who are affected with complications of vata and who are unable to conceive despite their mating with male partner.\nIt is also extremely useful for men having seminal debility and emaciation of the body.",
       "section": "Specific indications and benefits of enema",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "35",
@@ -294,7 +344,9 @@
       "transliteration": "uṣṇābhibhūtēṣu vadanti śītāñchītābhibhūtēṣu tathā sukhōṣṇān|\ntatpratyanīkauṣadhasamprayuktān sarvatra bastīn pravibhajya yuñjyāt ||35||",
       "english": "In those patients suffering from diseases caused due to hotness, the cooling type of enema (i.e. prepared with drugs of cold nature and not much warm) should be given and in those affected with diseases caused due to increased coldness the warm enema (i.e. prepared with drugs of hot nature and slightly warm temperature) should be given. In all cases, different types of enema containing ingredients having attributes opposite to that of etiological factors of the disease should be administered.",
       "section": "Selection of type of enema",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "36",
@@ -305,7 +357,9 @@
       "transliteration": "na br̥ṁhaṇīyān vidadhīta bastīn viśōdhanīyēṣu gadēṣu vaidyaḥ|\nkuṣṭhapramēhādiṣu mēdurēṣu narēṣu yē cāpi viśōdhanīyāḥ||36||",
       "english": "In diseases that are indicated for purification, kushtha (obstinate skin diseases), prameha (obstinate urinary diseases), sthaulya (obesity) etc. nourishing type of enema should not be given.",
       "section": "Contra-indications of unctuous enema",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "37",
@@ -316,7 +370,9 @@
       "transliteration": "kṣīṇakṣatānāṁ na viśōdhanīyānna śōṣiṇāṁ nō bhr̥śadurbalānām|\nna mūrcchitānāṁ na viśōdhitānāṁ yēṣāṁ ca dōṣēṣu nibaddhamāyuḥ||37||",
       "english": "Evacuating type of enema should not be given to the patients suffering from weakness, severely wounded, emaciation, extreme debility, fainting, to those who have already undergone the process of purification, and to those whose life is dependent upon the holding up of dosha (morbid matter).",
       "section": "Contra-indications of decoction type of enema",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "38-39",
@@ -327,7 +383,9 @@
       "transliteration": "śākhāgatāḥ kōṣṭhagatāśca rōgā marmōrdhvasarvāvayavāṅgajāśca|\nyē santi tēṣāṁ na hi kaścidanyō vāyōḥ paraṁ janmani hēturasti||38||\nviṇmūtrapittādimalāśayānāṁ vikṣēpasaṅghātakaraḥ sa yasmāt|\ntasyātivr̥ddhasya śamāya nānyadbastiṁ vinā bhēṣajamasti kiñcit||39||\ntasmāccikitsārdhamiti bruvanti sarvāṁ cikitsāmapi bastimēkē|40|",
       "english": "None other than vata is responsible for all diseases origination in shakha (peripheral tissues), koshtha (visceral organs), marma (vital points of the body), urdhva (upper part of body), sarvavaya (covering entire body) and anga (individual parts of the body). Vata is responsible for separation and combination of stool, urine, pitta etc. including other excreta and tissue elements. When it gets highly aggravated there is no remedy other than basti for its alleviation. Therefore, basti is considered by physicians to be the half of entire therapeutics. Some physicians even consider it as whole of the therapeutics.",
       "section": "Importance of basti therapy",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "40",
@@ -338,7 +396,9 @@
       "transliteration": "nābhipradēśaṁ kaṭipārśvakukṣiṁ gatvā śakr̥ddōṣacayaṁ vilōḍya ||40||\nsaṁsnēhya kāyaṁ sapurīṣadōṣaḥ samyak sukhēnaiti ca yaḥ sa bastiḥ |41|",
       "english": "The therapy that while moving in umbilical region, lumbar region, sides of the chest and pelvic regions churns up stool including all the other morbid matter located there and appropriately eliminates them with ease after oleating the body is called basti.",
       "section": "Mode of action of basti",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "41",
@@ -349,7 +409,9 @@
       "transliteration": "prasr̥ṣṭaviṇmūtrasamīraṇatvaṁ rucyagnivr̥ddhyāśayalāghavāni||41||\nrōgōpaśāntiḥ prakr̥tisthatā ca balaṁ ca tat syāt sunirūḍhaliṅgam|42|",
       "english": "When niruha i.e. evacuating type of enema is administered properly then it causes proper elimination of stool, urine and flatus; promotes appetite and power of digestion; gives lightness to the ashaya; attenuates disease and restores natural health and strength.",
       "section": "Signs of properly administered niruha basti",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "42",
@@ -360,7 +422,9 @@
       "transliteration": "syādrukchirōhr̥dgudabastiliṅgē śōphaḥ pratiśyāyavikartikē ca||42||\nhr̥llāsikā mārutamūtrasaṅgaḥ śvāsō na samyak ca nirūhitē syuḥ|43|",
       "english": "When niruha i.e. evacuating type of enema is not administered properly then it causes pain in head, cardiac region, anal region, urinary bladder and genital organs; edema, coryza, griping pain and nausea; retention of flatus and urine and dyspnea.",
       "section": "Signs of inadequately administered niruha basti",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "43",
@@ -371,7 +435,9 @@
       "transliteration": "liṅgaṁ yadēvātivirēcitasya bhavēttadēvātinirūhitasya||43||",
       "english": "Symptoms of excessive outcome of evacuative enema are similar to the symptoms to that of excessive administration of purgation therapy (as mentioned earlier).",
       "section": "Signs of excessively administered niruha basti",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "44",
@@ -382,29 +448,35 @@
       "transliteration": "pratyētyasaktaṁ saśakr̥cca tailaṁ raktādibuddhīndriyasamprasādaḥ |\nsvapnānuvr̥ttirlaghutā balaṁ ca sr̥ṣṭāśca vēgāḥ svanuvāsitē syuḥ||44||",
       "english": "Proper administration of anuvasana basti i.e. unctuous enema gives following symptoms,\nReturn of administered enema with fecal matter without any obstruction.\nPurifies body elements such as blood etc.\nClarifies intellect and senses\nImparts sound sleep\nCauses lightness and strength in the body\nProper manifestation of natural urges without any obstruction.",
       "section": "Signs of proper administration of unctuous enema",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "45",
+      "shloka_number": "45-1",
       "verse_start": 45,
       "verse_end": 45,
-      "verse_part": null,
+      "verse_part": 1,
       "sanskrit": "अधःशरीरोदरबाहुपृष्ठपार्श्वेषु रुग्रूक्षखरं च गात्रम् |\nग्रहश्च विण्मूत्रसमीरणानामसम्यगेतान्यनुवासितस्य ||४५||",
       "transliteration": "adhaḥśarīrōdarabāhupr̥ṣṭhapārśvēṣu rugrūkṣakharaṁ ca gātram |\ngrahaśca viṇmūtrasamīraṇānāmasamyagētānyanuvāsitasya ||45||",
       "english": "Improperly administered unctuous enema causes pain in lower part of the body, abdomen, arms, back and sides of the chest; gives rise to dryness and roughness of the body and obstruction in the passage of stool, urine and flatus.",
       "section": "Signs of inadequate administration of unctuous enema",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "45",
+      "shloka_number": "45-2",
       "verse_start": 45,
       "verse_end": 45,
-      "verse_part": null,
+      "verse_part": 2,
       "sanskrit": "हृल्लासमोहक्लमसादमूर्च्छाविकर्तिका चात्यनुवासितस्य|४६|",
       "transliteration": "hr̥llāsamōhaklamasādamūrcchāvikartikā cātyanuvāsitasya|46|",
       "english": "Whereas excessively administered unctuous enema causes nausea, unconsciousness, mental fatigue, exhaustion, fainting and griping pain.",
       "section": "Signs of excess administration of unctuous enema",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "46",
@@ -415,7 +487,9 @@
       "transliteration": "yasyēha yāmānanuvartatē trīn snēhō naraḥ syāt sa viśuddhadēhaḥ||46||\nāśvāgatē'nyastu punarvidhēyaḥ snēhō na saṁsnēhayati hyatiṣṭhan|47|",
       "english": "If unctuous enema is retained for three yama (nine hours) then the body of the person gets cleansed of morbid matter. If it comes out quickly then another unctuous enema should be administered as the previous one did not produce unctuous effect in the body.",
       "section": "Duration of retaining unctuous enema",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "46-48",
@@ -426,7 +500,9 @@
       "transliteration": "triṁśanmatāḥ karma nu bastayō hi kālastatō'rdhēna tataśca yōgaḥ||47||\nsānvāsanā dvādaśa vai nirūhāḥ prāk snēha ēkaḥ parataśca pañca|\nkālē trayō'ntē puratastathaikaḥ snēhā nirūhāntaritāśca ṣaṭ syuḥ||48||\nyōgē nirūhāstraya ēva dēyāḥ snēhāśca pañcaiva parādimadhyāḥ|49|",
       "english": "In karma basti, thirty enemas are to be administered. In kala basti the number of enema should be half of the former. In the yoga basti the number of enema should be half of the kala basti.\nIn karma basti twelve unctuous enemas and twelve evacuating enemas should be given alternately. Before this one unctuous enema in the beginning and at the end five unctuous enemas should be administered.\nIn kala basti six unctuous enemas and six evacuating enemas should be given alternately. Before this one unctuous enema in the beginning and at the end three unctuous enemas should be administered.\nIn yoga basti three evacuating enemas should be given. In the beginning, in the middle and at the end, total of five unctuous enemas should be administered.",
       "section": "Duration and schedule of karma, kala and yoga basti",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "49",
@@ -437,7 +513,9 @@
       "transliteration": "trīn pañca vāhuścaturō'tha ṣaḍvā vātādikānāmanuvāsanīyān ||49||\nsnēhān pradāyāśu bhiṣagvidadhyāt srōtōviśudyarthamatō nirūhān|50|",
       "english": "Physician should administer three, five, four or six unctuous enemas in patients suffering from disorders caused by vata (pitta and kapha) etc. and then for the cleansing of micro channels should administer evacuating type of enema.",
       "section": "Duration and schedule of karma, kala and yoga basti",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "50-52",
@@ -448,29 +526,35 @@
       "transliteration": "viśuddhadēhasya tataḥ kramēṇa snigdhaṁ talasvēditamuttamāṅgam||50||\nvirēcayēttrirdvirathaikaśō vā balaṁ samīkṣya trividhaṁ malānām|\nuraḥśirōlāghavamindriyācchyaṁ srōtōviśuddhiśca bhavēdviśuddhē||51||\ngalōpalēpaḥ śirasō gurutvaṁ niṣṭhīvanaṁ cāpyatha durviriktē|\nśirōkṣiśaṅkhaśravaṇārtitōdāvatyarthaśuddhē timiraṁ ca paśyēt||52||\nsyāttarpaṇaṁ tatra mr̥du dravaṁ ca snigdhasya tīkṣṇaṁ tu punarna yōgē|53|",
       "english": "After proper body cleansing/purification his head should be consecutively anointed and fomented with the help of the palm. After ascertaining the strength of the three types of dosha he should be given shirovirechana (errhine) therapy, once, twice or thrice.\nAppropriately administered shirovirechana gives rise to lightening of the chest and head, clarity of the senses and cleansing of the micro channels of the body. Inappropriate administration leads to adhesion of sticky material in the throat, heaviness of the head and ptyalism.\nExcessive administration of shirovirechana causes cutting and aching pain in head, eyes, temples, ears and leads to fainting.\nExcessive administration hazards should be treated with demulcent drinks and medications which are soft and liquid in nature.\nFor the management of conditions arising out of inappropriate administration of shirovirechana the patient should be given oleation therapy and thereafter strong shirovirechana should be administered.",
       "section": "Proper, inadequate and excess administration of shirovirechana",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "53",
+      "shloka_number": "53-1",
       "verse_start": 53,
       "verse_end": 53,
-      "verse_part": null,
+      "verse_part": 1,
       "sanskrit": "इत्यातुरस्वस्थसुखः प्रयोगो बलायुषोर्वृद्धिकृदामयघ्नः||५३||",
       "transliteration": "ityāturasvasthasukhaḥ prayōgō balāyuṣōrvr̥ddhikr̥dāmayaghnaḥ||53||",
       "english": "In this manner the Panchakarma therapies are described to ensure happiness in both patient and healthy persons by promoting their strength and longevity and also curing the diseases.",
       "section": "Proper, inadequate and excess administration of shirovirechana",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "53",
+      "shloka_number": "53-2",
       "verse_start": 53,
       "verse_end": 53,
-      "verse_part": null,
+      "verse_part": 2,
       "sanskrit": "कालस्तु बस्त्यादिषु याति यावांस्तावान् भवेद्द्विः परिहारकालः|५४|",
       "transliteration": "kālastu bastyādiṣu yāti yāvāṁstāvān bhavēddviḥ parihārakālaḥ|54|",
       "english": "The interval between two courses of any basti etc. (cleansing therapy) should be double the period required for administration of that therapy.",
       "section": "Proper, inadequate and excess administration of shirovirechana",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "54",
@@ -481,7 +565,9 @@
       "transliteration": "atyāsanasthānavacāṁsi yānaṁ svapnaṁ divā maithunavēgarōdhān||54||\nśītōpacārātapaśōkarōṣāṁstyajēdakālāhitabhōjanaṁ ca|55|",
       "english": "During cleansing therapies one should avoid excessive sitting, standing, speaking and riding, sleep during day time, sexual intercourse, suppression of natural urges, cooling regimens, exposure to sun, grief, anger and intake of untimely and unwholesome food.",
       "section": "Factors to be avoided during Panchakarma",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "55",
@@ -492,7 +578,9 @@
       "transliteration": "baddhē praṇītē viṣamaṁ ca nētrē mārgē tathā'rśaḥkaphaviḍvibaddhē ||55||\nna yāti bastirna sukhaṁ nirēti dōṣāvr̥tō'lpō yadi vā'lpavīryaḥ|56|",
       "english": "Factors responsible for inhibiting enema to enter smoothly:\nIf nozzle is clogged or inserted obliquely\nIf rectal passage is blocked by piles, mucus or hard stool\nFactors responsible for inappropriate evacuation enema:\nIf the path is obstructed by dosha\nIf enema is administered in less amount\nIf the enema is of low potency",
       "section": "Factors to be avoided during Panchakarma",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "56",
@@ -503,7 +591,9 @@
       "transliteration": "prāptē tu varcōnilamūtravēgē vātē'tivr̥ddhē'lpabalē gudē vā||56||\natyuṣṇatīkṣṇaśca mr̥dau ca kōṣṭhē praṇītamātraḥ punarēti bastiḥ|57|",
       "english": "Factors responsible for immediate evacuation of enema:\nIf there is sudden urge for voiding feces, flatus or urine\nIf there is excessive aggravation of vata\nIf there is lack of strength in anal muscles to retain the enema\nIf the enema contains ingredients which are excessively hot and strong\nIf the person has laxed bowel.",
       "section": "Factors to be avoided during Panchakarma",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "57-58",
@@ -514,7 +604,9 @@
       "transliteration": "mēdaḥkaphābhyāmanilō niruddhaḥ śūlāṅgasuptiśvayathūn karōti||57||\nsnēhaṁ tu yuñjannabudhastu tasmai saṁvardhayatyēva hi tān vikārān|\nrōgāstathā'nyē'pyavitarkyamāṇāḥ parasparēṇāvagr̥hītamārgāḥ||58||\nsandūṣitā dhātubhirēva cānyaiḥ svairbhēṣajairnōpaśamaṁ vrajanti|59|",
       "english": "If the vata gets occluded by meda (fats) and kapha then it gives rise to colic pain, numbness of the body and edema. When an ignorant physician administers sneha then they actually get aggravated. Similarly, other dosha overlap each other in their pathway and get afflicted with tissue elements of different nature. If not differentially diagnosed, these ailments do not get alleviated even though specific remedies are administered.",
       "section": "Reason for failure of basti to cure curable diseases",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "59",
@@ -525,7 +617,9 @@
       "transliteration": "sarvaṁ ca rōgapraśamāya karma hīnātimātraṁ viparītakālam||59||\nmithyōpacārācca na taṁ vikāraṁ śāntiṁ nayēt pathyamapi prayuktam|60|",
       "english": "When correct treatment is given but in low or excess doses, in inappropriate time or in wrong manner then it fails to cure diseases.",
       "section": "Reason for failure of basti to cure curable diseases",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "60-61",
@@ -536,7 +630,9 @@
       "transliteration": "tatra ślōkaḥ-\npraśnānimān dvādaśa pañcakarmāṇyuddiśya siddhāviha kalpanāyām||60||\nprajāhitārthaṁ bhagavān mahārthān samyagjagādarṣivarō'triputraḥ||61||",
       "english": "To sum up,\nLord Atreya the foremost among the sages described the successful administration of Panchakarma for the well being of the people in the form of answer to the twelve queries.",
       "section": "Summary",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     }
   ],
   "total_shlokas": 48,

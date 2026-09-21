@@ -8,7 +8,7 @@
   "chapter_title_english": "Dosha specific classification of diseases",
   "wiki_page": "Maharoga Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Maharoga_Adhyaya",
-  "scraped_at": "2026-09-21T08:10:46+00:00",
+  "scraped_at": "2026-09-21T09:39:10+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -19,7 +19,9 @@
       "transliteration": "athātō mahārōgādhyāyaṁ vyākhyāsyāmaḥ||1||\niti ha smāha bhagavānātrēyaḥ||2||",
       "english": "Now we shall expound the chapter \"Maharoga\" (Dosha specific classification of diseases). Thus said Lord Atreya.",
       "section": "",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "3",
@@ -30,7 +32,9 @@
       "transliteration": "catvārō rōgā bhavanti- āgantuvātapittaślēṣmanimittāḥ; tēṣāṁ caturṇāmapi rōgāṇāṁ rōgatvamēkavidhaṁbhavati, ruksāmānyāt; dvividhā punaḥ prakr̥tirēṣām, āgantunijavibhāgāt; dvividhaṁ caiṣāmadhiṣṭhānaṁ,manaḥśarīraviśēṣāt; vikārāḥ punaraparisaṅkhyēyāḥ,prakr̥tyadhiṣṭhānaliṅgāyatanavikalpaviśēṣāparisaṅkhyēyatvāt ||3||",
       "english": "There are four types of diseases viz. agantuja (exogenous), vataja, pittaja and shleshmaja/kaphaja. All varieties of diseases may be grouped under one classification because pain is common to all. They are again of two types depending on their nature- exogenous and endogenous. They are again of two types - somatic and psychic-depending on the sites of their manifestation i.e. body and mind. Diseases are in fact innumerable (dhatu affected, signs and symptoms), distant causes (like improper diet and regimen), and permutation and combination of various fractions of dosha are innumerable.",
       "section": "Classification of diseases",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "4",
@@ -41,7 +45,9 @@
       "transliteration": "mukhāni tu khalvāgantōrnakhadaśanapatanābhicārābhiśāpābhiṣaṅgābhighātavyadha-bandhanavēṣṭanapīḍanarajjudahanaśastrāśanibhūtōpasargādīni, nijasya tu mukhaṁ vātapittaślēṣmaṇāṁvaiṣamyam||4||",
       "english": "While exogenous diseases are caused by nails, teeth bites (of wild animals), fall, malevolent spells, curse, psychic afflictions including assault, piercing, bondage, wrapping, application of pressure, binding by rope, fire, weapon, thunderbolt, demoniac seizure, and natural calamities. Endogenous diseases are caused by the disturbance in the equilibrium of vata, pitta and kapha dosha.",
       "section": "Etiological factors of diseases",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "5",
@@ -52,7 +58,9 @@
       "transliteration": "dvayōstu khalvāgantunijayōḥ prēraṇamasātmyēndriyārthasaṁyōgaḥ, prajñāparādhaḥ, pariṇāmaścēti||5||",
       "english": "Unwholesome contact between sense organs and their objects, intellectual defects and effects of time constitute the common causative factors for both the exogenous and endogenous types of diseases.",
       "section": "Three major causes of diseases",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "6",
@@ -63,7 +71,9 @@
       "transliteration": "sarvē'pi tu khalvētē'bhipravr̥ddhāścatvārō rōgāḥ parasparamanubadhnanti, na cānyōnyēna sahasandēhamāpadyantē ||6||",
       "english": "All these four types of diseases when aggravated get transform into each other to share common symptoms. Even then, the distinctive features of each one of these diseases are too clearly manifested to allow any confusion.",
       "section": "Three major causes of diseases",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "7",
@@ -74,7 +84,9 @@
       "transliteration": "āganturhi vyathāpūrvaṁ samutpannō jaghanyaṁ vātapittaślēṣmaṇāṁ vaiṣamyamāpādayati; nijē tuvātapittaślēṣmāṇaḥ pūrvaṁ vaiṣamyamāpadyantē jaghanyaṁ vyathāmabhinirvartayanti||7||",
       "english": "Exogenous diseases begin with pain and then bring about disturbances in the equilibrium of dosha. Endogenous diseases, on the other hand, begin with disturbances in the equilibrium of dosha and then cause pain.",
       "section": "Difference between endogenous and exogenous diseases",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "8",
@@ -85,7 +97,9 @@
       "transliteration": "tēṣāṁ trayāṇāmapi dōṣāṇāṁ śarīrē sthānavibhāga upadēkṣyatē; tadyathā- bastiḥ purīṣādhānaṁ kaṭiḥsakthinī pādāvasthīni pakvāśayaśca vātasthānāni, tatrāpi pakvāśayō viśēṣēṇa vātasthānaṁ; svēdō rasōlasīkā rudhiramāmāśayaśca pittasthānāni, tatrāpyāmāśayō viśēṣēṇa pittasthānam; uraḥ śirō grīvāparvāṇyāmāśayō mēdaśca ślēṣmasthānāni, tatrāpyurō viśēṣēṇa ślēṣmasthānam||8||",
       "english": "The important sites of origin of these three dosha are as follows:\nUrinary bladder, rectum, waist, thighs, legs, bones and colon are the sites of vata, with colon the most important of them.\nSweat, rasa, lasika, rakta and lower part of stomach and duodenum are the sites of pitta, with duodenum, the most important of them.\nChest, head, neck, joints, upper part of stomach and meda (fats) are the sites of shleshma or kapha, with chest the most important of them.",
       "section": "Sites of three dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "10",
@@ -96,29 +110,35 @@
       "transliteration": "sarvaśarīracarāstu vātapittaślēṣmāṇaḥ sarvasmiñcharīrē kupitākupitāḥ śubhāśubhāni kurvanti-prakr̥tibhūtāḥ śubhānyupacayabalavarṇaprasādādīni, aśubhāni punarvikr̥timāpannā vikārasañjñakāni||9||\ntatra vikārāḥ sāmānyajā, nānātmajāśca|\ntatra sāmānyajāḥ pūrvamaṣṭōdarīyē vyākhyātāḥ, nānātmajāṁstvihādhyāyē'nuvyākhyāsyāmaḥ|\ntadyathā- aśītirvātavikārāḥ, catvāriṁśat pittavikārāḥ, viṁśatiḥ ślēṣmavikārāḥ||10||",
       "english": "The entire body is the abode of all the three dosha, the normal or abnormal states of which are responsible for good or bad outcomes respectively. Examples of good outcomes include growth, strength, complexion, happiness, etc, while the bad outcomes, manifested due to abnormal states of dosha, cause various types of diseases.\nEndogenous diseases again are of two types - diseases caused due to vitiation of two or more dosha, and diseases that are caused by single-dosha. The previous chapter dealt with general diseases. This chapter focuses on the latter. There are 140 types of single-doshadiseases, including 80 types caused by vata, 40 by pitta, and 20 by kapha.",
       "section": "Specific diseases caused by dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "11",
+      "shloka_number": "11-1",
       "verse_start": 11,
       "verse_end": 11,
-      "verse_part": null,
+      "verse_part": 1,
       "sanskrit": "तत्रादौ वातविकाराननुव्याख्यास्यामः|\nतद्यथा- नखभेदश्च, विपादिका च, पादशूलं च, पादभ्रंशश्च, पादसुप्तता च, वातखुड्डता च, गुल्फग्रहश्च, पिण्डिकोद्वेष्टनं च,गृध्रसी च, जानुभेदश्च, जानुविश्लेषश्च, ऊरुस्तम्भश्च, ऊरुसादश्च, पाङ्गुल्यं च, गुदभ्रंशश्च, गुदार्तिश्च, वृषणाक्षेपश्च,शेफस्तम्भश्च, वङ्क्षणानाहश्च, श्रोणिभेदश्च, विड्भेदश्च, उदावर्तश्च, खञ्जत्वं च, कुब्जत्वं च, वामनत्वं च, त्रिकग्रहश्च,पृष्ठग्रहश्च, पार्श्वावमर्दश्च, उदरावेष्टश्च, हृन्मोहश्च, हृद्द्रवश्च, वक्षौद्घर्षश्च, वक्षौपरोधश्च, वक्षस्तोदश्च, बाहुशोषश्च,ग्रीवास्तम्भश्च, मन्यास्तम्भश्च, कण्ठोद्ध्वंसश्च, हनुभेदश्च, ओष्ठभेदश्च, अक्षिभेदश्च, दन्तभेदश्च, दन्तशैथिल्यं च,मूकत्वं च, वाक्सङ्गश्च, कषायास्यता च, मुखशोषश्च, अरसज्ञता च, घ्राणनाशश्च, कर्णशूलं च, अशब्दश्रवणं च,उच्चैःश्रुतिश्च, बाधिर्यं च, वर्त्मस्तम्भश्च, वर्त्मसङ्कोचश्च, तिमिरं च, अक्षिशूलं च, अक्षिव्युदासश्च, भ्रूव्युदासश्च,शङ्खभेदश्च, ललाटभेदश्च, शिरोरुक् च, केशभूमिस्फुटनं च, अर्दितं च, एकाङ्गरोगश्च, सर्वाङ्गरोगश्च, पक्षवधश्च,आक्षेपकश्च, दण्डकश्च, तमश्च, भ्रमश्च, वेपथुश्च, जृम्भा च, हिक्का च, विषादश्च, अतिप्रलापश्च, रौक्ष्यं च, पारुष्यं च,श्यावारुणावभासता च, अस्वप्नश्च, अनवस्थितचित्तत्वं च; इत्यशीतिर्वातविकारावातविकाराणामपरिसङ्ख्येयानामाविष्कृततमा व्याख्याताः||११||",
       "transliteration": "tatrādau vātavikārānanuvyākhyāsyāmaḥ|\ntadyathā- nakhabhēdaśca, vipādikā ca, pādaśūlaṁ ca, pādabhraṁśaśca, pādasuptatā ca, vātakhuḍḍatāca, gulphagrahaśca, piṇḍikōdvēṣṭanaṁ ca, gr̥dhrasī ca, jānubhēdaśca, jānuviślēṣaśca, ūrustambhaśca,ūrusādaśca, pāṅgulyaṁ ca, gudabhraṁśaśca, gudārtiśca, vr̥ṣaṇākṣēpaśca, śēphastambhaśca,vaṅkṣaṇānāhaśca, śrōṇibhēdaśca, viḍbhēdaśca, udāvartaśca, khañjatvaṁ ca, kubjatvaṁ ca,vāmanatvaṁ ca, trikagrahaśca, pr̥ṣṭhagrahaśca, pārśvāvamardaśca, udarāvēṣṭaśca, hr̥nmōhaśca,hr̥ddravaśca, vakṣaudgharṣaśca, vakṣauparōdhaśca, vakṣastōdaśca, bāhuśōṣaśca, grīvāstambhaśca,manyāstambhaśca, kaṇṭhōddhvaṁsaśca, hanubhēdaśca, ōṣṭhabhēdaśca, akṣibhēdaśca,dantabhēdaśca, dantaśaithilyaṁ ca, mūkatvaṁ ca, vāksaṅgaśca, kaṣāyāsyatā ca, mukhaśōṣaśca,arasajñatā ca, ghrāṇanāśaśca, karṇaśūlaṁ ca, aśabdaśravaṇaṁ ca, uccaiḥśrutiśca, bādhiryaṁ ca,vartmastambhaśca, vartmasaṅkōcaśca, timiraṁ ca, akṣiśūlaṁ ca, akṣivyudāsaśca, bhrūvyudāsaśca,śaṅkhabhēdaśca, lalāṭabhēdaśca, śirōruk ca, kēśabhūmisphuṭanaṁ ca, arditaṁ ca, ēkāṅgarōgaśca,sarvāṅgarōgaśca, pakṣavadhaśca, ākṣēpakaśca, daṇḍakaśca, tamaśca, bhramaśca, vēpathuśca,jr̥mbhā ca, hikkā ca, viṣādaśca, atipralāpaśca, raukṣyaṁ ca, pāruṣyaṁ ca, śyāvāruṇāvabhāsatā ca,asvapnaśca, anavasthitacittatvaṁ ca; ityaśītirvātavikārā vātavikārāṇāmaparisaṅkhyēyānāmāviṣkr̥tatamāvyākhyātāḥ||11||",
       "english": "While there could be innumerable types of vataja nanatmaja vikaras (also known as vataja nanatmaja vyadhis, the 80 known or prevalent types are as follows:\nNakhabheda (Cracking of nails)\nVipadika (Cracking of soles)\nPada shula (Pain in foot)\nPada bhramsha (Foot drop)\nPada suptata (Numbness in feet)\nVata khuddata (Pain in ankle region)\nGulphagraha (Stiffness in ankle region)\nPindikodveshtana (Cramps in calf muscles)\nGridhrasi (Sciatica)\nJanubheda (Tearing pain in knee)\nJanu Vishlesha (Dislocation in knee joint)\nUrustambha (Stiffness in thigh)\nUrusada (Loss of movement in thigh)\nPangulya (Paraplegia)\nGuda bhramsha (Rectum prolapse)\nGudarti (Pain in anus)\nVrushana Kshepa (Pain in scroatum)\nShephastambha (stiffness in penis)\nVankshananaha (sprain in groin)\nShronibheda (Pain in pelvis girdle)\nVid bheda (Diarrhoea)\nUdavarta (reverse direction of vata)\nKhanjatva (Limping)\nKubjatva (Kyphosis)\nVamanatva (Dwarfism)\nTrikgraha (Stiffness in sacral region)\nPrusthagraha (Stiffness in back)\nParshvavamarda (Compression in sides)\nUdaravesta (Twisting pain in abdomen)\nHrinmoha (Cardiac dysfunction)\nHriddrava (Tachycardia)\nVaksha uddharsa (Rubbing pain in chest)\nVaksha uparodha (Constriction in chest)\nVaksha toda (Pricking pain in chest)\nBahu shosha (Wasting of arm)\nGrivastambha (Stiffness in neck)\nManyastambha (Torticollis)\nKanthoddhvamsa (Hoarseness of voice)\nHanubheda (Cracking pain in jaw)\nOshthabheda (Cracking pain in lips)\nAksibheda (Cracking pain in eyes)\nDantabheda (Cracking pain in teeth)\nDanta Shaithilya (Loose teeth)\nMookatva (Aphasia)\nVaksanga (Stammering speech)\nKashayasyata (Astringent taste in mouth)\nMukhashosha (Dryness in mouth)\nArasajnata (Loss of taste sensation)\nGhrana-nasha (Loss of smell sensation)\nKarnashoola (Ear ache)\nAshabdashravana (Tinnitus)\nUcchaishruti (Hard of hearing))\nBadhirya (Deafness)\nVartmastambha (Stiffness in eyelids)\nVartma sankocha (Entropion)\nTimira (Loss of vision)\nAkshishula (Pain in eyes)\nAkshivyudasa (Squint eye)\nBhruvyudasa (Twisting in eye brows)\nShankhabheda (Cracking pain in temporal region of head)\nLalata bheda (Cracking pain in frontal region of head)\nShiro ruk (Headache)\nKeshabhoomisphutana (Cracking of scalp)\nArdita (Facial paralysis)\nEkanga roga (Monoplegia)\nSarvanga roga (Quadriplegia)\nPakshavadha (Hemiplegia)\nAkshepaka (Clonic convulsions)\nDandaka (Tonic convulsions)\nTama (Feeling of darkness in front of eye or fainting)\nBhrama (Giddiness)\nVepathu (Tremor)\nJrumbha (Yawning)\nHikka (Hiccup)\nVishada (Depression or asthenia)\nAtipralapa (Excessive delirium)\nRaukshya (Roughness)\nParushya (Coarseness)\nSyavarunavabhasata (Black reddish appearance)\nAsvapna (Insomnia)\n(Anavasthita chittatva (Unstable mind))",
       "section": "Eighty disorders caused due to vata dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "11",
+      "shloka_number": "11-2",
       "verse_start": 11,
       "verse_end": 11,
-      "verse_part": null,
+      "verse_part": 2,
       "sanskrit": "सर्वेष्वपि खल्वेतेषु वातविकारेषूक्तेष्वन्येषु चानुक्तेषु वायोरिदमात्मरूपमपरिणामि कर्मणश्च स्वलक्षणं, यदुपलभ्य तदवयवंवा विमुक्तसन्देहा वातविकारमेवाध्यवस्यन्ति कुशलाः; तद्यथा- रौक्ष्यं शैत्यं लाघवं वैशद्यं गतिरमूर्तत्वमनवस्थितत्वं चेतिवायोरात्मरूपाणि; एवंविधत्वाच्च वायोः कर्मणः स्वलक्षणमिदमस्य भवति तं तं शरीरावयवमाविशतः; तद्यथा-स्रंसभ्रंसव्याससङ्गभेदसादहर्षतर्षकम्पवर्तचालतोदव्यथाचेष्टादीनि, तथाखरपरुषविशदसुषिरारुणवर्णकषायविरसमुखत्वशोषशूलसुप्तिसङ्कोचनस्तम्भनखञ्जतादीनि च वायोः कर्माणि; तैरन्वितंवातविकारमेवाध्यवस्येत्||१२||",
       "transliteration": "sarvēṣvapi khalvētēṣu vātavikārēṣūktēṣvanyēṣu cānuktēṣu vāyōridamātmarūpamapariṇāmi karmaṇaścasvalakṣaṇaṁ, yadupalabhya tadavayavaṁ vā vimuktasandēhā vātavikāramēvādhyavasyanti kuśalāḥ;tadyathā- raukṣyaṁ śaityaṁ lāghavaṁ vaiśadyaṁ gatiramūrtatvamanavasthitatvaṁ cēti vāyōrātmarūpāṇi;ēvaṁvidhatvācca vāyōḥ karmaṇaḥ svalakṣaṇamidamasya bhavati taṁ taṁ śarīrāvayavamāviśataḥ;tadyathā- sraṁsabhraṁsavyāsasaṅgabhēdasādaharṣatarṣakampavartacālatōdavyathācēṣṭādīni, tathākharaparuṣaviśadasuṣirāruṇavarṇakaṣāyavirasamukhatvaśōṣaśūlasuptisaṅkōcanastambhanakhañjatādīnica vāyōḥ karmāṇi; tairanvitaṁ vātavikāramēvādhyavasyēt||12||",
       "english": "In all the vataja variety of diseases enumerated, even when the inherent properties of vata are manifested partially, these are diagnosed and treated as the disorders of vata. For example, while roughness, coolness, lightness, non-sliminess, motion, shapelessness and instability are known to be the typical characteristics associated with vata, there are various other manifestations of the dosha depending upon the organ it afflicts:\nStramsa - Looseness\nBhramsha - Dislocation\nVyasa - Expansion/division\nSanga - Obstruction\nBheda - Separation\nSada - Depression/general malaise\nHarsha - Excitation\nTarsha - Thirst/desire\nKampa - Tremors\nVarta - Circumvention\nChala - Motion\nToda - Piercing pain\nVyatha - Aching pain\nCheshta - Actions\nKhara - Coarseness\nParusha - Roughness\nVishada - Non-sliminess\nSushira - Porousness\nAruna Varna - Reddishness/red colour\nKashaya - Astringent taste\nVirasa mukhatva - Tastelessness in mouth\nShosha - Wasting\nShoola - Colic type of pain\nSupti - Numbness\nSankocha - Contraction\nStambha - Stiffness\nKhanja - Lameness etc.",
       "section": "Properties and pathogenic effects of vata dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "13",
@@ -129,7 +149,9 @@
       "transliteration": "taṁ madhurāmlalavaṇasnigdhōṣṇairupakramairupakramēta, snēhasvēdāsthāpanānuvāsananastaḥkarmabhōjanābhyaṅgōtsādanapariṣēkādibhirvātaharairmātrāṁkālaṁ ca pramāṇīkr̥tya; tatrāsthāpanānuvāsanaṁ tu khalu sarvatrōpakramēbhyō vātē pradhānatamaṁmanyantē bhiṣajaḥ, taddhyādita ēva pakvāśayamanupraviśya kēvalaṁ vaikārikaṁ vātamūlaṁ chinatti;tatrāvajitē'pi vātē śarīrāntargatā vātavikārāḥ praśāntimāpadyantē, yathā vanaspatērmūlē chinnēskandhaśākhāprarōhakusumaphalapalāśādīnāṁ niyatō vināśastadvat||13||",
       "english": "The vitiated vata should be managed by drugs with a sweet, sour or saline taste, and various unctuous and hot therapeutics procedures such as oleation, fomentation, inhalation, diet, massage, unction, effusion, non-unctuous and unctuous enema, etc. The administered drugs or procedures should have anti-vataja properties and must be administered in appropriate dose and time. Amongst all the above mentioned procedures non-unctuous and unctuous enema are regarded as the most effective forms of treatment for the management of vataja vyadhi because enema enters the colon quickly and strikes at the very root of the vitiated vata. Thus, when vata is overcome in the colon, the disorders of vata in other parts of the body are automatically alleviated like the tree when cut at the root results in the automatic destruction of the trunk, branches, sprouts, flowers, fruits, leaves etc.",
       "section": "Management principles of vata disorders",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "14",
@@ -140,7 +162,9 @@
       "transliteration": "pittavikārāṁścatvāriṁśatamata ūrdhvamanuvyākhyāsyāmaḥ- ōṣaśca, plōṣaśca, dāhaśca, davathuśca,dhūmakaśca, amlakaśca, vidāhaśca, antardāhaśca, aṁsadāhaśca, ūṣmādhikyaṁ ca, atisvēdaśca(aṅgasvēdaśca), aṅgagandhaśca, aṅgāvadaraṇaṁ ca, śōṇitaklēdaśca, māṁsaklēdaśca, tvagdāhaśca,(māṁsadāhaśca), tvagavadaraṇaṁ ca, carmadalanaṁ ca, raktakōṭhaśca, raktavisphōṭaśca,raktapittaṁ ca, raktamaṇḍalāni ca, haritatvaṁ ca, hāridratvaṁ ca, nīlikā ca, kakṣā(kṣyā)ca, kāmalā ca,tiktāsyatā ca, lōhitagandhāsyatā ca, pūtimukhatā ca, tr̥ṣṇādhikyaṁ ca, atr̥ptiśca, āsyavipākaśca,galapākaśca, akṣipākaśca, gudapākaśca, mēḍhrapākaśca, jīvādānaṁ ca, tamaḥpravēśaśca,haritahāridranētramūtravarcastvaṁ ca; iti catvāriṁśatpittavikārāḥpittavikārāṇāmaparisaṅkhyēyānāmāviṣkr̥tatamā vyākhyātāḥ||14||",
       "english": "Quite like the vata family of diseases, there are innumerable pittaja nanatmaja vyadhis, but the 40 most prevalent ones are:\nOsha (Heating)\nPlosha (Scorching)\nDaha (Burning)\nDavathu (Intense heat)\nDhoomaka (Fuming)\nAmlaka (Hyperacidity)\nVidaha (Burning sensation in Mahasrotas)\nAntardaha (Internal burning)\nAmsadaha (Burning sensation in arm)\nUshmadhikya (Hyperthermia)\nAtisveda (Excessive sweating)\nAngagandha (Foul smell from body)\nAngavadarana (Tearing of body parts)\nShonita kleda (Retention of metabolites in blood)\nMamsa kleda (Retention of metabolites in muscles)\nTvagdaha (Burning sensation in skin)\nTvagavadarana (Cracking of skin)\nCharmadalana (Thickness of skin)\nRakta kotha (Urticarial patches)\nRakta visphota (Pustules)\nRaktapitta (Bleeding disorders)\nRaktamandala (Haemorrhagic rounded patches/ echymosis)\nHaritatva (Greenishness)\nHaridratva (Yellowishness)\nNeelika (Blue moles)\nKaksha (Furunculosis)\nKamala (Jaundice)\nTiktasyata (Bitter taste in mouth)\nLohita gandhasyata (Blood-like smell (lohita) from the oral cavity)\nPootimookhata (Foetid smell from oral cavity, or halitosis)\nTrishnadhikya (Polydypsia)\nAtripti (Loss of contentment)\nAsyavipaka (Stomatitis)\nGalapaka (Inflammation in throat)\nAkshipaka (Inflammation in eyes)\nGudapaka (Inflammation in anus)\nMedhrapaka (Inflammation in penis)\nJivadana (Discharge of pure blood)\nTamapravesha (Darkness in front of the eye)\nHarita Haridra Netra Mootra Varcastva (Green-yellow discolouration of eyes, urine, stool)",
       "section": "Disorders of pitta dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "15",
@@ -151,7 +175,9 @@
       "transliteration": "sarvēṣvapi khalvētēṣu pittavikārēṣūktēṣvanyēṣu cānuktēṣu pittasyēdamātmarūpamapariṇāmi karmaṇaścasvalakṣaṇaṁ, yadupalabhya tadavayavaṁ vā vimuktasandēhāḥ pittavikāramēvādhyavasyanti kuśalāḥ;tadyathā- auṣṇyaṁ taikṣṇyaṁ dravatvamanatisnēhō varṇaśca śuklāruṇavarjō gandhaśca visrō rasau cakaṭukāmlau saratvaṁ ca pittasyātmarūpāṇi; ēvaṁvidhatvācca pittasya karmaṇaḥ svalakṣaṇamidamasyabhavati taṁ taṁ śarīrāvayavamāviśataḥ; tadyathā- dāhauṣṇyapākasvēdaklēdakōthakaṇḍūsrāvarāgāyathāsvaṁ ca gandhavarṇarasābhinirvartanaṁ pittasya karmāṇi; tairanvitaṁpittavikāramēvādhyavasyēt||15||",
       "english": "In all the pittaja variety of diseases enumerated, even a partial manifestation of the vitiated pitta would still warrant them to be diagnosed and treated as a disorder of the pitta. For example, heat, sharpness, liquidity, slight unctuousness, all colours except white and red, fishy smell, pungent and sour taste and fluidity are the specific characters of pitta, but the manifestations of pitta could be different depending upon the organs they afflict:\nDaha-Burning sensation\nAushnya-Heat\nPaka-Suppuration/Inflammation\nSweda-Perspiration\nKleda-Moisture\nKotha-Sloughing\nKandu-Itching\nSrava-Discharge\nRaga-Redness\nGandha (Visra ama gandha) - Foul smell\nRasa (katu, amla and tikta rasa) - Taste namely pungent, sour and bitter.\nVarna (harita, haridra, peeta, neela, tamra) - Colours namely greenish, deep yellowish, yellowish, blue, coppery.",
       "section": "Properties and pathogenic effects of pitta dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "16",
@@ -162,7 +188,9 @@
       "transliteration": "taṁ madhuratiktakaṣāyaśītairupakramairupakramēta snēhavirēkapradēhapariṣēkābhyaṅgādibhiḥpittaharairmātrāṁ kālaṁ ca pramāṇīkr̥tya; virēcanaṁ tu sarvōpakramēbhyaḥ pittē pradhānatamaṁmanyantē bhiṣajaḥ; taddhyādita ēvāmāśayamanupraviśya kēvalaṁ vaikārikaṁ pittamūlamapakarṣati,tatrāvajitē pittē'pi śarīrāntargatāḥ pittavikārāḥ praśāntimāpadyantē, yathā'gnau vyapōḍhēkēvalamagnigr̥haṁ śītībhavati tadvat||16||",
       "english": "Abnormal pitta disorders should be managed by drugs having sweet, bitter, astringent, and cooling qualities. Any therapeutic modalities administered, such as oleation, purgation, fasting, affusion, massage, etc. should have anti-pittaja properties and must be administered in appropriate dose and time. Of all the above mentioned procedures, purgation is regarded as the most effective mode of treatment for the management of pittaja vyadhi. When pitta is overcome in the amashaya through administration of purgative substances, the disorders of pitta in other parts of the body are automatically pacified just like a fire chamber cools down when the fire is doused.",
       "section": "Management principles of pitta disorders",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "17",
@@ -173,7 +201,9 @@
       "transliteration": "ślēṣmavikārāṁśca viṁśatimata ūrdhvaṁ vyākhyāsyāmaḥ; tadyathā- tr̥ptiśca, tandrā ca, nidrādhikyaṁ ca,staimityaṁ ca, gurugātratā ca, ālasyaṁ ca, mukhamādhuryaṁ ca, mukhasrāvaśca, ślēṣmōdgiraṇaṁ ca,malasyādhikyaṁ ca, balāsakaśca, apaktiśca, hr̥dayōpalēpaśca, kaṇṭhōpalēpaśca,dhamanīprati(vi)cayaśca, galagaṇḍaśca, atisthaulyaṁ ca, śītāgnitā ca, udardaśca, śvētāvabhāsatā ca,śvētamūtranētravarcastvaṁ ca; iti viṁśatiḥ ślēṣmavikārāḥślēṣmavikārāṇāmaparisaṅkhyēyānāmāviṣkr̥tatamā vyākhyātā bhavanti||17||",
       "english": "The 20 prevalent kapha disorders or Shleshma nanatmaja vyadhi are:\nTrupti (Contentment)\nTandra (Drowsiness)\nNidradhikya (Excess sleep)\nStaimitya (Rigidity/Immobility)\nGurugatrata (Heaviness in body)\nAlasya (Lassitude)\nMukha madhurya (Sweet taste in mouth)\nMukha strava (Salivation)\nShlesmodgirana (Expectoration of mucous)\nMaladhikya (Excess accumulation of waste products)\nBalasaka (Loss of strength)\nApakti (Indigestion)\nHridayopalepa (Adherence of waste surrounding heart)\nKanthopalepa (Adherence of waste surrounding throat)\nDhamanipratichaya (Adherence of waste in blood vessels/ atherosclerosis)\nGalaganda (Goiter)\nAtisthaulya (Morbid obesity)\nShitagnita (decreased agni)\nUdarda (Urticarial rashes)\nShvetavabhashata (Pale look)\n(Shveta Mootranetravarchastva (White discolouration of urine, eyes, stool))",
       "section": "Disorders of kapha dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "18",
@@ -184,7 +214,9 @@
       "transliteration": "sarvēṣvapi khalvētēṣu ślēṣmavikārēṣūktēṣvanyēṣu cānuktēṣu ślēṣmaṇa idamātmarūpamapariṇāmikarmaṇaśca svalakṣaṇaṁ yadupalabhya tadavayavaṁ vā vimuktasandēhāḥślēṣmavikāramēvādhyavasyanti kuśalāḥ; tadyathā-snēhaśaityaśauklyagauravamādhuryasthairyapaicchilyamārtsnyāni ślēṣmaṇa ātmarūpāṇi;ēvaṁvidhatvācca ślēṣmaṇaḥ karmaṇaḥ svalakṣaṇamidamasya bhavati taṁ taṁ śarīrāvayavamāviśataḥ;tadyathā- śvaityaśaityakaṇḍūsthairyagauravasnēhasuptiklēdōpadēhabandhamādhuryacirakāritvāniślēṣmaṇaḥ karmāṇi; tairanvitaṁ ślēṣmavikāramēvādhyavasyēt||18||",
       "english": "In all, like in the case of vata and pitta disorders, all the kaphajavariety of diseases mentioned above would be diagnosed and treated as disorders of kapha even when exhibiting partial manifestations of the dosha. For example, unctuousness, coldness, whiteness, heaviness, sweetness, steadiness, sliminess and viscosity are the specific characters of kapha. Kapha, having such characteristic properties, produces the following actions in the organs it afflicts:\nShvaitya - Whiteness\nShaitya - Coldness\nKandu - Itching\nSthairya - Stability\nGaurava - Heaviness\nSneha - Unctuousness\nSupti - Numbness\nKleda - Moistening/stickiness\nUpadeha - Coating over body parts\nBandha - Binding\nMadhurya - Sweetness\nChirakaritva - Chronic nature of disease\nAll the above are the actions of kapha dosha and the same may be diagnosed as kaphaja variety of diseases.",
       "section": "Properties and pathogenic effects of kapha dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "19",
@@ -195,7 +227,9 @@
       "transliteration": "taṁ kaṭukatiktakaṣāyatīkṣṇōṣṇarūkṣairupakramairupakramēta svēdavamanaśirōvirēcanavyāyāmādibhiḥślēṣmaharairmātrāṁ kālaṁ ca pramāṇīkr̥tya; vamanaṁ tu sarvōpakramēbhyaḥ ślēṣmaṇi pradhānatamaṁmanyantē bhiṣajaḥ, taddhyādita ēvāmāśayamanupraviśyōrōgataṁ kēvalaṁ vaikārikaṁślēṣmamūlamūrdhvamutkṣipati, tatrāvajitē ślēṣmaṇyapi śarīrāntargatāḥ ślēṣmavikārāḥpraśāntimāpadyantē, yathā bhinnē kēdārasētau śāliyavaṣaṣṭikādīnyanabhiṣyandyamānānyambhasāpraśōṣamāpadyantē tadvaditi||19||",
       "english": "Abnormal kapha should be managed using drugs having pungent, bitter, astringent, sharp, hot and dry qualities, and by means of other therapeutic modalities such as fomentation, emesis, evacuation of dosha from head, exercise etc. that have anti-kaphaja properties and these must be administered in appropriate dose and time. Amongst all the above mentioned procedures emesis is regarded the most effective form of treatment for the management of kaphaja diseases because immediately after entering the stomach, it strikes at the very root cause of the vitiation of kapha. Thus, when kapha is overcome in the stomach, any kapha-related affliction in any other part of the body gets pacified automatically quite like the drying up of crops of rice in the absence of moisture when the obstructing ridge of the field is broken.",
       "section": "Management of kapha disorders",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "20-22",
@@ -206,7 +240,9 @@
       "transliteration": "bhavanti cātra-\nrōgamādau parīkṣēta tatō'nantaramauṣadham|\ntataḥ karma bhiṣak paścājjñānapūrvaṁ samācarēt||20||\nyastu rōgamavijñāya karmāṇyārabhatē bhiṣak|\napyauṣadhavidhānajñastasya siddhiryadr̥cchayā||21||\nyastu rōgaviśēṣajñaḥ sarvabhaiṣajyakōvidaḥ|\ndēśakālapramāṇajñastasya siddhirasaṁśayam||22||",
       "english": "A physician should first diagnose the disease and then select the proper medicine. Thereafter, he should administer the therapy applying the knowledge of the science of medicine (he had already gained). A physician who initiates treatment without proper diagnosis of the disease can accomplish the desired object only by chance (that is to say he cannot be sure of his success). The fact that he is well-acquainted with the knowledge of application of medicine does not necessarily guarantee his success. On the other hand, the physician who is well-versed in diagnosing disease, who is proficient in the administration of medicines and who knows about modalities to be used in a therapy (that varies from place to place and season to season) is sure to accomplish the desired outcome without any doubt.",
       "section": "Importance of diagnosis before planning treatment",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "23-25",
@@ -217,7 +253,9 @@
       "transliteration": "tatra ślōkāḥ-\nsaṅgrahaḥ prakr̥tirdēśō vikāramukhamīraṇam |\nasandēhō'nubandhaśca rōgāṇāṁ samprakāśitaḥ||23||\ndōṣasthānāni rōgāṇāṁ gaṇā nānātmajāśca yē|\nrūpaṁ pr̥thak ca dōṣāṇāṁ karma cāpariṇāmi yat||24||\npr̥thaktvēna ca dōṣāṇāṁ nirdiṣṭāḥ samupakramāḥ|\nsamyaṅmahati rōgāṇāmadhyāyē tattvadarśinā||25||",
       "english": "In this chapter on major diseases, the enlightened sage has fully dealt with the following: classification of diseases, their nature, sites of manifestation, primary and secondary causative factors, interchangeability and specific identity of disease, sites of dosha, enumeration of specific diseases due to dosha, invariable signs and non changeable actions of dosha and specific treatment of each dosha.",
       "section": "Summary",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     }
   ],
   "total_shlokas": 19,

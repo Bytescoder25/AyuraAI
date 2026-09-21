@@ -61,6 +61,31 @@ SHLOKA_PAREN_MARKER_RE = re.compile(
 SANSKRIT_HEADING_RE = re.compile(r"स्थानम्.*ध्यायः\s*$")
 # The Sanskrit line that closes a chapter: "... हिक्काश्वासचिकित्सितं नाम सप्तदशोऽध्यायः".
 CLOSING_LINE_RE = re.compile(r"ध्यायः")
+# Chikitsasthana 1 and 2 are split into four quarters (pada), each restarting at
+# verse 1, opened by a heading such as "Part- I: Abhayamalakiya Rasayana Pada"
+# or "IV - Pumanjatabaladikam Vajikarana pada". The Roman numeral must lead and
+# "pada" must be a word of its own ("Shlipada", "kakapada" are not quarters).
+PADA_HEADING_RE = re.compile(r"^(?:part\s*[-:]?\s*)?(IV|I{1,3})\s*[-:\u2013]\s*\S.*\bpada\s*$", re.I)
+ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4}
+# A chapter's or quarter's closing line opens with the formula "इत्यग्निवेशकृते
+# तन्त्रे..." ("thus, in the treatise composed by Agnivesha ..."). It is numbered
+# with the chapter or quarter, not a verse. ("इत्यग्निवेशवचः श्रुत्वा", "having
+# heard Agnivesha's words", is an ordinary verse.)
+COLOPHON_RE = re.compile(r"^\s*(?:इत्यग्निवेशकृते|इति\s*अग्निवेशकृते)")
+# A section inside a chapter closes the same way, numbered with its ordinal:
+# "इतिमांसवर्गस्तृतीयः॥३॥" ("thus the third group, meats"), "इति स्वस्थचतुष्को
+# द्वितीयः||२||", "इत्याहारयोगिवर्गो द्वादशः॥१२॥" (iti fused with the next word).
+# The ordinal word right before the number is what marks it; an
+# ordinary verse that merely starts with "इति" ends otherwise.
+SECTION_CLOSING_RE = re.compile(
+    r"^\s*इ(?:ति|त्य).*(?:प्रथमः|द्वितीयः|तृतीयः|चतुर्थः|पञ्चमः|षष्ठः|सप्तमः|ष्टमः|नवमः|दशमः|एकादशः|द्वादशः)"
+    r"\s*(?:\|\||॥)\s*[\d०-९]+\s*(?:\|\||॥)\s*$"
+)
+
+
+def _is_closing_line(sanskrit: str) -> bool:
+    text = sanskrit.strip()
+    return bool(COLOPHON_RE.match(text) or ("\n" not in text and SECTION_CLOSING_RE.match(text)))
 # Some chapters put several shlokas in one <p>, separated by <br>.
 BR_RE = re.compile(r"<br\s*/?>", re.I)
 
@@ -221,6 +246,7 @@ class CarakaOnlineSpider(scrapy.Spider):
 
         entries = self._fold_untranslated_blocks(entries)
         self._number_prose_segments(entries)
+        entries = self._join_split_verses(entries)
 
         shlokas = []
         for entry in entries:
@@ -236,8 +262,58 @@ class CarakaOnlineSpider(scrapy.Spider):
                 "english": entry["english"],
                 "section": entry["section"],
                 "verse_inferred": entry.get("verse_inferred", False),
+                "is_colophon": _is_closing_line(entry["sanskrit"]),
+                # "Note: …" with no Sanskrit of its own: commentary about a
+                # verse, filed under that verse's number (Kalpasthana 4, "[6]").
+                "is_note": not entry["sanskrit"] and entry["english"].lower().startswith("note"),
+                **({"pada": entry["pada"]} if entry.get("pada") else {}),
             })
         return shlokas
+
+    @staticmethod
+    def _join_split_verses(entries):
+        """Settle back-to-back entries that carry the same verse number.
+
+        The site splits one verse over two blocks ("…|४८|" then "…||४८||"), each
+        translated and marked "[48]": those become parts 1, 2 of verse 48. An
+        entry of the same number with no Sanskrit of its own is the rest of the
+        previous translation and is joined to it.
+        """
+        def key(entry):
+            if entry.get("verse_inferred") or entry.get("verse_part") or _is_closing_line(entry["sanskrit"]):
+                return None
+            return entry.get("pada"), entry["verse_start"], entry["verse_end"]
+
+        joined = []
+        for entry in entries:
+            previous = joined[-1] if joined else None
+            if previous is not None and key(entry) is not None and key(entry) == key(previous) \
+                    and not entry["sanskrit"]:
+                previous["english"] = "\n".join(t for t in (previous["english"], entry["english"]) if t)
+                continue
+            joined.append(entry)
+
+        # Guessed entries of the same number may sit between the halves
+        # (Nidanasthana 1, verse 12); they are stepped over, not numbered.
+        def same_verse_guess(entry, reference):
+            return entry.get("verse_inferred") and (
+                entry.get("pada"), entry["verse_start"], entry["verse_end"]) == reference
+
+        index = 0
+        while index < len(joined):
+            reference = key(joined[index])
+            members, end = [index], index + 1
+            while reference is not None and end < len(joined):
+                if key(joined[end]) == reference:
+                    members.append(end)
+                elif not same_verse_guess(joined[end], reference):
+                    break
+                end += 1
+            if len(members) > 1:
+                for part, position in enumerate(members, start=1):
+                    joined[position]["verse_part"] = part
+            index = members[-1] + 1
+        return joined
 
     @staticmethod
     def _number_prose_segments(entries):
@@ -296,6 +372,7 @@ class CarakaOnlineSpider(scrapy.Spider):
             # the joined entry keeps the summary's.
             if (
                 untranslated and following is not None and following is target
+                and following.get("pada") == entry.get("pada")
                 and following["english"] and CLOSING_LINE_RE.search(following["sanskrit"])
                 and entry["verse_start"] is not None and not entry.get("verse_inferred")
             ):
@@ -307,6 +384,7 @@ class CarakaOnlineSpider(scrapy.Spider):
                 continue
             numbered = (
                 untranslated and target is not None
+                and target.get("pada") == entry.get("pada")
                 and target["verse_start"] is not None and entry["verse_start"] is not None
             )
             covered = numbered and (
@@ -345,11 +423,12 @@ class CarakaOnlineSpider(scrapy.Spider):
         end of a chapter, with nothing after, it takes the previous number.
         """
         numbered = [i for i, e in enumerate(entries) if e["verse_start"] is not None]
+        same_quarter = lambda i, j: entries[i].get("pada") == entries[j].get("pada")  # noqa: E731
         for i, entry in enumerate(entries):
             if entry["verse_start"] is not None:
                 continue
-            before = next((entries[j] for j in reversed(numbered) if j < i), None)
-            after = next((entries[j] for j in numbered if j > i), None)
+            before = next((entries[j] for j in reversed(numbered) if j < i and same_quarter(i, j)), None)
+            after = next((entries[j] for j in numbered if j > i and same_quarter(i, j)), None)
             if before and after and before["verse_end"] + 1 <= after["verse_start"] - 1:
                 start, end = before["verse_end"] + 1, after["verse_start"] - 1
             elif after:
@@ -364,6 +443,7 @@ class CarakaOnlineSpider(scrapy.Spider):
     def _units(self, selector):
         """Walk the verse section into [Sanskrit block + following translation] units."""
         units, current, read_blocks = [], None, set()
+        pada = None
         section, inside_verse_section = "", False
 
         for node in selector.css(".mw-parser-output").xpath(CONTENT_XPATH):
@@ -380,6 +460,9 @@ class CarakaOnlineSpider(scrapy.Spider):
                     inside_verse_section, section = True, ""
                 elif inside_verse_section:
                     section = heading
+                    quarter = PADA_HEADING_RE.match(heading)
+                    if quarter:
+                        pada = ROMAN[quarter.group(1).upper()]
                 # A heading does not end the unit: paragraphs under a sub-heading
                 # (symptom lists, recipes) still translate the last Sanskrit block.
                 continue
@@ -393,7 +476,7 @@ class CarakaOnlineSpider(scrapy.Spider):
                 block_root = parent[0].root
                 if block_root not in read_blocks:  # a block's later lines are already read
                     read_blocks.add(block_root)
-                    current = {"section": section, "translation": [], **self._read_collapsible(parent[0])}
+                    current = {"section": section, "pada": pada, "translation": [], **self._read_collapsible(parent[0])}
                     units.append(current)
                 continue
             if is_sanskrit:
@@ -404,7 +487,7 @@ class CarakaOnlineSpider(scrapy.Spider):
                     lines = current.pop("lines") + lines
                     current.update(self._sanskrit_unit(lines, []), lines=lines)
                 else:
-                    current = {"section": section, "translation": [], "loose": True,
+                    current = {"section": section, "pada": pada, "translation": [], "loose": True,
                                "lines": lines, **self._sanskrit_unit(lines, [])}
                     units.append(current)
                 continue
@@ -413,7 +496,7 @@ class CarakaOnlineSpider(scrapy.Spider):
             if not text:
                 continue
             if current is None:  # a translation with no Sanskrit block before it
-                current = {"section": section, "translation": [], "shlokas": [],
+                current = {"section": section, "pada": pada, "translation": [], "shlokas": [],
                            "sanskrit": "", "transliteration": ""}
                 units.append(current)
             current["translation"].append((text, section))
@@ -456,6 +539,7 @@ class CarakaOnlineSpider(scrapy.Spider):
                     entry["verse_number"] = ""
             entry["english"] = "\n".join(p for p in entry.pop("parts") if p).strip()
             entry["section"] = entry["section"] or unit["section"]
+            entry["pada"] = unit.get("pada")
         return entries
 
     @staticmethod

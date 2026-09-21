@@ -137,6 +137,27 @@ def check_source(source: str, chapters: list[dict]) -> dict:
             f"{len(attached_twice)} found: {attached_twice[:4]}",
         ))
 
+        # A verse number may appear only once per chapter — or per quarter, where
+        # the numbering restarts. Closing lines carry the chapter's or quarter's
+        # number instead of a verse's, so they are left out.
+        repeated = []
+        for chapter in chapters:
+            seen = defaultdict(int)
+            for entry in chapter["shlokas"]:
+                # Guessed numbers are flagged and listed for manual review.
+                if not (entry.get("is_colophon") or entry.get("verse_inferred") or entry.get("is_note")):
+                    seen[(entry.get("pada"), entry["shloka_number"])] += 1
+            repeated += [
+                f"{chapter['sthana']} ch{chapter['chapter_number']}"
+                + (f" q{pada}" if pada else "") + f" v{number}"
+                for (pada, number), count in seen.items() if count > 1
+            ]
+        checks.append((
+            "No verse number repeated in a chapter",
+            not repeated,
+            f"{len(repeated)} found: {repeated[:5]}",
+        ))
+
         unnormalised = sum(
             1 for entry in entries
             if entry.get("sanskrit") and unicodedata.normalize("NFC", entry["sanskrit"]) != entry["sanskrit"]
@@ -219,6 +240,43 @@ def check_source(source: str, chapters: list[dict]) -> dict:
     }
 
 
+def check_across(wisdomlib: list[dict], carakaonline: list[dict]) -> dict:
+    """Checks that need both sources: they must agree on how chapters divide."""
+    checks: list[tuple[str, bool, str]] = []
+    by_chapter = {(c["sthana"], c["chapter_number"]): c for c in carakaonline}
+
+    # Chapters in quarters restart their numbering in each quarter, so a verse
+    # number alone is ambiguous there. Both sources must record the quarter, and
+    # agree on which quarters exist, before they can be joined.
+    problems = []
+    for chapter in wisdomlib:
+        if chapter.get("split") != "quarters":
+            continue
+        name = f"{chapter['sthana']} {chapter['chapter_number']}"
+        counterpart = by_chapter.get((chapter["sthana"], chapter["chapter_number"]))
+        if counterpart is None:
+            problems.append(f"{name}: missing on carakaonline")
+            continue
+        unmarked = sum(1 for s in counterpart["shlokas"] if not s.get("pada"))
+        ours = {v["pada"] for v in chapter["content"]}
+        theirs = {s["pada"] for s in counterpart["shlokas"] if s.get("pada")}
+        if unmarked:
+            problems.append(f"{name}: {unmarked} carakaonline entries without a quarter")
+        if ours != theirs:
+            problems.append(f"{name}: quarters {sorted(ours)} vs {sorted(theirs)}")
+    quartered = sum(1 for c in wisdomlib if c.get("split") == "quarters")
+    checks.append((
+        "Quarters recorded in both sources",
+        not problems,
+        "; ".join(problems) if problems else f"{quartered} chapters in quarters agree",
+    ))
+    return {
+        "source": "both",
+        "checks": [{"check": name, "passed": ok, "detail": detail} for name, ok, detail in checks],
+        "passed": all(ok for _, ok, _ in checks),
+    }
+
+
 def main() -> int:
     report = {"sources": []}
     all_passed = True
@@ -233,6 +291,16 @@ def main() -> int:
             continue
 
         result = check_source(source, chapters)
+        for check in result["checks"]:
+            mark = "PASS" if check["passed"] else "FAIL"
+            print(f"  [{mark}] {check['check']:<42} {check['detail']}")
+        all_passed &= result["passed"]
+        report["sources"].append(result)
+
+    wisdomlib, carakaonline = load("wisdomlib"), load("carakaonline")
+    if wisdomlib and carakaonline:
+        print("\n=== both sources ===")
+        result = check_across(wisdomlib, carakaonline)
         for check in result["checks"]:
             mark = "PASS" if check["passed"] else "FAIL"
             print(f"  [{mark}] {check['check']:<42} {check['detail']}")

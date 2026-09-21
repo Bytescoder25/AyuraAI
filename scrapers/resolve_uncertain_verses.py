@@ -71,7 +71,10 @@ def resolve_chapter(path: Path) -> list[dict]:
             v for v in chapter["content"]
             if not v.get("is_colophon") and v.get("pada") == pada
         ]
-        decisions.extend(_resolve_run(path, running, shlokas))
+        # In a chapter of quarters, compare only with the same quarter: every
+        # quarter has its own verse 4.
+        candidates = [s for s in shlokas if s.get("pada") == pada] if pada else shlokas
+        decisions.extend(_resolve_run(path, running, candidates))
         _reflag(running)
 
     path.write_text(json.dumps(chapter, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

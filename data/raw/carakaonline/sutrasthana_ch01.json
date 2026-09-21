@@ -8,7 +8,7 @@
   "chapter_title_english": "Longevity",
   "wiki_page": "Deerghanjiviteeya Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Deerghanjiviteeya_Adhyaya",
-  "scraped_at": "2026-09-21T08:10:46+00:00",
+  "scraped_at": "2026-09-21T09:39:10+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -19,7 +19,9 @@
       "transliteration": "Athātō dīrghañjīvitīyamadhyāyamvyākhyāsyāmaḥ||1||\nIti ha smāha bhagavānātrēyaḥ||2||",
       "english": "Now we shall expound the chapter \"Deerghanjiviteeya\" (longevity). Thus said Lord Atreya.\nNote: The whole Charak Samhita is documented as the conversation between preceptor Aterya and his disciple Agnivesha. It is a part of knowledge transfer through oral tradition from Guru to his Shishya. Hence the first two introductory verses of each chapter are about the name of chapter told by Atreya to Agnivesha.",
       "section": "",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "3",
@@ -30,7 +32,9 @@
       "transliteration": "dīrghaṁ jīvitamanvicchanbharadvāja upāgamat|\nindramugratapā buddhvā śaraṇyamamarēśvaram||3||",
       "english": "Bharadwaja, a great scholar, went to the King of Gods and the saviour Indra, in quest of longevity.",
       "section": "Hierarchy of transfer of knowledge of Ayurveda",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "4-5",
@@ -41,7 +45,9 @@
       "transliteration": "brahmaṇā hi yathāprōktamāyurvēdaṁ prajāpatiḥ|\njagrāha nikhilēnādāvaśvinau tu punastataḥ||4||\naśvibhyāṁ bhagavāñchakraḥ pratipēdē ha kēvalam|\nr̥ṣiprōktō bharadvājastasmācchakramupāgamat||5||",
       "english": "Ayurveda in its entirety as recited by Brahma was received by Prajapati at first. Then the Ashwins (received) the knowledge. From Ashwins, lord Indra received it fully. That is why Bharadwaja, as beseeched by the sages, came to Indra.",
       "section": "Hierarchy of transfer of knowledge of Ayurveda",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "6-7",
@@ -52,7 +58,9 @@
       "transliteration": "vighnabhūtā yadā rōgāḥ prādurbhūtāḥ śarīriṇām|\ntapōpavāsādhyayanabrahmacaryavratāyuṣām ||6||\ntadā bhūtēṣvanukrōśaṁ puraskr̥tya maharṣayaḥ|\nsamētāḥ puṇyakarmāṇaḥ pārśvē himavataḥ śubhē||7||",
       "english": "When diseases started blighting life, creating impediments in penance(tapa), abstinence (upavasa), study(adhyayana), celibacy (bramhacharya), religious observance (vrata) and life span (ayusha) of mankind, the holy sages, out of their compassion for creatures, assembled at an auspicious place near the Himalayas.",
       "section": "Problem of health and conference for its solution",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "11-15",
@@ -63,7 +71,9 @@
       "transliteration": "aṅgirā jamadagniśca vasiṣṭhaḥ kaśyapō bhr̥guḥ|\nātrēyō gautamaḥ sāṅkhyaḥ pulastyō nāradō'sitaḥ||8||\nagastyō vāmadēvaśca mārkaṇḍēyāśvalāyanau|\npārikṣirbhikṣurātrēyō bharadvājaḥ kapiñja(ṣṭha)laḥ||9||\nviśvāmitrāśmarathyau ca bhārgavaścyavanō'bhijit|\ngārgyaḥ śāṇḍilyakauṇḍilyau(nyau)vārkṣirdēvalagālavau||10||\nsāṅkr̥tyō baijavāpiśca kuśikō bādarāyaṇaḥ|\nbaḍiśaḥ śaralōmā ca kāpyakātyāyanāvubhau||11||\nkāṅkāyanaḥ kaikaśēyō dhaumyō mārīcakāśyapau|\nśarkarākṣō hiraṇyākṣō lōkākṣaḥ paiṅgirēva ca||12||\nśaunakaḥ śākunēyaśca maitrēyō maimatāyaniḥ|\nvaikhānasā vālakhilyāstathā cānyē maharṣayaḥ||13||\nbrahmajñānasya nidhayō da(ya)masya niyamasya ca|\ntapasastējasā dīptā hūyamānā ivāgnayaḥ||14||\nsukhōpaviṣṭāstē tatra puṇyāṁ cakruḥ kathāmimām|",
       "english": "Among them were Angira, Jamadagni, Vashishtha, Kashyapa, Bhrigu, Atreya, [Gautam], Samkhya, Pulastya, Narada, Asita, Agastya, Vamadeva, Markandeya, Ashvalayana, Parikshi, Bhikshu Atreya, [Bharadwaja], Kapinjala, Vishwamitra, Ashmarathya, Bhargava, Chyavana, Abhijit Gargya, Shandilya, Kaundinya (lya), Varkshi, Devala, Galava, Sankrutya, Baijavapi, Kushika, Badarayana, Badisha, Sharaloma, Kapya, Katyayana, Kankayana, Kaikasheya, Dhaumya, Maricha, Kashyapa, Sharkaraksha, Hiranyaksha, Lokaksha, Paingi, Shaunaka, Shakunteya, Maitreya, and Maimatayani, along with the sages of Vaikhanasa and Valakhilya orders and other great sages. They all, sources of spiritual knowledge, (self control) and restraint of mind, illumined with brilliance of penance like fire, having oblations took their seats comfortably and held auspicious deliberations.",
       "section": "List of scholars participated in the conference",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "15-17",
@@ -74,7 +84,9 @@
       "transliteration": "dharmārthakāmamōkṣāṇāmārōgyaṁ mūlamuttamam||15||\nrōgāstasyāpahartāraḥ śrēyasō jīvitasya ca|\nprādurbhūtō manuṣyāṇāmantarāyō mahānayam||16||\nkaḥ syāttēṣāṁ śamōpāya ityuktvā dhyānamāsthitāḥ|\natha tē śaraṇaṁ śakraṁ dadr̥śurdhyānacakṣuṣā||17||\nsa vakṣyati śamōpāyaṁ yathāvadamaraprabhuḥ|",
       "english": "Health is the best source of virtue, wealth, gratification and emancipation; while diseases are destroyers of this (source), welfare and life itself. Now this (disease) has appeared as a great obstacle for human beings and what could be the means for their amelioration. Saying this, they concentrated on finding the solution. Then in that state of meditation they realized Indra as savior. That only the King of the Gods will be able to tell the correct means of amelioration (of disease).",
       "section": "Four objectives of Life",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "18-23",
@@ -85,7 +97,9 @@
       "transliteration": "kaḥ sahasrākṣabhavanaṁ gacchēt praṣṭuṁ śacīpatim||18||\nahamarthē niyujyēyamatrēti prathamaṁ vacaḥ|\nbharadvājō'bravīttasmādr̥ṣibhiḥ sa niyōjitaḥ||19||\nsa śakrabhavanaṁ gatvā surarṣigaṇamadhyagam |\ndadarśa balahantāraṁ dīpyamānamivānalam||20||\nsō'bhigamya jayāśīrbhirabhinandya surēśvaram|\nprōvāca vinayāddhīmānr̥ṣīṇāṁ vākyamuttamam||21||\nvyādhayō hi samutpannāḥ sarvaprāṇibhayaṅkarāḥ|\ntadbrūhi mē śamōpāyaṁ yathāvadamaraprabhō||22||\ntasmai prōvāca bhagavānāyurvēdaṁ śatakratuḥ|\npadairalpairmatiṁ buddhvā vipulāṁ paramarṣayē||23||",
       "english": "Who should go to the abode of Indra to inquire about the correct means of amelioration of disease? On this, volunteered Bharadwaja, \"I may be deputed for this work\" and so he was deputed by the sages. Having gone to Indra's abode, he saw Indra- the slayer of Bala (a demon), sitting in the midst of the groups of godly sages and glittering like fire. He approached him with felicitating words of praises and blessings and the intelligent one submitted to him the message of the sages humbly and in the best possible way- \"Diseases causing fear in all living beings have appeared so, O Lord of the Gods! Tell me the proper measure for their amelioration!\". Then Lord Indra, having sensed the wide intelligence of the great sage, delivered to him Ayurveda in a few words.",
       "section": "Knowledge transfer from Indra to Bharadwaja",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "24",
@@ -96,7 +110,9 @@
       "transliteration": "hētuliṅgauṣadhajñānaṁ svasthāturaparāyaṇam|\ntrisūtraṁ śāśvataṁ puṇyaṁ bubudhē yaṁ pitāmahaḥ||24||",
       "english": "Ayurveda provides the knowledge of Hetu (etiology), Linga (symptomatology) and Aushadha (therapeutics), best ways for both the healthy and the sick this tri-aphorismic, continuing for the time immemorial and virtuous knowledge which was known to Brahma first.",
       "section": "Three principles for knowledge of Health and Disease",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "25-26",
@@ -107,7 +123,9 @@
       "transliteration": "sō'nantapāraṁ triskandhamāyurvēdaṁ mahāmatiḥ|\nyathāvadacirāt sarvaṁ bubudhē tanmanā muniḥ||25||\ntēnāyuramitaṁ lēbhē bharadvājaḥ sukhānvitam|\nr̥ṣibhyō'nadhikaṁ tacca śaśaṁsānavaśēṣayan||26||",
       "english": "He (Bharadwaja), the intelligent and focused sage, acquired the endless and three-pronged Ayurveda properly and entirely in a short time. With this, Bharadwaja attained immeasurably blissful long-life. Thereafter, he transmitted that knowledge as it is neither more or less to the sages.",
       "section": "Three principles for knowledge of Health and Disease",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "27-29",
@@ -118,7 +136,9 @@
       "transliteration": "r̥ṣayaśca bharadvājājjagr̥hustaṁ prajāhitam|\ndīrghamāyuścikīrṣantō vēdaṁ vardhanamāyuṣaḥ||27||\nmaharṣayastē dadr̥śuryathāvajjñānacakṣuṣā|\nsāmānyaṁ ca viśēṣaṁ ca guṇān dravyāṇi karma ca||28||\nsamavāyaṁ ca tajjñātvā tantrōktaṁ vidhimāsthitāḥ|\nlēbhirē paramaṁ śarma jīvitaṁ cāpyanitvaram ||29||",
       "english": "The sages, desirous of long life, also received that benevolent veda (compendium of knowledge) of enhancing life from Bharadwaja. The great sages further grasped properly the knowledge of samanya (similarity), vishesha (dissimilarity), guna (properties), dravya (substances), karma (action) and samvaya (inherence) by which they followed the tenets of the compendium and attained highest well-being and non-perishable life span.",
       "section": "Six Basic Principles of Knowledge",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "30-31",
@@ -129,7 +149,9 @@
       "transliteration": "atha maitrīparaḥ puṇyamāyurvēdaṁ punarvasuḥ|\nśiṣyēbhyō dattavān ṣaḍbhyaḥ sarvabhūtānukampayā||30||\nagnivēśaśca bhēla(ḍa)śca jatūkarṇaḥ parāśaraḥ|\nhārītaḥ kṣārapāṇiśca jagr̥hustanmunērvacaḥ||31|",
       "english": "Now, Punarvasu (Lord Atreya), the friend of humanity, out of his benevolence, bestowed the virtuous Ayurveda upon his six disciples. (The disciples) Agnivesha, Bhela, Jatukarna, Parashara, Harita and Ksharapani received the word of instruction from the sage Punarvasu.",
       "section": "Six disciples of Punarvasu Atreya",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "32-40",
@@ -140,7 +162,9 @@
       "transliteration": "buddhērviśēṣastatrāsīnnōpadēśāntaraṁ munēḥ|\ntantrasya kartā prathamamagnivēśō yatō'bhavat||32||\natha bhēlādayaścakruḥ svaṁ svaṁ tantraṁ kr̥tāni ca|\nśrāvayāmāsurātrēyaṁ sarṣisaṅghaṁ sumēdhasaḥ||33||\nśrutvā sūtraṇamarthānāmr̥ṣayaḥ puṇyakarmaṇām|\nyathāvatsūtritamiti prahr̥ṣṭāstē'numēnirē||34||\nsarva ēvāstuvaṁstāṁśca sarvabhūtahitaiṣiṇaḥ|\nsādhu bhūtēṣvanukrōśa ityuccairabruvan samam||35||\ntaṁ puṇyaṁ śuśruvuḥ śabdaṁ divi dēvarṣayaḥ sthitāḥ|\nsāmarāḥ paramarṣīṇāṁ śrutvā mumudirē param||36||\nahō sādhviti nirghōṣō lōkāṁstrīnanvavā(nā)dayat|\nnabhasi snigdhagambhīrō harṣādbhūtairudīritaḥ||37||\nśivō vāyurvavau sarvā bhābhirunmīlitā diśaḥ|\nnipētuḥ sajalāścaiva divyāḥ kusumavr̥ṣṭayaḥ||38||\nathāgnivēśapramukhān viviśurjñānadēvatāḥ|\nbuddhiḥ siddhiḥ smr̥tirmēdhā dhr̥tiḥ kīrtiḥ kṣamā dayā||39||\ntāni cānumatānyēṣāṁ tantrāṇi paramarṣibhiḥ|\nbha(bhā)vāya bhūtasaṅghānāṁ pratiṣṭhāṁ bhuvi lēbhirē||40||",
       "english": "It was only the extraordinary merit and not the instructions of the sage that made Agnivesha the author of the first compendium. Subsequently, Bhela etc. also authored their own compendiums and all of them, the intelligent ones, presented their work before Atreya. The sages, on hearing the composition of the various branches of Ayurveda, were extremely pleased and approved it unanimously as a well-composed body of work. All praised the sages, the benefactors of all creatures, for their compassion towards fellow beings. These emphatic, wise words of the sages were heard by the deities and gods in heaven, who became extremely pleased. Their collective appreciation, in the form of a unanimous \"well done!\" resonated throughout the Three Worlds. Pleasant winds began to blow, there was luster all around, and there were divine showers of buddhi(Intellect), siddhi(success), smriti (memory), medha (grasping power of intellect to learn sciences), dhriti (restraint), kirti (fame), kshama (forbearance) and daya (kindness) on those sages (Agnivesha, etc). Thus, compendiums approved by the great sages were established on (strong) footing for the welfare of the living.",
       "section": "Inception of Agnivesha Tantra",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "41",
@@ -151,7 +175,9 @@
       "transliteration": "hitāhitaṁ sukhaṁ duḥkhamāyustasya hitāhitam|\nmānaṁ ca tacca yatrōktamāyurvēdaḥ sa ucyatē||41||",
       "english": "Ayurveda is that which deals with good, bad, blissful and sorrowful life, and with what is wholesome and unwholesome for it, longevity, and about what Ayu (life) is in itself.",
       "section": "Definition and Scope of Ayurveda",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "42",
@@ -162,7 +188,9 @@
       "transliteration": "śarīrēndriyasattvātmasaṁyōgō dhāri jīvitam|\nnityagaścānubandhaśca paryāyairāyurucyatē||42||",
       "english": "Ayu (life) implies the conjunction of physical body, senses, mind and soul and is known by the synonym dhari (that which preserves vitality), jivita (that which is live), nityaga (that which is in continuum), and anubandha (that which is interdependent, or a link between past life and the future life).",
       "section": "Definition of Ayu (life) and its synonyms",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "43",
@@ -173,7 +201,9 @@
       "transliteration": "tasyāyuṣaḥ puṇyatamō vēdō vēdavidāṁ mataḥ|\nvakṣyatē yanmanuṣyāṇāṁ lōkayōrubhayōrhitam ||43||",
       "english": "Vedic scholars regard Ayurveda as the most exalted of veda, and that which is said to be good for both the worlds for the human beings - the present and the after-life.",
       "section": "Superiority of Ayurveda (over other Veda)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "44",
@@ -184,7 +214,9 @@
       "transliteration": "sarvadā sarvabhāvānāṁ sāmānyaṁ vr̥ddhikāraṇam|\nhrāsahēturviśēṣaśca, pravr̥ttirubhayasya tu||44||",
       "english": "The principle samanya causes increase and the principle vishesha causes decrease of all the existing elements at all times, both these effects are produced by their application in the body.",
       "section": "Samanya Vishesha Theory (similarity and dissimilarity)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "45",
@@ -195,7 +227,9 @@
       "transliteration": "sāmānyamēkatvakaraṁ, viśēṣastu pr̥thaktvakr̥t|\ntulyārthatā hi sāmānyaṁ, viśēṣastu viparyayaḥ||45||",
       "english": "Samanya (is the principle which) enables to understand similarity (between objects), and vishesha (is the principle which) enables to understand distinction(between objects). Again similarity proposes similar purpose (or action) while dissimilarity has opposite one.",
       "section": "Samanya Vishesha Theory (similarity and dissimilarity)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "46-47",
@@ -206,7 +240,9 @@
       "transliteration": "sattvamātmā śarīraṁ ca trayamētattridaṇḍavat|\nlōkastiṣṭhati saṁyōgāttatra sarvaṁ pratiṣṭhitam||46||\nsa pumāṁścētanaṁ tacca taccādhikaraṇaṁ smr̥tam|\nvēdasyāsya, tadarthaṁ hi vēdō'yaṁ samprakāśitaḥ||47||",
       "english": "Mind, soul and body- these three are like a tripod. By their conjunction, existence of the living world is sustained. It is the substratum for everything which presently exists. This conjugation is termed as Purusha (holistic human being) and Chetana (sentient). It is the adhikarana (topic of discourse) for Ayurveda. Knowledge of Ayurveda is promulgated for the sake of this conjugation only.",
       "section": "The Tripods of Living World and subject of Ayurveda",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "48",
@@ -217,7 +253,9 @@
       "transliteration": "khādīnyātmā manaḥ kālō diśaśca dravyasaṅgrahaḥ|\nsēndriyaṁ cētanaṁ dravyaṁ, nirindriyamacētanam||48||",
       "english": "Panchamahabhuta (the five fundamental elements, akasha, vayu, tejas, aap and prithvi), atma(soul), manas(mind), kala(time) and dik (orientation in space) are collectively called dravya (elements). Dravya, when supplemented with sense organs, form the sentient being, while without them would be insentient.",
       "section": "Sentient and Insentient dravya (elements)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "49",
@@ -228,7 +266,9 @@
       "transliteration": "sārthā gurvādayō buddhiḥ prayatnāntāḥ parādayaḥ|\nguṇāḥ prōktāḥ prayatnādi karma cēṣṭitamucyatē||49||",
       "english": "Sense objects shabda, sparsha, rupa, rasa, gandha (sound, touch, sight, taste and smell respectively), properties beginning with guru (twenty properties like guru, laghu, etc), buddhi (intelligence) and ending with prayatna (effort),properties beginning with \"para\" are called guna. The movement initiated by (the attribute of atma) prayatna (effort) is called karma (action).",
       "section": "Guna (basic properties/ qualities) and Karma (actions)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "50",
@@ -239,29 +279,35 @@
       "transliteration": "samavāyō'pr̥thagbhāvō bhūmyādīnāṁ guṇairmataḥ|\nsa nityō yatra hi dravyaṁ na tatrāniyatō guṇaḥ||50||",
       "english": "Samavaya (inseparable concomitance) is the inseparable relationship of dravya with their guna (properties). This is eternal because whenever a dravya exists, it is not devoid of guna.",
       "section": "Inseparable concomitance of element and properties",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "51",
+      "shloka_number": "51-1",
       "verse_start": 51,
       "verse_end": 51,
-      "verse_part": null,
+      "verse_part": 1,
       "sanskrit": "यत्राश्रिताः कर्मगुणाः कारणं समवायि यत्|\nतद्द्रव्यं",
       "transliteration": "yatrāśritāḥ karmaguṇāḥ kāraṇaṁ samavāyi yat|\ntaddravyaṁ ||51||",
       "english": "Dravya (element including drugs) is the substratum for karma (actions) and guna (properties) and that which is the intrinsic or material cause of its effect (samavayi karana).",
       "section": "Definition of Dravya",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "51",
+      "shloka_number": "51-2",
       "verse_start": 51,
       "verse_end": 51,
-      "verse_part": null,
+      "verse_part": 2,
       "sanskrit": "समवायी तु निश्चेष्टः कारणं गुणः||५१||",
       "transliteration": "samavāyī tu niścēṣṭaḥ kāraṇaṁ guṇaḥ||51||",
       "english": "Guna (property) is related with samavaya (inseparable concomitance to dravya), is devoid of action and is, i.e., non-inherent cause of its effect(asamavayi).",
       "section": "Definition of Guna",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "52",
@@ -272,7 +318,9 @@
       "transliteration": "saṁyōgē ca vibhāgē ca kāraṇaṁ dravyamāśritam|\nkartavyasya kriyā karma karma nānyadapēkṣatē||52||",
       "english": "The causative factor in conjunction and disjunction is located in dravya and performance of the activities to be done (as intended by the doer) is karma (action). Karma does not depend on any other factor (to produce the activities).",
       "section": "Karma (action)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "53",
@@ -283,7 +331,9 @@
       "transliteration": "ityuktaṁ kāraṇaṁ kāryaṁ dhātusāmyamihōcyatē|\ndhātusāmyakriyā cōktā tantrasyāsya prayōjanam||53||",
       "english": "Thus has been described the cause. Now the effect dhatu samya is discussed here, because the objective of this compendium is achievement of dhatu samya (equilibrium of sustaining and nourishing factors i.e. body constituents).",
       "section": "The Objective of this Compendium",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "54",
@@ -294,7 +344,9 @@
       "transliteration": "kālabuddhīndriyārthānāṁ yōgō mithyā na cāti ca|\ndvayāśrayāṇāṁ vyādhīnāṁ trividhō hētusaṅgrahaḥ||54||",
       "english": "Erroneous use, avoidance and excessive use of time factor, intellect and sense objects is the threefold cause of both psychic and somatic disorders.",
       "section": "Three Types of Causes of Diseases",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "55",
@@ -305,7 +357,9 @@
       "transliteration": "śarīraṁ sattvasañjñaṁ ca vyādhīnāmāśrayō mataḥ|\ntathā sukhānāṁ, yōgastu sukhānāṁ kāraṇaṁ samaḥ||55||",
       "english": "Both body and mind are the locations of disorders as well as pleasures. The balanced use (of the factors mentioned in previous verse) is the cause of pleasures.",
       "section": "Two Sites of Pleasure and Disease",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "56",
@@ -316,7 +370,9 @@
       "transliteration": "nirvikāraḥ parastvātmā sattvabhūtaguṇēndriyaiḥ|\ncaitanyē kāraṇaṁ nityō draṣṭā paśyati hi kriyāḥ||56||",
       "english": "The soul is free from all diseases and supreme. It is the cause of consciousness when in conjunction with the mind, objects of senses (bhuta guna) and sense organs. It is eternal and the observer who witness of all (psychic and somatic) activities.",
       "section": "The Nature of Atma",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "57",
@@ -327,7 +383,9 @@
       "transliteration": "vāyuḥ pittaṁ kaphaścōktaḥ śārīrō dōṣasaṅgrahaḥ|\nmānasaḥ punaruddiṣṭō rajaśca tama ēva ca||57||",
       "english": "Vayu, pitta and kapha are described as bodily dosha, rajas and tamas are the mental ones.",
       "section": "Three Sharira dosha and two Manas dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "58",
@@ -338,7 +396,9 @@
       "transliteration": "praśāmyatyauṣadhaiḥ pūrvō daivayuktivyapāśrayaiḥ|\nmānasō jñānavijñānadhairyasmr̥tisamādhibhiḥ||58||",
       "english": "The former ones (sharira dosha) are pacified by remedial measures of divine and rational qualities while the latter ones (manas dosha) can be treated with knowledge of self (jnana), scientific knowledge (vijnana), restraint/temperance (dhairya), memory (smriti) and salvation/concentration (samadhi).",
       "section": "Treatment of these dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "59-61",
@@ -349,7 +409,9 @@
       "transliteration": "rūkṣaḥ śītō laghuḥ sūkṣmaścalō'tha viśadaḥ kharaḥ|\nviparītaguṇairdravyairmārutaḥ sampraśāmyati||59||\nsasnēhamuṣṇaṁ tīkṣṇaṁ ca dravamamlaṁ saraṁ kaṭu|\nviparītaguṇaiḥ pittaṁ dravyairāśu praśāmyati||60||\nguruśītamr̥dusnigdhamadhurasthirapicchilāḥ|\nślēṣmaṇaḥ praśamaṁ yānti viparītaguṇairguṇāḥ||61||",
       "english": "Vayu is dry, cold, light, subtle, mobile, non-slimy and rough in its characteristics and can be pacified by drugs that have opposite properties (i.e., creamy or oily, heavy and thick in their property).\nPitta is mildly unctuous, hot, sharp, viscous, sour, mobile and pungent, and can readily be pacified by drugs and food articles having opposite properties.\nKapha is heavy and dense, cold, soft, unctuous, sweet, immobile and slimy, and can be subsided by drugs and food articles possessing opposite properties.",
       "section": "Properties of dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "62-63",
@@ -360,7 +422,9 @@
       "transliteration": "viparītaguṇairdēśamātrākālōpapāditaiḥ|\nbhēṣajairvinivartantē vikārāḥ sādhyasammatāḥ||62||\nsādhanaṁ na tvasādhyānāṁ vyādhīnāmupadiśyatē|\nbhūyaścātō yathādravyaṁ guṇakarmāṇi vakṣyatē||63||",
       "english": "Curable disorders can be treated using drugs having opposite properties and administered with due consideration to place or location, dosage and time. Treatment of incurable diseases is not advised (in Ayurveda).\nNow described, in detail, are the properties and actions of drugs.",
       "section": "Fundamental principle of disease management and prognosis",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "64",
@@ -371,7 +435,9 @@
       "transliteration": "rasanārthō rasastasya dravyamāpaḥ kṣitistathā|\nnirvr̥ttau ca viśēṣē ca pratyayāḥ khādayastrayaḥ||64||",
       "english": "Rasa (taste) is the object of gustatory sense organ or tongue. Source elements for its manifestation are jala mahabhuta and prithvi mahabhuta. The variation in taste are caused due to other three mahabhuta like akasha, vayu and agni.",
       "section": "Origin of rasa (taste sensations)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "65",
@@ -382,7 +448,9 @@
       "transliteration": "svāduramlō'tha lavaṇaḥ kaṭukastikta ēva ca|\nkaṣāyaścēti ṣaṭkō'yaṁ rasānāṁ saṅgrahaḥ smr̥taḥ||65||",
       "english": "Sweet, sour, salty, pungent, bitter and astringent - this is the group of six rasa (tastes).",
       "section": "Six rasa",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "66",
@@ -393,7 +461,9 @@
       "transliteration": "svādvamlalavaṇā vāyuṁ, kaṣāyasvādutiktakāḥ|\njayanti pittaṁ, ślēṣmāṇaṁ kaṣāyakaṭutiktakāḥ||66||\n(kaṭvamlalavaṇāḥ pittaṁ, svādvamlalavaṇāḥ kapham|\nkaṭutiktakaṣāyāśca kōpayanti samīraṇam ||1||)|",
       "english": "(Among these tastes) sweet, sour and salty overcome vayu, astringent, sweet and bitter subdue pitta and astringent, pungent and bitter win over kapha.",
       "section": "Effect of rasa on dosha",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "67",
@@ -404,7 +474,9 @@
       "transliteration": "kiñciddōṣapraśamanaṁ kiñciddhātupradūṣaṇam|\nsvasthavr̥ttau mataṁ kiñcittrividhaṁ dravyamucyatē||67||",
       "english": "Drug is of three types- (based on prabhava) (1) some (drugs) are pacifiers of dosha, (2) some vitiate dhatu and (3) some are taken as (responsible for) maintaining normal health.",
       "section": "Classification of dravya based on their biological effects",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "68",
@@ -415,7 +487,9 @@
       "transliteration": "tat punastrividhaṁ prōktaṁ jaṅgamaudbhidapārthivam |68|",
       "english": "According to the source of origin, the drugs are of three types viz. animal origin, plant origin and earth origin.",
       "section": "Classification of matter according to Source",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "68-69",
@@ -426,7 +500,9 @@
       "transliteration": "madhūni gōrasāḥ pittaṁ vasā majjā'sr̥gāmiṣam||68||\nviṇmūtracarmarētō'sthisnāyuśr̥ṅganakhāḥ khurāḥ|\njaṅgamēbhyaḥ prayujyantē kēśā lōmāni rōcanāḥ||69||",
       "english": "Animal origin drugs - Honey, milk, bile, animal-fat, bone-marrow, blood, flesh, excrements, urine, skin, semen, bone, ligaments, horns, nails, hoof, hair, down (fine soft dense hair) and inspissated bile - are substances obtained from animals.",
       "section": "1. Animal origin drugs",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "70-71",
@@ -437,7 +513,9 @@
       "transliteration": "suvarṇaṁ samalāḥ pañca lōhāḥ sasikatāḥ sudhā|\nmanaḥśilālē maṇayō lavaṇaṁ gairikāñjanē||70||\nbhaumamauṣadhamuddiṣṭamaudbhidaṁ tu caturvidham|\nvanaspatistathā vīrudvānaspatyastathauṣadhiḥ||71||",
       "english": "Drugs obtained from earth are gold, five metals (silver, copper, tin, lead and iron) along with their by-products such as shilajatu (bitumen), sand, lime, red and yellow arsenic (manahshila and hartala), gems, salt, red ochre and antimony.\nPlant origin drugs:\nPlant origin drugs are of four types viz. direct fruiters, creepers, flower based fruiters and herbs.",
       "section": "2. Earth origin and 3. Plant origin drugs",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "72",
@@ -448,7 +526,9 @@
       "transliteration": "phalairvanaspatiḥ puṣpairvānaspatyaḥ phalairapi|\nōṣadhyaḥ phalapākāntāḥ pratānairvīrudhaḥ smr̥tāḥ||72||",
       "english": "The plants which bear fruit without visible flowers are known as vanaspati (Gymno-spermia). The plants bearing both flowers and fruits are known as vanaspatya (angio-spermia). The plants which die out after flowering are known as aushadhi (annuals). The plants which creep or twine are known as virudha (creepers).",
       "section": "2. Earth origin and 3. Plant origin drugs",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "73",
@@ -459,7 +539,9 @@
       "transliteration": "mūlatvaksāraniryāsanāla(ḍa)svarasapallavāḥ|\nkṣārāḥ kṣīraṁ phalaṁ puṣpaṁ bhasma tailāni kaṇṭakāḥ||73||\npatrāṇi śuṅgāḥ kandāśca prarōhāścaudbhidō gaṇaḥ|74|",
       "english": "The roots bark, pith, exudation, stalk, juice, sprouts, alkalis, latex, fruits, flowers, ash, oil, thorns, leaves, buds, bulbs and off-shoots of the plants are used as drugs. [73-73.5]",
       "section": "Plant's parts used as drugs",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "74-76",
@@ -470,7 +552,9 @@
       "transliteration": "mūlinyaḥ ṣōḍaśaikōnā phalinyō viṁśatiḥ smr̥tāḥ||74||\nmahāsnēhāśca catvāraḥ pañcaiva lavaṇāni ca|\naṣṭau mūtrāṇi saṅkhyātānyaṣṭāvēva payāṁsi ca||75||\nśōdhanārthāśca ṣaḍ vr̥kṣāḥ punarvasunidarśitāḥ|\nya ētān vētti saṁyōktuṁ vikārēṣu sa vēdavit||76||",
       "english": "Per the school of Punarvasu (Lord Atreya), roots of 16 plants and fruits of 19 plants are used as drugs. Similarly, principal unctuous (mahasneha) substances are of four types and main salts are of five types. Urine and milk for medicinal purposes are obtained from 8 different animals and six plants are used for purification (shodhana). The physician who knows how to use all these materials for curing the disease is the expert physician.",
       "section": "Classifications of drugs based on their various forms and applications",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "77-80",
@@ -481,7 +565,9 @@
       "transliteration": "hastidantī haimavatī śyāmā trivr̥dadhōguḍā|\nsaptalā śvētanāmā ca pratyakśrēṇī gavākṣyapi||77||\njyōtiṣmatī ca bimbī ca śaṇapuṣpī viṣāṇikā|\najagandhā dravantī ca kṣīriṇī cātra ṣōḍaśī||78||\nśaṇapuṣpī ca bimbī ca cchardanē haimavatyapi|\nśvētā jyōtiṣmatī caiva yōjyā śīrṣavirēcanē||79||\nēkādaśāvaśiṣṭā yāḥ prayōjyāstā virēcanē|\nityuktā nāmakarmabhyāṁ mūlinyaḥ...|80|",
       "english": "The roots of 16 plants whose roots are used for shodhana are Hastidanti (Brihatphala,Godumba- Croton oblongifolius), Haimavati (Vacha-Acorus calamus), Shyama Trivrit (Operculina turpenthum Linn.), Adhoguda (Vriddha daru - Argyreia speciosa Sweet.), Saptala (Charmakasha-Euphorbia pilosa), Shweta (Shweta aparajita -Clitoria ternatea), Pratyakshreni (Danti -Baliospermum montanum Muell.-Arg), Gavakshi (Indravaruni- Cirrullus colocynthis Schrad), Jyotishmati (Celastrus panniculatus Willd.), Bimbi (Coccinia indica W. & A.), Shanapushpi (Crotalaria verrucosa Linn.), Vishanika (Avartani - Helicteres isora Linn.), Ajagandha, Dravanti (Croton tiglium Linn.) and Kshirini (dugdhika- Euphorbia thymifolia Linn.).\nOut of these Shanapushpi (Crotalaria verrucosa Linn.), Bimbi (Coccinia indica W. & A.) and Haimavati (Vacha-Acorus calamus) are used for therapeutic emesis (vamana).\nShweta(Clitoria ternatea) and Jyotishmati (Celastrus panniculatus Willd.) are used for intra nasal administration (nasya).\nThe remaining 11 drugs are used for therapeutic purgation (virechana).",
       "section": "Sixteen roots used for shodhana (purification):",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "80-85",
@@ -492,7 +578,9 @@
       "transliteration": "...phalinīḥ śr̥ṇu||80||\nśaṅkhinyatha viḍaṅgāni trapuṣaṁ madanāni ca|\ndhāmārgavamathēkṣvāku jīmūtaṁ kr̥tavēdhanam|\nānūpaṁ sthalajaṁ caiva klītakaṁ dvividhaṁ smr̥tam||81||\nprakīryā cōdakīryā ca pratyakpuṣpā tathābhayā|\nantaḥkōṭarapuṣpī ca hastiparṇyāśca śāradam||82||\nkampillakāragvadhayōḥ phalaṁ yat kuṭajasya ca|\ndhāmārgavamathēkṣvāku jīmūtaṁ kr̥tavēdhanam||83||\nmadanaṁ kuṭajaṁ caiva trapuṣaṁ hastiparṇinī|\nētāni vamanē caiva yōjyānyāsthāpanēṣu ca||84||\nnastaḥ pracchardanē caiva pratyakpuṣpā vidhīyatē|\ndaśa yānyavaśiṣṭāni tānyuktāni virēcanē||85||\nnāmakarmabhiruktāni phalānyēkōnaviṁśatiḥ|86|",
       "english": "Fruits of the following 19 plants are used as drugs- Shankhini, Vidanga, Trapusha, Madanaphala, Dhamargava, Ikshvaku, Jimutam, Kritavedhana, two types of Klitakam occurring in marshy and dry land (anupam, sthalaja), Prakirya, Udakirya, Pratyakpushpa, Abhaya, Antahkotarapushpi, Hastiparni, Sharada, Kampillaka, Aragvadhaphala and Kutaja.\nOut of the above Dhamargava, Ikshvaku, Jimutam, Krutavedhana, Madanaphala, Kutaja, Trapusham and Hastiparnini are used for vamana and asthapana basti.\nPratyakpushpa is used for nasya karma. The remaining 10 drugs are useful for virechana karma. Thus the names and main actions of 19 fruiters have been described [81-85.5].",
       "section": "Fruits used for shodhana (purification therapy)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "86",
@@ -503,7 +591,9 @@
       "transliteration": "sarpistailaṁ vasā majjā snēhō diṣṭaścaturvidhaḥ ||86||\npānābhyañjanabastyarthaṁ nasyārthaṁ caiva yōgataḥ|",
       "english": "Ghee, oil, animal-fat and bone-marrow are the four major unctuous substances(mahasneha). These are used after preparing with other drugs for potion, inunction, medicated enema and errhine (nasya) therapy.",
       "section": "Four major unctuous substances (mahasneha)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "87",
@@ -514,7 +604,9 @@
       "transliteration": "snēhanā jīvanā varṇyā balōpacayavardhanāḥ||87||\nsnēhā hyētē ca vihitā vātapittakaphāpahāḥ|88|",
       "english": "The unctuous substances produce oiliness, vitality, complexion, strength and growth in the body and provide relief in vata, pitta and kapha. [87-87.5]",
       "section": "General actions of unctuous substances",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "88-89",
@@ -525,7 +617,9 @@
       "transliteration": "sauvarcalaṁ saindhavaṁ ca viḍamaudbhidamēva ca||88||\nsāmudrēṇa sahaitāni pañca syurlavaṇāni ca|\nsnigdhānyuṣṇāni tīkṣṇāni dīpanīyatamāni ca||89||",
       "english": "Five principal salts are black/sochal salt (sauvarchala), rock salt (saindhava), ammonium chloride (vida), earth/efflorescence salt (audbhida) and sea salt (samudra). They are unctuous, hot, sharp/acute and foremost in digestive-stimulants.",
       "section": "Five salt",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "90-91",
@@ -536,7 +630,9 @@
       "transliteration": "ālēpanārthē yujyantē snēhasvēdavidhau tathā|\nadhōbhāgōrdhvabhāgēṣu nirūhēṣvanuvāsanē||90||\nabhyañjanē bhōjanārthē śirasaśca virēcanē|\nśastrakarmaṇi vartyarthamañjanōtsādanēṣu ca||91||\najīrṇānāhayōrvātē gulmē śūlē tathōdarē|\nuktāni lavaṇā(ni)...|92|",
       "english": "Salts are used for external applications (alepa), oleation, sudation, in emesis and purgation preparations, in evacuation and unctuous types of enemata preparations, inunction and errhine therapy; in surgical operations, suppository, collyrium, friction massage and as a food. It is indicated in indigestion, constipation, disorders of vata, gulma, colic and abdominal diseases. Thus, salts have been described. [90-91.5]",
       "section": "Utility of salt",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "92-93",
@@ -547,7 +643,9 @@
       "transliteration": "... nyū(ū)rdhvaṁ mūtrāṇyaṣṭau nibōdha mē||92||\nmukhyāni yāni diṣṭāni sarvāṇyātrēyaśāsanē|\navimūtramajāmūtraṁ gōmūtraṁ māhiṣaṁ ca yat ||93||\nhastimūtramathōṣṭrasya hayasya ca kharasya ca|",
       "english": "Eight principal urines described by the Atreya School for medicinal use are urine of ewe, she-goat, cow, she-buffalo, elephant, she-camel, mare and she-donkey.",
       "section": "Eight important varieties of urine",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "94",
@@ -558,7 +656,9 @@
       "transliteration": "uṣṇaṁ tīkṣṇamathō'rūkṣaṁ kaṭukaṁ lavaṇānvitam||94||\nmūtramutsādanē yuktaṁ yuktamālēpanēṣu ca|",
       "english": "Generally, urines have hot, acute and non-dry actions, are pungent and salty in taste and are used for frictional massage and external applications (alepa).",
       "section": "General properties and external uses of urine",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "95-96",
@@ -569,7 +669,9 @@
       "transliteration": "yuktamāsthāpanē mūtraṁ yuktaṁ cāpi virēcanē||95||\nsvēdēṣvapi ca tadyuktamānāhēṣvagadēṣu ca|\nudarēṣvatha cārśaḥsu gulmikuṣṭhikilāsiṣu ||96||\ntadyuktamupanāhēṣu pariṣēkē tathaiva ca|",
       "english": "Urines are also used in the preparations of evacuator enema, purgatives, poultice (upanaha) and affusion (parisheka) as well as in antidote (agada) preparations. It is indicated in afflictions such as retention of feces, urine and flatulence (anaha), generalized enlargement of abdomen (udara), gulma, piles, dermatosis (kushtha) and leukoderma. [95-96.5]",
       "section": "Internal uses of urine",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "97",
@@ -580,7 +682,9 @@
       "transliteration": "dīpanīyaṁ viṣaghnaṁ ca krimighnaṁ cōpadiśyatē||97||\npāṇḍurōgōpasr̥ṣṭānāmuttamaṁ śarma cōcyatē|",
       "english": "Urines have been prescribed as digestive stimulants, antidotes to poison and as vermicides. They are excellent for the treatment of persons suffering from pandu (anemia). [97.5]",
       "section": "Internal uses of urine",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "98-99",
@@ -591,7 +695,9 @@
       "transliteration": "ślēṣmāṇaṁ śamayēt pītaṁ mārutaṁ cānulōmayēt||98||\nkarṣēt pittamadhōbhāgamityasmin guṇasaṅgrahaḥ|\nsāmānyēna mayōktastu pr̥thaktvēna pravakṣyatē||99||",
       "english": "Oral intake of urine pacifies kapha, regulates peristaltic movement of vata and evacuates morbid pitta through lower channels. General properties and actions of urine thus have been described. Now they will be described individually.",
       "section": "Internal uses of urine",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "100",
@@ -602,7 +708,9 @@
       "transliteration": "avimūtraṁ satiktaṁ syāt snigdhaṁ pittāvirōdhi ca|\nājaṁ kaṣāyamadhuraṁ pathyaṁ dōṣānnihanti ca||100||",
       "english": "The urine of ewe is slightly bitter, unctuous and not antagonistic to pitta.\nThe urine of she-goat is astringent, sweet and wholesome and dispels the morbid dosha.",
       "section": "Properties of urine of ewe and goat",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "101",
@@ -613,7 +721,9 @@
       "transliteration": "gavyaṁ samadhuraṁ kiñciddōṣaghnaṁ krimikuṣṭhanut|\nkaṇḍūṁ ca śamayēt pītaṁ samyagdōṣōdarē hitam||101||",
       "english": "The urine of cow is slightly sweet, alleviates discordance of dosha. It cures worms, skin diseases (kushtha) and relieves itching. Its proper intake cures disorders of abdomen.",
       "section": "Properties of cow's urine",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "102",
@@ -624,7 +734,9 @@
       "transliteration": "arśaḥśōphōdaraghnaṁ tu sakṣāraṁ māhiṣaṁ saram|\nhāstikaṁ lavaṇaṁ mūtraṁ hitaṁ tu krimikuṣṭhinām||102||\npraśastaṁ baddhaviṇmūtraviṣaślēṣmāmayārśasām|",
       "english": "The urine of buffalo provides relief in piles, edema and disorders leading to general enlargement of abdomen (udara). The urine of she-elephant is salty and provides relief in worms and dermatoses (kushtha). It is also useful in the treatment of retention of feces and urine, poisoning, kapha disorders and piles. [102.5]",
       "section": "Properties of urine of buffalo and elephant",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "103",
@@ -635,7 +747,9 @@
       "transliteration": "satiktaṁ śvāsakāsaghnamarśōghnaṁ cauṣṭramucyatē||103||",
       "english": "The urine of she-camel is slightly bitter and provides relief in breathlessness, cough and piles.",
       "section": "Properties of urine of she-camel",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "104",
@@ -646,7 +760,9 @@
       "transliteration": "vājināṁ tiktakaṭukaṁ kuṣṭhavraṇaviṣāpaham|\nkharamūtramapasmārōnmādagrahavināśanam||104||\nitīhōktāni mūtrāṇi yathāsāmarthyayōgataḥ|105|",
       "english": "Urine of mare is bitter and pungent in taste and provides relief in dermatoses (kushtha), wounds and poisoning.\nUrine of she-donkey provides relief in epilepsy, major psychosis and severe chronic psychosomatic diseases (graha) of children.\nThus described were the medicinal properties and action of eight types of urine..",
       "section": "Properties of urine of mare and she-donkey",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "105-106",
@@ -657,7 +773,9 @@
       "transliteration": "ataḥ kṣīrāṇi vakṣyantē karma caiṣāṁ guṇāśca yē||105||\navikṣīramajākṣīraṁ gōkṣīraṁ māhiṣaṁ ca yat|\nuṣṭrīṇāmatha nāgīnāṁ vaḍavāyāḥ striyāstathā||106||",
       "english": "Henceforth properties and actions of (eight types) milk are being described.\nThe milks of sheep, goat, cow, buffalo, camel, elephant, mare and woman are used for medicinal purposes.",
       "section": "Eight important varieties of milk",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "107-109",
@@ -668,7 +786,9 @@
       "transliteration": "prāyaśō madhuraṁ snigdhaṁ śītaṁ stanyaṁ payō matam|\nprīṇanaṁ br̥ṁhaṇaṁ vr̥ṣyaṁ mēdhyaṁ balyaṁ manaskaram||107||\njīvanīyaṁ śramaharaṁ śvāsakāsanibarhaṇam|\nhanti śōṇitapittaṁ ca sandhānaṁ vihatasya ca||108||\nsarvaprāṇabhr̥tāṁ sātmyaṁ śamanaṁ śōdhanaṁ tathā|\ntr̥ṣṇāghnaṁ dīpanīyaṁ ca śrēṣṭhaṁ kṣīṇakṣatēṣu ca||109||",
       "english": "Generally, milk is sweet, unctuous, cooling, galactagogue, pleasing, aphrodisiac, brain tonic (medhya, which increases intelligence), strengthening, exhilarating, vitalizing, refreshing; curative to dyspnea, cough, bleeding, synthesizer in injuries/fracture; wholesome to all living creatures, pacifies and evacuates the dosha, quenches the thirst, stimulates the digestion and very useful in emaciation due to lung ulcer.",
       "section": "General properties and actions of milk",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "110-111",
@@ -679,7 +799,9 @@
       "transliteration": "pāṇḍurōgē'mlapittē ca śōṣē gulmē tathōdarē|\natīsārē jvarē dāhē śvayathau ca viśēṣataḥ ||110||\nyōniśukrapradōṣēṣu mūtrēṣvapracurēṣu ca|\npurīṣē grathitē pathyaṁ vātapittavikāriṇām||111||",
       "english": "Milk is indicated in anemia(pandu), acid dyspepsia (amlapitta), consumption, gulma and generalized enlargement of abdomen(udara), diarrhea, fever, burning sensation, particularly in edema, vaginal and seminal disorders, oliguria and hard stools. It is wholesome to disorders of vata and pitta.",
       "section": "General indications of milk",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "112",
@@ -690,7 +812,9 @@
       "transliteration": "nasyālēpāvagāhēṣu vamanāsthāpanēṣu ca|\nvirēcanē snēhanē ca payaḥ sarvatra yujyatē||112||",
       "english": "Milk is used in many types of preparation including for nasal medication, external applications, tub baths, emesis, enema, purgation and unctuous therapies.",
       "section": "Pharmaceutical uses of milk",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "113",
@@ -701,7 +825,9 @@
       "transliteration": "yathākramaṁ kṣīraguṇānēkaikasya pr̥thak pr̥thak|\nannapānādikē'dhyāyē bhūyō vakṣyāmyaśēṣataḥ||113||",
       "english": "Further exhaustive description of uses and action of the individual milk will be explained in due order in the chapter entitled Annapanavidhi Adhyaya.",
       "section": "Pharmaceutical uses of milk",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "114-115",
@@ -712,7 +838,9 @@
       "transliteration": "athāparē trayō vr̥kṣāḥ pr̥thagyē phalamūlibhiḥ|\nsnuhyarkāśmantakāstēṣāmidaṁ karma pr̥thak pr̥thak||114||\nvamanē'śmantakaṁ vidyāt snuhīkṣīraṁ virēcanē|\nkṣīramarkasya vijñēyaṁ vamanē savirēcanē||115||",
       "english": "Now other than fruiters and rooter, three plants whose latex is used will be described. These three plants are Snuhi, Arka and Ashmantaka.\nAshmantaka is used for therapeutic emesis; latex of Snuhi is used for purgation and latex of Arka is used both for emesis and purgation therapies.",
       "section": "Plants with latex",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "116",
@@ -723,7 +851,9 @@
       "transliteration": "imāṁstrīnaparān vr̥kṣānāhuryēṣāṁ hitāstvacaḥ|\npūtīkaḥ kr̥ṣṇagandhā ca tilvakaśca tathā taruḥ||116||",
       "english": "There are three more trees whose bark is used as drug.\nThese are Putika, Krishnagandha and Tilvaka.",
       "section": "Three bark of plants used as drug",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "117-118",
@@ -734,7 +864,9 @@
       "transliteration": "virēcanē prayōktavyaḥ pūtīkastilvakastathā|\nkr̥ṣṇagandhā parīsarpē śōthēṣvarśaḥsu cōcyatē||117||\ndadruvidradhigaṇḍēṣu kuṣṭhēṣvapyalajīṣu ca|\nṣaḍvr̥kṣāñchōdhanānētānapi vidyādvicakṣaṇaḥ||118||",
       "english": "The barks of Putika and Tilvaka are used for purgation therapy. Indications of bark of Krishnagandha are erysipelas, inflammation, piles, ringworm, abscess, nodules, dermatosis and gangrene (alaji). The wise physician should also acquire the knowledge of the above mentioned six plants (three with latex and three with bark) of their pacification actions.",
       "section": "Three bark of plants used as drug",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "119",
@@ -745,7 +877,9 @@
       "transliteration": "ityuktāḥ phalamūlinyaḥ snēhāśca lavaṇāni ca|\nmūtraṁ kṣīrāṇi vr̥kṣāśca ṣaḍ yē diṣṭapayastvacaḥ||119||",
       "english": "Thus have been described the fruiters, rooters, sources of unctuous substances, salt, urine, milk and the six plants whose latex and barks are used.",
       "section": "Summary of descriptions of the plants",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "120",
@@ -756,7 +890,9 @@
       "transliteration": "ōṣadhīrnāmarūpābhyāṁ jānatē hyajapā vanē|\navipāścaiva gōpāśca yē cānyē vanavāsinaḥ||120||",
       "english": "Goat-herds, shepherds, cowherds and forest-dwellers are acquainted with names and forms/identification of various medicinal herbs and the plants.",
       "section": "Sources of identification of plants",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "121",
@@ -767,7 +903,9 @@
       "transliteration": "na nāmajñānamātrēṇa rūpajñānēna vā punaḥ|\nōṣadhīnāṁ parāṁ prāptiṁ kaścidvēditumarhati||121||",
       "english": "Just by knowing the names and forms of herbs, though, no one can claim to have a perfect knowledge of the medicinal uses of the plants.",
       "section": "Limitation of knowledge of names of plants only",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "122",
@@ -778,7 +916,9 @@
       "transliteration": "yōgavittvapyarūpajñastāsāṁ tattvaviducyatē|\nkiṁ punaryō vijānīyādōṣadhīḥ sarvathā bhiṣak||122||",
       "english": "If one who knows the uses and actions of the herbs, though not acquainted with their forms, is called a pharmacologist, then what need be said of the physician who knows the herbs from all aspects!",
       "section": "Importance of complete knowledge of therapeutic actions of plants",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "123",
@@ -789,7 +929,9 @@
       "transliteration": "yōgamāsāṁ tu yō vidyāddēśakālōpapāditam|\npuruṣaṁ puruṣaṁ vīkṣya sa jñēyō bhiṣaguttamaḥ||123||",
       "english": "He is the best of physicians who knows the science of administration of drugs with due reference to habitat (place of living) and season and who uses it only after examining each and every patient individually.\nNote: This verse emphasizes to personalized medicine approach of Ayurveda.",
       "section": "Qualities of best physician & personalized medicine approach",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "124",
@@ -800,7 +942,9 @@
       "transliteration": "yathā viṣaṁ yathā śastraṁ yathā'gniraśaniryathā|\ntathauṣadhamavijñātaṁ vijñātamamr̥taṁ yathā||124||",
       "english": "A drug that is understood perfectly can be used as an ambrosia. But the use of a drug that is not understood perfectly may work as poison, weapon, fire or a \"bolt of thunder\".",
       "section": "Importance of judicious use of medicine",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "125",
@@ -811,7 +955,9 @@
       "transliteration": "auṣadhaṁ hyanabhijñātaṁ nāmarūpaguṇaistribhiḥ|\nvijñātaṁ cāpi duryuktamanarthāyōpapadyatē||125||",
       "english": "A drug whose name, form and properties are not known or a drug,though known but not administered properly, spells disaster.",
       "section": "Importance of judicious use of medicine",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "126",
@@ -822,7 +968,9 @@
       "transliteration": "yōgādapi viṣaṁ tīkṣṇamuttamaṁ bhēṣajaṁ bhavēt|\nbhēṣajaṁ cāpi duryuktaṁ tīkṣṇaṁ sampadyatē viṣam||126||",
       "english": "Even a virulent poison can be converted into an excellent medicine when prepared and administered using the right methods. Conversely, even a good medicine may act as a potent poison if improperly administered.",
       "section": "Importance of judicious use of medicine",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "127",
@@ -833,7 +981,9 @@
       "transliteration": "tasmānna bhiṣajā yuktaṁ yuktibāhyēna bhēṣajam|\ndhīmatā kiñcidādēyaṁ jīvitārōgyakāṅkṣiṇā||127||",
       "english": "Therefore an intelligent man who desires health and long life should not take any medicine prescribed by a physician who is a complete stranger to the application of medicines.",
       "section": "Importance of judicious use of medicine",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "128",
@@ -844,7 +994,9 @@
       "transliteration": "kuryānnipatitō mūrdhni saśēṣaṁ vāsavāśaniḥ|\nsaśēṣamāturaṁ kuryānnatvajñamatamauṣadham||128||",
       "english": "One may survive a bolt of lightning on one's head, but one cannot expect to escape the fatal effects of medicines prescribed by an ignorant physician.",
       "section": "Importance of judicious use of medicine",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "130",
@@ -855,7 +1007,9 @@
       "transliteration": "duḥkhitāya śayānāya śraddadhānāya rōgiṇē|\nyō bhēṣajamavijñāya prājñamānī prayacchati||129||\ntyaktadharmasya pāpasya mr̥tyubhūtasya durmatēḥ|\nnarō narakapātī syāttasya sambhāṣaṇādapi||130||",
       "english": "The vainglorious and charlatan person, the quack, if administers medicines to the ailing bed-ridden patient who has implicit faith in him, such a quack is considered one who totally evades his duty, sinful, wicked and death incarnate. Even just by conversing with such quack may lead a person to hell.",
       "section": "Denouncing of quacks",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "131-132",
@@ -866,7 +1020,9 @@
       "transliteration": "varamāśīviṣaviṣaṁ kvathitaṁ tāmramēva vā|\npītamatyagnisantaptā bhakṣitā vā'pyayōguḍāḥ||131||\nnatu śrutavatāṁ vēśaṁ bibhratā śaraṇāgatāt|\ngr̥hītamannaṁ pānaṁ vā vittaṁ vā rōgapīḍitāt||132||",
       "english": "It is better for a person who has put on the garb of the physician to take the venom of the cobra or melted copper or to swallow heated iron balls than to extort food, drink or money from a man who is afflicted with disease and has sought his aid.",
       "section": "Sinful deeds about exploitation of patient",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "133",
@@ -877,7 +1033,9 @@
       "transliteration": "bhiṣagbubhūṣurmatimānataḥ svaguṇasampadi|\nparaṁ prayatnamātiṣṭhēt prāṇadaḥ syādyathā nr̥ṇām||133||",
       "english": "Therefore, the intelligent person, who is aspiring to be a good physician, should always persevere to his best of abilities in acquiring the best qualities of a physician so that he may be a real giver of life to the people.",
       "section": "Quest to become good physician",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "134",
@@ -888,7 +1046,9 @@
       "transliteration": "tadēva yuktaṁ bhaiṣajyaṁ yadārōgyāya kalpatē|\nsa caiva bhiṣajāṁ śrēṣṭhō rōgēbhyō yaḥ pramōcayēt||134||",
       "english": "The right medicine is that which restores the health and best physician is that who relieves patients from their diseases.",
       "section": "Qualities of best drug and physician",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "135",
@@ -899,7 +1059,9 @@
       "transliteration": "samyakprayōgaṁ sarvēṣāṁ siddhirākhyāti karmaṇām|\nsiddhirākhyāti sarvaiśca guṇairyuktaṁ bhiṣaktamam||135||",
       "english": "Correct application of all therapeutic measures is reflected in success in treatment (siddhi) and the success in turn reflects that physician is endowed with all the qualities of a best physician.",
       "section": "Qualities of best drug and physician",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "136",
@@ -910,7 +1072,9 @@
       "transliteration": "tatra ślōkāḥ-\nāyurvēdāgamō hēturāgamasya pravartanam|\nsūtraṇasyābhyanujñānamāyurvēdasya nirṇayaḥ||136||",
       "english": "Here are the re-capitulatory verses\nThe origin of Ayurveda, circumstances of its advent onto the world of the living, its promulgation, the approbation of the aphoristic compilation, the definition of Ayurveda are described.",
       "section": "Summary",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "137",
@@ -921,7 +1085,9 @@
       "transliteration": "sampūrṇaṁ kāraṇaṁ kāryamāyurvēdaprayōjanam|\nhētavaścaiva dōṣāśca bhēṣajaṁ saṅgrahēṇa ca||137||",
       "english": "A complete definition of the causes, the effects and objects of Ayurveda; and in brief causes and treatment of the dosha have been described.",
       "section": "Summary",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "138",
@@ -932,7 +1098,9 @@
       "transliteration": "rasāḥ sapratyayadravyāstrividhō dravyasaṅgrahaḥ|\nmūlinyaśca phalinyaśca snēhāśca lavaṇāni ca||138||",
       "english": "Causes, dravya, the tastes, three-fold classification of the drugs or thedravya, rooters, fruiters, unctuous substances and salts are described in brief.",
       "section": "Summary",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "139",
@@ -943,7 +1111,9 @@
       "transliteration": "mūtraṁ kṣīrāṇi vr̥kṣāśca ṣaḍ yē kṣīratvagāśrayāḥ|\nkarmāṇi caiṣāṁ sarvēṣāṁ yōgāyōgaguṇāguṇāḥ||139||",
       "english": "Urine, milk, six plants whose latex and barks are used as drugs; actions of all of these; merits and demerits of the right and wrong administration of them have been described.",
       "section": "Summary",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "140",
@@ -954,7 +1124,9 @@
       "transliteration": "vaidyāpavādō yatrasthāḥ sarvē ca bhiṣajāṁ guṇāḥ|\nsarvamētat samākhyātaṁ pūrvādhyāyē maharṣiṇā||140||",
       "english": "The denunciation of quacks, points indicating the qualities of best physician; all these have been described in brief in the first chapter by the great sages.",
       "section": "Summary",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "1",
@@ -965,7 +1137,9 @@
       "transliteration": "ityagnivēśakr̥tē tantrē carakapratisaṁskr̥tē sūtrasthānē dīrghañjīvitīyō nāma prathamō'dhyāyaḥ||1||",
       "english": "Thus the first chapter entitled 'The Quest for Longevity' of the section of Sutra Sthana (general principles) of the treatise compiled by Agnivesha and revised by Charak is completed (1).",
       "section": "Summary",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": true,
+      "is_note": false
     }
   ],
   "total_shlokas": 87,

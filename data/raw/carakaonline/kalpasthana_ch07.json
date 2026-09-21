@@ -8,7 +8,7 @@
   "chapter_title_english": "Pharmaceutical preparations of Shyama Trivrita",
   "wiki_page": "Shyamatrivrita Kalpa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Shyamatrivrita_Kalpa_Adhyaya",
-  "scraped_at": "2026-09-21T08:10:44+00:00",
+  "scraped_at": "2026-09-21T09:39:08+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -19,7 +19,9 @@
       "transliteration": "athatah shyamatrivrutkalpam vyakhyasyamah ||1||\niti ha smaha bhagavanatreyah ||2||",
       "english": "Now we shall expound the chapter \"Shyamatrivrita Kalpa\" (Pharmaceutical preparations of Shyama Trivrita). Thus said Lord Atreya.",
       "section": "",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "3",
@@ -30,7 +32,9 @@
       "transliteration": "virechane trivrunmulam shreshthamahurmanishinah |\ntasyah saungya gunah karma bhedah kalpashcha vakshyate ||3||",
       "english": "According to physicians who are knowledgeable and wise, the root of Trivrita is considered the best among the purgative drugs. Now, its identity in the form of Synonyms, Pharmacological properties, Therapeutic actions, varieties or types and recipes will be described (in the following verses).",
       "section": "Importance of Trivrita as a Purgative",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "4",
@@ -41,7 +45,9 @@
       "transliteration": "tribhandi trivruta chaiva shyama kutarana tatha |\nsarvanubhutih suvaha shabdaih paryayavachakaihi ||4||",
       "english": "Tribhandi, Trivrita, Shyama, Kutarana, Sarvanubhuti and Suvaha are the synonyms of the drug Trivrita.",
       "section": "Identity and Synonyms",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "5-6",
@@ -52,29 +58,35 @@
       "transliteration": "kashaya madhura ruksha vipake katuka cha sa |\nkaphapittaprashamani raukshyacchaanilakopani ||5||\nsedanimaushadhairyukta vatapittakaphapahaih |\nkalpavaisheshyamasadya sarvarogahara bhavet ||6||",
       "english": "Trivrita is astringent and sweet in taste, dry (not oily or creamy) and pungent in vipaka (post digestive effect). Due to its dry property it pacifies kapha and pitta and aggravates vata. Even then, when utilized along with drugs which pacify vata, pitta and kapha and also depending upon the combinations used in various pharmaceutical preparations, this drug attains the capacity of curing all types of diseases.",
       "section": "Properties",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "7",
+      "shloka_number": "7-1",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 1,
       "sanskrit": "मूलं तु द्विविधं तस्याः श्यामं चारुणमेव च |\nतयोर्मुख्यतरं विद्धि मूलं यदरुणप्रभम् ||७||",
       "transliteration": "mulam tu dvividham tasyah shyamam charunameva cha |\ntayormukhyataram viddhi mulam yadarunaprabham ||7||",
       "english": "Roots of the plant Trivrita are of two types. The one that is black (shyama) is more beneficial than the other blackish red one.",
       "section": "Types of Trivrita",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "7",
+      "shloka_number": "7-2",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 2,
       "sanskrit": "सुकुमारे शिशौ वृद्धे मृदुकोष्ठे च तच्छुभम् |",
       "transliteration": "sukumare shishau vruddhe mrudukoshthe cha tacchubham ||7½ |||",
       "english": "The root of the Trivruta having blackish red color can be used as a purgative drug, for persons having delicate health, for children, for aged and for persons having laxed bowel (Mridu koshtha)",
       "section": "Utility of Pink Variety",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "7-9",
@@ -85,7 +97,9 @@
       "transliteration": "mohayedashukaritvacchyama kshinvita murcchayet ||8||\ntaikshnyat karshati hrutkanthamashu dosham haratyapi |\nshasyate bahudoshanam krurakoshthashcha ye narah ||9||",
       "english": "The root of the Trivrita having black colour, when used for purgative action, due to its instantaneous action, leads to unconsciousness, loss (of tissue elements or in another sense, electrolytes) and fainting. Due to its rapid action, it causes spasmodic pain (torment) in the cardiac region and throat. It eliminates the morbid (accumulated) material instantaneously. Hence, this variety is highly useful in persons having excessively aggravated dosha and highly constipated bowel (Krura koshtha)",
       "section": "Utility of Black variety",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "10-11",
@@ -96,7 +110,9 @@
       "transliteration": "gunavatyam tayorbhumau jatam mulam samuddharet |\nuposhya prayatah shukle shuklavasah samahitah ||10||\ngambhiranugatam shlakshnamatiryagvisrutam cha yat |\ntadvipatyoddharedgarbham tvacham shushkam nidhapayet ||11||",
       "english": "Both the varieties of the Trivrita root, growing in good soil, should be uprooted from the ground by a person who has observed fast, in Shukla Paksha, who is wearing white colored formal clothing and who has got concentration of mind. The roots should have deeply penetrated, smooth (without nodes or side roots), and not spreading sideways. Then, these roots are to be split and the pith is to be removed. Then, the root bark is to be separated. When the bark of the root is completely dried, it is to be appropriately preserved.",
       "section": "Method of collection",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "11",
@@ -107,7 +123,9 @@
       "transliteration": "snigdhasvinno virechyastu peyamatroshitah sukham |12|",
       "english": "The person who has undergone oleation and fomentation therapies (who is ready to be given purgative drug the next day, is to be given peya (gruel made of cereals, which is thin) as food in the previous night so that, he purges with ease (in the next morning, after administration of the purgative drug).",
       "section": "Preparatory measures",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "11-13",
@@ -118,7 +136,9 @@
       "transliteration": "akshamatram tayoh pindam viniyamlena na pibet ||12||\ngoavyajamahishimutrasauvirakatushodakaih |\nprasannaya triphalaya shrutaya cha pruthak pibet ||13||",
       "english": "Grinded paste of, either of the roots of Trivrita or in combination, in a round bolus form (pinda), in a dose of around 12 Gms. (one aksha) should be mixed with sour drinks (kanjika), and can be taken in by a person (who is to be purgated).\nSimilarly, urine of cow, sheep, goat or she-buffalo, vinegar (sauviraka), a sour drink prepared of raw barley (tushodaka), a type of diluted wine (Prasanna) or the decoction of Triphala should be used separately to take this paste of Trivrita.",
       "section": "Preparations of Trivrita along with sour liquid etc.",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "14",
@@ -129,7 +149,9 @@
       "transliteration": "ekaikam saindhavadinam dvadashanam sanagaram |\ntrivrddvigunasamyuktam churnamushnambuna pibet ||14||",
       "english": "Two parts of Trivrita root powder may be mixed with one part of salt out of its twelve types (Saindhava, Sauvarchala, Kala, Bida, Pakya, Anupa, Kupya, Valukaja, Maulaka, Samudra, Romaka, and Audbhida). These preparations should be taken in along with Nagara (dry ginger powder) and hot water.",
       "section": "Preparations of Trivrita in powder form",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "15-16",
@@ -140,7 +162,9 @@
       "transliteration": "pippali pippalimulam maricham gajapippali |\nsaralah kilimam hingu bhargi tejovati tatha ||15||\nmustam haimavati pathya chitrako rajani vacha |\nsvarnakshiryajamoda cha shrungaveram cha taih pruthak ||16||\nekaikardhamshasamyuktam pibedgomutrasamyutam |17|",
       "english": "One part of Trivrita root powdered should be added with half part of the powder of either Pippali, Pippalimula, Maricha, Gajapippali, Sarala, Kilima, Hingu, Bharngi, Tejovati, Musta, Haimavati, Pathya, Chitraka, Rajani (Haridra), Vacha, Svarna Kshiri, Ajamoda, or Shringavera. Any one of these may be taken in, along with cow urine for purgation. [15-16- 16 ½]",
       "section": "Preparations of Trivrita to be taken along with Cow Urine",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "17",
@@ -151,7 +175,9 @@
       "transliteration": "madhukardhamshasamyuktam sharkarambuyutam pibet ||17||",
       "english": "Half part of Madhuka (Yashtimadhu) powder may be added with one part of Trivrita powder this mixture can be taken in along with sugar water for purgation.",
       "section": "Preparation of Trivrita along with Madhuka",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "18-19",
@@ -162,7 +188,9 @@
       "transliteration": "jivakarhushabhakau medam shravanim karkatahvayam |\nmudgamashakhyaparnyau cha mahatim shravanim tatha ||18||\nkakolim kshirakakolimindram chinnaruham tatha |\nkshirashuklam payasyam cha yashtyahvam vidhina pibet ||19||\nvatapittahitanyetanyanyani tu kaphanile |20|",
       "english": "The powder of Trivrita can be taken along with the powder of either, Jivaka, Rhushbhaka, Meda, Shravani (Mundi), Karkatashringi, Mudgaparni, Mashaparni, Maha-shravani, Kakoli, Kshirakakoli, Indra (Indravaruni), Chinna riha (Guduchi), Kshirashukla (Kshiravidari) or Payasya (Arka-puspha) for purgation. Similarly, the powder of Trivrita root can be taken along with Yashtimadhu (Madhuka) for purgation. The above-mentioned preparations are useful for diseases caused byvata and pitta. The preparations that will be useful for the diseases caused by kapha and vata will be described later.",
       "section": "Preparations of Trivrita along with Jivaka, etc.",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "19-20",
@@ -173,7 +201,9 @@
       "transliteration": "kshiramamsekshukashmaryadrakshapilurasaih pruthak ||20||\nsarpisha va tayoshchurnamabhayardhamshikam pibet |21|",
       "english": "One part of the Trivrita root powdered mixed with half part of powdered haritaki may be taken in along with either, Milk, Meat-soup, Sugar cane juice, Fruit juice of Kashmarya (Gambhari), Fruit juice of Draksha (grapes), Fruit Juice of Pilu, or Ghee, for purgation.",
       "section": "Preparations of Trivrita, to be taken along with liquids",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "21",
@@ -184,7 +214,9 @@
       "transliteration": "lihyadva madhusarpirbhyam samyuktam sasitopalam ||21||",
       "english": "(Powered root of Trivrita may be) added with honey and ghee (to form a linctus). Then, crudely powdered sugar candy is added to it (and taken in for purgation)",
       "section": "Preparation of Trivrita in the form of Linctus (No. 1)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "22",
@@ -195,7 +227,9 @@
       "transliteration": "ajagandha tugakshiri vidari sharkara trivrut |\nchurnitam kshaudrasarpirbhyam lidhva sadhu virichyate ||22||\nsannipatajvarastambhadahatrushnardito narah |",
       "english": "The powders of Ajagandha, Tugakshiri, Vidari, Sarkara (sugar) and Trivrita may be mixed with honey and ghee. This linctus taken in, is useful as a mild purgative, for the patient suffering from Sannipata Jwara (fevers caused by aggravation of all the three doshas), Stambha (either retention of urine and faeces or generalized stiffness of the body), Daha (burning sensation in some parts or throughout the body) and Trishna (Thirst due to some underlying pathology).",
       "section": "Preparation of Trivrita in the form of linctus (No. 2)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "22-23",
@@ -206,7 +240,9 @@
       "transliteration": "shyamatrivrutkashayena kalkena cha sasharkaram ||23||\nsadhayedvidhivalleham lihyat panitalam tatah |",
       "english": "With the decoction and paste (either dried powder or wet paste) of the black variety of Trivruta root, a linctus is to be prepared following the prescribed procedure) using sugar (as a solvent). In a dose of one panitala this linctus can be taken in (for purgation).",
       "section": "Preparation of Trivrita in the form of linctus (No. 3)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "2-25",
@@ -217,7 +253,9 @@
       "transliteration": "sakshaudram sharkaram paktva kuryanmrudbhajane nave ||24||\nkshipecchite trivrucchurnam tvakpatramarichaih saha |\nmatraya lehayedetadishvaranam virechanam ||25||",
       "english": "Sugar and honey are mixed well and boiled (till the sugar is completely dissolved) in a new earthen vessel. When it is properly cooked and cooled, powdered Trivrita may be added to it, along with powders of Tvak (Cinnamon bark), Patra (Cinnamon leaves) and Maricha (black pepper) are added to it. This linctus can be taken in, in the prescribed and suitable dose. This is a useful purgative for persons belonging to the upper class.",
       "section": "Preparation of Trivrita in the form of linctus (No. 4)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "26-27",
@@ -228,7 +266,9 @@
       "transliteration": "kudavamshan rasanikshudrakshapiluparushakat |\nsitopalapalam kshaudrat kudavardham cha sadhayet ||26||\ntam leham yojayecchitam trivrucchurnena shastravit |\netadutsannapittanamishvaranam virechanam ||27||",
       "english": "Each one kudava (approx 200 ml) of the juices of Ikshu, Draksha, Pilu and Parushaka, one pala (approx.48g) of Sitopala (sugar candy) and half a kudava (approx 100 ml) of honey are to be boiled together. When it is cooled, powdered Trivrita is to be added to it by experts (in the field of such preparations) and made into linctus. This preparation is highly useful as a purgative for those persons, who are having excessively aggravated pitta dosha and who are from the upper classes of the society.",
       "section": "Preparation of Trivrita in the form of Linctus (No. 5)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "28",
@@ -239,7 +279,9 @@
       "transliteration": "sharkaramodakan vartirgulikamamsapupakan |\nanena vidhina kuryat paittikanam virechanam ||28||",
       "english": "Following the same method (as mentioned in the above verses) preparations may be done in the form of Sharkara modaka (round, ball like sweets made of sugar), Sharkara varti (rolls made of sugar), Sharkaragulika (Pills made with sugar) and Sharkara mamsapupaka (Cake prepared with sugar and meat). These preparations are useful as purgatives for those persons, suffering from diseases caused by pitta dosha",
       "section": "Preparations of Trivrita with Sugar",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "29",
@@ -250,7 +292,9 @@
       "transliteration": "pippalim nagaram ksharam shyamam trivrutaya saha |\nlehayenmadhuna sardham shleshmalanam virechanam ||29||",
       "english": "The powder of Trivrita (having pink roots) may be added with powders of Pippali, Nagara, Kshara (an alkali preparation) and Shyama (the variety having black roots).\nTo this mixed powder, honey may be added and can be taken in, in the form of linctus for purgation for those having kapha type of constitution or for those persons suffering from disease due to the aggravation of kapha.",
       "section": "Preparations of Trivrita in the form of linctus (No. 6)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "30-32",
@@ -261,7 +305,9 @@
       "transliteration": "matulungabhayadhatrishriparnikoladadimat |\nsubhrushtan svarasamstaile sadhayettatra chavapet ||30||\nsahakarat kapitthaccha madhyamamlam cha yat phalam |\npurvavadbahalibhute trivrucchurnam samavapet ||31||\ntvakpatrakesharailanam curnam madhu cha matraya |\nlehoayam kaphapurnanamishvaranam virechanam ||32||",
       "english": "The juice of Matulunga, Abhaya, Dhatri, Shriparni, Kola and Dadima are to be properly sizzled (fried till a hissing sound comes out) and cooked in oil by adding the pulp of Sahakara (mango), Kapittha (wood apple) and Matulunga (Sour fruit). When the preparation starts concentrating, the powder of Trivrita, root along with the powders of Tvak, Patra, Keshara and Ela are to be added. Finally honey is to be added to make linctus. Intake of this linctus in appropriate dose is useful as a purgative for those persons from upper classes.",
       "section": "Preparation of Trivrita in the form of linctus (No. 7)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "33",
@@ -272,7 +318,9 @@
       "transliteration": "panakani rasan yushanmodakan ragashadavan |\nanena vidhina kuryadvirekartham kaphadhike ||33||",
       "english": "Similar to the above mentioned procedure, the preparations (of Trivrita) are to be made in the forms of Panak (syrup), Rasa (meat soup), Yusha (pulse-soup), Modaka (sweet-meat), and Raga - shadava (sour drinks with and pungent taste). These preparations can be administered for purgation to persons having aggravated kapha.",
       "section": "Preparations of Trivrita in the form of Syrup etc.",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "34-35",
@@ -283,7 +331,9 @@
       "transliteration": "bhrngailabhyam sama nili taistrivruttaishcha sharkara |\nchurnam phalarasakshaudrashaktubhistarpanam pibet ||34||\nvatapittakaphottheshu rogeshvalpanaleshu cha |\nnareshu sukumareshu nirapayam virechanam ||35||",
       "english": "A Tarpana or soothing drink should be prepared by adding the powder of one part of Bhringa, one part of Ela (Cinnamon bark), two parts of Nili, three parts of Trivrita and seven parts of sugar to the juice of Dadima, honey and powder of pop-rice or barley. This is a very safe purgative preparation for the patients suffering from diseases due to vata, pitta and kapha, for persons having low digestive fire and for persons who are very much tender or delicate.",
       "section": "Preparations of Trivrita in the form of Tarpana (soothing drink)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "36",
@@ -294,7 +344,9 @@
       "transliteration": "sharkaratriphalashyamatrivrutpippalimakshikaihi |\nmodakah sannipatordhvaraktapittajvarapahah ||36||",
       "english": "A Modaka (large sized round sweet-meat) may be prepared using sugar, Haritaki, Vibhitaki, and Amalaki, black variety of Trivrita roots, Pippali and honey. Intake of this preparation cures Sannipata (simultaneous aggravation of all the three dosha and diseases caused there upon), Urdhva Raktapitta (bleeding from the opening of the upper parts of the body like mouth or nose) and fever.",
       "section": "Preparation of Trivrita in the form of Modaka",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "37-39",
@@ -305,7 +357,9 @@
       "transliteration": "trivrcchana matastisrastisrashcha triphalatvachah |\nvidangapippaliksharashanastisrashcha churnitah ||37||\nlihyat sarpirmadhubhyam cha modakam va gudena tu |\nbhakshayennishpariharametacchodhanamuttamam ||38||\ngulmam plihodaram shvasam halimakamarochakam |\nkaphavatakrutamshchanyan vyadhinetahyapohati ||39||",
       "english": "Three shanas of Trivrita powder is to be added with one shana rind powders of Haritaki, Vibhitaki, Amalaki, Vidanga, Pippali and Kshara (an alkali preparation). This compounded powder may be mixed with ghee and honey and made to linctus or to an Modaka (round large sized sweet meat) using jaggery. This is considered as a good purgative and a person using it need not follow any dietary or any other restrictions. If this preparation is taken in, it can cure gulma (benign tumors of intestines), Plihodara (splenomegaly), Shvasa (broncho-spasm), Halimaka (chronic hepatitis), Arochaka (anorexia) and other such diseases caused by the aggravation of kapha and vata",
       "section": "Preparation of Trivrita in the form of linctus (No. 8)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "40-45",
@@ -316,7 +370,9 @@
       "transliteration": "vidangapippalimulatriphaladhanyacitrakan |\nmarichendrayavajajipippalihastipippalih ||40||\nlavananyajamodam cha churnitam karshikam pruthak |\ntilatailatrivrcchurnabhagau chashtapalonmitau ||41||\ndhatriphalarasaprasthamstrin gudardhatulam tatha |\npaktva mrudvagnina khadedbadarodumbaropaman ||42||\ngudan krutva na chatra syadviharaharayantrana |\nmandagnitvam jvaram murccham mutrakrucchramarochakam ||43||\nasvapnam gatrashulam cha kasam shvasam bhramam kshayam |\nkushtharshahkamalamehagulmodarabhagandaran ||44||\ngrahanipandurogamshcha hanyuh pumsavanashcha te |\nkalyanaka iti khyatah sarveshvrtushu yaugikah ||45||\niti kalyanakagudah |46|",
       "english": "Each one karsha (around 12 grams) of Vidanga, Pippalimula, Triphala, Dhanyaka, Chitraka, Maricha, Indrayava, Ajaji Hasti pippali, Saindhava lavana, Samudra lavana, Vida lavana, Sauvarchala lavana, Audbhida lavana and Ajamoda are to be powdered separately and mixed together. Then, each eight pala (around 320 grams) of sesame oil and powdered root of Trivrita are added. Then, three prasthas (around 2.20 litres) juice of Amalaki and half a tula of jaggery are added to the entire material and cooked over mild fire. (When, it is completely cooked), round pills (Guda) of the size of Badara or Udumbara are made from the compound. While taking in these pills, there is no need of restrictions of food or any other regimen. Utilization of this purgative drug relieves loss of digestive power (Mandagni), fever (Jwara), fainting (Murchcha), dysuria (Mutrakrichchra), anorexia (Arochaka), insomnia (Asvapna), body pains (Gatrashula), cough (Kasa), bronchitis (Shvasa), vertigo (Bhrama), loss of tissues (Kshaya), skin diseases (Kushtha), haemorrhoids (Arshas), jaundice (Kamala), urinary tract diseases including diabetes (Meha), benign tumors of the intestines (Gulma), diseases of the visceral organs (Udara), fistula-in-ano (Bhagandara), dysentery (Grahani), and anaemia (Panduroga). This medicinal preparation also helps in conceiving a male progeny (pumsavana). The preparation, thus made and used is known as Kalyanaka guda and can be used in all seasons",
       "section": "Kalyanaka guda",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "45-49",
@@ -327,7 +383,9 @@
       "transliteration": "vyoshatvakpatramustailavidangamalakabhayah |\nsamabhaga bhishagdadyaddvigunam cha mukulakam ||46||\ntrivrutoashtagunam bhagam sharkarayashcha shadgunam |\nchurnitam gudikah krutva kshaudrena palasammitah ||47||\nbhakshayet kalyamutthaya shitam chanu pibejjalam |\nmutrakrucchre jvare vamyam kase shvase bhrame kshaye ||48||\ntape pandvamayealpeagnau shasta niryantranashinah |\nyogah sarvavishanam cha matah shreshtho virechane ||49||\nmutrajanam cha roganam vidhinyenavacharitah |50|",
       "english": "Each one part of Shunthi, Pippali, Maricha, Tvak, Patra, Musta, Ela, Vidanga, Amalaki and Haritaki, two parts of Mukulaka (Danti), eight parts of Trivrita and six parts of sugar are to be made into powder. To this compound, honey is added and Gudika (round large pills), each weighing one pala (around 40 grams) are to be made. One such pill is to be consumed early in the morning after rising from the bed. Cool water can be taken in along with the pill. This is very much useful in dysuria (Mutrakrchchra), fever (Jwara), vomiting (Vami), cough (Kasa), bronchial spasm (Shwasa), vertigo (Bhrama), tissue loss (Kshaya) burning sensation (Tapa), anemia (Pandu) and loss of digestive fire (Alpagni). It can be used without following any restrictions regarding food or regimen. It can be used as an excellent purgative drug in all cases of poisoning and also in cases of diseases of urinary tract.",
       "section": "Preparation of Trivrita in the form of Modaka ( bolus)(No. 3)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "49-50",
@@ -338,7 +396,9 @@
       "transliteration": "pathyadhatryurubukanam prasrutau dvau trivrutpalam ||50||\ndasha tanmodakan kuryadishvaranam virechanam |51|",
       "english": "One pala (around 50 grams) of Trivrita powder may be added with two prasrita (around 180 grams) powder of Pathya, Dhatri and Urubuka (root bark powder of Castor plant). (After adding sufficient quantity of honey), ten large sized bolus like pills may be prepared. This is ideal for upper class persons and delicate persons for purgation.",
       "section": "Preparation of Trivrita in the form of Modaka (bolus) (No. 4)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "50-55",
@@ -349,7 +409,9 @@
       "transliteration": "trivruddhaimavati shyama nilini hastipippali ||51||\nsamula pippali mustamajamoda duralabha |\nkarshikam nagarapalam gudasya palavimshatim ||52||\nchurnitam modakan kuryadudumbaraphalopaman |\nhingusauvarchalavyoshayavanibidajirakaih ||53||\nvachajagandhatriphalachavyacitrakadhanyakaih |\nmodakan veshtayecchurnaistan satumburudadimaihi ||54||\ntrikavankshanahrudbastikoshtharshahplihashulinam |\nhikkakasarucishvasakaphodavartinam shubhah ||55||",
       "english": "Each one karsha (around 12 grams) of the Trivrita powder (the variety having pink roots), Haimavati (rind of Haritaki). Shyama (the variety having black roots) Nilini, Hastipippali, Pippalimula, Musta, Ajamoda and Duralabha, one pala of Nagara and twenty pala of jaggery are mixed together. Modakas (large pills of the size of Udumbara fruit may be preferred using the above said paste like mixture. These modakas are to be rolled well in a compounded powder of Hingu, Sauvarchala lavana, Vyosha (Trikatu), Yavani, Bidalavana, Jiraka, Vacha, Ajagandha, Triphala, Chavya, Chitraka, Dhanyaka, Tumburu and Dadima (bark powder), till the modakas (bolus) are covered completely. These modakas are positively indicated in pain in the Lumbo-Sacral area (Trika), inguinal area (Vamkshana), Cardiac or epigastric region (Hridaya), pelvic area (Vasti) and umbilical area (Koshtha), hemorrhoids (Arshas), Splenic disorders (Plihashula), hiccup (Hikka), Cough (Kasa), anorexia (Aruchi), bronchial spasm (Shwasa) and reversed peristalsis due to the obstruction in the stomach due to aggravated kapha (kaphaja udavarta).",
       "section": "Preparation of Trivrita in the form of Modaka (bolus) (no.5)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "56",
@@ -360,7 +422,9 @@
       "transliteration": "trivrutam kautajam bijam pippalim vishvabheshajam |\nkshaudradraksharasopetam varshasvetadvirechanam ||56||",
       "english": "The powder of Trivrita, Kutajabija, Pippali and Vishvabheshaja (Shunthi) are to be mixed with honey and grape juice. This preparation is useful as a purgative in rainy reason.",
       "section": "Purgative preparation of Trivrita useful in Rainy season",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "57",
@@ -371,29 +435,35 @@
       "transliteration": "trivrdduralabhamustasharkarodicyachandanam |\ndrakshambuna sayashtyahvasatalam jaladatyaye ||57||",
       "english": "The powder of Trivrita, Duralabha, Musta, Sugar, Udichya (Balaka), Chandana, Yashti and Satala (charmakasa) may be token in along with Drakshambu (grape water) for purgation. This preparation is useful in post-rainy season.",
       "section": "Preparation of Trivrita useful in post-rainy season",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "58",
+      "shloka_number": "58-1",
       "verse_start": 58,
       "verse_end": 58,
-      "verse_part": null,
+      "verse_part": 1,
       "sanskrit": "त्रिवृतां चित्रकं पाठामजाजीं सरलं वचाम् |\nस्वर्णक्षीरीं च हेमन्ते पिष्ट्वा तूष्णाम्बुना पिबेत् ||५८||",
       "transliteration": "trivrutam citrakam pathamajajim saralam vacham |\nsvarnakshirim cha hemante pishtva tushnambuna pibet ||58||",
       "english": "The powder or paste of Trivrita, Chitraka, Patha, Ajaji, Sarala, Vacha and Svarnakshiri may be taken in, along with hot water. This preparation causes purgation in Hemanta i.e. winter season.",
       "section": "Preparation of Trivrita useful in winter",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
-      "shloka_number": "58",
+      "shloka_number": "58-2",
       "verse_start": 58,
       "verse_end": 58,
-      "verse_part": null,
+      "verse_part": 2,
       "sanskrit": "शर्करा त्रिवृता तुल्या ग्रीष्मकाले विरेचनम् |",
       "transliteration": "sharkara trivruta tulya grishmakale virechanam | 58 ½ |",
       "english": "The powder of Trivrita, mixed with equal quantity of sugar, can be taken in during summer, for purgation.",
       "section": "Preparation of Trivrita useful in summer",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "58-60",
@@ -404,7 +474,9 @@
       "transliteration": "trivruttrayantihapushah satalam katurohinim ||59||\nsvarnakshirim cha sancurnya gomutre bhavayettryaham |\nesha sarvartuko yogah snigdhanam maladoshahrt ||60||",
       "english": "Trivrita, Trayanti, Hapusha, Satala, Katurohini and Svaranakshiri are to be powdered well and soaked in cows urine continuously for a period of three days. This preparation is ideal for purgation during all seasons. It can easily expel out the stagnated morbid material from the bodies of persons, who are Snigdha (persons who underwent oleation therapy or persons who are naturally having sufficient quantity of fatty tissues in their body stores).",
       "section": "Preparation of Trivrita suitable during any season",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "61-62",
@@ -415,7 +487,9 @@
       "transliteration": "trivrcchyama duralambha vatsakam hastipippali |\nnilini triphala mustam katuka cha suchurnitam ||61||\nsarpirmamsarasoshnambuyuktam panitalam tatah |\npibet sukhatamam hyetadrukshanamapi shasyate ||62||",
       "english": "Trivrita (root having pink color), Shyama (root having black color), Duralambha, Vatsaka, Hastipippali, Nilini, Triphala, Musta and Katuka are to be finely powdered. This powder is to be taken in, along with ghee, meat-sour and hot water, in a dose of one Panitala (around 12 grams). This preparation causes purgation with ease and is indicated even to persons who are Ruksha (who didn't undergo oleation therapy or who are Ruksha (who didn't undergo oleation therapy or who do not possess sufficient quantity of fat stores in their body).",
       "section": "Preparation of Trivrita suitable during any season",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "63-64",
@@ -426,7 +500,9 @@
       "transliteration": "tryushanam triphala hingu karshikam trivrutapalam |\nsauvarchalardhakarsham cha palardham chamlavetasat ||63||\ntacchurnam sharkaratulyam madyenamlena va pibet |\ngulmaparshvartinutsiddham jirne chadyadrasaudanam ||64||",
       "english": "Each one karsha (around 12 grams) of Tryushana, Triphala and Hingu, one pala (around 48 grams) of Trivrita, half a karsha (around 6 grams) of sauvarchala salt and half a pala (around 24 grams) of Amlavetasa are to be powdered well and mixed with equal quantity of powdered sugar. This preparation, in the form of powder can be taken in along with alcohol or sour juices (of fruits). This preparation surely relieves pain originating from Gulma (a benign intestinal tumor) and Parshva (both the sides of the chest cavity). When the medicinal preparation is completely digested, the patient can be given a diet comprising of meat soup.",
       "section": "Preparation of Trivrita in the form of powder",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "65",
@@ -437,7 +513,9 @@
       "transliteration": "trivrutam triphalam dantim saptalam vyoshasaindhavam |\nkrutva churnam tu saptaham bhavyamamalakirase ||65||\ntadyojyam tarpane yushe pishite ragayuktishu |66|",
       "english": "Trivrita, Haritaki, Vibhitaki, Amalaki, Danti, Saptala, Shunthi, Pippali, Maricha and Saindhava are powdered well. This powder is to be soaked in the juice of Amalaki for seven days. This preparation can be used along with either Tarpana (nourishing) soothing drink or Yusha (pulse-soup) or pishita (meat or meat-soup) or any other drinks like raga (a drink mixed with sweet, sour and pungent tastes).",
       "section": "Preparation of Trivrita in the form of Tarpana (With nourishing drink)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "65-68",
@@ -448,7 +526,9 @@
       "transliteration": "tulyamlam trivrutakalkasiddham gulmaharam ghrutam ||66||\nshyamatrivrutayormulam pachedamalakaih saha |\njale tena kashayena paktva sarpih pibennarah ||67||\nshyamatrivrutkashayena siddham sarpih pibettatha |\nsadhitam va payastabhyam sukham tena virichyate ||68||",
       "english": "Equal quantity of sour juice and ghee are to be boiled along with the paste of Trivrita. This medicated ghee relieves Gulma (abdominal lumps).\nThe root of Shyama (the variety of Trivrita having black root) and Trivrita (the variety having pinkish root) are to be boiled in water along with the paste of Amalaki. Using this decoction, medicated ghee is prepared and taken in (for purgation).\nUsing the decoctions of Shyama (the variety of Trivrita having black root) and Trivrita (the variety having pinkish root), medicated ghee can be prepared and taken in (for purgation).\nUsing both of the varieties of Trivrita milk is boiled, filtered and used for purgation with ease.",
       "section": "Preparations of Trivrita in the form of medicated ghee and milk",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "69-71",
@@ -459,7 +539,9 @@
       "transliteration": "trivrnmushtimstu sanakhanashtau droneambhasah pachet |\npadashesham kashayam tam putam gudatulayutam ||69||\nsnigdhe sthapyam ghate kshaudrapippaliphalacitrakaihi |\npralipte madhuna masam jatam tanmatraya pibet ||70||\ngrahanipandurogaghnam gulmashvayathunashanam |\nsuram va trivrutayogakinvam tatkvathasamyutam ||71||",
       "english": "Eight fist-full of Trivrita root is to be boiled in one drona of water till one fourth of the water remains. Then the decoction is filtered out and mixed with one tula of jaggery, honey and powders of Pippali seeds of / Madana phala and Chitraka. Then the entire liquid is poured into an earthen vessel, whose inner side is thoroughly coated with ghee initially followed by a second coat with the powders of Pippali, Madana bija and Chitraka, grinded with honey. The vessel is to be covered and left over for one month. When fermented well, this can be taken in, in appropriate dosage, which cures dysentery (Grahani), anaemia (Pandu), abdominal lumps (Gulma), and edema (Shvayathu).\nSimilarly, the fermented liquid prepared using the decoction of Trivrita and Kinva (sediment left behind after the fermentation process is over) of the above preparation may also be used (for purgation).",
       "section": "Preparations of Trivrita in the form of alcoholic beverages",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "72-73",
@@ -470,7 +552,9 @@
       "transliteration": "yavaihi shyamatrivrutkvathasvinnaihi kulmashamambhasa |\nasutam shadaham palle jatam sauvirakam pibet ||72||\nbhrushtan va satushanchuddhan yavamstacchurnasamyutan |\nasutanambhasa tadvat pibejjatam tushodakam ||73||",
       "english": "Dehusked barley is to be steam boiled with the decoction of Shyama (the variety of Trivrita having black roots) and Trivrita (the variety of Trivrita having pink roots). This steam boiled barley (Kulmasha) is to be mixed with water, (kept in a pot) and allowed to ferment for six days covered by a heap of grains (Palla). The Sauviraka (fermented liquid) prepared can be taken in (for the purpose of purgation).\nAlternatively, unhusked barley is to be fried well and powdered. This powder, along with the powdered root of Trivrita can be mixed with water and stored for six days till fermentation, following the procedure of the previous preparation. This Tushodaka (Fermented liquid) can be utilized for the purpose of purgation.",
       "section": "Preparations of Trivrita in the form of Kanjika (fermented gruels)",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "74",
@@ -481,7 +565,9 @@
       "transliteration": "tatha madanakalpoktan shadavadin prthagdasha |\ntrivrcchurnena samyojya virekartham prayojayet ||74||",
       "english": "As described in Madanakalpa Adhyaya verse 26, ten such preparations in different forms like Shadava etc. using the powder of Trivrita can be made and used for purgation.",
       "section": "Preparations of Trivrita in the form of Badara etc.",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "75-76",
@@ -492,7 +578,9 @@
       "transliteration": "bhavatashchatra-\ntvakkesharamratakadadimailasitopalamakshikamatulungaihi |\nmadyaistathaamlaishcha manonukulairyuktani deyani virechanani ||75||\nshitambuna pitavatashcha tasya sinchenmukham chardivighatahetoh |\nhrudyamshcha mrutpushpaphalapravalanamlam cha dadyadupajighranartham ||76||",
       "english": "Thus, it is said,\nA purgative drug may be administered along with, Twak (cinnamon bark), Kesara (saffron), Amrataka, Dadima, Ela, Sitopala (sugar candy), honey, Matulunga, alcohol or fermented liquid and sour drinks, to make them more palatable or cordial.\nIf a person develops vomiting sensation after consuming a purgative drug, cool water may be sprinkled over his face. He can be advised to inhale pleasing aromas or fragrances originating from earth, flowers, fruits, tender leaves and sour substances, which control the same.",
       "section": "Methods of making the drug more palatable",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "77-80",
@@ -503,7 +591,9 @@
       "transliteration": "tatra shlokah-\nekoamladibhirashtau cha dasha dvau saindhavadibhih |\nmutreashtadasha yashtyam dvau jivakadau chaturdasha ||77||\nkshiradau sapta leheashtau chatvarah sitayaapi cha |\npanakadishu panchaiva shadrutau pancha modakah ||78||\nchatvarashcha ghrte kshire dvau curne tarpane tatha |\ndvau madye kanjike dvau cha dashanye shadavadishu ||79||\nshyamayastrivrutayashcha kalpeasmin samudahrutam |\nshatam dashottaram siddham yoganam paramarshina ||80||",
       "english": "To sum up,\nThe chapter on the pharmaceutical preparations of Shyama Trivrita, the great seer (Charaka) has prescribed one hundred and ten formulations to be used as purgatives. They are summarized here, as follows:\nNine preparations with sour juice etc.;\nTwelve preparations with rock salt etc.;\nEighteen preparations with cow's urine\nTwo preparations with Yashtimadhu\nFourteen preparations with Jivaka, etc;\nSeven preparations with milk etc.\nEight preparations in the form of linctus.\nFour preparations with sugar\nFive preparations in the form of syrup etc.\nSix preparations for different seasons.\nFive preparations in the form of Modaka (large pills).\nFour preparations in the form of medicated ghee or medicated milk.\nTwo preparations, one, in the form of powder and another in the form of soothing drink.\nTwo preparations in the form of medicated alcohol\nTwo preparations in the form of Kanji (fermented beverage)\nTen preparations in the form of Shadava, Badara, etc.;\nColophon:",
       "section": "Summary of the chapter",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     },
     {
       "shloka_number": "7",
@@ -514,7 +604,9 @@
       "transliteration": "ityagniveshakrte tantre charakapratisamskruteaprapte\ndrudhabalasampurite kalpasthane shyamatrivrutkalpo nama saptamoadhyayah ||7||",
       "english": "Thus ends the seventh chapter titled \"The pharmaceutical preparations of Shyama Trivrita\" in the section named Kalpa Sthana of the work of Agnivesha, as redacted by Charaka and supplemented by Dridhabala.",
       "section": "Summary of the chapter",
-      "verse_inferred": false
+      "verse_inferred": false,
+      "is_colophon": true,
+      "is_note": false
     }
   ],
   "total_shlokas": 46,

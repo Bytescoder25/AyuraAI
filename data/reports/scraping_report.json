@@ -109,7 +109,7 @@
       "source": "carakaonline",
       "chapters_scraped": 120,
       "distinct_chapters": 120,
-      "verses": 5091,
+      "verses": 5080,
       "word_count": 369862,
       "checks": [
         {
@@ -175,12 +175,12 @@
         {
           "check": "Text present for every verse",
           "passed": true,
-          "detail": "0 of 5091 verses have no text (2 untranslated closing lines allowed)"
+          "detail": "0 of 5080 verses have no text (2 untranslated closing lines allowed)"
         },
         {
           "check": "Sanskrit present for >=90% of shlokas",
           "passed": true,
-          "detail": "5064/5091 = 99.5%"
+          "detail": "5064/5080 = 99.7%"
         },
         {
           "check": "Every shloka number is a valid range",
@@ -189,6 +189,11 @@
         },
         {
           "check": "No Sanskrit attached to two entries",
+          "passed": true,
+          "detail": "0 found: []"
+        },
+        {
+          "check": "No verse number repeated in a chapter",
           "passed": true,
           "detail": "0 found: []"
         },
@@ -205,12 +210,23 @@
         {
           "check": "Every verse carries a number",
           "passed": true,
-          "detail": "0 of 5091 unnumbered"
+          "detail": "0 of 5080 unnumbered"
         },
         {
           "check": "Word count in 300,000-600,000",
           "passed": true,
           "detail": "369,862 words"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "source": "both",
+      "checks": [
+        {
+          "check": "Quarters recorded in both sources",
+          "passed": true,
+          "detail": "2 chapters in quarters agree"
         }
       ],
       "passed": true
