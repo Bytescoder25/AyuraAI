@@ -1,0 +1,25 @@
+{
+  "source": "niimh",
+  "sthana": "Kalpasthana",
+  "sthana_number": 7,
+  "chapter_number": 4,
+  "url": "https://niimh.nic.in/ebooks/ecaraka/?mod=read",
+  "verses": [
+    {
+      "verse": 16,
+      "sanskrit": "जात्याः सौमनसायिन्या रजन्याश्चोरकस्य च। वृश्चीरस्य महाक्षुद्रसहाहैमवतस्य च॥१६॥",
+      "checked_against": [
+        15,
+        18
+      ]
+    },
+    {
+      "verse": 17,
+      "sanskrit": "बिम्ब्याः पुनर्नवाया वा कासमर्दस्य वा पृथक् । एकं धामार्गवं द्वे वा कषाये परिमृद्य तु॥१७॥",
+      "checked_against": [
+        15,
+        18
+      ]
+    }
+  ]
+}

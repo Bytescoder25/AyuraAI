@@ -44,6 +44,7 @@ cd scrapers
 ../.venv/bin/scrapy crawl carakaonline   # 120 chapters via api.php
 
 ../.venv/bin/python resolve_uncertain_verses.py # settle doubtful English verse numbers
+../.venv/bin/python fill_from_niimh.py          # Sanskrit gaps + guessed numbers from NIIMH
 ../.venv/bin/python manual_review.py build      # list what needs a human -> data/manual_review/
 ../.venv/bin/python manual_review.py apply      # copy your answers into data/raw/
 ../.venv/bin/python verify_scrape.py            # Phase 1 checklist -> data/reports/

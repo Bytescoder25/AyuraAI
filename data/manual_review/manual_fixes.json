@@ -10,9 +10,8 @@
   ],
   "summary": {
     "uncertain_verse_number": 10,
-    "missing_sanskrit": 16,
-    "inferred_verse_number": 22,
-    "missing_english": 2
+    "missing_sanskrit": 14,
+    "inferred_verse_number": 11
   },
   "items": [
     {
@@ -354,89 +353,11 @@
       "id": "014",
       "type": "inferred_verse_number",
       "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
-      "chapter": "Chikitsasthana 7",
-      "section": "5.Alasaka Kuṣhtha",
-      "verse_before": "22: The clinical features are as follows:\nLocation - Hand and legs\nNature - cracks in palms and sole\nAssociated symptoms - s",
-      "verse_after": "23: The clinical features are as follows:\nColor - redness\nNature - Elevated circular patch with pidaka\nAssociated symptoms -",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
-      "match": {
-        "label": "23",
-        "text_starts": "The clinical features are as follows:\nNature - Nodules\nAssociated symptoms - Pru"
-      },
-      "current": {
-        "verse_start": 23,
-        "verse_end": 23
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "The clinical features are as follows:\nNature - Nodules\nAssociated symptoms - Pruritus\nColor - redness",
-      "sanskrit": "कण्डूमद्भिः सरागैश्च गण्डैरलसकं चितम्|",
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "015",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
-      "chapter": "Chikitsasthana 7",
-      "section": "8.Pāmā kuṣṭha",
-      "verse_before": "24: The clinical features are as follows:\nColor - Redness\nNature - pustules, cracks in skin which are crusted\nAssociated sym",
-      "verse_after": "25: The clinical features are as follows:\nColor - white reddish in appearance\nNature - erruptions and pustules with thin ski",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
-      "match": {
-        "label": "25",
-        "text_starts": "The clinical features are as follows:\nColor - white, reddish, brownish blackish\n"
-      },
-      "current": {
-        "verse_start": 25,
-        "verse_end": 25
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "The clinical features are as follows:\nColor - white, reddish, brownish blackish\nNature - Itching\nAssociated symptoms -piḍakā (erruptions)",
-      "sanskrit": "पामाश्वेतारुणश्यावाः कण्डूलाः पिडका भृशम्|",
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "016",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
-      "chapter": "Chikitsasthana 7",
-      "section": "10.Śatāru kuṣṭha",
-      "verse_before": "25: The clinical features are as follows:\nColor - white reddish in appearance\nNature - erruptions and pustules with thin ski",
-      "verse_after": "26: The clinical features are as follows:\nColor - blackish brown\nNature - excessive exudation, eruptions\nAssociated symptoms",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
-      "match": {
-        "label": "26",
-        "text_starts": "The clinical features are as follows:\nColor - reddish, blackish\nNature - ulcerat"
-      },
-      "current": {
-        "verse_start": 26,
-        "verse_end": 26
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "The clinical features are as follows:\nColor - reddish, blackish\nNature - ulcerated\nAssociated symptoms - burning sensation and pain",
-      "sanskrit": "रक्तं श्यावं सदाहार्ति शतारुः स्याद्बहुव्रणम्|",
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "017",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
       "chapter": "Chikitsasthana 9",
       "section": "Affliction by God",
       "verse_before": "19: As said earlier in the diagnosis -section, prodromal features coincide with the entry of celestial beings. Now listen ab",
-      "verse_after": "20: One having movements, diet and speech corresponding to type of abhishapa (curse), abhichara (magical spell) or abhidhyan",
+      "verse_after": "20-1: One having movements, diet and speech corresponding to type of abhishapa (curse), abhichara (magical spell) or abhidhyan",
       "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
       "match": {
         "label": "20",
@@ -455,163 +376,7 @@
       }
     },
     {
-      "id": "018",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
-      "chapter": "Chikitsasthana 9",
-      "section": "Affliction by unmada due to affliction of guru etc.",
-      "verse_before": "20: Gentle look, serious, unassailable, unwrathful, having no desire for sleep and food, with decreased sweat, urine, stool ",
-      "verse_after": "20: Unhappy look, inability to see, drowsiness, interrupted speech, lack of desire for food, anorexia and indigestion are th",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
-      "match": {
-        "label": "20",
-        "text_starts": "One having movements, diet and speech corresponding to type of abhishapa (curse)"
-      },
-      "current": {
-        "verse_start": 20,
-        "verse_end": 20
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "One having movements, diet and speech corresponding to type of abhishapa (curse), abhichara (magical spell) or abhidhyana (desire to transform by willpower), meditation of teacher, elders, accomplished person (siddhas) and sages should be known as unmada caused due to affliction by them (rishis etc.) respectively.",
-      "sanskrit": "गुरुवृद्धसिद्धर्षीणामभिशापाभिचाराभिध्यानानुरूपचेष्टाहारव्याहारं तैरुन्मत्तंविद्यात्;",
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "019",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
-      "chapter": "Chikitsasthana 9",
-      "section": "Unmada due to affliction of ancestors or forefathers",
-      "verse_before": "20: One having movements, diet and speech corresponding to type of abhishapa (curse), abhichara (magical spell) or abhidhyan",
-      "verse_after": "20: Violent acts, over courageousness, sharpness, seriousness, invincibility, liking for vocal music, instrumental music pla",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
-      "match": {
-        "label": "20",
-        "text_starts": "Unhappy look, inability to see, drowsiness, interrupted speech, lack of desire f"
-      },
-      "current": {
-        "verse_start": 20,
-        "verse_end": 20
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "Unhappy look, inability to see, drowsiness, interrupted speech, lack of desire for food, anorexia and indigestion are the characteristics of the person suffering from unmada caused due to affliction by pitris(manes).",
-      "sanskrit": "अप्रसन्नदृष्टिमपश्यन्तं निद्रालुं प्रतिहतवाचमनन्नाभिलाषमरोचकाविपाकपरीतं च पितृभिरुन्मत्तं विद्यात्;",
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "020",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
-      "chapter": "Chikitsasthana 9",
-      "section": "Unmada due to affliction of gandharva (celestial musicians)",
-      "verse_before": "20: Unhappy look, inability to see, drowsiness, interrupted speech, lack of desire for food, anorexia and indigestion are th",
-      "verse_after": "20: Frequent sleep, cry and laugh, liking for dancing, singing, playing instruments, reciting sacred scriptures, liking for ",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
-      "match": {
-        "label": "20",
-        "text_starts": "Violent acts, over courageousness, sharpness, seriousness, invincibility, liking"
-      },
-      "current": {
-        "verse_start": 20,
-        "verse_end": 20
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "Violent acts, over courageousness, sharpness, seriousness, invincibility, liking for vocal music, instrumental music played by mouth, dancing, singing, good food and drinks, garlands, incense, perfume, red apparels, bali (offerings of sacrifices), laughing, humorous talks and pleasant aroma from the body are the features of the patients suffering from unmada caused due to affliction by gandharvas ",
-      "sanskrit": "(चण्डं साहसिकं तीक्ष्णं गम्भीरमधृष्यं)\nमुखवाद्यनृत्यगीतान्नपानस्नानमाल्यधूपगन्धरतिं रक्तवस्त्रबलिकर्महास्यकथानुयोगप्रियंशुभगन्धं च गन्धर्वोन्मत्तं विद्यात्;",
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "021",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
-      "chapter": "Chikitsasthana 9",
-      "section": "Unmada due to affliction of yaksha",
-      "verse_before": "20: Violent acts, over courageousness, sharpness, seriousness, invincibility, liking for vocal music, instrumental music pla",
-      "verse_after": "20: Sleeplessness, hatred for food and drinks, and excessive strength in spite of aversion for food, liking for weapons, blo",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
-      "match": {
-        "label": "20",
-        "text_starts": "Frequent sleep, cry and laugh, liking for dancing, singing, playing instruments,"
-      },
-      "current": {
-        "verse_start": 20,
-        "verse_end": 20
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "Frequent sleep, cry and laugh, liking for dancing, singing, playing instruments, reciting sacred scriptures, liking for stories, good food and drinks, garlands, incense, perfume, red & tearful eyes,despising dvijas (persons of families of brahmana, kshatriya and vaishyas.) and physicians, disclosing the secrets are the features of the patients suffering from unmada caused due to affliction by yaks",
-      "sanskrit": "असकृत्स्वप्नरोदनहास्यं नृत्यगीतवाद्यपाठकथान्नपानस्नानमाल्यधूपगन्धरतिंरक्तविप्लुताक्षं द्विजातिवैद्यपरिवादिनं रहस्यभाषिणं च यक्षोन्मत्तं विद्यात्;",
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "022",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
-      "chapter": "Chikitsasthana 9",
-      "section": "Unmada due to affliction of rakshasa (demons)",
-      "verse_before": "20: Frequent sleep, cry and laugh, liking for dancing, singing, playing instruments, reciting sacred scriptures, liking for ",
-      "verse_after": "20: Excessive laughter, dance, hatred and disobedience to Gods, brahmins and physicians, reciting sacred scriptures and illu",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
-      "match": {
-        "label": "20",
-        "text_starts": "Sleeplessness, hatred for food and drinks, and excessive strength in spite of av"
-      },
-      "current": {
-        "verse_start": 20,
-        "verse_end": 20
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "Sleeplessness, hatred for food and drinks, and excessive strength in spite of aversion for food, liking for weapons, blood, meat and red garlands and ferociousness are the features of the patients suffering from unmada caused due to affliction by rakshasas (demons).",
-      "sanskrit": "नष्टनिद्रमन्नपानद्वेषिणमनाहारमप्यतिबलिनं शस्त्रशोणितमांसरक्तमाल्याभिलाषिणं सन्तर्जकं च राक्षसोन्मत्तं विद्यात्;",
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "023",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
-      "chapter": "Chikitsasthana 9",
-      "section": "Unmada due to affliction of brahma-rakshasa (a class of evil demons)",
-      "verse_before": "20: Sleeplessness, hatred for food and drinks, and excessive strength in spite of aversion for food, liking for weapons, blo",
-      "verse_after": "20: One who has impaired mind (fickle minded), does not find peace anywhere, dances, sings and laughs frequently, delirious ",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
-      "match": {
-        "label": "20",
-        "text_starts": "Excessive laughter, dance, hatred and disobedience to Gods, brahmins and physici"
-      },
-      "current": {
-        "verse_start": 20,
-        "verse_end": 20
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "Excessive laughter, dance, hatred and disobedience to Gods, brahmins and physicians, reciting sacred scriptures and illustrations from hymns, the Vedas and mantras (incantations), injuring himself by pieces of wood etc. are the features of the patients suffering from unmada caused due to affliction by brahma-rakshasas (a class of evil demons).",
-      "sanskrit": "प्रहासनृत्यप्रधानं देवविप्रवैद्यद्वेषावज्ञाभिः स्तुतिवेदमन्त्रशास्त्रोदाहरणैः काष्ठादिभिरात्मपीडनेन च ब्रह्मराक्षसोन्मत्तंविद्यात्;",
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "024",
+      "id": "015",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
@@ -634,7 +399,7 @@
       }
     },
     {
-      "id": "025",
+      "id": "016",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch10.json",
@@ -657,33 +422,7 @@
       }
     },
     {
-      "id": "026",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch13.json",
-      "chapter": "Chikitsasthana 13",
-      "section": "Treatment of pittodara",
-      "verse_before": "66-67: The patient who is debilitated, aged, children, having delicate constitution, minimal morbidity of dosha and dominant vi",
-      "verse_after": "68-69: If the patient of pittodara is physically weak then he should be treated by purification by adapting kshirabasti (decoct",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Udara_Chikitsa_Adhyaya",
-      "match": {
-        "label": "68-69",
-        "text_starts": "Physically strong patients suffering from pittodara should be treated by virecha"
-      },
-      "current": {
-        "verse_start": 68,
-        "verse_end": 69
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "Physically strong patients suffering from pittodara should be treated by virechana karma (therapeutic purgation) at the outset.",
-      "sanskrit": "पित्तोदरे तु बलिनं पूर्वमेव विरेचयेत्|",
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "027",
+      "id": "017",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch13.json",
@@ -709,7 +448,7 @@
       }
     },
     {
-      "id": "028",
+      "id": "018",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch14.json",
@@ -732,29 +471,7 @@
       }
     },
     {
-      "id": "029",
-      "type": "missing_english",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch25.json",
-      "chapter": "Chikitsasthana 25",
-      "section": "Summary",
-      "verse_before": "120-121: Now the summing up verses -\nTwo types of wounds, kinds of wounds, examination of wounds, defects, locations, odors, disc",
-      "verse_after": null,
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Dwivraniya_Chikitsa_Adhyaya",
-      "match": {
-        "label": "25",
-        "text_starts": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते दृढबलसम्पूरिते चिकित्सास्थाने द्विव्रणी"
-      },
-      "verse": "25",
-      "why": "the website has the Sanskrit here but no translation",
-      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते दृढबलसम्पूरिते चिकित्सास्थाने द्विव्रणीयचिकित्सितं नाम पञ्चविंशोऽध्यायः ||२५||",
-      "your_fix": {
-        "english": null,
-        "not_available": null
-      }
-    },
-    {
-      "id": "030",
+      "id": "019",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch26.json",
@@ -777,7 +494,7 @@
       }
     },
     {
-      "id": "031",
+      "id": "020",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch26.json",
@@ -800,7 +517,7 @@
       }
     },
     {
-      "id": "032",
+      "id": "021",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch28.json",
@@ -823,7 +540,7 @@
       }
     },
     {
-      "id": "033",
+      "id": "022",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch30.json",
@@ -846,7 +563,7 @@
       }
     },
     {
-      "id": "034",
+      "id": "023",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/indriyasthana_ch01.json",
@@ -872,7 +589,7 @@
       }
     },
     {
-      "id": "035",
+      "id": "024",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/indriyasthana_ch01.json",
@@ -898,7 +615,7 @@
       }
     },
     {
-      "id": "036",
+      "id": "025",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/kalpasthana_ch03.json",
@@ -921,7 +638,7 @@
       }
     },
     {
-      "id": "037",
+      "id": "026",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/kalpasthana_ch04.json",
@@ -944,7 +661,7 @@
       }
     },
     {
-      "id": "038",
+      "id": "027",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/kalpasthana_ch05.json",
@@ -967,7 +684,7 @@
       }
     },
     {
-      "id": "039",
+      "id": "028",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/nidanasthana_ch01.json",
@@ -993,7 +710,7 @@
       }
     },
     {
-      "id": "040",
+      "id": "029",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/nidanasthana_ch01.json",
@@ -1019,7 +736,7 @@
       }
     },
     {
-      "id": "041",
+      "id": "030",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/nidanasthana_ch01.json",
@@ -1045,7 +762,7 @@
       }
     },
     {
-      "id": "042",
+      "id": "031",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/nidanasthana_ch01.json",
@@ -1071,55 +788,7 @@
       }
     },
     {
-      "id": "043",
-      "type": "missing_english",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/sutrasthana_ch05.json",
-      "chapter": "Sutrasthana 5",
-      "section": "Summary",
-      "verse_before": "105-111: Here are the verses:\nThe ideal quantity of food, the articles of food, determination of quantity with reference to their",
-      "verse_after": null,
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Matrashiteeya_Adhyaya",
-      "match": {
-        "label": "5",
-        "text_starts": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने मात्राशितीयो नाम पञ्चमोऽध्य"
-      },
-      "verse": "5",
-      "why": "the website has the Sanskrit here but no translation",
-      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने मात्राशितीयो नाम पञ्चमोऽध्यायः समाप्तः||५||",
-      "your_fix": {
-        "english": null,
-        "not_available": null
-      }
-    },
-    {
-      "id": "044",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/sutrasthana_ch07.json",
-      "chapter": "Sutrasthana 7",
-      "section": "Indications to stop vyayama (exercise)",
-      "verse_before": "33: Exhaustion, fatigue, wasting (of body tissues), thirst, bleeding from different parts of the body (raktapitta), pratamak",
-      "verse_after": "34: Exercise, laughing, speaking, walking, sexual activities and staying awake at night should not be practiced in excess by",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Naveganadharaniya_Adhyaya",
-      "match": {
-        "label": "34",
-        "text_starts": "Perspiration, increase in respiratory rate, feeling of lightness of body, and co"
-      },
-      "current": {
-        "verse_start": 34,
-        "verse_end": 34
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "Perspiration, increase in respiratory rate, feeling of lightness of body, and congestion in cardiac (heart) region and such other organs of the body are signs of reaching threshold of exercise and one should stop the exercise.(1) (Note: This verse seems to be added later and was not a part of original text.)",
-      "sanskrit": "(स्वेदागमः श्वासवृद्धिर्गात्राणां लाघवं तथा|\nहृदयाद्युपरोधश्च इति व्यायामलक्षणम्||१||)",
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "045",
+      "id": "032",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/sutrasthana_ch26.json",
@@ -1142,30 +811,7 @@
       }
     },
     {
-      "id": "046",
-      "type": "missing_sanskrit",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/sutrasthana_ch27.json",
-      "chapter": "Sutrasthana 27",
-      "section": "Qualities of the legumes",
-      "verse_before": "31: All varieties of legumes are sweet, cold in potency, heavy, destructive of strength, and dehydrating. They should be tak",
-      "verse_after": "33: Pigeon-pea (Cajanus cajan Linn. Mill Sp) is useful in curing kapha and pitta and stimulates vata, while avalguja (bakuch",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Annapanavidhi_Adhyaya",
-      "match": {
-        "label": "32",
-        "text_starts": "The shimbi jataya (variety of legumes) is dry, astringent in taste, provokesvata"
-      },
-      "verse": "32",
-      "why": "the website has an English translation here but no Devanagari",
-      "english": "The shimbi jataya (variety of legumes) is dry, astringent in taste, provokesvata in the abdomen and is an anaphrodisiac. It also, is not good for the eye and causes slow and irregular digestion.",
-      "hint": "look up Sutrasthana 27, verse 32 on https://niimh.nic.in/ebooks/ecaraka/",
-      "your_fix": {
-        "sanskrit": null,
-        "not_available": null
-      }
-    },
-    {
-      "id": "047",
+      "id": "033",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/sutrasthana_ch27.json",
@@ -1188,7 +834,7 @@
       }
     },
     {
-      "id": "048",
+      "id": "034",
       "type": "missing_sanskrit",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/sutrasthana_ch27.json",
@@ -1211,30 +857,7 @@
       }
     },
     {
-      "id": "049",
-      "type": "missing_sanskrit",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/sutrasthana_ch27.json",
-      "chapter": "Sutrasthana 27",
-      "section": "Class of cooked food preparations",
-      "verse_before": "276: The heaviness and lightness of preparations must be determined according to the combination of the above mentioned subst",
-      "verse_after": "278: The preparation called rasala (curds or puddings mixed sugar and spices) is nourishing, aphrodisiac, unctuous, strengthe",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Annapanavidhi_Adhyaya",
-      "match": {
-        "label": "277",
-        "text_starts": "Vimardaka (Cassia tora) prepared with ripe, unripe, softened and roasted substan"
-      },
-      "verse": "277",
-      "why": "the website has an English translation here but no Devanagari",
-      "english": "Vimardaka (Cassia tora) prepared with ripe, unripe, softened and roasted substances is heavy, cordial, aphrodisiac and well-suited to physically strong individuals.",
-      "hint": "look up Sutrasthana 27, verse 277 on https://niimh.nic.in/ebooks/ecaraka/",
-      "your_fix": {
-        "sanskrit": null,
-        "not_available": null
-      }
-    },
-    {
-      "id": "050",
+      "id": "035",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/sutrasthana_ch29.json",

@@ -1,0 +1,17 @@
+{
+  "source": "niimh",
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 17,
+  "url": "https://niimh.nic.in/ebooks/ecaraka/?mod=read",
+  "verses": [
+    {
+      "verse": 45,
+      "sanskrit": "प्रकृतिस्थं यदा पित्तं मारुतः श्लेष्मणः क्षये। स्थानादादाय गात्रेषु यत्र यत्र विसर्पति॥४५॥",
+      "checked_against": [
+        44,
+        46
+      ]
+    }
+  ]
+}

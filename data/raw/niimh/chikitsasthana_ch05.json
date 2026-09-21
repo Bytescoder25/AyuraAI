@@ -1,0 +1,33 @@
+{
+  "source": "niimh",
+  "sthana": "Chikitsasthana",
+  "sthana_number": 6,
+  "chapter_number": 5,
+  "url": "https://niimh.nic.in/ebooks/ecaraka/?mod=read",
+  "verses": [
+    {
+      "verse": 47,
+      "sanskrit": "दशाहं द्वादशाहं वा रक्षन् भिषगुपद्रवान्। अत ऊर्ध्वं हितं पानं सर्पिषः सविशोधनम्॥४७॥",
+      "checked_against": [
+        46,
+        48
+      ]
+    },
+    {
+      "verse": 60,
+      "sanskrit": "प्रयोज्या मार्गशुद्ध्यर्थमरिष्टाः कफगुल्मिनाम्।६०। लङ्घनोल्लेखनैः स्वेदैः सर्पिःपानैर्विरेचनैः॥६०॥",
+      "checked_against": [
+        59,
+        61
+      ]
+    },
+    {
+      "verse": 164,
+      "sanskrit": "प्रपुराणानि धान्यानि जाङ्गला मृगपक्षिणः। कौलत्थो मुद्गयूषश्च पिप्पल्या नागरस्य च॥१६४॥",
+      "checked_against": [
+        163,
+        165
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "source": "niimh",
+  "sthana": "Kalpasthana",
+  "sthana_number": 7,
+  "chapter_number": 2,
+  "url": "https://niimh.nic.in/ebooks/ecaraka/?mod=read",
+  "verses": [
+    {
+      "verse": 8,
+      "sanskrit": "आसुत्य च सुरामण्डे मृदित्वा प्रस्रुतं पिबेत्। कफजेऽरोचके कासे पाण्डुरोगे सयक्ष्मणि॥८॥",
+      "checked_against": [
+        7,
+        9
+      ]
+    },
+    {
+      "verse": 11,
+      "sanskrit": "एकैकस्य कषायेण पित्तश्लेष्मज्वरार्दितः।११। मात्राः स्युः फलवच्चाष्टौ कोलमात्रास्तु ता मताः॥११॥",
+      "checked_against": [
+        10,
+        12
+      ]
+    }
+  ]
+}

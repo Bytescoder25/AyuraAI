@@ -9,7 +9,8 @@ live in that file, not in data/raw/, because every crawl rewrites data/raw/;
 ``apply`` can be run again after any crawl to restore them. ``build`` keeps
 answers you have already written.
 
-Run order: crawl -> resolve_uncertain_verses.py -> manual_review.py apply -> verify_scrape.py
+Run order: crawl -> resolve_uncertain_verses.py -> fill_from_niimh.py
+           -> manual_review.py build / apply -> verify_scrape.py
 """
 
 import json
@@ -79,6 +80,13 @@ def build() -> int:
                 f"(word overlap {decision['score']}, lead {decision['margin']}) — too weak to use"
             )
 
+    # Verses whose Sanskrit NIIMH supplied (fill_from_niimh.py) need no review.
+    from_niimh = set()
+    for path in sorted((RAW / "niimh").glob("*.json")):
+        record = json.loads(path.read_text(encoding="utf-8"))
+        for verse in record["verses"]:
+            from_niimh.add((record["sthana"], record["chapter_number"], verse.get("pada"), verse["verse"]))
+
     items = []
 
     for path in sorted((RAW / "wisdomlib").glob("*.json")):
@@ -131,7 +139,11 @@ def build() -> int:
                     "sanskrit": shloka["sanskrit"][:300],
                     "your_fix": {"verse_start": None, "verse_end": None},
                 })
-            if not shloka["sanskrit"].strip():
+            covered_by_niimh = isinstance(shloka.get("verse_start"), int) and all(
+                (chapter["sthana"], chapter["chapter_number"], shloka.get("pada"), n) in from_niimh
+                for n in range(shloka["verse_start"], shloka["verse_end"] + 1)
+            )
+            if not shloka["sanskrit"].strip() and not covered_by_niimh:
                 items.append({
                     "type": "missing_sanskrit", **common,
                     "verse": shloka["shloka_number"],
@@ -140,7 +152,8 @@ def build() -> int:
                     "hint": f"look up {where}, verse {shloka['shloka_number']} on {NIIMH}",
                     "your_fix": {"sanskrit": None, "not_available": None},
                 })
-            if not shloka["english"].strip():
+            # A chapter's closing line the site never translated is not a gap.
+            if not shloka["english"].strip() and not shloka.get("is_colophon"):
                 items.append({
                     "type": "missing_english", **common,
                     "verse": shloka["shloka_number"],

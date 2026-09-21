@@ -1,0 +1,17 @@
+{
+  "source": "niimh",
+  "sthana": "Chikitsasthana",
+  "sthana_number": 6,
+  "chapter_number": 10,
+  "url": "https://niimh.nic.in/ebooks/ecaraka/?mod=read",
+  "verses": [
+    {
+      "verse": 67,
+      "sanskrit": "तत्र श्लोकौ- हेतुं कुर्वन्त्यपस्मारं दोषाः प्रकुपिता यथा। सामान्यतः पृथक्त्वाच्च लिङ्गं तेषां च भेषजम्॥६७॥",
+      "checked_against": [
+        66,
+        68
+      ]
+    }
+  ]
+}

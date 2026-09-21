@@ -270,6 +270,29 @@ def check_across(wisdomlib: list[dict], carakaonline: list[dict]) -> dict:
         not problems,
         "; ".join(problems) if problems else f"{quartered} chapters in quarters agree",
     ))
+    # NIIMH (fill_from_niimh.py) only fills verses CarakaOnline has no Sanskrit
+    # for, and only after checking the verses on either side of the gap.
+    niimh = load("niimh")
+    if niimh:
+        has_sanskrit = defaultdict(set)
+        for chapter in carakaonline:
+            for s in chapter["shlokas"]:
+                if s["sanskrit"].strip() and isinstance(s.get("verse_start"), int) and not s.get("is_colophon"):
+                    has_sanskrit[(chapter["sthana"], chapter["chapter_number"], s.get("pada"))].update(
+                        range(s["verse_start"], s["verse_end"] + 1))
+        verses = [(c, v) for c in niimh for v in c["verses"]]
+        doubled = [
+            f"{c['sthana']} {c['chapter_number']} v{v['verse']}" for c, v in verses
+            if v["verse"] in has_sanskrit[(c["sthana"], c["chapter_number"], v.get("pada"))]
+        ]
+        unchecked = [f"{c['sthana']} {c['chapter_number']} v{v['verse']}" for c, v in verses
+                     if not v.get("checked_against")]
+        not_sanskrit = [f"{c['sthana']} {c['chapter_number']} v{v['verse']}" for c, v in verses
+                        if not has_devanagari(v["sanskrit"])]
+        checks.append(("NIIMH only fills gaps", not doubled, f"{len(verses)} verses; {len(doubled)} also on carakaonline: {doubled[:3]}"))
+        checks.append(("NIIMH fills checked against neighbours", not unchecked, f"{len(unchecked)} unchecked: {unchecked[:3]}"))
+        checks.append(("NIIMH fills are Devanagari", not not_sanskrit, f"{len(not_sanskrit)} not: {not_sanskrit[:3]}"))
+
     return {
         "source": "both",
         "checks": [{"check": name, "passed": ok, "detail": detail} for name, ok, detail in checks],

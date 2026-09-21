@@ -227,6 +227,21 @@
           "check": "Quarters recorded in both sources",
           "passed": true,
           "detail": "2 chapters in quarters agree"
+        },
+        {
+          "check": "NIIMH only fills gaps",
+          "passed": true,
+          "detail": "230 verses; 0 also on carakaonline: []"
+        },
+        {
+          "check": "NIIMH fills checked against neighbours",
+          "passed": true,
+          "detail": "0 unchecked: []"
+        },
+        {
+          "check": "NIIMH fills are Devanagari",
+          "passed": true,
+          "detail": "0 not: []"
         }
       ],
       "passed": true

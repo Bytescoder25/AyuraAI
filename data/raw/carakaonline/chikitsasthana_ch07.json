@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Kushtha (Skin Diseases)",
   "wiki_page": "Kushtha Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T09:39:09+00:00",
+  "scraped_at": "2026-09-21T10:34:20+00:00",
   "shlokas": [
     {
       "shloka_number": "1-3",
@@ -232,23 +232,24 @@
       "is_note": false
     },
     {
-      "shloka_number": "23",
+      "shloka_number": "23-1",
       "verse_start": 23,
       "verse_end": 23,
-      "verse_part": null,
+      "verse_part": 1,
       "sanskrit": "कण्डूमद्भिः सरागैश्च गण्डैरलसकं चितम्|",
       "transliteration": "kaṇḍūmadbhiḥ sarāgaiśca gaṇḍairalasakaṁ citam|",
       "english": "The clinical features are as follows:\nNature - Nodules\nAssociated symptoms - Pruritus\nColor - redness",
       "section": "5.Alasaka Kuṣhtha",
-      "verse_inferred": true,
+      "verse_inferred": false,
       "is_colophon": false,
-      "is_note": false
+      "is_note": false,
+      "number_source": "niimh"
     },
     {
-      "shloka_number": "23",
+      "shloka_number": "23-2",
       "verse_start": 23,
       "verse_end": 23,
-      "verse_part": null,
+      "verse_part": 2,
       "sanskrit": "सकण्डूरागपिडकं दद्रुमण्डलमुद्गतम्||२३||",
       "transliteration": "sakaṇḍūrāgapiḍakaṁ dadrumaṇḍalamudgatam||23||",
       "english": "The clinical features are as follows:\nColor - redness\nNature - Elevated circular patch with pidaka\nAssociated symptoms - Itching",
@@ -271,23 +272,24 @@
       "is_note": false
     },
     {
-      "shloka_number": "25",
+      "shloka_number": "25-1",
       "verse_start": 25,
       "verse_end": 25,
-      "verse_part": null,
+      "verse_part": 1,
       "sanskrit": "पामाश्वेतारुणश्यावाः कण्डूलाः पिडका भृशम्|",
       "transliteration": "pāmāśvētāruṇaśyāvāḥ kaṇḍūlāḥ piḍakā bhr̥śam|",
       "english": "The clinical features are as follows:\nColor - white, reddish, brownish blackish\nNature - Itching\nAssociated symptoms -piḍakā (erruptions)",
       "section": "8.Pāmā kuṣṭha",
-      "verse_inferred": true,
+      "verse_inferred": false,
       "is_colophon": false,
-      "is_note": false
+      "is_note": false,
+      "number_source": "niimh"
     },
     {
-      "shloka_number": "25",
+      "shloka_number": "25-2",
       "verse_start": 25,
       "verse_end": 25,
-      "verse_part": null,
+      "verse_part": 2,
       "sanskrit": "स्फोटाः श्वेतारुणाभासो विस्फोटाः स्युस्तनुत्वचः||२५||",
       "transliteration": "sphōṭāḥ śvētāruṇābhāsō visphōṭāḥ syustanutvacāḥ||25||",
       "english": "The clinical features are as follows:\nColor - white reddish in appearance\nNature - erruptions and pustules with thin skin",
@@ -297,23 +299,24 @@
       "is_note": false
     },
     {
-      "shloka_number": "26",
+      "shloka_number": "26-1",
       "verse_start": 26,
       "verse_end": 26,
-      "verse_part": null,
+      "verse_part": 1,
       "sanskrit": "रक्तं श्यावं सदाहार्ति शतारुः स्याद्बहुव्रणम्|",
       "transliteration": "raktaṁ śyāvaṁ sadāhārti śatāruḥ syādbahuvraṇam|",
       "english": "The clinical features are as follows:\nColor - reddish, blackish\nNature - ulcerated\nAssociated symptoms - burning sensation and pain",
       "section": "10.Śatāru kuṣṭha",
-      "verse_inferred": true,
+      "verse_inferred": false,
       "is_colophon": false,
-      "is_note": false
+      "is_note": false,
+      "number_source": "niimh"
     },
     {
-      "shloka_number": "26",
+      "shloka_number": "26-2",
       "verse_start": 26,
       "verse_end": 26,
-      "verse_part": null,
+      "verse_part": 2,
       "sanskrit": "सकण्डूः पिडका श्यावा बहुस्रावा विचर्चिका||२६||",
       "transliteration": "sakaṇḍūḥ piḍakā śyāvā bahusrāvā vicārcikā||26||",
       "english": "The clinical features are as follows:\nColor - blackish brown\nNature - excessive exudation, eruptions\nAssociated symptoms - pruritus",

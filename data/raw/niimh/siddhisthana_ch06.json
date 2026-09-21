@@ -1,0 +1,17 @@
+{
+  "source": "niimh",
+  "sthana": "Siddhisthana",
+  "sthana_number": 8,
+  "chapter_number": 6,
+  "url": "https://niimh.nic.in/ebooks/ecaraka/?mod=read",
+  "verses": [
+    {
+      "verse": 45,
+      "sanskrit": "अतितीक्ष्णं क्षुधार्तस्य मृदुकोष्ठस्य भेषजम्। हृत्वाऽऽशु विट्पित्तकफान् धातून्विस्रावयेद्द्रवान्॥४५॥",
+      "checked_against": [
+        44,
+        46
+      ]
+    }
+  ]
+}
