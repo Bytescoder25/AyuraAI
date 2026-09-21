@@ -5,7 +5,7 @@
   "chapter_number": 6,
   "chapter_title": "The Seasonal Dietary and Regimen of Man (tasyashita)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627516.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -38,24 +38,28 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "4",
+      "verse_number": "4-1",
       "text": "Now the year, it should be known, consists of six parts when divided according to the seasons. From among these, the three seasons from the dewy season to the summer represent the suns northern course and his period of absorption; while the three seasons from the rains to the winter represent the sun's southern course and his period of liberation.",
       "section": "The Seasonal Divisions of the Year",
       "verse_start": 4,
       "verse_end": 4,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "4",
+      "part_note": "piece 1 of verse 4, printed without a part number on the website"
     },
     {
-      "verse_number": "4",
+      "verse_number": "4-2",
       "text": "(1) During the period of liberation, the prevailing winds are not marked by excessive dryness; it is otherwise with the period of absorption. During the former, the moon with unabated vigor aggrandizes the earth by surcharging it with her cool radiations and nourishes it constantly; therefore, the period of liberation is characterised by the predominance of the water element. On the other hand, the period of absorption is characterised by the predominance of the fire element.",
       "section": "Seasonal Characteristics",
       "verse_start": 4,
       "verse_end": 4,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "4",
+      "part_note": "piece 2 of verse 4, printed without a part number on the website"
     },
     {
       "verse_number": "5",

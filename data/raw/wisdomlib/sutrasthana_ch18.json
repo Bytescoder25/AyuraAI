@@ -5,7 +5,7 @@
   "chapter_number": 18,
   "chapter_title": "The Three Kinds of Edema (shotha)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627528.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -88,14 +88,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "7",
+      "verse_number": "7-3",
       "text": "There are three kinds of edema caused by bi-discordance due to admixture of causes and symptoms of the two humors concerned. Only one kind of edema is caused by the discordance due to symptosis of respective causes and symptoms of all the three humors. Thus in all they are of seven varieties.",
       "section": "The Causes and Symptoms of Edema of the Tridiscordance Type",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "7",
+      "part_note": "piece 3 of verse 7, printed without a part number on the website"
     },
     {
       "verse_number": "8",

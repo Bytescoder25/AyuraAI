@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "passages": [
     {
       "passage_id": "vimanasthana_ch07_v001-002",
@@ -75,7 +75,7 @@
         "wisdomlib": [
           "3-1",
           "3-2",
-          "3"
+          "3-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -108,7 +108,7 @@
           "4-2",
           "4-3",
           "4-4",
-          "4"
+          "4-5"
         ]
       },
       "wisdomlib_pages": null,
@@ -285,7 +285,7 @@
         ],
         "wisdomlib": [
           "12-1",
-          "12"
+          "12-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -316,7 +316,7 @@
         "wisdomlib": [
           "13-1",
           "13-2",
-          "13"
+          "13-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -376,7 +376,7 @@
         "wisdomlib": [
           "15-1",
           "15-2",
-          "15"
+          "15-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -406,7 +406,7 @@
         ],
         "wisdomlib": [
           "16-1",
-          "16"
+          "16-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -436,7 +436,7 @@
         ],
         "wisdomlib": [
           "17-1",
-          "17"
+          "17-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -457,7 +457,7 @@
       "transliteration_generated": false,
       "english": "After the last enema, the patient should be assured and on the same day evacuative drugs acting from both ways be administered to him properly. Its method is like this-\nOne aksha (l0 gm.) of the paste of trivrit mixed with half anjali ( 80 ml.) decoction of the madanaphala pulp should be administered to the patient, this eliminates the noxious material from both upper and lower routes. In this way the emetics and purgatives mentioned in the Kalpa Sthana chapter may be administered after properly examining the patient from all aspects.",
       "english_source": "carakaonline",
-      "english_alt": "(1). When the last enema has returned, the patient should be comforted and skilfully given to drink the purificatory medications acting both as purgatives and emetics.\n\nIts mode of administration will now be expounded. The patient should be given to drink the decoction of the emetic nut and long pepper in a dose of 8 tolas mixed with 1 tola of turpeth-paste. This will eliminate satisfactorily the inorbid elements from either channel. In the same way the physician carefully considering all special factors, skilfully combining the various emetic and purgative drugs mentioned in the Section on Pharmaceutics, should give the-, patient the decoction to drink.",
+      "english_alt": "When the last enema has returned, the patient should be comforted and skilfully given to drink the purificatory medications acting both as purgatives and emetics.\n\nIts mode of administration will now be expounded. The patient should be given to drink the decoction of the emetic nut and long pepper in a dose of 8 tolas mixed with 1 tola of turpeth-paste. This will eliminate satisfactorily the inorbid elements from either channel. In the same way the physician carefully considering all special factors, skilfully combining the various emetic and purgative drugs mentioned in the Section on Pharmaceutics, should give the-, patient the decoction to drink.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
@@ -465,8 +465,8 @@
           "18"
         ],
         "wisdomlib": [
-          "18",
-          "18"
+          "18-1",
+          "18-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -497,7 +497,7 @@
         "wisdomlib": [
           "19-1",
           "19-2",
-          "19"
+          "19-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -556,7 +556,7 @@
         ],
         "wisdomlib": [
           "21-1",
-          "21"
+          "21-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -615,7 +615,7 @@
         ],
         "wisdomlib": [
           "23-1",
-          "23",
+          "23-2",
           "24"
         ]
       },
@@ -677,7 +677,7 @@
           "26-1",
           "26-2",
           "26-3",
-          "26"
+          "26-4"
         ]
       },
       "wisdomlib_pages": null,
@@ -708,7 +708,7 @@
         "wisdomlib": [
           "27-1",
           "27-2",
-          "27"
+          "27-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -811,6 +811,6 @@
     "agreement_score": 1.0,
     "closing_lines": 2,
     "words_english": 2892,
-    "words_english_alt": 3158
+    "words_english_alt": 3157
   }
 }

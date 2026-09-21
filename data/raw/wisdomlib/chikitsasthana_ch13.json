@@ -5,7 +5,7 @@
   "chapter_number": 13,
   "chapter_title": "The therapeutics of Abdominal Disease (udara-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083042.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -508,14 +508,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "79",
+      "verse_number": "79-2",
       "text": "The patient may take the powder of long pepper, dry ginger, red physic nut, white-flowerd lead wort, embelia and twice the quantity of chebulic myrobalan, with warm water.",
       "section": "Sedative Recipes",
       "verse_start": 79,
       "verse_end": 79,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "79",
+      "part_note": "piece 2 of verse 79, printed without a part number on the website"
     },
     {
       "verse_number": "80-80½",

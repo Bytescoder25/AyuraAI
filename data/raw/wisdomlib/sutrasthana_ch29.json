@@ -5,7 +5,7 @@
   "chapter_number": 29,
   "chapter_title": "The Ten Resorts of Life (Dasha-Prana-Ayatana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627551.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -133,19 +133,21 @@
       "section": "The Characteristics of the Saviours of Life",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 7,
       "is_colophon": false,
       "verse_uncertain": false
     },
     {
-      "verse_number": "7",
+      "verse_number": "7-8",
       "text": "Skilled, too, are they in imbuing themselves with the cultivation of memory, intelligence, theoretical and practical knowledge, with virtue and ability, and with cultivating good will for all creatures by behaving as their mother, father, brother and friend. It is such persons, O Agnivesha, that are the saviours of life and destroyers of diseases.",
       "section": "The Characteristics of the Saviours of Life",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 8,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "7",
+      "part_note": "piece 8 of verse 7, printed without a part number on the website"
     },
     {
       "verse_number": "8",
@@ -168,14 +170,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "9",
+      "verse_number": "9-2",
       "text": "Finding themselves unable to check the course of the disease, they give it out that it. is the patient himself who is wanting in the necessary appurtenances, in attendants and in self-control. When they realise that the patient is at deaths door, they make themselves scarce and seek another neighbourhood. In the presence of uncultured people, they brag about their adroitness in the most unadroit manner, and like the ignoramuses that they are, they run down the learning of the savants. But if they sight a company of the learned, they slink away from a distance, like a roadster at the sight of a dark wood. If by any chance they happen to have conned a stray maxim, they constantly quote it in season and out of season. They can brook neither being questioned nor questioning others. They dread all questions as if they were the very devil. People such as these know not either teacher, disciple, co-student or disputant.\nHere are verses again-",
       "section": "The Characteristics of Quacks",
       "verse_start": 9,
       "verse_end": 9,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "9",
+      "part_note": "piece 2 of verse 9, printed without a part number on the website"
     },
     {
       "verse_number": "10-11",

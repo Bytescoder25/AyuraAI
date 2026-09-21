@@ -56,8 +56,10 @@ MAX_LOOSE_JUMP = 6
 # The longest range a single label covers (Sutrasthana 1 has "8-14½"; 40 is generous).
 MAX_RANGE = 40
 # A part number printed after the verse number: "7.-(1) There are five modes",
-# "4.-3. 60 Preparations" — verse 7 part 1, verse 4 part 3.
-PART_PREFIX_RE = re.compile(r"^-\s*\(?(\d+)\)?\s*[.,;]?\s*")
+# "4.-3. 60 Preparations", "68 (1). These are the subjects" — verse 7 part 1,
+# verse 4 part 3, verse 68 part 1. A bracketed number *without* the full stop
+# opens a list ("(1) Nut-grass and trailing rungia; (2) ...") and stays text.
+PART_PREFIX_RE = re.compile(r"^(?:-\s*\(?(\d+)\)?\s*[.,;]?|\((\d+)\)\.)\s*")
 # Fully bracketed paragraphs are section labels: "[Cf. Previous chapter]".
 SECTION_LABEL_RE = re.compile(r"^\[[^\]]+\]$")
 
@@ -263,7 +265,7 @@ class WisdomLibSpider(scrapy.Spider):
             label, body = found[0], text[found[1]:].strip()
             part = PART_PREFIX_RE.match(body) if label.isdigit() else None
             if part:
-                label, body = f"{label}-{part.group(1)}", body[part.end():]
+                label, body = f"{label}-{part.group(1) or part.group(2)}", body[part.end():]
             verses.append({"verse_number": label, "text": body, "section": section})
         elif verses:
             verses[-1]["text"] += "\n" + text

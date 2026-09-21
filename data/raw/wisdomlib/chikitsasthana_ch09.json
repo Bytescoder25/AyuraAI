@@ -5,7 +5,7 @@
   "chapter_number": 9,
   "chapter_title": "The therapeutics of Insanity (unmada-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083038.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -260,14 +260,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "20",
+      "verse_number": "20-8",
       "text": "One who is of morbid mentality and finds no resting-place anywhere and is given to dancing, singing and laughter, who talks now sensibly and now at random, shows a penchant for sitting on dung heaps, slag-heaps, roadways, rag-heaps hay-stacks, stones and wood-heaps, who has a voice that is broken aud dry, who likes to be nude, who constantly runs about, never keeps to one place. for any length of time, who loudly proclaims his sorrows, and is devoid of memory-such a one should be known to be insane due topossession by the Pishacas.",
       "section": "Origin and classification",
       "verse_start": 20,
       "verse_end": 20,
-      "verse_part": null,
+      "verse_part": 8,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "20",
+      "part_note": "piece 8 of verse 20, printed without a part number on the website"
     },
     {
       "verse_number": "21-1",
@@ -340,14 +342,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "21",
+      "verse_number": "21-8",
       "text": "Thus, from among the countless varieties of psychic seizure, we have described the foregoing eight, they being the ones most commonly observed.",
       "section": "Origin and classification",
       "verse_start": 21,
       "verse_end": 21,
-      "verse_part": null,
+      "verse_part": 8,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "21",
+      "part_note": "piece 8 of verse 21, printed without a part number on the website"
     },
     {
       "verse_number": "22",

@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "passages": [
     {
       "passage_id": "nidanasthana_ch06_v001-002",
@@ -103,7 +103,7 @@
         ],
         "wisdomlib": [
           "4-1",
-          "4",
+          "4-2",
           "5"
         ]
       },
@@ -134,7 +134,7 @@
         ],
         "wisdomlib": [
           "6-1",
-          "6",
+          "6-2",
           "7"
         ]
       },
@@ -168,7 +168,7 @@
           "8-1",
           "8-2",
           "8-3",
-          "8",
+          "8-4",
           "9"
         ]
       },
@@ -200,7 +200,7 @@
         "wisdomlib": [
           "10-1",
           "10-2",
-          "10",
+          "10-3",
           "11"
         ]
       },

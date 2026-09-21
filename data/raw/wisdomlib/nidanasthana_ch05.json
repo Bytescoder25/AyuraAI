@@ -5,7 +5,7 @@
   "chapter_number": 5,
   "chapter_title": "The Pathology of Dermatosis (kushtha-nidana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629259.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -38,14 +38,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "3",
+      "verse_number": "3-2",
       "text": "These seven body-elements are the source of many varieties of dermatosis. These, having been thus brought about, manifest local signs, and afflict the entire body.",
       "section": "The Pathology of Dermatosis in brief",
       "verse_start": 3,
       "verse_end": 3,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "3",
+      "part_note": "piece 2 of verse 3, printed without a part number on the website"
     },
     {
       "verse_number": "4-1",
@@ -58,14 +60,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "4",
+      "verse_number": "4-2",
       "text": "They may be classified into seven kinds or eighteen kinds or innumerable varieties. When the morbidised humors are classified according to the various combinations, diseases too, fall into similar classifications except in the case of irremediable disorders. As the list of the varieties of disorders is too long to narrate, we shall content ourselves here with describing only seven main varieties of dermatoses.",
       "section": "Classification into Seven groups",
       "verse_start": 4,
       "verse_end": 4,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "4",
+      "part_note": "piece 2 of verse 4, printed without a part number on the website"
     },
     {
       "verse_number": "5-1",
@@ -78,14 +82,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "5",
+      "verse_number": "5-2",
       "text": "Thus these are the seven main types of dermatosisdermatosis (kushtha). When these combine in varying degrees, they cause various types of the disease.",
       "section": "Classification into Seven groups",
       "verse_start": 5,
       "verse_end": 5,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "5",
+      "part_note": "piece 2 of verse 5, printed without a part number on the website"
     },
     {
       "verse_number": "6",
@@ -188,14 +194,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "10",
+      "verse_number": "10-2",
       "text": "The Vata causes dusky-red color, roughness, dryness, pain, dehydration, pricking sensation, tremor bristles, contraction, fatigue, rigidity, numbness, ulceration and fissures. The Pitta causes burning, sweat, softening. putrefaction discharge, suppuration and redness. The Kapha causes whiteness, coldness itching, stability, thickness, elevation, increase of secretion and excretion, and parasites which eat away the skin, flesh, blood, lymph, vessels, ten dons and cartilage.",
       "section": "Curability and Incurability",
       "verse_start": 10,
       "verse_end": 10,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "10",
+      "part_note": "piece 2 of verse 10, printed without a part number on the website"
     },
     {
       "verse_number": "11",

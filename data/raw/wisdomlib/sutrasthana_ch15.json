@@ -5,7 +5,7 @@
   "chapter_number": 15,
   "chapter_title": "The Armamentarium (upakalpa) of the Physician",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627525.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -38,14 +38,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "3",
+      "verse_number": "3-2",
       "text": "The equipment should be kept ready because it is not easy to obtain immediately the stock of remedies needed in the event of an emergency development of the disease, even if the means to buy them be available.",
       "section": "Purpose of the Armamentarium",
       "verse_start": 3,
       "verse_end": 3,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "3",
+      "part_note": "piece 2 of verse 3, printed without a part number on the website"
     },
     {
       "verse_number": "4-1",
@@ -58,14 +60,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "4",
+      "verse_number": "4-2",
       "text": "Under these circumstances, if treatment both well-administered and ill-administered, produces good or ill effects indeterminately, then knowledge and ignorance cease to have any distinction between them\".",
       "section": "Purpose of the Armamentarium",
       "verse_start": 4,
       "verse_end": 4,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "4",
+      "part_note": "piece 2 of verse 4, printed without a part number on the website"
     },
     {
       "verse_number": "5-1",
@@ -98,14 +102,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "5",
+      "verse_number": "5-4",
       "text": "Therefore, both these viz., the correct application of drug and the means of emergency treatment in case of complicationsarising, we shall explain in detail, later on in the Section on \"Success in Treatment.\"",
       "section": "Purpose of the Armamentarium",
       "verse_start": 5,
       "verse_end": 5,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "5",
+      "part_note": "piece 4 of verse 5, printed without a part number on the website"
     },
     {
       "verse_number": "6-1",
@@ -118,14 +124,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "6",
+      "verse_number": "6-2",
       "text": "It is thus. The expert architect should first design a good house which is strong and is warding off the wind except on one side, affording comfortable moving space, not surrounded by high places, not penetrable to smoke, heat, moisture, dust and to undesirable noise, contact, taste, sight and odor and is furnished with a water storage, mortar and pestle, latrine, bath room and kitchen.",
       "section": "List of Accessories",
       "verse_start": 6,
       "verse_end": 6,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "6",
+      "part_note": "piece 2 of verse 6, printed without a part number on the website"
     },
     {
       "verse_number": "7-1",
@@ -193,7 +201,7 @@
       "section": "List of Accessories",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 7,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -202,8 +210,8 @@
       "text": "Shali rice, shashtika rice, green gram, black gram, barley, til, horse gram, jujube, grapes, white teak, sweet falsah, chebulic myrobalan, emblic myrobalan and beleric myrobalan.",
       "section": "List of Accessories",
       "verse_start": 7,
-      "verse_end": 8,
-      "verse_part": null,
+      "verse_end": 7,
+      "verse_part": 8,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -212,20 +220,22 @@
       "text": "Also necessary materials of various kinds required for oleation and sudation procedures, drugs for purgation and for combined action, astringents and digestive stimulants, digestives, sedatives, drugs curative of Vata and other drugs described previously.",
       "section": "List of Accessories",
       "verse_start": 7,
-      "verse_end": 9,
-      "verse_part": null,
+      "verse_end": 7,
+      "verse_part": 9,
       "is_colophon": false,
       "verse_uncertain": false
     },
     {
-      "verse_number": "7",
+      "verse_number": "7-10",
       "text": "All the above accessories and others that may be considered useful as remedies in emergency treatment, should be kept ready, as also things that are useful in after-treatment.",
       "section": "List of Accessories",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 10,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "7",
+      "part_note": "piece 10 of verse 7, printed without a part number on the website"
     },
     {
       "verse_number": "8-1",
@@ -248,14 +258,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "8",
+      "verse_number": "8-3",
       "text": "And having cured it, the procedure of treatment of emergency condition should be continued for as much time again, and in the same manner.",
       "section": "Preparation before Emesis",
       "verse_start": 8,
       "verse_end": 8,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "8",
+      "part_note": "piece 3 of verse 8, printed without a part number on the website"
     },
     {
       "verse_number": "9",
@@ -278,14 +290,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "10",
+      "verse_number": "10-2",
       "text": "That should be known to be the dosage for a person which, when taken for purification, leads to the elimination of morbid humors and does not produce symptoms of overdosage or under-dosage.",
       "section": "The Dosage of the Emetic",
       "verse_start": 10,
       "verse_end": 10,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "10",
+      "part_note": "piece 2 of verse 10, printed without a part number on the website"
     },
     {
       "verse_number": "11-1",
@@ -308,34 +322,40 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "11",
+      "verse_number": "11-3",
       "text": "Affectionate and sympathetic friends before whom the patient is free from shyness, should endeavour to hold his forehead, to support his sides, to press his navel and to massage his back.",
       "section": "What Should Be Done after Giving the Dose",
       "verse_start": 11,
       "verse_end": 11,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "11",
+      "part_note": "piece 3 of verse 11, printed without a part number on the website"
     },
     {
-      "verse_number": "12",
+      "verse_number": "12-1",
       "text": "Then, he should be instructed to vomit without straining excessively by aiding the activated urge for vomiting, by opening wide the lips, the palate and the throat, by slighty bending the upper part of the body, by exciting the dormant urge, by tickling the throat with two well-manicured fingers or with stalks of blue lily, night lotus or white water lily; and the patient should do as bidden.",
       "section": "What Should Be Done after Giving the Dose",
       "verse_start": 12,
       "verse_end": 12,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "12",
+      "part_note": "piece 1 of verse 12, printed without a part number on the website"
     },
     {
-      "verse_number": "12",
+      "verse_number": "12-2",
       "text": "Next, the physician should carefully examine the vomited matter collected in the spittoon, because the expert finds out the particulars of the proper, improper or over administration by carefully examining the vomited matter. He who has examined the particulars of the vomited matter, knows from its nature, the necessary after-treatment. Therefore, the vomited matter should be carefully examined.",
       "section": "What Should Be Done after Giving the Dose",
       "verse_start": 12,
       "verse_end": 12,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "12",
+      "part_note": "piece 2 of verse 12, printed without a part number on the website"
     },
     {
       "verse_number": "13-1",
@@ -378,14 +398,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "13",
+      "verse_number": "13-5",
       "text": "Know these to be the diseases resulting from over and under administration viz,, distension of the abdomen, griping pain, ptyalism, palpitation, rigidity of the body, hematemesis, prolapse of the organs, stiffness and exhaustion.",
       "section": "The Signs of Successful, Under and Over Action of the Emetic Dose",
       "verse_start": 13,
       "verse_end": 13,
-      "verse_part": null,
+      "verse_part": 5,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "13",
+      "part_note": "piece 5 of verse 13, printed without a part number on the website"
     },
     {
       "verse_number": "14",
@@ -408,14 +430,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "15",
+      "verse_number": "15-2",
       "text": "\"Spend the day without inclining the mind to these viz., loud speech, excessive eating, standing long, walking much, anger, grief, cold, heat, fog, strong winds, riding in vehicles, sex-act, night-vigil, day-sleep, eating food that is antagonistic, eating predigestion-meal, taking a meal that is unwholesome, untimely, too little in quantity, low of quality, heavy and uncongenial, and the suppression and excitation of the urges\". He should act accordingly.",
       "section": "The After-Treatment",
       "verse_start": 15,
       "verse_end": 15,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "15",
+      "part_note": "piece 2 of verse 15, printed without a part number on the website"
     },
     {
       "verse_number": "16-1",
@@ -458,14 +482,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "16",
+      "verse_number": "16-5",
       "text": "Thence-forward he should take gradually to the normal diet, and in seven nights should return fully to his normal diet.",
       "section": "The Rehabilitatory Diet after Emesis",
       "verse_start": 16,
       "verse_end": 16,
-      "verse_part": null,
+      "verse_part": 5,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "16",
+      "part_note": "piece 5 of verse 16, printed without a part number on the website"
     },
     {
       "verse_number": "17-1",
@@ -488,14 +514,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "17",
+      "verse_number": "17-3",
       "text": "On finding that he has regained his vitality, complexion and cheerfulness of mind, and after he has slept happily, digested his food well, taken a full bath, and laved the body with sandal, has put on garlands and untorn clothes, and has adorned himself with befitting ornaments, he should be shown round to his kinsmen after being presented to his friends. Thenceforward, he should be left to resume bis normal activities.\nHere are verses again-",
       "section": "The Purgation Procedure",
       "verse_start": 17,
       "verse_end": 17,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "17",
+      "part_note": "piece 3 of verse 17, printed without a part number on the website"
     },
     {
       "verse_number": "18",

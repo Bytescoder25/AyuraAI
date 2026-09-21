@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "passages": [
     {
       "passage_id": "siddhisthana_ch10_v001-002",
@@ -478,7 +478,7 @@
       "transliteration_generated": false,
       "english": "Two formulations of basti for reducing daha (burning sensation):\nKalankataka (Cassia saphora), kandekshu (Sacharum spontaneum), darbha (Desmostachya bipinnata), potagal (Arundo donax Linn.), ikshu (sugar cane).\nUtpaladibhih (blue water lily and other aquatic plants of its group)\nThese above two groups of drugs along with milk and ghee used as basti relieve daha.",
       "english_source": "carakaonline",
-      "english_alt": "(1). Negro coffee, big sugarcane, sacrificial grass, elephant grass and sugar cane; (2) The blue water lily and other aquatic plants of its group; ghee or milk, prepared with either of these two sets of drugs, is curative of burning.",
+      "english_alt": "Negro coffee, big sugarcane, sacrificial grass, elephant grass and sugar cane; (2) The blue water lily and other aquatic plants of its group; ghee or milk, prepared with either of these two sets of drugs, is curative of burning.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
@@ -486,7 +486,7 @@
           "33"
         ],
         "wisdomlib": [
-          "33"
+          "33-1"
         ]
       },
       "wisdomlib_pages": null,
@@ -707,6 +707,6 @@
     "agreement_score": 1.0,
     "closing_lines": 2,
     "words_english": 1890,
-    "words_english_alt": 1577
+    "words_english_alt": 1576
   }
 }

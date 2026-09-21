@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "passages": [
     {
       "passage_id": "indriyasthana_ch01_v001-002",
@@ -193,7 +193,7 @@
         "wisdomlib": [
           "7-1",
           "7-2",
-          "7"
+          "7-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -408,7 +408,7 @@
           "15-16"
         ],
         "wisdomlib": [
-          "15",
+          "15-2",
           "16"
         ]
       },
@@ -448,8 +448,8 @@
           "18",
           "19",
           "20",
-          "21",
-          "21",
+          "21-1",
+          "21-2",
           "22",
           "23",
           "24-25"
@@ -522,8 +522,8 @@
           "26"
         ],
         "wisdomlib": [
-          "26",
-          "26"
+          "26-1",
+          "26-2"
         ]
       },
       "wisdomlib_pages": null,

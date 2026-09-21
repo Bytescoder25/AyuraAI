@@ -5,7 +5,7 @@
   "chapter_number": 2,
   "chapter_title": "The Pathology of Hemothermia (raktapitta-nidana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629256.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -48,14 +48,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "4",
+      "verse_number": "4-2",
       "text": "When under this condition of hyperemia, the provoked Pitta, while circulating in the body reaches the orifices of the splenic aud hepatic blood-carrying vessels which have become dilated, and gets obstructed, then indeed it causes vitiation of the blood.",
       "section": "The Etiology and Onset of Hemothermia",
       "verse_start": 4,
       "verse_end": 4,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "4",
+      "part_note": "piece 2 of verse 4, printed without a part number on the website"
     },
     {
       "verse_number": "5",
@@ -108,14 +110,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "8",
+      "verse_number": "8-3",
       "text": "In a case where Kapha and Vata are both predominant, the vitiated blood flows in both the directions by its combination with Kapha and Vata. Thus, being carried in both the directions it flows out of all the orifices of the body above mentioned.",
       "section": "The Directions of its Spreading",
       "verse_start": 8,
       "verse_end": 8,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "8",
+      "part_note": "piece 3 of verse 8, printed without a part number on the website"
     },
     {
       "verse_number": "9",

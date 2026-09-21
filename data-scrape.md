@@ -24,9 +24,9 @@ Phase 2 (merge → chunk → tag) **without reading the scraper code**.
 | Verses with English **and** Sanskrit | **9,541 (100% of numbered verses with text)** |
 | Verses with English but no Sanskrit | **0** |
 | Uncertain / guessed verse numbers left | **0** |
-| English words | WisdomLib 375,101 · CarakaOnline 369,776 |
+| English words | WisdomLib 375,096 · CarakaOnline 369,776 |
 | Automated checks (`verify_scrape.py`) | **all pass** (exit 0) |
-| Unit tests | **112 / 112 pass** (Phase 1 and Phase 2 so far) |
+| Unit tests | **121 / 121 pass** (Phase 1 and Phase 2 so far) |
 | Sanskrit spot-check vs NIIMH | **20 / 20 match** (≥ 98% character similarity) |
 | Data size | 13 MB (`data/raw/`) |
 
@@ -127,6 +127,10 @@ Rules to rely on:
   WisdomLib two entries, `3` and `4`. The two sources group verses differently,
   so **ranges must be matched by overlap, not by equality**.
 - Several entries can share one number if each has a different `verse_part`.
+  In WisdomLib the pieces of one verse always count up by one (`50-1`, `50-2`).
+- WisdomLib counts in half-verses, so neighbouring labels can share a verse:
+  `144-145½` then `145-146½` means the second entry starts halfway through
+  verse 145. This is correct, not an ordering error.
 
 ### 4.2 WisdomLib file (`data/raw/wisdomlib/*.json`)
 
@@ -157,6 +161,7 @@ Entry fields (`content[]`, 8,292 entries):
 | `page`, `pada` | multi-page chapters | The page (`a`, `b`, …) it came from, and the quarter in quarter-split chapters |
 | `source_label` + `label_note` | when corrected (85) | The website's original label and what was done to it |
 | `number_source` | when set by a later step | `"manual"` (16): number set by a human decision in `manual_fixes.json`. `"carakaonline"` (13): an unnumbered paragraph numbered from CarakaOnline (§6.4) |
+| `part_note` | 442 | This piece of a verse got its part number from its position: the website printed it bare or out of line (`50-1`, `50` → `50-1`, `50-2`). The website label is in `source_label` |
 | `split_from` | 13 | The website label this paragraph was printed under before it got its own verse (§6.4) |
 | `verse_confirmed` | rare (7) | Number confirmed by matching CarakaOnline's English |
 | `is_heading` | rare | Not a verse (e.g. a heading printed like a verse). Skip it when counting verses. |
@@ -315,8 +320,10 @@ ignored. `indic-transliteration` converts NIIMH's text to Devanagari.
      after the number (`35a If…`, `26' In…`), a bracket after it (`124-125 (1)
      White…`), digits split by a space (`2 2 What…` = 22), and digits glued
      together (`196497 Owing…` = 196).
-   - **Part numbers after the verse number**: `7.-(1) There are five modes` is
-     verse 7 part 1, labelled `7-1` (`PART_PREFIX_RE`).
+   - **Part numbers after the verse number**: `7.-(1) There are five modes` and
+     `68 (1). These are…` are verse 7 part 1 and verse 68 part 1 (`PART_PREFIX_RE`).
+     A bracketed number without the full stop, `(1) Nut-grass…; (2) …`, opens a
+     recipe list and stays in the text.
    - **Typing slips** repaired before matching (`OCR_FIXES`): the letter "l" for 1
      (`8-(l)`), the letter "I" for 1 (`I95-195½.`), "J" for ½ (`13-14J.`), and a
      space before ½ (`91-91 ½.`).
@@ -347,7 +354,19 @@ ignored. `indic-transliteration` converts NIIMH's text to Devanagari.
    - **Pass 3, single outliers.** Take "39, 49, 41": the 49 is fixed only
      when exactly one reading leaves the run in order. If both readings fit, the
      label is ambiguous, so it is flagged `verse_uncertain` rather than guessed.
-   - Every change keeps `source_label` and a `label_note`. **93 labels were repaired.**
+   - **Pass 4, pieces of a verse** (`number_parts`). The website numbers most
+     pieces of a long verse but prints the last one bare (`50-1`, `50`),
+     sometimes the first one (`9`, `9-2`), sometimes none (`68`, `68`), and now
+     and then twice (`13-5`, `13-5`). Consecutive pieces are made to count up by
+     one in page order: `50-1`, `50-2`; `68-1`, `68-2`; `9-1`, `9-2`; `13-5`, `13-6`.
+     Numbering that already counts up (`84-20`, `84-21`) is kept. `3-3` and `3-4`
+     after `3-2` are parts, not the ranges 3..3 and 3..4. Half-verse labels
+     (`41`, `41½`) are not pieces and stay as they are. It runs per page, again
+     after the pages of a chapter are joined, and again at the end of
+     `manual_review.py apply`. That last run catches pieces that meet only after
+     a number was changed by hand or by the resolver (your "27 → 26" makes two pieces of 26).
+     Each renumbered piece keeps `source_label` and a `part_note`, **442 in total**.
+   - Every change of passes 1–3 keeps `source_label` and a `label_note`. **85 labels were repaired.**
 7. **Chapters on several pages** ([merge_parts.py](scrapers/charaka_scraper/merge_parts.py)).
    These are joined into one file per chapter, in two ways:
    - **Quarters** (Chikitsasthana 1 and 2, 4 pages each): each page restarts at
@@ -539,11 +558,11 @@ NIIMH, letter by letter, and flags anything under 98%. It understands quarters.
 can differ legitimately. The latest run matched 20 out of 20. An earlier focused run
 on quarter chapters matched 8 out of 8 at 100%.
 
-### 6.8 Tests (`tests/`, 112 passing)
+### 6.8 Tests (`tests/`, 121 passing)
 
 | File | What it tests |
 |---|---|
-| `test_verse_numbers.py` | Label parsing, glued numbers, colophons, outlier repair and ambiguity |
+| `test_verse_numbers.py` | Label parsing, glued numbers, colophons, outlier repair and ambiguity, numbering the pieces of a verse |
 | `test_carakaonline_pairing.py` | Sanskrit/English pairing, markers, quarters, folding, nested footnotes |
 | `test_merge_parts.py` | Joining multi-page chapters: quarters vs shared numbering |
 | `test_resolve_uncertain.py` | Rule order for settling uncertain numbers |
@@ -560,7 +579,7 @@ on quarter chapters matched 8 out of 8 at 100%.
 
 | Source | Files | Entries | English words | Sanskrit |
 |---|---|---|---|---|
-| WisdomLib | 120 | 8,292 (139 colophons) | 375,101 | — |
+| WisdomLib | 120 | 8,292 (139 colophons) | 375,096 | — |
 | CarakaOnline | 120 | 5,084 (75 colophons) | 369,776 | on 5,067 entries (99.7%) |
 | NIIMH | 6 | 61 verses | — | 61 |
 

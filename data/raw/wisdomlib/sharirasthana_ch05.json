@@ -5,7 +5,7 @@
   "chapter_number": 5,
   "chapter_title": "The Analysis of Man (purusha-vicaya)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083006.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -38,14 +38,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "3",
+      "verse_number": "3-2",
       "text": "To the worshipful Atreya propounding this doctrine, Agnivesha made this request. 'We fail to understand the full import of this cryptic utterance. Therefore we desire to hear further clarification of this by your reverenc.'",
       "section": "",
       "verse_start": 3,
       "verse_end": 3,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "3",
+      "part_note": "piece 2 of verse 3, printed without a part number on the website"
     },
     {
       "verse_number": "4-1",
@@ -58,14 +60,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "4",
+      "verse_number": "4-2",
       "text": "The assemblage of the six elements go to make man receive the appellation of man: these elements are the earth, water, light, air, ether aud the immaterial self These six elements considered together receive the name of 'man'.",
       "section": "",
       "verse_start": 4,
       "verse_end": 4,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "4",
+      "part_note": "piece 2 of verse 4, printed without a part number on the website"
     },
     {
       "verse_number": "5",
@@ -138,14 +142,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "10",
+      "verse_number": "10-3",
       "text": "Thus man, dispossessed of right understanding, resolution and recollection and taken possession of by the ego and attached to action and given to doubt, his understanding clouded with conceit, and merging himself in his environment with distorted vision, lacking discrimination and going astray, becomes the dwelling tree of all afflictions which have for their root-cause debits of the body and the mind. In this manner, being borne about hither and thither by the evil forces of egoism etc., man is unable to transcend the vicious chain of causation, which indeed is the mainspring of all evil.",
       "section": "The Cause of the Life-process",
       "verse_start": 10,
       "verse_end": 10,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "10",
+      "part_note": "piece 3 of verse 10, printed without a part number on the website"
     },
     {
       "verse_number": "11",

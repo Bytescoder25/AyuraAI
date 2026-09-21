@@ -5,7 +5,7 @@
   "chapter_number": 3,
   "chapter_title": "Prognostic investigation (parimarshana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083013.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -68,14 +68,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "5",
+      "verse_number": "5-2",
       "text": "If, again, on being felt, each separately, the ankles, knees, groin, anus, testes, phallus, navel, shoulders, breasts, wrists, ribs, jaws, nose, ears, eyes, eye-brows, temples etc., are seen to be loose, out of position, displaced or sagging, then the physician should know that, that man is fey and will die in no distant future.",
       "section": "The Method of investigation",
       "verse_start": 5,
       "verse_end": 5,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "5",
+      "part_note": "piece 2 of verse 5, printed without a part number on the website"
     },
     {
       "verse_number": "6-1",
@@ -88,14 +90,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "6",
+      "verse_number": "6-2",
       "text": "If the patient's respirations are either too long or too short, it is to be concluded that he is nigh unto death. If the two sides of the neck, on being felt, are observed not to pulsate, it is to be concluded that he is nigh unto death. If the patient's teeth are coated all over with tartar, are abnormally white or covered with sugar-like particles, it is to be concluded that he is nigh unto death. If the patient's eye-lashes are clotted, it is to be known that he is nigh unto death. If the patient's eyes are not normal but evince abnormal tendencies that is to say if they are too protuberant, too sunken, too oblique, too asymmetrical, too watery, either perpetually open, perpetually closed, or excessively winking, restlessly wandering, with abnormal visions, with deficient vision, have lost their keenness of vision or are wanting in perspective, are color-blind, either too white or too black, or are red like hot embers, or if the vision is suffused over-much with an unhealthy tinge of any one of the colors-black, yellow, blue, dark-brown, coppery, green, turmeric, yellow and white, then it should be concluded that the patient is at death's door. Thereafter, let the physician take hold of a few hairs of the head or of the body and tug at them. If being thus pulled, they come out with the roots without causing pain, then it is to be known that the patient is soon to depart from life. If the veins in the abdominal region become conspicuous or if they appear dark brown, coppery, blue, yellow or whitish, it is to be understood that the patient is not going to survive. If the nails are drained of blood, and the flesh has receded from them and they look dark blue resembling the color of ripe fruits of the jambul tree, it is to be gathered that the patient's days are numbered. Lastly, the physician should test the fingers of the patient. If, when jerked, they do not crack, it should be known that it is all over with the patient.\nHere is the recapitulatory verse",
       "section": "The Method of investigation",
       "verse_start": 6,
       "verse_end": 6,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "6",
+      "part_note": "piece 2 of verse 6, printed without a part number on the website"
     },
     {
       "verse_number": "7",

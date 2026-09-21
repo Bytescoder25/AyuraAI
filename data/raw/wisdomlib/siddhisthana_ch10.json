@@ -5,7 +5,7 @@
   "chapter_number": 10,
   "chapter_title": "Successful Enema therapy (basti-siddhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083086.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -238,12 +238,12 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "33",
-      "text": "(1). Negro coffee, big sugarcane, sacrificial grass, elephant grass and sugar cane; (2) The blue water lily and other aquatic plants of its group; ghee or milk, prepared with either of these two sets of drugs, is curative of burning.",
+      "verse_number": "33-1",
+      "text": "Negro coffee, big sugarcane, sacrificial grass, elephant grass and sugar cane; (2) The blue water lily and other aquatic plants of its group; ghee or milk, prepared with either of these two sets of drugs, is curative of burning.",
       "section": "Varieties of Enema [basti]and their Applications",
       "verse_start": 33,
       "verse_end": 33,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -339,7 +339,7 @@
     }
   ],
   "total_verses": 33,
-  "word_count": 1618,
+  "word_count": 1617,
   "pages": [
     {
       "page": "-",

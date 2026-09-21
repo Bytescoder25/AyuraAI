@@ -5,7 +5,7 @@
   "chapter_number": 26,
   "chapter_title": "Discussion among Sages regarding Tastes (Rasa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627536.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -118,14 +118,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "8",
+      "verse_number": "8-8",
       "text": "\"Innumerable are the tastes (rasa),\" affirmed Kankayana, the Bahlika physician, \"because of the infinite nature of their substrata, qualities, actions and degrees.\"",
       "section": "The Discussion among Sages regarding Tastes (Rasa)",
       "verse_start": 8,
       "verse_end": 8,
-      "verse_part": null,
+      "verse_part": 8,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "8",
+      "part_note": "piece 8 of verse 8, printed without a part number on the website"
     },
     {
       "verse_number": "9-1",
@@ -138,54 +140,64 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "9-1",
+      "verse_number": "9-2",
       "text": "For all these six tastes (rasa) water is the source. Depletion and impletion are their two functions. From the coalescence of these two functions arises the third, the intermediate one. Palatability and un palatabilty are but a manner of subjective predeliction. Wholesomeness and unwholesomeness are the effects Manifestation of the five proto-elements are merely the substrata conditioned by the factors of nature, modification, combination, clime and season. There manifest in the substrata of the substances the qualities of heaviness, lightness, coldness, heat, unctuousness, dryness etc.\n9-(3) Alkali is so named because it alkalizes. It is not a taste but a substance derived from articles of various tastes. It possesses various tastes (rasa)-the pungent and the salt tastes being only the most predominant; it has besides, attributes which can be apprehended by more than one sense and is a manufactured product.",
       "section": "Atreya's Decision",
       "verse_start": 9,
       "verse_end": 9,
-      "verse_part": 1,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "9-1",
+      "part_note": "piece 2 of verse 9, printed as part 1 on the website"
+    },
+    {
+      "verse_number": "9-3",
+      "text": "As regards the imperceptible taste it is found in their source which is water or in what is known as the after-taste or in things possessing such after-taste.",
+      "section": "Atreya's Decision",
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_part": 3,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "9-4",
+      "part_note": "piece 3 of verse 9, printed as part 4 on the website"
     },
     {
       "verse_number": "9-4",
-      "text": "As regards the imperceptible taste it is found in their source which is water or in what is known as the after-taste or in things possessing such after-taste.",
+      "text": "These tastes (rasa) cannot be said to be innumerable because of the innumerable varriety of the substances in which these inhere. Even singly, any of these tastes may be found in an innumerable variety of substances. Thereby the taste does not increase in number like the substances.",
       "section": "Atreya's Decision",
       "verse_start": 9,
       "verse_end": 9,
       "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "9-5",
+      "part_note": "piece 4 of verse 9, printed as part 5 on the website"
     },
     {
       "verse_number": "9-5",
-      "text": "These tastes (rasa) cannot be said to be innumerable because of the innumerable varriety of the substances in which these inhere. Even singly, any of these tastes may be found in an innumerable variety of substances. Thereby the taste does not increase in number like the substances.",
+      "text": "As these tastes (rasa) are generally found in combination with one anther, the qualities and actions which they display are not innumerable. It is therefore, that the wise do not describe the actions of the tastes in their combinations.",
       "section": "Atreya's Decision",
       "verse_start": 9,
       "verse_end": 9,
       "verse_part": 5,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "9-6",
+      "part_note": "piece 5 of verse 9, printed as part 6 on the website"
     },
     {
       "verse_number": "9-6",
-      "text": "As these tastes (rasa) are generally found in combination with one anther, the qualities and actions which they display are not innumerable. It is therefore, that the wise do not describe the actions of the tastes in their combinations.",
+      "text": "Owing to that reason, we shall describe the special characteristics of each of these six tastes severally.",
       "section": "Atreya's Decision",
       "verse_start": 9,
       "verse_end": 9,
       "verse_part": 6,
       "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "9",
-      "text": "Owing to that reason, we shall describe the special characteristics of each of these six tastes severally.",
-      "section": "Atreya's Decision",
-      "verse_start": 9,
-      "verse_end": 9,
-      "verse_part": null,
-      "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "9",
+      "part_note": "piece 6 of verse 9, printed without a part number on the website"
     },
     {
       "verse_number": "10-1",
@@ -198,14 +210,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "10",
+      "verse_number": "10-2",
       "text": "For the purpose of this science, all substances are products of the five proto-elements; substances are of two kinds: animate and inanimate. Their qualities are the five beginning with heaviness and ending with fluidity. As regards their actions, we have already described their five-fold variety comprising emesis etc.",
       "section": "Substances are of two Kinds; animate and inanimate",
       "verse_start": 10,
       "verse_end": 10,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "10",
+      "part_note": "piece 2 of verse 10, printed without a part number on the website"
     },
     {
       "verse_number": "11-1",
@@ -248,14 +262,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "11",
+      "verse_number": "11-5",
       "text": "Substances that are. soft, light, subtle and smooth and abounding in the quality of sound, pertain to the proto-element ether. They produce softness, porousness and lightness.",
       "section": "Classification of Substances according to the Element of Earth etc.",
       "verse_start": 11,
       "verse_end": 11,
-      "verse_part": null,
+      "verse_part": 5,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "11",
+      "part_note": "piece 5 of verse 11, printed without a part number on the website"
     },
     {
       "verse_number": "12",
@@ -278,14 +294,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "13",
+      "verse_number": "13-2",
       "text": "Whatever, therefore, substances do, whether by virtue of their nature as substances, or by virtue of their qualities, or by virtue of both, their substantive and qualitative natures, in any given time, at any given place, having been administered in a given mode, with a given result in view-all that is their action. Where by they act is the potency. Wherein they act is the place. When they act is the time. How they act is the mode. What they achieve is the result.",
       "section": "All Substances are Medicinal",
       "verse_start": 13,
       "verse_end": 13,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "13",
+      "part_note": "piece 2 of verse 13, printed without a part number on the website"
     },
     {
       "verse_number": "14",
@@ -488,14 +506,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "40",
+      "verse_number": "40-3",
       "text": "The varying gradation of pre ponderance or paucity of the protoelements is, in turn, due to the six aspects of time as represented in the six seasons.",
       "section": "The Excess of each Taste referable to the Excess of Particular Elements",
       "verse_start": 40,
       "verse_end": 40,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "40",
+      "part_note": "piece 3 of verse 40, printed without a part number on the website"
     },
     {
       "verse_number": "41-1",
@@ -518,14 +538,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "41",
+      "verse_number": "41-3",
       "text": "The tastss [tastes?] of a mixed nature evince both these tendencies.",
       "section": "The Excess of each Taste referable to the Excess of Particular Elements",
       "verse_start": 41,
       "verse_end": 41,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "41",
+      "part_note": "piece 3 of verse 41, printed without a part number on the website"
     },
     {
       "verse_number": "42",
@@ -538,14 +560,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "43",
+      "verse_number": "43-1",
       "text": "Of them, the sweet taste being homologous to the body, increases the body-nutrient fluid, blood, flesh, fat, bone, marrow, vital essence and semen; prolongs life; clarifies the sense organs; imparts vigor and complexion; alleviates Pitta, toxicosis and Vata; and allays thirst and burning sensation. It has a beneficial influence on the skin, hair, voice and strength. It promotes cheerfulness vitality and satisfaction. It renders the body roborant and firm. It acts as a synthesizer in pectoral lesions. It enlivens the functions of the nose, mouth, throat, lips and the tongue and allays internal burning sensation and fainting. It is extremely liked by the bees and the ants, and is unctuous, cold and heavy.",
       "section": "The Sweet Taste",
       "verse_start": 43,
       "verse_end": 43,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "43",
+      "part_note": "piece 1 of verse 43, printed without a part number on the website"
     },
     {
       "verse_number": "43-2",
@@ -648,34 +672,40 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "43-13",
+      "verse_number": "43-12",
       "text": "Though possessed of these qualities, if it is used exclusively or overmuch, on account of its dry, rough and clear nature, it dries the body nutrient fluid, blood, flesh, fat, bone, marrow and semen. It renders the channels rough and deprives one of strength. It induces emaciation, weariness, fainting, giddiness and it dries up the mouth and generates many other Vata disorders.",
       "section": "The Bitter Taste",
       "verse_start": 43,
       "verse_end": 43,
+      "verse_part": 12,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "43-13",
+      "part_note": "piece 12 of verse 43, printed as part 13 on the website"
+    },
+    {
+      "verse_number": "43-13",
+      "text": "The astringent taste is sedative, astringent in action, synthesizing, compressive, henotic, desiccant, styptic and sedative of Kapha, blood and Pitta. It consumes the body-fluid and is dry and cold and it is not light",
+      "section": "The astringent Taste",
+      "verse_start": 43,
+      "verse_end": 43,
       "verse_part": 13,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "43-14",
+      "part_note": "piece 13 of verse 43, printed as part 14 on the website"
     },
     {
       "verse_number": "43-14",
-      "text": "The astringent taste is sedative, astringent in action, synthesizing, compressive, henotic, desiccant, styptic and sedative of Kapha, blood and Pitta. It consumes the body-fluid and is dry and cold and it is not light",
+      "text": "Though possessed of these qualities, if it is used exclusively or overmuch, it dries up the mouth, afflicts the heart, distends the stomach, impedes the speech, constricts the body-channels, causes cyanosis, impairs manhood and, being retarded, it gets slowly digested. It inhibits flatus, urine, feces and semen. It induces emaciation, weariness, thirst, stiffness and, being of a rough, clear and dry mature, it engenders various Vata disorders, such as hemiplegia, spasm, convulsions and facial paralysis.",
       "section": "The astringent Taste",
       "verse_start": 43,
       "verse_end": 43,
       "verse_part": 14,
       "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "43",
-      "text": "Though possessed of these qualities, if it is used exclusively or overmuch, it dries up the mouth, afflicts the heart, distends the stomach, impedes the speech, constricts the body-channels, causes cyanosis, impairs manhood and, being retarded, it gets slowly digested. It inhibits flatus, urine, feces and semen. It induces emaciation, weariness, thirst, stiffness and, being of a rough, clear and dry mature, it engenders various Vata disorders, such as hemiplegia, spasm, convulsions and facial paralysis.",
-      "section": "The astringent Taste",
-      "verse_start": 43,
-      "verse_end": 43,
-      "verse_part": null,
-      "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "43",
+      "part_note": "piece 14 of verse 43, printed without a part number on the website"
     },
     {
       "verse_number": "44-1",
@@ -688,14 +718,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "44",
+      "verse_number": "44-2",
       "text": "Accordingly, the wise physician should make use of the tastes in the right measure aud manner, so that they are invariably beneficial.\nHere are verses again-",
       "section": "The astringent Taste",
       "verse_start": 44,
       "verse_end": 44,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "44",
+      "part_note": "piece 2 of verse 44, printed without a part number on the website"
     },
     {
       "verse_number": "45",
@@ -1018,14 +1050,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "81",
+      "verse_number": "81-2",
       "text": "This incompatibility is of several kinds. Some articles are mutually incompatible on account of their qualities; some articles became so when combined; some by the mode of preparation; and some by the conditioning factors of place, time, dose, etc; and some by their very nature.",
       "section": "Indication in brief of incompatible Articles of diet",
       "verse_start": 81,
       "verse_end": 81,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "81",
+      "part_note": "piece 2 of verse 81, printed without a part number on the website"
     },
     {
       "verse_number": "82-1",
@@ -1038,14 +1072,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "82",
+      "verse_number": "82-2",
       "text": "Thus, fish should not be eaten in conjunction with milk. While both alike are sweet in taste, sweet in post-digestive effects and hyper-liquefacient, they are yet incompatible in the matter of potency, one being cold and the other hot. Being thus incompatible in potency, they tend to vitiate the blood and by reason of their hyper-liquefacient character, they tend to cause obstruction of the channels.\"",
       "section": "Illustration of such incompatible Articles of diet.",
       "verse_start": 82,
       "verse_end": 82,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "82",
+      "part_note": "piece 2 of verse 82, printed without a part number on the website"
     },
     {
       "verse_number": "83-1",
@@ -1058,14 +1094,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "83",
+      "verse_number": "83-2",
       "text": "But the Cilicima which is scaly, red eyed and red-striped, and resembles the Rohita fish, is amphibious, lying for the must part on land. If this creature were eaten with milk it would doubtless result in one or the other of the diseases arising from vitiation of blood, or obstipation of the body-channels, or even in death.\"",
       "section": "Illustration of such incompatible Articles of diet.",
       "verse_start": 83,
       "verse_end": 83,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "83",
+      "part_note": "piece 2 of verse 83, printed without a part number on the website"
     },
     {
       "verse_number": "84-1",
@@ -1130,134 +1168,160 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "84-8",
+      "verse_number": "84-7",
       "text": "Jatuka-shakha [jātukaśāka] and ripe lakoocha must not be eaten with honey or milk.\n84 (9). For, such practice brings about death or the loss of strength, complexion, radiance and virility or some other major disease, or impotency.",
+      "section": "Illustration of such incompatible Articles of diet.",
+      "verse_start": 84,
+      "verse_end": 84,
+      "verse_part": 7,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "84-8",
+      "part_note": "piece 7 of verse 84, printed as part 8 on the website"
+    },
+    {
+      "verse_number": "84-8",
+      "text": "Ripe lakoocha should not be used with black gram soup, or with gur and ghee as such combination is incompatible.",
       "section": "Illustration of such incompatible Articles of diet.",
       "verse_start": 84,
       "verse_end": 84,
       "verse_part": 8,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "84-10",
+      "part_note": "piece 8 of verse 84, printed as part 10 on the website"
+    },
+    {
+      "verse_number": "84-9",
+      "text": "Similarly mango, Indian hog-plum, pomelo, lakoocha, Bengal currant, plantain, lemon, small jujube, Ceylon oak, showy dellenia, jambul, wood apple, tamarind, Paravata [pārāvata], walnut. jackfruit, coconut, pomegranate, emblic myrobalan and such other substances, aud all sour things, either liquid or otherwise, are incompatible with milk.",
+      "section": "Illustration of such incompatible Articles of diet.",
+      "verse_start": 84,
+      "verse_end": 84,
+      "verse_part": 9,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "84-11",
+      "part_note": "piece 9 of verse 84, printed as part 11 on the website"
     },
     {
       "verse_number": "84-10",
-      "text": "Ripe lakoocha should not be used with black gram soup, or with gur and ghee as such combination is incompatible.",
+      "text": "Similarly, Italian millet, wild common millet, moth-gram, horse-gram, and lablab are equally incompatible with milk.\n84 (13). The pot-herb, safflower, sugar-wine, Maireya, and honey, if taken together, become incompatible and provoke Vata inordinately",
       "section": "Illustration of such incompatible Articles of diet.",
       "verse_start": 84,
       "verse_end": 84,
       "verse_part": 10,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "84-12",
+      "part_note": "piece 10 of verse 84, printed as part 12 on the website"
     },
     {
       "verse_number": "84-11",
-      "text": "Similarly mango, Indian hog-plum, pomelo, lakoocha, Bengal currant, plantain, lemon, small jujube, Ceylon oak, showy dellenia, jambul, wood apple, tamarind, Paravata [pārāvata], walnut. jackfruit, coconut, pomegranate, emblic myrobalan and such other substances, aud all sour things, either liquid or otherwise, are incompatible with milk.",
+      "text": "The flesh of parakeet bird, if fried in rape-seed oil, becomes incompatible and provokes Pitta inordinately.",
       "section": "Illustration of such incompatible Articles of diet.",
       "verse_start": 84,
       "verse_end": 84,
       "verse_part": 11,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "84-14",
+      "part_note": "piece 11 of verse 84, printed as part 14 on the website"
     },
     {
       "verse_number": "84-12",
-      "text": "Similarly, Italian millet, wild common millet, moth-gram, horse-gram, and lablab are equally incompatible with milk.\n84 (13). The pot-herb, safflower, sugar-wine, Maireya, and honey, if taken together, become incompatible and provoke Vata inordinately",
+      "text": "Milk-pudding is incompatible with a demulcent beverage and provokes Kapha inordinately if so used.\n84-(16) Indian spinach prepared with til-paste causes diarrhea.",
       "section": "Illustration of such incompatible Articles of diet.",
       "verse_start": 84,
       "verse_end": 84,
       "verse_part": 12,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "84-15",
+      "part_note": "piece 12 of verse 84, printed as part 15 on the website"
+    },
+    {
+      "verse_number": "84-13",
+      "text": "Crane's flesh is incompatible with Varuni [vāruṇi] wine or Kulmasha [kulmāṣa] pulse. If it is cooked in lard and eaten, it causes sudden death.",
+      "section": "Illustration of such incompatible Articles of diet.",
+      "verse_start": 84,
+      "verse_end": 84,
+      "verse_part": 13,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "84-17",
+      "part_note": "piece 13 of verse 84, printed as part 17 on the website"
     },
     {
       "verse_number": "84-14",
-      "text": "The flesh of parakeet bird, if fried in rape-seed oil, becomes incompatible and provokes Pitta inordinately.",
+      "text": "Peacock's flesh roasted on a spit made of the castor plant wood, or cooked over a fire of castor plant twigs or prepared in castor oil, if eaten, will cause immediate death.",
       "section": "Illustration of such incompatible Articles of diet.",
       "verse_start": 84,
       "verse_end": 84,
       "verse_part": 14,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "84-18",
+      "part_note": "piece 14 of verse 84, printed as part 18 on the website"
     },
     {
       "verse_number": "84-15",
-      "text": "Milk-pudding is incompatible with a demulcent beverage and provokes Kapha inordinately if so used.\n84-(16) Indian spinach prepared with til-paste causes diarrhea.",
+      "text": "The flesh of the parakeet bird, if eaten, having been roasted on a spit made of the turmeric plant wood or having been cooked over a fire of turmeric wood twigs, will cause immediate death",
       "section": "Illustration of such incompatible Articles of diet.",
       "verse_start": 84,
       "verse_end": 84,
       "verse_part": 15,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "84-19",
+      "part_note": "piece 15 of verse 84, printed as part 19 on the website"
+    },
+    {
+      "verse_number": "84-16",
+      "text": "If the flesh of the parakeet which is strewn with ashes and dust mixed with honey, is eaten, it causes immediate death.",
+      "section": "Illustration of such incompatible Articles of diet.",
+      "verse_start": 84,
+      "verse_end": 84,
+      "verse_part": 16,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "84-20",
+      "part_note": "piece 16 of verse 84, printed as part 20 on the website"
     },
     {
       "verse_number": "84-17",
-      "text": "Crane's flesh is incompatible with Varuni [vāruṇi] wine or Kulmasha [kulmāṣa] pulse. If it is cooked in lard and eaten, it causes sudden death.",
+      "text": "Long pepper, prepared in fish-oil, causes immediate death, and so does black night-shade in conjunction with honey.",
       "section": "Illustration of such incompatible Articles of diet.",
       "verse_start": 84,
       "verse_end": 84,
       "verse_part": 17,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "84-21",
+      "part_note": "piece 17 of verse 84, printed as part 21 on the website"
     },
     {
       "verse_number": "84-18",
-      "text": "Peacock's flesh roasted on a spit made of the castor plant wood, or cooked over a fire of castor plant twigs or prepared in castor oil, if eaten, will cause immediate death.",
+      "text": "The ingesting of honey which is heated, or of any honey by one who is afflicted with heat, results in death.",
       "section": "Illustration of such incompatible Articles of diet.",
       "verse_start": 84,
       "verse_end": 84,
       "verse_part": 18,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "84-22",
+      "part_note": "piece 18 of verse 84, printed as part 22 on the website"
     },
     {
       "verse_number": "84-19",
-      "text": "The flesh of the parakeet bird, if eaten, having been roasted on a spit made of the turmeric plant wood or having been cooked over a fire of turmeric wood twigs, will cause immediate death",
+      "text": "Honey and ghee in equal quantity; honey and rain-water in equal quantity; honey and the seeds of the East Indian lotus; honey followed by a drink of hot water; the marking nut and hot water; kamala cooked in butter-milk;stale black night-shade, and the flesh of bearded, vul-ture (Bhāsa [bhāsa]) roasted on a spit-all these are instances of dietetic incompatibitity. Thus, everything has been explained in accordance with the questions.\nHere are some verses again-",
       "section": "Illustration of such incompatible Articles of diet.",
       "verse_start": 84,
       "verse_end": 84,
       "verse_part": 19,
       "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "84-20",
-      "text": "If the flesh of the parakeet which is strewn with ashes and dust mixed with honey, is eaten, it causes immediate death.",
-      "section": "Illustration of such incompatible Articles of diet.",
-      "verse_start": 84,
-      "verse_end": 84,
-      "verse_part": 20,
-      "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "84-21",
-      "text": "Long pepper, prepared in fish-oil, causes immediate death, and so does black night-shade in conjunction with honey.",
-      "section": "Illustration of such incompatible Articles of diet.",
-      "verse_start": 84,
-      "verse_end": 84,
-      "verse_part": 21,
-      "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "84-22",
-      "text": "The ingesting of honey which is heated, or of any honey by one who is afflicted with heat, results in death.",
-      "section": "Illustration of such incompatible Articles of diet.",
-      "verse_start": 84,
-      "verse_end": 84,
-      "verse_part": 22,
-      "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "84",
-      "text": "Honey and ghee in equal quantity; honey and rain-water in equal quantity; honey and the seeds of the East Indian lotus; honey followed by a drink of hot water; the marking nut and hot water; kamala cooked in butter-milk;stale black night-shade, and the flesh of bearded, vul-ture (Bhāsa [bhāsa]) roasted on a spit-all these are instances of dietetic incompatibitity. Thus, everything has been explained in accordance with the questions.\nHere are some verses again-",
-      "section": "Illustration of such incompatible Articles of diet.",
-      "verse_start": 84,
-      "verse_end": 84,
-      "verse_part": null,
-      "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "84",
+      "part_note": "piece 19 of verse 84, printed without a part number on the website"
     },
     {
       "verse_number": "85",
@@ -1442,34 +1506,40 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "104",
+      "verse_number": "104-2",
       "text": "They are:-emesis, purgation, the administration of sedatives that counteract the diseases mentioned as also the prophylactic measures due to dietetic incompatibility.\nHere are two verses again-",
       "section": "Their Treatment",
       "verse_start": 104,
       "verse_end": 104,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "104",
+      "part_note": "piece 2 of verse 104, printed without a part number on the website"
     },
     {
-      "verse_number": "105",
+      "verse_number": "105-1",
       "text": "Purgation, emesis, sedation and prophylactic measures counteract the disorders born of the incompatibility of diet.",
       "section": "Their Treatment",
       "verse_start": 105,
       "verse_end": 105,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "105",
+      "part_note": "piece 1 of verse 105, printed without a part number on the website"
     },
     {
-      "verse_number": "105",
+      "verse_number": "105-2",
       "text": "Dietetic incompatibility becomes neutralized, under the following circumstances, if the incompatibility is homologous to the person concerned, if it is slight, if the person concerned is of strong digestive power, if he is young or if he has an abundance of the unctuous element in his body and if he is strong from exercise.\nHere are the recapitulatory verses:-",
       "section": "Why sometimes incompatible diet does No harm",
       "verse_start": 105,
       "verse_end": 105,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "105",
+      "part_note": "piece 2 of verse 105, printed without a part number on the website"
     },
     {
       "verse_number": "107",

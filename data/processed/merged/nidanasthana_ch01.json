@@ -21,7 +21,7 @@
     "niimh": "https://niimh.nic.in/ebooks/ecaraka/",
     "manual": false
   },
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "passages": [
     {
       "passage_id": "nidanasthana_ch01_v001-002",
@@ -344,7 +344,7 @@
           "12-3",
           "12-4",
           "12-5",
-          "12"
+          "12-6"
         ]
       },
       "wisdomlib_pages": null,
@@ -641,7 +641,7 @@
       "source_labels": {
         "wisdomlib": [
           "21-1",
-          "21"
+          "21-2"
         ],
         "niimh": [
           "21"
@@ -957,7 +957,7 @@
       "source_labels": {
         "wisdomlib": [
           "30-1",
-          "30"
+          "30-2"
         ],
         "niimh": [
           "30"
@@ -1133,7 +1133,7 @@
       "source_labels": {
         "wisdomlib": [
           "35-1",
-          "35"
+          "35-2"
         ],
         "niimh": [
           "35"

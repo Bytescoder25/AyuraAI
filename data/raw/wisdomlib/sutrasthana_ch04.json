@@ -5,7 +5,7 @@
   "chapter_number": 4,
   "chapter_title": "Six Hundred Purgative Preparations (virecana-ashraya)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627514.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -73,7 +73,7 @@
       "section": "",
       "verse_start": 4,
       "verse_end": 4,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -82,8 +82,8 @@
       "text": "12 Preparations from purging cassia; 16 from lodh, 20 from thorny milk-hedge;",
       "section": "",
       "verse_start": 4,
-      "verse_end": 5,
-      "verse_part": null,
+      "verse_end": 4,
+      "verse_part": 5,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -92,8 +92,8 @@
       "text": "39 from soap pod, and clenolepis and 58 from red physic nut and physic nut; these are the six hundred purgative preparations.",
       "section": "",
       "verse_start": 4,
-      "verse_end": 6,
-      "verse_part": null,
+      "verse_end": 4,
+      "verse_part": 6,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -228,14 +228,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "8",
+      "verse_number": "8-8",
       "text": "(8) Intestinal astringents, fecal pigment restorers, ischuretics, urine pigment restorers and diuretics:-this pentad makes one group of decoctives.",
       "section": "Five Hundred foremost Decoctives Explained in Brief",
       "verse_start": 8,
       "verse_end": 8,
-      "verse_part": null,
+      "verse_part": 8,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "8",
+      "part_note": "piece 8 of verse 8, printed without a part number on the website"
     },
     {
       "verse_number": "8-9",
@@ -348,14 +350,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "10",
+      "verse_number": "10-1",
       "text": "Aindri, cowage, climbing asparagus, wild black gram, white yam, winter cherry, ticktrefoil, rohan, heartleaved sida and country mallow: these ten are strength-promoters.",
       "section": "The Decad of Strength-Promoters",
       "verse_start": 10,
       "verse_end": 10,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "10",
+      "part_note": "piece 1 of verse 10, printed without a part number on the website"
     },
     {
       "verse_number": "10-2",
@@ -428,34 +432,40 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "11",
+      "verse_number": "11-5",
       "text": "(5) Seeds of drumstick, black pepper, Thorny milk-hedge Kebuka, embelia, chaste tree, white shirish, small caltrops, Vrishaparnika and kidney leaves, ipomea:-these ten are anthelmintics. (15).",
       "section": "The Decad of Anthelmintics",
       "verse_start": 11,
       "verse_end": 11,
-      "verse_part": null,
+      "verse_part": 5,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "11",
+      "part_note": "piece 5 of verse 11, printed without a part number on the website"
     },
     {
-      "verse_number": "11",
+      "verse_number": "11-6",
       "text": "(6) Turmeric, madder, turpeth, small cardamom, black turpeth, sandal wood, clearing nut, shirish, chaste tree and Assyrian plum:-these ten are antidotes to poison. (16) Thus the six groups of decoctives are completed.",
       "section": "The Decad of Antidotes to Poison",
       "verse_start": 11,
       "verse_end": 11,
-      "verse_part": null,
+      "verse_part": 6,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "11",
+      "part_note": "piece 6 of verse 11, printed without a part number on the website"
     },
     {
-      "verse_number": "12",
+      "verse_number": "12-1",
       "text": "Cuscus grass, shali rice, shashtika rice, Ikshuvalika, sacrificial grass, small sacrificial grass, thatch grass, elephant grass, Itkata and ginger grass roots:-these ten are galactogogues (17).",
       "section": "The Decad of Galactogojues",
       "verse_start": 12,
       "verse_end": 12,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "12",
+      "part_note": "piece 1 of verse 12, printed without a part number on the website"
     },
     {
       "verse_number": "12-2",
@@ -478,14 +488,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "13",
+      "verse_number": "13-1",
       "text": "-(l) Grapes, liquorice, guduch, Meca, white yam, Kakoli, Kshira Kakoli; Jivaka, corkswallow wort and ticktrefoil:-these ten are adjuvants in oleation.(21).",
       "section": "The Decad Of Adjuvants In Oleation",
       "verse_start": 13,
       "verse_end": 13,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "13",
+      "part_note": "piece 1 of verse 13, printed without a part number on the website"
     },
     {
       "verse_number": "13-2",
@@ -508,14 +520,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "13-5",
+      "verse_number": "13-4",
       "text": "Grapes, white teak, sweet falsah, chebulic myrobalan, emblic myrobalan, beleric myrobalan; big jujube, jujube, wild jujube and Indian toothbrush:-these ten are adjuvants in purgation. (24)",
       "section": "The Decad Of Adjuvants In Purgation",
       "verse_start": 13,
       "verse_end": 13,
-      "verse_part": 5,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "13-5",
+      "part_note": "piece 4 of verse 13, printed as part 5 on the website"
     },
     {
       "verse_number": "13-5",
@@ -528,14 +542,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "13",
+      "verse_number": "13-6",
       "text": "(6) Indian groundsel, deodar, bael, emetic nut, dill, white hog's-weed, hog's weed, small caltrops, wind killer and Indian calosanthes:-these ten are adjuvants in unctuous enemata. (26).",
       "section": "The Decad of Adjuvants in Unctuous Enema",
       "verse_start": 13,
       "verse_end": 13,
-      "verse_part": null,
+      "verse_part": 6,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "13",
+      "part_note": "piece 6 of verse 13, printed without a part number on the website"
     },
     {
       "verse_number": "13-7",
@@ -548,24 +564,28 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "14",
+      "verse_number": "14-1",
       "text": "4 Young leaves of jambul and mango, pomello, big jujube, pomegranate, barly, liquorice, cuscus grass, earth and fried paddy:-these ten are anti-emetics. (28),",
       "section": "The Decad of Anti-Emetics",
       "verse_start": 14,
       "verse_end": 14,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "14",
+      "part_note": "piece 1 of verse 14, printed without a part number on the website"
     },
     {
-      "verse_number": "14",
+      "verse_number": "14-2",
       "text": "(2) Dry ginger, cretan prickly clover, nut-grass, trailing rungia, sandal wood, chiretta, guduch, fragrant sticky mallow, coriander and snake gourd:-these ten are adipsous agents. (29).",
       "section": "The Decad of Adipsous Agents",
       "verse_start": 14,
       "verse_end": 14,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "14",
+      "part_note": "piece 2 of verse 14, printed without a part number on the website"
     },
     {
       "verse_number": "14-3",
@@ -598,24 +618,28 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "15",
+      "verse_number": "15-3",
       "text": "(4) Red lotus, blue water-lily, nalin lotus, night-flowering lotus, fragrant white lotus, white lotus, centepetal lotus, liquorice, perfumed cherry and fulsee flowers:-these ten are urinary pigment restorers. (34).",
       "section": "The Decad of Urine Pigment Restorers",
       "verse_start": 15,
       "verse_end": 15,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "15",
+      "part_note": "piece 3 of verse 15, printed without a part number on the website"
     },
     {
-      "verse_number": "15-5",
+      "verse_number": "15-4",
       "text": "Vanda orchid, small caltrops, hog's weed, rough-chaff, Indian rockfoil, sacrificial grass, small sacrificial grass, thatch grass, elephant grass, prickly Itkata roots:-these ten are diuretics. (35).\nThus the five groups or decoctives are complete.",
       "section": "The Decad of Diuretics",
       "verse_start": 15,
       "verse_end": 15,
-      "verse_part": 5,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "15-5",
+      "part_note": "piece 4 of verse 15, printed as part 5 on the website"
     },
     {
       "verse_number": "16-1",
@@ -648,14 +672,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "16",
+      "verse_number": "16-4",
       "text": "(4) Indian sarsaparilla, sugar, patha, madder, grapes, tooth-brush tree, sweet falsah, chebulic myrobalans, emblic myrobalan and beleric myro-balan:-these ten are anti-febriles. (39)",
       "section": "The Decad of Anti-febriles",
       "verse_start": 16,
       "verse_end": 16,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "16",
+      "part_note": "piece 4 of verse 16, printed without a part number on the website"
     },
     {
       "verse_number": "16-5",
@@ -678,14 +704,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "17-3",
+      "verse_number": "17-2",
       "text": "Indian valerian, eagle wood, coriander, dry ginger, bishop's weed, sweet flag, yellow-berried night-shade, wind killer, indian calosanthes and long pepper:-these ten are calefacients.(42)",
       "section": "The Decad of Calefacients",
       "verse_start": 17,
       "verse_end": 17,
-      "verse_part": 3,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "17-3",
+      "part_note": "piece 2 of verse 17, printed as part 3 on the website"
     },
     {
       "verse_number": "17-3",
@@ -748,14 +776,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "18",
+      "verse_number": "18-4",
       "text": "(4) Aindri, Brahmi and white scutch grass, emblic myrobalan, guduch, chebulic myrobalan, kurroa, country mallow and prefumed cherry:-these ten are procreants. (49)",
       "section": "The Decad of Procreants",
       "verse_start": 18,
       "verse_end": 18,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18",
+      "part_note": "piece 4 of verse 18, printed without a part number on the website"
     },
     {
       "verse_number": "18-5",
@@ -798,14 +828,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "22",
+      "verse_number": "22-1",
       "text": "The worshipful Atreya replied to him \"O Agnivesha! the wise should not see things in that light. Though single, a thing may have many appellations owing to its diverse actions.",
       "section": "Five Hundred Decoctives in All",
       "verse_start": 22,
       "verse_end": 22,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "22",
+      "part_note": "piece 1 of verse 22, printed without a part number on the website"
     },
     {
       "verse_number": "22-2",

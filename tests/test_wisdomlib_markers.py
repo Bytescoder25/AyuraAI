@@ -100,3 +100,13 @@ def test_numbered_list_lines_inside_a_paragraph_stay():
 def test_sequence_after_a_garbled_half():
     # "65-651" is the website's garbled "65-65½": 66 is the next verse, not 652.
     assert labels("65-651. Bandage the wound.", "66 66½. When they are replaced") == ["65-651", "66-66½"]
+
+
+def test_bracketed_part_with_full_stop():
+    assert verses("67. Subjects.", "68 (1). These are the subjects that we instruct.")[1] == (
+        "68-1", "These are the subjects that we instruct.")
+
+
+def test_bracketed_list_without_full_stop_stays_text():
+    assert verses("123. The application.", "124-125 (1) White flowered lead-wort; (2) guduch")[1] == (
+        "124-125", "(1) White flowered lead-wort; (2) guduch")

@@ -5,7 +5,7 @@
   "chapter_number": 1,
   "chapter_title": "The Quest for Longevity (dirgha-jivita)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627511.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -571,24 +571,28 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "67",
+      "verse_number": "67-1",
       "text": "Substances are classified into three groups:-(1) some rectify the discordance of body-elements (2) some vitiate the body-elements, and (3) some are considered to be conducive to the maintenance of good health.",
       "section": "Drugs; their Potency and Source",
       "verse_start": 67,
       "verse_end": 67,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "67",
+      "part_note": "piece 1 of verse 67, printed without a part number on the website"
     },
     {
-      "verse_number": "67",
+      "verse_number": "67-2",
       "text": "Again, they are classified differently into three groups as animal, vegetable and mineral.",
       "section": "Drugs; their Potency and Source",
       "verse_start": 67,
       "verse_end": 67,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "67",
+      "part_note": "piece 2 of verse 67, printed without a part number on the website"
     },
     {
       "verse_number": "68-69",

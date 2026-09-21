@@ -5,7 +5,7 @@
   "chapter_number": 25,
   "chapter_title": "The Origin of Man and Disease (Purusha-samjnaka)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627535.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -320,14 +320,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "32",
+      "verse_number": "32-2",
       "text": "We ask because we find that the articles of diet that are described as wholesome, as also those that are described as unwholesome tend to produce opposite results by variation in regard to quantity, season, mode of preparation, habitat, constitution, the predominant humor and person.\"",
       "section": "Atreya's decision",
       "verse_start": 32,
       "verse_end": 32,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "32",
+      "part_note": "piece 2 of verse 32, printed without a part number on the website"
     },
     {
       "verse_number": "33",
@@ -370,14 +372,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "35",
+      "verse_number": "35-3",
       "text": "As regards the variations in the rule concerning diet, we shall explain them with reference both to the 'General' and to the 'Particular.'",
       "section": "Atreya's decision",
       "verse_start": 35,
       "verse_end": 35,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "35",
+      "part_note": "piece 3 of verse 35, printed without a part number on the website"
     },
     {
       "verse_number": "36-1",
@@ -390,14 +394,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "36",
+      "verse_number": "36-2",
       "text": "It is twenty-fold in respect of properties, viz., heavy, light, cold, hot, unctuous, dry, slow, acute, stable, fluid, soft, hard clear, viscid, refined,, smooth, rough, subtle, gross, dense and liquid. It is of countless variety by reason of the diversity of its ingredients, their combinations and methods of preparation.",
       "section": "The Classification of food",
       "verse_start": 36,
       "verse_end": 36,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "36",
+      "part_note": "piece 2 of verse 36, printed without a part number on the website"
     },
     {
       "verse_number": "37",
@@ -500,14 +506,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "40",
+      "verse_number": "40-7",
       "text": "the Himalayas are the foremost among the habitats of medicinal Herbs; Soma among herbs; an arid country among sanatoria; a wet country among insalubrious regions; obedience to the physician's direction among the virtues of a patient; the physician among the factors of therapeutics, the disbelievers among those who are to be avoided; yielding to temptation among those that cause mortification; the disobedience of the patient among fatal prognostic symptoms; zest for life among attributes of health; an assemblage of physicians among those that help to resolve doubts; practical skill among the qualities of a physician; applied scientific knowledge in pharmacology; reason supported by scripture among the means of knowledge; a sense of propriety among the results accruing from a knowledge of time; indolence among the causes of procrastination; practical work and observation among those that dispel doubts; incompetence among the causes of fear; clinical discussions among those that help to broaden one's understanding; the teacher among those who help one in the acquisition of learning; the Science of Life among those that deserve to be practised; a misunderstanding among those that are injurious; and the renunciation of all things among those that give happiness.\nHere are verses again-",
       "section": "The List of the Foremost among Things",
       "verse_start": 40,
       "verse_end": 40,
-      "verse_part": null,
+      "verse_part": 7,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "40",
+      "part_note": "piece 7 of verse 40, printed without a part number on the website"
     },
     {
       "verse_number": "41",
@@ -590,14 +598,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "48",
+      "verse_number": "48-2",
       "text": "Now, we desire to listen to an unexceptionable description of spirituous beverages given by your reverence in not too brief a manner.\"",
       "section": "The Advantages of Posology etc.",
       "verse_start": 48,
       "verse_end": 48,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "48",
+      "part_note": "piece 2 of verse 48, printed without a part number on the website"
     },
     {
       "verse_number": "49-1",
@@ -650,64 +660,76 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "49-8",
+      "verse_number": "49-6",
       "text": "Sugar-cane, big sugar-cane, Ikshuvalika [ikṣuvālika] and white sugar-cane are the four plants from whose stems; stem-wines are manufactured.",
+      "section": "The Various Pharmaceutical Methods of Preparing 'Wine'",
+      "verse_start": 49,
+      "verse_end": 49,
+      "verse_part": 6,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "49-8",
+      "part_note": "piece 6 of verse 49, printed as part 8 on the website"
+    },
+    {
+      "verse_number": "49-7",
+      "text": "Wild snake gourd and palmyra palm are the two plants from whose leaves leaf-wines are manufactured.",
+      "section": "The Various Pharmaceutical Methods of Preparing 'Wine'",
+      "verse_start": 49,
+      "verse_end": 49,
+      "verse_part": 7,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "49-9",
+      "part_note": "piece 7 of verse 49, printed as part 9 on the website"
+    },
+    {
+      "verse_number": "49-8",
+      "text": "Tilvaka, lodh, cherry and pathani lodh are the four plants from whose barks, bark-wines are manufactured. Sugar is the only thing from which sugar-wine is manufactured.",
       "section": "The Various Pharmaceutical Methods of Preparing 'Wine'",
       "verse_start": 49,
       "verse_end": 49,
       "verse_part": 8,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "49-10",
+      "part_note": "piece 8 of verse 49, printed as part 10 on the website"
     },
     {
       "verse_number": "49-9",
-      "text": "Wild snake gourd and palmyra palm are the two plants from whose leaves leaf-wines are manufactured.",
+      "text": "The eighty-four varieties here mentioned are all produced severally from the different fermentable ingredients unmixed with each other.",
       "section": "The Various Pharmaceutical Methods of Preparing 'Wine'",
       "verse_start": 49,
       "verse_end": 49,
       "verse_part": 9,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "49-11",
+      "part_note": "piece 9 of verse 49, printed as part 11 on the website"
     },
     {
       "verse_number": "49-10",
-      "text": "Tilvaka, lodh, cherry and pathani lodh are the four plants from whose barks, bark-wines are manufactured. Sugar is the only thing from which sugar-wine is manufactured.",
+      "text": "All these fermented wines are so called because they are obtained by fermentation. Unlimited are the combinations and permutations of which these ingredients are capable and likewise they admit of diverse methods of preparation.",
       "section": "The Various Pharmaceutical Methods of Preparing 'Wine'",
       "verse_start": 49,
       "verse_end": 49,
       "verse_part": 10,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "49-12",
+      "part_note": "piece 10 of verse 49, printed as part 12 on the website"
     },
     {
       "verse_number": "49-11",
-      "text": "The eighty-four varieties here mentioned are all produced severally from the different fermentable ingredients unmixed with each other.",
+      "text": "Agreeably to their nature and by virtue of the modification resulting from combination and preparation, the wines manifest specific properties. And combination, preparation, time place, and mode of preservation, dose etc., are prescribed in relation to particular wines in view of particular desired results.\nHere is a verse again-",
       "section": "The Various Pharmaceutical Methods of Preparing 'Wine'",
       "verse_start": 49,
       "verse_end": 49,
       "verse_part": 11,
       "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "49-12",
-      "text": "All these fermented wines are so called because they are obtained by fermentation. Unlimited are the combinations and permutations of which these ingredients are capable and likewise they admit of diverse methods of preparation.",
-      "section": "The Various Pharmaceutical Methods of Preparing 'Wine'",
-      "verse_start": 49,
-      "verse_end": 49,
-      "verse_part": 12,
-      "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "49",
-      "text": "Agreeably to their nature and by virtue of the modification resulting from combination and preparation, the wines manifest specific properties. And combination, preparation, time place, and mode of preservation, dose etc., are prescribed in relation to particular wines in view of particular desired results.\nHere is a verse again-",
-      "section": "The Various Pharmaceutical Methods of Preparing 'Wine'",
-      "verse_start": 49,
-      "verse_end": 49,
-      "verse_part": null,
-      "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "49",
+      "part_note": "piece 11 of verse 49, printed without a part number on the website"
     },
     {
       "verse_number": "50",

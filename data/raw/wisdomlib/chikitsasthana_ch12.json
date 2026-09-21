@@ -5,7 +5,7 @@
   "chapter_number": 12,
   "chapter_title": "The therapeutics of Pectoral Edema (shvayathu-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083041.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -68,14 +68,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "7",
+      "verse_number": "7-2",
       "text": "The endogenous type of edema is of three kinds, affecting either the entire body, or half the body or only one limb or region of the body.",
       "section": "Etiology",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "7",
+      "part_note": "piece 2 of verse 7, printed without a part number on the website"
     },
     {
       "verse_number": "8",
@@ -108,14 +110,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "10",
+      "verse_number": "10-2",
       "text": "All kinds of edema [shvayathu] are due to humoral tridiscordance. Each is named after the predominant humor and symptoms in that tridiscordance, and the line of treatment is to be decided according to its classification.",
       "section": "Etiology",
       "verse_start": 10,
       "verse_end": 10,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "10",
+      "part_note": "piece 2 of verse 10, printed without a part number on the website"
     },
     {
       "verse_number": "11",

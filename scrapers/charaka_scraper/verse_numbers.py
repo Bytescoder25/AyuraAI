@@ -20,6 +20,13 @@ Some labels are wrong on the website itself. Three passes deal with them:
 3. Repair single outliers: one number that does not fit between its
    neighbours while the neighbours agree with each other ("49, 41, 42" —
    the 49 is the typo). Only that one label is changed.
+4. Number the parts of a verse printed in pieces. The website numbers most
+   pieces but prints the last one bare ("50-1", "50"), sometimes the first
+   ("9", "9-2"), sometimes none ("68", "68"), and now and then twice ("13-5",
+   "13-5"). Where the pieces do not count up by one, they are numbered in page
+   order, so "50-1", "50" reads "50-1", "50-2" and "68", "68" reads "68-1",
+   "68-2"; numbering that already counts up ("84-20", "84-21") is kept. The
+   website's label stays in ``source_label`` with a ``part_note``.
 
 Anything still out of order afterwards cannot be settled from this source
 alone and is marked ``verse_uncertain``. Every change keeps the website's
@@ -222,6 +229,64 @@ def normalise_labels(verses: list[dict]) -> None:
     """Add verse_start / verse_end / verse_part / is_colophon, in place."""
     _read_labels(verses)
     _mark_and_repair(verses)
+    number_parts(verses)
+
+
+_FRACTION_RE = re.compile(r"[½¼¾]")
+
+
+def number_parts(verses: list[dict]) -> None:
+    """Pass 4: make consecutive pieces of one verse count up by one, in page order."""
+    def single(verse):
+        label = verse.get("source_label") or verse.get("verse_number") or ""
+        return (not verse.get("is_colophon") and verse.get("verse_start") is not None
+                and verse["verse_start"] == verse["verse_end"] and not _FRACTION_RE.search(label))
+
+    runs, run = [], []
+    for verse in verses:
+        if run and single(verse) and verse["verse_start"] == run[-1]["verse_start"]:
+            run.append(verse)
+            continue
+        runs.append(run)
+        run = [verse] if single(verse) else []
+    runs.append(run)
+
+    for run in runs:
+        if len(run) < 2:
+            continue
+        # Keep the website's numbering where it counts up; the first piece
+        # takes one less than the second when it is bare or out of line
+        # ("9", "9-2"; "18-11", "18-2"), every later piece one more than the last.
+        second = run[1]["verse_part"]
+        first = run[0]["verse_part"]
+        if first is None or (second is not None and first >= second):
+            first = second - 1 if second and second > 1 else 1
+        expected = [first]
+        for verse in run[1:]:
+            given = verse["verse_part"]
+            expected.append(given if given is not None and given == expected[-1] + 1 else expected[-1] + 1)
+        for part, verse in zip(expected, run):
+            if verse["verse_part"] == part:
+                continue
+            verse.setdefault("source_label", verse.get("verse_number"))
+            verse["part_note"] = (
+                f"piece {part} of verse {verse['verse_start']}, printed "
+                + (f"as part {verse['verse_part']}" if verse["verse_part"] else "without a part number")
+                + " on the website"
+            )
+            verse["verse_part"] = part
+            verse["verse_number"] = f"{verse['verse_start']}-{part}"
+
+
+def _continues_parts(parsed: dict, label: str, previous: dict | None) -> bool:
+    """Is "3-3" after "3-2" verse 3 part 3 (not the range 3..3), "3-4" part 4?"""
+    numbers = _numbers(label)
+    return (
+        previous is not None and len(numbers) == 2 and parsed["verse_part"] is None
+        and previous.get("verse_part") is not None
+        and previous["verse_start"] == previous["verse_end"] == numbers[0]
+        and numbers[1] == previous["verse_part"] + 1
+    )
 
 
 def _read_labels(verses: list[dict]) -> None:
@@ -236,6 +301,9 @@ def _read_labels(verses: list[dict]) -> None:
             prev_numbers[0] if prev_numbers else None,
             next_numbers[0] if next_numbers else None,
         )
+        if _continues_parts(parsed, labels[index], verses[index - 1] if index else None):
+            first, part = _numbers(labels[index])
+            parsed = {"verse_start": first, "verse_end": first, "verse_part": part, "note": None}
         verse["verse_start"] = parsed["verse_start"]
         verse["verse_end"] = parsed["verse_end"]
         verse["verse_part"] = parsed["verse_part"]

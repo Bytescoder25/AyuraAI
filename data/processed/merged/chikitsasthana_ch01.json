@@ -60,7 +60,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "passages": [
     {
       "passage_id": "chikitsasthana_ch01_p1_v001-002",
@@ -729,32 +729,61 @@
       "word_count": 16
     },
     {
-      "passage_id": "chikitsasthana_ch01_p2_v003-006",
+      "passage_id": "chikitsasthana_ch01_p2_v003-003",
       "pada": 2,
       "verse_start": 3,
-      "verse_end": 6,
-      "verse_label": "3-6",
+      "verse_end": 3,
+      "verse_label": "3",
       "section": "Benefits of Rasayana and effects of domestic food and lifestyle",
-      "sanskrit": "प्राणकामाःशुश्रूषध्वमिदमुच्यमानममृतमिवापरमदितिसुतहितकरमचिन्त्याद्भुतप्रभावमायुष्यमारोग्यकरं वयसः स्थापनं निद्रातन्द्राश्रमक्लमालस्यदौर्बल्यापहरमनिलकफपित्तसाम्यकरंस्थैर्यकरमबद्धमांसहरमन्तरग्निसन्धुक्षणं प्रभावर्णस्वरोत्तमकरं रसायनविधानम्। अनेन च्यवनादयो महर्षयः पुनर्युवत्वमापुर्नारीणां चेष्टतमा बभूवुः, स्थिरसमसुविभक्तमांसाः, सुसंहतस्थिरशरीराः, सुप्रसन्नबलवर्णेन्द्रियाः, सर्वत्राप्रतिहतपराक्रमाः, क्लेशसहाश्च। सर्वे शरीरदोषा भवन्ति ग्राम्याहारादम्ललवणकटुकक्षारशुष्कशाकमांसतिलपललपिष्टान्नभोजिनांविरूढनवशूकशमीधान्यविरुद्धासात्म्यरूक्षक्षाराभिष्यन्दिभोजिनांक्लिन्नगुरुपूतिपर्युषितभोजिनां विषमाध्यशनप्रायाणां दिवास्वप्नस्त्रीमद्यनित्यानांविषमातिमात्रव्यायामसङ्क्षोभितशरीराणांभयक्रोधशोकलोभमोहायासबहुलानाम्; अतोनिमित्तं हि शिथिलीभवन्ति मांसानि, विमुच्यन्ते सन्धयः, विदह्यते रक्तं, विष्यन्दते चानल्पं मेदः, नसन्धीयतेऽस्थिषुमज्जा, शुक्रं न प्रवर्तते, क्षयमुपैत्योजः; स एवम्भूतो ग्लायति, सीदति, निद्रातन्द्रालस्यसमन्वितो निरुत्साहः श्वसिति, असमर्थश्चेष्टानां शारीरमानसीनां, नष्टस्मृतिबुद्धिच्छायो रोगाणामधिष्ठानभूतो न सर्वमायुरवाप्नोति। तस्मादेतान् दोषानवेक्षमाणः सर्वान् यथोक्तानहितानपास्याहारविहारान् रसायनानि प्रयोक्तुमर्हतीत्युक्त्वा भगवान् पुनर्वसुरात्रेय उवाच-॥३॥\nआमलकानां सुभूमिजानांकालजानामनुपहतगन्धवर्णरसानामापूर्णरसप्रमाणवीर्याणां स्वरसेन पुनर्नवाकल्कपादसम्प्रयुक्तेन सर्पिषः साधयेदाढकम्, अतः परं विदारीस्वरसेन जीवन्तीकल्कसम्प्रयुक्तेन, अतः परं चतुर्गुणेन पयसा बलातिबलाकषायेण शतावरीकल्कसंयुक्तेन; अनेन क्रमेणैकैकं शतपाकं सहस्रपाकं वा शर्कराक्षौद्रचतुर्भागसम्प्रयुक्तं सौवर्णे राजते मार्तिके वा शुचौ दृढे घृतभाविते कुम्भे स्थापयेत्; तद्यथोक्तेन विधिना यथाग्नि प्रातः प्रातः प्रयोजयेत्, जीर्णे च क्षीरसर्पिर्भ्यांशालिषष्टिकमश्नीयात्। अस्य प्रयोगाद्वर्षशतं वयोऽजरं तिष्ठति, श्रुतमवतिष्ठते, सर्वामयाः प्रशाम्यन्ति, अप्रतिहतगतिः स्त्रीषु, अपत्यवान् भवतीति॥४॥\nभवतश्चात्र-\nबृहच्छरीरं गिरिसारसारं स्थिरेन्द्रियं चातिबलेन्द्रियं च।\nअधृष्यमन्यैरतिकान्तरूपं प्रशस्तिपूजासुखचित्तभाक् च॥५॥\nबलं महद्वर्णविशुद्धिरग्र्या स्वरो घनौघस्तनितानुकारी।\nभवत्यपत्यं विपुलं स्थिरं च समश्नतो योगमिमं नरस्य॥६॥\n(इत्यामलकघृतम्)।",
-      "transliteration": "Prāṇakāmāḥśuśrūṣadhvamidamucyamānamamr̥tamivāparamaditisutahitakaramacintyādbhutaprabhāvamāyuṣyamārōgyakaraṁ vayasaḥ sthāpanaṁ nidrātandrāśramaklamālasyadaurbalyāpaharamanilakaphapittasāmyakaraṁ\nsthairyakaramabaddhamāṁsaharamantaragnisandhukṣaṇaṁprabhāvarṇasvarōttamakaraṁ rasāyanavidhānam। anēna cyavanādayō maharṣayaḥ punaryuvatvamāpurnārīṇāṁ cēṣṭatamā babhūvuḥ, sthirasamasuvibhaktamāṁsāḥ, susaṁhatasthiraśarīrāḥ, suprasannabalavarṇēndriyāḥ, sarvatrāpratihataparākramāḥ, klēśasahāśca। sarvē śarīradōṣā bhavanti grāmyāhārādamlalavaṇakaṭukakṣāraśuṣkaśākamāṁsatilapalalapiṣṭānnabhōjināṁvirūḍhanavaśūkaśamīdhānyaviruddhāsātmyarūkṣakṣārābhiṣyandibhōjināṁ klinnagurupūtiparyuṣitabhōjināṁ viṣamādhyaśanaprāyāṇāṁ divāsvapnastrīmadyanityānāṁviṣamātimātravyāyāmasaṅkṣōbhitaśarīrāṇāṁ bhayakrōdhaśōkalōbhamōhāyāsabahulānām; atōnimittaṁ hi śithilībhavanti māṁsāni, vimucyantē sandhayaḥ, vidahyatē raktaṁ, viṣyandatē cānalpaṁ mēdaḥ, na sandhīyatē'sthiṣu majjā, śukraṁ na pravartatē, kṣayamupaityōjaḥ; sa ēvambhūtō glāyati, sīdati, nidrātandrālasyasamanvitō nirutsāhaḥ śvasiti, asamarthaścēṣṭānāṁ śārīramānasīnāṁ, naṣṭasmr̥tibuddhicchāyō rōgāṇāmadhiṣṭhānabhūtō na sarvamāyuravāpnōti। tasmādētān dōṣānavēkṣamāṇaḥ sarvān yathōktānahitānapāsyāhāravihārān rasāyanāni prayōktumarhatītyuktvā bhagavān punarvasurātrēya uvāca-॥3॥\nāmalakānāṁ subhūmijānāṁ kālajānāmanupahatagandhavarṇarasānāmāpūrṇarasapramāṇavīryāṇāṁsvarasēna punarnavākalkapādasamprayuktēna sarpiṣaḥ sādhayēdāḍhakam, ataḥ paraṁ vidārīsvarasēna jīvantīkalkasamprayuktēna, ataḥ paraṁ caturguṇēna payasā balātibalākaṣāyēṇa śatāvarīkalkasaṁyuktēna; anēna kramēṇaikaikaṁ śatapākaṁ sahasrapākaṁ vā śarkarākṣaudracaturbhāgasamprayuktaṁ sauvarṇē rājatē mārtikē vā śucau dr̥ḍhē ghr̥tabhāvitē kumbhē sthāpayēt; tadyathōktēna vidhinā yathāgni prātaḥ prātaḥ prayōjayēt, jīrṇē ca kṣīrasarpirbhyāṁ śāliṣaṣṭikamaśnīyāt। asya prayōgādvarṣaśataṁ vayō'jaraṁ tiṣṭhati, śrutamavatiṣṭhatē, sarvāmayāḥ praśāmyanti, apratihatagatiḥ strīṣu, apatyavān bhavatīti॥4॥\nbhavataścātra-\nbr̥haccharīraṁ girisārasāraṁ sthirēndriyaṁ cātibalēndriyaṁ ca।\nadhr̥ṣyamanyairatikāntarūpaṁ praśastipūjāsukhacittabhāk ca॥5॥\nbalaṁ mahadvarṇaviśuddhiragryā svarō ghanaughastanitānukārī।\nbhavatyapatyaṁ vipulaṁ sthiraṁ ca samaśnatō yōgamimaṁ narasya॥6॥\n(ityāmalakaghr̥tam)।",
+      "sanskrit": "प्राणकामाःशुश्रूषध्वमिदमुच्यमानममृतमिवापरमदितिसुतहितकरमचिन्त्याद्भुतप्रभावमायुष्यमारोग्यकरं वयसः स्थापनं निद्रातन्द्राश्रमक्लमालस्यदौर्बल्यापहरमनिलकफपित्तसाम्यकरंस्थैर्यकरमबद्धमांसहरमन्तरग्निसन्धुक्षणं प्रभावर्णस्वरोत्तमकरं रसायनविधानम्। अनेन च्यवनादयो महर्षयः पुनर्युवत्वमापुर्नारीणां चेष्टतमा बभूवुः, स्थिरसमसुविभक्तमांसाः, सुसंहतस्थिरशरीराः, सुप्रसन्नबलवर्णेन्द्रियाः, सर्वत्राप्रतिहतपराक्रमाः, क्लेशसहाश्च। सर्वे शरीरदोषा भवन्ति ग्राम्याहारादम्ललवणकटुकक्षारशुष्कशाकमांसतिलपललपिष्टान्नभोजिनांविरूढनवशूकशमीधान्यविरुद्धासात्म्यरूक्षक्षाराभिष्यन्दिभोजिनांक्लिन्नगुरुपूतिपर्युषितभोजिनां विषमाध्यशनप्रायाणां दिवास्वप्नस्त्रीमद्यनित्यानांविषमातिमात्रव्यायामसङ्क्षोभितशरीराणांभयक्रोधशोकलोभमोहायासबहुलानाम्; अतोनिमित्तं हि शिथिलीभवन्ति मांसानि, विमुच्यन्ते सन्धयः, विदह्यते रक्तं, विष्यन्दते चानल्पं मेदः, नसन्धीयतेऽस्थिषुमज्जा, शुक्रं न प्रवर्तते, क्षयमुपैत्योजः; स एवम्भूतो ग्लायति, सीदति, निद्रातन्द्रालस्यसमन्वितो निरुत्साहः श्वसिति, असमर्थश्चेष्टानां शारीरमानसीनां, नष्टस्मृतिबुद्धिच्छायो रोगाणामधिष्ठानभूतो न सर्वमायुरवाप्नोति। तस्मादेतान् दोषानवेक्षमाणः सर्वान् यथोक्तानहितानपास्याहारविहारान् रसायनानि प्रयोक्तुमर्हतीत्युक्त्वा भगवान् पुनर्वसुरात्रेय उवाच-॥३॥",
+      "transliteration": "Prāṇakāmāḥśuśrūṣadhvamidamucyamānamamr̥tamivāparamaditisutahitakaramacintyādbhutaprabhāvamāyuṣyamārōgyakaraṁ vayasaḥ sthāpanaṁ nidrātandrāśramaklamālasyadaurbalyāpaharamanilakaphapittasāmyakaraṁ\nsthairyakaramabaddhamāṁsaharamantaragnisandhukṣaṇaṁprabhāvarṇasvarōttamakaraṁ rasāyanavidhānam। anēna cyavanādayō maharṣayaḥ punaryuvatvamāpurnārīṇāṁ cēṣṭatamā babhūvuḥ, sthirasamasuvibhaktamāṁsāḥ, susaṁhatasthiraśarīrāḥ, suprasannabalavarṇēndriyāḥ, sarvatrāpratihataparākramāḥ, klēśasahāśca। sarvē śarīradōṣā bhavanti grāmyāhārādamlalavaṇakaṭukakṣāraśuṣkaśākamāṁsatilapalalapiṣṭānnabhōjināṁvirūḍhanavaśūkaśamīdhānyaviruddhāsātmyarūkṣakṣārābhiṣyandibhōjināṁ klinnagurupūtiparyuṣitabhōjināṁ viṣamādhyaśanaprāyāṇāṁ divāsvapnastrīmadyanityānāṁviṣamātimātravyāyāmasaṅkṣōbhitaśarīrāṇāṁ bhayakrōdhaśōkalōbhamōhāyāsabahulānām; atōnimittaṁ hi śithilībhavanti māṁsāni, vimucyantē sandhayaḥ, vidahyatē raktaṁ, viṣyandatē cānalpaṁ mēdaḥ, na sandhīyatē'sthiṣu majjā, śukraṁ na pravartatē, kṣayamupaityōjaḥ; sa ēvambhūtō glāyati, sīdati, nidrātandrālasyasamanvitō nirutsāhaḥ śvasiti, asamarthaścēṣṭānāṁ śārīramānasīnāṁ, naṣṭasmr̥tibuddhicchāyō rōgāṇāmadhiṣṭhānabhūtō na sarvamāyuravāpnōti। tasmādētān dōṣānavēkṣamāṇaḥ sarvān yathōktānahitānapāsyāhāravihārān rasāyanāni prayōktumarhatītyuktvā bhagavān punarvasurātrēya uvāca-॥3॥",
       "transliteration_generated": false,
-      "english": "Oh desirous of vital breath! Listen to me explaining the procedure of Rasayana therapy which is like another nectar, acceptable for the gods, having incomprehensible miraculous effects, prolongs life span, provides health, sustains age, relieves excessive sleep, drowsiness, exertion, exhaustion, lassitude and emaciation, restores tridoshika balance, brings stability, alleviates laxity of muscles, kindles internal fire and imparts excellent luster, complexion and voice. By using this, the great sages like Chyavana and others. regained youthful age and became charming for the women, they also attained firm, even and well divided muscles, compact and stable physique, blossomed strength, complexion and sense, uninterrupted prowess and endurance. All morbidity arise due to domestic food in those eating sour, saline, pungent, alkaline, dried vegetables, meat, sesame, sesame paste and preparation of (rice) flour, germinated or fresh, awned or leguminous cereals, incompatible, unsuitable, rough, alkaline and channel blocking substances, decomposed, heavy, putrefied, and staled food items, indulging in irregular diet or eating while the previous food is undigested, day sleep, women and wine, performing irregular and excessive physical exercise causing agitation in the body, affected with fear, anger, grief, greed, confusion and exhaustion. Because of this the muscles get laxed, joints get loosened, blood gets burnt, fat becomes abundant and liquefied, marrow does not mature in bones, semen does not manifest and ojas deteriorates. Thus, the person subdued with malaise, depression, sleep, drowsiness, lassitude, lack of enthusiasm, dyspnea, incapability in physical and mental activities, loss of memory, intellect and luster, becomes resort of illness and thus does not enjoy the normal life span. Hence looking to these defects, one should abstain from all the said unwholesome diet and activities so that he becomes fit for using the Rasayana treatment- saying this Lord Punarvasu Atreya further added.\n\nTwo kg 560 gms of ghee should be cooked with juice of amalaka fruit grown in a good soil and time, possessing unaffected smell, color and taste, which are mature with taste, size and potency, along with one fourth quantity of punarnava. There after the process should be repeated with the juice of vidari, along with the paste of jeevanti, thereafter with the four times the quantity of milk and decoction of bala and atibala along with the paste of shatavari. In this way the ghee should be cooked with each method hundred or thousand times. The prepared ghee should be added with one forth quantity of sugar and honey and be kept in a pitcher- golden, silver or earthen- which is clean, strong and lubricated with ghee. This should be used regularly by the said method every morning according to one's digestive capacity. When the drug is digested, diet of shali and shashtika rice along with milk and ghee should be taken. By consumption of this preparation life span stands for hundred years devoid of old age, optimum cognitive ability is retained, all diseases are alleviated, one attains uninterrupted sexual vigor in women and is also blessed with pregnancy and progeny.\nHere are the verses-\nIf the person uses this preparation properly he attains big body, compactness like essence of mountains, firm and strong sense organs, invincibility, charming look, popularity, respect, happiness and intellect. Moreover, by this strength he becomes great, complexion gets excellently purified, voice becomes like imitating the rumbling of dense thunder clouds, and the person is blessed with a large and stable progeny.",
+      "english": "Oh desirous of vital breath! Listen to me explaining the procedure of Rasayana therapy which is like another nectar, acceptable for the gods, having incomprehensible miraculous effects, prolongs life span, provides health, sustains age, relieves excessive sleep, drowsiness, exertion, exhaustion, lassitude and emaciation, restores tridoshika balance, brings stability, alleviates laxity of muscles, kindles internal fire and imparts excellent luster, complexion and voice. By using this, the great sages like Chyavana and others. regained youthful age and became charming for the women, they also attained firm, even and well divided muscles, compact and stable physique, blossomed strength, complexion and sense, uninterrupted prowess and endurance. All morbidity arise due to domestic food in those eating sour, saline, pungent, alkaline, dried vegetables, meat, sesame, sesame paste and preparation of (rice) flour, germinated or fresh, awned or leguminous cereals, incompatible, unsuitable, rough, alkaline and channel blocking substances, decomposed, heavy, putrefied, and staled food items, indulging in irregular diet or eating while the previous food is undigested, day sleep, women and wine, performing irregular and excessive physical exercise causing agitation in the body, affected with fear, anger, grief, greed, confusion and exhaustion. Because of this the muscles get laxed, joints get loosened, blood gets burnt, fat becomes abundant and liquefied, marrow does not mature in bones, semen does not manifest and ojas deteriorates. Thus, the person subdued with malaise, depression, sleep, drowsiness, lassitude, lack of enthusiasm, dyspnea, incapability in physical and mental activities, loss of memory, intellect and luster, becomes resort of illness and thus does not enjoy the normal life span. Hence looking to these defects, one should abstain from all the said unwholesome diet and activities so that he becomes fit for using the Rasayana treatment- saying this Lord Punarvasu Atreya further added.",
       "english_source": "carakaonline",
-      "english_alt": "O, Ye, lovers of life [prana-kama]! listen to the ensuing exposition of vitalization which is like the very ambrosia-the blessing enjoyed by the sons of Aditi (the mother of gods). Vitalization is possessed of inconceivable and wonderful possibilities, being promotive of longevity and health, preservative of youth, dispersive of somnolence, torpor, fatigue, exhaustion, indolence and weakness; restorative of the balance of the Vata, Kapha aud Pitta; stabilizing; curative of flabbiness of the flesh; stimulative of the internal gastric fire and promotive of lustre, complexion and voice.\n\nBy recourse to this vitalization, the great sages, such as Cyavana and others regained their youth, became most attractive to women, acquired compact, even and well-proportioned limbs, as also well-knit compact frames, unblemished strength. complexion and sense-faculties irresistible power in even thing and the capacity to bear all hardships.\n\nAll ills of the body arise from addiction to an urban dietary, manifesting as they do in persons of the following description: consumers of sour, salt, pungent and alkaline articles dried vegetables, flesh, til, til paste and pastries; eaters of grains and pulses that have either begun to sprout or are very new or of other foods that are either disagreeable, non-homologous, dry, alkaline and deliquescent; partakers of softened^ heavy, putrid or stale foods, of meals at irregular times or in irregular quantities or too frequently i.e., over a stomach that has not yet recovered from the last meal; addicts to day-sleeping, sex-pleasures and wine-bibbing, persons whose bodies have been strained by faulty or inordinate indulgence in exercise; and victims to fear, anger, grief, greed, infatuation and over-work.\n\nIt is on account of such practices that the muscles become flabby, the joints become loose, the blood becomes decomposed, the fat gets extremely liquefied, the marrow does not drug to the bone, the semen is not secreted in sufficient quantity and the vital essence becomes depleted. As the result of this, one becomes exh lusted, languid, and a victim to sleepiness, torpor and sluggishness; he gets dispirited and breathes hard. Such a man, rendered incapable of any bodily or mental labor, deprived of memory, intelligence and body-lustre, and turned into a home of diseases, fails to enjoy his full measure of life.\n3 Therefore, having regard to such ills, one should, giving up the above mentioned unwholesome diet and regimen of life, avail oneself of vitalizing processes. Having observed thus, the worshipful Punarvasu Atreya spoke again and said-\n\nFirst cook in 256 tolas of ghee four times its quantity of the expressed juice of emblic myrobalans which are grown on a good soil, matured in the proper season, unimpared in respect of smell, color and taste aud endued with fulness of juice, size and potency, along with the paste of hog's weed of one fourth part of the expressed juice of the emblic myrobalans. Then re-cook the whole thing in the expressed juice of white yam and the paste of cork swallow wort. Once again re-cook the whole with four times as much of milk and the decoction of heart-leaved sida and common mallow, together with the paste of climbing asparagus. In this manner, the concoction should be cooked a hundred times over or even a thousand times. It should then be mixed with sugar and honey of one fourth its quantity and the whole placed in a vessel, either of gold, silver or clay, clean and strong and lined with ghee. This preparation should be taken every morning according to the capacity of digestion and in conformity with the rules laid down earlier. After the dose has been fully digested, a meal of cooked Shali or Shashtika rice should be eaten supplemented by milk and ghee.\n\nBy the use of this vitalizer, one remains young for a hundred years, recollects all that one has heard, gets cured of all maladies, acquires unimpaired sex-vigor and becomes a parent of many children.\nHere are two verses again-\n\nThe man who partakes of this vitalizing elixir will acquire a mighty frame hard as adamant and imbued with sense-faculties that are unwavering and are possessed of great energy, invincibility, great comeliness of form and the gifts of honor, worship and happiness of mind. He will also acquire great strength, purity of complexion, a voice like the thunder of massed rain-clouds, and numerous and enduring progeny. Thus has been described the Emblic Myrobalan Ghee",
+      "english_alt": "O, Ye, lovers of life [prana-kama]! listen to the ensuing exposition of vitalization which is like the very ambrosia-the blessing enjoyed by the sons of Aditi (the mother of gods). Vitalization is possessed of inconceivable and wonderful possibilities, being promotive of longevity and health, preservative of youth, dispersive of somnolence, torpor, fatigue, exhaustion, indolence and weakness; restorative of the balance of the Vata, Kapha aud Pitta; stabilizing; curative of flabbiness of the flesh; stimulative of the internal gastric fire and promotive of lustre, complexion and voice.\n\nBy recourse to this vitalization, the great sages, such as Cyavana and others regained their youth, became most attractive to women, acquired compact, even and well-proportioned limbs, as also well-knit compact frames, unblemished strength. complexion and sense-faculties irresistible power in even thing and the capacity to bear all hardships.\n\nAll ills of the body arise from addiction to an urban dietary, manifesting as they do in persons of the following description: consumers of sour, salt, pungent and alkaline articles dried vegetables, flesh, til, til paste and pastries; eaters of grains and pulses that have either begun to sprout or are very new or of other foods that are either disagreeable, non-homologous, dry, alkaline and deliquescent; partakers of softened^ heavy, putrid or stale foods, of meals at irregular times or in irregular quantities or too frequently i.e., over a stomach that has not yet recovered from the last meal; addicts to day-sleeping, sex-pleasures and wine-bibbing, persons whose bodies have been strained by faulty or inordinate indulgence in exercise; and victims to fear, anger, grief, greed, infatuation and over-work.\n\nIt is on account of such practices that the muscles become flabby, the joints become loose, the blood becomes decomposed, the fat gets extremely liquefied, the marrow does not drug to the bone, the semen is not secreted in sufficient quantity and the vital essence becomes depleted. As the result of this, one becomes exh lusted, languid, and a victim to sleepiness, torpor and sluggishness; he gets dispirited and breathes hard. Such a man, rendered incapable of any bodily or mental labor, deprived of memory, intelligence and body-lustre, and turned into a home of diseases, fails to enjoy his full measure of life.\n3 Therefore, having regard to such ills, one should, giving up the above mentioned unwholesome diet and regimen of life, avail oneself of vitalizing processes. Having observed thus, the worshipful Punarvasu Atreya spoke again and said-",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
         "carakaonline": [
-          "3",
-          "4-6"
+          "3"
         ],
         "wisdomlib": [
           "3-1",
           "3-2",
           "3-3",
-          "3-4",
+          "3-4"
+        ]
+      },
+      "wisdomlib_pages": [
+        "b"
+      ],
+      "alignment": "ok",
+      "alignment_score": 0.3,
+      "notes": [],
+      "word_count": 290
+    },
+    {
+      "passage_id": "chikitsasthana_ch01_p2_v004-006",
+      "pada": 2,
+      "verse_start": 4,
+      "verse_end": 6,
+      "verse_label": "4-6",
+      "section": "Amalaki ghee",
+      "sanskrit": "आमलकानां सुभूमिजानांकालजानामनुपहतगन्धवर्णरसानामापूर्णरसप्रमाणवीर्याणां स्वरसेन पुनर्नवाकल्कपादसम्प्रयुक्तेन सर्पिषः साधयेदाढकम्, अतः परं विदारीस्वरसेन जीवन्तीकल्कसम्प्रयुक्तेन, अतः परं चतुर्गुणेन पयसा बलातिबलाकषायेण शतावरीकल्कसंयुक्तेन; अनेन क्रमेणैकैकं शतपाकं सहस्रपाकं वा शर्कराक्षौद्रचतुर्भागसम्प्रयुक्तं सौवर्णे राजते मार्तिके वा शुचौ दृढे घृतभाविते कुम्भे स्थापयेत्; तद्यथोक्तेन विधिना यथाग्नि प्रातः प्रातः प्रयोजयेत्, जीर्णे च क्षीरसर्पिर्भ्यांशालिषष्टिकमश्नीयात्। अस्य प्रयोगाद्वर्षशतं वयोऽजरं तिष्ठति, श्रुतमवतिष्ठते, सर्वामयाः प्रशाम्यन्ति, अप्रतिहतगतिः स्त्रीषु, अपत्यवान् भवतीति॥४॥\nभवतश्चात्र-\nबृहच्छरीरं गिरिसारसारं स्थिरेन्द्रियं चातिबलेन्द्रियं च।\nअधृष्यमन्यैरतिकान्तरूपं प्रशस्तिपूजासुखचित्तभाक् च॥५॥\nबलं महद्वर्णविशुद्धिरग्र्या स्वरो घनौघस्तनितानुकारी।\nभवत्यपत्यं विपुलं स्थिरं च समश्नतो योगमिमं नरस्य॥६॥\n(इत्यामलकघृतम्)।",
+      "transliteration": "āmalakānāṁ subhūmijānāṁ kālajānāmanupahatagandhavarṇarasānāmāpūrṇarasapramāṇavīryāṇāṁsvarasēna punarnavākalkapādasamprayuktēna sarpiṣaḥ sādhayēdāḍhakam, ataḥ paraṁ vidārīsvarasēna jīvantīkalkasamprayuktēna, ataḥ paraṁ caturguṇēna payasā balātibalākaṣāyēṇa śatāvarīkalkasaṁyuktēna; anēna kramēṇaikaikaṁ śatapākaṁ sahasrapākaṁ vā śarkarākṣaudracaturbhāgasamprayuktaṁ sauvarṇē rājatē mārtikē vā śucau dr̥ḍhē ghr̥tabhāvitē kumbhē sthāpayēt; tadyathōktēna vidhinā yathāgni prātaḥ prātaḥ prayōjayēt, jīrṇē ca kṣīrasarpirbhyāṁ śāliṣaṣṭikamaśnīyāt। asya prayōgādvarṣaśataṁ vayō'jaraṁ tiṣṭhati, śrutamavatiṣṭhatē, sarvāmayāḥ praśāmyanti, apratihatagatiḥ strīṣu, apatyavān bhavatīti॥4॥\nbhavataścātra-\nbr̥haccharīraṁ girisārasāraṁ sthirēndriyaṁ cātibalēndriyaṁ ca।\nadhr̥ṣyamanyairatikāntarūpaṁ praśastipūjāsukhacittabhāk ca॥5॥\nbalaṁ mahadvarṇaviśuddhiragryā svarō ghanaughastanitānukārī।\nbhavatyapatyaṁ vipulaṁ sthiraṁ ca samaśnatō yōgamimaṁ narasya॥6॥\n(ityāmalakaghr̥tam)।",
+      "transliteration_generated": false,
+      "english": "Two kg 560 gms of ghee should be cooked with juice of amalaka fruit grown in a good soil and time, possessing unaffected smell, color and taste, which are mature with taste, size and potency, along with one fourth quantity of punarnava. There after the process should be repeated with the juice of vidari, along with the paste of jeevanti, thereafter with the four times the quantity of milk and decoction of bala and atibala along with the paste of shatavari. In this way the ghee should be cooked with each method hundred or thousand times. The prepared ghee should be added with one forth quantity of sugar and honey and be kept in a pitcher- golden, silver or earthen- which is clean, strong and lubricated with ghee. This should be used regularly by the said method every morning according to one's digestive capacity. When the drug is digested, diet of shali and shashtika rice along with milk and ghee should be taken. By consumption of this preparation life span stands for hundred years devoid of old age, optimum cognitive ability is retained, all diseases are alleviated, one attains uninterrupted sexual vigor in women and is also blessed with pregnancy and progeny.\nHere are the verses-\nIf the person uses this preparation properly he attains big body, compactness like essence of mountains, firm and strong sense organs, invincibility, charming look, popularity, respect, happiness and intellect. Moreover, by this strength he becomes great, complexion gets excellently purified, voice becomes like imitating the rumbling of dense thunder clouds, and the person is blessed with a large and stable progeny.",
+      "english_source": "carakaonline",
+      "english_alt": "First cook in 256 tolas of ghee four times its quantity of the expressed juice of emblic myrobalans which are grown on a good soil, matured in the proper season, unimpared in respect of smell, color and taste aud endued with fulness of juice, size and potency, along with the paste of hog's weed of one fourth part of the expressed juice of the emblic myrobalans. Then re-cook the whole thing in the expressed juice of white yam and the paste of cork swallow wort. Once again re-cook the whole with four times as much of milk and the decoction of heart-leaved sida and common mallow, together with the paste of climbing asparagus. In this manner, the concoction should be cooked a hundred times over or even a thousand times. It should then be mixed with sugar and honey of one fourth its quantity and the whole placed in a vessel, either of gold, silver or clay, clean and strong and lined with ghee. This preparation should be taken every morning according to the capacity of digestion and in conformity with the rules laid down earlier. After the dose has been fully digested, a meal of cooked Shali or Shashtika rice should be eaten supplemented by milk and ghee.\n\nBy the use of this vitalizer, one remains young for a hundred years, recollects all that one has heard, gets cured of all maladies, acquires unimpaired sex-vigor and becomes a parent of many children.\nHere are two verses again-\n\nThe man who partakes of this vitalizing elixir will acquire a mighty frame hard as adamant and imbued with sense-faculties that are unwavering and are possessed of great energy, invincibility, great comeliness of form and the gifts of honor, worship and happiness of mind. He will also acquire great strength, purity of complexion, a voice like the thunder of massed rain-clouds, and numerous and enduring progeny. Thus has been described the Emblic Myrobalan Ghee",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "4-6"
+        ],
+        "wisdomlib": [
           "4-1",
-          "4",
+          "4-2",
           "5-6"
         ]
       },
@@ -762,9 +791,9 @@
         "b"
       ],
       "alignment": "ok",
-      "alignment_score": 0.35,
+      "alignment_score": 0.41,
       "notes": [],
-      "word_count": 557
+      "word_count": 267
     },
     {
       "passage_id": "chikitsasthana_ch01_p2_v007-007",
@@ -787,7 +816,7 @@
         ],
         "wisdomlib": [
           "7-1",
-          "7"
+          "7-2"
         ]
       },
       "wisdomlib_pages": [
@@ -819,7 +848,7 @@
         ],
         "wisdomlib": [
           "8-1",
-          "8"
+          "8-2"
         ]
       },
       "wisdomlib_pages": [
@@ -882,7 +911,7 @@
         ],
         "wisdomlib": [
           "10-1",
-          "10"
+          "10-2"
         ]
       },
       "wisdomlib_pages": [
@@ -914,7 +943,7 @@
         ],
         "wisdomlib": [
           "11-1",
-          "11"
+          "11-2"
         ]
       },
       "wisdomlib_pages": [
@@ -946,7 +975,7 @@
         ],
         "wisdomlib": [
           "12-1",
-          "12"
+          "12-2"
         ]
       },
       "wisdomlib_pages": [
@@ -980,7 +1009,7 @@
           "13-1",
           "13-2",
           "13-3",
-          "13"
+          "13-4"
         ]
       },
       "wisdomlib_pages": [
@@ -1012,7 +1041,7 @@
         ],
         "wisdomlib": [
           "14-1",
-          "14"
+          "14-2"
         ]
       },
       "wisdomlib_pages": [
@@ -1743,7 +1772,7 @@
         ],
         "wisdomlib": [
           "3-1",
-          "3"
+          "3-2"
         ]
       },
       "wisdomlib_pages": [
@@ -1868,7 +1897,7 @@
         ],
         "wisdomlib": [
           "7-1",
-          "7"
+          "7-2"
         ]
       },
       "wisdomlib_pages": [
@@ -2286,15 +2315,15 @@
   ],
   "realigned": [],
   "merge_stats": {
-    "passages": 67,
+    "passages": 68,
     "verses": 234,
-    "both_english": 67,
+    "both_english": 68,
     "carakaonline_english_only": 0,
     "wisdomlib_english_only": 0,
     "no_english": 0,
     "no_sanskrit": 0,
     "sanskrit_gap_filled": 0,
-    "alignment_checked": 67,
+    "alignment_checked": 68,
     "alignment_doubtful": 0,
     "realigned": 0,
     "agreement_score": 1.0,

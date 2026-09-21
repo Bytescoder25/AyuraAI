@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "passages": [
     {
       "passage_id": "sharirasthana_ch06_v001-002",
@@ -278,7 +278,7 @@
         "wisdomlib": [
           "10-1",
           "10-2",
-          "10"
+          "10-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -308,7 +308,7 @@
         ],
         "wisdomlib": [
           "11-1",
-          "11"
+          "11-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -425,7 +425,7 @@
         ],
         "wisdomlib": [
           "15-1",
-          "15"
+          "15-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -600,7 +600,7 @@
         ],
         "wisdomlib": [
           "21-1",
-          "21"
+          "21-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -659,7 +659,7 @@
         ],
         "wisdomlib": [
           "23-1",
-          "23"
+          "23-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -779,7 +779,7 @@
           "28-1",
           "28-2",
           "28-3",
-          "28"
+          "28-4"
         ]
       },
       "wisdomlib_pages": null,

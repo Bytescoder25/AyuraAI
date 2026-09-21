@@ -5,7 +5,7 @@
   "chapter_number": 3,
   "chapter_title": "The Measure of Depopulation through Epidemics (uddhvamsa-vimana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730010.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -68,14 +68,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "4",
+      "verse_number": "4-4",
       "text": "Nor indeed, O, gentle one! are counter-measures to epidemics that destroy populations [i.e., janapada-uddhvamsa] a difficult matter, provided the medicinal herbs are properly culled, properly prepared aud properly administered.",
       "section": "Herbs to be gathered before epidemics set in",
       "verse_start": 4,
       "verse_end": 4,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "4",
+      "part_note": "piece 4 of verse 4, printed without a part number on the website"
     },
     {
       "verse_number": "5-1",
@@ -88,14 +90,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "5",
+      "verse_number": "5-2",
       "text": "But, how does the simultaneous destruction of communities [i.e., janapada-uddhvamsa], consisting as they do of individuals who differ from one another in constitution, diet, physique, vitality, habits, psychic make-up and age, take' place by the incidence of one single disease?\"",
       "section": "Agnivesa's Query",
       "verse_start": 5,
       "verse_end": 5,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "5",
+      "part_note": "piece 2 of verse 5, printed without a part number on the website"
     },
     {
       "verse_number": "6-1",
@@ -108,14 +112,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "6",
+      "verse_number": "6-2",
       "text": "The factors that affect a people in common are-the winds, the waters, the country and the seasons.",
       "section": "Atreya's Explanation",
       "verse_start": 6,
       "verse_end": 6,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "6",
+      "part_note": "piece 2 of verse 6, printed without a part number on the website"
     },
     {
       "verse_number": "7-1",
@@ -138,14 +144,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "7",
+      "verse_number": "7-3",
       "text": "The learned declare these very four factors when possessed of the morbidity described above to be destructive of populations [i.e., janapadoddhvamsa]; when not so blemished, they are said to be wholesome,",
       "section": "The Unsalutary season",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "7",
+      "part_note": "piece 3 of verse 7, printed without a part number on the website"
     },
     {
       "verse_number": "8",
@@ -265,18 +273,19 @@
       "verse_confirmed": true
     },
     {
-      "verse_number": "20",
+      "verse_number": "20-3",
       "text": "It is then that the seasons change adversely for these people, from whom the law has receded, whose actions have become unlawful and who are forsaken of the gods. On account of this, the heaven? do not rain in reason, or never at all, or abnormally the winds do not blow rightly; the earth is afflicted, the waters dry up, the herbs lose their true properties and suffer deterioration. In consequence, due people perish as the result of infectious contact or ingestion.",
       "section": "Causes for the Vitiation of wind etc.",
       "verse_start": 20,
       "verse_end": 20,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
       "verse_uncertain": false,
       "source_label": "29",
       "label_note": "fixed by hand (manual_fixes.json item 010)",
       "verse_inferred": false,
-      "number_source": "manual"
+      "number_source": "manual",
+      "part_note": "piece 3 of verse 20, printed without a part number on the website"
     },
     {
       "verse_number": "21",
@@ -322,14 +331,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "23",
+      "verse_number": "23-3",
       "text": "It follows that others that survive must be of indeterminate life-span from the perception of the cause of such predetermination of the life-span.",
       "section": "Unrighteousness, the cause of War and of Accursed Calamities",
       "verse_start": 23,
       "verse_end": 23,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "23",
+      "part_note": "piece 3 of verse 23, printed without a part number on the website"
     },
     {
       "verse_number": "24-1",
@@ -362,14 +373,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "24",
+      "verse_number": "24-4",
       "text": "Thereafter, the bodies of human beings failing to receive sustenance as before from the progressively deteriorating quality of food and exercise and afflicted by heat and wind, soon succumbed to the attacks of fevers and other diseases. Thus, there was a gradual decline in the life span enjoyed by successive generations Thereafter, in the second or Silver Age greed brought malice in its wake; malice led to falsehood; falsehood let loose lust, anger, vanity, hatred, cruelty, aggression, fear, affliction, grief, anxiety, distress and the like. Consequently in the second age, virtue found itself deprived of a quarter of its plenitude. From this quarterly loss in virtue, there followed a similar deterioration in the duration of the succeeding age and in the beneficent power of the Earth and the other elements. It is in consequence of this deterioration that there took place a corresponding deterioration in the sap, purity taste, potency, post-digestive effects, specific action and quality of herbs.\nHere are two verses again-",
       "section": "The Decrease of virtue and life-span by a Quarter in each age",
       "verse_start": 24,
       "verse_end": 24,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "24",
+      "part_note": "piece 4 of verse 24, printed without a part number on the website"
     },
     {
       "verse_number": "25",
@@ -492,14 +505,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "36",
+      "verse_number": "36-3",
       "text": "Moreover the right and gradual habituation to behaviour and dietetic articles which are antagonistic to the prevailing clime, season and one's own constitution, avoidance of all that savours of excess, abstinence and abuse, the checking of all extravagant tendencies, the non-suppression of generated excretory urges and the giving up rash acts-all this we find to be conducive to healthful living; this is what we teach, and this is also what we observe.",
       "section": "The Proof of the indeterminateness of the life-span",
       "verse_start": 36,
       "verse_end": 36,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "36",
+      "part_note": "piece 3 of verse 36, printed without a part number on the website"
     },
     {
       "verse_number": "37",
@@ -522,14 +537,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "38",
+      "verse_number": "38-2",
       "text": "However, the self-same axle, if made to support too heavy a load, or if the road over which it moves is very uneven, or, indeed, if there is no road at all where it goes, or if the axle or wheels break, or if the draught animal or the: rider is clumsy, or if the pins fall off, or if it is not properly oiled or is jerked about, then the axle will break down before its time. In the same manner by the undertaking of tasks beyond one's capacity, by eating beyond one s power of digestion, by promiscuous eating, by wrong movement of the body, by over-indulgence in sex-act, by the society of the wicked, by the checking of the generated excretory impulses, by the non-checking of those impulses which require to be checked, by being afflicted by evil spirits, poison, winds and fire, by receiving injuries, by abstaining from food and treatment when needed, the life of a man is cut short. Death, supervening In such circumstances, is premature death, Further, we observe premature death occurring as the result of wrong treatment of such maladies as fever.\"",
       "section": "Timely and Untimely death",
       "verse_start": 38,
       "verse_end": 38,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "38",
+      "part_note": "piece 2 of verse 38, printed without a part number on the website"
     },
     {
       "verse_number": "39",
@@ -562,14 +579,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "40",
+      "verse_number": "40-3",
       "text": "Nevertheless, hot drinks are interdicted in fevers arising from the exacerbation of Pitta, attended by excessive burning, giddiness, delirium and diarrhea, seeing that these disorders are greatly aggravated by hot measures but quieted by cold measures.\nHere is a verse again-",
       "section": "The Potion of Hot water in Fever",
       "verse_start": 40,
       "verse_end": 40,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "40",
+      "part_note": "piece 3 of verse 40, printed without a part number on the website"
     },
     {
       "verse_number": "41",
@@ -622,14 +641,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "44",
+      "verse_number": "44-3",
       "text": "As regards, however, disorders of severe morbidity, there is only one course, the elimination of the morbid matter. For, without making a breach in its dam, a reservoir cannot be drained of its water. Similar is the need for drainage in cases of excessive morbidity.",
       "section": "Depletion measures",
       "verse_start": 44,
       "verse_end": 44,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "44",
+      "part_note": "piece 3 of verse 44, printed without a part number on the website"
     },
     {
       "verse_number": "45",

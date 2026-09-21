@@ -5,7 +5,7 @@
   "chapter_number": 1,
   "chapter_title": "The Measure of Tastes (rasa-vimana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730008.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -38,14 +38,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "3",
+      "verse_number": "3-2",
       "text": "The physician ignorant of this science of specific measure of tastes (rasa-vimana), humors etc., cannot subdue diseases. Therefore, O, Agnivesha! we shall expound the section on specific determination with a view to elucidate the knowledge of the measure of tastes, humors etc.",
       "section": "",
       "verse_start": 3,
       "verse_end": 3,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "3",
+      "part_note": "piece 2 of verse 3, printed without a part number on the website"
     },
     {
       "verse_number": "4",
@@ -78,14 +80,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "6",
+      "verse_number": "6-2",
       "text": "Thus, the pungent, bitter and astringent tastes provoke Vata; the sweet, acid and salt tastes allay it; the pungent, acid and salt tastes provoke Pitta; the sweet, bitter and astringent tastes allay it; the sweet, acid and salt tastes provoke Kapha; the pungent bitter and astringent tastes allay it.",
       "section": "The Triads of tastes and their effects on Humors",
       "verse_start": 6,
       "verse_end": 6,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "6",
+      "part_note": "piece 2 of verse 6, printed without a part number on the website"
     },
     {
       "verse_number": "7",
@@ -188,14 +192,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "14",
+      "verse_number": "14-4",
       "text": "In this manner, the use of other substances too, which are antagonistic in quality to Vata, Pitta and Kapha will subdue these humors when used regularly.",
       "section": "Honey is curative of Kapha",
       "verse_start": 14,
       "verse_end": 14,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "14",
+      "part_note": "piece 4 of verse 14, printed without a part number on the website"
     },
     {
       "verse_number": "15",
@@ -218,14 +224,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "16",
+      "verse_number": "16-2",
       "text": "But if continued for over a long period, it results in morbid cumulative effect, as, due to its heavy and deliquescent qualities, it arouses Kapha. It aggravates Pitta on account of its hot property and is not able to allay Vata because of its meagreness of unctuous and hot qualities. Nevertheless it makes a good vehicle. In view of these considerations long pepper should not be used, in excess.",
       "section": "Excessive use forbidden of long Pepper, Alkali and Salt",
       "verse_start": 16,
       "verse_end": 16,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "16",
+      "part_note": "piece 2 of verse 16, printed without a part number on the website"
     },
     {
       "verse_number": "17-1",
@@ -238,14 +246,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "17",
+      "verse_number": "17-2",
       "text": "Those communities, whether rural, urban or itinerant, which make constant use of alkali, develop blindness, impotency, baldness and greyness of hair, and constricting pain in the cardiac region. Instances of such communities are-the people of Eastern countries and the Chinese. In view of these considerations one should not use alkali in excess,",
       "section": "Excessive use forbidden of long Pepper, Alkali and Salt",
       "verse_start": 17,
       "verse_end": 17,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "17",
+      "part_note": "piece 2 of verse 17, printed without a part number on the website"
     },
     {
       "verse_number": "18-1",
@@ -258,14 +268,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "18",
+      "verse_number": "18-2",
       "text": "They are the people of Bahlika, Saurashtra, Sind, and Sauvira. They always habitually take salt in their milk; also wherever there are saltish regions of laud there herbs, creepers, trees and vegetation either do not grow at all or are of poor quality, on account of the inhibiting effect of salt on their growth. Hence salt should not be used in excess. Even those people who have become tolerant to excessive use of salt get premature baldness, greyness and wrinkles.",
       "section": "Excessive use forbidden of long Pepper, Alkali and Salt",
       "verse_start": 18,
       "verse_end": 18,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18",
+      "part_note": "piece 2 of verse 18, printed without a part number on the website"
     },
     {
       "verse_number": "19",
@@ -368,14 +380,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "22",
+      "verse_number": "22-8",
       "text": "The user is he who makes use of food; 'habituation' depends on him. Thus we have explained the eight special factors in the science of diet and dietetics.",
       "section": "The Eight aspects of Dietetics",
       "verse_start": 22,
       "verse_end": 22,
-      "verse_part": null,
+      "verse_part": 8,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "22",
+      "part_note": "piece 8 of verse 22, printed without a part number on the website"
     },
     {
       "verse_number": "23",
@@ -398,14 +412,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "24",
+      "verse_number": "24-2",
       "text": "One should eat food which is hot, unctuous and non-antagonistic in potency and in due measure, after full digestion of the previous meal, in a congenial place, provided with all the accessories, neither too hurriedly, nor too leisurely, without talking or laughing, with full concentration and having proper regard to oneself.",
       "section": "The most wholesome Dietetic Regulations",
       "verse_start": 24,
       "verse_end": 24,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "24",
+      "part_note": "piece 2 of verse 24, printed without a part number on the website"
     },
     {
       "verse_number": "25-1",
@@ -498,14 +514,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "25",
+      "verse_number": "25-10",
       "text": "Eat rightly, considering your constitution. 'This food will agree with me, this food will not agree with me', such knowledge makes for the determination of what is wholesome for each individual. Therefore, one should eat rightly, considering ones individual constitution.\nHere is a verse again-",
       "section": "The most wholesome Dietetic Regulations",
       "verse_start": 25,
       "verse_end": 25,
-      "verse_part": null,
+      "verse_part": 10,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "25",
+      "part_note": "piece 10 of verse 25, printed without a part number on the website"
     },
     {
       "verse_number": "26",

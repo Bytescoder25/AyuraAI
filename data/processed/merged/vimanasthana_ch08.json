@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "passages": [
     {
       "passage_id": "vimanasthana_ch08_v001-002",
@@ -75,7 +75,7 @@
         "wisdomlib": [
           "3-1",
           "3-2",
-          "3"
+          "3-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -106,7 +106,7 @@
         "wisdomlib": [
           "4-1",
           "4-2",
-          "4"
+          "4-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -136,7 +136,7 @@
         ],
         "wisdomlib": [
           "5-1",
-          "5"
+          "5-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -224,7 +224,7 @@
         ],
         "wisdomlib": [
           "8-1",
-          "8"
+          "8-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -382,7 +382,7 @@
           "13-5",
           "13-6",
           "13-7",
-          "13"
+          "13-8"
         ]
       },
       "wisdomlib_pages": null,
@@ -413,7 +413,7 @@
         "wisdomlib": [
           "14-1",
           "14-2",
-          "14"
+          "14-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -443,7 +443,7 @@
         ],
         "wisdomlib": [
           "15-1",
-          "15"
+          "15-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -502,7 +502,7 @@
         ],
         "wisdomlib": [
           "17-1",
-          "17"
+          "17-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -533,10 +533,10 @@
         "wisdomlib": [
           "18-1",
           "18-2",
-          "18-1",
+          "18-3",
           "18-4",
           "18-5",
-          "18"
+          "18-6"
         ]
       },
       "wisdomlib_pages": null,
@@ -600,7 +600,7 @@
           "20-4",
           "20-5",
           "20-6",
-          "20"
+          "20-7"
         ]
       },
       "wisdomlib_pages": null,
@@ -631,7 +631,7 @@
         "wisdomlib": [
           "21-1",
           "21-2",
-          "21"
+          "21-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -692,7 +692,7 @@
         ],
         "wisdomlib": [
           "25-1",
-          "25"
+          "25-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -751,7 +751,7 @@
         ],
         "wisdomlib": [
           "27-1",
-          "27"
+          "27-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -781,7 +781,7 @@
         ],
         "wisdomlib": [
           "28-1",
-          "28"
+          "28-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -840,7 +840,7 @@
         ],
         "wisdomlib": [
           "30",
-          "31"
+          "31-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -849,8 +849,8 @@
       "notes": [
         {
           "source": "wisdomlib",
-          "label": "31",
-          "note": "edition difference: WisdomLib verse 31 matches CarakaSamhitaOnline verse 30 (similarity 0.33 against 0.18); placed with it"
+          "label": "31-2",
+          "note": "edition difference: WisdomLib verse 31-2 matches CarakaSamhitaOnline verse 30 (similarity 0.33 against 0.18); placed with it"
         }
       ],
       "word_count": 14
@@ -905,7 +905,7 @@
         ],
         "wisdomlib": [
           "32-1",
-          "32"
+          "32-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -935,7 +935,7 @@
         ],
         "wisdomlib": [
           "33-1",
-          "33"
+          "33-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -965,7 +965,7 @@
         ],
         "wisdomlib": [
           "34-1",
-          "34"
+          "34-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1024,7 +1024,7 @@
         ],
         "wisdomlib": [
           "36-1",
-          "36"
+          "36-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1059,7 +1059,7 @@
           "37-4",
           "37-5",
           "37-6",
-          "37"
+          "37-7"
         ]
       },
       "wisdomlib_pages": null,
@@ -1092,7 +1092,7 @@
           "38-2",
           "38-3",
           "38-4",
-          "38"
+          "38-5"
         ]
       },
       "wisdomlib_pages": null,
@@ -1151,7 +1151,7 @@
         ],
         "wisdomlib": [
           "40-1",
-          "40"
+          "40-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1210,7 +1210,7 @@
         ],
         "wisdomlib": [
           "42-1",
-          "42"
+          "42-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1240,7 +1240,7 @@
         ],
         "wisdomlib": [
           "43-1",
-          "43"
+          "43-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1270,7 +1270,7 @@
         ],
         "wisdomlib": [
           "44-1",
-          "44"
+          "44-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1387,7 +1387,7 @@
         ],
         "wisdomlib": [
           "48-1",
-          "48"
+          "48-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1446,7 +1446,7 @@
         ],
         "wisdomlib": [
           "50-1",
-          "50"
+          "50-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1505,7 +1505,7 @@
         ],
         "wisdomlib": [
           "52-1",
-          "52"
+          "52-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1568,7 +1568,7 @@
           "54-3",
           "54-4",
           "54-5",
-          "54"
+          "54-6"
         ]
       },
       "wisdomlib_pages": null,
@@ -1666,7 +1666,7 @@
           "57-1",
           "57-2",
           "57-3",
-          "57"
+          "57-4"
         ]
       },
       "wisdomlib_pages": null,
@@ -1696,7 +1696,7 @@
         ],
         "wisdomlib": [
           "58-1",
-          "58"
+          "58-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1784,7 +1784,7 @@
         ],
         "wisdomlib": [
           "61-1",
-          "61"
+          "61-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1901,7 +1901,7 @@
         ],
         "wisdomlib": [
           "65-1",
-          "65"
+          "65-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1980,7 +1980,7 @@
       "transliteration_generated": false,
       "english": "Now I shall explain some topics for the knowledge of physicians because the wise commend initiation of all actions with prior knowledge. If after knowing well karana, karana, karyayoni, karya, karyaphala, anubandha, desha, kala, pravritti and upaya one proceeds for some action, he obtains the desired fruit and subsequent benefit in that without any great effort.",
       "english_source": "carakaonline",
-      "english_alt": "(1). These are the subjects-that we instruct for the enlightenment of the physicians. For the wise, indeed, applaud the beginning of actions only after a thorough knowledge of their nature beforehand.\n\nIf a man accomplishes an action having known fully the cause, the means, the source of action, action, the subsequence of action, place, time, administration and the means of administration he accomplishes the desired action and obtains the desired result without much difficulty.",
+      "english_alt": "These are the subjects-that we instruct for the enlightenment of the physicians. For the wise, indeed, applaud the beginning of actions only after a thorough knowledge of their nature beforehand.\n\nIf a man accomplishes an action having known fully the cause, the means, the source of action, action, the subsequence of action, place, time, administration and the means of administration he accomplishes the desired action and obtains the desired result without much difficulty.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
@@ -1988,8 +1988,8 @@
           "68"
         ],
         "wisdomlib": [
-          "68",
-          "68"
+          "68-1",
+          "68-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -2280,7 +2280,7 @@
         ],
         "wisdomlib": [
           "78-1",
-          "78"
+          "78-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -2310,7 +2310,7 @@
         ],
         "wisdomlib": [
           "79-1",
-          "79"
+          "79-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -2369,7 +2369,7 @@
         ],
         "wisdomlib": [
           "81-1",
-          "81"
+          "81-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -2458,7 +2458,7 @@
         "wisdomlib": [
           "84-1",
           "84-2",
-          "84"
+          "84-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -2517,7 +2517,7 @@
         ],
         "wisdomlib": [
           "86-1",
-          "86"
+          "86-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -2550,7 +2550,7 @@
           "87-2",
           "87-3",
           "87-4",
-          "87"
+          "87-5"
         ]
       },
       "wisdomlib_pages": null,
@@ -2609,7 +2609,7 @@
         ],
         "wisdomlib": [
           "89-1",
-          "89"
+          "89-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -2698,7 +2698,7 @@
         "wisdomlib": [
           "92",
           "93-1",
-          "93"
+          "93-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -2731,7 +2731,7 @@
           "94-2",
           "94-3",
           "94-4",
-          "94"
+          "94-5"
         ]
       },
       "wisdomlib_pages": null,
@@ -2762,7 +2762,7 @@
         "wisdomlib": [
           "95-1",
           "95-2",
-          "95"
+          "95-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -2793,7 +2793,7 @@
         "wisdomlib": [
           "96-1",
           "96-2",
-          "96"
+          "96-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -2824,7 +2824,7 @@
         "wisdomlib": [
           "97-1",
           "97-2",
-          "97"
+          "97-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -2855,7 +2855,7 @@
         "wisdomlib": [
           "98-1",
           "98-2",
-          "98"
+          "98-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -2943,7 +2943,7 @@
         ],
         "wisdomlib": [
           "101-1",
-          "101"
+          "101-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -3002,7 +3002,7 @@
         ],
         "wisdomlib": [
           "103-1",
-          "103"
+          "103-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -3032,7 +3032,7 @@
         ],
         "wisdomlib": [
           "104-1",
-          "104"
+          "104-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -3062,7 +3062,7 @@
         ],
         "wisdomlib": [
           "105-1",
-          "105"
+          "105-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -3092,7 +3092,7 @@
         ],
         "wisdomlib": [
           "106-1",
-          "106"
+          "106-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -3122,7 +3122,7 @@
         ],
         "wisdomlib": [
           "107-1",
-          "107"
+          "107-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -3152,7 +3152,7 @@
         ],
         "wisdomlib": [
           "108-1",
-          "108"
+          "108-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -3182,7 +3182,7 @@
         ],
         "wisdomlib": [
           "109-1",
-          "109"
+          "109-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -3416,7 +3416,7 @@
         "wisdomlib": [
           "117-1",
           "117-2",
-          "117"
+          "117-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -3448,7 +3448,7 @@
           "118-1",
           "118-2",
           "118-3",
-          "118"
+          "118-4"
         ]
       },
       "wisdomlib_pages": null,
@@ -3480,7 +3480,7 @@
           "119-1",
           "119-2",
           "119-3",
-          "119"
+          "119-4"
         ]
       },
       "wisdomlib_pages": null,
@@ -3569,10 +3569,10 @@
         "wisdomlib": [
           "122-1",
           "122-2",
+          "122-3",
           "122-4",
           "122-5",
-          "122-6",
-          "122"
+          "122-6"
         ]
       },
       "wisdomlib_pages": null,
@@ -3666,7 +3666,7 @@
         ],
         "wisdomlib": [
           "125-1",
-          "125"
+          "125-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -3696,7 +3696,7 @@
         ],
         "wisdomlib": [
           "126-1",
-          "126"
+          "126-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -3729,7 +3729,7 @@
           "127-2",
           "127-3",
           "127-4",
-          "127"
+          "127-5"
         ]
       },
       "wisdomlib_pages": null,
@@ -3759,7 +3759,7 @@
         ],
         "wisdomlib": [
           "128-1",
-          "128"
+          "128-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -3934,7 +3934,7 @@
         ],
         "wisdomlib": [
           "134-1",
-          "134"
+          "134-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -4023,7 +4023,7 @@
         "wisdomlib": [
           "137-1",
           "137-2",
-          "137"
+          "137-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -4082,7 +4082,7 @@
         ],
         "wisdomlib": [
           "139-1",
-          "139"
+          "139-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -4111,8 +4111,8 @@
           "140"
         ],
         "wisdomlib": [
-          "140",
-          "140"
+          "140-1",
+          "140-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -4142,7 +4142,7 @@
         ],
         "wisdomlib": [
           "141-1",
-          "141"
+          "141-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -4201,7 +4201,7 @@
         ],
         "wisdomlib": [
           "143-1",
-          "143"
+          "143-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -4231,7 +4231,7 @@
         ],
         "wisdomlib": [
           "144-1",
-          "144"
+          "144-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -4322,7 +4322,7 @@
         "wisdomlib": [
           "149-1",
           "149-2",
-          "149"
+          "149-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -4352,7 +4352,7 @@
         ],
         "wisdomlib": [
           "150-1",
-          "150"
+          "150-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -4383,7 +4383,7 @@
         "wisdomlib": [
           "151-1",
           "151-2",
-          "151"
+          "151-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -4481,7 +4481,7 @@
       "text": "The teacher then should instruct the disciple in the presence of the sacred fire, Brahmanas and phys"
     },
     {
-      "wisdomlib": "31",
+      "wisdomlib": "31-2",
       "moved_to": "30",
       "pada": null,
       "similarity_own": 0.18,
@@ -4504,6 +4504,6 @@
     "agreement_score": 1.0,
     "closing_lines": 2,
     "words_english": 11773,
-    "words_english_alt": 14241
+    "words_english_alt": 14240
   }
 }

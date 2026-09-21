@@ -5,7 +5,7 @@
   "chapter_number": 28,
   "chapter_title": "The Various kinds of Food and Drink (Ashita-Pita)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627550.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -98,14 +98,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "5",
+      "verse_number": "5-2",
       "text": "In this manner, this body is the result of nourishment ingested in the four fold manner-eaten, drunk, licked up and masticated, and similarly the diseases that afflict this body are equally the result of food that is eaten drunk, licked up and masticated. It is the distinction between the use of wholesome diet and that of un-wholesome diet that is responsible for the distinction between health and disease in the body.",
       "section": "The function of the nutrient fluid",
       "verse_start": 5,
       "verse_end": 5,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "5",
+      "part_note": "piece 2 of verse 5, printed without a part number on the website"
     },
     {
       "verse_number": "6-1",
@@ -118,14 +120,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "6",
+      "verse_number": "6-2",
       "text": "Such being our observation how can we conclude that the difference of health and disease proceeds from the difference of wholesome and unwholesome dietary observance?\"",
       "section": "Agnivesha's inquiry in this regard",
       "verse_start": 6,
       "verse_end": 6,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "6",
+      "part_note": "piece 2 of verse 6, printed without a part number on the website"
     },
     {
       "verse_number": "7-1",
@@ -178,14 +182,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "7",
+      "verse_number": "7-6",
       "text": "It is from these diverse and varied factors of unwholesome diet and the nature of humoral morbidity and constitution that the diverse kinds of disease-mild, severe, of rapid or slow incubation-take their rise. It is again, O Agnivesha! in consequence of these etiological factors that the morbid humors Vata, Pitta and Kapha getting provoked in different sites of the body give rise to different kinds of disease",
       "section": "Causes for the severity of disease",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 6,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "7",
+      "part_note": "piece 6 of verse 7, printed without a part number on the website"
     },
     {
       "verse_number": "8",

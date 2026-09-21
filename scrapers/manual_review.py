@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from charaka_scraper.verse_numbers import number_parts  # noqa: E402
 from fill_from_niimh import _number_parts  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -350,6 +351,16 @@ def apply() -> int:
             # A number set by hand can meet another entry's: pieces of one verse.
             _number_parts(chapter)
         (ROOT / relative).write_text(json.dumps(chapter, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    # Numbers set by hand, by resolve_uncertain_verses.py or by
+    # split_unnumbered_paragraphs.py can make two pieces of one verse meet
+    # ("26", "26"): number the pieces of every WisdomLib chapter once more.
+    for path in sorted((RAW / "wisdomlib").glob("*.json")):
+        chapter = json.loads(path.read_text(encoding="utf-8"))
+        before = json.dumps(chapter["content"], ensure_ascii=False)
+        number_parts(chapter["content"])
+        if json.dumps(chapter["content"], ensure_ascii=False) != before:
+            path.write_text(json.dumps(chapter, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # Sanskrit supplied by hand lives in its own folder, rebuilt from the answers.
     manual_dir = RAW / "manual"

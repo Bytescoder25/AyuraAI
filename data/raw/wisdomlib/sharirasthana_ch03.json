@@ -5,7 +5,7 @@
   "chapter_number": 3,
   "chapter_title": "The Formation of the Fetus (garbha-avakranti)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083004.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -38,14 +38,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "3",
+      "verse_number": "3-2",
       "text": "Such an embryo grows without disease by being well tended. Then, when the right time has come, it is born with ease, as the result of the sum of all these factors, possessed of all the body-organs, fully developed and endowed with strength, complexion, intelligence aud compactness. Therefore, the infant is said to be born of the mother, born of the father, born of the spirit, born of concordance and boro of nourishment. There is also to be sure, the connecting agent, the mind. So spoke Atreya.",
       "section": "Atreya states the Manner of Conception",
       "verse_start": 3,
       "verse_end": 3,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "3",
+      "part_note": "piece 2 of verse 3, printed without a part number on the website"
     },
     {
       "verse_number": "4-1",
@@ -83,7 +85,7 @@
       "section": "Bharadvaja's criticism",
       "verse_start": 4,
       "verse_end": 4,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -92,8 +94,8 @@
       "text": "Nor is the conception born of concordance. It indeed it be born of concordance, then to those exclusively who observe this concordance of diet and behaviour, there should be offspring and those whose lives are not so regulated should all be without issue. As a matter of fact both these conditions i. e. fertility and steri lity are seen alike in both classes.",
       "section": "Bharadvaja's criticism",
       "verse_start": 4,
-      "verse_end": 5,
-      "verse_part": null,
+      "verse_end": 4,
+      "verse_part": 5,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -148,14 +150,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "6",
+      "verse_number": "6-2",
       "text": "These are-the blood, flesh, and fat, the umbilicus, the heart, the Kloman, the liver, the spleen, kidneys, bladder, pelvic colon and stomach, the colon, the rectum and the anus, the small intestine, the large intestine, the omentum and the mesentery.",
       "section": "The germoplasmic traits",
       "verse_start": 6,
       "verse_end": 6,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "6",
+      "part_note": "piece 2 of verse 6, printed without a part number on the website"
     },
     {
       "verse_number": "7-1",
@@ -208,12 +212,12 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "9",
-      "text": "(1). However, neither the mother, nor the father, nor yet the spirit is in the total sense, an autonomous agent in the formation of the embryo. They (the mother etc.) act to some extent by themselves and to some extent under the compulsion of actions done iu a former life; again sometimes they are equipped with the means and sometimes they are not.",
+      "verse_number": "9-1",
+      "text": "However, neither the mother, nor the father, nor yet the spirit is in the total sense, an autonomous agent in the formation of the embryo. They (the mother etc.) act to some extent by themselves and to some extent under the compulsion of actions done iu a former life; again sometimes they are equipped with the means and sometimes they are not.",
       "section": "The Spermo-plasmic traits",
       "verse_start": 9,
       "verse_end": 9,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
@@ -248,14 +252,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "10",
+      "verse_number": "10-2",
       "text": "These are:-the birth in such and such womb [i.e., garbha]; the life-span; self awareness; the mind; the senses; respiration; excretory urge; the directing and sustaining powers of the various parts; distinctive shape, voice and color; pleasure and pain; desire and aversion; consciousness; resolution; understanding; recollection; egoism and effort. (These are born of the spirit.)",
       "section": "The Spermo-plasmic traits",
       "verse_start": 10,
       "verse_end": 10,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "10",
+      "part_note": "piece 2 of verse 10, printed without a part number on the website"
     },
     {
       "verse_number": "11-1",
@@ -278,14 +284,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "11",
+      "verse_number": "11-3",
       "text": "These are health, freedom from sluggishness, absence of excessive or depraved appetites, clearness of the senses, excellence of voice, complexion, virility and sex-vigor.",
       "section": "The Spermo-plasmic traits",
       "verse_start": 11,
       "verse_end": 11,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "11",
+      "part_note": "piece 3 of verse 11, printed without a part number on the website"
     },
     {
       "verse_number": "12-1",
@@ -308,14 +316,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "12",
+      "verse_number": "12-3",
       "text": "These are-the differentiation of limbs and their proper development, invigoration, satisfaction, plumpness and enthusiasm.",
       "section": "The Spermo-plasmic traits",
       "verse_start": 12,
       "verse_end": 12,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "12",
+      "part_note": "piece 3 of verse 12, printed without a part number on the website"
     },
     {
       "verse_number": "13-1",
@@ -348,14 +358,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "13",
+      "verse_number": "13-4",
       "text": "These are-inclination, character, purity, hate, recollection, infatuation, liberality, envy, valour, fear, anger, torpor, enthusiasm, keenness, softness, profundity, fickleness, and such others; as also the conditions of the mind, which we shall later describe in connection with the analysis of mind. The mind is indeed of diverse dispositions; all these obtain in the same man but not at the same time. When a man is said to be of a particular disposition, he is said to be so by reason of its preponderance.",
       "section": "The Psychic element",
       "verse_start": 13,
       "verse_end": 13,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "13",
+      "part_note": "piece 4 of verse 13, printed without a part number on the website"
     },
     {
       "verse_number": "14",
@@ -398,14 +410,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "16",
+      "verse_number": "16-3",
       "text": "Among these four main classes the embryo-forming elements, the viviparous and the oviparous creatures assume the shape of such wombs as those they get into, like gold, silver, copper, tin, or, lead that is poured into different, moulds fashioned of bee's wax. When they (the embryo-forming elements) find-themselves in the human mould, so to speak, they emerge in the human form. Thus the embryo, though springing from a complex of causative factors, emerges in the shape of man. This is why man is said to be the offspring of man, since such is his source.",
       "section": "Atreya's Refutation of Bhardvaja's view",
       "verse_start": 16,
       "verse_end": 16,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "16",
+      "part_note": "piece 3 of verse 16, printed without a part number on the website"
     },
     {
       "verse_number": "17-1",
@@ -499,7 +513,7 @@
     }
   ],
   "total_verses": 49,
-  "word_count": 3148,
+  "word_count": 3147,
   "pages": [
     {
       "page": "-",

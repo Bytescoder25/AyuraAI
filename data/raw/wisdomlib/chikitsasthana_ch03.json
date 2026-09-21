@@ -5,7 +5,7 @@
   "chapter_number": 3,
   "chapter_title": "The therapeutics of Fever (jvara-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083032.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -2022,14 +2022,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "258",
+      "verse_number": "258-5",
       "text": "An unguent should be made of these drugs of cooling potency, care being taken not to grind them too fine, and also the water boiled with these drugs and cooled, should be used for bath and affusion. Thus has been described \"The Compound Sandalwood Oil.\"",
       "section": "Remedies in fever [jvara]",
       "verse_start": 258,
       "verse_end": 258,
-      "verse_part": null,
+      "verse_part": 5,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "258",
+      "part_note": "piece 5 of verse 258, printed without a part number on the website"
     },
     {
       "verse_number": "259",
@@ -2122,24 +2124,28 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "267-4",
+      "verse_number": "267-3",
       "text": "With this oil in genially warm condition, the fever-patient, desirous of warm measures, may be anointed; thus the algid fever gets cured,",
+      "section": "Remedies in fever [jvara]",
+      "verse_start": 267,
+      "verse_end": 267,
+      "verse_part": 3,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "267-4",
+      "part_note": "piece 3 of verse 267, printed as part 4 on the website"
+    },
+    {
+      "verse_number": "267-4",
+      "text": "Also an application with the fine paste made of the above drugs in genially warm condition should be done and the decoction of these should be used for bath and affusion, for the cure of algid fever. Thus has been described 'The Compound Eagle-wood oil.'\nHere are verses again-",
       "section": "Remedies in fever [jvara]",
       "verse_start": 267,
       "verse_end": 267,
       "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "267",
-      "text": "Also an application with the fine paste made of the above drugs in genially warm condition should be done and the decoction of these should be used for bath and affusion, for the cure of algid fever. Thus has been described 'The Compound Eagle-wood oil.'\nHere are verses again-",
-      "section": "Remedies in fever [jvara]",
-      "verse_start": 267,
-      "verse_end": 267,
-      "verse_part": null,
-      "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "267",
+      "part_note": "piece 4 of verse 267, printed without a part number on the website"
     },
     {
       "verse_number": "268",

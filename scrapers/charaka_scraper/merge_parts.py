@@ -13,6 +13,8 @@ Six chapters are split, in two different ways:
 The two are told apart by whether the pages share verse numbers.
 """
 
+from charaka_scraper.verse_numbers import number_parts
+
 # Pages sharing more than this fraction of their verses restart their numbering.
 _QUARTER_OVERLAP = 0.2
 
@@ -59,6 +61,9 @@ def merge_pages(pages: list[dict]) -> dict:
         closing = [v for v in content if v.get("is_colophon")]
         body.sort(key=lambda v: v["verse_start"])  # stable: equal numbers keep page order
         content = body + closing
+    # A verse printed in pieces can run across a page break: number its pieces
+    # again over the joined chapter.
+    number_parts(content)
 
     # The chapter's title is the page that opens it: the one with verse 1 when the
     # numbering is shared, the first quarter otherwise.

@@ -5,7 +5,7 @@
   "chapter_number": 21,
   "chapter_title": "The Eight Censured Persons (Nindita Purusha)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627531.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -38,14 +38,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "3",
+      "verse_number": "3-2",
       "text": "They are: the very, tall and the very short, the very hairy and the hairless, the very dark and the very fair, the very corpulent and the very emaciated.",
       "section": "The Fight Censured Types of Men",
       "verse_start": 3,
       "verse_end": 3,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "3",
+      "part_note": "piece 2 of verse 3, printed without a part number on the website"
     },
     {
       "verse_number": "4-1",

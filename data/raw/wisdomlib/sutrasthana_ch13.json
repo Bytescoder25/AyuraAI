@@ -5,7 +5,7 @@
   "chapter_number": 13,
   "chapter_title": "Oleation Therapy (Sneha)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627523.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -138,14 +138,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "13",
+      "verse_number": "13-2",
       "text": "Ghee, oil, fat and marrow are considered the best amongst all the unctuous substances; amongst these again, owing to its peculiar adaptability in pharmaceutic preparations, ghee is the best.",
       "section": "The Superior Excellence of Ghee",
       "verse_start": 13,
       "verse_end": 13,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "13",
+      "part_note": "piece 2 of verse 13, printed without a part number on the website"
     },
     {
       "verse_number": "14",
@@ -668,14 +670,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "81",
+      "verse_number": "81-2",
       "text": "The regimen in oleation (sneha) which is not to be followed by purificatory procedure, is the same as that laid down for the purificatory procedure.",
       "section": "The Regimen in Sedative Oleation",
       "verse_start": 81,
       "verse_end": 81,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "81",
+      "part_note": "piece 2 of verse 81, printed without a part number on the website"
     },
     {
       "verse_number": "82",
@@ -778,14 +782,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "91",
+      "verse_number": "91-2",
       "text": "Persons suffering from dermatosis, edema and anomalies of urinary secretion should not use for oleation (sneha), the flesh of domestic, wet-land and aquatic animals, gur, curds, milk and til.",
       "section": "Contra-indications with Reference to Oleation (sneha)",
       "verse_start": 91,
       "verse_end": 91,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "91",
+      "part_note": "piece 2 of verse 91, printed without a part number on the website"
     },
     {
       "verse_number": "92",

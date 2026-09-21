@@ -5,7 +5,7 @@
   "chapter_number": 14,
   "chapter_title": "The Sudation Therapy (sveda)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627524.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -368,24 +368,28 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "46-5",
+      "verse_number": "46-4",
       "text": "When you feel yourself cleansed of inspissated impurities, well drained of viscid perspiration, well and copiously sweated, and your bodychannels have been well dilated and you have been rendered light, and you have known that all obstruction, stiffness, numbness, pain and heaviness have left you, then, should you, following the platform, reach the entrance.",
+      "section": "The Preparation of the Hot-House Sudation",
+      "verse_start": 46,
+      "verse_end": 46,
+      "verse_part": 4,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "46-5",
+      "part_note": "piece 4 of verse 46, printed as part 5 on the website"
+    },
+    {
+      "verse_number": "46-5",
+      "text": "Having emerged, do not rush straight to touch cold water, as it will harm your eyes. When you have got over the heat and fatigue, after the lapse of a muhurta (¾ hour), you must have suitable affusion in genially warm water and then, you may take your meal.\" This is the procedure to be followed in the hot house-sudation.",
       "section": "The Preparation of the Hot-House Sudation",
       "verse_start": 46,
       "verse_end": 46,
       "verse_part": 5,
       "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "46",
-      "text": "Having emerged, do not rush straight to touch cold water, as it will harm your eyes. When you have got over the heat and fatigue, after the lapse of a muhurta (¾ hour), you must have suitable affusion in genially warm water and then, you may take your meal.\" This is the procedure to be followed in the hot house-sudation.",
-      "section": "The Preparation of the Hot-House Sudation",
-      "verse_start": 46,
-      "verse_end": 46,
-      "verse_part": null,
-      "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "46",
+      "part_note": "piece 5 of verse 46, printed without a part number on the website"
     },
     {
       "verse_number": "47-48",

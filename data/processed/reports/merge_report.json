@@ -1,5 +1,5 @@
 {
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "thresholds": {
     "match": 0.3,
     "lead": 0.15,
@@ -7,20 +7,20 @@
     "min_content_words": 8
   },
   "totals": {
-    "passages": 4578,
+    "passages": 4582,
     "verses": 9541,
-    "both_english": 4518,
+    "both_english": 4522,
     "carakaonline_english_only": 8,
     "wisdomlib_english_only": 52,
     "no_english": 0,
     "no_sanskrit": 0,
     "sanskrit_gap_filled": 55,
-    "alignment_checked": 4441,
+    "alignment_checked": 4445,
     "alignment_doubtful": 0,
     "realigned": 21,
     "closing_lines": 216,
     "words_english": 370671,
-    "words_english_alt": 367718,
+    "words_english_alt": 367713,
     "agreement_score": 1.0
   },
   "lowest_agreement": [
@@ -112,7 +112,7 @@
       "chapter": "Sutrasthana 15",
       "agreement_score": 1.0,
       "doubtful": 0,
-      "checked": 18
+      "checked": 20
     }
   ],
   "chapters": [
@@ -422,15 +422,15 @@
     {
       "chapter": "Sutrasthana 15",
       "file": "data/processed/merged/sutrasthana_ch15.json",
-      "passages": 18,
+      "passages": 20,
       "verses": 25,
-      "both_english": 18,
+      "both_english": 20,
       "carakaonline_english_only": 0,
       "wisdomlib_english_only": 0,
       "no_english": 0,
       "no_sanskrit": 0,
       "sanskrit_gap_filled": 0,
-      "alignment_checked": 18,
+      "alignment_checked": 20,
       "alignment_doubtful": 0,
       "realigned": 0,
       "agreement_score": 1.0,
@@ -515,15 +515,15 @@
     {
       "chapter": "Sutrasthana 19",
       "file": "data/processed/merged/sutrasthana_ch19.json",
-      "passages": 2,
+      "passages": 3,
       "verses": 9,
-      "both_english": 2,
+      "both_english": 3,
       "carakaonline_english_only": 0,
       "wisdomlib_english_only": 0,
       "no_english": 0,
       "no_sanskrit": 0,
       "sanskrit_gap_filled": 0,
-      "alignment_checked": 2,
+      "alignment_checked": 3,
       "alignment_doubtful": 0,
       "realigned": 0,
       "agreement_score": 1.0,
@@ -679,7 +679,7 @@
       "words_english_alt": 6291,
       "realigned_verses": [
         {
-          "wisdomlib": "105",
+          "wisdomlib": "105-1",
           "moved_to": "104",
           "pada": null,
           "similarity_own": 0.18,
@@ -1084,7 +1084,7 @@
       "agreement_score": 1.0,
       "closing_lines": 2,
       "words_english": 2892,
-      "words_english_alt": 3158,
+      "words_english_alt": 3157,
       "realigned_verses": [],
       "doubtful": []
     },
@@ -1105,7 +1105,7 @@
       "agreement_score": 1.0,
       "closing_lines": 2,
       "words_english": 11773,
-      "words_english_alt": 14241,
+      "words_english_alt": 14240,
       "realigned_verses": [
         {
           "wisdomlib": "13-1",
@@ -1116,7 +1116,7 @@
           "text": "The teacher then should instruct the disciple in the presence of the sacred fire, Brahmanas and phys"
         },
         {
-          "wisdomlib": "31",
+          "wisdomlib": "31-2",
           "moved_to": "30",
           "pada": null,
           "similarity_own": 0.18,
@@ -1185,7 +1185,7 @@
       "agreement_score": 1.0,
       "closing_lines": 2,
       "words_english": 2728,
-      "words_english_alt": 3116,
+      "words_english_alt": 3115,
       "realigned_verses": [],
       "doubtful": []
     },
@@ -1206,7 +1206,7 @@
       "agreement_score": 1.0,
       "closing_lines": 2,
       "words_english": 3373,
-      "words_english_alt": 3462,
+      "words_english_alt": 3461,
       "realigned_verses": [],
       "doubtful": []
     },
@@ -1566,15 +1566,15 @@
     {
       "chapter": "Chikitsasthana 1",
       "file": "data/processed/merged/chikitsasthana_ch01.json",
-      "passages": 67,
+      "passages": 68,
       "verses": 234,
-      "both_english": 67,
+      "both_english": 68,
       "carakaonline_english_only": 0,
       "wisdomlib_english_only": 0,
       "no_english": 0,
       "no_sanskrit": 0,
       "sanskrit_gap_filled": 0,
-      "alignment_checked": 67,
+      "alignment_checked": 68,
       "alignment_doubtful": 0,
       "realigned": 0,
       "agreement_score": 1.0,
@@ -2772,7 +2772,7 @@
       "agreement_score": 1.0,
       "closing_lines": 2,
       "words_english": 1890,
-      "words_english_alt": 1577,
+      "words_english_alt": 1576,
       "realigned_verses": [],
       "doubtful": []
     },

@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "passages": [
     {
       "passage_id": "sutrasthana_ch08_v001-002",
@@ -392,8 +392,8 @@
           "14"
         ],
         "wisdomlib": [
-          "14",
-          "14-1"
+          "14-1",
+          "14-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -516,7 +516,7 @@
           "18-3",
           "18-4",
           "18-5",
-          "18-7"
+          "18-6"
         ]
       },
       "wisdomlib_pages": null,
@@ -552,7 +552,7 @@
           "19-5",
           "19-6",
           "19-7",
-          "19"
+          "19-8"
         ]
       },
       "wisdomlib_pages": null,
@@ -582,7 +582,7 @@
         ],
         "wisdomlib": [
           "20-1",
-          "20"
+          "20-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -612,7 +612,7 @@
         ],
         "wisdomlib": [
           "21-1",
-          "21"
+          "21-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -730,7 +730,7 @@
         ],
         "wisdomlib": [
           "25-1",
-          "25"
+          "25-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -789,7 +789,7 @@
         ],
         "wisdomlib": [
           "27-1",
-          "27"
+          "27-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -818,8 +818,8 @@
           "28"
         ],
         "wisdomlib": [
-          "28",
-          "28-1"
+          "28-1",
+          "28-2"
         ]
       },
       "wisdomlib_pages": null,

@@ -5,7 +5,7 @@
       "chapters_scraped": 120,
       "distinct_chapters": 120,
       "verses": 8292,
-      "word_count": 375101,
+      "word_count": 375096,
       "checks": [
         {
           "check": "All 8 Sthanas scraped",
@@ -100,7 +100,7 @@
         {
           "check": "Word count in 300,000-600,000",
           "passed": true,
-          "detail": "375,101 words"
+          "detail": "375,096 words"
         }
       ],
       "passed": true

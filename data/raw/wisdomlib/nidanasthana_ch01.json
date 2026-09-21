@@ -5,7 +5,7 @@
   "chapter_number": 1,
   "chapter_title": "The Pathology of Fever (jvara-nidana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629255.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -168,14 +168,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "12",
+      "verse_number": "12-6",
       "text": "The period of exacerbation of a disease is again determined by the nature of season, day, night food and time effect.",
       "section": "The Peculiar nature of each of them",
       "verse_start": 12,
       "verse_end": 12,
-      "verse_part": null,
+      "verse_part": 6,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "12",
+      "part_note": "piece 6 of verse 12, printed without a part number on the website"
     },
     {
       "verse_number": "13",
@@ -270,14 +272,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "21",
+      "verse_number": "21-2",
       "text": "They are:-numbness in the feet, cramps in the calf-muscles, breaking of the entire knee-joints; aching of the thigh, breaking, boring, grinding, griping, crepitating, constricting and bursting pains in the waist, sides, back, shoulders, arms, shoulder-blades and the chest; difficulty of the movement of jaws; noises in the ears; piercing pain in the temples; astringent taste in the mouth; disgeusia; dryness of mouth, palate and throat; thirst; cardiac spasm; dry vomit; dry cough; suppression of sneezing and eructations; aversion for all tastes and salivation; inappetence and indigestion; depression, yawning, -flexion of the body, tremors, exhaustion, giddiness, delirium, insomnia, horripilation and setting the teeth on edge; craving for hot things; nonhomologation to the causative factors of disease and homologation to what is antagonistic to the etiological factors. These are the symptoms of fever due to Vata.",
       "section": "The Etiology, onset and signs and symptoms of Vata fever",
       "verse_start": 21,
       "verse_end": 21,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "21",
+      "part_note": "piece 2 of verse 21, printed without a part number on the website"
     },
     {
       "verse_number": "22",
@@ -370,14 +374,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "30",
+      "verse_number": "30-2",
       "text": "Thus the fever (jvara) resulting from trauma is associated with morbid Vata due to vitiated condition of blood; the fever resulting from the influence of evil spirits is associated with the morbid Vata and Pitta, and the fever resulting from witch-craft and imprecations is associated with all the three morbid humors.",
       "section": "The Four kinds of Exogenous fever and the Morbid conditions varying with the Difference in etiological factors",
       "verse_start": 30,
       "verse_end": 30,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "30",
+      "part_note": "piece 2 of verse 30, printed without a part number on the website"
     },
     {
       "verse_number": "31",
@@ -430,14 +436,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "35",
+      "verse_number": "35-2",
       "text": "Fever (jvara) is the king of diseases. It is known by various appellations according to its manifestation in the body of the horizontally spined creatures. All living beings come into the world with fever on them and likewise with fever on them they die. It is the great delusion; enveloped by it, creatures do not recall any action done in their previous lives. It is fever alone that in the end takes away the life breaths of all living beings.",
       "section": "Treatment of fever in brief",
       "verse_start": 35,
       "verse_end": 35,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "35",
+      "part_note": "piece 2 of verse 35, printed without a part number on the website"
     },
     {
       "verse_number": "36",

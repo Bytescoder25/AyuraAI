@@ -5,7 +5,7 @@
   "chapter_number": 8,
   "chapter_title": "The Discipline of the Senses (indriya-upakrama)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627518.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -138,24 +138,28 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "14",
-      "text": "Although the senses, which are recognised by means of inference, are in general aggregates of all the five proto-elements, yet light in the eye, ether in the ear, earth in the smell, water in the taste, and air in the touch are found to predominate.",
-      "section": "The Designation of the Senses by their Predominant Composition",
-      "verse_start": 14,
-      "verse_end": 14,
-      "verse_part": null,
-      "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
       "verse_number": "14-1",
-      "text": "From among these, each sense, predominant in one element in particular, contacts objects which have a similar predominance of that element, owing to innate affinity and ubiquity.",
+      "text": "Although the senses, which are recognised by means of inference, are in general aggregates of all the five proto-elements, yet light in the eye, ether in the ear, earth in the smell, water in the taste, and air in the touch are found to predominate.",
       "section": "The Designation of the Senses by their Predominant Composition",
       "verse_start": 14,
       "verse_end": 14,
       "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "14",
+      "part_note": "piece 1 of verse 14, printed without a part number on the website"
+    },
+    {
+      "verse_number": "14-2",
+      "text": "From among these, each sense, predominant in one element in particular, contacts objects which have a similar predominance of that element, owing to innate affinity and ubiquity.",
+      "section": "The Designation of the Senses by their Predominant Composition",
+      "verse_start": 14,
+      "verse_end": 14,
+      "verse_part": 2,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "14-1",
+      "part_note": "piece 2 of verse 14, printed as part 1 on the website"
     },
     {
       "verse_number": "15",
@@ -258,14 +262,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "18-7",
+      "verse_number": "18-6",
       "text": "Fellow ship with all creatures; winning over the angry; consoling the frightened; befriending the destitute; truthfulness; peaceful disposition; bearing with harsh words, from others, overcoming impatience; showing a tranquil disposition; and removing the causes of passion and aversion.",
       "section": "The Rules of the Good Life",
       "verse_start": 18,
       "verse_end": 18,
-      "verse_part": 7,
+      "verse_part": 6,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18-7",
+      "part_note": "piece 6 of verse 18, printed as part 7 on the website"
     },
     {
       "verse_number": "19-1",
@@ -338,14 +344,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "19",
+      "verse_number": "19-8",
       "text": "Step not out of doors without touching precious stones, sacrificial ghee, worshipful and auspicious objects, and flowers; do not walk by having holy and auspicious objects to your left and things of a dissimilar nature to your right;",
       "section": "The interdictions on Evil Practices",
       "verse_start": 19,
       "verse_end": 19,
-      "verse_part": null,
+      "verse_part": 8,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "19",
+      "part_note": "piece 8 of verse 19, printed without a part number on the website"
     },
     {
       "verse_number": "20-1",
@@ -358,14 +366,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "20",
+      "verse_number": "20-2",
       "text": "Partake not of a meal without leaving remnants except of curds, honey, salt, roasted-grain-flour and ghee; eat not curds at night, eat not roasted grain flour by itself or at night or after a meal or in large quantities or at both meals, or interspersed with draughts of water; eat not by tearing with the teeth.",
       "section": "The interdictions on Evil Practices",
       "verse_start": 20,
       "verse_end": 20,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "20",
+      "part_note": "piece 2 of verse 20, printed without a part number on the website"
     },
     {
       "verse_number": "21-1",
@@ -378,14 +388,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "21",
+      "verse_number": "21-2",
       "text": "Do not make water on the road, do not blow the nose amidst a crowd, while eating and while engaged in auspicious acts like Japa, Homa, study and Bali-offerings to gods.",
       "section": "The interdictions on Evil Practices",
       "verse_start": 21,
       "verse_end": 21,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "21",
+      "part_note": "piece 2 of verse 21, printed without a part number on the website"
     },
     {
       "verse_number": "22-1",
@@ -438,14 +450,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "25",
+      "verse_number": "25-2",
       "text": "Divulge not secrets; do not contemn any one; be not self conceited; be not inept; be not obstructive; be not carping; speak not ill of the brahmanas; raise not your staff against a cow; defy not the elders, teachers, guilds and kings; do not talk over-much; break not off with the relations, companions, helpers in adversity and those who know your secrets.",
       "section": "The interdictions on Evil Practices",
       "verse_start": 25,
       "verse_end": 25,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "25",
+      "part_note": "piece 2 of verse 25, printed without a part number on the website"
     },
     {
       "verse_number": "26",
@@ -468,34 +482,40 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "27",
+      "verse_number": "27-2",
       "text": "Do not give way to anger and joy; do not nurse your sorrows; be not arrogant in success and dejected iu defeat; remind yourself constantly of the vanity of things: be decided as to causes and their effects and consequently devoted to benevolent enterprises; do not grow complacent with your achievements; do not lose heart; do not recall calumny.",
       "section": "The interdictions on Evil Practices",
       "verse_start": 27,
       "verse_end": 27,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "28",
-      "text": "Pour not libations of holu ghee, barley, til, small sacrificial grass and rape seed in the sacrificial fire, in an unclean condition, if you desire blessings.",
-      "section": "The Auspicious Life",
-      "verse_start": 28,
-      "verse_end": 28,
-      "verse_part": null,
-      "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "27",
+      "part_note": "piece 2 of verse 27, printed without a part number on the website"
     },
     {
       "verse_number": "28-1",
-      "text": "Bathe to the incantation of the scriptural texts beginning with the words, \"May the Fire not leave me\", \"May the wind grant me life\", \"May Vishnu grant me strength\", \"May Indra grant me virility\", \"May the waters enter me auspiciously\", \"The Waters are indeed the source of happiness\" etc. and having laved the lips twice and having besprinkled the feet, touch the body with water on the cavities of the head, on the heart and on the top of the head.",
+      "text": "Pour not libations of holu ghee, barley, til, small sacrificial grass and rape seed in the sacrificial fire, in an unclean condition, if you desire blessings.",
       "section": "The Auspicious Life",
       "verse_start": 28,
       "verse_end": 28,
       "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "28",
+      "part_note": "piece 1 of verse 28, printed without a part number on the website"
+    },
+    {
+      "verse_number": "28-2",
+      "text": "Bathe to the incantation of the scriptural texts beginning with the words, \"May the Fire not leave me\", \"May the wind grant me life\", \"May Vishnu grant me strength\", \"May Indra grant me virility\", \"May the waters enter me auspiciously\", \"The Waters are indeed the source of happiness\" etc. and having laved the lips twice and having besprinkled the feet, touch the body with water on the cavities of the head, on the heart and on the top of the head.",
+      "section": "The Auspicious Life",
+      "verse_start": 28,
+      "verse_end": 28,
+      "verse_part": 2,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "28-1",
+      "part_note": "piece 2 of verse 28, printed as part 1 on the website"
     },
     {
       "verse_number": "29",

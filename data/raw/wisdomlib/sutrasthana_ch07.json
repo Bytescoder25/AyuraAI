@@ -5,7 +5,7 @@
   "chapter_number": 7,
   "chapter_title": "Natural urges (vega) should not be suppressed",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627517.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -320,24 +320,28 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "33",
-      "text": "Fatigue, exhaustion, wasting, thirst, hemothermia, dyspnea, asthma, cough, fever and vomiting result from over-exercise.",
-      "section": "The Evils of OverExercise",
-      "verse_start": 33,
-      "verse_end": 33,
-      "verse_part": null,
-      "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
       "verse_number": "33-1",
-      "text": "The appearance of perspiration, increased respiration, lightness of limbs and a feeling of oppression in the cardiac region indicate the full measure of physical exercise.",
+      "text": "Fatigue, exhaustion, wasting, thirst, hemothermia, dyspnea, asthma, cough, fever and vomiting result from over-exercise.",
       "section": "The Evils of OverExercise",
       "verse_start": 33,
       "verse_end": 33,
       "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "33",
+      "part_note": "piece 1 of verse 33, printed without a part number on the website"
+    },
+    {
+      "verse_number": "33-2",
+      "text": "The appearance of perspiration, increased respiration, lightness of limbs and a feeling of oppression in the cardiac region indicate the full measure of physical exercise.",
+      "section": "The Evils of OverExercise",
+      "verse_start": 33,
+      "verse_end": 33,
+      "verse_part": 2,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "33-1",
+      "part_note": "piece 2 of verse 33, printed as part 1 on the website"
     },
     {
       "verse_number": "34",

@@ -32,7 +32,9 @@ def test_abbreviated_range():
 def test_sub_verse_parts_are_not_ranges():
     verses = run("3-1", "3-2", "3", "4")
     assert spans(verses) == [(3, 3), (3, 3), (3, 3), (4, 4)]
-    assert [v["verse_part"] for v in verses] == [1, 2, None, None]
+    # The bare "3" is the verse's last piece: part 3 (pass 4), not a repair.
+    assert [v["verse_part"] for v in verses] == [1, 2, 3, None]
+    assert verses[2]["source_label"] == "3" and "part_note" in verses[2]
     assert not any(v.get("label_note") for v in verses)
 
 
@@ -104,3 +106,39 @@ def test_verse_mentioning_agnivesha_is_not_a_closing_line():
     verses = run("52", "53", texts={1: "Whatever is found herein of the science of therapeutics, "
                                        "compiled by Agnivesha for the good of the world."})
     assert not verses[1]["is_colophon"]
+
+
+def _labels_after(*labels):
+    from charaka_scraper.verse_numbers import normalise_labels
+    verses = [{"verse_number": label, "text": f"text {i}"} for i, label in enumerate(labels)]
+    normalise_labels(verses)
+    return [v["verse_number"] for v in verses]
+
+
+def test_last_piece_printed_bare_gets_the_next_part():
+    assert _labels_after("49", "50-1", "50", "51") == ["49", "50-1", "50-2", "51"]
+
+
+def test_pieces_without_part_numbers_are_numbered():
+    assert _labels_after("67", "68", "68", "69") == ["67", "68-1", "68-2", "69"]
+
+
+def test_first_piece_printed_bare():
+    assert _labels_after("8", "9", "9-2", "10") == ["8", "9-1", "9-2", "10"]
+
+
+def test_part_numbers_equal_to_or_above_the_verse_are_parts():
+    # "3-3" and "3-4" continue 3-1, 3-2: parts, not the ranges 3..3 and 3..4.
+    assert _labels_after("2", "3-1", "3-2", "3-3", "3-4", "4") == ["2", "3-1", "3-2", "3-3", "3-4", "4"]
+
+
+def test_repeated_part_number_is_renumbered():
+    assert _labels_after("12", "13-4", "13-5", "13-5", "14") == ["12", "13-4", "13-5", "13-6", "14"]
+
+
+def test_first_piece_out_of_line_takes_one_less_than_the_second():
+    assert _labels_after("17", "18-11", "18-2", "18-3") == ["17", "18-1", "18-2", "18-3"]
+
+
+def test_half_verses_are_not_parts():
+    assert _labels_after("40", "41", "41½", "42") == ["40", "41", "41½", "42"]

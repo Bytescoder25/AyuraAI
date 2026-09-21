@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "passages": [
     {
       "passage_id": "sutrasthana_ch26_v001-002",
@@ -110,7 +110,7 @@
           "8-5",
           "8-6",
           "8-7",
-          "8"
+          "8-8"
         ]
       },
       "wisdomlib_pages": null,
@@ -140,11 +140,11 @@
         ],
         "wisdomlib": [
           "9-1",
-          "9-1",
+          "9-2",
+          "9-3",
           "9-4",
           "9-5",
-          "9-6",
-          "9"
+          "9-6"
         ]
       },
       "wisdomlib_pages": null,
@@ -174,7 +174,7 @@
         ],
         "wisdomlib": [
           "10-1",
-          "10"
+          "10-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -207,7 +207,7 @@
           "11-2",
           "11-3",
           "11-4",
-          "11"
+          "11-5"
         ]
       },
       "wisdomlib_pages": null,
@@ -266,7 +266,7 @@
         ],
         "wisdomlib": [
           "13-1",
-          "13"
+          "13-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -624,7 +624,7 @@
         "wisdomlib": [
           "40-1",
           "40-2",
-          "40"
+          "40-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -655,7 +655,7 @@
         "wisdomlib": [
           "41-1",
           "41-2",
-          "41"
+          "41-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -718,7 +718,7 @@
           "43-6"
         ],
         "wisdomlib": [
-          "43",
+          "43-1",
           "43-2",
           "43-3",
           "43-4",
@@ -729,9 +729,9 @@
           "43-9",
           "43-10",
           "43-11",
+          "43-12",
           "43-13",
-          "43-14",
-          "43"
+          "43-14"
         ]
       },
       "wisdomlib_pages": null,
@@ -761,7 +761,7 @@
         ],
         "wisdomlib": [
           "44-1",
-          "44"
+          "44-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1242,7 +1242,7 @@
         ],
         "wisdomlib": [
           "81-1",
-          "81"
+          "81-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1272,7 +1272,7 @@
         ],
         "wisdomlib": [
           "82-1",
-          "82"
+          "82-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1302,7 +1302,7 @@
         ],
         "wisdomlib": [
           "83-1",
-          "83"
+          "83-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1337,19 +1337,19 @@
           "84-4",
           "84-5",
           "84-6",
+          "84-7",
           "84-8",
+          "84-9",
           "84-10",
           "84-11",
           "84-12",
+          "84-13",
           "84-14",
           "84-15",
+          "84-16",
           "84-17",
           "84-18",
-          "84-19",
-          "84-20",
-          "84-21",
-          "84-22",
-          "84"
+          "84-19"
         ]
       },
       "wisdomlib_pages": null,
@@ -1492,8 +1492,8 @@
         ],
         "wisdomlib": [
           "104-1",
-          "104",
-          "105"
+          "104-2",
+          "105-1"
         ]
       },
       "wisdomlib_pages": null,
@@ -1502,8 +1502,8 @@
       "notes": [
         {
           "source": "wisdomlib",
-          "label": "105",
-          "note": "edition difference: WisdomLib verse 105 matches CarakaSamhitaOnline verse 104 (similarity 0.36 against 0.18); placed with it"
+          "label": "105-1",
+          "note": "edition difference: WisdomLib verse 105-1 matches CarakaSamhitaOnline verse 104 (similarity 0.36 against 0.18); placed with it"
         }
       ],
       "word_count": 34
@@ -1528,7 +1528,7 @@
           "105-106"
         ],
         "wisdomlib": [
-          "105"
+          "105-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -1593,7 +1593,7 @@
   ],
   "realigned": [
     {
-      "wisdomlib": "105",
+      "wisdomlib": "105-1",
       "moved_to": "104",
       "pada": null,
       "similarity_own": 0.18,

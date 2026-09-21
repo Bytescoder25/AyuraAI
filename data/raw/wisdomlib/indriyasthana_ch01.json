@@ -5,7 +5,7 @@
   "chapter_number": 1,
   "chapter_title": "Prognosis from voice and complexion (varna-svara)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083011.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -88,14 +88,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "7",
+      "verse_number": "7-3",
       "text": "The morbid condition referable to factors which appear to behave like the etiological factors, is that which resembles the condition brought about by etiological factors. It is this undetermined condition of morbidity which the physicians regard as the determination in the ascertainment of the remaining life-span. It is, moreover, this morbid condition resulting from the exhaustion of the life-measure and recalling a corpselike appearance that the wise delineate for the purpose of ascertaining the remaining portion of the life-span. It is with reference to this condition that we shall get out the signs and symptoms observed-in the body of the patient who is fated to die. This is the gist of the subject. We shall explain this at greater length",
       "section": "The normal and the abnormal traits",
       "verse_start": 7,
       "verse_end": 7,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "7",
+      "part_note": "piece 3 of verse 7, printed without a part number on the website"
     },
     {
       "verse_number": "8",
@@ -178,14 +180,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "15",
+      "verse_number": "15-2",
       "text": "The pathological conditions of speech that are like the bleating of a sheep, or low voiced, choked, indistinct, quivering, painful and like stammer are considered to be abnormal varieties of speech. As regards other pathological conditions of speech such as the recurrence of an original abnormality or the development of a fresh one, the student should learn to know by close observation. Such are the normal and abnormal varieties of speech.",
       "section": "Fatal prognostic discolorations and voice-changes",
       "verse_start": 15,
       "verse_end": 15,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "15",
+      "part_note": "piece 2 of verse 15, printed without a part number on the website"
     },
     {
       "verse_number": "16",
@@ -238,28 +242,31 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "21",
+      "verse_number": "21-1",
       "text": "If moles, port-wine marks, freckles, and network of vessels of various kinds suddenly appear in the face of the patient, he is destined to die",
       "section": "Fatal prognostic discolorations and voice-changes",
       "verse_start": 21,
       "verse_end": 21,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "21",
+      "part_note": "piece 1 of verse 21, printed without a part number on the website"
     },
     {
-      "verse_number": "21",
+      "verse_number": "21-2",
       "text": "Flower-like marks on the nails and the teeth, tartar on the teeth or powdery stuff on the teeth-these, are the symptoms of approaching death.",
       "section": "Fatal prognostic discolorations and voice-changes",
       "verse_start": 21,
       "verse_end": 21,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
       "verse_uncertain": false,
       "source_label": "22",
       "verse_inferred": false,
       "number_source": "manual",
-      "label_note": "fixed by hand (manual_fixes.json item 015)"
+      "label_note": "fixed by hand (manual_fixes.json item 015)",
+      "part_note": "piece 2 of verse 21, printed without a part number on the website"
     },
     {
       "verse_number": "22",
@@ -304,28 +311,31 @@
       "label_note": "fixed by hand (manual_fixes.json item 018)"
     },
     {
-      "verse_number": "26",
+      "verse_number": "26-1",
       "text": "Whatever other pathological conditions of complexion and voice [varna-svara] are seen in a patient, wasted of strength and flesh-all of them, denote the dawn of death.\nHere is the recapitulatory verse-",
       "section": "Fatal prognostic discolorations and voice-changes",
       "verse_start": 26,
       "verse_end": 26,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "26",
+      "part_note": "piece 1 of verse 26, printed without a part number on the website"
     },
     {
-      "verse_number": "26",
+      "verse_number": "26-2",
       "text": "Thus have been declared the signs and symptoms of fatal prognosis in the subject of complexion and voice [varna-svara]. He, who knows these thoroughly, well will not be confused in the art of prognosis",
       "section": "Summary",
       "verse_start": 26,
       "verse_end": 26,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
       "verse_uncertain": false,
       "source_label": "27",
       "label_note": "fixed by hand (manual_fixes.json item 003)",
       "verse_inferred": false,
-      "number_source": "manual"
+      "number_source": "manual",
+      "part_note": "piece 2 of verse 26, printed without a part number on the website"
     },
     {
       "verse_number": "1",

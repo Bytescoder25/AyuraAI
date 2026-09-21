@@ -5,7 +5,7 @@
   "chapter_number": 12,
   "chapter_title": "The remaining best kinds of Enema (uttara-basti-siddhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083088.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -178,14 +178,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "14",
+      "verse_number": "14-9",
       "text": "Thus have been described the various kinds of disorders arising from these eight violations of the rules of behaviour for the convalescent.",
       "section": "Contra-indications in one that has not regained health",
       "verse_start": 14,
       "verse_end": 14,
-      "verse_part": null,
+      "verse_part": 9,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "14",
+      "part_note": "piece 9 of verse 14, printed without a part number on the website"
     },
     {
       "verse_number": "15-1",
@@ -238,14 +240,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "15",
+      "verse_number": "15-6",
       "text": "In disorders arising from sexuality, the remedial measures indicated are:-the use of medicated milk or ghee prepared with the life-promoter group of drugs, sudations, inunctions and fomentations curative of Vata, diet promotive of the seminal secretion, unctuous articles, oleation procedures, longevity-promoting enemas (Yāpanā Basti) and unctuous enemas. In conditions of the vitiation of the urine or pain in the bladder, oil prepared with milk and drugs of the ticktrefoil group and the life-promoter group.",
       "section": "Treatment of Complications",
       "verse_start": 15,
       "verse_end": 15,
-      "verse_part": null,
+      "verse_part": 6,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "15",
+      "part_note": "piece 6 of verse 15, printed without a part number on the website"
     },
     {
       "verse_number": "16-1",
@@ -358,14 +362,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "16",
+      "verse_number": "16-12",
       "text": "Take twenty tolas of the penta-radices of the ticktrefoil group and 40 tolas of the Shali rice, Shashtika rice, barley, wheat and black gram and boil the whole in goat's milk till it is reduced to one-fourth its original quantity; add to this, the contents of hen's eggs and equal quantities of honey, ghee, sugar, rock salt and sanchal salt. This enema acts as a most effective aphrodisiac and is promotive of strength and complexion. Thus, we have described the twelve enemas, promotive of longevity.",
       "section": "The Various Yapana Enemata",
       "verse_start": 16,
       "verse_end": 16,
-      "verse_part": null,
+      "verse_part": 12,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "16",
+      "part_note": "piece 12 of verse 16, printed without a part number on the website"
     },
     {
       "verse_number": "17",
@@ -438,104 +444,124 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "18-8",
+      "verse_number": "18-7",
       "text": "An enema may be prepared from milk boiled with the testes of the bull, sheep and boar and the flesh of crab and sparrow with the addition of blaffaris, long-leaved barleria, cowage, honey, ghee and rock salt and a little common salt.",
+      "section": "The Various Yapana Enemata",
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_part": 7,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "18-8",
+      "part_note": "piece 7 of verse 18, printed as part 8 on the website"
+    },
+    {
+      "verse_number": "18-8",
+      "text": "An enema may be prepared by taking forty tolas of the decoction of decaradices and the meat juices of peacock, swan and domestic fowl and adding to it 32 tolas of til oil, ghee, flesh-marrow and bone-marrow and the paste of dill seed, nut-grass and juniper and mixed with salt. This enema is curative of Vata disorders affecting the feet, ankles, thighs, knees, calves, pelvis, groins, bladder and the testes.",
       "section": "The Various Yapana Enemata",
       "verse_start": 18,
       "verse_end": 18,
       "verse_part": 8,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18-9",
+      "part_note": "piece 8 of verse 18, printed as part 9 on the website"
     },
     {
       "verse_number": "18-9",
-      "text": "An enema may be prepared by taking forty tolas of the decoction of decaradices and the meat juices of peacock, swan and domestic fowl and adding to it 32 tolas of til oil, ghee, flesh-marrow and bone-marrow and the paste of dill seed, nut-grass and juniper and mixed with salt. This enema is curative of Vata disorders affecting the feet, ankles, thighs, knees, calves, pelvis, groins, bladder and the testes.",
+      "text": "Enemas may be prepared in this manner with the meat-juices of deer, birds of the gallinaceous group, wet-land creatures and burrowing animals as well.",
       "section": "The Various Yapana Enemata",
       "verse_start": 18,
       "verse_end": 18,
       "verse_part": 9,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18-10",
+      "part_note": "piece 9 of verse 18, printed as part 10 on the website"
     },
     {
       "verse_number": "18-10",
-      "text": "Enemas may be prepared in this manner with the meat-juices of deer, birds of the gallinaceous group, wet-land creatures and burrowing animals as well.",
+      "text": "Take 16 tolas of honey and ghee, and add an equal quantity of hot water. Prepare this with two tolas of dill seed and half a tola of rock salt. This enema is highly promotive of virility and is curative of dysuria and disorders of Pitta and Vata.",
       "section": "The Various Yapana Enemata",
       "verse_start": 18,
       "verse_end": 18,
       "verse_part": 10,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18-11",
+      "part_note": "piece 10 of verse 18, printed as part 11 on the website"
     },
     {
       "verse_number": "18-11",
-      "text": "Take 16 tolas of honey and ghee, and add an equal quantity of hot water. Prepare this with two tolas of dill seed and half a tola of rock salt. This enema is highly promotive of virility and is curative of dysuria and disorders of Pitta and Vata.",
+      "text": "An enema may be prepared from 255 tolas of fresh ghee, til oil, flesh marrow and bone-marrow and two tolas of juniper with the addition of half a tola of rock salt. This enema is highly promotive of virility and curative of dysuria and Pitta-diseases and is, besides, a good vitalizer.",
       "section": "The Various Yapana Enemata",
       "verse_start": 18,
       "verse_end": 18,
       "verse_part": 11,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18-2",
+      "part_note": "piece 11 of verse 18, printed as part 2 on the website"
     },
     {
-      "verse_number": "18-2",
-      "text": "An enema may be prepared from 255 tolas of fresh ghee, til oil, flesh marrow and bone-marrow and two tolas of juniper with the addition of half a tola of rock salt. This enema is highly promotive of virility and curative of dysuria and Pitta-diseases and is, besides, a good vitalizer.",
+      "verse_number": "18-12",
+      "text": "An enema may be prepared from 32 tolas of honey and oil and two tolas of dill-seed with the addition of half a tola of rock-salt. This enema is digestive-stimulant, roborant, pro-motive of strength and complexion, harmless, highly promotive of virility, vitalizing and curative of helminthiasis, dermatosis, misperistalsis, Gulma, piles, inguinal swellings, splenic disorders and urinary anomalies.",
       "section": "The Various Yapana Enemata",
       "verse_start": 18,
       "verse_end": 18,
-      "verse_part": 2,
+      "verse_part": 12,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18-13",
+      "part_note": "piece 12 of verse 18, printed as part 13 on the website"
     },
     {
       "verse_number": "18-13",
-      "text": "An enema may be prepared from 32 tolas of honey and oil and two tolas of dill-seed with the addition of half a tola of rock-salt. This enema is digestive-stimulant, roborant, pro-motive of strength and complexion, harmless, highly promotive of virility, vitalizing and curative of helminthiasis, dermatosis, misperistalsis, Gulma, piles, inguinal swellings, splenic disorders and urinary anomalies.",
+      "text": "Similarly, an enema may be prepared from honey and ghee with an equal amount of milk and the addition of the paste described above. This enema is promotive of strength and complexion, a great virilific, harmless, curative of suppuration of the bladder and the phallus, griping pain, dysuria and Pitta-disorders and is a vitalizer.",
       "section": "The Various Yapana Enemata",
       "verse_start": 18,
       "verse_end": 18,
       "verse_part": 13,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18-14",
+      "part_note": "piece 13 of verse 18, printed as part 14 on the website"
     },
     {
       "verse_number": "18-14",
-      "text": "Similarly, an enema may be prepared from honey and ghee with an equal amount of milk and the addition of the paste described above. This enema is promotive of strength and complexion, a great virilific, harmless, curative of suppuration of the bladder and the phallus, griping pain, dysuria and Pitta-disorders and is a vitalizer.",
+      "text": "Similarly, an enema may be prepared from honey and ghee with an equal quantity of meat-juices and the addition of a tola of nut-grass. This enema is curative of Vata, Kapha, hyperesthesia of the feet, Gulma, -pronounced contracture of the pelvis, thigh and knee regions, and pain in the bladder, testes, phallus, pelvis and back.",
       "section": "The Various Yapana Enemata",
       "verse_start": 18,
       "verse_end": 18,
       "verse_part": 14,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18-15",
+      "part_note": "piece 14 of verse 18, printed as part 15 on the website"
     },
     {
       "verse_number": "18-15",
-      "text": "Similarly, an enema may be prepared from honey and ghee with an equal quantity of meat-juices and the addition of a tola of nut-grass. This enema is curative of Vata, Kapha, hyperesthesia of the feet, Gulma, -pronounced contracture of the pelvis, thigh and knee regions, and pain in the bladder, testes, phallus, pelvis and back.",
+      "text": "An enema may be prepared from 56 tolas of Sura and Sauvira wines, horse-gram, meat-juice, honey, ghee and til oil with the addition of the paste of nut grass, dill seed and salt. This enema is curative of all Vata disorders.",
       "section": "The Various Yapana Enemata",
       "verse_start": 18,
       "verse_end": 18,
       "verse_part": 15,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18-16",
+      "part_note": "piece 15 of verse 18, printed as part 16 on the website"
     },
     {
       "verse_number": "18-16",
-      "text": "An enema may be prepared from 56 tolas of Sura and Sauvira wines, horse-gram, meat-juice, honey, ghee and til oil with the addition of the paste of nut grass, dill seed and salt. This enema is curative of all Vata disorders.",
+      "text": "Decoct the two pentaradices, the three myrobalans, bael and emetic nut in cow's urine and add the paste of kurchi, emetic nut, nut grass and Patha as also rock salt, barley-alkali, honey and til oil. This enema is indicated in conditions of Kapha-disorder, distension of the bladder, retention of flatus and semen, anemia, indigestion, acute alimentary irritation and intestinal torpor.\n19-(la). We shall now describe the unctuous preparations used in enema, which are the best promotives of virility.\n19-(1b). Take 64 tolas of each of the mechanically expressed juices of climb'ng asparagus, guduch, sugarcane, white yam, emblic myrobalan, grapes and dates and add to it 128 tolas each of ghee, til oil and milk of cow, buffalo and goat, as also the paste of Jivaka, Rishabhaka, Meda, Mahameda, bamboo manna, Indian water chestnut, Madhulika, aquatic and terrestrial liquorice, blaffaris, long pepper, lotus seeds, blue lotus, cadamba flower and the pollen of the white lotus; prepare these by adding 64 tolas of the flesh of spotted deer and hyena, and contents of the egg, fresh-marrow, bone-marrow etc., and of the domestic fowl, sparrow, Cakora, koel, pea-fowl, common myna, weaver bird, lily trotter, and swan.\n19-(1c) Then, having duly worshipped the god Shiva, the preparation should be placed on the back of an elephant and a white umbrella held over it to the accompaniment of Vedic chants, blowing of the couches and the beating of the hand-drum aud the kettle drum. Add to this unctuous preparation 1/3 its quantity of honey and administer it as an enema to the accompaniment of the sounds of auspicious words, benedictions, prayers, and divine worship.",
       "section": "The Various Yapana Enemata",
       "verse_start": 18,
       "verse_end": 18,
       "verse_part": 16,
       "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "18",
-      "text": "Decoct the two pentaradices, the three myrobalans, bael and emetic nut in cow's urine and add the paste of kurchi, emetic nut, nut grass and Patha as also rock salt, barley-alkali, honey and til oil. This enema is indicated in conditions of Kapha-disorder, distension of the bladder, retention of flatus and semen, anemia, indigestion, acute alimentary irritation and intestinal torpor.\n19-(la). We shall now describe the unctuous preparations used in enema, which are the best promotives of virility.\n19-(1b). Take 64 tolas of each of the mechanically expressed juices of climb'ng asparagus, guduch, sugarcane, white yam, emblic myrobalan, grapes and dates and add to it 128 tolas each of ghee, til oil and milk of cow, buffalo and goat, as also the paste of Jivaka, Rishabhaka, Meda, Mahameda, bamboo manna, Indian water chestnut, Madhulika, aquatic and terrestrial liquorice, blaffaris, long pepper, lotus seeds, blue lotus, cadamba flower and the pollen of the white lotus; prepare these by adding 64 tolas of the flesh of spotted deer and hyena, and contents of the egg, fresh-marrow, bone-marrow etc., and of the domestic fowl, sparrow, Cakora, koel, pea-fowl, common myna, weaver bird, lily trotter, and swan.\n19-(1c) Then, having duly worshipped the god Shiva, the preparation should be placed on the back of an elephant and a white umbrella held over it to the accompaniment of Vedic chants, blowing of the couches and the beating of the hand-drum aud the kettle drum. Add to this unctuous preparation 1/3 its quantity of honey and administer it as an enema to the accompaniment of the sounds of auspicious words, benedictions, prayers, and divine worship.",
-      "section": "The Various Yapana Enemata",
-      "verse_start": 18,
-      "verse_end": 18,
-      "verse_part": null,
-      "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18",
+      "part_note": "piece 16 of verse 18, printed without a part number on the website"
     },
     {
       "verse_number": "19-1",
@@ -568,14 +594,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "19",
+      "verse_number": "19-4",
       "text": "Thus we have described the vitalizing unctuous preparations for enema. If a man is affluent enough he may have these preparations cooked hundred times or a thousand times over and over in order to dynamize the potency and action of these preparations.\nHere are verses again-",
       "section": "Virilific unctuous Enemata",
       "verse_start": 19,
       "verse_end": 19,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "19",
+      "part_note": "piece 4 of verse 19, printed without a part number on the website"
     },
     {
       "verse_number": "20-22",

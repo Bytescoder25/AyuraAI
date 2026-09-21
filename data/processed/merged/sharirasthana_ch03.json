@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "passages": [
     {
       "passage_id": "sharirasthana_ch03_v001-002",
@@ -74,7 +74,7 @@
         ],
         "wisdomlib": [
           "3-1",
-          "3"
+          "3-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -120,7 +120,7 @@
           "4",
           "5",
           "6-1",
-          "6"
+          "6-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -202,7 +202,7 @@
       "transliteration_generated": false,
       "english": "The mother, the father and the soul independently cannot produce an embryo. They contribute to some extent independently and to some extent, they work under the influence of karma (results of actions of the past life). They possess the capacity to do certain things on their own, but for other few things, they do not. When these factors combine with other factors, such as mind, sense organs, sperm, ovum etc. in their excellent conditions, depending upon their karma, they form the embryo by themselves. When there are deficiencies in these factors, the soul cannot form an embryo. It is well-known that self-realized souls can enter the wombs they desire and attain salvation. The soul itself is responsible for the pleasure and pain of the individual. The embryo is not formed by anything other than the soul. Nothing can be germinated without seeds.",
       "english_source": "carakaonline",
-      "english_alt": "(1). However, neither the mother, nor the father, nor yet the spirit is in the total sense, an autonomous agent in the formation of the embryo. They (the mother etc.) act to some extent by themselves and to some extent under the compulsion of actions done iu a former life; again sometimes they are equipped with the means and sometimes they are not.\n\nWhere there is the conjunction of means such as the mind etc., there the autonomy of the agent is limited only by the scope of the instruments; where no such scope is afforded, there is no autonomy. But on this score it cannot be contended that the spirit is incapable of engendering the embryo, because it happens that the instruments are defective. Moreover, the entering into the desired womb [i.e., garbha], the sovereign powers and the final liberation are regarded, by the theologians, to be applicable only to the spirit.\n\nFor there is none else who is the subject of pleasure and pain. Nor from any source other than the self does the springing embryo take its rise; there is no rise of the seedling without the seed.",
+      "english_alt": "However, neither the mother, nor the father, nor yet the spirit is in the total sense, an autonomous agent in the formation of the embryo. They (the mother etc.) act to some extent by themselves and to some extent under the compulsion of actions done iu a former life; again sometimes they are equipped with the means and sometimes they are not.\n\nWhere there is the conjunction of means such as the mind etc., there the autonomy of the agent is limited only by the scope of the instruments; where no such scope is afforded, there is no autonomy. But on this score it cannot be contended that the spirit is incapable of engendering the embryo, because it happens that the instruments are defective. Moreover, the entering into the desired womb [i.e., garbha], the sovereign powers and the final liberation are regarded, by the theologians, to be applicable only to the spirit.\n\nFor there is none else who is the subject of pleasure and pain. Nor from any source other than the self does the springing embryo take its rise; there is no rise of the seedling without the seed.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
@@ -210,7 +210,7 @@
           "9"
         ],
         "wisdomlib": [
-          "9",
+          "9-1",
           "9-2",
           "9-3"
         ]
@@ -242,7 +242,7 @@
         ],
         "wisdomlib": [
           "10-1",
-          "10"
+          "10-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -273,7 +273,7 @@
         "wisdomlib": [
           "11-1",
           "11-2",
-          "11"
+          "11-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -304,7 +304,7 @@
         "wisdomlib": [
           "12-1",
           "12-2",
-          "12"
+          "12-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -336,7 +336,7 @@
           "13-1",
           "13-2",
           "13-3",
-          "13"
+          "13-4"
         ]
       },
       "wisdomlib_pages": null,
@@ -425,7 +425,7 @@
         "wisdomlib": [
           "16-1",
           "16-2",
-          "16"
+          "16-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -703,6 +703,6 @@
     "agreement_score": 1.0,
     "closing_lines": 2,
     "words_english": 2728,
-    "words_english_alt": 3116
+    "words_english_alt": 3115
   }
 }

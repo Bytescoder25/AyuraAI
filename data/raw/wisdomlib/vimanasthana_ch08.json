@@ -5,7 +5,7 @@
   "chapter_number": 8,
   "chapter_title": "The Treatment of Disease (roga-bhishaj-jiti-vimana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730015.html",
-  "scraped_at": "2026-09-21T12:49:53+00:00",
+  "scraped_at": "2026-09-21T12:54:44+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -48,14 +48,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "3",
+      "verse_number": "3-3",
       "text": "For, such a treatise, like the unclouded sun, dispelling darkness, illuminates everything.",
       "section": "Selection of Texts",
       "verse_start": 3,
       "verse_end": 3,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "3",
+      "part_note": "piece 3 of verse 3, printed without a part number on the website"
     },
     {
       "verse_number": "4-1",
@@ -78,14 +80,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "4",
+      "verse_number": "4-3",
       "text": "The teacher endowed with such qualities equips quickly the good disciple with all the qualities of a physician, just as the rain-clouds at the proper season endow the fertile field with the best of crops",
       "section": "Selection of the Teacher",
       "verse_start": 4,
       "verse_end": 4,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "4",
+      "part_note": "piece 3 of verse 4, printed without a part number on the website"
     },
     {
       "verse_number": "5-1",
@@ -98,14 +102,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "5",
+      "verse_number": "5-2",
       "text": "Then having, through his kindness, received the whole science, the student should, for the sake of strengthening his understanding, strive constantly and well to perfect himself in his grasp of nomenclature, the interpretation of their meaning and in the power of exposition.",
       "section": "Selection of the Teacher",
       "verse_start": 5,
       "verse_end": 5,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "5",
+      "part_note": "piece 2 of verse 5, printed without a part number on the website"
     },
     {
       "verse_number": "6",
@@ -138,14 +144,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "8",
+      "verse_number": "8-2",
       "text": "He should be peaceful, noble in disposition, not given to mean acts, straight of eye, face and nose, slender, red and clean of tongue, flawless in teeth and lips, not possessing an indistinct and nasal voice, persevering, free from egotism, intelligent, endowed with the powers of reasoning and memory, liberal minded, suited to the study either by inheritance or by aptitude, devoted to truth, perfect of body, endowed with unimpaired sense faculties, modest, gentle, capable of understanding the nature of things, not irritable, free from addictions of any kind, endowed with character and purity, conduct, affection, skilfulness, courtesy and study, who has single-minded devotion to knowledge both of theory and practical work, who is free from covetousness and sloth, who is desirous of the welfare of all creatures, obedient to all the instructions of his teacher and who is attached to him One, who is endowed with all these qualities, is considered to be fit for receiving instruction.",
       "section": "The Qualities in a Student",
       "verse_start": 8,
       "verse_end": 8,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "8",
+      "part_note": "piece 2 of verse 8, printed without a part number on the website"
     },
     {
       "verse_number": "9",
@@ -258,14 +266,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "13",
+      "verse_number": "13-8",
       "text": "Though possessed of knowledge one should not boast very much cf one's knowledge Most people are offended by the boastfulness of even those who are otherwise good and authoritative",
       "section": "The Oath of initiation",
       "verse_start": 13,
       "verse_end": 13,
-      "verse_part": null,
+      "verse_part": 8,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "13",
+      "part_note": "piece 8 of verse 13, printed without a part number on the website"
     },
     {
       "verse_number": "14-1",
@@ -288,14 +298,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "14",
+      "verse_number": "14-3",
       "text": "To the teacher that has thus spoken, the disciple should say 'Even so'. If he behaves as instructed, he deserves to be taught; else, he does not deserve to be taught. The teacher\nwho teaches the worthy disciples will obtain all the auspicious fruits of teaching, those described and even others not described here and obtains all auspicious qualities for himself as well as for his disciple. Thus has been described the method of instruction",
       "section": "The Oath of initiation",
       "verse_start": 14,
       "verse_end": 14,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "14",
+      "part_note": "piece 3 of verse 14, printed without a part number on the website"
     },
     {
       "verse_number": "15-1",
@@ -308,14 +320,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "15",
+      "verse_number": "15-2",
       "text": "Discussion with a person of the same branch of science is indeed what makes for the increase of knowledge and happiness. It contributes towards the clarity of understanding, increases dialectical skill, broadcasts reputation, dispels doubts regarding things heard by repeated hearing, and confirms the ideas of those that have no doubts. It enables one to hear a few new things in the course of discussion. Sometimes, secret meanings which the teacher imparts to the ministering disciple in a propitious moment gradually, is revealed by the excited disputant, desirous of victory, in the process of discussion. Hence it is that discussion with men of the same branch of science, is applauded by the wise.",
       "section": "In Praise of Discussion",
       "verse_start": 15,
       "verse_end": 15,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "15",
+      "part_note": "piece 2 of verse 15, printed without a part number on the website"
     },
     {
       "verse_number": "16",
@@ -338,14 +352,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "17",
+      "verse_number": "17-2",
       "text": "Discussing with such a person, one should talk confidingly and even inquire confidingly. When one is questioned so confidingly, one must explain clearly the meaning to such a confiding inquirer. One should not be afraid of discomfiture. Having discomfited another, one should not rejoice. One should not boast before others. One should not get deluded by a partial or imperfect grasp of the subject. One should not expatiate on what the other is not at all acquainted with. One should persuade gently and in a spirit of goodness. One should pay great heed to this. This is the method of proper discussion",
       "section": "The. friendly method of Discussion",
       "verse_start": 17,
       "verse_end": 17,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "17",
+      "part_note": "piece 2 of verse 17, printed without a part number on the website"
     },
     {
       "verse_number": "18-1",
@@ -368,14 +384,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "18-1",
+      "verse_number": "18-3",
       "text": "The adepts praise such investigation, for it determines the choice of a wise man's action to engage or not to engage in a discussion. Hence it is that the wise praise such investigation",
       "section": "The Hostile method of Discussion",
       "verse_start": 18,
       "verse_end": 18,
-      "verse_part": 1,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18-1",
+      "part_note": "piece 3 of verse 18, printed as part 1 on the website"
     },
     {
       "verse_number": "18-4",
@@ -398,14 +416,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "18",
+      "verse_number": "18-6",
       "text": "These qualities of himself aud of the opponent must he weigh and find out who out-weighs the other.",
       "section": "The Hostile method of Discussion",
       "verse_start": 18,
       "verse_end": 18,
-      "verse_part": null,
+      "verse_part": 6,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "18",
+      "part_note": "piece 6 of verse 18, printed without a part number on the website"
     },
     {
       "verse_number": "19",
@@ -478,14 +498,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "20",
+      "verse_number": "20-7",
       "text": "Some are of opinion that even with one superior in debate, a person should dispute like this in a hostile debate. But the wise never applaud a person engaging in hostile discussion with a superior",
       "section": "The Hostile method of Discussion",
       "verse_start": 20,
       "verse_end": 20,
-      "verse_part": null,
+      "verse_part": 7,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "20",
+      "part_note": "piece 7 of verse 20, printed without a part number on the website"
     },
     {
       "verse_number": "21-1",
@@ -508,14 +530,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "21",
+      "verse_number": "21-3",
       "text": "They are: the man not versed in the scriptures must be confronted with the texts of the aphorisms. The man lacking in comprehensive knowledge must he confronted with sentences containing difficult words. The man of little retentive power should be confronted with obscure and long-winded sentences; the person with no originality and resourcefulness must be confronted with repetition in different forms of the same meaning. The person of imperfect power of speech must be condemned and objected to for speaking indistinctly; an impudent man must be put to shame and disgraced; the irascible man must be wearied out by words; the pussilanimous [pusillanimous?] man should be intimidated; the inattentive man must be confronted with syllogistic or methodical exposition and vanquished. By these means may one fully overcome an inferior quickly.\nHere are two verses again-",
       "section": "The Hostile method of Discussion",
       "verse_start": 21,
       "verse_end": 21,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "21",
+      "part_note": "piece 3 of verse 21, printed without a part number on the website"
     },
     {
       "verse_number": "22",
@@ -558,14 +582,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "25",
+      "verse_number": "25-2",
       "text": "Or, he must say, \"We are unable to choose the subject. May the assembly determine the subject of debate and the rules of debate as it pleases, as it suits it and as it desires to do,\" and hold his peace.",
       "section": "The Hostile method of Discussion",
       "verse_start": 25,
       "verse_end": 25,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "25",
+      "part_note": "piece 2 of verse 25, printed without a part number on the website"
     },
     {
       "verse_number": "26",
@@ -588,14 +614,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "27",
+      "verse_number": "27-2",
       "text": "They are:-(Vāda) Debate, (Dravya) Substance, (Guṇa) Attribute, (Karma) Action, (Sāmānya) Generality, (Viśeṣa) Particularity, (Samavāya) Coexistence, (Pratijñā) Proposition, (Sthāpanā) proof, (Pratiṣṭhāpanā) Counter proof, (Hetu) Cause, (Dṛṣṭānta) Example, (Upanaya) Application, (Nigamana) Deduction, (Uttara) Rejoinder, (Siddhānta) Conclusion, (Śabda) Verbal testimony, (Pratyakṣa) Direct perception, (Anumāna) Inference, (Aitihya) Tradition, (Aupamya) Analogy, (Saṃśaya) Doubt, (Prayojana) Purpose, (Savyabhicāra) Exceptionable statement, (Jijñāsā) Inquiry, (Vyavasāya) Determination, (Arthaprāpti) Implied meaning, (Saṃbhava) Source, (Anuyojya) Imperfect statement, (Ananuyojya) Perfect statement, (Anuyoga) Question, (Pratyanuyoga) Further question, (Vākyadoṣa) Flaw of speech, (Vākyapraśaṃsā) Excellence of speech, (Chala) Quibbling, (Ahetu) Fallacy, (Atītakāla) Inopportune or too late time, (Upālambha) Censure, (Parihāra) Amendment or correction, (Pratijñāhāni), Abandonment of proposition, (Abhyanujñā) Acceptance, (Hetvantara) Fallacious reason, (Arthāntara) Confusion, (Nigrahasthāna) Point of discomfiture.",
       "section": "The Terms employed in Discussion,",
       "verse_start": 27,
       "verse_end": 27,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "27",
+      "part_note": "piece 2 of verse 27, printed without a part number on the website"
     },
     {
       "verse_number": "28-1",
@@ -608,14 +636,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "28",
+      "verse_number": "28-2",
       "text": "Thus, for instance, when one says there is rebirth and the opponent that there is not, and each adduces reasons for his own position, the debate is 'Jalpa.' The contrary of it is 'Vitanda'-the destructive debate, which is limited only to pointing out the defects in the opponent's position.",
       "section": "The Nature of Debate",
       "verse_start": 28,
       "verse_end": 28,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "28",
+      "part_note": "piece 2 of verse 28, printed without a part number on the website"
     },
     {
       "verse_number": "29",
@@ -648,14 +678,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "31",
+      "verse_number": "31-2",
       "text": "First a proposition is to be made. Then it has to be proved. Flow can a thing that has not been proposed be proved? For example, there is a proposition, like. 'Man is eternal.' Cause:-as he is not made, by any one. Example:-even as space is not made Application:-as space is not made and is eternal, even so is man. Deduction:-hence he is eternal.",
       "section": "Definition of Statement and other terms",
       "verse_start": 31,
       "verse_end": 31,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "31",
+      "part_note": "piece 2 of verse 31, printed without a part number on the website"
     },
     {
       "verse_number": "32-1",
@@ -668,14 +700,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "32",
+      "verse_number": "32-2",
       "text": "For instance, there is a proposition that 'Man is not eternal.' Cause:-man is a sense-object. Example:-even as a pot is. Application:-the pot being a sense-object is not eternal, and so is. man. Deduction:-Hence he is not eternal.",
       "section": "Definition of Statement and other terms",
       "verse_start": 32,
       "verse_end": 32,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "32",
+      "part_note": "piece 2 of verse 32, printed without a part number on the website"
     },
     {
       "verse_number": "33-1",
@@ -688,14 +722,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "33",
+      "verse_number": "33-2",
       "text": "The knowledge that is obtained from these means is 'Truth'.",
       "section": "Definition of Statement and other terms",
       "verse_start": 33,
       "verse_end": 33,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "33",
+      "part_note": "piece 2 of verse 33, printed without a part number on the website"
     },
     {
       "verse_number": "34-1",
@@ -708,14 +744,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "34",
+      "verse_number": "34-2",
       "text": "As for instance, fire is hot. water is fluid, the earth is firm, and the sun illuminates The knowledge of Sankhya (system of philosophy) is as illuminative as the sun.",
       "section": "Definition of Statement and other terms",
       "verse_start": 34,
       "verse_end": 34,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "34",
+      "part_note": "piece 2 of verse 34, printed without a part number on the website"
     },
     {
       "verse_number": "35",
@@ -738,14 +776,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "36",
+      "verse_number": "36-2",
       "text": "For example, when it is said, 'The disease of cold is similar in nature to its cause such as contact with snow and the cold wind', the opponent should declare, 'The diseases are dissimilar in nature to these causes', for the heat, burning sloughing or suppuration are dissimilar to the touch of dew at d the winter-wind. This is called rejoinder or retort in its positive and negative forms.",
       "section": "Definition of Statement and other terms",
       "verse_start": 36,
       "verse_end": 36,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "36",
+      "part_note": "piece 2 of verse 36, printed without a part number on the website"
     },
     {
       "verse_number": "37-1",
@@ -808,14 +848,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "37",
+      "verse_number": "37-7",
       "text": "The hypothetical conclusion is that which is taken for granted by physicians at the time of debate though it has not been established nor investigated into, nor taught nor even based on reason; as for instance we shall talk taking substance to be primary, taking attributes to be primary, taking action as primary etc. These are the four kinds of conclusions.",
       "section": "Definition of Statement and other terms",
       "verse_start": 37,
       "verse_end": 37,
-      "verse_part": null,
+      "verse_part": 7,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "37",
+      "part_note": "piece 7 of verse 37, printed without a part number on the website"
     },
     {
       "verse_number": "38-1",
@@ -858,14 +900,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "38",
+      "verse_number": "38-5",
       "text": "The contrary of the 'True' is 'False.'",
       "section": "Definition of Statement and other terms",
       "verse_start": 38,
       "verse_end": 38,
-      "verse_part": null,
+      "verse_part": 5,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "38",
+      "part_note": "piece 5 of verse 38, printed without a part number on the website"
     },
     {
       "verse_number": "39",
@@ -888,14 +932,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "40",
+      "verse_number": "40-2",
       "text": "For instance, we infer digestive fire from the power of digestion, strength from the power to exercise, one's sense of hearing etc., from one's capacity to perceive sound and other sense-objects",
       "section": "Definition of Statement and other terms",
       "verse_start": 40,
       "verse_end": 40,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "40",
+      "part_note": "piece 2 of verse 40, printed without a part number on the website"
     },
     {
       "verse_number": "41",
@@ -918,14 +964,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "42",
+      "verse_number": "42-2",
       "text": "As for instance, the disease called (Daṇḍaka) rigidity is explained by the word 'staff,' whose quality is wooden rigidity; the disease called (Dhanustambha [Dhanuḥstambha]) tetanus is explained\nby the similarity of the body affected by it to (Dhanus) the bow, and the physician is known as (Iṣvāsa) the releaser of the arrow that hits the mark, for, like the bowman, he successfully hits the cause of disease and restores good health.",
       "section": "Definition of Statement and other terms",
       "verse_start": 42,
       "verse_end": 42,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "42",
+      "part_note": "piece 2 of verse 42, printed without a part number on the website"
     },
     {
       "verse_number": "43-1",
@@ -938,14 +986,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "43",
+      "verse_number": "43-2",
       "text": "Some people are seen with the signs of long life and some without them; some receive treatment and some do not receive treatment. The former type die, while the latter live. Having seen both, there arises the doubt-'Is there premature death or is there not?'",
       "section": "Definition of Statement and other terms",
       "verse_start": 43,
       "verse_end": 43,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "43",
+      "part_note": "piece 2 of verse 43, printed without a part number on the website"
     },
     {
       "verse_number": "44-1",
@@ -958,14 +1008,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "44",
+      "verse_number": "44-2",
       "text": "For instance, a person says, 'If there is untimely death I shall treat myself thus aiding the factors that lengthen my life and avoiding the causes that make for the shortening of life. How will premature death ovepower me then?'",
       "section": "Definition of Statement and other terms",
       "verse_start": 44,
       "verse_end": 44,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "44",
+      "part_note": "piece 2 of verse 44, printed without a part number on the website"
     },
     {
       "verse_number": "45",
@@ -1008,14 +1060,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "48",
+      "verse_number": "48-2",
       "text": "For instance, in a statement \"this disease is not amenable to impletion therapy\", implies \"this disease is amenable to the depletion therapy\". Again, this man should not eat in the day, implies that he should eat in the night.",
       "section": "Definition of Statement and other terms",
       "verse_start": 48,
       "verse_end": 48,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "48",
+      "part_note": "piece 2 of verse 48, printed without a part number on the website"
     },
     {
       "verse_number": "49",
@@ -1038,14 +1092,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "50",
+      "verse_number": "50-2",
       "text": "For instance, \"This diseased amenable to purificatory treatment\", engenders questions like, 'is it amenable to emesis or purgation?'",
       "section": "Definition of Statement and other terms",
       "verse_start": 50,
       "verse_end": 50,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "50",
+      "part_note": "piece 2 of verse 50, printed without a part number on the website"
     },
     {
       "verse_number": "51",
@@ -1068,14 +1124,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "52",
+      "verse_number": "52-2",
       "text": "For instance, when one states 'Man is eternal' the other asks 'what is the cause?' That is a question.",
       "section": "Definition of Statement and other terms",
       "verse_start": 52,
       "verse_end": 52,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "52",
+      "part_note": "piece 2 of verse 52, printed without a part number on the website"
     },
     {
       "verse_number": "53",
@@ -1138,14 +1196,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "54",
+      "verse_number": "54-6",
       "text": "As regards the Medical Context-Medicine is four-propped (Catuṣpāda); the Sacrificial Context-the sacrificial animals are to be killed by the master of the sacrifice; the Philosophical Context-non-violence towards all creatures must be practised. When a person speaks inconsistently with the context, it is contradiction. These are the flaw's of speech.",
       "section": "54-(6). as regards Contradiction-",
       "verse_start": 54,
       "verse_end": 54,
-      "verse_part": null,
+      "verse_part": 6,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "54",
+      "part_note": "piece 6 of verse 54, printed without a part number on the website"
     },
     {
       "verse_number": "55",
@@ -1220,14 +1280,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "57",
+      "verse_number": "57-4",
       "text": "The Fallacy of Analogy is where the cause adduced is the quality of a thing; as for instance, one says, \"The intellect is not eternal as it cannot be touched, even as sound,\" Here the quality of sound has to be proved and so too the quality of intellect. Hence, it is the fallacy of analogy as both the factors adduced are similar in requiring to be proved.",
       "section": "54-(6). as regards Contradiction-",
       "verse_start": 57,
       "verse_end": 57,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "57",
+      "part_note": "piece 4 of verse 57, printed without a part number on the website"
     },
     {
       "verse_number": "58-1",
@@ -1240,14 +1302,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "58",
+      "verse_number": "58-2",
       "text": "When the opportune moment for an argument has been allowed to pass by one, and the opponent has passed on to a different topic, if then, one reverts to the old topic, in order to disc unfit the opponent, one's statement will not be considered valid on account of its being belated.",
       "section": "54-(6). as regards Contradiction-",
       "verse_start": 58,
       "verse_end": 58,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "58",
+      "part_note": "piece 2 of verse 58, printed without a part number on the website"
     },
     {
       "verse_number": "59",
@@ -1280,14 +1344,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "61",
+      "verse_number": "61-2",
       "text": "For instance, he makes first a proposition that man is eternal and being refuted, admits that man is not eternal",
       "section": "54-(6). as regards Contradiction-",
       "verse_start": 61,
       "verse_end": 61,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "61",
+      "part_note": "piece 2 of verse 61, printed without a part number on the website"
     },
     {
       "verse_number": "62",
@@ -1330,14 +1396,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "65",
+      "verse_number": "65-2",
       "text": "It is also abandonment of the original proposition or acceptance of the opponent's position or inopportune or belated or fallacious argument, inadequate or superfluous or futile or unmeaning argument, repetition, self-contradiction, fallacy of reason or confusion. Any one of these is regarded, as the Point of Discomfiture.",
       "section": "54-(6). as regards Contradiction-",
       "verse_start": 65,
       "verse_end": 65,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "65",
+      "part_note": "piece 2 of verse 65, printed without a part number on the website"
     },
     {
       "verse_number": "66",
@@ -1360,24 +1428,26 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "68",
-      "text": "(1). These are the subjects-that we instruct for the enlightenment of the physicians. For the wise, indeed, applaud the beginning of actions only after a thorough knowledge of their nature beforehand.",
+      "verse_number": "68-1",
+      "text": "These are the subjects-that we instruct for the enlightenment of the physicians. For the wise, indeed, applaud the beginning of actions only after a thorough knowledge of their nature beforehand.",
       "section": "Some Subjects to be learnt by physicians",
       "verse_start": 68,
       "verse_end": 68,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
       "verse_uncertain": false
     },
     {
-      "verse_number": "68",
+      "verse_number": "68-2",
       "text": "If a man accomplishes an action having known fully the cause, the means, the source of action, action, the subsequence of action, place, time, administration and the means of administration he accomplishes the desired action and obtains the desired result without much difficulty.",
       "section": "Some Subjects to be learnt by physicians",
       "verse_start": 68,
       "verse_end": 68,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "68",
+      "part_note": "piece 2 of verse 68, printed without a part number on the website"
     },
     {
       "verse_number": "69",
@@ -1480,14 +1550,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "78",
+      "verse_number": "78-2",
       "text": "It is of no avail in the action that is already over, nor in the action that is current. After the accomplishment of action, there follows the fruit of action aid from it there flows the subsequence of action,",
       "section": "\"Means of Action\"",
       "verse_start": 78,
       "verse_end": 78,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "78",
+      "part_note": "piece 2 of verse 78, printed without a part number on the website"
     },
     {
       "verse_number": "79-1",
@@ -1500,14 +1572,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "79",
+      "verse_number": "79-2",
       "text": "Hence, the physician [i.e., bhishaj] who is desirous of action must commence his work after thoroughly investigating all those factors that deserve to be investigated.",
       "section": "\"Means of Action\"",
       "verse_start": 79,
       "verse_end": 79,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "79",
+      "part_note": "piece 2 of verse 79, printed without a part number on the website"
     },
     {
       "verse_number": "80",
@@ -1530,14 +1604,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "81",
+      "verse_number": "81-2",
       "text": "If you ask the difference between a thing that is different by virtue of its differential quality, by a mode of examination which is differentiated by its different characteristics, I may describe one or the other variety of the thing which is different by virtue of its different characteristic, by a method of examination which is different by virtue of its differential characteristic, and it may not please you. So tell me what you definitely desire.\"",
       "section": "Answers for the same",
       "verse_start": 81,
       "verse_end": 81,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "81",
+      "part_note": "piece 2 of verse 81, printed without a part number on the website"
     },
     {
       "verse_number": "82",
@@ -1580,14 +1656,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "84",
+      "verse_number": "84-3",
       "text": "'Method' has already been explained as one of the means. Thus, the ten subjects, cause etc, have been explained in their application to the ten things viz., physician etc. These ten in succession constitute the tenfold subject of examination.",
       "section": "The Ten subjects for Examination",
       "verse_start": 84,
       "verse_end": 84,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "84",
+      "part_note": "piece 3 of verse 84, printed without a part number on the website"
     },
     {
       "verse_number": "85",
@@ -1610,14 +1688,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "86",
+      "verse_number": "86-2",
       "text": "He who is possessed of the following qualities of a physician [i.e., bhishaj] will be capable of establishing the equilibrium of body-elements, viz., full knowledge of the texts of the science, experience of practical work, skill, purity, deftness of hand, full possession of all the senses, possession of full equipment, knowledge of humin constitution, and promptness of application.",
       "section": "The Ten subjects for Examination",
       "verse_start": 86,
       "verse_end": 86,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "86",
+      "part_note": "piece 2 of verse 86, printed without a part number on the website"
     },
     {
       "verse_number": "87-1",
@@ -1660,14 +1740,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "87",
+      "verse_number": "87-5",
       "text": "The means which is material is used in emesis etc., and of that this is the test:-that it is of such and such nature, of such quality, of such efficacy, is born of such a country or region, of such a season, gathered in such a manner, preserved in such a way, medicated thus, and in such dosage, administered in such and such a disease, to such and such a person, either eliminates or allays such and such a humor. And if there be any other administered medication, in similar manner it should also be examined.",
       "section": "The Ten subjects for Examination",
       "verse_start": 87,
       "verse_end": 87,
-      "verse_part": null,
+      "verse_part": 5,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "87",
+      "part_note": "piece 5 of verse 87, printed without a part number on the website"
     },
     {
       "verse_number": "88",
@@ -1690,14 +1772,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "89",
+      "verse_number": "89-2",
       "text": "indications are-alleviation of pain, accession of voice and complexion, plumpness of the body, increase of strength, desire for food, relish in eating, timely and proper digestion of the food ingested approach of sleep at the proper time, not seeing frightful dreams (that forbode disease), happy awakening, the proper elimination of flatus, urine, feces and semen, and freedom from impairment of any kind of the mind, the intellect and the sense-organs.",
       "section": "The Ten subjects for Examination",
       "verse_start": 89,
       "verse_end": 89,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "89",
+      "part_note": "piece 2 of verse 89, printed without a part number on the website"
     },
     {
       "verse_number": "90",
@@ -1740,14 +1824,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "93",
+      "verse_number": "93-2",
       "text": "They are-in such and such a country was he born or grown up or was attacked by disease; in such and such a country, such and such are the articles of diet used by the people; and modes of exercise and customs, such their strength, such their psychic condition and such their homologation,such their habitus, such are their proclivities, such their peculiar diseases, and such things are wholesome and such unwholesome in general. These are the things to be ascertained. The examination of the soil necessary for the knowledge of drugs is expounded in the Section on Pharmaceutics",
       "section": "The Ten subjects for Examination",
       "verse_start": 93,
       "verse_end": 93,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "93",
+      "part_note": "piece 2 of verse 93, printed without a part number on the website"
     },
     {
       "verse_number": "94-1",
@@ -1790,14 +1876,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "94",
+      "verse_number": "94-5",
       "text": "Therefore, the patient must be examined from the point of view of habitus, pathological condition, tone of the system, compactness, proportions, homologation, psychic condition, capacity for food and exercise, and age, specially with a view ascertain the degree of his strength.",
       "section": "The Examination of constitutional traits",
       "verse_start": 94,
       "verse_end": 94,
-      "verse_part": null,
+      "verse_part": 5,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "94",
+      "part_note": "piece 5 of verse 94, printed without a part number on the website"
     },
     {
       "verse_number": "95-1",
@@ -1820,14 +1908,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "95",
+      "verse_number": "95-3",
       "text": "Hence, some are of Kapha habitus, some are of Pitta habitus and some of Vata habitus. Some are of the combined types of habitus. Some are possessed of humoral equipoise. The characteristics of these, we shall describe here.",
       "section": "The Examination of constitutional traits",
       "verse_start": 95,
       "verse_end": 95,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "95",
+      "part_note": "piece 3 of verse 95, printed without a part number on the website"
     },
     {
       "verse_number": "96-1",
@@ -1850,14 +1940,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "96",
+      "verse_number": "96-3",
       "text": "Owing to the combination of such qualities, those of Kapha habitus are possessed of strength, wealth, knowledge, vitality, gentleness and long life.",
       "section": "The Examination of constitutional traits",
       "verse_start": 96,
       "verse_end": 96,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "96",
+      "part_note": "piece 3 of verse 96, printed without a part number on the website"
     },
     {
       "verse_number": "97-1",
@@ -1880,14 +1972,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "97",
+      "verse_number": "97-3",
       "text": "Owing to a combination of such qualities, those of Pitta habitus are of moderate strength and life-span and of moderate knowledge, experience, wealth and means.",
       "section": "The Examination of constitutional traits",
       "verse_start": 97,
       "verse_end": 97,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "97",
+      "part_note": "piece 3 of verse 97, printed without a part number on the website"
     },
     {
       "verse_number": "98-1",
@@ -1910,14 +2004,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "98",
+      "verse_number": "98-3",
       "text": "Owing to the combination of such qualities, those of Vata habitus are generally of small strength, short life-span, scanty offspring and means, and of meagre wealth",
       "section": "The Examination of constitutional traits",
       "verse_start": 98,
       "verse_end": 98,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "98",
+      "part_note": "piece 3 of verse 98, printed without a part number on the website"
     },
     {
       "verse_number": "99",
@@ -1950,14 +2046,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "101",
+      "verse_number": "101-2",
       "text": "If the morbidity, susceptible body-element, habitus, place, time and strength, are of similar nature aud the causative factors and symptoms too are strong, then the disease will develop into a powerful one. If they are of dissimilar nature, then the disease will be a mild one. If the morbid humor, susceptible bodyelement and other factors are of moderate nature as also the intensity of causative factors and symptoms, then the disease will be of a moderate type.",
       "section": "Examination of Pathological Symptoms",
       "verse_start": 101,
       "verse_end": 101,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "101",
+      "part_note": "piece 2 of verse 101, printed without a part number on the website"
     },
     {
       "verse_number": "102",
@@ -1980,14 +2078,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "103",
+      "verse_number": "103-2",
       "text": "Such element indicates happiness, good fortune, power, pleasures, intelligence, knowledge, health and cheer and long life.",
       "section": "Examination of Pathological Symptoms",
       "verse_start": 103,
       "verse_end": 103,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "103",
+      "part_note": "piece 2 of verse 103, printed without a part number on the website"
     },
     {
       "verse_number": "104-1",
@@ -2000,14 +2100,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "104",
+      "verse_number": "104-2",
       "text": "Such perfectness of tone indicates in them happiness, great intelligence, cheerfulness, delicacy, moderate strength and incapacity to endure troubles and heat.",
       "section": "Examination of Pathological Symptoms",
       "verse_start": 104,
       "verse_end": 104,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "104",
+      "part_note": "piece 2 of verse 104, printed without a part number on the website"
     },
     {
       "verse_number": "105-1",
@@ -2020,14 +2122,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "105",
+      "verse_number": "105-2",
       "text": "Such perfectness of tone indicates in them patience, endurance, stability, wealth, knowledge, happiness, frankness, health, strength and long life",
       "section": "Examination of Pathological Symptoms",
       "verse_start": 105,
       "verse_end": 105,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "105",
+      "part_note": "piece 2 of verse 105, printed without a part number on the website"
     },
     {
       "verse_number": "106-1",
@@ -2040,14 +2144,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "106",
+      "verse_number": "106-2",
       "text": "It indicates in them wealth, power, happiness, luxury, charity, frankness and delicate living.",
       "section": "Examination of Pathological Symptoms",
       "verse_start": 106,
       "verse_end": 106,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "106",
+      "part_note": "piece 2 of verse 106, printed without a part number on the website"
     },
     {
       "verse_number": "107-1",
@@ -2060,14 +2166,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "107",
+      "verse_number": "107-2",
       "text": "They are very enthusiastic and active, and bear difficulties. They have strong and firm bodies and live a long life.",
       "section": "Examination of Pathological Symptoms",
       "verse_start": 107,
       "verse_end": 107,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "107",
+      "part_note": "piece 2 of verse 107, printed without a part number on the website"
     },
     {
       "verse_number": "108-1",
@@ -2080,14 +2188,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "108",
+      "verse_number": "108-2",
       "text": "They are long-lived, strong and possessed of learning, wealth, experience, offspring and honor.",
       "section": "Examination of Pathological Symptoms",
       "verse_start": 108,
       "verse_end": 108,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "108",
+      "part_note": "piece 2 of verse 108, printed without a part number on the website"
     },
     {
       "verse_number": "109-1",
@@ -2100,14 +2210,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "109",
+      "verse_number": "109-2",
       "text": "They are coveted sources of enjoyment for women, and are strong and possessed of happiness, power, health, wealth, honor and offspring.",
       "section": "Examination of Pathological Symptoms",
       "verse_start": 109,
       "verse_end": 109,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "109",
+      "part_note": "piece 2 of verse 109, printed without a part number on the website"
     },
     {
       "verse_number": "110",
@@ -2200,14 +2312,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "117",
+      "verse_number": "117-3",
       "text": "The full length of the body is eighty-four fingers, and the breadth which is the full length of the outspread of the arms, is of the same length. Such proportion of the body is the proper proportion. Long life, strength, vitality, happiness, power, wealth and other desirable qualities are dependant on the proper proportion of the body. The contrary qualities characterise the body that falls short of or exceeds these proportions.",
       "section": "Examination of the Body-build etc.",
       "verse_start": 117,
       "verse_end": 117,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "117",
+      "part_note": "piece 3 of verse 117, printed without a part number on the website"
     },
     {
       "verse_number": "118-1",
@@ -2240,14 +2354,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "118",
+      "verse_number": "118-4",
       "text": "Those of mixed homologation are of moderate strength by virtue of their homologatory condition.",
       "section": "Examination of the Body-build etc.",
       "verse_start": 118,
       "verse_end": 118,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "118",
+      "part_note": "piece 4 of verse 118, printed without a part number on the website"
     },
     {
       "verse_number": "119-1",
@@ -2280,14 +2396,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "119",
+      "verse_number": "119-4",
       "text": "But those, of low psychic quality, cannot be composed either by themselves or by others. Though possessed of big bodies, they seem incapable of bearing even small ailments. When confronted with fear, sorrow, temptation, delusion or disgrace, or made to listen to tales of wrath, awfulness, hate, horror, ugliness, or see sights of the flesh aud blood of animals and men, they. suffer depression of spirits or pallor or fainting or insanity or giddiness or falling, or even death.",
       "section": "Examination of the Psychic make-up",
       "verse_start": 119,
       "verse_end": 119,
-      "verse_part": null,
+      "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "119",
+      "part_note": "piece 4 of verse 119, printed without a part number on the website"
     },
     {
       "verse_number": "120",
@@ -2330,44 +2448,52 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "122-4",
+      "verse_number": "122-3",
       "text": "That is middle age wherein has been attained the balance of strength, energy, manhood, valor, understanding, retention, memory, speech discernment and all the body-elements and wherein a man is of strong and of well-determined psychic disposition (character), of compact body-elements, of predominance of pitta element and which lasts till sixty years of age.",
+      "section": "Examination of the Psychic make-up",
+      "verse_start": 122,
+      "verse_end": 122,
+      "verse_part": 3,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "122-4",
+      "part_note": "piece 3 of verse 122, printed as part 4 on the website"
+    },
+    {
+      "verse_number": "122-4",
+      "text": "That is said to be old age wherein (after sixty the body-elements, sense-organs, strength, energy, manhood, valor, undemanding, retention, memory, speech and discrimination begin to decay, the body elements disintegrate and the Vāta element predominates and there is gradual wearing down of the body till the age of a hundred years.",
       "section": "Examination of the Psychic make-up",
       "verse_start": 122,
       "verse_end": 122,
       "verse_part": 4,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "122-5",
+      "part_note": "piece 4 of verse 122, printed as part 5 on the website"
     },
     {
       "verse_number": "122-5",
-      "text": "That is said to be old age wherein (after sixty the body-elements, sense-organs, strength, energy, manhood, valor, undemanding, retention, memory, speech and discrimination begin to decay, the body elements disintegrate and the Vāta element predominates and there is gradual wearing down of the body till the age of a hundred years.",
+      "text": "A hundred years indeed is the length of life in this world. But there are men who live even more or less than a hundred years",
       "section": "Examination of the Psychic make-up",
       "verse_start": 122,
       "verse_end": 122,
       "verse_part": 5,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "122-6",
+      "part_note": "piece 5 of verse 122, printed as part 6 on the website"
     },
     {
       "verse_number": "122-6",
-      "text": "A hundred years indeed is the length of life in this world. But there are men who live even more or less than a hundred years",
+      "text": "Taking their measure of life, three divisions should be made by ascertaining the strength and special characteristics of their constitution free from pathological conditions.",
       "section": "Examination of the Psychic make-up",
       "verse_start": 122,
       "verse_end": 122,
       "verse_part": 6,
       "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "122",
-      "text": "Taking their measure of life, three divisions should be made by ascertaining the strength and special characteristics of their constitution free from pathological conditions.",
-      "section": "Examination of the Psychic make-up",
-      "verse_start": 122,
-      "verse_end": 122,
-      "verse_part": null,
-      "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "122",
+      "part_note": "piece 6 of verse 122, printed without a part number on the website"
     },
     {
       "verse_number": "123",
@@ -2402,14 +2528,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "125",
+      "verse_number": "125-2",
       "text": "Here (in this treatise) indeed, dividing it into six, the effects are described. Hemanta. Grishma (Grīṣma) and Varsha (Varṣā) are the three seasons having cold, heat and rain as their characteristics. Tn between them again there are three seasons of moderate characteristics called Pravrit (Prāvṛṭ/Prāvṛṣ), Sharad (Śarad) and Vasanta. The first Pravrit is the season for the first rains. For does not the (Varṣā) rainy season come in its wake? Having the purificatory procedure in view, the seasons are divided into six.",
       "section": "Seasonal Division of time",
       "verse_start": 125,
       "verse_end": 125,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "125",
+      "part_note": "piece 2 of verse 125, printed without a part number on the website"
     },
     {
       "verse_number": "126-1",
@@ -2422,14 +2550,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "126",
+      "verse_number": "126-2",
       "text": "The moderate seasons, owing to their mild characteristics of cold, heat and rain are very enjoyable and do not adversely affect either the body or the drugs. But the other seasons, characterised by extreme qualities of cold, heat and rain, are very unpleasant and adversely affect the body and the drugs.",
       "section": "Seasonal indications and Contra-indications as regards Emesis etc.",
       "verse_start": 126,
       "verse_end": 126,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "126",
+      "part_note": "piece 2 of verse 126, printed without a part number on the website"
     },
     {
       "verse_number": "127-1",
@@ -2472,14 +2602,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "127",
+      "verse_number": "127-5",
       "text": "In case of emergency where emesis etc., become inevitable, the physician must create the required seasonal conditions by artificial means. He should by means of combination, preparation and variation in proportion, modify the potency of the drugs to the required standard with reference to seasonal effects, and administer it skilfully and with great care.",
       "section": "Seasonal indications and Contra-indications as regards Emesis etc.",
       "verse_start": 127,
       "verse_end": 127,
-      "verse_part": null,
+      "verse_part": 5,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "127",
+      "part_note": "piece 5 of verse 127, printed without a part number on the website"
     },
     {
       "verse_number": "128-1",
@@ -2492,14 +2624,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "128",
+      "verse_number": "128-2",
       "text": "Its examination is thus:-repeated investigation of the details of all the stages of a disease in order to determine the mode of administration and the proper drug. For, the use of a drug when the proper time has gone by or when it has not yet come, does not bear fruit It is the opportuneness of time that brings about success of the administration of a drug.",
       "section": "Seasonal indications and Contra-indications as regards Emesis etc.",
       "verse_start": 128,
       "verse_end": 128,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "128",
+      "part_note": "piece 2 of verse 128, printed without a part number on the website"
     },
     {
       "verse_number": "129",
@@ -2562,14 +2696,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "134",
+      "verse_number": "134-2",
       "text": "Diseases are described in scientific treatises in their general and exceptional natures, for the purpose of treatment. Therefore is it urged, that symptoms should be weighed properly, and in view of their relative strength, the line off treatment determined.",
       "section": "The Purpose of Examination",
       "verse_start": 134,
       "verse_end": 134,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "134",
+      "part_note": "piece 2 of verse 134, printed without a part number on the website"
     },
     {
       "verse_number": "135-1",
@@ -2612,14 +2748,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "137",
+      "verse_number": "137-3",
       "text": "Hence, taking substances by their single predominant taste for the purpose of defining, illustrating and classifying them according to the.six categories of tastes, the drugs used in the corrective enema are divided into six divisions",
       "section": "Pharmacological list of Purgative drugs",
       "verse_start": 137,
       "verse_end": 137,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "137",
+      "part_note": "piece 3 of verse 137, printed without a part number on the website"
     },
     {
       "verse_number": "138-1",
@@ -2642,34 +2780,40 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "139",
+      "verse_number": "139-2",
       "text": "Of these and similar other drugs as are classified as the sweet group of drugs, those that are fit for cutting should be cut into bits and those that are fit to be ground should be ground into a fine powder, and placed, after washing with water, in a clean pot and soaked in equal quantities of milk and water and should be boiled, and the decoction kept stirring with a ladle. When it has been reduced to the required quantity and the essence of the drugs has got into the decoction, and before the milk has been charred, the pot should be taken down from the fire and the decoction strained. When it is genially warm, ghee, oil, fat, marrow, rock-salt and treacle should be mixed with it in due measure and properly administered as enema, by the expert physician in case of Vata-disorders. The cooled decoction, mixed with honey and ghee, should be -properly administered in Pitta disorders Thus has been described the sweet group of drugs",
       "section": "Drugs for Corrective enema to be selected by their Taste out of the innumerability of drugs",
       "verse_start": 139,
       "verse_end": 139,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "139",
+      "part_note": "piece 2 of verse 139, printed without a part number on the website"
     },
     {
-      "verse_number": "140",
+      "verse_number": "140-1",
       "text": "(1) Fruits of mango, Indian hog plum, Lakuca, bengal currant, citron, common sorrel, jujube, small jujube, pomegranate, pomello, Gandira (Gaṇḍīra), emblic myrobaian, oval-leaved fig, Shitaka (Śītaka), tamarind, lemon, orange, ceylon oak, Indian linden, leaves of Indian hog plum, heart-leaved fig, yellow wood sorrel, acid of the four kinds of acid plants, both kinds of jujube-green and dried, both kinds of dried sour bulbs-wild kind and the kind growing in villages, the articles used for making medicated wines, the wines called Sura (Surā), Sauvira (Sauvīra), Tushodaka (Tuṣodaka), Maireya Medaka, honey-vinegar, Shidhu (Śīdhu) wine, curds, whey, diluted butter-milk, sour conjee and such other things",
       "section": "Drugs for Corrective enema to be selected by their Taste out of the innumerability of drugs",
       "verse_start": 140,
       "verse_end": 140,
-      "verse_part": null,
+      "verse_part": 1,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "140",
+      "part_note": "piece 1 of verse 140, printed without a part number on the website"
     },
     {
-      "verse_number": "140",
+      "verse_number": "140-2",
       "text": "Of these and such other articles classified as sour group of drugs, those of them that can be cut, should be cut into small bits and those that are fit to be ground, should be ground into fine powder and pouring the liquids on them and cooking them in a pot and straining and duly mixing them with oil, fat, marrow, rock-salt and treacle, the expert physician should properly administer them when genially warm, in cases of Vata-disorders. Thus has been described the sour group of drugs.",
       "section": "Drugs for Corrective enema to be selected by their Taste out of the innumerability of drugs",
       "verse_start": 140,
       "verse_end": 140,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "140",
+      "part_note": "piece 2 of verse 140, printed without a part number on the website"
     },
     {
       "verse_number": "141-1",
@@ -2682,14 +2826,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "141",
+      "verse_number": "141-2",
       "text": "The expert should properly administer them in genially warm condition as enema, in Vata disorders, mixed with unctuous substances and with either acid articles or with genially warm water. Thus has been described the salt group of articles.",
       "section": "Drugs for Corrective enema to be selected by their Taste out of the innumerability of drugs",
       "verse_start": 141,
       "verse_end": 141,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "141",
+      "part_note": "piece 2 of verse 141, printed without a part number on the website"
     },
     {
       "verse_number": "142-1",
@@ -2712,14 +2858,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "143",
+      "verse_number": "143-2",
       "text": "Of these and such other drugs classified as the bitter group of drugs, those that are fit to be cut should be cut into small bits and those that are fit to be ground should be ground into fine powder and boiled. It must then be strained and duty mixed with honey, oil and rocksalt and should be property administered by the expert in a genially warm condition as enema in Kaphadisorders The cooled decoction mixed with honey and ghee should be properly administered by the expert in Pitta-disorders. Thus has been described the bitter group of drugs.",
       "section": "Drugs for Corrective enema to be selected by their Taste out of the innumerability of drugs",
       "verse_start": 143,
       "verse_end": 143,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "143",
+      "part_note": "piece 2 of verse 143, printed without a part number on the website"
     },
     {
       "verse_number": "144-1",
@@ -2732,14 +2880,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "144",
+      "verse_number": "144-2",
       "text": "Of these and such other articles which are classified as the astringent group of drugs, those that are fit to be cut should be cut into small bits and those that are fit to be ground, should be ground into fine powder, washed and mixed with water and cooked into a decoction. It should be strained and duly mixed with honey, oil and rock salt and properly administered in genially warm condition, by the expert as enema, in Kapha-disorders. The cooled decoction, mixed with honey and ghee, should be properly administered by the expert in Pitta-disorders. Thus has been described the astringent group of drugs.\nHere are verses again-",
       "section": "Drugs for Corrective enema to be selected by their Taste out of the innumerability of drugs",
       "verse_start": 144,
       "verse_end": 144,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "144",
+      "part_note": "piece 2 of verse 144, printed without a part number on the website"
     },
     {
       "verse_number": "145",
@@ -2802,14 +2952,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "149",
+      "verse_number": "149-3",
       "text": "Following the prescribed way, such a physician accomplishes his task; if the illustration he too succinct or too elaborate, he will fail in his task.",
       "section": "Drugs for Corrective enema to be selected by their Taste out of the innumerability of drugs",
       "verse_start": 149,
       "verse_end": 149,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "149",
+      "part_note": "piece 3 of verse 149, printed without a part number on the website"
     },
     {
       "verse_number": "150-1",
@@ -2822,14 +2974,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "150",
+      "verse_number": "150-2",
       "text": "Of these, oil, fat, marrow and ghee, each substance is superior in quality to its succeeding one for use in unctuous enema in disorders of Vata and Kapha. In the case of Pitta disorders each substance is superior to its preceding one. But by virtue of preparation, all of them ate fit to go into use in all disorders",
       "section": "Drugs for Corrective enema to be selected by their Taste out of the innumerability of drugs",
       "verse_start": 150,
       "verse_end": 150,
-      "verse_part": null,
+      "verse_part": 2,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "150",
+      "part_note": "piece 2 of verse 150, printed without a part number on the website"
     },
     {
       "verse_number": "151-1",
@@ -2852,14 +3006,16 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "151",
+      "verse_number": "151-3",
       "text": "Those that are salt, pungent, bitter and astringent in taste and are beneficial to the senses, as well as even other drugs that are not mentioned here but that may be regarded as beneficial in the preparations, are recommended for use as errhines.\nHere are the recapitulatory verses-",
       "section": "Drugs used in Unctuous Enemata",
       "verse_start": 151,
       "verse_end": 151,
-      "verse_part": null,
+      "verse_part": 3,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "151",
+      "part_note": "piece 3 of verse 151, printed without a part number on the website"
     },
     {
       "verse_number": "152-154",
@@ -2913,7 +3069,7 @@
     }
   ],
   "total_verses": 290,
-  "word_count": 14296,
+  "word_count": 14295,
   "pages": [
     {
       "page": "-",

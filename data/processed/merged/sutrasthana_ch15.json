@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "aaff375+dirty",
+  "source_version": "50ea744+dirty",
   "passages": [
     {
       "passage_id": "sutrasthana_ch15_v001-002",
@@ -74,7 +74,7 @@
         ],
         "wisdomlib": [
           "3-1",
-          "3"
+          "3-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -104,7 +104,7 @@
         ],
         "wisdomlib": [
           "4-1",
-          "4"
+          "4-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -136,7 +136,7 @@
           "5-1",
           "5-2",
           "5-3",
-          "5"
+          "5-4"
         ]
       },
       "wisdomlib_pages": null,
@@ -166,7 +166,7 @@
         ],
         "wisdomlib": [
           "6-1",
-          "6"
+          "6-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -176,25 +176,23 @@
       "word_count": 76
     },
     {
-      "passage_id": "sutrasthana_ch15_v007-009",
+      "passage_id": "sutrasthana_ch15_v007-007",
       "pada": null,
       "verse_start": 7,
-      "verse_end": 9,
-      "verse_label": "7-9",
+      "verse_end": 7,
+      "verse_label": "7",
       "section": "Arrangements for hospital staff and accessories",
-      "sanskrit": "ततः शीलशौचाचारानुरागदाक्ष्यप्रादक्षिण्योपपन्नानुपचारकुशलान् सर्वकर्मसु पर्यवदातान्सूपौदनपाचकस्नापकसंवाहकोत्थापकसंवेशकौषधपेषकांश्च परिचारकान् सर्वकर्मस्वप्रतिकूलान्, तथागीतवादित्रोल्लापकश्लोकगाथाख्यायिकेतिहासपुराणकुशलानभिप्रायज्ञाननुमतांश्च देशकालविदः पारिषद्यांश्च, तथालावकपिञ्जिलशशहरिणैणकालपुच्छकमृगमातृकोरभ्रान्, गां दोग्ध्रीं शीलवतीमनातुरां जीवद्वत्सांसुप्रतिविहिततृणशरणपानीयां, पात्र्याचमनीयोदकोष्ठमणिकघटपिठरपर्योगकुम्भीकुम्भकुण्डशराव-दर्वीकटोदञ्चनपरिपचनमन्थानचर्मचेलसूत्रकार्पासोर्णादीनि च, शयनासनादीनि चोपन्यस्तभृङ्गारप्रतिग्रहाणिसुप्रयुक्तास्तरणोत्तरप्रच्छदोपधानानि सोपाश्रयाणि संवेशनोपवेशनस्नेहस्वेदाभ्यङ्गप्रदेहपरिषेकानुलेपनवमनविरेचनास्थापनानुवासन-शिरोविरेचनमूत्रोच्चारकर्मणामुपचारसुखानि, सुप्रक्षालितोपधानाश्च सुश्लक्ष्णखरमध्यमा दृषदः, शस्त्राणि चोपकरणार्थानि,धूमनेत्रं च, बस्तिनेत्रं चोत्तरबस्तिकं च, कुशहस्तकं च, तुलां च, मानभाण्डं च,घृततैलवसामज्जक्षौद्रफाणितलवणेन्धनोदकमधुसीधुसुरासौवीरकतुषोदक- मैरेयमेदकदधिदधिमण्डोदस्विद्धान्याम्लमूत्राणिच, तथा शालिषष्टिकमुद्गमाषयवतिलकुलत्थबदरमृद्वीकाकाश्मर्यपरूषकाभयामलकबिभीतकानि, नानाविधानि चस्नेहस्वेदोपकरणानि द्रव्याणि, तथैवोर्ध्वहरानुलोमिकोभयभाञ्जि,सङ्ग्रहणीयदीपनीयपाचनीयोपशमनीयवातहरादिसमाख्यातानि चौषधानि; यच्चान्यदपि किञ्चिह्यापदः परिसङ्ख्यायप्रतीकारार्थमुपकरणं विद्यात्, यच्च प्रतिभोगार्थं, तत्तदुपकल्पयेत्॥७॥\nततस्तं पुरुषं यथोक्ताभ्यां स्नेहस्वेदाभ्यां यथार्हमुपपादयेत्, तं चेदस्मिन्नन्तरे मानसः शारीरो वा व्याधिः कश्चित्तीव्रतरःसहसाऽभ्यागच्छेत्तमेव तावदस्योपावर्तयितुं यतेत, ततस्तमुपावर्त्य तावन्तमेवैनं कालं तथाविधेनैव कर्मणोपाचरेत्॥८॥\nततस्तं पुरुषं स्नेहस्वेदोपपन्नमनुपहतमनसमभिसमीक्ष्य सुखोषितं सुप्रजीर्णभक्तं शिरःस्नातमनुलिप्तगात्रंस्रग्विणमनुपहतवस्त्रसंवीतं देवताग्निद्विजगुरुवृद्धवैद्यानर्चितवन्तमिष्टे नक्षत्रतिथिकरणमुहूर्ते कारयित्वा ब्राह्मणान्स्वस्तिवाचनं प्रयुक्ताभिराशीर्भिरभिमन्त्रितां मधुमधुकसैन्धवफाणितोपहितां मदनफलकषायमात्रां पाययेत्॥९॥",
-      "transliteration": "tataḥ śīlaśaucācārānurāgadākṣyaprādakṣiṇyōpapannānupacārakuśalān sarvakarmasu paryavadātānsūpaudanapācakasnāpakasaṁvāhakōtthāpakasaṁvēśakauṣadhapēṣakāṁśca paricārakānsarvakarmasvapratikūlān, tathāgītavāditrōllāpakaślōkagāthākhyāyikētihāsapurāṇakuśalānabhiprāyajñānanumatāṁśca dēśakālavidaḥpāriṣadyāṁśca, tathā lāvakapiñjilaśaśahariṇaiṇakālapucchakamr̥gamātr̥kōrabhrān, gāṁ dōgdhrīṁśīlavatīmanāturāṁ jīvadvatsāṁ suprativihitatr̥ṇaśaraṇapānīyāṁ,pātryācamanīyōdakōṣṭhamaṇikaghaṭapiṭharaparyōgakumbhīkumbhakuṇḍaśarāva-darvīkaṭōdañcanaparipacanamanthānacarmacēlasūtrakārpāsōrṇādīni ca, śayanāsanādīnicōpanyastabhr̥ṅgārapratigrahāṇi suprayuktāstaraṇōttarapracchadōpadhānāni sōpāśrayāṇi\nsaṁvēśanōpavēśanasnēhasvēdābhyaṅgapradēhapariṣēkānulēpanaVamanavirēcanāsthāpanānuvāsana-śirōvirēcanamūtrōccārakarmaṇāmupacārasukhāni, suprakṣālitōpadhānāśca suślakṣṇakharamadhyamādr̥ṣadaḥ, śastrāṇi cōpakaraṇārthāni, dhūmanētraṁ ca, bastinētraṁ cōttarabastikaṁ ca, kuśahastakaṁ ca,tulāṁ ca, mānabhāṇḍaṁ ca,ghr̥tatailavasāmajjakṣaudraphāṇitalavaṇēndhanōdakamadhusīdhusurāsauvīrakatuṣōdaka-mairēyamēdakadadhidadhimaṇḍōdasviddhānyāmlamūtrāṇi ca, tathāśāliṣaṣṭikamudgamāṣayavatilakulatthabadaramr̥dvīkākāśmaryaparūṣakābhayāmalakabibhītakāni,nānāvidhāni ca snēhasvēdōpakaraṇāni dravyāṇi, tathaivōrdhvaharānulōmikōbhayabhāñji,saṅgrahaṇīyadīpanīyapācanīyōpaśamanīyavātaharādisamākhyātāni cauṣadhāni; yaccānyadapikiñcihyāpadaḥ parisaṅkhyāya pratīkārārthamupakaraṇaṁ vidyāt, yacca pratibhōgārthaṁ,tattadupakalpayēt॥7॥\ntatastaṁ puruṣaṁ yathōktābhyāṁ snēhasvēdābhyāṁ yathārhamupapādayēt, taṁ cēdasminnantarēmānasaḥ śārīrō vā vyādhiḥ kaścittīvrataraḥ sahasā'bhyāgacchēttamēva tāvadasyōpāvartayituṁ yatēta,tatastamupāvartya tāvantamēvainaṁ kālaṁ tathāvidhēnaiva karmaṇōpācarēt॥8॥\ntatastaṁ puruṣaṁ snēhasvēdōpapannamanupahatamanasamabhisamīkṣya sukhōṣitaṁ suprajīrṇabhaktaṁśiraḥsnātamanuliptagātraṁ sragviṇamanupahatavastrasaṁvītaṁdēvatāgnidvijaguruvr̥ddhavaidyānarcitavantamiṣṭē nakṣatratithikaraṇamuhūrtē kārayitvā brāhmaṇānsvastivācanaṁ prayuktābhirāśīrbhirabhimantritāṁ madhumadhukasaindhavaphāṇitōpahitāṁmadanaphalakaṣāyamātrāṁ pāyayēt॥9॥",
+      "sanskrit": "ततः शीलशौचाचारानुरागदाक्ष्यप्रादक्षिण्योपपन्नानुपचारकुशलान् सर्वकर्मसु पर्यवदातान्सूपौदनपाचकस्नापकसंवाहकोत्थापकसंवेशकौषधपेषकांश्च परिचारकान् सर्वकर्मस्वप्रतिकूलान्, तथागीतवादित्रोल्लापकश्लोकगाथाख्यायिकेतिहासपुराणकुशलानभिप्रायज्ञाननुमतांश्च देशकालविदः पारिषद्यांश्च, तथालावकपिञ्जिलशशहरिणैणकालपुच्छकमृगमातृकोरभ्रान्, गां दोग्ध्रीं शीलवतीमनातुरां जीवद्वत्सांसुप्रतिविहिततृणशरणपानीयां, पात्र्याचमनीयोदकोष्ठमणिकघटपिठरपर्योगकुम्भीकुम्भकुण्डशराव-दर्वीकटोदञ्चनपरिपचनमन्थानचर्मचेलसूत्रकार्पासोर्णादीनि च, शयनासनादीनि चोपन्यस्तभृङ्गारप्रतिग्रहाणिसुप्रयुक्तास्तरणोत्तरप्रच्छदोपधानानि सोपाश्रयाणि संवेशनोपवेशनस्नेहस्वेदाभ्यङ्गप्रदेहपरिषेकानुलेपनवमनविरेचनास्थापनानुवासन-शिरोविरेचनमूत्रोच्चारकर्मणामुपचारसुखानि, सुप्रक्षालितोपधानाश्च सुश्लक्ष्णखरमध्यमा दृषदः, शस्त्राणि चोपकरणार्थानि,धूमनेत्रं च, बस्तिनेत्रं चोत्तरबस्तिकं च, कुशहस्तकं च, तुलां च, मानभाण्डं च,घृततैलवसामज्जक्षौद्रफाणितलवणेन्धनोदकमधुसीधुसुरासौवीरकतुषोदक- मैरेयमेदकदधिदधिमण्डोदस्विद्धान्याम्लमूत्राणिच, तथा शालिषष्टिकमुद्गमाषयवतिलकुलत्थबदरमृद्वीकाकाश्मर्यपरूषकाभयामलकबिभीतकानि, नानाविधानि चस्नेहस्वेदोपकरणानि द्रव्याणि, तथैवोर्ध्वहरानुलोमिकोभयभाञ्जि,सङ्ग्रहणीयदीपनीयपाचनीयोपशमनीयवातहरादिसमाख्यातानि चौषधानि; यच्चान्यदपि किञ्चिह्यापदः परिसङ्ख्यायप्रतीकारार्थमुपकरणं विद्यात्, यच्च प्रतिभोगार्थं, तत्तदुपकल्पयेत्॥७॥",
+      "transliteration": "tataḥ śīlaśaucācārānurāgadākṣyaprādakṣiṇyōpapannānupacārakuśalān sarvakarmasu paryavadātānsūpaudanapācakasnāpakasaṁvāhakōtthāpakasaṁvēśakauṣadhapēṣakāṁśca paricārakānsarvakarmasvapratikūlān, tathāgītavāditrōllāpakaślōkagāthākhyāyikētihāsapurāṇakuśalānabhiprāyajñānanumatāṁśca dēśakālavidaḥpāriṣadyāṁśca, tathā lāvakapiñjilaśaśahariṇaiṇakālapucchakamr̥gamātr̥kōrabhrān, gāṁ dōgdhrīṁśīlavatīmanāturāṁ jīvadvatsāṁ suprativihitatr̥ṇaśaraṇapānīyāṁ,pātryācamanīyōdakōṣṭhamaṇikaghaṭapiṭharaparyōgakumbhīkumbhakuṇḍaśarāva-darvīkaṭōdañcanaparipacanamanthānacarmacēlasūtrakārpāsōrṇādīni ca, śayanāsanādīnicōpanyastabhr̥ṅgārapratigrahāṇi suprayuktāstaraṇōttarapracchadōpadhānāni sōpāśrayāṇi\nsaṁvēśanōpavēśanasnēhasvēdābhyaṅgapradēhapariṣēkānulēpanaVamanavirēcanāsthāpanānuvāsana-śirōvirēcanamūtrōccārakarmaṇāmupacārasukhāni, suprakṣālitōpadhānāśca suślakṣṇakharamadhyamādr̥ṣadaḥ, śastrāṇi cōpakaraṇārthāni, dhūmanētraṁ ca, bastinētraṁ cōttarabastikaṁ ca, kuśahastakaṁ ca,tulāṁ ca, mānabhāṇḍaṁ ca,ghr̥tatailavasāmajjakṣaudraphāṇitalavaṇēndhanōdakamadhusīdhusurāsauvīrakatuṣōdaka-mairēyamēdakadadhidadhimaṇḍōdasviddhānyāmlamūtrāṇi ca, tathāśāliṣaṣṭikamudgamāṣayavatilakulatthabadaramr̥dvīkākāśmaryaparūṣakābhayāmalakabibhītakāni,nānāvidhāni ca snēhasvēdōpakaraṇāni dravyāṇi, tathaivōrdhvaharānulōmikōbhayabhāñji,saṅgrahaṇīyadīpanīyapācanīyōpaśamanīyavātaharādisamākhyātāni cauṣadhāni; yaccānyadapikiñcihyāpadaḥ parisaṅkhyāya pratīkārārthamupakaraṇaṁ vidyāt, yacca pratibhōgārthaṁ,tattadupakalpayēt॥7॥",
       "transliteration_generated": false,
-      "english": "After setting up the hospital building, the following accessories should be kept ready:\nAttending staff: Staff with good conduct, hygiene, character, devotion, dexterity, compassion, and with proficiency in nursing and administering therapies should be appointed. They should be skilled in cooking soups, rice, giving baths, massage, in handling (bed-ridden) patients, and also in formulating (grinding, etc.) medicines. The staff should be willing to do all duties.\nOther staff: People well-versed with singing, playing musical instruments, panegyrics, recitation of verses, ancient lores, short stories, itihasa (history), purana (ancient spiritual texts), who are quick learners, who are obedient, and who have good knowledge of time and place should be appointed.\nAnimals in hospital campus: Presence of lava (common quail), kapinjala (grey partridge), shasha (rabbit), harina (black buck), ena (antelope), kalapucchaka (black-tailed deer), mrigamaika (red/hog deer), and urabhra (wild sheep) is necessary. There should be a good, healthy, cow with her calf alive (i.e., milking cow) with adequate provision for her feed (fresh grass), shelter and water.\nPots and vessels: Provision should also be made of vessels and containers, such as beakers, water vessels (patti), sipping spoons (aachmaniya), tubs (udakostha), big and small earthen jars (manika and ghata), frying pan (pithara), jug (paryoga), small and big pitchers (kumbhi kumbha), bowl (kunda), saucer (sardva), ladle (darvi), mat (kata), coverplate (udanchana), cooking pan (paripachana), churning stick (manthana), leather, cloth, thread, cotton, wool, etc.\nBedding and sitting arrangements: Arrangements should be made for beds and seats, etc. kettle and spittoon, well spread bed sheets, coverlets, cushion with pillows to facilitate resting, sitting for treatments like oleation, fomentation, massage, unction, shower, anointment, emesis, purgation, asthapana (type of enema with decoction), anuvasana (type of enema with oil), elimination of dosha from head, and bed-pans for passing of stool and urine.\nAccesories for purification: Well washed roller stone and grinding stones (mortars) that should be well polished, hard and of medium size, along with well cleaned pestles, sharp instruments, accessories, smoking pipe, tube for enema and douche, broom, scales and measuring vessels should be arranged.\nFood and medicines for patients: The following food items and medicines should be arranged: ghee, oil, muscle fat, marrow, honey, phanita (a sugar cane preparation), salt, fuel, various types of wine like the one prepared of honey, sidhu, sura, sauviraka, maireya, medaka, tushodaka, curd, whey, udasvit (a mixture of water and butter milk in equal parts), dhanyamla (sour gruel), shali rice (Oryza sativa Linn.), shashtika rice (a variety of Oryza sativa Linn), mudga (green gram- phaseolus mungo Linn.), masha (black gram- Phaseolus radiatus Linn.), yava (Hordeum vulgara Linn.), tila (sesamum indicum Linn.), kulattha (Dolichos bifforus Linn.), badara (zizyphus jujube Lam.), mridvika (vitis vinifera Linn.), kashmarya (Gmelina arborea Linn.), parushaka (Grewia asiatica Linn.), abhaya (Terminalia chebula Linn.), amalaki (Emblica officinalis Garrin), bibhittaka (Termalia bellerica Roxb.), and other drugs employed in oleation, fomentation, emesis, purgation, those having the combined action of emesis and purgation, those that are known to stop emesis and purgation, appetizers and vata-pacifying medicines, etc., carminatives, other medicines conducive to the treatment of complications, and also those which are useful in and after-treatment.\n\nThereafter, patients are to be admitted to the hospital and treated by means of oleation and fomentation therapies as required. If an acute and serious psychological or somatic disease occurs during the course of this treatment, the physician should treat it first. Even after curing it, the same treatment should be continued for an equivalent duration.\n\nWhen the physician is assured of successful administration of oleation and fomentation therapies and on ensuring that the patient's mind is normal, that he has slept well, the food taken by him is well-digested, has taken full bath, his body well anointed, that he has worn a garland and untorn clean clothes, and that he has offered worship to the God, fire, Brahmin, mentors, elderly persons and the physician, Brahmins should be requested to recite auspicious chants and bestow their blessings on the patient on an auspicious day with favorable nakshatra (constellation), date, karana and muhurta (these terms are of astrological importance). Thereafter, the physician should administer a dose of the decoction of the fruit of madanaphala (Randia dumenorum Lam.) along with honey, rock-salt, phanita (a preparation of sugar cane juice) and the powder of madhuka (Glycyrrhiza glabra Linn.).",
+      "english": "After setting up the hospital building, the following accessories should be kept ready:\nAttending staff: Staff with good conduct, hygiene, character, devotion, dexterity, compassion, and with proficiency in nursing and administering therapies should be appointed. They should be skilled in cooking soups, rice, giving baths, massage, in handling (bed-ridden) patients, and also in formulating (grinding, etc.) medicines. The staff should be willing to do all duties.\nOther staff: People well-versed with singing, playing musical instruments, panegyrics, recitation of verses, ancient lores, short stories, itihasa (history), purana (ancient spiritual texts), who are quick learners, who are obedient, and who have good knowledge of time and place should be appointed.\nAnimals in hospital campus: Presence of lava (common quail), kapinjala (grey partridge), shasha (rabbit), harina (black buck), ena (antelope), kalapucchaka (black-tailed deer), mrigamaika (red/hog deer), and urabhra (wild sheep) is necessary. There should be a good, healthy, cow with her calf alive (i.e., milking cow) with adequate provision for her feed (fresh grass), shelter and water.\nPots and vessels: Provision should also be made of vessels and containers, such as beakers, water vessels (patti), sipping spoons (aachmaniya), tubs (udakostha), big and small earthen jars (manika and ghata), frying pan (pithara), jug (paryoga), small and big pitchers (kumbhi kumbha), bowl (kunda), saucer (sardva), ladle (darvi), mat (kata), coverplate (udanchana), cooking pan (paripachana), churning stick (manthana), leather, cloth, thread, cotton, wool, etc.\nBedding and sitting arrangements: Arrangements should be made for beds and seats, etc. kettle and spittoon, well spread bed sheets, coverlets, cushion with pillows to facilitate resting, sitting for treatments like oleation, fomentation, massage, unction, shower, anointment, emesis, purgation, asthapana (type of enema with decoction), anuvasana (type of enema with oil), elimination of dosha from head, and bed-pans for passing of stool and urine.\nAccesories for purification: Well washed roller stone and grinding stones (mortars) that should be well polished, hard and of medium size, along with well cleaned pestles, sharp instruments, accessories, smoking pipe, tube for enema and douche, broom, scales and measuring vessels should be arranged.\nFood and medicines for patients: The following food items and medicines should be arranged: ghee, oil, muscle fat, marrow, honey, phanita (a sugar cane preparation), salt, fuel, various types of wine like the one prepared of honey, sidhu, sura, sauviraka, maireya, medaka, tushodaka, curd, whey, udasvit (a mixture of water and butter milk in equal parts), dhanyamla (sour gruel), shali rice (Oryza sativa Linn.), shashtika rice (a variety of Oryza sativa Linn), mudga (green gram- phaseolus mungo Linn.), masha (black gram- Phaseolus radiatus Linn.), yava (Hordeum vulgara Linn.), tila (sesamum indicum Linn.), kulattha (Dolichos bifforus Linn.), badara (zizyphus jujube Lam.), mridvika (vitis vinifera Linn.), kashmarya (Gmelina arborea Linn.), parushaka (Grewia asiatica Linn.), abhaya (Terminalia chebula Linn.), amalaki (Emblica officinalis Garrin), bibhittaka (Termalia bellerica Roxb.), and other drugs employed in oleation, fomentation, emesis, purgation, those having the combined action of emesis and purgation, those that are known to stop emesis and purgation, appetizers and vata-pacifying medicines, etc., carminatives, other medicines conducive to the treatment of complications, and also those which are useful in and after-treatment.",
       "english_source": "carakaonline",
-      "english_alt": "Then, the following accessories should be kept ready viz., the attendants who have character, cleanliness, good conduct, affection, dexterity and sympathy, who are circumspect in all work, who are skilled in the cooking of soups and rice, in giving baths and shampoo, in lifting or laying -the patient in bed and in administering medicines, and who are not disinclined to any kind of work.\n\nAlso those who are well-versed in singing, playing of musical instruments, panegyrics, verses, stories, legends, history and mythology, who are quick in understanding, who are of approved character, who are versed in the knowledge of clime and season and who are good members of society.\n\nHe should also be equipped with quail, grey partridge, hare, deer, black buck, black-tailed deer, hog deer and wild sheep, and a milch cow. good tempered and healthy, having a living calf, and a good arrangement of grass, byre and water.\n\nAlso a beaker, sipping spoon, tub, pot, cooking pot, pan, jug, pitcher, bowl, saucer, ladle, mat, coverplate, frying pan, churning staff, skins, cloth, yarn, cotton, wool etc.,\n\nbeds and seats, kettle and spittoon, well-spread bed-sheets, coverlets and cushions with pillows, equipment for inclining, reclining, for oleation, sudation, inunction, application, affusion, anointment, for emesis, and purgation, for corrective enema, unctuous enemma, errhines and for micturition and defecation;\n\nwell-washed roller stone, well-polished, hard and medium sized grinding slabs, instruments and other accessories, smoking pipe, enema tube, tube for urethral or vaginal douche, broom, balances and measuring vessels.\n\nGhee, oil, animal fat, marrow, honey, treacle, salt, fuel, water, honey wine, Sidhu-wine and Sura-wine, Sauviraka wine, Tushodaka, Maireya and Medaka wines, curds, whey, diluted butter milk, sour gruel and urines;\n\nShali rice, shashtika rice, green gram, black gram, barley, til, horse gram, jujube, grapes, white teak, sweet falsah, chebulic myrobalan, emblic myrobalan and beleric myrobalan.\n\nAlso necessary materials of various kinds required for oleation and sudation procedures, drugs for purgation and for combined action, astringents and digestive stimulants, digestives, sedatives, drugs curative of Vata and other drugs described previously.\n\nAll the above accessories and others that may be considered useful as remedies in emergency treatment, should be kept ready, as also things that are useful in after-treatment.\n\nThereafter, that person should be given the aforesaid oleation and sudation procedures as required.\n\nIn the meanwhile, if any acute psychic or somatic complication suddenly assails him, the physician should concentrate on curing it first.\n\nAnd having cured it, the procedure of treatment of emergency condition should be continued for as much time again, and in the same manner.\n\nAfter the person has taken the oleation and sudation procedures, and he is of tranquil mind and has slept soundly, digested his food well, taken a full bath, anointed his body, worn a garland and untorn clothes, worshipped the deity, the fire, the brahmans, the guru, the elders and the physicians, he should be administered a dose of the decoction of emetic nut together with honey, liquorice, rock-salt and treacle, sanctified by the benediction of the \"Svastivacana\" chantings of the brahmins performed under an auspicious constellation, day, Karana and Muhurta.",
+      "english_alt": "Then, the following accessories should be kept ready viz., the attendants who have character, cleanliness, good conduct, affection, dexterity and sympathy, who are circumspect in all work, who are skilled in the cooking of soups and rice, in giving baths and shampoo, in lifting or laying -the patient in bed and in administering medicines, and who are not disinclined to any kind of work.\n\nAlso those who are well-versed in singing, playing of musical instruments, panegyrics, verses, stories, legends, history and mythology, who are quick in understanding, who are of approved character, who are versed in the knowledge of clime and season and who are good members of society.\n\nHe should also be equipped with quail, grey partridge, hare, deer, black buck, black-tailed deer, hog deer and wild sheep, and a milch cow. good tempered and healthy, having a living calf, and a good arrangement of grass, byre and water.\n\nAlso a beaker, sipping spoon, tub, pot, cooking pot, pan, jug, pitcher, bowl, saucer, ladle, mat, coverplate, frying pan, churning staff, skins, cloth, yarn, cotton, wool etc.,\n\nbeds and seats, kettle and spittoon, well-spread bed-sheets, coverlets and cushions with pillows, equipment for inclining, reclining, for oleation, sudation, inunction, application, affusion, anointment, for emesis, and purgation, for corrective enema, unctuous enemma, errhines and for micturition and defecation;\n\nwell-washed roller stone, well-polished, hard and medium sized grinding slabs, instruments and other accessories, smoking pipe, enema tube, tube for urethral or vaginal douche, broom, balances and measuring vessels.\n\nGhee, oil, animal fat, marrow, honey, treacle, salt, fuel, water, honey wine, Sidhu-wine and Sura-wine, Sauviraka wine, Tushodaka, Maireya and Medaka wines, curds, whey, diluted butter milk, sour gruel and urines;\n\nShali rice, shashtika rice, green gram, black gram, barley, til, horse gram, jujube, grapes, white teak, sweet falsah, chebulic myrobalan, emblic myrobalan and beleric myrobalan.\n\nAlso necessary materials of various kinds required for oleation and sudation procedures, drugs for purgation and for combined action, astringents and digestive stimulants, digestives, sedatives, drugs curative of Vata and other drugs described previously.\n\nAll the above accessories and others that may be considered useful as remedies in emergency treatment, should be kept ready, as also things that are useful in after-treatment.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
         "carakaonline": [
-          "7",
-          "8",
-          "9"
+          "7"
         ],
         "wisdomlib": [
           "7-1",
@@ -206,18 +204,74 @@
           "7-7",
           "7-8",
           "7-9",
-          "7",
-          "8-1",
-          "8-2",
-          "8",
-          "9"
+          "7-10"
         ]
       },
       "wisdomlib_pages": null,
       "alignment": "ok",
       "alignment_score": 0.47,
       "notes": [],
-      "word_count": 705
+      "word_count": 510
+    },
+    {
+      "passage_id": "sutrasthana_ch15_v008-008",
+      "pada": null,
+      "verse_start": 8,
+      "verse_end": 8,
+      "verse_label": "8",
+      "section": "Preparation of patient before therapeutic emesis",
+      "sanskrit": "ततस्तं पुरुषं यथोक्ताभ्यां स्नेहस्वेदाभ्यां यथार्हमुपपादयेत्, तं चेदस्मिन्नन्तरे मानसः शारीरो वा व्याधिः कश्चित्तीव्रतरःसहसाऽभ्यागच्छेत्तमेव तावदस्योपावर्तयितुं यतेत, ततस्तमुपावर्त्य तावन्तमेवैनं कालं तथाविधेनैव कर्मणोपाचरेत्॥८॥",
+      "transliteration": "tatastaṁ puruṣaṁ yathōktābhyāṁ snēhasvēdābhyāṁ yathārhamupapādayēt, taṁ cēdasminnantarēmānasaḥ śārīrō vā vyādhiḥ kaścittīvrataraḥ sahasā'bhyāgacchēttamēva tāvadasyōpāvartayituṁ yatēta,tatastamupāvartya tāvantamēvainaṁ kālaṁ tathāvidhēnaiva karmaṇōpācarēt॥8॥",
+      "transliteration_generated": false,
+      "english": "Thereafter, patients are to be admitted to the hospital and treated by means of oleation and fomentation therapies as required. If an acute and serious psychological or somatic disease occurs during the course of this treatment, the physician should treat it first. Even after curing it, the same treatment should be continued for an equivalent duration.",
+      "english_source": "carakaonline",
+      "english_alt": "Thereafter, that person should be given the aforesaid oleation and sudation procedures as required.\n\nIn the meanwhile, if any acute psychic or somatic complication suddenly assails him, the physician should concentrate on curing it first.\n\nAnd having cured it, the procedure of treatment of emergency condition should be continued for as much time again, and in the same manner.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "8"
+        ],
+        "wisdomlib": [
+          "8-1",
+          "8-2",
+          "8-3"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.36,
+      "notes": [],
+      "word_count": 56
+    },
+    {
+      "passage_id": "sutrasthana_ch15_v009-009",
+      "pada": null,
+      "verse_start": 9,
+      "verse_end": 9,
+      "verse_label": "9",
+      "section": "Preparation of patient before therapeutic emesis",
+      "sanskrit": "ततस्तं पुरुषं स्नेहस्वेदोपपन्नमनुपहतमनसमभिसमीक्ष्य सुखोषितं सुप्रजीर्णभक्तं शिरःस्नातमनुलिप्तगात्रंस्रग्विणमनुपहतवस्त्रसंवीतं देवताग्निद्विजगुरुवृद्धवैद्यानर्चितवन्तमिष्टे नक्षत्रतिथिकरणमुहूर्ते कारयित्वा ब्राह्मणान्स्वस्तिवाचनं प्रयुक्ताभिराशीर्भिरभिमन्त्रितां मधुमधुकसैन्धवफाणितोपहितां मदनफलकषायमात्रां पाययेत्॥९॥",
+      "transliteration": "tatastaṁ puruṣaṁ snēhasvēdōpapannamanupahatamanasamabhisamīkṣya sukhōṣitaṁ suprajīrṇabhaktaṁśiraḥsnātamanuliptagātraṁ sragviṇamanupahatavastrasaṁvītaṁdēvatāgnidvijaguruvr̥ddhavaidyānarcitavantamiṣṭē nakṣatratithikaraṇamuhūrtē kārayitvā brāhmaṇānsvastivācanaṁ prayuktābhirāśīrbhirabhimantritāṁ madhumadhukasaindhavaphāṇitōpahitāṁmadanaphalakaṣāyamātrāṁ pāyayēt॥9॥",
+      "transliteration_generated": false,
+      "english": "When the physician is assured of successful administration of oleation and fomentation therapies and on ensuring that the patient's mind is normal, that he has slept well, the food taken by him is well-digested, has taken full bath, his body well anointed, that he has worn a garland and untorn clean clothes, and that he has offered worship to the God, fire, Brahmin, mentors, elderly persons and the physician, Brahmins should be requested to recite auspicious chants and bestow their blessings on the patient on an auspicious day with favorable nakshatra (constellation), date, karana and muhurta (these terms are of astrological importance). Thereafter, the physician should administer a dose of the decoction of the fruit of madanaphala (Randia dumenorum Lam.) along with honey, rock-salt, phanita (a preparation of sugar cane juice) and the powder of madhuka (Glycyrrhiza glabra Linn.).",
+      "english_source": "carakaonline",
+      "english_alt": "After the person has taken the oleation and sudation procedures, and he is of tranquil mind and has slept soundly, digested his food well, taken a full bath, anointed his body, worn a garland and untorn clothes, worshipped the deity, the fire, the brahmans, the guru, the elders and the physicians, he should be administered a dose of the decoction of emetic nut together with honey, liquorice, rock-salt and treacle, sanctified by the benediction of the \"Svastivacana\" chantings of the brahmins performed under an auspicious constellation, day, Karana and Muhurta.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "9"
+        ],
+        "wisdomlib": [
+          "9"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.45,
+      "notes": [],
+      "word_count": 139
     },
     {
       "passage_id": "sutrasthana_ch15_v010-010",
@@ -240,7 +294,7 @@
         ],
         "wisdomlib": [
           "10-1",
-          "10"
+          "10-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -271,7 +325,7 @@
         "wisdomlib": [
           "11-1",
           "11-2",
-          "11"
+          "11-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -300,8 +354,8 @@
           "12"
         ],
         "wisdomlib": [
-          "12",
-          "12"
+          "12-1",
+          "12-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -334,7 +388,7 @@
           "13-2",
           "13-3",
           "13-4",
-          "13"
+          "13-5"
         ]
       },
       "wisdomlib_pages": null,
@@ -393,7 +447,7 @@
         ],
         "wisdomlib": [
           "15-1",
-          "15"
+          "15-2"
         ]
       },
       "wisdomlib_pages": null,
@@ -426,7 +480,7 @@
           "16-2",
           "16-3",
           "16-4",
-          "16"
+          "16-5"
         ]
       },
       "wisdomlib_pages": null,
@@ -457,7 +511,7 @@
         "wisdomlib": [
           "17-1",
           "17-2",
-          "17"
+          "17-3"
         ]
       },
       "wisdomlib_pages": null,
@@ -607,15 +661,15 @@
   ],
   "realigned": [],
   "merge_stats": {
-    "passages": 18,
+    "passages": 20,
     "verses": 25,
-    "both_english": 18,
+    "both_english": 20,
     "carakaonline_english_only": 0,
     "wisdomlib_english_only": 0,
     "no_english": 0,
     "no_sanskrit": 0,
     "sanskrit_gap_filled": 0,
-    "alignment_checked": 18,
+    "alignment_checked": 20,
     "alignment_doubtful": 0,
     "realigned": 0,
     "agreement_score": 1.0,
