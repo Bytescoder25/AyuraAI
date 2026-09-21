@@ -3,10 +3,9 @@
   "sthana": "Siddhisthana",
   "sthana_number": 8,
   "chapter_number": 9,
-  "chapter_part": "",
   "chapter_title": "Disorders affecting the Three Vital Regions in the body (trimarma-sddhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083085.html",
-  "scraped_at": "2026-09-21T06:17:08+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -813,5 +812,13 @@
     }
   ],
   "total_verses": 80,
-  "word_count": 4756
+  "word_count": 4756,
+  "pages": [
+    {
+      "page": "-",
+      "title": "Disorders affecting the Three Vital Regions in the body (trimarma-sddhi)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083085.html",
+      "verses": 80
+    }
+  ]
 }

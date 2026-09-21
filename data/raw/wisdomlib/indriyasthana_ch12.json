@@ -3,10 +3,9 @@
   "sthana": "Indriyasthana",
   "sthana_number": 5,
   "chapter_number": 12,
-  "chapter_part": "",
   "chapter_title": "Prognosis from Powder resembling Cow-dung Powder (gomaya-curna)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083022.html",
-  "scraped_at": "2026-09-21T06:20:48+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -592,5 +591,13 @@
     }
   ],
   "total_verses": 58,
-  "word_count": 2399
+  "word_count": 2399,
+  "pages": [
+    {
+      "page": "-",
+      "title": "Prognosis from Powder resembling Cow-dung Powder (gomaya-curna)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083022.html",
+      "verses": 58
+    }
+  ]
 }

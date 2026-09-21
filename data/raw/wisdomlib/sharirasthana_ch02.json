@@ -3,10 +3,9 @@
   "sthana": "Sharirasthana",
   "sthana_number": 4,
   "chapter_number": 2,
-  "chapter_part": "",
   "chapter_title": "The Exogamous Union (atulya-gotra)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083003.html",
-  "scraped_at": "2026-09-21T06:21:53+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -452,5 +451,13 @@
     }
   ],
   "total_verses": 44,
-  "word_count": 2002
+  "word_count": 2002,
+  "pages": [
+    {
+      "page": "-",
+      "title": "The Exogamous Union (atulya-gotra)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083003.html",
+      "verses": 44
+    }
+  ]
 }

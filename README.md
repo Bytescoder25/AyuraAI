@@ -63,8 +63,25 @@ whether it is a scraping bug or a variant reading.
 
 Both crawls obey `robots.txt`, send a descriptive User-Agent and rate-limit to
 one request every three seconds. Output lands in `data/raw/<source>/`, one JSON
-file per chapter (`sutrasthana_ch01.json`). WisdomLib splits two Sutrasthana
-chapters over several pages (27a-27l, 30a-30b), so its filenames carry that
-part letter; both sources still cover the same 120 logical chapters.
+file per chapter (`sutrasthana_ch01.json`), 120 per source.
 
-While developing a parser, add `-s HTTPCACHE_ENABLED=1` to avoid re-fetching.
+WisdomLib publishes six chapters over several pages; the crawl joins them
+(`charaka_scraper/merge_parts.py`). Where the pages share one numbering
+(Sutrasthana 27 and 30, Kalpasthana 1 and 12) verses are ordered by number —
+Kalpasthana 1 prints verses 1-2 on its second page. Where each page is a
+quarter with its own numbering (Chikitsasthana 1 and 2) the pages stay in order
+and every verse records its `pada`. Every verse keeps the `page` it came from.
+
+CarakaSamhitaOnline pairs each Sanskrit block with the English that follows it,
+by position rather than verse number (see the docstring of
+`carakaonline_spider.py` for the page layouts this handles).
+
+While developing a parser, crawl once with `-s HTTPCACHE_ENABLED=1`, then
+rebuild from the cache without touching the site:
+
+```bash
+../.venv/bin/scrapy crawl carakaonline -s HTTPCACHE_ENABLED=1 \
+    -s HTTPCACHE_IGNORE_MISSING=1 -s DOWNLOAD_DELAY=0 -s AUTOTHROTTLE_ENABLED=0
+```
+
+Tests: `.venv/bin/python -m pytest tests`.

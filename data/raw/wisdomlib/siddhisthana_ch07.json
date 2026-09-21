@@ -3,10 +3,9 @@
   "sthana": "Siddhisthana",
   "sthana_number": 8,
   "chapter_number": 7,
-  "chapter_part": "",
   "chapter_title": "Complications of Enema (basti-vyapad-siddhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083083.html",
-  "scraped_at": "2026-09-21T06:17:15+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -442,5 +441,13 @@
     }
   ],
   "total_verses": 43,
-  "word_count": 2412
+  "word_count": 2412,
+  "pages": [
+    {
+      "page": "-",
+      "title": "Complications of Enema (basti-vyapad-siddhi)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083083.html",
+      "verses": 43
+    }
+  ]
 }

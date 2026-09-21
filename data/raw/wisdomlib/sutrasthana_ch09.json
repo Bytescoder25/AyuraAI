@@ -3,10 +3,9 @@
   "sthana": "Sutrasthana",
   "sthana_number": 1,
   "chapter_number": 9,
-  "chapter_part": "",
   "chapter_title": "The (minor) Four Basic Factors of Therapeusis (Cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627519.html",
-  "scraped_at": "2026-09-21T06:24:58+00:00",
+  "scraped_at": "2026-09-21T08:11:00+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -280,5 +279,13 @@
     }
   ],
   "total_verses": 27,
-  "word_count": 831
+  "word_count": 831,
+  "pages": [
+    {
+      "page": "-",
+      "title": "The (minor) Four Basic Factors of Therapeusis (Cikitsa)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627519.html",
+      "verses": 27
+    }
+  ]
 }

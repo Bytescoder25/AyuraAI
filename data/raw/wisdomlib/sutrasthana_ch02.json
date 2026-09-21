@@ -3,10 +3,9 @@
   "sthana": "Sutrasthana",
   "sthana_number": 1,
   "chapter_number": 2,
-  "chapter_part": "",
   "chapter_title": "The Seeds of Rough chaff (apamarga-tanduliya)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627512.html",
-  "scraped_at": "2026-09-21T06:25:20+00:00",
+  "scraped_at": "2026-09-21T08:11:00+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -310,5 +309,13 @@
     }
   ],
   "total_verses": 30,
-  "word_count": 941
+  "word_count": 941,
+  "pages": [
+    {
+      "page": "-",
+      "title": "The Seeds of Rough chaff (apamarga-tanduliya)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627512.html",
+      "verses": 30
+    }
+  ]
 }

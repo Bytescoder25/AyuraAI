@@ -8,7 +8,7 @@
   "chapter_title_english": "Standard practices of Basti (therapeutic enema)",
   "wiki_page": "Bastisutriyam Siddhi Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Bastisutriyam_Siddhi_Adhyaya",
-  "scraped_at": "2026-09-21T06:34:58+00:00",
+  "scraped_at": "2026-09-21T08:10:44+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -17,8 +17,9 @@
       "verse_part": null,
       "sanskrit": "अथातो बस्तिसूत्रीयां सिद्धिं व्याख्यास्यामः||१||\nइति ह स्माह भगवानात्रेयः||२||",
       "transliteration": "athātō bastisūtrīyāṁ siddhiṁ vyākhyāsyāmaḥ||1||\niti ha smāha bhagavānātrēyaḥ||2||",
-      "english": "Now we shall expound the chapter \"Bastisutriyam Siddhi\" (Standard practices of therapeutic enema). Thus said Lord Atreya.\nAgnivesha, with folded hands, asked following questions to Punarvasu, as he was sitting at leisure surrounded by a host of great sages amidst the pleasant Himalaya as in the neighborhood of the abode of Kubera, the God of wealth.",
-      "section": ""
+      "english": "Now we shall expound the chapter \"Bastisutriyam Siddhi\" (Standard practices of therapeutic enema). Thus said Lord Atreya.",
+      "section": "",
+      "verse_inferred": false
     },
     {
       "shloka_number": "3-5",
@@ -27,8 +28,9 @@
       "verse_part": null,
       "sanskrit": "कृतक्षणं शैलवरस्य रम्ये स्थितं धनेशायतनस्य पार्श्वे|\nमहर्षिसङ्घैर्वृतमग्निवेशः पुनर्वसुं प्राञ्जलिरन्वपृच्छत्||३||\nबस्तिर्नरेभ्यः किमपेक्ष्य दत्तः स्यात् सिद्धिमान् किम्मयमस्य नेत्रम्|\nकीदृक्प्रमाणाकृति किङ्गुणं च केभ्यश्च किंयोनिगुणश्च बस्तिः||४||\nनिरूहकल्पः प्रणिधानमात्रा स्नेहस्य का वा शयने विधिः कः|\nके बस्तयः केषु हिता इतीदं श्रुत्वोत्तरं प्राह वचो महर्षिः||५||",
       "transliteration": "kr̥takṣaṇaṁ śailavarasya ramyē sthitaṁ dhanēśāyatanasya pārśvē|\nmaharṣisaṅghairvr̥tamagnivēśaḥ punarvasuṁ prāñjaliranvapr̥cchat||3||\nbastirnarēbhyaḥ kimapēkṣya dattaḥ syāt siddhimān kimmayamasya nētram|\nkīdr̥kpramāṇākr̥ti kiṅguṇaṁ ca kēbhyaśca kiṁyōniguṇaśca bastiḥ||4||\nnirūhakalpaḥ praṇidhānamātrā snēhasya kā vā śayanē vidhiḥ kaḥ|\nkē bastayaḥ kēṣu hitā itīdaṁ śrutvōttaraṁ prāha vacō maharṣiḥ||5||",
-      "english": "Hearing these questions, the great sage Punarvasu spoke to answer.",
-      "section": "Questions of Agnivesha"
+      "english": "Agnivesha, with folded hands, asked following questions to Punarvasu, as he was sitting at leisure surrounded by a host of great sages amidst the pleasant Himalaya as in the neighborhood of the abode of Kubera, the God of wealth.\n\"What are the factors observing which the enema can be administered with success?\nWhat material shall be used to prepare a nozzle?\nWhat is its length and shape?\nWhat is its quality and what are the sources of enema bag/receptacle and what should be their qualities?\nWhat is the pharmaceutical formula of the niruha (enema with decoction)?\nWhat is its mode of administration?\nWhat is the measure of enema solution?\nWhat is the proportion of unctuous substance?\nWhat is the position and procedure followed for enema while the patient on examination bed?\nWhat are the varieties of enema and in whom are they indicated?\"\nHearing these questions, the great sage Punarvasu spoke to answer.",
+      "section": "Questions of Agnivesha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "6",
@@ -38,7 +40,8 @@
       "sanskrit": "समीक्ष्य दोषौषधदेशकालसात्म्याग्निसत्त्वादिवयोबलानि|\nबस्तिः प्रयुक्तो नियतं गुणाय स्यात् सर्वकर्माणि च सिद्धिमन्ति||६||",
       "transliteration": "samīkṣya dōṣauṣadhadēśakālasātmyāgnisattvādivayōbalāni|\nbastiḥ prayuktō niyataṁ guṇāya syāt sarvakarmāṇi ca siddhimanti||6||",
       "english": "Basti administered after careful examination of dosha (vitiating factors), aushadha (potency of drugs), desha (place of living and body of patient), kala (season and time of administration), satmya (accustom), agni (factor responsible for process of digestion and metabolism), sattva (mind), oka (habituation due to continuous use), vaya (age) and bala (strength) is certainly capable of providing the significant results, the benefits of the therapy and ultimately success.",
-      "section": "Consideration before administration of basti"
+      "section": "Consideration before administration of basti",
+      "verse_inferred": false
     },
     {
       "shloka_number": "7",
@@ -47,8 +50,20 @@
       "verse_part": null,
       "sanskrit": "सुवर्णरूप्यत्रपुताम्ररीतिकांस्यास्थिशस्त्रद्रुमवेणुदन्तैः |\nनलैर्विषाणैर्मणिभिश्च तैस्तैर्नेत्राणि कार्याणि सु(त्रि)कर्णिकानि ||७||",
       "transliteration": "suvarṇarūpyatraputāmrarītikāṁsyāsthiśastradrumavēṇudantaiḥ |\nnalairviṣāṇairmaṇibhiśca taistairnētrāṇi kāryāṇi su(tri)karṇikāni ||7||",
-      "english": "For preparing basti netra having three karnika (ridges) the following materials are used: gold, silver, copper, bronze, cow's horn, bones of animals and others.\nFor the patients of the age of six, twenty and twelve years, the length of the nozzle should be of six, twelve and eight Angula respectively.\nThe caliber of the hole inside the nozzle should be such as to allow the passage of a seed of mudga (green gram), karkandhu (jujube berry- Zizyphus Jujuba) and satina (peanut) respectively. This hole should be corked with a varti (wick).\nThe circumference of the nozzle at the base and top should be the same as that of the thumb and little finger of the patient of that age respectively.\nIt should be straight and tapering like the tail of a cow. The mouth of the nozzle should be smooth and globular.\nOne ring should be fixed at the level of one fourth from the top, and two other rings should be fixed at the base in order to facilitate tying the mouth of the bladder around the nozzle. [8-91/2]\nThe urinary bladder of the animals such as buffalo, sheep, goat, cow etc. should be used to prepare basti (the holder bag of basti dravya).",
-      "section": "Basti netra (nozzle apparatus)"
+      "english": "For preparing basti netra having three karnika (ridges) the following materials are used: gold, silver, copper, bronze, cow's horn, bones of animals and others.",
+      "section": "Basti netra (nozzle apparatus)",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "8-9",
+      "verse_start": 8,
+      "verse_end": 9,
+      "verse_part": null,
+      "sanskrit": "षड्द्वादशाष्टाङ्गुलसम्मितानि षड्विंशतिद्वादशवर्षजानाम्|\nस्युर्मुद्गकर्कन्धुसतीनवाहिच्छिद्राणि वर्त्याऽपिहितानि चैव||८||\nयथावयोऽङ्गुष्ठकनिष्ठिकाभ्यां मूलाग्रयोः स्युः परिणाहवन्ति|\nऋजूनि गोपुच्छसमाकृतीनि श्लक्ष्णानि च स्युर्गुडिकामुखानि||९||\nस्यात् कर्णिकैकाऽग्रचतुर्थभागे मूलाश्रिते बस्तिनिबन्धने द्वे|१०|",
+      "transliteration": "ṣaḍdvādaśāṣṭāṅgulasammitāni ṣaḍviṁśatidvādaśavarṣajānām|\nsyurmudgakarkandhusatīnavāhicchidrāṇi vartyā'pihitāni caiva||8||\nyathāvayō'ṅguṣṭhakaniṣṭhikābhyāṁ mūlāgrayōḥ syuḥ pariṇāhavanti|\nr̥jūni gōpucchasamākr̥tīni ślakṣṇāni ca syurguḍikāmukhāni||9||\nsyāt karṇikaikā'gracaturthabhāgē mūlāśritē bastinibandhanē dvē|10|",
+      "english": "For the patients of the age of six, twenty and twelve years, the length of the nozzle should be of six, twelve and eight Angula respectively.\nThe caliber of the hole inside the nozzle should be such as to allow the passage of a seed of mudga (green gram), karkandhu (jujube berry- Zizyphus Jujuba) and satina (peanut) respectively. This hole should be corked with a varti (wick).\nThe circumference of the nozzle at the base and top should be the same as that of the thumb and little finger of the patient of that age respectively.\nIt should be straight and tapering like the tail of a cow. The mouth of the nozzle should be smooth and globular.\nOne ring should be fixed at the level of one fourth from the top, and two other rings should be fixed at the base in order to facilitate tying the mouth of the bladder around the nozzle. [8-91/2]",
+      "section": "Basti netra (nozzle apparatus)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "10-11",
@@ -57,18 +72,86 @@
       "verse_part": null,
       "sanskrit": "जारद्गवो माहिषहारिणौ वा स्याच्छौकरो बस्तिरजस्य वाऽपि||१०||\nदृढस्तनुर्नष्टसिरो विगन्धः कषायरक्तः सुमृदुः सुशुद्धः |\nनृणां वयो वीक्ष्य यथानुरूपं नेत्रेषु योज्यस्तु सुबद्धसूत्रः||११||",
       "transliteration": "jāradgavō māhiṣahāriṇau vā syācchaukarō bastirajasya vā'pi||10||\ndr̥ḍhastanurnaṣṭasirō vigandhaḥ kaṣāyaraktaḥ sumr̥duḥ suśuddhaḥ |\nnr̥ṇāṁ vayō vīkṣya yathānurūpaṁ nētrēṣu yōjyastu subaddhasūtraḥ||11||",
-      "english": "Features: Drudha (strong), tanu (thin), nashta shira (devoid of veins), vigandha (devoid of odor), kashayarakta (saffron-red), sumridu (soft), sushuddha (well cleaned), and yathanurupa (size accordingly).",
-      "section": "Basti netra (nozzle apparatus)"
+      "english": "The urinary bladder of the animals such as buffalo, sheep, goat, cow etc. should be used to prepare basti (the holder bag of basti dravya).\nFeatures: Drudha (strong), tanu (thin), nashta shira (devoid of veins), vigandha (devoid of odor), kashayarakta (saffron-red), sumridu (soft), sushuddha (well cleaned), and yathanurupa (size accordingly).",
+      "section": "Basti netra (nozzle apparatus)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "12",
       "verse_start": 12,
       "verse_end": 12,
       "verse_part": null,
-      "sanskrit": "आस्थापनार्हं पुरुषं विधिज्ञः समीक्ष्य पुण्येऽहनि शुक्लपक्षे||१२||",
-      "transliteration": "āsthāpanārhaṁ puruṣaṁ vidhijñaḥ samīkṣya puṇyē'hani śuklapakṣē||12||",
-      "english": "In case of non availability, plavaja gala (throat of a pelican), ankapada (skin of a bat), ghana pata (strong cloth) should be used.\n[Note: Presently plastic bags are in use.]\nThe physician well versed in the method of administering basti should administer this therapy to a patient who is fit, after the digestion of the meal consumed by him and who has a complete focus of mind on the therapy. It should be given on an auspicious day in the shukla paksha having a propitious nakshatra, muhurta and yoga.[12-121/2]\nOne pala each of bala, guduchi, haritaki, vibhitaki, amalaki, rasna, bilva, shyonaka, gambhari, patala, shalaparni, prishniparni, brihati, kantakari and gokshura, eight fruits of madana and half tula of goat meat should be added with water, and boiled till one fourth of water remains. Then the decoction should be collected by filtration. To this decoction, one pichu (tola) each of the paste of yavani, madana phala, bilva, kushtha, vacha, shatahva, ghana and pippali, one pala of jaggery, two prasruta each of ghee and oil, and appropriate quantities of honey and rock salt should be added. The recipe should then be stirred with a stirrer, and kept inside the basti. The bladder should then be tied to the base of the nozzle, the air inside the bladder should be removed, and the bladder should be free from folds. Thereafter, varti (cotton plug) kept at the opening should be removed, and the opening should be covered with the middle part of the thumb.\nThe patient whose body is anointed with oil, who has passed urine and stool, and who is not very hungry should be made to sleep over a well spread and not very high bed which is uniform in level or which is slightly low in level at the head.\nThe patient should lay comfortably on his left side. He should keep his body straight, and use his folded left hand as pillow. He should then flex his right leg, keeping the left leg straight.\nThe anus of the patient should be lubricated, and the lubricated nozzle should be inserted into it up to one fourth part from the top slowly and straight following the position of the vertebral column.\nThe physician should not shake his hand, and quickly compress the bladder so that the content goes inside at one stretch. Thereafter, he should take out the nozzle slowly. [13-191/2]\nIf the nozzle is obliquely inserted, then the fluid will not flow into the rectum. If the nozzle is shifted from one place to the other, then this may cause anal injury. If the bladder is compressed slowly, then the enema- fluid may not reach the colon. If the bladder is strongly compressed, then the fluid may rush very fast even up to the throat. If the enema- fluid is very cold, then it may cause stiffness. If the enema - fluid is very hot, then it may cause burning sensation and fainting. If the enema - fluid is very unctuous, then it may cause numbness. If the enema- fluid is ati ruksha, then it may cause aggravation of vayu. If the enema - fluid is very thin or added with less quantity of salt, then it may lead to ayoga. If the enema- fluid is administered in large quantity, then it may cause ati-yoga. If the enema-fluid is viscid, then it may cause emaciation of the patient, and it moves in the colon very slowly. If the enema- fluid contains salt in excess, then it may cause burning sensation and diarrhea. Therefore, basti should be properly administered.[20-221/2]\nAt first madhu (honey) and saindhava (rock salt) should be taken khalva, then sneha followed by kalka, kashaya and avapa, churning should be while adding these dravya. [23-231/2]\nIt is said that the basti should be administered to the patient lying on left lateral side as the grahani and guda are situated on the left side of the body, and the vali (valves) get relaxed. Therefore, basti should be given when the patient is lying on his left side.[24-241/2]\nIf during middle of enema administration, the patient gets an urge to pass feces or flatus, the enema nozzle should be drawn out and the when the urge has passed away, the remaining solution, should be injected. The patient should lie supine on bed with his body in a raised position by means of a pillow in such a way that the effect of the enema pervades the whole body. [25-251/2]",
-      "section": "Basti netra (nozzle apparatus)"
+      "sanskrit": "बस्तेरलाभे प्लवजो गलो वा स्यादङ्कपादः सुघनः पटो वा|१२|",
+      "transliteration": "bastēralābhē plavajō galō vā syādaṅkapādaḥ sughanaḥ paṭō vā|12|",
+      "english": "In case of non availability, plavaja gala (throat of a pelican), ankapada (skin of a bat), ghana pata (strong cloth) should be used.\n[Note: Presently plastic bags are in use.]",
+      "section": "Basti netra (nozzle apparatus)",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "12",
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_part": null,
+      "sanskrit": "आस्थापनार्हं पुरुषं विधिज्ञः समीक्ष्य पुण्येऽहनि शुक्लपक्षे||१२||\nप्रशस्तनक्षत्रमुहूर्तयोगे जीर्णान्नमेकाग्रमुपक्रमेत |१३|",
+      "transliteration": "āsthāpanārhaṁ puruṣaṁ vidhijñaḥ samīkṣya puṇyē'hani śuklapakṣē||12||\npraśastanakṣatramuhūrtayōgē jīrṇānnamēkāgramupakramēta|13|",
+      "english": "The physician well versed in the method of administering basti should administer this therapy to a patient who is fit, after the digestion of the meal consumed by him and who has a complete focus of mind on the therapy. It should be given on an auspicious day in the shukla paksha having a propitious nakshatra, muhurta and yoga.[12-121/2]",
+      "section": "Basti netra (nozzle apparatus)",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "13-19",
+      "verse_start": 13,
+      "verse_end": 19,
+      "verse_part": null,
+      "sanskrit": "बलां गुडूचीं त्रिफलां सरास्नां द्वे पञ्चमूले च पलोन्मितानि||१३||\nअष्टौ फलान्यर्धतुलां च मांसाच्छागात् पचेदप्सु चतुर्थशेषम्|\nपूतं यवानीफलबिल्वकुष्ठवचाशताह्वाघनपिप्पलीनाम्||१४||\nकल्कैर्गुडक्षौद्रघृतैः सतैलैर्युतं सुखोष्णैस्तु पिचुप्रमाणैः|\nगुडात् पलं द्विप्रसृतां तु मात्रां स्नेहस्य युक्त्या मधु सैन्धवं च||१५||\nप्रक्षिप्य बस्तौ मथितं खजेन सुबद्धमुच्छ्वास्य च निर्वलीकम्|\nअङ्गुष्ठमध्येन मुखं पिधाय नेत्राग्रसंस्थामपनीय वर्तिम्||१६||\nतैलाक्तगात्रं कृतमूत्रविट्कं नातिक्षुधार्तं शयने मनुष्यम्|\nसमेऽथवेषन्नतशीर्षके वा नात्युच्छ्रिते स्वास्तरणोपपन्ने||१७||\nसव्येन पार्श्वेन सुखं शयानं कृत्वर्जुदेहं स्वभुजोपधानम्|\nसङ्कोच्य सव्येतरदस्य सक्थि वामं प्रसार्य प्रणयेत्ततस्तम्||१८||\nस्निग्धे गुदे नेत्रचतुर्थभागं स्निग्धं शनैरृज्वन पृष्ठवंशम्|\nअकम्पनावेपनलाघवादीन् पाण्योर्गुणांश्चापि विदर्शयंस्तम् ||१९||\nप्रपीड्य चैकग्रहणेन दत्तं नेत्रं शनैरेव ततोऽपकर्षेत्|२०|",
+      "transliteration": "balāṁ guḍūcīṁ triphalāṁ sarāsnāṁ dvē pañcamūlē ca palōnmitāni||13||\naṣṭau phalānyardhatulāṁ ca māṁsācchāgāt pacēdapsu caturthaśēṣam|\npūtaṁ yavānīphalabilvakuṣṭhavacāśatāhvāghanapippalīnām||14||\nkalkairguḍakṣaudraghr̥taiḥ satailairyutaṁ sukhōṣṇaistu picupramāṇaiḥ|\nguḍāt palaṁ dviprasr̥tāṁ tu mātrāṁ snēhasya yuktyā madhu saindhavaṁ ca||15||\nprakṣipya bastau mathitaṁ khajēna subaddhamucchvāsya ca nirvalīkam|\naṅguṣṭhamadhyēna mukhaṁ pidhāya nētrāgrasaṁsthāmapanīya vartim||16||\ntailāktagātraṁ kr̥tamūtraviṭkaṁ nātikṣudhārtaṁ śayanē manuṣyam|\nsamē'thavēṣannataśīrṣakē vā nātyucchritē svāstaraṇōpapannē||17||\nsavyēna pārśvēna sukhaṁ śayānaṁ kr̥tvarjudēhaṁ svabhujōpadhānam|\nsaṅkōcya savyētaradasya sakthi vāmaṁ prasārya praṇayēttatastam||18||\nsnigdhē gudē nētracaturthabhāgaṁ snigdhaṁ śanaiṟujvana pr̥ṣṭhavaṁśam|\nakampanāvēpanalāghavādīn pāṇyōrguṇāṁścāpi vidarśayaṁstam ||19||\nprapīḍya caikagrahaṇēna dattaṁ nētraṁ śanairēva tatō'pakarṣēt|20|",
+      "english": "One pala each of bala, guduchi, haritaki, vibhitaki, amalaki, rasna, bilva, shyonaka, gambhari, patala, shalaparni, prishniparni, brihati, kantakari and gokshura, eight fruits of madana and half tula of goat meat should be added with water, and boiled till one fourth of water remains. Then the decoction should be collected by filtration. To this decoction, one pichu (tola) each of the paste of yavani, madana phala, bilva, kushtha, vacha, shatahva, ghana and pippali, one pala of jaggery, two prasruta each of ghee and oil, and appropriate quantities of honey and rock salt should be added. The recipe should then be stirred with a stirrer, and kept inside the basti. The bladder should then be tied to the base of the nozzle, the air inside the bladder should be removed, and the bladder should be free from folds. Thereafter, varti (cotton plug) kept at the opening should be removed, and the opening should be covered with the middle part of the thumb.\nThe patient whose body is anointed with oil, who has passed urine and stool, and who is not very hungry should be made to sleep over a well spread and not very high bed which is uniform in level or which is slightly low in level at the head.\nThe patient should lay comfortably on his left side. He should keep his body straight, and use his folded left hand as pillow. He should then flex his right leg, keeping the left leg straight.\nThe anus of the patient should be lubricated, and the lubricated nozzle should be inserted into it up to one fourth part from the top slowly and straight following the position of the vertebral column.\nThe physician should not shake his hand, and quickly compress the bladder so that the content goes inside at one stretch. Thereafter, he should take out the nozzle slowly. [13-191/2]",
+      "section": "Preparation and administration of basti formulation",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "20-22",
+      "verse_start": 20,
+      "verse_end": 22,
+      "verse_part": null,
+      "sanskrit": "तिर्यक् प्रणीते तु न याति धारा गुदे व्रणः स्याच्चलिते तु नेत्रे||२०||\nदत्तः शनैर्नाशयमेति बस्तिः कण्ठं प्रधावत्यतिपीडितश्च|\nशीतस्त्वतिस्तम्भकरो विदाहं मूर्च्छां च कुर्यादतिमात्रमुष्णः||२१||\nस्निग्धोऽतिजाड्यं पवनं तु रूक्षस्तन्वल्पमात्रालवणस्त्वयोगम्|\nकरोति मात्राभ्यधिकोऽतियोगं क्षामं तु सान्द्रः सुचिरेण चैति||२२||\nदाहातिसारौ लवणोऽति कुर्यात्तस्मात् सुयुक्तं सममेव दद्यात्|२३|",
+      "transliteration": "tiryak praṇītē tu na yāti dhārā gudē vraṇaḥ syāccalitē tu nētrē||20||\ndattaḥ śanairnāśayamēti bastiḥ kaṇṭhaṁ pradhāvatyatipīḍitaśca|\nśītastvatistambhakarō vidāhaṁ mūrcchāṁ ca kuryādatimātramuṣṇaḥ||21||\nsnigdhō'tijāḍyaṁ pavanaṁ tu rūkṣastanvalpamātrālavaṇastvayōgam|\nkarōti mātrābhyadhikō'tiyōgaṁ kṣāmaṁ tu sāndraḥ sucirēṇa caiti||22||\ndāhātisārau lavaṇō'ti kuryāttasmāt suyuktaṁ samamēva dadyāt|23|",
+      "english": "If the nozzle is obliquely inserted, then the fluid will not flow into the rectum. If the nozzle is shifted from one place to the other, then this may cause anal injury. If the bladder is compressed slowly, then the enema- fluid may not reach the colon. If the bladder is strongly compressed, then the fluid may rush very fast even up to the throat. If the enema- fluid is very cold, then it may cause stiffness. If the enema - fluid is very hot, then it may cause burning sensation and fainting. If the enema - fluid is very unctuous, then it may cause numbness. If the enema- fluid is ati ruksha, then it may cause aggravation of vayu. If the enema - fluid is very thin or added with less quantity of salt, then it may lead to ayoga. If the enema- fluid is administered in large quantity, then it may cause ati-yoga. If the enema-fluid is viscid, then it may cause emaciation of the patient, and it moves in the colon very slowly. If the enema- fluid contains salt in excess, then it may cause burning sensation and diarrhea. Therefore, basti should be properly administered.[20-221/2]",
+      "section": "Sequels of wrong administration of nozzle",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "23",
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_part": null,
+      "sanskrit": "पूर्वं हि दद्यान्मधु सैन्धवं तु स्नेहं विनिर्मथ्यं ततोऽनु कल्कम्||२३||\nविमथ्य संयोज्य पुनर्द्रवैस्तं बस्तौ निदध्यान्मथितं खजेन|२४|",
+      "transliteration": "pūrvaṁ hi dadyānmadhu saindhavaṁ tu snēhaṁ vinirmathyaṁ tatō'nu kalkam||23||\nvimathya saṁyōjya punardravaistaṁ bastau nidadhyānmathitaṁkhajēna|24|",
+      "english": "At first madhu (honey) and saindhava (rock salt) should be taken khalva, then sneha followed by kalka, kashaya and avapa, churning should be while adding these dravya. [23-231/2]",
+      "section": "Sequence in preparation of basti formulation",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "24",
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_part": null,
+      "sanskrit": "वामाश्रये हि ग्रहणीगुद च तत् पार्श्वसंस्थस्य सुखोपलब्धिः||२४||\nलीयन्त एवं वलयश्च तस्मात् सव्यं शयानोऽर्हति बस्तिदानम्|२५|",
+      "transliteration": "vāmāśrayē hi grahaṇīgudē ca tat pārśvasaṁsthasya sukhōpalabdhiḥ||24||\nlīyanta ēvaṁ valayaśca tasmāt savyaṁ śayānō'rhati bastidānam|25|",
+      "english": "It is said that the basti should be administered to the patient lying on left lateral side as the grahani and guda are situated on the left side of the body, and the vali (valves) get relaxed. Therefore, basti should be given when the patient is lying on his left side.[24-241/2]",
+      "section": "Sequence in preparation of basti formulation",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "25",
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_part": null,
+      "sanskrit": "विड्वातवेगो यदि चार्धदत्ते निष्कृष्य मुक्ते प्रणयेदशेषम् ||२५||\nउत्तानदेहश्च कृतोपधानः स्याद्वीर्यमाप्नोति तथाऽस्य देहम् |२६|",
+      "transliteration": "viḍvātavēgō yadi cārdhadattē niṣkr̥ṣya muktē praṇayēdaśēṣam ||25||\nuttānadēhaśca kr̥tōpadhānaḥ syādvīryamāpnōti tathā'sya dēham |26|",
+      "english": "If during middle of enema administration, the patient gets an urge to pass feces or flatus, the enema nozzle should be drawn out and the when the urge has passed away, the remaining solution, should be injected. The patient should lie supine on bed with his body in a raised position by means of a pillow in such a way that the effect of the enema pervades the whole body. [25-251/2]",
+      "section": "Sequence in preparation of basti formulation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "26",
@@ -77,8 +160,86 @@
       "verse_part": null,
       "sanskrit": "एकोऽपकर्षत्यनिलं स्वमार्गात् पित्तं द्वितीयस्तु कफं तृतीयः||२६||",
       "transliteration": "ēkō'pakarṣatyanilaṁ svamārgāt pittaṁ dvitīyastu kaphaṁ tr̥tīyaḥ||26||",
-      "english": "The first enema helps in the elimination of vata, the second enema helps in the elimination of pitta, and the third enema helps in the elimination of kapha from their ashaya (locations).\nAfter the basti dravya has come out, the patient should be sprinkled with tepid water, and thereafter, the diet containing shali- rice along with thin meat - soup should be given.\nIn the evening, after the previous meal is digested, light food in small quantity should be given. Thereafter, anuvasana basti should be given to the patient for the over all nourishment.\nFor anuvasana basti, medicated oil cooked by adding amla and vataghna dravya should be one- fourth in quantity of the fluid used for niruha basti. After the administration of oil, the buttocks of the patient should be tapped with palms to prevent early return of the basti dravya.\nThe patient should lie on the bed in supine position, and the toe- joints of both of his legs should be pulled gently. The heel, calf and other painful parts should be massaged with the oil. Thereafter, the patient should take rest comfortably by keeping his head over a pillow.[27-291/2]\nIn niruha basti, the decoction should be five parts. If this is intended to be given to a patient suffering from paittika disease or to a healthy person, then the quantity of sneha should be one sixth of the total quantity. For vatika diseases, the quantity should be one fourth of the total quantity. For kaphaja diseases, the quantity of sneha should be about 1/8th of the total quantity.[30-301/2]\nStart the dose of niruha with one prasrita (approx.80 ml) on 1st year, then increase ½ prasrita till 12th year; then increase oneprasrita till 18th year, reaching the maximum dose i.e., twelveprasrita. The dose after 70 years is equal to the dose of 16th year. In children and elderly person mridu basti should be given. [32-321/2]\nThe cot or table used for basti should not be too high at head end, foot end should not be too low, having foot step. The table should be covered with soft bed and the patient should wear white dress and lie on the table facing the head to east. [33-331/2]\nYusha, kshira and mamsa rasa should be given as per the disease (kapha, pitta and vata respectively). [34-341/2]\nGuna-Deepana, increases mamsa and bala; chakshushya.",
-      "section": "Sequence in preparation of basti formulation"
+      "english": "The first enema helps in the elimination of vata, the second enema helps in the elimination of pitta, and the third enema helps in the elimination of kapha from their ashaya (locations).",
+      "section": "Sequence in preparation of basti formulation",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "27-29",
+      "verse_start": 27,
+      "verse_end": 29,
+      "verse_part": null,
+      "sanskrit": "प्रत्यागते कोष्णजलावसिक्तः शाल्यन्नमद्यात्तनुना रसेन|\nजीर्णे तु सायं लघु चाल्पमात्रं भुक्तोऽनुवास्यः परिबृंहणार्थम्||२७||\nनिरूहपादांशसमेन तैलेनाम्लानिलघ्नौषधसाधितेन|\nदत्त्वा स्फिचौ पाणितलेन हन्यात् स्नेहस्य शीघ्रागमरक्षणार्थम्||२८||\nईषच्च पादाङ्गुलियुग्ममाञ्छेदुत्तानदेहस्य तलौ प्रमृज्यात्|\nस्नेहेन पार्ष्ण्यङ्गुलिपिण्डिकाश्च ये चास्य गात्रावयवा रुगार्ताः||२९||\nतांश्चावमद्गीत सुखं ततश्च निद्रामुपासीत कृतोपधानः|३०|",
+      "transliteration": "pratyāgatē kōṣṇajalāvasiktaḥ śālyannamadyāttanunā rasēna|\njīrṇē tu sāyaṁ laghu cālpamātraṁ bhuktō'nuvāsyaḥ paribr̥ṁhaṇārtham||27||\nnirūhapādāṁśasamēna tailēnāmlānilaghnauṣadhasādhitēna|\ndattvā sphicau pāṇitalēna hanyāt snēhasya śīghrāgamarakṣaṇārtham||28||\nīṣacca pādāṅguliyugmamāñchēduttānadēhasya talau pramr̥jyāt|\nsnēhēna pārṣṇyaṅgulipiṇḍikāśca yē cāsya gātrāvayavā rugārtāḥ||29||\ntāṁścāvamadgīta sukhaṁ tataśca nidrāmupāsīta kr̥tōpadhānaḥ|30|",
+      "english": "After the basti dravya has come out, the patient should be sprinkled with tepid water, and thereafter, the diet containing shali- rice along with thin meat - soup should be given.\nIn the evening, after the previous meal is digested, light food in small quantity should be given. Thereafter, anuvasana basti should be given to the patient for the over all nourishment.\nFor anuvasana basti, medicated oil cooked by adding amla and vataghna dravya should be one- fourth in quantity of the fluid used for niruha basti. After the administration of oil, the buttocks of the patient should be tapped with palms to prevent early return of the basti dravya.\nThe patient should lie on the bed in supine position, and the toe- joints of both of his legs should be pulled gently. The heel, calf and other painful parts should be massaged with the oil. Thereafter, the patient should take rest comfortably by keeping his head over a pillow.[27-291/2]",
+      "section": "Follow up regimen after basti administration",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "30",
+      "verse_start": 30,
+      "verse_end": 30,
+      "verse_part": null,
+      "sanskrit": "भागाः कषायस्य तु पञ्च, पित्ते स्नेहस्य षष्ठः प्रकृतौ स्थिते च||३०||\nवाते विवृद्धे तु चतुर्थभागो, मात्रा निरूहेषु कफेऽष्टभागः|३१ |",
+      "transliteration": "bhāgāḥ kaṣāyasya tu pañca, pittē snēhasya ṣaṣṭhaḥ prakr̥tau sthitē ca||30||\nvātē vivr̥ddhē tu caturthabhāgō, mātrā nirūhēṣu kaphē'ṣṭabhāgaḥ|31|",
+      "english": "In niruha basti, the decoction should be five parts. If this is intended to be given to a patient suffering from paittika disease or to a healthy person, then the quantity of sneha should be one sixth of the total quantity. For vatika diseases, the quantity should be one fourth of the total quantity. For kaphaja diseases, the quantity of sneha should be about 1/8th of the total quantity.[30-301/2]",
+      "section": "Proportion according to dosha dominance",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "31-32",
+      "verse_start": 31,
+      "verse_end": 32,
+      "verse_part": null,
+      "sanskrit": "निरूहमात्रा प्रसृतार्धमाद्ये वर्षे ततोऽर्धप्रसृताभिवृद्धिः||३१||\nआद्वादशात् स्यात् प्रसृताभिवृद्धिरष्टादशाद् द्वादशतः परं स्युः|\nआसप्ततेस्तद्विहितं प्रमाणमतः परं षोडशवद्विधेयम्||३२||\nनिरूहमात्रा प्रसृतप्रमाणा बाले च वृद्धे च मृदुर्विशेषः|३३|",
+      "transliteration": "nirūhamātrā prasr̥tārdhamādyē varṣē tatō'rdhaprasr̥tābhivr̥ddhiḥ||31||\nādvādaśāt syāt prasr̥tābhivr̥ddhiraṣṭādaśād dvādaśataḥ paraṁ syuḥ|\nāsaptatēstadvihitaṁ pramāṇamataḥ paraṁ ṣōḍaśavadvidhēyam||32||\nnirūhamātrā prasr̥tapramāṇā bālē ca vr̥ddhē ca mr̥durviśēṣaḥ|33|",
+      "english": "Start the dose of niruha with one prasrita (approx.80 ml) on 1st year, then increase ½ prasrita till 12th year; then increase oneprasrita till 18th year, reaching the maximum dose i.e., twelveprasrita. The dose after 70 years is equal to the dose of 16th year. In children and elderly person mridu basti should be given. [32-321/2]",
+      "section": "Dose of niruha basti",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "33",
+      "verse_start": 33,
+      "verse_end": 33,
+      "verse_part": null,
+      "sanskrit": "नात्युच्छ्रितं नाप्यतिनीचपादं सपादपीठं शयनं प्रशस्तम्||३३||\nप्रधानमृद्वास्तरणोपपन्नं प्राक्शीर्षकं शुक्लपटोत्तरीयम्|३४|",
+      "transliteration": "nātyucchritaṁ nāpyatinīcapādaṁ sapādapīṭhaṁ śayanaṁ praśastam||33||\npradhānamr̥dvāstaraṇōpapannaṁ prākśīrṣakaṁ śuklapaṭōttarīyam|34|",
+      "english": "The cot or table used for basti should not be too high at head end, foot end should not be too low, having foot step. The table should be covered with soft bed and the patient should wear white dress and lie on the table facing the head to east. [33-331/2]",
+      "section": "Table/cot for administration of basti",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "34",
+      "verse_start": 34,
+      "verse_end": 34,
+      "verse_part": null,
+      "sanskrit": "भोज्यं पुनर्व्याधिमवेक्ष्य तद्वत् प्रकल्पयेद्यूषपयोरसाद्यैः||३४||\nसर्वेषु विद्याद्विधिमेतमाद्यं वक्ष्यामि बस्तीनत उत्तरीयान्|३५|",
+      "transliteration": "bhōjyaṁ punarvyādhimavēkṣya tadvat prakalpayēdyūṣapayōrasādyaiḥ||34||\nsarvēṣu vidyādvidhimētamādyaṁ vakṣyāmi bastīnata uttarīyān|35|",
+      "english": "Yusha, kshira and mamsa rasa should be given as per the disease (kapha, pitta and vata respectively). [34-341/2]",
+      "section": "Diet after basti",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "35",
+      "verse_start": 35,
+      "verse_end": 35,
+      "verse_part": null,
+      "sanskrit": "द्विपञ्चमूलस्य रसोऽम्लयुक्तः सच्छागमांसस्य सपूर्वपेष्यः||३५||\nत्रिस्नेहयुक्तः प्रवरो निरूहः सर्वानिलव्याधिहरः प्रदिष्टः|",
+      "transliteration": "dvipañcamūlasya rasō'mlayuktaḥ sacchāgamāṁsasya sapūrvapēṣyaḥ||35||\ntrisnēhayuktaḥ pravarō nirūhaḥ sarvānilavyādhiharaḥ pradiṣṭaḥ|",
+      "english": "Dvipanchamuladi:\nDravya\nMadhu\nSaindhava\nSneha-trisneha\nKalka\nKvatha dravya-laghupanchamoola, bruhatpanchamoola\nĀvapa dravya-amla rasa, ajamamsa\nGuna- Sarva vatavyadhihara [35-351/2]",
+      "section": "Various basti formulations",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "36-37",
+      "verse_start": 36,
+      "verse_end": 37,
+      "verse_part": null,
+      "sanskrit": "स्थिरादिवर्गस्य बलापटोलत्रायन्तिकैरण्डयवैर्युतस्य||३६||\nप्रस्थो रसाच्छागरसार्धयुक्तः साध्यः पुनः प्रस्थसमस्तु यावत्|\nप्रियङ्गुकृष्णाघनकल्कयुक्तः सतैलसर्पिर्मधुसैन्धवश्च||३७||\nस्याद्दीपनो मांसबलप्रदश्च चक्षुर्बलं चापि ददाति बस्तिः |",
+      "transliteration": "sthirādivargasya balāpaṭōlatrāyantikairaṇḍayavairyutasya||36||\nprasthō rasācchāgarasārdhayuktaḥ sādhyaḥ punaḥ prasthasamastu yāvat|\npriyaṅgukr̥ṣṇāghanakalkayuktaḥ satailasarpirmadhusaindhavaśca||37||\nsyāddīpanō māṁsabalapradaśca cakṣurbalaṁ cāpi dadāti bastiḥ |",
+      "english": "Dravya | Dose\nMadhu | 2 Prasrita\nSaindhava | 1 Karsha\nSneha-taila, ghrita | 3 Prasrita\nKalka dravya-priyangu, pippali, musta | 1 Prasrita\nKwatha dravya-sthiradi panchamula, bala, patola, trayamana, eranda, yava (1 prastha each); reduced to 1 prastha | 4 Prasrita\nAvapa-aja mamsa | 2 Prasrita\nGuna-Deepana, increases mamsa and bala; chakshushya.",
+      "section": "Various basti formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "38-45",
@@ -87,8 +248,9 @@
       "verse_part": null,
       "sanskrit": "एरण्डमूलं त्रिपलं पलाशा ह्रस्वानि मूलानि च यानि पञ्च||३८||\nरास्नाश्वगन्धातिबलागुडूची पुनर्नवारग्वधदेवदारु|\nभागाः पलांशा मदनाष्टयुक्ता जलद्विकंसे क्वथितेऽष्टशेषे||३९||\nपेष्याः शताह्वा हपुषा प्रियङ्गुः सपिप्पलीकं मधुकं बला च|\nरसाञ्जनं वत्सकबीजमुस्तं भागाक्षमात्रं लवणांशयुक्तम्||४०||\nसमाक्षिकस्तैलयुतः समूत्रो बस्तिर्नृणां दीपनलेखनीयः|\nजङ्घोरुपादत्रिकपृष्ठशूलं कफावृतिं मारुतनिग्रहं च||४१||\nविण्मूत्रवातग्रहणं सशूलमाध्मानतामश्मरिशर्करे च|\nआनाहमर्शोग्रहणीप्रदोषानेरण्डबस्तिः शमयेत् प्रयुक्तः||४२||\nचतुष्पले तैलघृतस्य भृष्टाच्छागाच्छतार्धो दधिदाडिमाम्लः|\nरसः सपेष्यो बलमांसवर्णरेतोग्निदश्चान्ध्यशिरोर्तिशस्तः ||४३||\nजलद्विकंसेऽष्टपलं पलाशात् पक्त्वा रसोऽर्धाढकमात्रशेषः|\nकल्कैर्वचामागधिकापलाभ्यां युक्तः शताह्वाद्विपलेन चापि||४४||\nससैन्धवः क्षौद्रयुतः सतैलो देयो निरूहो बलवर्णकारी|\nआनाहपार्श्वामययोनिदोषान् गुल्मानुदावर्तरुजं च हन्यात्||४५||",
       "transliteration": "ēraṇḍamūlaṁ tripalaṁ palāśā hrasvāni mūlāni ca yāni pañca||38||\nrāsnāśvagandhātibalāguḍūcī punarnavāragvadhadēvadāru|\nbhāgāḥ palāṁśā madanāṣṭayuktā jaladvikaṁsē kvathitē'ṣṭaśēṣē||39||\npēṣyāḥ śatāhvā hapuṣā priyaṅguḥ sapippalīkaṁ madhukaṁ balā ca|\nrasāñjanaṁ vatsakabījamustaṁ bhāgākṣamātraṁ lavaṇāṁśayuktam||40||\nsamākṣikastailayutaḥ samūtrō bastirnr̥ṇāṁ dīpanalēkhanīyaḥ|\njaṅghōrupādatrikapr̥ṣṭhaśūlaṁ kaphāvr̥tiṁ mārutanigrahaṁ ca||41||\nviṇmūtravātagrahaṇaṁ saśūlamādhmānatāmaśmariśarkarē ca|\nānāhamarśōgrahaṇīpradōṣānēraṇḍabastiḥ śamayēt prayuktaḥ||42||\ncatuṣpalē tailaghr̥tasya bhr̥ṣṭācchāgācchatārdhō dadhidāḍimāmlaḥ|\nrasaḥ sapēṣyō balamāṁsavarṇarētōgnidaścāndhyaśirōrtiśastaḥ ||43||\njaladvikaṁsē'ṣṭapalaṁ palāśāt paktvā rasō'rdhāḍhakamātraśēṣaḥ|\nkalkairvacāmāgadhikāpalābhyāṁ yuktaḥ śatāhvādvipalēna cāpi||44||\nsasaindhavaḥ kṣaudrayutaḥ satailō dēyō nirūhō balavarṇakārī|\nānāhapārśvāmayayōnidōṣān gulmānudāvartarujaṁ ca hanyāt||45||",
-      "english": "Dravya | Dose\nMadhu | 2 Prasrita\nSaindhava | 1 Karsha\nSneha-taila, ghrita | 3 Prasrita\nKalka dravya-priyangu, pippali, musta | 1 Prasrita\nKwatha dravya-sthiradi panchamula, bala, patola, trayamana, eranda, yava (1 prastha each); reduced to 1 prastha | 4 Prasrita\nAvapa-aja mamsa | 2 Prasrita\nDravya | Dose\nMadhu | 1.5 Prasrita\nSaindhava | 1 Karsha\nSneha-taila | 3 Prasrita\nKalka dravya-shatahva, hapusha, priyangu, pippali, madhuka, bala, rasanjana, vatsaka bija, musta. | 1 Prasrita\nKvatha dravya-erandamūla-3 pala, palasha, laghupanchamula, rasna, ashvagandha, atibala, guduchi, punarnava, aragvadha, devadaru (1 Pala each), madanaphala-8, jala-2 adhaka; reduced to 1/8th | 4 Prasrita\nAvapa-gomutra | 2 Prasrita\nGuna- Deepana, lekhana, relieves the shula of uru, jangha, pada, prushtha and trik. It pacifies the kaphavrita vata, vid-mutra-vata graha, adhmana, anaha, ashmari, sharkara, arsha, & grahanii dosha.",
-      "section": "Dvipanchamuladi"
+      "english": "Dravya | Dose\nMadhu | 1.5 Prasrita\nSaindhava | 1 Karsha\nSneha-taila | 3 Prasrita\nKalka dravya-shatahva, hapusha, priyangu, pippali, madhuka, bala, rasanjana, vatsaka bija, musta. | 1 Prasrita\nKvatha dravya-erandamūla-3 pala, palasha, laghupanchamula, rasna, ashvagandha, atibala, guduchi, punarnava, aragvadha, devadaru (1 Pala each), madanaphala-8, jala-2 adhaka; reduced to 1/8th | 4 Prasrita\nAvapa-gomutra | 2 Prasrita\nGuna- Deepana, lekhana, relieves the shula of uru, jangha, pada, prushtha and trik. It pacifies the kaphavrita vata, vid-mutra-vata graha, adhmana, anaha, ashmari, sharkara, arsha, & grahanii dosha.",
+      "section": "Various basti formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "46-47",
@@ -98,7 +260,8 @@
       "sanskrit": "यष्ट्याह्वयस्याष्टपलेन सिद्धं पयः शताह्वाफलपिप्पलीभिः|\nयुक्तं ससर्पिर्मधु वातरक्तवैस्वर्यवीसर्पहितो निरूहः||४६||\nयष्ट्याह्वलोध्राभयचन्दनैश्च शृतं पयोऽग्र्यं कमलोत्पलैश्च|\nसशर्करं क्षौद्रयुतं सुशीतं पित्तामयान् हन्ति सजीवनीयम्||४७||",
       "transliteration": "yaṣṭyāhvayasyāṣṭapalēna siddhaṁ payaḥ śatāhvāphalapippalībhiḥ|\nyuktaṁ sasarpirmadhu vātaraktavaisvaryavīsarpahitō nirūhaḥ||46||\nyaṣṭyāhvalōdhrābhayacandanaiśca śr̥taṁ payō'gryaṁ kamalōtpalaiśca|\nsaśarkaraṁ kṣaudrayutaṁ suśītaṁ pittāmayān hanti sajīvanīyam||47||",
       "english": "Dravya | Dose\nMadhu | 2 Madhu-prasrita\nSaindhava | 1 Karsha\nSneha-ghrita | 2 Prasrita\nKalka jeevaniya gana | 1 Prasrita\nKwatha dravya-ksheerapaakaartha kalka dravya- yashthi, lodhra, usheera, chandana, padma, utpala | 4 Prasrita\nAvapa-sharkara |\nGuna- Pitta roga naashaka",
-      "section": "Dvipanchamuladi"
+      "section": "Various basti formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "48-52",
@@ -107,8 +270,9 @@
       "verse_part": null,
       "sanskrit": "द्विकार्षिकाश्चन्दनपद्मकर्धियष्ट्याह्वरास्नावृषसारिवाश्च|\nसलोध्रमञ्जिष्ठमथाप्यनन्ताबलास्थिरादितृणपञ्चमूलम् ||४८||\nतोये समुत्क्वाथ्य रसेन तेन शृतं पयोऽर्धाढकमम्बुहीनम्|\nजीवन्तिमेदर्धिशतावरीभिर्वीराद्विकाकोलिकशेरुकाभिः||४९||\nसितोपलाजीवकपद्मरेणु प्रपौण्डरीकैः कमलोत्पलैश्च|\nलोध्रात्मगुप्तामधुकैर्विदारीमुञ्जातकैः केशरचन्दनैश्च||५०||\nपिष्टैर्घृतक्षौद्रयुतैर्निरूहं ससैन्धवं शीतलमेव दद्यात्|\nप्रत्यागते धन्वरसेन शालीन् क्षीरेण वाऽद्यात् परिषिक्तगात्रः||५१||\nदाहातिसारप्रदरास्रपित्तहृत्पाण्डुरोगान् विषमज्वरं च|\nसगुल्ममूत्रग्रहकामलादीन् सर्वामयान् पित्तकृतान्निहन्ति||५२||",
       "transliteration": "dvikārṣikāścandanapadmakardhiyaṣṭyāhvarāsnāvr̥ṣasārivāśca|\nsalōdhramañjiṣṭhamathāpyanantābalāsthirāditr̥ṇapañcamūlam ||48||\ntōyē samutkvāthya rasēna tēna śr̥taṁ payō'rdhāḍhakamambuhīnam|\njīvantimēdardhiśatāvarībhirvīrādvikākōlikaśērukābhiḥ||49||\nsitōpalājīvakapadmarēṇu prapauṇḍarīkaiḥ kamalōtpalaiśca|\nlōdhrātmaguptāmadhukairvidārīmuñjātakaiḥ kēśaracandanaiśca||50||\npiṣṭairghr̥takṣaudrayutairnirūhaṁ sasaindhavaṁ śītalamēva dadyāt|\npratyāgatē dhanvarasēna śālīn kṣīrēṇa vā'dyāt pariṣiktagātraḥ||51||\ndāhātisārapradarāsrapittahr̥tpāṇḍurōgān viṣamajvaraṁ ca|\nsagulmamūtragrahakāmalādīn sarvāmayān pittakr̥tānnihanti||52||",
-      "english": "Dravya | Dose\nMadhu | 2 Madhu-prasrita\nSaindhava | 1 Karsha\nSneha-ghrita | 2 Prasrita\nKalka dravya- Jivanti, Meda, Vriddhi, Shatavari, Kshiravidari, Kakoli, Kasheru, Mishri, Jivaka, Kamala Kesara, Pundarika kashtha, Rakta Kamala, Nila Kamala, Atmagupta, Yashti,Vidarikanda, Munjataka, Nagakesara, Chandana | 1 Prasrita\nKvatha dravya- Chandana, Padmakashtha, Vriddhi, Yashti, Rasna, Vasa, Anantamula, Lodhra,Manjishtha, Ananta, Balamula, Sthiradi Varga, Trunapanchamula (2 Tola each)Jala-8 parts; reduced to 1/4th Kshira-½ Adhaka; Boiled till Kshiravasesha. | 4 Prasrita\nGuna- destroys daha, atisara, pradara, raktapitta, hrodroga, pandu roga, vishama jwara, gulma, mūtrakricchra, kaamala and pittaja vikara.\nkalka dravyas- mundi, mudgaparni, vamshalochana, kapikachu,yastimadhu, godhooma choorna.\nmadhu, ghritha, vidaryadi swarasa, ikshu rasa",
-      "section": "Dvipanchamuladi"
+      "english": "Dravya | Dose\nMadhu | 2 Madhu-prasrita\nSaindhava | 1 Karsha\nSneha-ghrita | 2 Prasrita\nKalka dravya- Jivanti, Meda, Vriddhi, Shatavari, Kshiravidari, Kakoli, Kasheru, Mishri, Jivaka, Kamala Kesara, Pundarika kashtha, Rakta Kamala, Nila Kamala, Atmagupta, Yashti,Vidarikanda, Munjataka, Nagakesara, Chandana | 1 Prasrita\nKvatha dravya- Chandana, Padmakashtha, Vriddhi, Yashti, Rasna, Vasa, Anantamula, Lodhra,Manjishtha, Ananta, Balamula, Sthiradi Varga, Trunapanchamula (2 Tola each)Jala-8 parts; reduced to 1/4th Kshira-½ Adhaka; Boiled till Kshiravasesha. | 4 Prasrita\nGuna- destroys daha, atisara, pradara, raktapitta, hrodroga, pandu roga, vishama jwara, gulma, mūtrakricchra, kaamala and pittaja vikara.",
+      "section": "Various basti formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "53-55",
@@ -117,8 +281,20 @@
       "verse_part": null,
       "sanskrit": "द्राक्षादिकाश्मर्यमधूकसेव्यैः ससारिवाचन्दनशीतपाक्यैः|\nपयः शृतं श्रावणिमुद्गपर्णीतुगात्मगुप्तामधुयष्टिकल्कैः||५३||\nगोधूमचूर्णैश्च तथाऽक्षमात्रैः सक्षौद्रसर्पिर्मधुयष्टितैलैः|\nपथ्याविदारीक्षुरसैर्गुडेन बस्तिं युतं पित्तहरं विदध्यात्||५४||\nहृन्नाभिपार्श्वोत्तमदेहदाहे दाहेऽन्तरस्थे च सकृच्छ्रमूत्रे|\nक्षीणे क्षते रेतसि चापि नष्टे पैत्तेऽतिसारे च नृणां प्रशस्तः||५५||",
       "transliteration": "drākṣādikāśmaryamadhūkasēvyaiḥ sasārivācandanaśītapākyaiḥ|\npayaḥ śr̥taṁ śrāvaṇimudgaparṇītugātmaguptāmadhuyaṣṭikalkaiḥ||53||\ngōdhūmacūrṇaiśca tathā'kṣamātraiḥ sakṣaudrasarpirmadhuyaṣṭitailaiḥ|\npathyāvidārīkṣurasairguḍēna bastiṁ yutaṁ pittaharaṁ vidadhyāt||54||\nhr̥nnābhipārśvōttamadēhadāhē dāhē'ntarasthē ca sakr̥cchramūtrē|\nkṣīṇē kṣatē rētasi cāpi naṣṭē paittē'tisārē ca nr̥ṇāṁ praśastaḥ||55||",
-      "english": "Dravya\nKvatha Dravya: kshīrapākārtha dravya-draksha, kashmarya, madhuka, sariva, chandana\nkalka dravyas- mundi, mudgaparni, vamshalochana, kapikachu,yastimadhu, godhooma choorna.\nmadhu, ghritha, vidaryadi swarasa, ikshu rasa\nDaha, antardaha, pittaja atisara, mutrkricchra, kshataksheena, shukrakshaya\nGuna- kapha roga, mandāgni, anna dvesha.[56-571/2]",
-      "section": "Indications"
+      "english": "Dravya\nKvatha Dravya: kshīrapākārtha dravya-draksha, kashmarya, madhuka, sariva, chandana\nkalka dravyas- mundi, mudgaparni, vamshalochana, kapikachu,yastimadhu, godhooma choorna.\nmadhu, ghritha, vidaryadi swarasa, ikshu rasa\nIndications:\nDaha, antardaha, pittaja atisara, mutrkricchra, kshataksheena, shukrakshaya",
+      "section": "Various basti formulations",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "56-57",
+      "verse_start": 56,
+      "verse_end": 57,
+      "verse_part": null,
+      "sanskrit": "कोषातकारग्वधदेवदारुशार्ङ्गेष्टमूर्वाकुटजार्कपाठाः |\nपक्त्वा कुलत्थान् बृहतीं च तोये रसस्य तस्य प्रसृता दश स्युः||५६||\nतान् सर्षपैलामदनैः सकुष्ठैरक्षप्रमाणैः प्रसृतैश्च युक्तान्|\nफलाह्वतैलस्य समाक्षिकस्य क्षारस्य तैलस्य च सार्षपस्य||५७||\nदद्यान्निरूहं कफरोगिणे ज्ञो मन्दाग्नये चाप्यशनद्विषे च|",
+      "transliteration": "kōṣātakāragvadhadēvadāruśārṅgēṣṭamūrvākuṭajārkapāṭhāḥ |\npaktvā kulatthān br̥hatīṁ ca tōyē rasasya tasya prasr̥tā daśa syuḥ||56||\ntān sarṣapailāmadanaiḥ sakuṣṭhairakṣapramāṇaiḥ prasr̥taiśca yuktān|\nphalāhvatailasya samākṣikasya kṣārasya tailasya ca sārṣapasya||57||\ndadyānnirūhaṁ kapharōgiṇē jñō mandāgnayē cāpyaśanadviṣē ca|",
+      "english": "Dravya | Dose\nMadhu | 1 Prasrita\nSaindhava | 1 Karsha\nSneha-madanaphala siddha taila, sarshapa taila | 2 Pala, 1 Prasrita\nKalka sarshapa, ela, madanaphala, kushtha (1 karsha each) | 1 Prasrita\nKvatha dravya- koshātaki, aragvadha, arkamūla, devadāru, gunjā, murvā, kuţaja, pāţhā, kulattha, kanţhakāri (2 Pala each) + water 8 parts; reduced to 1/8th | 5 Prasrita\nAvapa- yava kshāra | 1 Karsha\nAmla dravya (kānji) | 1 Prasrita\nGuna- kapha roga, mandāgni, anna dvesha.[56-571/2]",
+      "section": "Various basti formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "58-60",
@@ -127,8 +303,9 @@
       "verse_part": null,
       "sanskrit": "पटोलपथ्यामरदारुभिर्वा सपिप्पलीकैः क्वथितैर्जलेऽग्नौ||५८||\nद्विपञ्चमूले त्रिफलां सबिल्वां फलानि गोमूत्रयुतः कषायः|\nकलिङ्गपाठाफलमुस्तकल्कः ससैन्धवः क्षारयुतः सतैलः||५९||\nनिरूहमुख्यः कफजान् विकारान् सपाण्डुरोगालसकामदोषान्|\nहन्यात्तथा मारुतमूत्रसङ्गं बस्तेस्तथाऽऽटोपमथापि घोरम्||६०||",
       "transliteration": "paṭōlapathyāmaradārubhirvā sapippalīkaiḥ kvathitairjalē'gnau||58||\ndvipañcamūlē triphalāṁ sabilvāṁ phalāni gōmūtrayutaḥ kaṣāyaḥ|\nkaliṅgapāṭhāphalamustakalkaḥ sasaindhavaḥ kṣārayutaḥ satailaḥ||59||\nnirūhamukhyaḥ kaphajān vikārān sapāṇḍurōgālasakāmadōṣān|\nhanyāttathā mārutamūtrasaṅgaṁ bastēstathāṭōpamathāpi ghōram||60||",
-      "english": "Dravya | Dose\nMadhu | 1 Prasrita\nSaindhava | 1 Karsha\nSneha-madanaphala siddha taila, sarshapa taila | 2 Pala, 1 Prasrita\nKalka sarshapa, ela, madanaphala, kushtha (1 karsha each) | 1 Prasrita\nKvatha dravya- koshātaki, aragvadha, arkamūla, devadāru, gunjā, murvā, kuţaja, pāţhā, kulattha, kanţhakāri (2 Pala each) + water 8 parts; reduced to 1/8th | 5 Prasrita\nAvapa- yava kshāra | 1 Karsha\nAmla dravya (kānji) | 1 Prasrita\nDravya | Dose\nMadhu | 1 Prasrita\nSaindhava | 1 Karsha\nSneha-madanaphala siddha taila, sarshapa taila | 2 Pala, 1 Prasrita\nKalka sarshapa, ela, madanaphala, kushtha (1 karsha each) | 1 Prasrita\nKvatha Dravya- Patola, Haritaki, Pippali, Devadaru + 8 parts of Jala, reduced to 1/8th | 5 Prasrita\nAvapa-yava kshāra | 1 Karsha\nAmla dravya (kānji) | 1 Prasrita\nGuņa- kapha roga, pandu roga, alasaka, aam dosha, maruta sanga, mutra sanga, basti atopa.",
-      "section": "Indications"
+      "english": "Dravya | Dose\nMadhu | 1 Prasrita\nSaindhava | 1 Karsha\nSneha-madanaphala siddha taila, sarshapa taila | 2 Pala, 1 Prasrita\nKalka sarshapa, ela, madanaphala, kushtha (1 karsha each) | 1 Prasrita\nKvatha Dravya- Patola, Haritaki, Pippali, Devadaru + 8 parts of Jala, reduced to 1/8th | 5 Prasrita\nAvapa-yava kshāra | 1 Karsha\nAmla dravya (kānji) | 1 Prasrita\nGuņa- kapha roga, pandu roga, alasaka, aam dosha, maruta sanga, mutra sanga, basti atopa.",
+      "section": "Various basti formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "61-64",
@@ -138,7 +315,8 @@
       "sanskrit": "रास्नामृतैरण्डविडङ्गदार्वीसप्तच्छदोशीरसुराह्वनिम्बैः|\nशम्पाकभूनिम्बपटोलपाठातिक्ताखुपर्णीदशमूलमुस्तैः||६१||\nत्रायन्तिकाशिग्रुफलत्रिकैश्च क्वाथः सपिण्डीतकतोयमूत्रः|\nयष्ट्याह्वकृष्णाफलिनीशताह्वारसाञ्जनश्वेतवचाविडङ्गैः||६२||\nकलिङ्गपाठाम्बुदसैन्धवैश्च कल्कैः ससर्पिर्मधुतैलमिश्रः|\nअयं निरूहः क्रिमिकुष्ठमेहब्रध्नोदराजीर्णकफातुरेभ्यः||६३||\nरूक्षौषधैरप्यपतर्पितेभ्य एतेषु रोगेष्वपि सत्सु दत्तः|\nनिहत्य वातं ज्वलनं प्रदीप्य विजित्य रोगांश्च बलं करोति||६४||",
       "transliteration": "rāsnāmr̥tairaṇḍaviḍaṅgadārvīsaptacchadōśīrasurāhvanimbaiḥ|\nśampākabhūnimbapaṭōlapāṭhātiktākhuparṇīdaśamūlamustaiḥ||61||\ntrāyantikāśigruphalatrikaiśca kvāthaḥ sapiṇḍītakatōyamūtraḥ|\nyaṣṭyāhvakr̥ṣṇāphalinīśatāhvārasāñjanaśvētavacāviḍaṅgaiḥ||62||\nkaliṅgapāṭhāmbudasaindhavaiśca kalkaiḥ sasarpirmadhutailamiśraḥ|\nayaṁ nirūhaḥ krimikuṣṭhamēhabradhnōdarājīrṇakaphāturēbhyaḥ||63||\nrūkṣauṣadhairapyapatarpitēbhya ētēṣu rōgēṣvapi satsu dattaḥ|\nnihatya vātaṁ jvalanaṁ pradīpya vijitya rōgāṁśca balaṁ karōti||64||",
       "english": "Dravya | Dose\nMadhu | 3 Prasrita\nSaindhava | 1 Karsha\nSneha-Ghrita, Taila | 2 Prasrita\nKalka Dravya- Madanaphala, Sugandhavala, Gomutra, Yashti, Pippali, Priyangu, Satahva, Rasanjana, Sveta Vacha, Vidanga, Kalinga, Patha, Musta. | 1 Prasrita\nKvatha Dravya- Rasna, Eranda, Guduchi, Nimba, Patola, Patha,Katuki, Kirata, Vidanga, Daruharidra, Saptacchada, Usira, Devadaru, Aragvadha, Mushakakarni, Dasamula, Musta, Trayamana, Sighru, Triphala + 8 parts of Jala; reduced to 1/4th | 5 Prasrita\nAvapa - Gomutra |\nGuņa- Indicated in krimi, kushţha, prameha, bradhna, udara, ajīrņa, kapha roga. Can also be given in apatarpita rogi due to ruksha aushadha. It pacifies the vata, increases agni & bala.",
-      "section": "Indications"
+      "section": "Various basti formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "65-68",
@@ -147,8 +325,9 @@
       "verse_part": null,
       "sanskrit": "पुनर्नवैरण्डवृषाश्मभेदवृश्चीरभूतीकबलापलाशाः |\nद्विपञ्चमूलं च पलांशिकानि क्षुण्णानि धौतानि फलानि चाष्टौ||६५||\nबिल्वं यवान् कोलकुलत्थधान्यफलानि चैव प्रसृतोन्मितानि|\nपयोजलद्व्याढकवच्छृतं तत् क्षीरावशेषं सितवस्त्रपूतम्||६६||\nवचाशताह्वामरदारुकुष्ठयष्ट्याह्वसिद्धार्थकपिप्पलीनाम् |\nकल्कैर्यवान्या मदनैश्च युक्तं नात्युष्णशीतं गुडसैन्धवाक्तम्||६७||\nक्षौद्रस्य तैलस्य च सर्पिषश्च तथैव युक्तं प्रसृतैस्त्रिभिश्च |\nदद्यान्निरूहं विधिना विविज्ञः स सर्वसंसर्गकृतामयघ्नः||६८||",
       "transliteration": "punarnavairaṇḍavr̥ṣāśmabhēdavr̥ścīrabhūtīkabalāpalāśāḥ |\ndvipañcamūlaṁ ca palāṁśikāni kṣuṇṇāni dhautāni phalāni cāṣṭau||65||\nbilvaṁ yavān kōlakulatthadhānyaphalāni caiva prasr̥tōnmitāni|\npayōjaladvyāḍhakavacchr̥taṁ tat kṣīrāvaśēṣaṁ sitavastrapūtam||66||\nvacāśatāhvāmaradārukuṣṭhayaṣṭyāhvasiddhārthakapippalīnām |\nkalkairyavānyā madanaiśca yuktaṁ nātyuṣṇaśītaṁ guḍasaindhavāktam||67||\nkṣaudrasya tailasya ca sarpiṣaśca tathaiva yuktaṁ prasr̥taistribhiśca |\ndadyānnirūhaṁ vidhinā vivijñaḥ sa sarvasaṁsargakr̥tāmayaghnaḥ||68||",
-      "english": "Dravya | Dose\nMadhu | 1 Prasrita\nSaindhava | 1 Karsha\nSneha-Ghrita, Taila | 2 Prasrita\nKalka Dravya- Vacha, Satahva, Devadaru, Kushtha, Yashti, Sarshapa, Pippali, Ajamoda, Madanaphala,Guda | 1 Prasrita\nKvatha Dravya- Punarnava, Eranda, Bala, Vasa, Pashanabheda, Rakta Punarnava, Palasa,Dasamula (Each 1 Pala) Madanaphala-8 Bilva Majja, kulattha, Yava, Badara, + 1 Adhaka Jala + 1 Adhaka Kshira; Reduced to kshiravasesha | 5 Prasrita\nGuņa- Tridoshaja and dvandaja roga nāshaka.\nThe number of niruha basti is as follows-\nVataja roga - snigdha, ushņa, mamsarasayukta - 1\nPittaja roga - madhura, sheeta, dugdha - 2\nKaphaja roga- mutra, katu, ushņa, tīkshņa - 3",
-      "section": "Indications"
+      "english": "Dravya | Dose\nMadhu | 1 Prasrita\nSaindhava | 1 Karsha\nSneha-Ghrita, Taila | 2 Prasrita\nKalka Dravya- Vacha, Satahva, Devadaru, Kushtha, Yashti, Sarshapa, Pippali, Ajamoda, Madanaphala,Guda | 1 Prasrita\nKvatha Dravya- Punarnava, Eranda, Bala, Vasa, Pashanabheda, Rakta Punarnava, Palasa,Dasamula (Each 1 Pala) Madanaphala-8 Bilva Majja, kulattha, Yava, Badara, + 1 Adhaka Jala + 1 Adhaka Kshira; Reduced to kshiravasesha | 5 Prasrita\nGuņa- Tridoshaja and dvandaja roga nāshaka.",
+      "section": "Various basti formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "69",
@@ -157,8 +336,9 @@
       "verse_part": null,
       "sanskrit": "स्निग्धोष्ण एकः पवने समांसो द्वौ स्वादुशीतौ पयसा च पित्ते|\nत्रयः समूत्राः कटुकोष्णतीक्ष्णाः कफे निरूहा न परं विधेयाः||६९||",
       "transliteration": "snigdhōṣṇa ēkaḥ pavanē samāṁsō dvau svāduśītau payasā ca pittē|\ntrayaḥ samūtrāḥ kaṭukōṣṇatīkṣṇāḥ kaphē nirūhā na paraṁ vidhēyāḥ||69||",
-      "english": "Niruha basti should not be given in excess of these specified numbers.",
-      "section": "Maximum numbers of niruha basti"
+      "english": "The number of niruha basti is as follows-\nVataja roga - snigdha, ushņa, mamsarasayukta - 1\nPittaja roga - madhura, sheeta, dugdha - 2\nKaphaja roga- mutra, katu, ushņa, tīkshņa - 3\nNiruha basti should not be given in excess of these specified numbers.",
+      "section": "Maximum numbers of niruha basti",
+      "verse_inferred": false
     },
     {
       "shloka_number": "70-71",
@@ -168,9 +348,10 @@
       "sanskrit": "रसेन वाते प्रतिभोजनं स्यात् क्षीरेण पित्ते तु कफे च यूषैः|\nतथाऽनुवास्येषु च बिल्वतैलं स्याज्जीवनीयं फलसाधितं च||७०||\nइतीदमुक्तं निखिलं यथावद्बस्तिप्रदानस्य विधानमग्र्यम्|\nयोऽधीत्य विद्वानिह बस्तिकर्म करोति लोके लभते स सिद्धिम्||७१||",
       "transliteration": "rasēna vātē pratibhōjanaṁ syāt kṣīrēṇa pittē tu kaphē ca yūṣaiḥ|\ntathā'nuvāsyēṣu ca bilvatailaṁ syājjīvanīyaṁ phalasādhitaṁ ca||70||\nitīdamuktaṁ nikhilaṁ yathāvadbastipradānasya vidhānamagryam|\nyō'dhītya vidvāniha bastikarma karōti lōkē labhatē sa siddhim||71||",
       "english": "After the return of niruha basti, mamsarasa, ksheera, and yusha should be given along with rice in vata, pitta, and kapha diseases respectively. After prescribed light meal, in persons fit for anuvasana with bilva taila, jeevaniya taila and madanaphala siddha taila should be given in vata, pitta and kapha diseases respectively. Here the complete details of best practices of basti administration are described; the intelligent physician who adopts it in practice will get success in the world.\nThus ends the chapter Bastisutriyam Siddhi",
-      "section": "Follow up diet for dosha dominance"
+      "section": "Follow up diet for dosha dominance",
+      "verse_inferred": false
     }
   ],
-  "total_shlokas": 16,
-  "word_count": 2251
+  "total_shlokas": 31,
+  "word_count": 2359
 }

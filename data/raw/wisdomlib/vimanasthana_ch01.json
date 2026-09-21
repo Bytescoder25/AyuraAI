@@ -3,10 +3,9 @@
   "sthana": "Vimanasthana",
   "sthana_number": 3,
   "chapter_number": 1,
-  "chapter_part": "",
   "chapter_title": "The Measure of Tastes (rasa-vimana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730008.html",
-  "scraped_at": "2026-09-21T06:22:26+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -520,5 +519,13 @@
     }
   ],
   "total_verses": 51,
-  "word_count": 2473
+  "word_count": 2473,
+  "pages": [
+    {
+      "page": "-",
+      "title": "The Measure of Tastes (rasa-vimana)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc730008.html",
+      "verses": 51
+    }
+  ]
 }

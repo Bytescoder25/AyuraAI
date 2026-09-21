@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Urustambha (Diseases of thigh and hip)",
   "wiki_page": "Urustambha Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Urustambha_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T06:36:03+00:00",
+  "scraped_at": "2026-09-21T08:10:44+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -17,8 +17,9 @@
       "verse_part": null,
       "sanskrit": "अथात ऊरुस्तम्भचिकित्सितं व्याख्यास्यामः ||१||\nइति ह स्माह भगवानात्रेयः ||२||",
       "transliteration": "athāta ūrustambhacikitsitaṁ vyākhyāsyāmaḥ||1||\niti ha smāha bhagavānātrēyaḥ||2||",
-      "english": "Now we shall expound the chapter \"Urustambha chiktsa (Management of diseases of thigh and hip). Thus said Lord Atreya.\nNote: The word \"Urustambha\" literally means immobility of thigh.\nOnce Agnivesha asked about a doubt to the mentor Lord Punarvasu, who was having infallible intellect of true knowledge and penance, who was like the Sumeru mountain with unblemished like sun and moon and was abode of wisdom, self realization, memory, glory and patience.",
-      "section": ""
+      "english": "Now we shall expound the chapter \"Urustambha chiktsa (Management of diseases of thigh and hip). Thus said Lord Atreya.\nNote: The word \"Urustambha\" literally means immobility of thigh.",
+      "section": "",
+      "verse_inferred": false
     },
     {
       "shloka_number": "3-6",
@@ -27,8 +28,9 @@
       "verse_part": null,
       "sanskrit": "श्रिया परमया ब्राह्मया परया च तपःश्रिया |\nअहीनं चन्द्रसूर्याभ्यां सुमेरुमिव पर्वतम् ||३||\nधीधृतिस्मृतिविज्ञानज्ञानकीर्तिक्षमालयम् |\nअग्निवेशो गुरुं काले संशयं परिपृष्टवान् ||४||\nभगवन् पञ्च कर्माणि समस्तानि पृथक् तथा |\nनिर्दिष्टान्यामयनां हि सर्वेषामेव भेषजम् ||५||\nदोषजोऽस्त्यामयः कश्चिद्यस्य तानि भिषग्वर! |\nन स्युः शक्तानि शमने साध्यस्य क्रियया सतः ||६||",
       "transliteration": "shriyA paramayA brAhmayA parayA ca tapaHshriyA |\nahInaM candrasUryAbhyAM sumerumiva parvatam ||3||\ndhIdhRutismRutivij~jAnaj~jAnakIrtikShamAlayam |\nagnivesho guruM kAle saMshayaM paripRuShTavAn ||4||\nbhagavan pa~jca karmANi samastAni pRuthak tathA |\nnirdiShTAnyAmayanAM hi sarveShAmeva bheShajam ||5||\ndoShajo~astyAmayaH kashcidyasya tAni bhiShagvara! |\nna syuH shaktAni shamane sAdhyasya kriyayA sataH ||6||",
-      "english": "\"Oh Lord, all the five therapies (Panchakarma) are explained together as well as separately as therapeutic measure for all the diseases. Is there any curable disease caused by dosha for the cure of which these five therapies are contraindicated?\"",
-      "section": "Agnivesha's query"
+      "english": "Once Agnivesha asked about a doubt to the mentor Lord Punarvasu, who was having infallible intellect of true knowledge and penance, who was like the Sumeru mountain with unblemished like sun and moon and was abode of wisdom, self realization, memory, glory and patience.\n\"Oh Lord, all the five therapies (Panchakarma) are explained together as well as separately as therapeutic measure for all the diseases. Is there any curable disease caused by dosha for the cure of which these five therapies are contraindicated?\"",
+      "section": "Agnivesha's query",
+      "verse_inferred": false
     },
     {
       "shloka_number": "7",
@@ -37,8 +39,9 @@
       "verse_part": null,
       "sanskrit": "अस्त्यूरुस्तम्भ इत्युक्ते गुरुणा तस्य कारणम् |\nसलिङ्गभेषजं भूयः पृष्टस्तेनाब्रवीद्गुरुः ||७||",
       "transliteration": "astyūrustambha ityuktē guruṇā tasya kāraṇam|\nsaliṅgabhēṣajaṁ bhūyaḥ pr̥ṣṭastēnābravīdguruḥ||7||",
-      "english": "To the above mentioned doubt of Agnivesha, the preceptor replied \"The disease named urusthambha is there for which Panchakarma is contraindicated. Agnivesha again enquired about the etiology, symptoms and treatment of this ailment. The Preceptor again replied.\nThe kapha filled lower limbs become like a lake which is large, deep and fully filled with water which remains, still, stable and undisturbed.\nThis disease when gets associated with heaviness, strain, contracture, burning sensation, pain, numbness, tremor, splitting, twitching and pricking types of pain, then it becomes lethal.",
-      "section": "Atreya's reply"
+      "english": "To the above mentioned doubt of Agnivesha, the preceptor replied \"The disease named urusthambha is there for which Panchakarma is contraindicated. Agnivesha again enquired about the etiology, symptoms and treatment of this ailment. The Preceptor again replied.",
+      "section": "Atreya's reply",
+      "verse_inferred": false
     },
     {
       "shloka_number": "8-14",
@@ -47,8 +50,9 @@
       "verse_part": null,
       "sanskrit": "स्निग्धोष्णलघुशीतानि जीर्णाजीर्णे समश्नतः |\nद्रवशुष्कदधिक्षीरग्राम्यानूपौदकामिषैः ||८||\nपिष्टव्यापन्नमद्यातिदिवास्वप्नप्रजागरैः |\nलङ्घनाध्यशनायासभयवेगविधारणैः ||९||\nस्नेहाच्चामं चितं कोष्ठे वातादीन्मेदसा सह |\nरुद्ध्वाऽऽशु गौरवादूरू यात्यधोगैः सिरादिभिः ||१०||\nपूरयन् सक्थिजङ्घोरु दोषो मेदोबलोत्कटः |\nअविधेयपरिस्पन्दं जनयत्यल्पविक्रमम् ||११||\nमहासरसि गम्भीरे पूर्णेऽम्बु स्तिमितं यथा |\nतिष्ठति स्थिरमक्षोभ्यं तद्वदूरुगतः कफः ||१२||\nगौरवायाससङ्कोचदाहरुक्सुप्तिकम्पनैः |\nभेदस्फुरणतोदैश्च युक्तो देहं निहन्त्यसून् ||१३||\nऊरू श्लेष्मा समेदस्को वातपित्तेऽभिभूय तु |\nस्तम्भयेत्स्थैर्यशैत्याभ्यामूरुस्तम्भस्ततस्तु सः ||१४||",
       "transliteration": "snigdhōṣṇalaghuśītāni jīrṇājīrṇē samaśnataḥ|\ndravaśuṣkadadhikṣīragrāmyānūpaudakāmiṣaiḥ||8||\npiṣṭavyāpannamadyātidivāsvapnaprajāgaraiḥ|\nlaṅghanādhyaśanāyāsabhayavēgavidhāraṇaiḥ||9||\nsnēhāccāmaṁ citaṁ kōṣṭhē vātādīnmēdasā saha|\nruddhvāśu gauravādūrū yātyadhōgaiḥ sirādibhiḥ||10||\npūrayan sakthijaṅghōru dōṣō mēdōbalōtkaṭaḥ|\navidhēyaparispandaṁ janayatyalpavikramam||11||\nmahāsarasi gambhīrē pūrṇē'mbu stimitaṁ yathā|\ntiṣṭhati sthiramakṣōbhyaṁ tadvadūrugataḥ kaphaḥ||12||\ngauravāyāsasaṅkōcadāharuksuptikampanaiḥ |\nbhēdasphuraṇatōdaiśca yuktō dēhaṁ nihantyasūn||13||\nūrū ślēṣmā samēdaskō vātapittē'bhibhūya tu|\nstambhayētsthairyaśaityābhyāmūrustambhastatastu saḥ||14||",
-      "english": "Kapha with its sthira(stable) and sheeta (cold) properties associated with meda dhatusubdues vata and pitta and causes immobility of uru (thighs). Hence the disease is termed as urusthambha.",
-      "section": "Etiopathology"
+      "english": "Intake of foods of contradictory properties like snigdha(unctuous), ushna(hot), laghu(light to digest), sheeta(cold), drava(liquid), shushka(dry) food (altogether or alternating) when the previous food is partially digested only or completely digested.\nIntake of food having opposite qualities like yogurt and milk, meat of animals which are gramya (from urban area), anupa (marshy places) and audaka (aquatic).\nIntake of pastries and denatured alcohol.\nExcessive daytime sleep and awakening during night. Excessive fasting or taking food while the previous meal has not been digested.\nOver exertion, continuous fear, suppression of urges\nDue to excess unctuousness, accumulation of ama in koshtha takes place.\nDue to above mentioned causes and due to ama, vitiation of tridosha takes place.\nAma with deranged medas obstructs prakupita tridosha and due to heaviness, they move downward through siras to reach lower limbs. Dosha, get accentuated by the strength of themeda dhatu to fill calves and thighs of the lower limbs causing involuntary movements and immobility.\nThe kapha filled lower limbs become like a lake which is large, deep and fully filled with water which remains, still, stable and undisturbed.\nThis disease when gets associated with heaviness, strain, contracture, burning sensation, pain, numbness, tremor, splitting, twitching and pricking types of pain, then it becomes lethal.\nKapha with its sthira(stable) and sheeta (cold) properties associated with meda dhatusubdues vata and pitta and causes immobility of uru (thighs). Hence the disease is termed as urusthambha.",
+      "section": "Etiopathology",
+      "verse_inferred": false
     },
     {
       "shloka_number": "15",
@@ -58,7 +62,8 @@
       "sanskrit": "प्राग्रूपं ध्याननिद्रातिस्तैमित्यारोचकज्वराः |\nलोमहर्षश्च छर्दिश्च जङ्घोर्वोः सदनं तथा ||१५||",
       "transliteration": "prāgrūpaṁ dhyānanidrātistaimityārōcakajvarāḥ|\nlōmaharṣaśca chardiśca jaṅghōrvōḥ sadanaṁ tathā||15||",
       "english": "Thinking or concentrating on something, excessive sleep, indolence (decreased emotion), anorexia, fever, horripilation, vomiting and reduced movements of calves and thighs (due to loss of strength) are the prodromal symptoms of urusthambha.",
-      "section": "Prodromal symptoms"
+      "section": "Prodromal symptoms",
+      "verse_inferred": false
     },
     {
       "shloka_number": "16",
@@ -68,7 +73,19 @@
       "sanskrit": "वातशङ्किभिरज्ञानात्तस्य स्यात् स्नेहनात् पुनः |\nपादयोः सदनं सुप्तिः कृच्छ्रादुद्धरणं तथा ||१६||",
       "transliteration": "vātaśaṅkibhirajñānāttasya syāt snēhanāt punaḥ|\npādayōḥ sadanaṁ suptiḥ kr̥cchrāduddharaṇaṁ tathā||16||",
       "english": "If oleation therapy is administered due to misunderstanding, that this disease as vata disorder or due to ignorance, it results in loss of strength in legs, loss of sensation in the legs and difficulty in raising the legs.",
-      "section": "Contraindication of snehana (oleation therapy)"
+      "section": "Contraindication of snehana (oleation therapy)",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "17-18",
+      "verse_start": 17,
+      "verse_end": 18,
+      "verse_part": null,
+      "sanskrit": "जङ्घोरुग्लानिरत्यर्थं शश्वच्चादाहवेदना |\nपदं च व्यथते न्यस्तं शीतस्पर्शं न वेत्ति च ||१७||\nसंस्थाने पीडने गत्यां चालने चाप्यनीश्वरः |\nअन्यनेयौ हि सम्भग्नावूरू पादौ च मन्यते ||१८||",
+      "transliteration": "jaṅghōruglāniratyarthaṁ śaśvaccādāhavēdanā|\npadaṁ ca vyathatē nyastaṁ śītasparśaṁ na vētti ca||17||\nsaṁsthānē pīḍanē gatyāṁ cālanē cāpyanīśvaraḥ|\nanyanēyau hi sambhagnāvūrū pādau ca manyatē||18||",
+      "english": "Excessive fatigue of calf muscles and thighs,\nConstant pain with slight burning sensation,\nPain in feet on stepping on the ground,\nInsensitivity to cold touch,\nLoss of muscle power on standing, resisting the movement, walking and on moving the lower limbs,\nUnable to move the upper and lower parts of the lower limbs due to the feeling that they are fractured.",
+      "section": "Clinical features",
+      "verse_inferred": false
     },
     {
       "shloka_number": "19",
@@ -77,8 +94,9 @@
       "verse_part": null,
       "sanskrit": "यदा दाहार्तितोदार्तो वेपनः पुरुषो भवेत् |\nऊरुस्तम्भस्तदा हन्यात् साधयेदन्यथा नवम् ||१९||",
       "transliteration": "yadā dāhārtitōdārtō vēpanaḥ puruṣō bhavēt|\nūrustambhastadā hanyāt sādhayēdanyathā navam||19||",
-      "english": "If the patient develops burning sensation, pricking pain and tremors, urusthambha is fatal. If such symptoms are absent and is of recent origin, then it is curable.\nThe reason for which oleation, enema, purgation and emesis are contraindicated in urusthambha is being explained for your understanding.",
-      "section": "Prognosis"
+      "english": "If the patient develops burning sensation, pricking pain and tremors, urusthambha is fatal. If such symptoms are absent and is of recent origin, then it is curable.",
+      "section": "Prognosis",
+      "verse_inferred": false
     },
     {
       "shloka_number": "20-24",
@@ -87,8 +105,9 @@
       "verse_part": null,
       "sanskrit": "तस्य न स्नेहनं कार्यं न बस्तिर्न विरेचनम् |\nन चैव वमनं यस्मात्तन्निबोधत कारणम् ||२०||\nवृद्धये श्लेष्मणो नित्यं स्नेहनं बस्तिकर्म च |\nतत्स्थस्योद्धरणे चैव न समर्थं विरेचनम् ||२१||\nकफं कफस्थानगतं पित्तं च वमनात् सुखम् |\nहर्तुमामाशयस्थौ च स्रंसनात्तावुभावपि ||२२||\nपक्वाशयस्थाः सर्वेऽपि बस्तिभिर्मूलनिर्जयात् |\nशक्या न त्वाममेदोभ्यां स्तब्धा जङ्घोरुसंस्थिता ||२३||\nवातस्थाने हि तच्छैत्याद्द्वयोः स्तम्भाच्च तद्गताः |\nन शक्याः सुखमुद्धर्तुं जलं निम्नादिव स्थलात् ||२४||",
       "transliteration": "tasya na snēhanaṁ kāryaṁ na bastirna virēcanam|\nna caiva vamanaṁ yasmāttannibōdhata kāraṇam||20||\nvr̥ddhayē ślēṣmaṇō nityaṁ snēhanaṁ bastikarma ca|\ntatsthasyōddharaṇē caiva na samarthaṁ virēcanam||21||\nkaphaṁ kaphasthānagataṁ pittaṁ ca vamanāt sukham|\nhartumāmāśayasthau ca sraṁsanāttāvubhāvapi||22||\npakvāśayasthāḥ sarvē'pi bastibhirmūlanirjayāt|\nśakyā na tvāmamēdōbhyāṁ stabdhā jaṅghōrusaṁsthitāḥ||23||\nvātasthānē hi tacchaityāddvayōḥ stambhācca tadgatāḥ|\nna śakyāḥ sukhamuddhartuṁ jalaṁ nimnādiva sthalāt||24||",
-      "english": "Oleation and enema therapies always aggravate kapha. Purgation is ineffective to remove kapha localized there (in the thighs). Kapha reaching its own place (amashaya) and pitta can be easily removed by emesis. Both these dosha lodged in amashaya can be eliminated by purgation. When lodged in pakvashaya, all the three dosha could be fully removed by enema therapy. But in urusthambha since pathognomonic doshas are stagnant due to amatva (metabolic defect) and obstructed by fat, since kapha is lodged in the abode of vata, which is of sheeta guna and since vata and kapha are immobile, it is not easy to remove them just as it is difficult to remove stagnant water from a ditch.\nSince kapha and ama are conspicuous in the pathogenesis of urustambha, the physician should constantly judiciously administer therapies for their samshamana (pacification), kshapana (reduction) and shoshana(drying up by absorption).\nThe patient of urustambha should be constantly given rukshana (drying up therapies to facilitate absorption of liquid metabolites from circulation and tissues) with yava (barley), shyamaka (millet), and kodrava along with vegetables cooked with water and oil, but without adding salt. Leaves of sunishannaka, nimba, arka, vetra, aragwadha, vaayasi, vaastuka and bitter vegetables like kulaka (karavellaka) aid rukshana.",
-      "section": "Contraindications of Panchakarma"
+      "english": "The reason for which oleation, enema, purgation and emesis are contraindicated in urusthambha is being explained for your understanding.\nOleation and enema therapies always aggravate kapha. Purgation is ineffective to remove kapha localized there (in the thighs). Kapha reaching its own place (amashaya) and pitta can be easily removed by emesis. Both these dosha lodged in amashaya can be eliminated by purgation. When lodged in pakvashaya, all the three dosha could be fully removed by enema therapy. But in urusthambha since pathognomonic doshas are stagnant due to amatva (metabolic defect) and obstructed by fat, since kapha is lodged in the abode of vata, which is of sheeta guna and since vata and kapha are immobile, it is not easy to remove them just as it is difficult to remove stagnant water from a ditch.",
+      "section": "Contraindications of Panchakarma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "25-28",
@@ -97,18 +116,64 @@
       "verse_part": null,
       "sanskrit": "तस्य संशमनं नित्यं क्षपणं शोषणं तथा |\nयुक्त्यपेक्षी भिषक् कुर्यादधिकत्वात्कफामयोः ||२५||\nसदा रूक्षोपचाराय यवश्यामाककोद्रवान् |\nशाकैरलवणैर्दद्याज्जलतैलोपसाधितैः ||२६||\nसुनिषण्णकनिम्बार्कवेत्रारग्वधपल्लवैः |\nवायसीवास्तुकैरन्यैस्तिक्तैश्च कुलकादिभिः ||२७||\nक्षारारिष्टप्रयोगाश्च हरीतक्यास्तथैव च |\nमधूदकस्य पिप्पल्या ऊरुस्तम्भविनाशनाः ||२८||",
       "transliteration": "tasya saṁśamanaṁ nityaṁ kṣapaṇaṁ śōṣaṇaṁ tathā|\nyuktyapēkṣī bhiṣak kuryādadhikatvātkaphāmayōḥ||25||\nsadā rūkṣōpacārāya yavaśyāmākakōdravān|\nśākairalavaṇairdadyājjalatailōpasādhitaiḥ||26||\nsuniṣaṇṇakanimbārkavētrāragvadhapallavaiḥ|\nvāyasīvāstukairanyaistiktaiśca kulakādibhiḥ||27||\nkṣārāriṣṭaprayōgāśca harītakyāstathaiva ca|\nmadhūdakasya pippalyā ūrustambhavināśanāḥ||28||",
-      "english": "Administration of alkali (kshaara) preparations, arishta (medicated wines), haritaki, water added with honey and pippali cures urustambha (immobility of thighs).\nThe patient suffering from urusthambha should take samanga, shalmali and bilwa along with honey.",
-      "section": "Principles of management"
+      "english": "Since kapha and ama are conspicuous in the pathogenesis of urustambha, the physician should constantly judiciously administer therapies for their samshamana (pacification), kshapana (reduction) and shoshana(drying up by absorption).\nThe patient of urustambha should be constantly given rukshana (drying up therapies to facilitate absorption of liquid metabolites from circulation and tissues) with yava (barley), shyamaka (millet), and kodrava along with vegetables cooked with water and oil, but without adding salt. Leaves of sunishannaka, nimba, arka, vetra, aragwadha, vaayasi, vaastuka and bitter vegetables like kulaka (karavellaka) aid rukshana.\nAdministration of alkali (kshaara) preparations, arishta (medicated wines), haritaki, water added with honey and pippali cures urustambha (immobility of thighs).",
+      "section": "Principles of management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "29-30",
       "verse_start": 29,
       "verse_end": 30,
       "verse_part": null,
-      "sanskrit": "समङ्गां शाल्मलीं बिल्वं मधुना सह ना पिबेत् |\nतथा श्रीवेष्टकोदीच्यदेवदारुनतान्यपि ||२९||\nमुस्तं हरीतकीं लोध्रं पद्मकं तिक्तरोहिणीम् ||३०||",
-      "transliteration": "samaṅgāṁ śālmalīṁ bilvaṁ madhunā saha nā pibēt|\ntathā śrīvēṣṭakōdīcyadēvadārunatānyapi||29||\nmustaṁ harītakīṁ lōdhraṁ padmakaṁ tiktarōhiṇīm||30||",
-      "english": "The patient may also be given shriveshtaka, udichya, devadaru, nata, chandana, dhataki, kushtha, talisa, nalada (along with honey).\nAll the above mentioned recipes in the form of a paste (kalkaas) are to be taken along with honey.[30 ½ - 33 ½]\nThe patient suffering from urusthambha should take the following recipes.\nIf the disease urusthambha is caused by apatarpana, then the patient should be appropriately given santarpana therapy consisting of the meat of animals inhabiting in jangala desha (The land with shrubs and small trees) and old shali rice.\nIf because (of excessive use) of rukshana therapies, vata gets aggravated causing insomnia and pain, then the patient should be given oleation and fomentation therapies for the alleviation of the ailments caused by vata. [39 ½ - 41 ½]\nOil should be cooked by adding piluparni, payasya, raasna, gokshuraka, vacha, sarala, agaru and paadha. One prasarta or one anjali of this medicated oil should be taken by adding honey (One fourth in quantity of the medicated oil). [41 ½ - 42]",
-      "section": "Various formulations"
+      "sanskrit": "समङ्गां शाल्मलीं बिल्वं मधुना सह ना पिबेत् |\nतथा श्रीवेष्टकोदीच्यदेवदारुनतान्यपि ||२९||\nचन्दनं धातकीं कुष्ठं तालीसं नलदं तथा |३०|",
+      "transliteration": "samaṅgāṁ śālmalīṁ bilvaṁ madhunā saha nā pibēt|\ntathā śrīvēṣṭakōdīcyadēvadārunatānyapi||29||\ncandanaṁ dhātakīṁ kuṣṭhaṁ tālīsaṁ naladaṁ tathā|30|",
+      "english": "The patient suffering from urusthambha should take samanga, shalmali and bilwa along with honey.\nThe patient may also be given shriveshtaka, udichya, devadaru, nata, chandana, dhataki, kushtha, talisa, nalada (along with honey).",
+      "section": "Various formulations",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "30-33",
+      "verse_start": 30,
+      "verse_end": 33,
+      "verse_part": null,
+      "sanskrit": "मुस्तं हरीतकीं लोध्रं पद्मकं तिक्तरोहिणीम् ||३०||\nदेवदारु हरिद्रे द्वे वचां कटुकरोहिणीम् |\nपिप्पलीं पिप्पलीमूलं सरलं देवदारु च ||३१||\nचव्यं चित्रकमूलानि देवदारु हरीतकीम् |\nभल्लातकं समूलां च पिप्पलीं पञ्च तान् पिबेत् ||३२||\nसक्षौद्रानर्धश्लोकोक्तान् कल्कानूरुग्रहापहान् |३३|",
+      "transliteration": "mustaṁ harītakīṁ lōdhraṁ padmakaṁ tiktarōhiṇīm||30||\ndēvadāru haridrē dvē vacāṁ kaṭukarōhiṇīm|\npippalīṁ pippalīmūlaṁ saralaṁ dēvadāru ca||31||\ncavyaṁ citrakamūlāni dēvadāru harītakīm|\nbhallātakaṁ samūlāṁ ca pippalīṁ pañca tān pibēt||32||\nsakṣaudrānardhaślōkōktān kalkānūrugrahāpahān|33|",
+      "english": "The following five recipes cure urusthambha (immobility of thighs):\nMusta, haritaki, lodhra, padmaka and tikta-rohini\nDevadaru, haridra, daruharidra, vacha, katukarohini\nPippali, pippalimula, sarala, devadaru\nChavya, root of chitraka, devadaru and haritaki\nBhallataka, pippalimula and pippali\nAll the above mentioned recipes in the form of a paste (kalkaas) are to be taken along with honey.",
+      "section": "Various formulations",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "33-39",
+      "verse_start": 33,
+      "verse_end": 39,
+      "verse_part": null,
+      "sanskrit": "शार्ङ्गेष्टां मदनं दन्तीं वत्सकस्य फलं वचाम् ||३३||\nमूर्वामारग्वधं पाठां करञ्जं कुलकं तथा |\nपिबेन्मधुयुतं तुल्यं चूर्णं वा वारिणाऽऽप्लुतम् ||३४||\nसक्षौद्रं दधिमण्डैर्वाऽप्यूरुस्तम्भविनाशनम् |\nमूर्वामतिविषां कुष्ठं चित्रकं कटुरोहिणीम् ||३५||\nपूर्ववद्गुग्गुलुं मूत्रे रात्रिस्थितमथापि वा |\nस्वर्णक्षीरीमतिविषां मुस्तं तेजोवतीं वचाम् ||३६||\nसुराह्वं चित्रकं कुष्ठं पाठां कटुकरोहिणीम् |\nलेहयेन्मधुना चूर्णं सक्षौद्रं वा जलाप्लुतम् ||३७||\nफलीं व्याघ्रनखं हेम पिबेद्वा मधुसंयुतम् |\nत्रिफलां पिप्पलीं मुस्तं चव्यं कटुकरोहिणीम् ||३८||\nलिह्याद्वा मधुना चूर्णमूरुस्तम्भार्दितो नरः |३९|",
+      "transliteration": "śārṅgēṣṭāṁ madanaṁ dantīṁ vatsakasya phalaṁ vacām ||33||\nmūrvāmāragvadhaṁ pāṭhāṁ karañjaṁ kulakaṁ tathā|\npibēnmadhuyutaṁ tulyaṁ cūrṇaṁ vā vāriṇāplutam||34||\nsakṣaudraṁ dadhimaṇḍairvā'pyūrustambhavināśanam|\nmūrvāmativiṣāṁ kuṣṭhaṁ citrakaṁ kaṭurōhiṇīm||35||\npūrvavadgugguluṁ mūtrē rātristhitamathāpi vā|\nsvarṇakṣīrīmativiṣāṁ mustaṁ tējōvatīṁ vacām||36||\nsurāhvaṁ citrakaṁ kuṣṭhaṁ pāṭhāṁ kaṭukarōhiṇīm|\nlēhayēnmadhunā cūrṇaṁ sakṣaudraṁ vā jalāplutam||37||\nphalīṁ vyāghranakhaṁ hēma pibēdvā madhusaṁyutam|\ntriphalāṁ pippalīṁ mustaṁ cavyaṁ kaṭukarōhiṇīm||38||\nlihyādvā madhunā cūrṇamūrustambhārditō naraḥ|39|",
+      "english": "The patient suffering from urusthambha should take the following recipes.\nSharngeshta (gunja), madana, danti, fruits (seeds) of vatsaka, vacha, murva, aragwadha, paatha, karanja and kulaka (karavellaka) - all these ingredients taken in equal quantities should be made into a powder. This should be taken along with honey added with water. Alternatively, this powder may be added with honey and sour-whey, and taken\nMurvadi-yoga: In the above-mentioned manner, the powder of murva, ativisha, kushtha, chitraka and katurohini may be taken.\nGuggulu should be soaked overnight in cow's urine and taken.\nSwarnakshiryadi yoga: The powder of swarnakshiri, ativisha, musta, tejovati, vacha, surahwa, chitraka, kushdha, padha and katukarohini. It should be taken in the form of linctus made by adding honey. Alternatively, the powder may be mixed with water and honey and taken.\nThe powder of phali (nyagrodha), vyaghra - nagha and hema (nagakeshara) may be taken by the patient.\nThe powder of triphala, pippali, musta, chavya and katuka-rohini may be made to a linctus and taken.",
+      "section": "Powder formulations",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "39-41",
+      "verse_start": 39,
+      "verse_end": 41,
+      "verse_part": null,
+      "sanskrit": "अपतर्पणजश्चेत् स्याद्दोषः सन्तर्पयेद्धि तम् ||३९||\nयुक्त्या जाङ्गलजैर्मांसैः पुराणैश्चैव शालिभिः |\nरूक्षणाद्वातकोपश्चेन्निद्रानाशार्तिपूर्वकः ||४०||\nस्नेहस्वेदक्रमस्तत्र कार्यो वातामयापहः |",
+      "transliteration": "apatarpaṇajaścēt syāddōṣaḥ santarpayēddhi tam||39||\nyuktyā jāṅgalajairmāṁsaiḥ purāṇaiścaiva śālibhiḥ|\nrūkṣaṇādvātakōpaścēnnidrānāśārtipūrvakaḥ||40||\nsnēhasvēdakramastatra kāryō vātāmayāpahaḥ|",
+      "english": "If the disease urusthambha is caused by apatarpana, then the patient should be appropriately given santarpana therapy consisting of the meat of animals inhabiting in jangala desha (The land with shrubs and small trees) and old shali rice.\nIf because (of excessive use) of rukshana therapies, vata gets aggravated causing insomnia and pain, then the patient should be given oleation and fomentation therapies for the alleviation of the ailments caused by vata.",
+      "section": "Treatment of consequence of apatarpana",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "41-42",
+      "verse_start": 41,
+      "verse_end": 42,
+      "verse_part": null,
+      "sanskrit": "पीलुपर्णी पयस्या च रास्ना गोक्षुरको वचा ||४१||\nसरलागुरुपाठाश्च तैलमेभिर्विपाचयेत् |\nसक्षौद्रं प्रसृतं तस्मादञ्जलिं वाऽपि ना पिबेत् ||४२||",
+      "transliteration": "pīluparṇī payasyā ca rāsnā gōkṣurakō vacā||41||\nsaralāgurupāṭhāśca tailamēbhirvipācayēt|\nsakṣaudraṁ prasr̥taṁ tasmādañjaliṁ vā'pi nā pibēt||42||",
+      "english": "Oil should be cooked by adding piluparni, payasya, raasna, gokshuraka, vacha, sarala, agaru and paadha. One prasarta or one anjali of this medicated oil should be taken by adding honey (One fourth in quantity of the medicated oil).",
+      "section": "Piluparnyadi taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "43-44",
@@ -118,7 +183,8 @@
       "sanskrit": "कुष्ठश्रीवेष्टकोदीच्यसरलं दारु केशरम् |\nअजगन्धाऽश्वगन्धा च तैलं तैः सार्षपं पचेत् ||४३||\nसक्षौद्रं मात्रया तच्चाप्यूरुस्तम्भार्दितः पिबेत् |\n(रौक्ष्यान्मुक्त ऊरुस्तम्भात्ततश्च स विमुच्यते) ||४४||",
       "transliteration": "kuṣṭhaśrīvēṣṭakōdīcyasaralaṁ dāru kēśaram|\najagandhā'śvagandhā ca tailaṁ taiḥ sārṣapaṁ pacēt||43||\nsakṣaudraṁ mātrayā taccāpyūrustambhārditaḥ pibēt|\n(raukṣyānmukta ūrustambhāttataśca sa vimucyatē)||44||",
       "english": "Mustard oil should be cooked by adding kushtha, shreeveshtaka, udichya, sarala, devadaru, kesara, ajagandha and ashwagandha. The patient suffering from urusthambha should take this medicated oil in appropriate quantity by adding honey. This recipe makes the patient free from rukshana (kevala-vata prakopaja symptoms) leading to the cure of urusthambha.",
-      "section": "Kushthadi taila"
+      "section": "Kushthadi taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "45-46",
@@ -128,17 +194,41 @@
       "sanskrit": "द्वे पले सैन्धवात् पञ्च शुण्ठ्या ग्रन्थिकचित्रकात् |\nद्वे द्वे भल्लातकास्थीनि विंशतिर्द्वे तथाऽऽढके ||४५||\nआरनालात् पचेत् प्रस्थं तैलस्यैतैरपत्यदम् |\nगृध्रस्यूरुग्रहार्शोर्तिसर्ववातविकारनुत् ||४६||",
       "transliteration": "dvē palē saindhavāt pañca śuṇṭhyā granthikacitrakāt|\ndvē dvē bhallātakāsthīni viṁśatirdvē tathāḍhakē||45||\nāranālāt pacēt prasthaṁ tailasyaitairapatyadam|\ngr̥dhrasyūrugrahārśōrtisarvavātavikāranut||46||",
       "english": "One prastha (768 grams) of oil should be cooked by adding two palas (one pala = 48 grams) of saindhava, five palas of shunthi, two palas of granthika, two palas of chitraka, 20 fruits of bhallahaka and two adhakas of aranala. Intake of this medicated oil helps in the conception of the offspring. It cures gridhrasi, urugraha, arshas, pain and all types of diseases caused by the aggravated vata.",
-      "section": "Saindhavadi taila"
+      "section": "Saindhavadi taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "47",
       "verse_start": 47,
       "verse_end": 47,
       "verse_part": null,
-      "sanskrit": "पलाभ्यां पिप्पलीमूलनागरादष्टकट्वरः |\nतैलप्रस्थः समो दध्ना गृध्रस्यूरुग्रहापहः ||४७||",
-      "transliteration": "palābhyāṁ pippalīmūlanāgarādaṣṭakaṭvaraḥ|\ntailaprasthaḥ samō dadhnā gr̥dhrasyūrugrahāpahaḥ||47||",
-      "english": "One prastha of oil (768 grams) should be cooked by adding two palas (96 grams) of pippalimoola and nagara taken together, 8 prasthas of katvara (butter milk) and one prastha of yogurt. This medicated oil cures gridhrasi (sciatica) and urustambha.\nIn the above mentioned verses (no.s 25-47), the recipes to be used internally for the cure of urusthambha are briefly described.\nHereafter recipes to be administered externally for the diminution of kapha' will be described which you may hear.\nShyonaka, khadira, bilwa, brihati, kantakari, sarala, asana, shobhanjana, tarkari, shwadamshtra, surasa, arjaka, agnimantha and karanja should be boiled in water.",
-      "section": "Saindhavadi taila"
+      "sanskrit": "पलाभ्यां पिप्पलीमूलनागरादष्टकट्वरः |\nतैलप्रस्थः समो दध्ना गृध्रस्यूरुग्रहापहः ||४७||\nइत्यष्टकट्वरतैलम् |\nइत्याभ्यन्तरमुद्दिष्टमूरुस्तम्भस्य भेषजम् |",
+      "transliteration": "palābhyāṁ pippalīmūlanāgarādaṣṭakaṭvaraḥ|\ntailaprasthaḥ samō dadhnā gr̥dhrasyūrugrahāpahaḥ||47||\nityaṣṭakaṭvaratailam|\nityābhyantaramuddiṣṭamūrustambhasya bhēṣajam|",
+      "english": "One prastha of oil (768 grams) should be cooked by adding two palas (96 grams) of pippalimoola and nagara taken together, 8 prasthas of katvara (butter milk) and one prastha of yogurt. This medicated oil cures gridhrasi (sciatica) and urustambha.",
+      "section": "Saindhavadi taila",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "48-57",
+      "verse_start": 48,
+      "verse_end": 57,
+      "verse_part": null,
+      "sanskrit": "श्लेष्मणः क्षपणं त्वन्यद्बाह्यं शृणु चिकित्सितम् ||४८||\nवल्मीकमृत्तिका मूलं करञ्जस्य फलं त्वचम् |\nइष्टकानां ततश्चूर्णैः कुर्यादुत्सादनं भृशम् ||४९||\nमूलैर्वाऽप्यश्वगन्धाया मूलैरर्कस्य वा भिषक् |\nपिचुमर्दस्य वा मूलैरथवा देवदारुणाः ||५०||\nक्षौद्रसर्षपवल्मीकमृत्तिकासंयुतैर्भिषक् |\nगाढमुत्सादनं कुर्यादूरुस्तम्भे प्रलेपनम् ||५१||\nदन्तीद्रवन्तीसुरसासर्षपैश्चापि बुद्धिमान् |\nतर्कारीशिग्रुसुरसाविश्ववत्सकनिम्बजैः ||५२||\nपत्रमूलफलैस्तोयं शृतमुष्णं च सेचनम् |\nपिष्टं तु सर्षपं मूत्रेऽध्युषितं स्यात् प्रलेपनम् ||५३||\nवत्सकः सुरसं कुष्ठं गन्धास्तुम्बुरुशिग्रुकौ |\nहिंस्रार्कमूलवल्मीकमृत्तिकाः सकुठेरकाः ||५४||\nदधिसैन्धवसंयुक्तं कार्यमेतैः प्रलेपनम् |\n(ऊरुस्तम्भविनाशाय भिषजा जानता क्रमम्) ||५५||\nश्योनाकं खदिरं बिल्वं बृहत्यौ सरलासनौ |\nशोभाञ्जनकतर्कारीश्वदंष्ट्रासुरसार्जकान् ||५६||\nअग्निमन्थकरञ्जौ च जलेनोत्क्वाथ्य सेचयेत् |\nप्रलेपो मूत्रपिष्टैर्वाऽप्यूरुस्तम्भनिवारणः ||५७||",
+      "transliteration": "ślēṣmaṇaḥ kṣapaṇaṁ tvanyadbāhyaṁ śr̥ṇu cikitsitam||48||\nvalmīkamr̥ttikā mūlaṁ karañjasya phalaṁ tvacam|\niṣṭakānāṁ tataścūrṇaiḥ kuryādutsādanaṁ bhr̥śam||49||\nmūlairvā'pyaśvagandhāyā mūlairarkasya vā bhiṣak|\npicumardasya vā mūlairathavā dēvadāruṇaḥ||50||\nkṣaudrasarṣapavalmīkamr̥ttikāsaṁyutairbhiṣak|\ngāḍhamutsādanaṁ kuryādūrustambhē pralēpanam||51||\ndantīdravantīsurasāsarṣapaiścāpi buddhimān|\ntarkārīśigrusurasāviśvavatsakanimbajaiḥ||52||\npatramūlaphalaistōyaṁ śr̥tamuṣṇaṁ ca sēcanam|\npiṣṭaṁ tu sarṣapaṁ mūtrē'dhyuṣitaṁ syāt pralēpanam||53||\nvatsakaḥ surasaṁ kuṣṭhaṁ gandhāstumburuśigrukau|\nhiṁsrārkamūlavalmīkamr̥ttikāḥ sakuṭhērakāḥ||54||\ndadhisaindhavasaṁyuktaṁ kāryamētaiḥ pralēpanam|\n(ūrustambhavināśāya bhiṣajā jānatā kramam)||55||\nśyōnākaṁ khadiraṁ bilvaṁ br̥hatyau saralāsanau|\nśōbhāñjanakatarkārīśvadaṁṣṭrāsurasārjakān||56||\nagnimanthakarañjau ca jalēnōtkvāthya sēcayēt|\npralēpō mūtrapiṣṭairvā'pyūrustambhanivāraṇaḥ||57||",
+      "english": "In the above mentioned verses (no.s 25-47), the recipes to be used internally for the cure of urusthambha are briefly described.\nHereafter recipes to be administered externally for the diminution of kapha' will be described which you may hear.\nThe mud of ant-hill, the root, fruits and barks of karanja and bricks should be made to a powder. This should be used for utsaadana (therapeutic massage with mixture of powder and unctuous substance) frequently.\nAlternatively, the physician should administer this utsaadana therapy with the help of the root of ashwagandha, arka, pichumarda or devadaru. Any one of these drugs may be mixed with honey, sarshapa and mud of ant-hill before being used as thick utsaadana or pralepana.\nA wise physician may also apply the paste of danti, dravanti, surasa and sarshapa for the cure of urustambha.\nThe warm decoction prepared by boiling water with the leaves, roots and fruits of tarkari, shigru, surasa, vishwa, vatsaka and nimba dhaara (pouring continuously) may be done over the affected part.\nMustard should be made to a paste by triturating with cow's urine kept overnight and used for external application.\nVatska, surasa, kushtha, aromatic drugs like aguru, tumburu, shigru, himstra, root of arka, Mud of ant-hill and kudheraka should be made to a paste by adding yogurt and rock salt. A physician conversant with the line of treatment should administer this paste as external application for the cure of urustambha.\nShyonaka, khadira, bilwa, brihati, kantakari, sarala, asana, shobhanjana, tarkari, shwadamshtra, surasa, arjaka, agnimantha and karanja should be boiled in water.\nThis decoction is to be used for dhaara (pouring continuously) on the affected part.\nThe above mentioned drugs may be made into a paste by triturating them with cow's urine and applied externally for the cure of urusthambha.",
+      "section": "External applications",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "58-60",
+      "verse_start": 58,
+      "verse_end": 60,
+      "verse_part": null,
+      "sanskrit": "कफक्षयार्थं शक्येषु व्यायामेष्वनुयोजयेत् |\nस्थलान्याक्रामयेत् कल्यं शर्कराः सिकतास्तथा ||५८||\nप्रतारयेत् प्रतिस्रोतो नदीं शीतजलां शिवाम् |\nसरश्च विमलं शीतं स्थिरतोयं पुनः पुनः ||५९||\nतथा विशुष्केऽस्य कफे शान्तिमूरुग्रहो व्रजेत् |६०|",
+      "transliteration": "kaphakṣayārthaṁ śakyēṣu vyāyāmēṣvanuyōjayēt|\nsthalānyākrāmayēt kalyaṁ śarkarāḥ sikatāstathā||58||\npratārayēt pratisrōtō nadīṁ śītajalāṁ śivām|\nsaraśca vimalaṁ śītaṁ sthiratōyaṁ punaḥ punaḥ||59||\ntathā viśuṣkē'sya kaphē śāntimūrugrahō vrajēt|60|",
+      "english": "To alleviate kapha, the able-bodied patients should be engaged in physical exercise and they should be made to walk over the ground covered with gravels and sand in the morning.\nThe patient should be made to swim often against the current of river with cold water but harmless. He may also be advised swimming frequently in a pond having clean, cold and stable water.",
+      "section": "Beneficial diet and lifestyle in kapha vitiation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "60-61",
@@ -148,7 +238,8 @@
       "sanskrit": "श्लेष्मणः क्षपणं यत् स्यान्न च मारुतमावहेत् ||६०||\nतत् सर्वं सर्वदा कार्यमूरुस्तम्भस्य भेषजम् |\nशरीरं बलमग्निं च कार्यैषा रक्षता क्रिया ||६१||",
       "transliteration": "ślēṣmaṇaḥ kṣapaṇaṁ yat syānna ca mārutamāvahēt ||60||\ntat sarvaṁ sarvadā kāryamūrustambhasya bhēṣajam|\nśarīraṁ balamagniṁ ca kāryaiṣā rakṣatā kriyā||61||",
       "english": "All the therapeutic measures which alleviate kapha but do not aggravate vata should always be employed for the treatment of urustambha. These therapeutic measures should be administered while protecting the subject's physical strength and power of metabolism.",
-      "section": "Beneficial diet and lifestyle in kapha vitiation"
+      "section": "Beneficial diet and lifestyle in kapha vitiation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "62",
@@ -157,10 +248,22 @@
       "verse_part": null,
       "sanskrit": "तत्र श्लोकः-\nहेतुः प्राग्रूपलिङ्गानि कर्मायोग्यत्वकारणम् |\nद्विविधं भेषजं चोक्तमूरुस्तम्भचिकित्सिते ||६२||",
       "transliteration": "tatra ślōkaḥ-\nhētuḥ prāgrūpaliṅgāni karmāyōgyatvakāraṇam|\ndvividhaṁ bhēṣajaṁ cōktamūrustambhacikitsitē||62||",
-      "english": "In this chapter on the treatment of urustambha, the following topics are discussed. Etiology, premonitory signs and symptoms, signs and symptoms, therapeutic measures which are ineffective and causes to substantiate their futility and two categories of therapeutic measures (viz. internal and external).\nThus ends the chapter on management of urustambha written by Agnivesha, redacted by Charaka and completed by Dridhabala.",
-      "section": "Summary"
+      "english": "In this chapter on the treatment of urustambha, the following topics are discussed. Etiology, premonitory signs and symptoms, signs and symptoms, therapeutic measures which are ineffective and causes to substantiate their futility and two categories of therapeutic measures (viz. internal and external).",
+      "section": "Summary",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "27",
+      "verse_start": 27,
+      "verse_end": 27,
+      "verse_part": null,
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृतेऽप्राप्ते दृढबलसम्पूरिते चिकित्सास्थाने ऊरुस्तम्भचिकित्सितं नाम सप्तविंशोऽध्यायः ||२७||",
+      "transliteration": "ityagniveshakRute tantre carakapratisaMskRute~aprApte dRuDhabalasampUrite cikitsAsthAne UrustambhacikitsitaM nAma saptaviMsho~adhyAyaH ||27||",
+      "english": "Thus ends the chapter on management of urustambha written by Agnivesha, redacted by Charaka and completed by Dridhabala.",
+      "section": "Summary",
+      "verse_inferred": false
     }
   ],
-  "total_shlokas": 15,
-  "word_count": 1061
+  "total_shlokas": 23,
+  "word_count": 1753
 }

@@ -3,10 +3,9 @@
   "sthana": "Indriyasthana",
   "sthana_number": 5,
   "chapter_number": 9,
-  "chapter_part": "",
   "chapter_title": "Prognosis from the Dark-red coloration",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083019.html",
-  "scraped_at": "2026-09-21T06:21:00+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -220,5 +219,13 @@
     }
   ],
   "total_verses": 21,
-  "word_count": 684
+  "word_count": 684,
+  "pages": [
+    {
+      "page": "-",
+      "title": "Prognosis from the Dark-red coloration",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083019.html",
+      "verses": 21
+    }
+  ]
 }

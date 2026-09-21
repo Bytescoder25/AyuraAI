@@ -3,10 +3,9 @@
   "sthana": "Chikitsasthana",
   "sthana_number": 6,
   "chapter_number": 15,
-  "chapter_part": "",
   "chapter_title": "The therapeutics of Assimilation disorders (grahani-dosha-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083044.html",
-  "scraped_at": "2026-09-21T06:19:33+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -1580,5 +1579,13 @@
     }
   ],
   "total_verses": 157,
-  "word_count": 7731
+  "word_count": 7731,
+  "pages": [
+    {
+      "page": "-",
+      "title": "The therapeutics of Assimilation disorders (grahani-dosha-cikitsa)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083044.html",
+      "verses": 157
+    }
+  ]
 }

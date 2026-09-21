@@ -7,6 +7,7 @@ from pathlib import Path
 from itemadapter import ItemAdapter
 
 from charaka_scraper.constants import STHANA_CHAPTERS, slug
+from charaka_scraper.merge_parts import merge_pages
 from charaka_scraper.textutils import clean_text, has_devanagari, word_count
 
 logger = logging.getLogger(__name__)
@@ -46,7 +47,7 @@ class ValidateDataPipeline:
 
     def open_spider(self, spider):
         self.problems: list[dict] = []
-        self.seen: dict[str, int] = {}
+        self.seen: dict[str, set[int]] = {}
 
     def process_item(self, item, spider):
         adapter = ItemAdapter(item)
@@ -64,7 +65,8 @@ class ValidateDataPipeline:
             if entries and with_sanskrit / len(entries) < 0.9:
                 issues.append(f"sanskrit present in only {with_sanskrit}/{len(entries)} shlokas")
 
-        self.seen[adapter["sthana"]] = self.seen.get(adapter["sthana"], 0) + 1
+        # Chapters, not pages: WisdomLib spreads some chapters over several pages.
+        self.seen.setdefault(adapter["sthana"], set()).add(adapter["chapter_number"])
 
         if issues:
             self.problems.append({"chapter": ref, "url": adapter.get("url"), "issues": issues})
@@ -73,7 +75,7 @@ class ValidateDataPipeline:
 
     def close_spider(self, spider):
         for sthana, expected in STHANA_CHAPTERS.items():
-            got = self.seen.get(sthana, 0)
+            got = len(self.seen.get(sthana, ()))
             if got != expected:
                 logger.warning("%s: scraped %d chapters, expected %d", sthana, got, expected)
         spider.crawler.stats.set_value("charaka/problem_chapters", len(self.problems))
@@ -81,25 +83,34 @@ class ValidateDataPipeline:
 
 
 class SaveJsonPipeline:
-    """Write ``data/raw/<source>/<sthana>_ch<NN>.json``, one file per chapter."""
+    """Write ``data/raw/<source>/<sthana>_ch<NN>.json``, one file per chapter.
+
+    WisdomLib publishes six chapters over several pages; those pages are held
+    until the crawl ends and then joined (see ``merge_parts``).
+    """
 
     def open_spider(self, spider):
         self.out_dir = DATA_RAW / spider.output_dir
         self.out_dir.mkdir(parents=True, exist_ok=True)
         self.written: list[str] = []
+        self.pages: dict[tuple[str, int], list[dict]] = {}
 
     def process_item(self, item, spider):
         adapter = ItemAdapter(item)
-        name = slug(
-            adapter["sthana"], adapter["chapter_number"], adapter.get("chapter_part") or ""
-        )
-        path = self.out_dir / f"{name}.json"
-        path.write_text(
-            json.dumps(adapter.asdict(), ensure_ascii=False, indent=2) + "\n",
-            encoding="utf-8",
-        )
-        self.written.append(path.name)
+        if "chapter_part" in adapter.field_names() and "content" in adapter.field_names():
+            key = (adapter["sthana"], adapter["chapter_number"])
+            self.pages.setdefault(key, []).append(adapter.asdict())
+            return item
+        self._write(adapter.asdict())
         return item
 
     def close_spider(self, spider):
+        for pages in self.pages.values():
+            pages.sort(key=lambda page: page.get("chapter_part") or "")
+            self._write(merge_pages(pages))
         logger.info("Wrote %d chapter files to %s", len(self.written), self.out_dir)
+
+    def _write(self, record: dict) -> None:
+        path = self.out_dir / f"{slug(record['sthana'], record['chapter_number'])}.json"
+        path.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        self.written.append(path.name)

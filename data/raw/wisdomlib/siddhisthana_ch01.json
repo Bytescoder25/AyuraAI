@@ -3,10 +3,9 @@
   "sthana": "Siddhisthana",
   "sthana_number": 8,
   "chapter_number": 1,
-  "chapter_part": "",
   "chapter_title": "Successful line of Treatment (kalpana-siddhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083077.html",
-  "scraped_at": "2026-09-21T06:25:27+00:00",
+  "scraped_at": "2026-09-21T08:11:00+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -560,5 +559,13 @@
     }
   ],
   "total_verses": 55,
-  "word_count": 2776
+  "word_count": 2776,
+  "pages": [
+    {
+      "page": "-",
+      "title": "Successful line of Treatment (kalpana-siddhi)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083077.html",
+      "verses": 55
+    }
+  ]
 }

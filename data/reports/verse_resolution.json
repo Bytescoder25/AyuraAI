@@ -15,7 +15,7 @@
       "website_label": "103-107",
       "best_match": "95",
       "score": 0.3,
-      "margin": 0.05,
+      "margin": 0.04,
       "outcome": "left uncertain (no clear match)"
     },
     {
@@ -29,10 +29,10 @@
     {
       "chapter": "chikitsasthana_ch20",
       "website_label": "7-9",
-      "best_match": "16-17",
-      "score": 0.25,
-      "margin": 0.11,
-      "outcome": "left uncertain (no clear match)"
+      "best_match": "7-9",
+      "score": 0.44,
+      "margin": 0.26,
+      "outcome": "renumbered to 7-9"
     },
     {
       "chapter": "sharirasthana_ch01",
@@ -45,9 +45,9 @@
     {
       "chapter": "sharirasthana_ch02",
       "website_label": "27",
-      "best_match": "27",
-      "score": 0.27,
-      "margin": 0.09,
+      "best_match": "26-27",
+      "score": 0.23,
+      "margin": 0.04,
       "outcome": "left uncertain (no clear match)"
     },
     {
@@ -79,23 +79,23 @@
       "website_label": "15-1",
       "best_match": "16",
       "score": 0.35,
-      "margin": 0.12,
+      "margin": 0.06,
       "outcome": "left uncertain (no clear match)"
     },
     {
       "chapter": "sutrasthana_ch20",
       "website_label": "1",
       "best_match": "17",
-      "score": 0.14,
-      "margin": 0.02,
+      "score": 0.34,
+      "margin": 0.15,
       "outcome": "left uncertain (no clear match)"
     },
     {
       "chapter": "sutrasthana_ch28",
       "website_label": "43",
       "best_match": "45-48",
-      "score": 0.27,
-      "margin": 0.04,
+      "score": 0.33,
+      "margin": 0.07,
       "outcome": "left uncertain (no clear match)"
     },
     {
@@ -103,7 +103,7 @@
       "website_label": "20-2",
       "best_match": "19-20",
       "score": 0.38,
-      "margin": 0.18,
+      "margin": 0.26,
       "outcome": "label confirmed"
     },
     {
@@ -111,7 +111,7 @@
       "website_label": "21",
       "best_match": "21",
       "score": 0.46,
-      "margin": 0.27,
+      "margin": 0.3,
       "outcome": "label confirmed"
     }
   ],

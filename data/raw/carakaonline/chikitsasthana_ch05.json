@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Gulma",
   "wiki_page": "Gulma Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Gulma_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T06:37:34+00:00",
+  "scraped_at": "2026-09-21T08:10:45+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -18,7 +18,8 @@
       "sanskrit": "अथातो गुल्मचिकित्सितं व्याख्यास्यामः||१||\nइति ह स्माह भगवानात्रेयः||२||",
       "transliteration": "athātō gulmacikitsitaṁ vyākhyāsyāmaḥ||1||\niti ha smāha bhagavānātrēyaḥ||2||",
       "english": "Now we shall expound the chapter \"Gulma Chikitsa\" (Management of abdominal lumps and other diseases). Thus said Lord Atreya.",
-      "section": "Management of Gulma (abdominal lumps)"
+      "section": "Management of Gulma (abdominal lumps)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "3",
@@ -28,7 +29,8 @@
       "sanskrit": "सर्वप्रजानां पितृवच्छरण्यः पुनर्वसुर्भूतभविष्यदीशः|\nचिकित्सितं गुल्मनिबर्हणार्थं प्रोवाच सिद्धं वदतां वरिष्ठः||३||",
       "transliteration": "sarvaprajānāṁ pitr̥vaccharaṇyaḥ punarvasurbhūtabhaviṣyadīśaḥ|\ncikitsitaṁ gulmanibarhaṇārthaṁ prōvāca siddhaṁ vadatāṁ variṣṭhaḥ||3||",
       "english": "Punarvasu the fatherly figure for all, who has knowledge of past and future, who is the best among the exponents, describes the treatment for the complete eradication of gulma",
-      "section": "Management of Gulma (abdominal lumps)"
+      "section": "Management of Gulma (abdominal lumps)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "4-5",
@@ -37,8 +39,9 @@
       "verse_part": null,
       "sanskrit": "विट्श्लेष्मपित्तातिपरिस्रवाद्वा तैरेव वृद्धैः परिपीडनाद्वा|\nवेगैरुदीर्णैर्विहतैरधो वा बाह्यभिघातैरतिपीडनैर्वा||४||\nरूक्षान्नपानैरतिसेवितैर्वा शोकेन मिथ्याप्रतिकर्मणा वा|\nविचेष्टितैर्वा विषमातिमात्रैः कोष्ठे प्रकोपं समुपैति वायुः||५||",
       "transliteration": "viṭślēṣmapittātiparisravādvā tairēva vr̥ddhaiḥ paripīḍanādvā|\nvēgairudīrṇairvihatairadhō vā bāhyabhighātairatipīḍanairvā||4||\nrūkṣānnapānairatisēvitairvā śōkēna mithyāpratikarmaṇā vā|\nvicēṣṭitairvā viṣamātimātraiḥ kōṣṭhē prakōpaṁ samupaiti vāyuḥ||5||",
-      "english": "Due to the above mentioned factors vata gets aggravated in koshtha i.e. thoraco-abdominal cavity",
-      "section": "Following are the general causative factors of gulma"
+      "english": "Following are the general causative factors of gulma:\nExcessive excretion of feces, kapha and pitta or due to pressure exerted by their excessive aggravation,\nSuppression of downward natural urges (like feces, flatus and urine),\nPhysical trauma,\nBy excessive pressure (on abdomen),\nBy taking food articles and drinks having excessive dry property,\nExcessive grief,\nImproper implementation of Panchakarma procedures,\nExcessive wrongful body activities,\nDue to the above mentioned factors vata gets aggravated in koshtha i.e. thoraco-abdominal cavity",
+      "section": "Etio-pathogenesis of gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "6",
@@ -48,7 +51,8 @@
       "sanskrit": "कफं च पित्तं च स दुष्टवायुरुद्धूय मार्गान् विनिबद्ध्य ताभ्याम्|\nहृन्नाभिपार्श्वोदरबस्तिशूलं करोत्यथो याति न बद्धमार्गः||६||",
       "transliteration": "kaphaṁ ca pittaṁ ca sa duṣṭavāyuruddhūya mārgān vinibaddhya tābhyām|\nhr̥nnābhipārśvōdarabastiśūlaṁ karōtyathō yāti na baddhamārgaḥ||6||",
       "english": "The provoked vata takes out kapha and pitta from their sites and in turn gets blocked its own passage by them. Thus, blocked vata is unable to move properly leading to pain in the regions of heart, umbilicus, both sides of abdomen and urinary bladder",
-      "section": "General Pathogenesis of gulma"
+      "section": "General Pathogenesis of gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "7",
@@ -58,7 +62,8 @@
       "sanskrit": "पक्वाशये पित्तकफाशये वा स्थितः स्वतन्त्रः परसंश्रयो वा|\nस्पर्शोपलभ्यः परिपिण्डितत्वाद्गुल्मो यथादोषमुपैति नाम||७||",
       "transliteration": "pakvāśayē pittakaphāśayē vā sthitaḥ sVātantraḥ parasaṁśrayō vā|\nsparśōpalabhyaḥ paripiṇḍitatvādgulmō yathādōṣamupaiti nāma||7||",
       "english": "Formation of a palpable mass in colon, gall-bladder or stomach which may be independent or associated with other dosha is known as gulma. It is named according to the dosha involved.",
-      "section": "Cardinal Signs of Gulma"
+      "section": "Cardinal Signs of Gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "8",
@@ -68,7 +73,8 @@
       "sanskrit": "बस्तौ च ना भ्यां हृदि पार्श्वयोर्वा स्थानानि गुल्मस्य भवन्ति पञ्च|\nपञ्चात्मकस्य प्रभवं तु तस्य वक्ष्यामि लिङ्गानि चिकित्सितं च||८||",
       "transliteration": "bastau ca nābhyāṁ hr̥di pārśvayōrvā sthānāni gulmasya bhavanti pañca|8|\npañcātmakasya prabhavaṁ tu tasya vakṣyāmi liṅgāni cikitsitaṁ ca||8||",
       "english": "Five places of gulma are urinary bladder (hypogastric region), umbilical region (nabhi), cardiac region (hridi) and two flanks (parshva). Henceforth I will explain the causes, symptoms and the treatment of these five types of gulma",
-      "section": "Five sites of gulma"
+      "section": "Five sites of gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "9",
@@ -78,7 +84,8 @@
       "sanskrit": "रूक्षान्नपानं विषमातिमात्रं विचेष्टितं वेगविनिग्रहश्च|\nशोकोऽभिघातोऽतिमलक्षयश्च निरन्नता चानिलगुल्महेतुः||९||",
       "transliteration": "rūkṣānnapānaṁ viṣamātimātraṁ vicēṣṭitaṁ vēgavinigrahaśca|\nśōkō'bhighātō'timalakṣayaśca nirannatā cānilagulmahētuḥ||9||",
       "english": "Excessive use of dry articles of food and drinks, excessive or wrong body activities, suppression of natural urges, excessive grief, too-much diminution of feces, trauma and excessive fasting are the causes of vata-gulma",
-      "section": "Causative factors of vata dominant gulma"
+      "section": "Causative factors of vata dominant gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "10-11",
@@ -88,7 +95,8 @@
       "sanskrit": "यः स्थानसंस्थानरुजां विकल्पं विड्वातसङ्गं गलवक्त्रशोषम्|\nश्यावारुणत्वं शिशिरज्वरं च हृत्कुक्षिपार्श्वांसशिरोरुजं च||१०||\nकरोति जीर्णेऽभ्यधिकं प्रकोपं भुक्ते मृदुत्वं समुपैति यश्च|\nवातात् स गुल्मो न च तत्र रूक्षं कषायतिक्तं कटु चोपशेते||११||",
       "transliteration": "yaḥ sthānasaṁsthānarujāṁ vikalpaṁ viḍvātasaṅgaṁ galavaktraśōṣam|\nśyāvāruṇatvaṁ śiśirajvaraṁ ca hr̥tkukṣipārśvāṁsaśirōrujaṁ ca||10||\nkarōti jīrṇē'bhyadhikaṁ prakōpaṁ bhuktē mr̥dutvaṁ samupaiti yaśca|\nvātāt sa gulmō na ca tatra rūkṣaṁ kaṣāyatiktaṁ kaṭu cōpaśētē||11||",
       "english": "Frequent change in the site, shape and pain of the lump along with obstruction of feces and flatus, dryness in throat and mouth, dusky-red color of body, fever with chills, pain in the cardiac, umbilical, flanks and shoulder regions and headache are the sign and symptoms of vata gulma. The symptoms decrease on taking of food but increase on completion of digestion as well as by taking dry substances or having astringent, bitter and pungent tastes",
-      "section": "Symptoms of vata gulma"
+      "section": "Symptoms of vata gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "12",
@@ -98,7 +106,8 @@
       "sanskrit": "कट्वम्लतीक्ष्णोष्णविदाहिरूक्षक्रोधातिमद्यार्कहुताशसेवा|\nआमाभिघातो रुधिरं च दुष्टं पैत्तस्य गुल्मस्य निमित्तमुक्तम्||१२||",
       "transliteration": "kaṭvamlatīkṣṇōṣṇavidāhirūkṣakrōdhātimadyārkahutāśasēvā|\nāmābhighātō rudhiraṁ ca duṣṭaṁ paittasya gulmasya nimittamuktam||12||",
       "english": "Taking of food articles having pungent and sour tastes and piercing, hot, irritant (vidahi) and dry properties; excessive wines; exposure to sun and heat; indulgence in anger, affliction by ama and vitiation of rakta are the causative factors of pitta-gulma",
-      "section": "Causative factors and pathogenesis of pitta dominant gulma"
+      "section": "Causative factors and pathogenesis of pitta dominant gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "13",
@@ -107,8 +116,9 @@
       "verse_part": null,
       "sanskrit": "ज्वरः पिपासा वदनाङ्गरागः शूलं महज्जीर्यति भोजने च|\nस्वेदो विदाहो व्रणवच्च गुल्मः स्पर्शासहः पैत्तिकगुल्मरूपम्||१३||",
       "transliteration": "jvaraḥ pipāsā vadanāṅgarāgaḥ śūlaṁ mahajjīryati bhōjanē ca|\nsvēdō vidāhō vraṇavacca gulmaḥ sparśāsahaḥ paittikagulmarūpam||13||",
-      "english": "Fever, thirst, redness of mouth and other organs, excessive pain during digestion, sweating, burning sensation and tenderness in the lesion like that of ulcer are the signs and symptoms of pitta-gulma\nExcessive intake of food articles having cold, heavy and unctuous properties and excessive eating, sedentary life style and day-sleep are the causative factors of kapha-gulma.",
-      "section": "Symptoms of pitta-gulma"
+      "english": "Fever, thirst, redness of mouth and other organs, excessive pain during digestion, sweating, burning sensation and tenderness in the lesion like that of ulcer are the signs and symptoms of pitta-gulma",
+      "section": "Symptoms of pitta-gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "14",
@@ -117,8 +127,9 @@
       "verse_part": null,
       "sanskrit": "शीतं गुरु स्निग्धमचेष्टनं च सम्पूरणं प्रस्वपनं दिवा च|\nगुल्मस्य हेतुः कफसम्भवस्य सर्वस्तु दिष्टो निचयात्मकस्य||१४||",
       "transliteration": "śītaṁ guru snigdhamacēṣṭanaṁ ca sampūraṇaṁ prasvapanaṁ divā ca|\ngulmasya hētuḥ kaphasambhavasya sarvastu diṣṭō nicayātmakasya||14||",
-      "english": "All the causative factors mentioned for all the above three types of dosha gulma are also of nichaya (tridosha)-gulma",
-      "section": "Causative factors of kapha-gulma and nichaya-gulma"
+      "english": "Excessive intake of food articles having cold, heavy and unctuous properties and excessive eating, sedentary life style and day-sleep are the causative factors of kapha-gulma.\nAll the causative factors mentioned for all the above three types of dosha gulma are also of nichaya (tridosha)-gulma",
+      "section": "Causative factors of kapha-gulma and nichaya-gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "15",
@@ -128,7 +139,8 @@
       "sanskrit": "स्तैमित्यशीतज्वरगात्रसादहृल्लासकासारुचिगौरवाणि|\nशैत्यं रुगल्पा कठिनोन्नतत्वं गुल्मस्य रूपाणि कफात्मकस्य||१५||",
       "transliteration": "staimityaśītajvaragātrasādahr̥llāsakāsārucigauravāṇi|\nśaityaṁ rugalpā kaṭhinōnnatatvaṁ gulmasya rūpāṇi kaphātmakasya||15||",
       "english": "Feeling as covered by wet cloth, fever with chills, exhaustion of limbs, nausea, cough, anorexia, heaviness, cold and mild pain with palpable hard and protruded mass are the signs and symptoms of kaphaja-gulma",
-      "section": "Symptoms of kapha dominant gulma"
+      "section": "Symptoms of kapha dominant gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "16",
@@ -138,7 +150,8 @@
       "sanskrit": "निमित्तलिङ्गान्युपलभ्य गुल्मे द्विदोषजे दोषबलाबलं च|\nव्यामिश्रलिङ्गानपरांस्तु गुल्मांस्त्रीनादिशेदौषधकल्पनार्थम्||१६||",
       "transliteration": "nimittaliṅgānyupalabhya gulmē dvidōṣajē dōṣabalābalaṁ ca|\nvyāmiśraliṅgānaparāṁstu gulmāṁstrīnādiśēdauṣadhakalpanārtham||16||",
       "english": "Three types of dvi-doshaja gulma (vata-pitta, vata-kapha and kapha-pitta) are produced by the mixture of causative factors of two involved dosha. These gulma manifest the signs and symptoms of two involved dosha. These varieties are mentioned here for the purpose of the treatment which can be planned on the basis of degree of provocation of each dosha",
-      "section": "Dvi-doshaja gulma"
+      "section": "Dvi-doshaja gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "17",
@@ -148,7 +161,8 @@
       "sanskrit": "महारुजं दाहपरीतमश्मवद्घनोन्नतं शीघ्रविदाहि दारुणम्|\nमनःशरीराग्निबलापहारिणं त्रिदोषजं गुल्ममसाध्यमादिशेत्||१७||",
       "transliteration": "mahārujaṁ dāhaparītamaśmavadghanōnnataṁ śīghravidāhi dāruṇam|\nmanaḥśarīrāgnibalāpahāriṇaṁ tridōṣajaṁ gulmamasādhyamādiśēt||17||",
       "english": "The symptoms of tri-dosha gulma include agonizing pain and excessive burning sensation, elevated mass, stony hard and quick to mutilate. It is a very serious condition and leads to diminution of strength of body, mind and digestion. It is incurable",
-      "section": "Signs and symptoms of tri-doshaja gulma"
+      "section": "Signs and symptoms of tri-doshaja gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "18",
@@ -158,7 +172,8 @@
       "sanskrit": "ऋतावनाहारतया भयेन विरूक्षणैर्वेगविनिग्रहैश्च|\nसंस्तम्भनोल्लेखनयोनिदोषैर्गुल्मः स्त्रियं रक्तभवोऽभ्युपैति||१८||",
       "transliteration": "r̥tāvanāhāratayā bhayēna virūkṣaṇairvēgavinigrahaiśca|\nsaṁstambhanōllēkhanayōnidōṣairgulmaḥ striyaṁ raktabhavō'bhyupaiti||18||",
       "english": "During ritu-kala (menstruation period) if a woman does fasting or takes dry food articles or indulges in fear and suppression of natural urges; or misuses styptic (stambhana) drugs i.e. try to stop the menstrual bleeding; improper conduction of vomiting therapy and disorders of genital organs, all these may lead to formation of rakta gulma in women",
-      "section": "Causative factors of rakta gulma"
+      "section": "Causative factors of rakta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "19",
@@ -168,7 +183,8 @@
       "sanskrit": "यः स्पन्दते पिण्डित एव नाङ्गैश्चिरात् सशूलः समगर्भलिङ्गः|\nस रौधिरः स्त्रीभव एव गुल्मो मासे व्यतीते दशमे चिकित्स्यः||१९||",
       "transliteration": "yaḥ spandatē piṇḍita ēva nāṅgaiścirāt saśūlaḥ samagarbhaliṅgaḥ|\nsa raudhiraḥ strībhava ēva gulmō māsē vyatītē daśamē cikitsyaḥ||19||",
       "english": "The lump slowly grows in the form of round mass which has pulsation as a whole but not in its part. It is associated with acute pain and signs and symptoms mimicking pregnancy. Raktaja gulma occurs only in women and should be treated after the completion of ten months",
-      "section": "Symptoms of rakta gulma"
+      "section": "Symptoms of rakta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "20",
@@ -178,7 +194,8 @@
       "sanskrit": "क्रियाक्रममतः सिद्धं गुल्मिनां गुल्मनाशनम्|\nप्रवक्ष्याम्यत ऊर्ध्वं च योगान् गुल्मनिबर्हणान्||२०||",
       "transliteration": "kriyākramamataḥ siddhaṁ gulmināṁ gulmanāśanam|\npravakṣyāmyata ūrdhvaṁ ca yōgān gulmanibarhaṇān||20||",
       "english": "Now onward first the successful line of treatment shall be described for the cure of gulma. Thereafter, the remedies and recipes for its cure shall be described",
-      "section": "Symptoms of rakta gulma"
+      "section": "Symptoms of rakta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "21",
@@ -188,7 +205,8 @@
       "sanskrit": "रूक्षव्यायामजं गुल्मं वातिकं तीव्रवेदनम्|\nबद्धविण्मारुतं स्नेहैरादितः समुपाचरेत्||२१||",
       "transliteration": "rūkṣavyāyāmajaṁ gulmaṁ vātikaṁ tīvravēdanam|\nbaddhaviṇmārutaṁ snēhairāditaḥ samupācarēt||21||",
       "english": "As vata gulma is produced due to excessive dryness and exercise and is associated with severe pain and retention of feces and flatus, therefore in the beginning snehana (unctuous) therapy should be prescribed",
-      "section": "Treatment of vata-gulma"
+      "section": "Treatment of vata-gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "22",
@@ -198,7 +216,8 @@
       "sanskrit": "भोजनाभ्यञ्जनैः पानैर्निरूहैः सानुवासनैः|\nस्निग्धस्य भिषजा स्वेदः कर्तव्यो गुल्मशान्तये||२२||",
       "transliteration": "bhōjanābhyañjanaiḥ pānairnirūhaiḥ sānuvāsanaiḥ|\nsnigdhasya bhiṣajā svēdaḥ kartavyō gulmaśāntayē||22||",
       "english": "Snehana is performed by administration of unctuous substances in the form of food and drink, oil massage and anuvasana basti along with niruha basti. After proper snehana, physician should subject the patient to swedana therapy",
-      "section": "Snehana for vata-gulma"
+      "section": "Snehana for vata-gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "23",
@@ -208,7 +227,8 @@
       "sanskrit": "स्रोतसां मार्दवं कृत्वा जित्वा मारुतमुल्बणम्|\nभित्त्वा विबन्धं स्निग्धस्य स्वेदो गुल्ममपोहति||२३||",
       "transliteration": "srōtasāṁ mārdavaṁ kr̥tvā jitvā mārutamulbaṇam|\nbhittvā vibandhaṁ snigdhasya svēdō gulmamapōhati||23||",
       "english": "Swedana therapy administered to a patient who has already undergone oil massage produces softness in the channels leading to alleviation of vata. Thus by breaking the obstruction and opening the channels the vata-gulma is cured",
-      "section": "Benefit of swedana therapy for vata-gulma"
+      "section": "Benefit of swedana therapy for vata-gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "24",
@@ -218,7 +238,8 @@
       "sanskrit": "स्नेहपानं हितं गुल्मे विशेषेणोर्ध्वनाभिजे|\nपक्वाशयगते बस्तिरुभयं जठराश्रये||२४||",
       "transliteration": "snēhapānaṁ hitaṁ gulmē viśēṣēṇōrdhvanābhijē|\npakvāśayagatē bastirubhayaṁ jaṭharāśrayē||24||",
       "english": "Oral administration of unctuous substances is beneficial in vata gulma particularly if it is situated above the umbilicus i.e. in stomach. Anuvasana (unctuous) basti is beneficial if gulma is situated in colon and both oral administration of unctuous substances and unctuous basti are beneficial if it is situated in the middle of jathara i.e. in small intestine",
-      "section": "Mode of Administration of sneha according to sites of vata gulma"
+      "section": "Mode of Administration of sneha according to sites of vata gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "25",
@@ -228,7 +249,8 @@
       "sanskrit": "दीप्तेऽग्नौ वातिके गुल्मे विबन्धेऽनिलवर्चसोः|\nबृंहणान्यन्नपानानि स्निग्धोष्णानि प्रयोजयेत्||२५||",
       "transliteration": "dīptē'gnau vātikē gulmē vibandhē'nilavarcasōḥ|\nbr̥ṁhaṇānyannapānāni snigdhōṣṇāni prayōjayēt||25||",
       "english": "In vata gulma if the retention of feces and flatus is present but digestion is good then unctuous, hot and nourishing (brimhana) diet and drinks should be given",
-      "section": "Mode of Administration of sneha according to sites of vata gulma"
+      "section": "Mode of Administration of sneha according to sites of vata gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "26",
@@ -238,7 +260,8 @@
       "sanskrit": "पुनः पुनः स्नेहपानं निरूहाः सानुवासनाः|\nप्रयोज्या वातगुल्मेषु कफपित्तानुरक्षिणा||२६||",
       "transliteration": "punaḥ punaḥ snēhapānaṁ nirūhāḥ sānuvāsanāḥ|\nprayōjyā vātagulmēṣu kaphapittānurakṣiṇā||26||",
       "english": "In vata gulma repeated use of unctuous drink and alternative use of anuvasana (unctuous) and niruha (un-unctuous) basti are advised in taking care of kapha and pitta",
-      "section": "Repeated basti in vata gulma"
+      "section": "Repeated basti in vata gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "27-28",
@@ -248,7 +271,8 @@
       "sanskrit": "कफो वाते जितप्राये पित्तं शोणितमेव वा|\nयदि कुप्यति वा तस्य क्रियमाणे चिकित्सिते||२७||\nयथोल्बणस्य दोषस्य तत्र कार्यं भिषग्जितम्|\nआदावन्ते च मध्ये च मारुतं परिरक्षता||२८||",
       "transliteration": "kaphō vātē jitaprāyē pittaṁ śōṇitamēva vā|\nyadi kupyati vā tasya kriyamāṇē cikitsitē||27||\nyathōlbaṇasya dōṣasya tatra kāryaṁ bhiṣagjitam|\nādāvantē ca madhyē ca mārutaṁ parirakṣatā||28||",
       "english": "During the treatment when vata has almost subsided but kapha, pitta or rakta gets provoked, then routine treatment of these provoked dosha should be done. In this condition, the treatment should be according to the predominance of dosha but care should be taken to protect vata in the beginning, middle and at the end of the treatment",
-      "section": "Repeated basti in vata gulma"
+      "section": "Repeated basti in vata gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "29",
@@ -258,7 +282,8 @@
       "sanskrit": "वातगुल्मे कफो वृद्धो हत्वाऽग्निमरुचिं यदि|\nहृल्लासं गौरवं तन्द्रां जनयेदुल्लिखेत्तु तम्||२९||",
       "transliteration": "vātagulmē kaphō vr̥ddhō hatvā'gnimaruciṁ yadi|\nhr̥llāsaṁ gauravaṁ tandrāṁ janayēdullikhēttu tam||29||",
       "english": "In vata gulma if kapha gets increased, it causes diminution in digestion leading to anorexia, nausea, heaviness and sleepiness; such condition should be treated with vamana therapy",
-      "section": "Vamana in vata gulma"
+      "section": "Vamana in vata gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "30",
@@ -268,7 +293,8 @@
       "sanskrit": "शूलानाहविबन्धेषु गुल्मे वातकफोल्बणे|\nवर्तयो गुटिकाश्चूर्णं कफवातहरं हितम्||३०||",
       "transliteration": "śūlānāhavibandhēṣu gulmē vātakaphōlbaṇē|\nvartayō guṭikāścūrṇaṁ kaphavātaharaṁ hitam||30||",
       "english": "In vata-kapha dominant gulma if there is acute pain, distension of abdomen and constipation then it should be treated with suppositories, pills and powders which are prepared from vata and kapha pacifying drugs",
-      "section": "Vamana in vata gulma"
+      "section": "Vamana in vata gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "31",
@@ -278,7 +304,8 @@
       "sanskrit": "पित्तं वा यदि संवृद्धं सन्तापं वातगुल्मिनः|\nकुर्याद्विरेच्यः स भवेत् सस्नेहैरानुलोमिकैः||३१||",
       "transliteration": "pittaṁ vā yadi saṁvr̥ddhaṁ santāpaṁ vātagulminaḥ|\nkuryādvirēcyaḥ sa bhavēt sasnēhairānulōmikaiḥ||31||",
       "english": "In vata gulma if increased pitta causes burning sensation then virechana should be done with laxative drugs mixed with unctuous substances",
-      "section": "Virechana in vata gulma"
+      "section": "Virechana in vata gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "32",
@@ -288,7 +315,8 @@
       "sanskrit": "गुल्मो यद्यनिलादीनां कृते सम्यग्भिषग्जिते|\nन प्रशाम्यति रक्तस्य सोऽवसेकात् प्रशाम्यति||३२||",
       "transliteration": "gulmō yadyanilādīnāṁ kr̥tē samyagbhiṣagjitē|\nna praśāmyati raktasya sō'vasēkāt praśāmyati||32||",
       "english": "If gulma does not subside even after proper treatment of vata etc. mentioned above then bloodletting is advised to cure it",
-      "section": "Blood-letting in vata gulma"
+      "section": "Blood-letting in vata gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "33",
@@ -298,7 +326,8 @@
       "sanskrit": "स्निग्धोष्णेनोदिते गुल्मे पैत्तिके स्रंसनं हितम्|\nरूक्षोष्णेन तु सम्भूते सर्पिः प्रशमनं परम्||३३||",
       "transliteration": "snigdhōṣṇēnōditē gulmē paittikē sraṁsanaṁ hitam|\nrūkṣōṣṇēna tu sambhūtē sarpiḥ praśamanaṁ param||33||",
       "english": "If pitta gulma is caused by indulging in unctuous and hot substances then virechana is beneficial. But if it is caused by indulging in dry and hot substances then ghee is a choice of drug",
-      "section": "Treatment of pitta dominant gulma"
+      "section": "Treatment of pitta dominant gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "34-35",
@@ -308,7 +337,8 @@
       "sanskrit": "पित्तं वा पित्तगुल्मं वा ज्ञात्वा पक्वाशयस्थितम्|\nकालविन्निर्हरेत् सद्यः सतिक्तैः क्षीरबस्तिभिः||३४||\nपयसा वा सुखोष्णेन सतिक्तेन विरेचयेत्|\nभिषगग्निबलापेक्षी सर्पिषा तैल्वकेन वा||३५||",
       "transliteration": "pittaṁ vā pittagulmaṁ vā jñātvā pakvāśayasthitam|\nkālavinnirharēt sadyaḥ satiktaiḥ kṣīrabastibhiḥ||34||\npayasā vā sukhōṣṇēna satiktēna virēcayēt|\nbhiṣagagnibalāpēkṣī sarpiṣā tailvakēna vā||35||",
       "english": "If pitta or pitta-gulma is situated in colon, the physician expert in proper and timely treatment should eliminate it by giving kshira-basti mixed with bitter drugs immediately. The physician aiming to increase the digestive power should perform virechana with milk mixed with bitter drugs or with tilvaka ghrita",
-      "section": "Treatment of pitta dominant gulma"
+      "section": "Treatment of pitta dominant gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "36",
@@ -318,7 +348,8 @@
       "sanskrit": "तृष्णाज्वरपरीदाहशूलस्वेदाग्निमार्दवे|\nगुल्मिनामरुचौ चापि रक्तमेवावसेचयेत्||३६||",
       "transliteration": "tr̥ṣṇājvaraparīdāhaśūlasvēdāgnimārdavē|\ngulmināmarucau cāpi raktamēvāvasēcayēt||36||",
       "english": "The patient of pitta-gulma if having thirst, fever, burning sensation, pain, perspiration, impaired digestion and anorexia is treated with bloodletting",
-      "section": "Blood-letting in pitta dominant gulma"
+      "section": "Blood-letting in pitta dominant gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "37",
@@ -328,7 +359,8 @@
       "sanskrit": "छिन्नमूला विदह्यन्ते न गुल्मा यान्ति च क्षयम्|\nरक्तं हि व्यम्लतां याति, तच्च नास्ति न चास्ति रुक्||३७||",
       "transliteration": "chinnamūlā vidahyantē na gulmā yānti ca kṣayam|\nraktaṁ hi vyamlatāṁ yāti, tacca nāsti na cāsti ruk||37||",
       "english": "Provoked rakta is responsible for inflammation (vidaha) which is removed by bloodletting; thus when root-cause is removed then there will be no inflammation resulting in vanishing of swelling and pain",
-      "section": "Blood-letting in pitta dominant gulma"
+      "section": "Blood-letting in pitta dominant gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "38",
@@ -338,7 +370,8 @@
       "sanskrit": "हृतदोषं परिम्लानं जाङ्गलैस्तर्पितं रसैः|\nसमाश्वस्तं सशेषार्तिं सर्पिरभ्यासयेत् पुनः||३८||",
       "transliteration": "hr̥tadōṣaṁ parimlānaṁ jāṅgalaistarpitaṁ rasaiḥ|\nsamāśvastaṁ saśēṣārtiṁ sarpirabhyāsayēt punaḥ||38||",
       "english": "The patient may become weak due to elimination of vitiated blood; hence he should be nourished by the diet comprising of meat soup of wild animals and comforted. To pacify the remaining complaints, he should be prescribed the medicated ghee again",
-      "section": "Diet after blood-letting"
+      "section": "Diet after blood-letting",
+      "verse_inferred": false
     },
     {
       "shloka_number": "39",
@@ -348,7 +381,8 @@
       "sanskrit": "रक्तपित्तातिवृद्धत्वात् क्रियामनुपलभ्य च|\nयदि गुल्मो विदह्येत शस्त्रं तत्र भिषग्जितम्||३९||",
       "transliteration": "raktapittātivr̥ddhatvāt kriyāmanupalabhya ca|\nyadi gulmō vidahyēta śastraṁ tatra bhiṣagjitam||39||",
       "english": "In case of excessive increase of pitta and rakta or due to unavailability of proper treatment, if suppuration occurs then surgery should be performed by the surgeon",
-      "section": "Diet after blood-letting"
+      "section": "Diet after blood-letting",
+      "verse_inferred": false
     },
     {
       "shloka_number": "40",
@@ -358,7 +392,8 @@
       "sanskrit": "गुरुः कठिनसंस्थानो गूढमांसान्तराश्रयः|\nअविवर्णः स्थिरश्चैव ह्यपक्वो गुल्म उच्यते||४०||",
       "transliteration": "guruḥ kaṭhinasaṁsthānō gūḍhamāṁsāntarāśrayaḥ|\navivarṇaḥ sthiraścaiva hyapakvō gulma ucyatē||40||",
       "english": "Immovable lump of gulma which is deeply situated under the flesh and hard and heavy to palpate and whose color remains unchanged is considered as apakva i.e. non-suppurative",
-      "section": "Apakva gulma (intial non-suppurative stage)"
+      "section": "Apakva gulma (intial non-suppurative stage)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "41",
@@ -368,7 +403,8 @@
       "sanskrit": "दाहशूलार्तिसङ्क्षोभस्वप्ननाशारतिज्वरैः|\nविदह्यमानं जानीयाद्गुल्मं तमुपनाहयेत्||४१||",
       "transliteration": "dāhaśūlārtisaṅkṣōbhasvapnanāśāratijvaraiḥ|\nvidahyamānaṁ jānīyādgulmaṁ tamupanāhayēt||41||",
       "english": "The gulma with symptoms of burning sensation, much pain, very much irritation and discomfort, loss of sleep and fever indicates that it is about to suppurate. In this condition upanaha (poultice) is indicated.",
-      "section": "Symptoms of suppurating (vidahamana) gulma"
+      "section": "Symptoms of suppurating (vidahamana) gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "42-43",
@@ -378,7 +414,8 @@
       "sanskrit": "विदाहलक्षणे गुल्मे बहिस्तुङ्गे समुन्नते|\nश्यावे सरक्तपर्यन्ते संस्पर्शे बस्तिसन्निभे||४२||\nनिपीडितोन्नते स्तब्धे सुप्ते तत्पार्श्वपीडनात्|\nतत्रैव पिण्डिते शूले सम्पक्वं गुल्ममादिशेत्||४३||",
       "transliteration": "vidāhalakṣaṇē gulmē bahistuṅgē samunnatē|\nśyāvē saraktaparyantē saṁsparśē bastisannibhē||42||\nnipīḍitōnnatē stabdhē suptē tatpārśvapīḍanāt|\ntatraiva piṇḍitē śūlē sampakvaṁ gulmamādiśēt||43||",
       "english": "If gulma protrudes pointing toward outside and skin over the lesion becomes stiff and numb and its color changes to dusky with red margins. On palpation, the lump resembles as bladder filled with water, pitting on pressure, but on pressing from side the mass becomes tense with mild pain, otherwise it feels compressed mass with acute pain; all these signs and symptoms indicate that the gulma has suppurated",
-      "section": "Symptoms of suppurated gulma"
+      "section": "Symptoms of suppurated gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "44",
@@ -388,7 +425,8 @@
       "sanskrit": "तत्र धान्वन्तरीयाणामधिकारः क्रियाविधौ|\nवैद्यानां कृतयोग्यानां व्यधशोधनरोपणे||४४||",
       "transliteration": "tatra dhānvantarīyāṇāmadhikāraḥ kriyāvidhau|\nvaidyānāṁ kr̥tayōgyānāṁ vyadhaśōdhanarōpaṇē||44||",
       "english": "The suppurated gulma requires surgical intervention such as incision, cleansing and healing therefore it should be treated by a surgeon",
-      "section": "Symptoms of suppurated gulma"
+      "section": "Symptoms of suppurated gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "45",
@@ -398,167 +436,184 @@
       "sanskrit": "अन्तर्भागस्य चाप्येतत् पच्यमानस्य लक्षणम्|\nहृत्क्रोडशूनताऽन्तःस्थे बहिःस्थे पार्श्वनिर्गतिः||४५||",
       "transliteration": "antarbhāgasya cāpyētat pacyamānasya lakṣaṇam|\nhr̥tkrōḍaśūnatā'ntaḥsthē bahiḥsthē pārśvanirgatiḥ||45||",
       "english": "The above mentioned symptoms also occur in suppurating (pachyamana) internal gulma. Only difference is that in the internal gulma there is swelling in cardiac region of the abdomen while exterior gulma protrudes towards sides of abdomen",
-      "section": "Symptoms of suppurated gulma"
+      "section": "Symptoms of suppurated gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "46",
       "verse_start": 46,
       "verse_end": 46,
       "verse_part": null,
-      "sanskrit": "पक्वः स्रोतांसि सङ्क्लेद्य व्रजत्यूर्ध्वमधोऽपि वा|\nस्वयम्प्रवृत्तं तं दोषमुपेक्षेत हिताशनैः ||४६||",
-      "transliteration": "pakvaḥ srōtāṁsi saṅklēdya vrajatyūrdhvamadhō'pi vā|\nsvayampravr̥ttaṁ taṁ dōṣamupēkṣēta hitāśanaiḥ ||46||",
+      "sanskrit": "पक्वः स्रोतांसि सङ्क्लेद्य व्रजत्यूर्ध्वमधोऽपि वा|\nस्वयम्प्रवृत्तं तं दोषमुपेक्षेत हिताशनैः ||४६||\nदशाहं द्वादशाहं वा रक्षन् भिषगुपद्रवान्|",
+      "transliteration": "pakvaḥ srōtāṁsi saṅklēdya vrajatyūrdhvamadhō'pi vā|\nsvayampravr̥ttaṁ taṁ dōṣamupēkṣēta hitāśanaiḥ ||46||\ndaśāhaṁ dvādaśāhaṁ vā rakṣan bhiṣagupadravān|",
       "english": "Suppurated gulma on softening of the passage discharges the pus upwards or downwards. In case of gulma starts discharging at its own then the physician should wait and watch for ten or twelve days while taking care that no complication occurs",
-      "section": "Management of pus discharging gulma"
+      "section": "Management of pus discharging gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "48",
       "verse_start": 48,
       "verse_end": 48,
       "verse_part": null,
-      "sanskrit": "शीतलैर्गुरुभिः स्निग्धैर्गुल्मे जाते कफात्मके||४८||",
-      "transliteration": "śītalairgurubhiḥ snigdhairgulmē jātē kaphātmakē||48||",
+      "sanskrit": "अत ऊर्ध्वं हितं पानं सर्पिषः सविशोधनम्||४७||\nशुद्धस्य तिक्तं सक्षौद्रं प्रयोगे सर्पिरिष्यते|४८|",
+      "transliteration": "ata ūrdhvaṁ hitaṁ pānaṁ sarpiṣaḥ saviśōdhanam||47||\nśuddhasya tiktaṁ sakṣaudraṁ prayōgē sarpiriṣyatē|48|",
       "english": "Oral administration of ghee with cleansing of the discharging ulcer with shodhana drugs are beneficial. After the cleansing, medicated ghee prepared with bitter drugs should be given with honey",
-      "section": "Management of pus discharging gulma"
+      "section": "Management of pus discharging gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "48",
       "verse_start": 48,
       "verse_end": 48,
       "verse_part": null,
-      "sanskrit": "शीतलैर्गुरुभिः स्निग्धैर्गुल्मे जाते कफात्मके||४८||",
-      "transliteration": "śītalairgurubhiḥ snigdhairgulmē jātē kaphātmakē||48||",
+      "sanskrit": "शीतलैर्गुरुभिः स्निग्धैर्गुल्मे जाते कफात्मके||४८||\nअवम्यस्याल्पकायाग्नेः कुर्याल्लङ्घनमादितः|",
+      "transliteration": "śītalairgurubhiḥ snigdhairgulmē jātē kaphātmakē||48||\navamyasyālpakāyāgnēḥ kuryāllaṅghanamāditaḥ|",
       "english": "Kapha-gulma if caused by indulgence in cold, heavy and unctuous diet and in those not eligible for vamana, langhana (depletion) therapy should be prescribed in the beginning.",
-      "section": "Indications of langhana"
+      "section": "Indications of langhana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "49",
       "verse_start": 49,
       "verse_end": 49,
       "verse_part": null,
-      "sanskrit": "मन्दोऽग्निर्वेदना मन्दा गुरुस्तिमितकोष्ठता||४९||",
-      "transliteration": "mandō'gnirvēdanā mandā gurustimitakōṣṭhatā||49||",
+      "sanskrit": "मन्दोऽग्निर्वेदना मन्दा गुरुस्तिमितकोष्ठता||४९||\nसोत्क्लेशा चारुचिर्यस्य स गुल्मी वमनोपगः|",
+      "transliteration": "mandō'gnirvēdanā mandā gurustimitakōṣṭhatā||49||\nsōtklēśā cāruciryasya sa gulmī vamanōpagaḥ|",
       "english": "Vamana is indicated in a patient of gulma who is having low digestion, anorexia, nausea and mild pain, heaviness and stiffness in abdomen",
-      "section": "Indications of vamana"
+      "section": "Indications of vamana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "50",
       "verse_start": 50,
       "verse_end": 50,
       "verse_part": null,
-      "sanskrit": "उष्णैरेवोपचर्यश्च कृते वमनलङ्घने||५०||",
-      "transliteration": "uṣṇairēvōpacaryaśca kr̥tē vamanalaṅghanē||50||",
+      "sanskrit": "उष्णैरेवोपचर्यश्च कृते वमनलङ्घने||५०||\nयोज्यश्चाहारसंसर्गो भेषजैः कटुतिक्तकैः|",
+      "transliteration": "uṣṇairēvōpacaryaśca kr̥tē vamanalaṅghanē||50||\nyōjyaścāhārasaṁsargō bhēṣajaiḥ kaṭutiktakaiḥ|",
       "english": "After the treatment with vamana and langhana, the patient should be given hot (ushna) therapy and food mixed with pungent and bitter substances",
-      "section": "Indications of vamana"
+      "section": "Indications of vamana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "51",
       "verse_start": 51,
       "verse_end": 51,
       "verse_part": null,
-      "sanskrit": "सानाहं सविबन्धं च गुल्मं कठिनमुन्नतम्||५१||",
-      "transliteration": "sānāhaṁ savibandhaṁ ca gulmaṁ kaṭhinamunnatam||51||",
+      "sanskrit": "सानाहं सविबन्धं च गुल्मं कठिनमुन्नतम्||५१||\nदृष्ट्वाऽऽदौ स्वेदयेद्युक्त्या स्विन्नं च विलयेद्भिषक्|",
+      "transliteration": "sānāhaṁ savibandhaṁ ca gulmaṁ kaṭhinamunnatam||51||\ndr̥ṣṭvādau svēdayēdyuktyā svinnaṁ ca vilayēdbhiṣak|",
       "english": "If the gulma is hard and protruded accompanied with constipation and distension of abdomen then physician should give sudation locally to dissolve it",
-      "section": "Indications of vamana"
+      "section": "Indications of vamana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "52",
       "verse_start": 52,
       "verse_end": 52,
       "verse_part": null,
-      "sanskrit": "लङ्घनोल्लेखने स्वेदे कृतेऽग्नौ सम्प्रधुक्षिते||५२||",
-      "transliteration": "laṅghanōllēkhanē svēdē kr̥tē'gnau sampradhukṣitē||52||",
+      "sanskrit": "लङ्घनोल्लेखने स्वेदे कृतेऽग्नौ सम्प्रधुक्षिते||५२||\nकफगुल्मी पिबेत् काले सक्षारकटुकं घृतम्|",
+      "transliteration": "laṅghanōllēkhanē svēdē kr̥tē'gnau sampradhukṣitē||52||\nkaphagulmī pibēt kālē sakṣārakaṭukaṁ ghr̥tam|",
       "english": "After performing langhana, vamana and swedana therapies when digestion is improved, the patient of kapha gulma should be given ghee prepared with bitter substances and kshara (alkali preparation) at the proper time",
-      "section": "Indications of vamana"
+      "section": "Indications of vamana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "53",
       "verse_start": 53,
       "verse_end": 53,
       "verse_part": null,
-      "sanskrit": "स्थानादपसृतं ज्ञात्वा कफगुल्मं विरेचनैः||५३||",
-      "transliteration": "sthānādapasr̥taṁ jñātvā kaphagulmaṁ virēcanaiḥ||53||",
+      "sanskrit": "स्थानादपसृतं ज्ञात्वा कफगुल्मं विरेचनैः||५३||\nसस्नेहैर्बस्तिभिर्वाऽपि शोधयेद्दाशमूलिकैः|",
+      "transliteration": "sthānādapasr̥taṁ jñātvā kaphagulmaṁ virēcanaiḥ||53||\nsasnēhairbastibhirvā'pi śōdhayēddāśamūlikaiḥ|",
       "english": "By the above treatments when kapha gulma dislodges from its place, the patient should be given virechana for purification. Anuvasana basti with oil prepared with dashamula drugs can also be given for this purpose",
-      "section": "Indications of vamana"
+      "section": "Indications of vamana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "54",
       "verse_start": 54,
       "verse_end": 54,
       "verse_part": null,
-      "sanskrit": "मन्देऽग्नावनिले मूढे ज्ञात्वा सस्नेहमाशयम्||५४||",
-      "transliteration": "mandē'gnāvanilē mūḍhē jñātvā sasnēhamāśayam||54||",
+      "sanskrit": "मन्देऽग्नावनिले मूढे ज्ञात्वा सस्नेहमाशयम्||५४||\nगुटिकाचूर्णनिर्यूहाः प्रयोज्याः कफगुल्मिनाम्|",
+      "transliteration": "mandē'gnāvanilē mūḍhē jñātvā sasnēhamāśayam||54||\nguṭikācūrṇaniryūhāḥ prayōjyāḥ kaphagulminām|",
       "english": "In the condition when digestion is low and dysfunction of vata, after proper oleation of the affected site (ashaya), the drugs in the form of pills, powder or decoction are administered to the patient of kapha gulma",
-      "section": "Indications of vamana"
+      "section": "Indications of vamana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "55",
       "verse_start": 55,
       "verse_end": 55,
       "verse_part": null,
-      "sanskrit": "कृतमूलं महावास्तुं कठिनं स्तिमितं गुरुम्||५५||",
-      "transliteration": "kr̥tamūlaṁ mahāvāstuṁ kaṭhinaṁ stimitaṁ gurum||55||",
+      "sanskrit": "कृतमूलं महावास्तुं कठिनं स्तिमितं गुरुम्||५५||\nजयेत्कफकृतं गुल्मं क्षारारिष्टाग्निकर्मभिः||",
+      "transliteration": "kr̥tamūlaṁ mahāvāstuṁ kaṭhinaṁ stimitaṁ gurum||55||\njayētkaphakr̥taṁ gulmaṁ kṣārāriṣṭāgnikarmabhiḥ||",
       "english": "If kapha-gulma has a deep root and is large in size, hard in consistency and heavy, then the patient should be treated with alkali preparation-kshara, arishta and agni karma (cauterization)",
-      "section": "Indications of vamana"
+      "section": "Indications of vamana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "56-57",
       "verse_start": 56,
       "verse_end": 57,
       "verse_part": null,
-      "sanskrit": "दोषप्रकृतिगुल्मर्तुयोगं बुद्ध्वा कफोल्बणे||५६||\nबलदोषप्रमाणज्ञः क्षारं गुल्मे प्रयोजयेत्|\nएकान्तरं द्व्यन्तरं वा त्र्यहं विश्रम्य वा पुनः||५७||",
-      "transliteration": "dōṣaprakr̥tigulmartuyōgaṁ buddhvā kaphōlbaṇē||56||\nbaladōṣapramāṇajñaḥ kṣāraṁ gulmē prayōjayēt|\nēkāntaraṁ dvyantaraṁ vā tryahaṁ viśramya vā punaḥ||57||",
+      "sanskrit": "दोषप्रकृतिगुल्मर्तुयोगं बुद्ध्वा कफोल्बणे||५६||\nबलदोषप्रमाणज्ञः क्षारं गुल्मे प्रयोजयेत्|\nएकान्तरं द्व्यन्तरं वा त्र्यहं विश्रम्य वा पुनः||५७||\nशरीरबलदोषाणां वृद्धिक्षपणकोविदः|",
+      "transliteration": "dōṣaprakr̥tigulmartuyōgaṁ buddhvā kaphōlbaṇē||56||\nbaladōṣapramāṇajñaḥ kṣāraṁ gulmē prayōjayēt|\nēkāntaraṁ dvyantaraṁ vā tryahaṁ viśramya vā punaḥ||57||\nśarīrabaladōṣāṇāṁ vr̥ddhikṣapaṇakōvidaḥ|",
       "english": "A physician expert in assessing the degree of strength of patient as well as of dosha should prescribe alkali preparation-kshara to the patient of kapha gulma by considering its dosha and nature as well as prevailing season. The expert physician should use kshara treatment on alternate day or at the interval of two or three days depending on the increase or decrease in the strength of the body and dosha",
-      "section": "Indications of vamana"
+      "section": "Indications of vamana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "58",
       "verse_start": 58,
       "verse_end": 58,
       "verse_part": null,
-      "sanskrit": "श्लेष्माणं मधुरं स्निग्धं मांसक्षीरघृताशिनः||५८||",
-      "transliteration": "ślēṣmāṇaṁ madhuraṁ snigdhaṁ māṁsakṣīraghr̥tāśinaḥ| |58||\nchittvā chittvāśayāt kṣāraḥ kṣaratvāta kṣārayatyadhaḥ|\nshleShmANaM madhuraM snigdhaM mAMsakShIraghRutAshinaH||58||",
+      "sanskrit": "श्लेष्माणं मधुरं स्निग्धं मांसक्षीरघृताशिनः||५८||\nछित्त्वा छित्त्वाऽऽशयात् क्षारः क्षरत्वात क्षारयत्यधः|",
+      "transliteration": "ślēṣmāṇaṁ madhuraṁ snigdhaṁ māṁsakṣīraghr̥tāśinaḥ| |58||\nchittvā chittvāśayāt kṣāraḥ kṣaratvāta kṣārayatyadhaḥ|",
       "english": "Kapha is sweet and unctuous, so it is increased by indulging in the diet comprising of excessive meat, milk and ghee. Alkali preparation-kshara has an action of erosion (ksharana) due to which it erodes the gulma and tickles it down from its habitat",
-      "section": "Indications of vamana"
+      "section": "Indications of vamana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "59",
       "verse_start": 59,
       "verse_end": 59,
       "verse_part": null,
-      "sanskrit": "मन्देऽग्नावरुचौ सात्म्ये मद्ये सस्नेहमश्नताम्||५९||",
-      "transliteration": "mandē'gnāvarucau sātmyē madyē sasnēhamaśnatām||59||",
+      "sanskrit": "मन्देऽग्नावरुचौ सात्म्ये मद्ये सस्नेहमश्नताम्||५९||\nप्रयोज्या मार्गशुद्ध्यर्थमरिष्टाः कफगुल्मिनाम्||",
+      "transliteration": "mandē'gnāvarucau sātmyē madyē sasnēhamaśnatām||59||\nprayōjyā mārgaśuddhyarthamariṣṭāḥ kaphagulminām||",
       "english": "The diminution in digestion and loss of appetite occur in a patient of kapha gulma due to excessive indulgence in unctuous diet, therefore for the purification of the channels medicated fermented preparation-arishta should be given provided the patient is habituated of taking alcohol",
-      "section": "Indications of vamana"
+      "section": "Indications of vamana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "61",
       "verse_start": 61,
       "verse_end": 61,
       "verse_part": null,
-      "sanskrit": "बस्तिभिर्गुटिकाचूर्णक्षारारिष्टगणैरपि|\nश्लैष्मिकः कृतमूलत्वाद्यस्य गुल्मो न शाम्यति||६१||",
-      "transliteration": "bastibhirguṭikācūrṇakṣārāriṣṭagaṇairapi|\nślaiṣmikaḥ kr̥tamūlatvādyasya gulmō na śāmyati||61||",
+      "sanskrit": "लङ्घनोल्लेखनैः स्वेदैः सर्पिःपानैर्विरेचनैः||६०||\nबस्तिभिर्गुटिकाचूर्णक्षारारिष्टगणैरपि|\nश्लैष्मिकः कृतमूलत्वाद्यस्य गुल्मो न शाम्यति||६१||\nतस्य दाहो हृते रक्ते शरलोहादिभिर्हितः|",
+      "transliteration": "laṅghanōllēkhanaiḥ svēdaiḥ sarpiḥpānairvirēcanaiḥ||60||\nbastibhirguṭikācūrṇakṣārāriṣṭagaṇairapi|\nślaiṣmikaḥ kr̥tamūlatvādyasya gulmō na śāmyati||61||\ntasya dāhō hr̥tē raktē śaralōhādibhirhitaḥ|",
       "english": "If the kapha gulma does not subside by langhana, vamana, swedana, oral administration of medicated ghee, virechana, basti, pills, powder, kshara and arishta due to its firm root in the body, then first bloodletting should be done and then cauterization with such means as arrow head should be done",
-      "section": "Daha karma and raktamokshana in kapha gulma"
+      "section": "Daha karma and raktamokshana in kapha gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "62",
       "verse_start": 62,
       "verse_end": 62,
       "verse_part": null,
-      "sanskrit": "औष्ण्यात्तैक्ष्ण्याच्च शमयेदग्निर्गुल्मे कफानिलौ||६२||",
-      "transliteration": "auṣṇyāttaikṣṇyācca śamayēdagnirgulmē kaphānilau||62||",
+      "sanskrit": "औष्ण्यात्तैक्ष्ण्याच्च शमयेदग्निर्गुल्मे कफानिलौ||६२||\nतयोः शमाच्च सङ्घातो गुल्मस्य विनिवर्तते|",
+      "transliteration": "auṣṇyāttaikṣṇyācca śamayēdagnirgulmē kaphānilau||62||\ntayōḥ śamācca saṅghātō gulmasya vinivartatē|",
       "english": "The fire heat due to its hot and sharp properties relieves kapha and vata in gulma, which in turn leads to dissolving the mass of gulma",
-      "section": "Daha karma and raktamokshana in kapha gulma"
+      "section": "Daha karma and raktamokshana in kapha gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "63",
       "verse_start": 63,
       "verse_end": 63,
       "verse_part": null,
-      "sanskrit": "दाहे धान्वन्तरीयाणामत्रापि भिषजां बलम्||६३||",
-      "transliteration": "dāhē dhānvantarīyāṇāmatrāpi bhiṣajāṁ balam||63||",
+      "sanskrit": "दाहे धान्वन्तरीयाणामत्रापि भिषजां बलम्||६३||\nक्षारप्रयोगे भिषजां क्षारतन्त्रविदां बलम्||",
+      "transliteration": "dāhē dhānvantarīyāṇāmatrāpi bhiṣajāṁ balam||63||\nkṣāraprayōgē bhiṣajāṁ kṣāratantravidāṁ balam||",
       "english": "Cauterization comes under the purview of the surgeon and the use of kshara is the field of specialist in kshara karma",
-      "section": "Daha karma and raktamokshana in kapha gulma"
+      "section": "Daha karma and raktamokshana in kapha gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "64",
@@ -567,28 +622,42 @@
       "verse_part": null,
       "sanskrit": "व्यामिश्रदोषे व्यामिश्र एष एव क्रियाक्रमः||६४||",
       "transliteration": "vyāmiśradōṣē vyāmiśra ēṣa ēva kriyākramaḥ||64||",
-      "english": "If the gulma is due to two dosha then the mix treatment of the involved two dosha should be done\nNow the specific preparations for the cure of gulma will be described [64 ½]",
-      "section": "Daha karma and raktamokshana in kapha gulma"
+      "english": "If the gulma is due to two dosha then the mix treatment of the involved two dosha should be done",
+      "section": "Daha karma and raktamokshana in kapha gulma",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "64",
+      "verse_start": 64,
+      "verse_end": 64,
+      "verse_part": null,
+      "sanskrit": "सिद्धानतः प्रवक्ष्यामि योगान् गुल्मनिबर्हणान्|",
+      "transliteration": "siddhānataḥ pravakṣyāmi yōgān gulmanibarhaṇān|",
+      "english": "Now the specific preparations for the cure of gulma will be described",
+      "section": "Daha karma and raktamokshana in kapha gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "65",
       "verse_start": 65,
       "verse_end": 65,
       "verse_part": null,
-      "sanskrit": "त्र्यूषणत्रिफलाधान्यविडङ्गचव्यचित्रकैः||६५||",
-      "transliteration": "tryūṣaṇatriphalādhānyaviḍaṅgacavyacitrakaiḥ||65||",
+      "sanskrit": "त्र्यूषणत्रिफलाधान्यविडङ्गचव्यचित्रकैः||६५||\nकल्कीकृतैर्घृतं सिद्धं सक्षीरं वातगुल्मनुतिति त्र्यूषणादिघृतम् |",
+      "transliteration": "tryūṣaṇatriphalādhānyaviḍaṅgacavyacitrakaiḥ||65||\nkalkīkr̥tairghr̥taṁ siddhaṁ sakṣīraṁ vātagulmanutiti tryūṣaṇādighr̥tam ||",
       "english": "Ghee prepared with a paste of trayushna (dry ginger, black and long pepper), triphala, coriander, vidanga, chavya and chitraka by adding milk is known as tryushanadighritam. It is curative of vata gulma; thus described trayushanadighritam",
-      "section": "Tryushanadi-ghritam"
+      "section": "Tryushanadi-ghritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "66",
       "verse_start": 66,
       "verse_end": 66,
       "verse_part": null,
-      "sanskrit": "एत एव च कल्काः स्युः कषायः पाञ्चमूलिकः ||६६||",
-      "transliteration": "ēta ēva ca kalkāḥ syuḥ kaṣāyaḥ pāñcamūlikaḥ ||66||",
+      "sanskrit": "एत एव च कल्काः स्युः कषायः पाञ्चमूलिकः ||६६||\nद्विपञ्चमूलिको वाऽपि तद्घृतं गुल्मनुत् परमिति त्र्यूषणादिघृतमपरम्",
+      "transliteration": "ēta ēva ca kalkāḥ syuḥ kaṣāyaḥ pāñcamūlikaḥ ||66||\ndvipañcamūlikō vā'pi tadghr̥taṁ gulmanut paramiti tryūṣaṇādighr̥tamaparam ||",
       "english": "Above mentioned paste if prepared with decoction of brihat panchamula or dashamula is known as parama tryushanadighritama. It is very much effective in curing gulma; thus described parama tryushanadighritama",
-      "section": "Parama trayushanadighritam"
+      "section": "Parama trayushanadighritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "67",
@@ -598,7 +667,8 @@
       "sanskrit": "(षट्पलं वा पिबेत् सर्पिर्यदुक्तं राजयक्ष्मणि)||६७||",
       "transliteration": "(ṣaṭpalaṁ vā pibētsarpiryaduktaṁ rājayakṣmaṇi)||67||",
       "english": "(shatpalam ghrita described for the treatment of rajayakshma may also be used orally)",
-      "section": "Parama trayushanadighritam"
+      "section": "Parama trayushanadighritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "68",
@@ -608,37 +678,41 @@
       "sanskrit": "प्रसन्नया वा क्षीरार्थं सुरया दाडिमेन वा|\nदध्नः सरेण वा कार्यं घृतं मारुतगुल्मनुत्||६८||",
       "transliteration": "prasannayā vā kṣīrārthaṁ surayā dāḍimēna vā|\ndadhnaḥ sarēṇa vā kāryaṁ ghr̥taṁ mārutagulmanut||68||",
       "english": "In place of milk in above preparation of tryushanadighritam, ghrita can also be prepared with prasanna wine, sura wine, pomegranate juice or cream of yogurt (curd). It also cures vata gulma",
-      "section": "Parama trayushanadighritam"
+      "section": "Parama trayushanadighritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "69-70",
       "verse_start": 69,
       "verse_end": 70,
       "verse_part": null,
-      "sanskrit": "हिङ्गुसौवर्चलाजाजीबिडदाडिमदीप्यकैः|\nपुष्करव्योषधन्याकवेतसक्षारचित्रकैः||६९||\nशटीवचाजगन्धैलासुरसैश्च विपाचितम्|\nशूलानाहहरं सर्पिर्दध्ना चानिलगुल्मिनाम्||७०||",
-      "transliteration": "hiṅgusauvarcalājājībiḍadāḍimadīpyakaiḥ|\npuṣkaravyōṣadhanyākavētasakṣāracitrakaiḥ||69||\nṣativacājagandhailāsurasaiṣca vipācitam\nśūlānāhaharaṁ sarpirdadhnā cānilagulminām||70||",
+      "sanskrit": "हिङ्गुसौवर्चलाजाजीबिडदाडिमदीप्यकैः|\nपुष्करव्योषधन्याकवेतसक्षारचित्रकैः||६९||\nशटीवचाजगन्धैलासुरसैश्च विपाचितम्|\nशूलानाहहरं सर्पिर्दध्ना चानिलगुल्मिनाम्||७०||\nइति हिङ्गुसौवर्चलाद्यं घृतम्",
+      "transliteration": "hiṅgusauvarcalājājībiḍadāḍimadīpyakaiḥ|\npuṣkaravyōṣadhanyākavētasakṣāracitrakaiḥ||69||\nṣativacājagandhailāsurasaiṣca vipācitam\nśūlānāhaharaṁ sarpirdadhnā cānilagulminām||70||\niti hiṅgusauvarcalādyaṁ ghr̥tam",
       "english": "A ghrita prepared with paste of asafoetida, rock salt, cumin, Vit-salt, pomegranate, ajwan, pushkaramula, trikatu, coriander, vetas, yavakshara, chitraka, shati, vacha, ajagandha, cardamom and holy basil by adding curd/yogurt is known as hingusauvarchaladyam ghritam. It cures vata gulma, acute pain and distension of abdomen due to retention of gases (anaha). Thus hiṅgusauvarchaladyam ghritam is described",
-      "section": "Hingusauvarchaladya ghrita"
+      "section": "Hingusauvarchaladya ghrita",
+      "verse_inferred": false
     },
     {
       "shloka_number": "71-73",
       "verse_start": 71,
       "verse_end": 73,
       "verse_part": null,
-      "sanskrit": "हपुषाव्योषपृथ्वीकाचव्यचित्रकसैन्धवैः|\nसाजाजीपिप्पलीमूलदीप्यकैर्विपचेद्घृतम्||७१||\nसकोलमूलकरसं सक्षीरदधिदाडिमम्|\nतत् परं वातगुल्मघ्नं शूलानाहविमोक्षणम्||७२||\nयोन्यर्शोग्रहणीदोषश्वासकासारुचिज्वरान्|\nबस्तिहृत्पार्श्वशूलं च घृतमेतद्व्यपोहति||७३||",
-      "transliteration": "hapuṣāvyōṣapr̥thvīkācavyacitrakasaindhavaiḥ|\nsājājīpippalīmūladīpyakairvipacēdghr̥tam||71||\nsakōlamūlakarasaṁ sakṣīradadhidāḍimam|\ntat paraṁ vātagulmaghnaṁ śūlānāhavimōkṣaṇam||72||\nyōnyarśōgrahaṇīdōṣaśvāsakāsārucijvarān|\nbastihr̥tpārśvaśūlaṁ ca ghr̥tamētadvyapōhati||73||",
+      "sanskrit": "हपुषाव्योषपृथ्वीकाचव्यचित्रकसैन्धवैः|\nसाजाजीपिप्पलीमूलदीप्यकैर्विपचेद्घृतम्||७१||\nसकोलमूलकरसं सक्षीरदधिदाडिमम्|\nतत् परं वातगुल्मघ्नं शूलानाहविमोक्षणम्||७२||\nयोन्यर्शोग्रहणीदोषश्वासकासारुचिज्वरान्|\nबस्तिहृत्पार्श्वशूलं च घृतमेतद्व्यपोहति||७३||\nइति हपुषाद्यं घृतम्",
+      "transliteration": "hapuṣāvyōṣapr̥thvīkācavyacitrakasaindhavaiḥ|\nsājājīpippalīmūladīpyakairvipacēdghr̥tam||71||\nsakōlamūlakarasaṁ sakṣīradadhidāḍimam|\ntat paraṁ vātagulmaghnaṁ śūlānāhavimōkṣaṇam||72||\nyōnyarśōgrahaṇīdōṣaśvāsakāsārucijvarān|\nbastihr̥tpārśvaśūlaṁ ca ghr̥tamētadvyapōhati||73||\niti hapuṣādyaṁ ghr̥tam",
       "english": "Ghee prepared with a paste of hapusha, trikatu, cardamom, chavya, chitraka, rock salt, cumin, root of long pepper and ajwain along with juice of jujubes, radish and pomegranate, by adding milk and curd is known as hapushadyam ghritam. It is best drug to cure vata gulma, abdominal pain and distension of abdomen. It also provides relief in gynecological disorders, piles, grahani (assimilation disorders), dyspnea, cough, anorexia, fever and pain in hypogastric, epigastric and flanks regions of the abdomen. Thus, hapushadyam ghritam is described",
-      "section": "Hapushadya ghritam"
+      "section": "Hapushadya ghritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "74-75",
       "verse_start": 74,
       "verse_end": 75,
       "verse_part": null,
-      "sanskrit": "पिप्पल्या पिचुरध्यर्धो दाडिमाद्द्विपलं पलम्|\nधान्यात्पञ्च घृताच्छुण्ठ्याः कर्षः क्षीरं चतुर्गुणम्||७४||",
-      "transliteration": "iti pippalyādyaṁ ghr̥tam\npippalyA picuradhyardho dADimAddvipalaM palam|\ndhAnyAtpa~jca ghRutAcchuNThyAH karShaH kShIraM caturguNam||74||",
+      "sanskrit": "पिप्पल्या पिचुरध्यर्धो दाडिमाद्द्विपलं पलम्|\nधान्यात्पञ्च घृताच्छुण्ठ्याः कर्षः क्षीरं चतुर्गुणम्||७४||\nसिद्धमेतैर्घृतं सद्यो वातगुल्मं व्यपोहति|\nयोनिशूलं शिरःशूलमर्शांसि विषमज्वरम्||७ ५||\nइति पिप्पल्याद्यं घृतम्",
+      "transliteration": "pippalyā picuradhyardhō dāḍimāddvipalaṁ palam|\ndhānyātpañca ghr̥tācchuṇṭhyāḥ karṣaḥ kṣīraṁ caturguṇam||74||\nsiddhamētairghr̥taṁ sadyō vātagulmaṁ vyapōhati|\nyōniśūlaṁ śiraḥśūlamarśāṁsi viṣamajvaram||75||\niti pippalyādyaṁ ghr̥tam",
       "english": "Ghee prepared with paste of one and half part of long pepper, eight parts of pomegranate seeds, four parts of coriander and one part of dry ginger in 20 parts of ghee and 80 parts of milk is known as pippalyadyam ghritam. It provides quick relief in vata gulma, pain in vagina, headache, piles and irregular fever. Thus pippalyadyam ghritam is described",
-      "section": "Pippalyadyam ghritam"
+      "section": "Pippalyadyam ghritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "76",
@@ -648,7 +722,8 @@
       "sanskrit": "घृतानामौषधगणा य एते परिकीर्तिताः|\nते चूर्णयोगा वर्त्यस्ताः कषायास्ते च गुल्मिनाम्||७६||",
       "transliteration": "ghr̥tānāmauṣadhagaṇā ya ētē parikīrtitāḥ|\ntē cūrṇayōgā vartyastāḥ kaṣāyāstē ca gulminām||76||",
       "english": "The drugs mentioned in the above ghrita preparations may also be used in form of powders, suppositories or decoctions for the treatment of gulma",
-      "section": "Pippalyadyam ghritam"
+      "section": "Pippalyadyam ghritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "77",
@@ -658,7 +733,8 @@
       "sanskrit": "कोलदाडिमघर्माम्बुसुरामण्डाम्लकाञ्जिकैः|\nशूलानाहहरी पेया बीजपूररसेन वा||७७||",
       "transliteration": "kōladāḍimagharmāmbusurāmaṇḍāmlakāñjikaiḥ|\nśūlānāhaharī pēyā bījapūrarasēna vā||77||",
       "english": "The liquid gruel prepared from jujube, pomegranate, warm water, supernatant liquid of sura(wine) (sura manda), sour kanji or citron juice relieves abdominal pain and distension of abdomen",
-      "section": "Peya (liquid gruel)"
+      "section": "Peya (liquid gruel)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "78",
@@ -667,18 +743,20 @@
       "verse_part": null,
       "sanskrit": "चूर्णानि मातुलुङ्गस्य भावितानि रसेन वा|\nकुर्याद्वर्तीः सगुटिका गुल्मानाहार्तिशान्तये||७८||",
       "transliteration": "cūrṇāni mātuluṅgasya bhāvitāni rasēna vā|\nkuryādvartīḥ saguṭikā gulmānāhārtiśāntayē||78||",
-      "english": "Or prepare the suppositories and pills by impregnating the powders of the above drugs in the juice of pomelo (matulunga) and use them for providing relief in gulma, distension of abdomen and discomfort\nMake fine powder of equal parts of asafoetida, trikatu, patha, hapusha, haritaki, shati, ajamoda, ajagandha, tintidika, amlavetas, pomegranate, pushkaramula, coriander, cumin, chitraka, vacha, two types of kshara, two types of salt and chavya. It is known as hingvadichurnam.\nThis powder is to be given with food and drinks or it may be taken before meal as drink mixed with wine or hot water. This has no harmful effect.\nIt is useful in vata-kapha gulma, pain in hypogastric, epigastric and hypochondric regions of the abdomen, distension of abdomen, dysuria, pain in anus and vagina, assimilation disorders, piles, spleen disorders, anemia, anorexia, tightness of chest, hiccup, cough, dyspnoea and sore-throat.",
-      "section": "Peya (liquid gruel)"
+      "english": "Or prepare the suppositories and pills by impregnating the powders of the above drugs in the juice of pomelo (matulunga) and use them for providing relief in gulma, distension of abdomen and discomfort",
+      "section": "Peya (liquid gruel)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "79-84",
       "verse_start": 79,
       "verse_end": 84,
       "verse_part": null,
-      "sanskrit": "हिङ्गु त्रिकटुकं पाठां हपुषामभयां शटीम्|\nअजमोदाजगन्धे च तिन्तिडीकाम्लवेतसौ||७९||\nदाडिमं पुष्करं धान्यमजाजीं चित्रकं वचाम्|\nद्वौ क्षारौ लवणे द्वे च चव्यं चैकत्र चूर्णयेत्||८०||\nचूर्णमेतत् प्रयोक्तव्यमन्नपानेष्वनत्ययम्|\nप्राग्भक्तमथवा पेयं मद्येनोष्णोदकेन वा||८१||\nपार्श्वहृद्बस्तिशूलेषु गुल्मे वातकफात्मके|\nआनाहे मूत्रकृच्छ्रे च शूले च गुदयोनिजे ||८२||\nग्रहण्यर्शोविकारेषु प्लीह्नि पाण्ड्वामयेऽरुचौ|\nउरोविबन्धे हिक्कायां कासे श्वासे गलग्रहे||८३||\nभावितं मातुलुङ्गस्य चूर्णमेतद्रसेन वा|\nबहुशो गुटिकाः कार्याः कार्मुकाः स्युस्ततोऽधिकम्||८४||",
-      "transliteration": "hiṅgu trikaṭukaṁ pāṭhāṁ hapuṣāmabhayāṁ śaṭīm|\najamōdājagandhē ca tintiḍīkāmlavētasau||79||\ndāḍimaṁ puṣkaraṁ dhānyamajājīṁ citrakaṁ vacām|\ndvau kṣārau lavaṇē dvē ca cavyaṁ caikatra cūrṇayēt||80||\ncūrṇamētat prayōktavyamannapānēṣvanatyayam|\nprāgbhaktamathavā pēyaṁ madyēnōṣṇōdakēna vā||81||\npārśvahr̥dbastiśūlēṣu gulmē vātakaphātmakē|\nānāhē mūtrakr̥cchrē ca śūlē ca gudayōnijē ||82||\ngrahaṇyarśōvikārēṣu plīhni pāṇḍvāmayē'rucau|\nurōvibandhē hikkāyāṁ kāsē śvāsē galagrahē||83||\nbhāvitaṁ mātuluṅgasya cūrṇamētadrasēna vā|\nbahuśō guṭikāḥ kāryāḥ kārmukāḥ syustatō'dhikam||84||",
-      "english": "The pills may also be prepared by repeatedly impregnating the above mentioned powders in juice of citron, which is more effective than administration of the simple powders. Thus hingvadichurnam and gutika have been described",
-      "section": "Hingvadi churna and gutika"
+      "sanskrit": "हिङ्गु त्रिकटुकं पाठां हपुषामभयां शटीम्|\nअजमोदाजगन्धे च तिन्तिडीकाम्लवेतसौ||७९||\nदाडिमं पुष्करं धान्यमजाजीं चित्रकं वचाम्|\nद्वौ क्षारौ लवणे द्वे च चव्यं चैकत्र चूर्णयेत्||८०||\nचूर्णमेतत् प्रयोक्तव्यमन्नपानेष्वनत्ययम्|\nप्राग्भक्तमथवा पेयं मद्येनोष्णोदकेन वा||८१||\nपार्श्वहृद्बस्तिशूलेषु गुल्मे वातकफात्मके|\nआनाहे मूत्रकृच्छ्रे च शूले च गुदयोनिजे ||८२||\nग्रहण्यर्शोविकारेषु प्लीह्नि पाण्ड्वामयेऽरुचौ|\nउरोविबन्धे हिक्कायां कासे श्वासे गलग्रहे||८३||\nभावितं मातुलुङ्गस्य चूर्णमेतद्रसेन वा|\nबहुशो गुटिकाः कार्याः कार्मुकाः स्युस्ततोऽधिकम्||८४||\nइति हिङ्ग्वादिचूर्णं गुटिका च |",
+      "transliteration": "hiṅgu trikaṭukaṁ pāṭhāṁ hapuṣāmabhayāṁ śaṭīm|\najamōdājagandhē ca tintiḍīkāmlavētasau||79||\ndāḍimaṁ puṣkaraṁ dhānyamajājīṁ citrakaṁ vacām|\ndvau kṣārau lavaṇē dvē ca cavyaṁ caikatra cūrṇayēt||80||\ncūrṇamētat prayōktavyamannapānēṣvanatyayam|\nprāgbhaktamathavā pēyaṁ madyēnōṣṇōdakēna vā||81||\npārśvahr̥dbastiśūlēṣu gulmē vātakaphātmakē|\nānāhē mūtrakr̥cchrē ca śūlē ca gudayōnijē ||82||\ngrahaṇyarśōvikārēṣu plīhni pāṇḍvāmayē'rucau|\nurōvibandhē hikkāyāṁ kāsē śvāsē galagrahē||83||\nbhāvitaṁ mātuluṅgasya cūrṇamētadrasēna vā|\nbahuśō guṭikāḥ kāryāḥ kārmukāḥ syustatō'dhikam||84||\niti hiṅgvādicūrṇaṁ guṭikā ca |",
+      "english": "Make fine powder of equal parts of asafoetida, trikatu, patha, hapusha, haritaki, shati, ajamoda, ajagandha, tintidika, amlavetas, pomegranate, pushkaramula, coriander, cumin, chitraka, vacha, two types of kshara, two types of salt and chavya. It is known as hingvadichurnam.\nThis powder is to be given with food and drinks or it may be taken before meal as drink mixed with wine or hot water. This has no harmful effect.\nIt is useful in vata-kapha gulma, pain in hypogastric, epigastric and hypochondric regions of the abdomen, distension of abdomen, dysuria, pain in anus and vagina, assimilation disorders, piles, spleen disorders, anemia, anorexia, tightness of chest, hiccup, cough, dyspnoea and sore-throat.\nThe pills may also be prepared by repeatedly impregnating the above mentioned powders in juice of citron, which is more effective than administration of the simple powders. Thus hingvadichurnam and gutika have been described",
+      "section": "Hingvadi churna and gutika",
+      "verse_inferred": false
     },
     {
       "shloka_number": "85",
@@ -687,8 +765,9 @@
       "verse_part": null,
       "sanskrit": "मातुलुङ्गरसो हिङ्गु दाडिमं बिडसैन्धवे|\nसुरामण्डेन पातव्यं वातगुल्मरुजापहम्||८५||",
       "transliteration": "mātuluṅgarasō hiṅgu dāḍimaṁ biḍasaindhavē|\nsurāmaṇḍēna pātavyaṁ vātagulmarujāpaham||85||",
-      "english": "Mix asafoetida, pomegranate and bid and rock salts in juice of citron and take with supernatant fluid of surā wine. It cures pain of vata gulma\nMix fine powders of shati, pushkaramula, asafoetida, amlavetasa, kshara, chitraka, coriander, ajwain (yavani), vidanga, rock-salt, vacha, chavya, pippalimula, ajagandha, pomegranate, ajaji and ajamoda. It may be used in powder form or in the form of pills made of size of jujube by impregnating these powders in juice of citron or vinegar of honey by rubbing well.",
-      "section": "Hingvadi churna and gutika"
+      "english": "Mix asafoetida, pomegranate and bid and rock salts in juice of citron and take with supernatant fluid of surā wine. It cures pain of vata gulma",
+      "section": "Hingvadi churna and gutika",
+      "verse_inferred": false
     },
     {
       "shloka_number": "86-90",
@@ -697,18 +776,20 @@
       "verse_part": null,
       "sanskrit": "शटीपुष्करहिङ्ग्वम्लवेतसक्षारचित्रकान्|\nधान्यकं च यवानीं च विडङ्गं सैन्धवं वचाम्||८६||\nसचव्यपिप्पलीमूलामजगन्धां सदाडिमाम्|\nअजाजीं चाजमोदां च चूर्णं कृत्वा प्रयोजयेत्||८७||\nरसेन मातुलुङ्गस्य मधुशुक्तेन वा पुनः|\nभावितं गुटिकां कृत्वा सुपिष्टां कोलसम्मिताम्||८८||\nगुल्मं प्लीहानमानाहं श्वासं कासमरोचकम्|\nहिक्कां हृद्रोगमर्शांसि विविधां शिरसो रुजम्||८९||\nपाण्ड्वामयं कफोत्क्लेशं सर्वजां च प्रवाहिकाम्|\nपार्श्वहृद्बस्तिशूलं च गुटिकैषा व्यपोहति||९०||",
       "transliteration": "śaṭīpuṣkarahiṅgvamlavētasakṣāracitrakān|\ndhānyakaṁ ca yavānīṁ ca viḍaṅgaṁ saindhavaṁ vacām||86||\nsacavyapippalīmūlāmajagandhāṁ sadāḍimām|\najājīṁ cājamōdāṁ ca cūrṇaṁ kr̥tvā prayōjayēt||87||\nrasēna mātuluṅgasya madhuśuktēna vā punaḥ|\nbhāvitaṁ guṭikāṁ kr̥tvā supiṣṭāṁ kōlasammitām||88||\ngulmaṁ plīhānamānāhaṁ śvāsaṁ kāsamarōcakam|\nhikkāṁ hr̥drōgamarśāṁsi vividhāṁ śirasō rujam||89||\npāṇḍvāmayaṁ kaphōtklēśaṁ sarvajāṁ ca pravāhikām|\npārśvahr̥dbastiśūlaṁ ca guṭikaiṣā vyapōhati||90||",
-      "english": "This pill cures gulma, spleen disorders, distension of abdomen, dyspnea, anorexia, hiccup, heart diseases, piles, various types of headache, anemia, excessive of secretions (kaphotklesha), all types of dysenteries and pain in hypogastric, epigastric and hypochondric regions of the abdomen",
-      "section": "Shatyadi churnam and gutika"
+      "english": "Mix fine powders of shati, pushkaramula, asafoetida, amlavetasa, kshara, chitraka, coriander, ajwain (yavani), vidanga, rock-salt, vacha, chavya, pippalimula, ajagandha, pomegranate, ajaji and ajamoda. It may be used in powder form or in the form of pills made of size of jujube by impregnating these powders in juice of citron or vinegar of honey by rubbing well.\nThis pill cures gulma, spleen disorders, distension of abdomen, dyspnea, anorexia, hiccup, heart diseases, piles, various types of headache, anemia, excessive of secretions (kaphotklesha), all types of dysenteries and pain in hypogastric, epigastric and hypochondric regions of the abdomen",
+      "section": "Shatyadi churnam and gutika",
+      "verse_inferred": false
     },
     {
       "shloka_number": "91",
       "verse_start": 91,
       "verse_end": 91,
       "verse_part": null,
-      "sanskrit": "नागरार्धपलं पिष्ट्वा द्वे पले लुञ्चितस्य च|\nतिलस्यैकं गुडपलं क्षीरेणोष्णेन ना पिबेत्||९१||",
-      "transliteration": "nāgarārdhapalaṁ piṣṭvā dvē palē luñcitasya ca|\ntilasyaikaṁ guḍapalaṁ kṣīrēṇōṣṇēna nā pibēt||91||",
+      "sanskrit": "नागरार्धपलं पिष्ट्वा द्वे पले लुञ्चितस्य च|\nतिलस्यैकं गुडपलं क्षीरेणोष्णेन ना पिबेत्||९१||\nवातगुल्ममुदावर्तं योनिशूलं च नाशयेत्|",
+      "transliteration": "nāgarārdhapalaṁ piṣṭvā dvē palē luñcitasya ca|\ntilasyaikaṁ guḍapalaṁ kṣīrēṇōṣṇēna nā pibēt||91||\nvātagulmamudāvartaṁ yōniśūlaṁ ca nāśayēt|",
       "english": "Make paste of 25 gm of dried ginger, 100 gm pealed sesame and 50 gm of jaggery and administer to the patient with warm milk. It cures vata gulma, udavarta ( disorder due to improper direction of vata) and pain in vagina",
-      "section": "Nagara preparation"
+      "section": "Nagara preparation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "92-93",
@@ -718,37 +799,41 @@
       "sanskrit": "पिबेदेरण्डजं तैलं वारुणीमण्डमिश्रितम्||९२||\nतदेव तैलं पयसा वातगुल्मी पिबेन्नरः|\nश्लेष्मण्यनुबले पूर्वं हितं पित्तानुगे परम्||९३||",
       "transliteration": "pibēdēraṇḍajaṁ tailaṁ vāruṇīmaṇḍamiśritam||92||\ntadēva tailaṁ payasā vātagulmī pibēnnaraḥ|\nślēṣmaṇyanubalē pūrvaṁ hitaṁ pittānugē param||93||",
       "english": "The patient of vata gulma associated with kapha dominance, then should take castor oil with supernatant of varuni wine and if pitta is associated then take castor oil with milk",
-      "section": "Nagara preparation"
+      "section": "Nagara preparation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "94-95",
       "verse_start": 94,
       "verse_end": 95,
       "verse_part": null,
-      "sanskrit": "साधयेच्छुद्धशुष्कस्य लशुनस्य चतुष्पलम्|\nक्षीरोदकेऽष्टगुणिते क्षीरशेषं च ना पिबेत्||९४||\nवातगुल्ममुदावर्तं गृध्रसीं विषमज्वरम्|\nहृद्रोगं विद्रधिं शोथं साधयत्याशु तत्पयः||९५||",
-      "transliteration": "sādhayēcchuddhaśuṣkasya laśunasya catuṣpalam|\nkṣīrōdakē'ṣṭaguṇitē kṣīraśēṣaṁ ca nā pibēt||94||\nvātagulmamudāvartaṁ gr̥dhrasīṁ viṣamajvaram|\nhr̥drōgaṁ vidradhiṁ śōthaṁ sādhayatyāśu tatpayaḥ||95||",
+      "sanskrit": "साधयेच्छुद्धशुष्कस्य लशुनस्य चतुष्पलम्|\nक्षीरोदकेऽष्टगुणिते क्षीरशेषं च ना पिबेत्||९४||\nवातगुल्ममुदावर्तं गृध्रसीं विषमज्वरम्|\nहृद्रोगं विद्रधिं शोथं साधयत्याशु तत्पयः||९५||\nइति लशुनक्षीरम् |",
+      "transliteration": "sādhayēcchuddhaśuṣkasya laśunasya catuṣpalam|\nkṣīrōdakē'ṣṭaguṇitē kṣīraśēṣaṁ ca nā pibēt||94||\nvātagulmamudāvartaṁ gr̥dhrasīṁ viṣamajvaram|\nhr̥drōgaṁ vidradhiṁ śōthaṁ sādhayatyāśu tatpayaḥ||95||\niti laśunakṣīram |",
       "english": "Take 160 gm of dried and peeled garlic, add to it 640 ml of milk and 640 ml of water and boil on slow fire till only milk remains. It is known as lashuna kshiram and its oral administration provides quick relief in vata gulma, udavarta, sciatica, irregular fever, heart disease, abscess and inflammation",
-      "section": "Lashuna-kshiram"
+      "section": "Lashuna-kshiram",
+      "verse_inferred": false
     },
     {
       "shloka_number": "96",
       "verse_start": 96,
       "verse_end": 96,
       "verse_part": null,
-      "sanskrit": "तैलं प्रसन्ना गोमूत्रमारनालं यवाग्रजम्|\nगुल्मं जठरमानाहं पीतमेकत्र साधयेत्||९६||",
-      "transliteration": "tailaṁ prasannā gōmūtramāranālaṁ yavāgrajam|\ngulmaṁ jaṭharamānāhaṁ pītamēkatra sādhayēt||96||",
+      "sanskrit": "तैलं प्रसन्ना गोमूत्रमारनालं यवाग्रजम्|\nगुल्मं जठरमानाहं पीतमेकत्र साधयेत्||९६||\nइति तैलपञ्चकम् |",
+      "transliteration": "tailaṁ prasannā gōmūtramāranālaṁ yavāgrajam|\ngulmaṁ jaṭharamānāhaṁ pītamēkatra sādhayēt||96||\niti tailapañcakam |",
       "english": "The mixture of castor oil, prasanna wine, cow's urine, aranala (sour kanji) and yavakshara is known as tailapanchakam. Its oral administration cures gulma, gastric disorders and distension of abdomen",
-      "section": "Taila panchakam"
+      "section": "Taila panchakam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "97",
       "verse_start": 97,
       "verse_end": 97,
       "verse_part": null,
-      "sanskrit": "पञ्चमूलीकषायेण सक्षारेण शिलाजतु|\nपिबेत्तस्य प्रयोगेण वातगुल्मात् प्रमुच्यते||९७||",
-      "transliteration": "pañcamūlīkaṣāyēṇa sakṣārēṇa śilājatu|\npibēttasya prayōgēṇa vātagulmāt pramucyatē||97||",
+      "sanskrit": "पञ्चमूलीकषायेण सक्षारेण शिलाजतु|\nपिबेत्तस्य प्रयोगेण वातगुल्मात् प्रमुच्यते||९७||\nइति शिलाजतुप्रयोगः |",
+      "transliteration": "pañcamūlīkaṣāyēṇa sakṣārēṇa śilājatu|\npibēttasya prayōgēṇa vātagulmāt pramucyatē||97||\niti śilājatuprayōgaḥ |",
       "english": "Taking of shilajatu with kshara and decoction of panchamula cures vata gulma. Thus administration of shilajatu is described",
-      "section": "shilajatu-prayoga"
+      "section": "shilajatu-prayoga",
+      "verse_inferred": false
     },
     {
       "shloka_number": "98",
@@ -758,7 +843,8 @@
       "sanskrit": "वाट्यं पिप्पलीयूषेण मूलकानां रसेन वा|\nभुक्त्वा स्निग्धमुदावर्ताद्वातगुल्माद्विमुच्यते||९८||",
       "transliteration": "vāṭyaṁ pippalīyūṣēṇa mūlakānāṁ rasēna vā|\nbhuktvā snigdhamudāvartādvātagulmādvimucyatē||98||",
       "english": "Taking of barley meal mixed with unctuous substances along with soup of long pepper or juice of radish, provides relief in vata gulma and udavarta",
-      "section": "Vatyam or barley preparation"
+      "section": "Vatyam or barley preparation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "99",
@@ -768,17 +854,19 @@
       "sanskrit": "शूलानाहविबन्धार्तं स्वेदयेद्वातगुल्मिनम्|\nस्वेदैः स्वेदविधावुक्तैर्नाडीप्रस्तरसङ्करैः||९९||",
       "transliteration": "śūlānāhavibandhārtaṁ svēdayēdvātagulminam|\nsvēdaiḥ svēdavidhāvuktairnāḍīprastarasaṅkaraiḥ||99||",
       "english": "If the patient of vata gulma is also having the complaints of distension of abdomen and constipation then swedana therapy should be given in the form of nadi (cattle sudation), prastara (stone slab sudation) and sankara (mix sudation) sweda as described in Swedadhyaya",
-      "section": "Swedana"
+      "section": "Swedana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "100-101",
       "verse_start": 100,
       "verse_end": 101,
       "verse_part": null,
-      "sanskrit": "बस्तिकर्म परं विद्याद्गुल्मघ्नं तद्धि मारुतम्|\nस्वे स्थाने प्रथमं जित्वा सद्यो गुल्ममपोहति||१००||\nतस्मादभीक्ष्णशो गुल्मा निरूहैः सानुवासनैः|\nप्रयुज्यमानैः शाम्यन्ति वातपित्तकफात्मकाः||१०१||",
-      "transliteration": "bastikarma paraṁ vidyādgulmaghnaṁ taddhi mārutam|\nsvē sthānē prathamaṁ jitvā sadyō gulmamapōhati||100||\ntasmādabhīkṣṇaśō gulmā nirūhaiḥ sānuvāsanaiḥ|\nprayujyamānaiḥ śāmyanti vātapittakaphātmakāḥ||101||",
+      "sanskrit": "बस्तिकर्म परं विद्याद्गुल्मघ्नं तद्धि मारुतम्|\nस्वे स्थाने प्रथमं जित्वा सद्यो गुल्ममपोहति||१००||\nतस्मादभीक्ष्णशो गुल्मा निरूहैः सानुवासनैः|\nप्रयुज्यमानैः शाम्यन्ति वातपित्तकफात्मकाः||१०१||\nगुल्मघ्ना विविधा दिष्टाः सिद्धाः सिद्धिषु बस्तयः|",
+      "transliteration": "bastikarma paraṁ vidyādgulmaghnaṁ taddhi mārutam|\nsvē sthānē prathamaṁ jitvā sadyō gulmamapōhati||100||\ntasmādabhīkṣṇaśō gulmā nirūhaiḥ sānuvāsanaiḥ|\nprayujyamānaiḥ śāmyanti vātapittakaphātmakāḥ||101||\ngulmaghnā vividhā diṣṭāḥ siddhāḥ siddhiṣu bastayaḥ|",
       "english": "Basti Karma is the best treatment of gulma because it first conquers vata at its natural site and then cures gulma quickly. Therefore niruha and anuvasana basti should be administered repeatedly for cure of vata, pitta and kapha gulma. Various types of basti for the cure of gulma shall be described in Basti Siddhi",
-      "section": "Basti karma"
+      "section": "Basti karma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "102-103",
@@ -788,7 +876,8 @@
       "sanskrit": "गुल्मघ्नानि च तैलानि वक्ष्यन्ते वातरोगिके||१०२||\nतानि मारुतजे गुल्मे पानाभ्यङ्गानुवासनैः|\nप्रयुक्तान्याशु सिध्यन्ति तैलं ह्यनिलजित्परम् ||१०३||",
       "transliteration": "gulmaghnāni ca tailāni vakṣyantē vātarōgikē||102||\ntāni mārutajē gulmē pānābhyaṅgānuvāsanaiḥ|\nprayuktānyāśu sidhyanti tailaṁ hyanilajitparam ||103||",
       "english": "The various types of medicated oil useful for gulma will be described in Vatavyadhi Chikitsa. The medicated oils are used for oral administration, massage and anuvasana basti. As oil is best therapy for vata therefore it cures vata gulma quickly",
-      "section": "Medicated oils"
+      "section": "Medicated oils",
+      "verse_inferred": false
     },
     {
       "shloka_number": "104",
@@ -798,7 +887,8 @@
       "sanskrit": "नीलिनीचूर्णसंयुक्तं पूर्वोक्तं घृतमेव|\nसमलाय प्रदातव्यं शोधनं वातगुल्मिने||१०४||",
       "transliteration": "nīlinīcūrṇasaṁyuktaṁ pūrvōktaṁ ghr̥tamēva|\nsamalāya pradātavyaṁ śōdhanaṁ vātagulminē||104||",
       "english": "Accumulated feces of the patient of vata gulma should be eliminated by giving earlier mentioned ghrita mixed with powder nilini.",
-      "section": "Medicated oils"
+      "section": "Medicated oils",
+      "verse_inferred": false
     },
     {
       "shloka_number": "105",
@@ -807,18 +897,20 @@
       "verse_part": null,
       "sanskrit": "नीलिनीत्रिवृतादन्तीपथ्याकम्पिल्लकैः सह|\nशोधनार्थं घृतं देयं सबिडक्षारनागरम्||१०५||",
       "transliteration": "nīlinītrivr̥tādantīpathyākampillakaiḥ saha|\nśōdhanārthaṁ ghr̥taṁ dēyaṁ sabiḍakṣāranāgaram||105||",
-      "english": "The ghee prepared with nilini, trivrita, danti, haritaki and kampillaka along with bid-salt and kshara should be given for shodhana\nTake 50 gm each of nilini, triphala, rasna, bala, katuki, vidanga and kantakari and add to it 2.5 litres of water and prepare the decoction by reducing it to one-fourth. Add to it 640 ml of ghee, 640 ml of curd and 50 ml of latex of snuhi and prepare ghee as per method of sneha-paka. Its 40 ml mixed with manda (liquid obtained by filtering the boiled rice) should be given for virechana. When the patient is well purged and the drug is digested then meat soup is given in diet.",
-      "section": "Nilinyadyam ghritam"
+      "english": "The ghee prepared with nilini, trivrita, danti, haritaki and kampillaka along with bid-salt and kshara should be given for shodhana",
+      "section": "Nilinyadyam ghritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "106-109",
       "verse_start": 106,
       "verse_end": 109,
       "verse_part": null,
-      "sanskrit": "नीलिनीं त्रिफलां रास्नां बलां कटुकरोहिणीम्|\nपचेद्विडङ्गं व्याघ्रीं च पलिकानि जलाढके||१०६||\nतेन पादावशेषेण घृतप्रस्थं विपाचयेत्|\nदध्नः प्रस्थेन संयोज्य सुधाक्षीरपलेन च||१०७||\nततो घृतपलं दद्याद्यवागूमण्डमिश्रितम्|\nजीर्णे सम्यग्विरिक्तं च भोजयेद्रसभोजनम्||१०८||\nगुल्मकुष्ठोदरव्यङ्गशोफपाण्ड्वामयज्वरान्|\nश्वित्रं प्लीहानमुन्मादं घृतमेतद्व्यपोहति||१०९||",
-      "transliteration": "nīlinīṁ triphalāṁ rāsnāṁ balāṁ kaṭukarōhiṇīm|\npacēdviḍaṅgaṁ vyāghrīṁ ca palikāni jalāḍhakē||106||\ntēna pādāvaśēṣēṇa ghr̥taprasthaṁ vipācayēt|\ndadhnaḥ prasthēna saṁyōjya sudhākṣīrapalēna ca||107||\ntatō ghr̥tapalaṁ dadyādyavāgūmaṇḍamiśritam|\njīrṇē samyagviriktaṁ ca bhōjayēdrasabhōjanam||108||\ngulmakuṣṭhōdaravyaṅgaśōphapāṇḍvāmayajvarān|\nśvitraṁ plīhānamunmādaṁ ghr̥tamētadvyapōhati||109||",
-      "english": "This ghrita cures gulma, kushtha, udara roga, vyanga (freckles), swellings, anemia, fever, leukoderma, splenomegaly and psychic disorders (unmada). Thus nilinyadi ghritam is described\nHot, liquid and unctuous diet is beneficial for the patient of vata gulma. Red rice, wine and ghee; meats of chicken, peacock, partridge (tittara), krauncha (demoiselle) and quail (vartaka) are beneficial for the patient of vata gulma.",
-      "section": "Nilinyadyam ghritam"
+      "sanskrit": "नीलिनीं त्रिफलां रास्नां बलां कटुकरोहिणीम्|\nपचेद्विडङ्गं व्याघ्रीं च पलिकानि जलाढके||१०६||\nतेन पादावशेषेण घृतप्रस्थं विपाचयेत्|\nदध्नः प्रस्थेन संयोज्य सुधाक्षीरपलेन च||१०७||\nततो घृतपलं दद्याद्यवागूमण्डमिश्रितम्|\nजीर्णे सम्यग्विरिक्तं च भोजयेद्रसभोजनम्||१०८||\nगुल्मकुष्ठोदरव्यङ्गशोफपाण्ड्वामयज्वरान्|\nश्वित्रं प्लीहानमुन्मादं घृतमेतद्व्यपोहति||१०९||\nइति नीलिन्याद्यं घृतम्",
+      "transliteration": "nīlinīṁ triphalāṁ rāsnāṁ balāṁ kaṭukarōhiṇīm|\npacēdviḍaṅgaṁ vyāghrīṁ ca palikāni jalāḍhakē||106||\ntēna pādāvaśēṣēṇa ghr̥taprasthaṁ vipācayēt|\ndadhnaḥ prasthēna saṁyōjya sudhākṣīrapalēna ca||107||\ntatō ghr̥tapalaṁ dadyādyavāgūmaṇḍamiśritam|\njīrṇē samyagviriktaṁ ca bhōjayēdrasabhōjanam||108||\ngulmakuṣṭhōdaravyaṅgaśōphapāṇḍvāmayajvarān|\nśvitraṁ plīhānamunmādaṁ ghr̥tamētadvyapōhati||109||\niti nīlinyādyaṁ ghr̥tam",
+      "english": "Take 50 gm each of nilini, triphala, rasna, bala, katuki, vidanga and kantakari and add to it 2.5 litres of water and prepare the decoction by reducing it to one-fourth. Add to it 640 ml of ghee, 640 ml of curd and 50 ml of latex of snuhi and prepare ghee as per method of sneha-paka. Its 40 ml mixed with manda (liquid obtained by filtering the boiled rice) should be given for virechana. When the patient is well purged and the drug is digested then meat soup is given in diet.\nThis ghrita cures gulma, kushtha, udara roga, vyanga (freckles), swellings, anemia, fever, leukoderma, splenomegaly and psychic disorders (unmada). Thus nilinyadi ghritam is described",
+      "section": "Nilinyadyam ghritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "110-111",
@@ -827,8 +919,9 @@
       "verse_part": null,
       "sanskrit": "कुक्कुटाश्च मयूराश्च तित्तिरिक्रौञ्चवर्तकाः|\nशालयो मदिरा सर्पिर्वातगुल्मभिषग्जितम्||११०||\nहितमुष्णं द्रवं स्निग्धं भोजनं वातगुल्मिनाम्|\nसमण्डवारुणीपानं पक्वं वा धान्यकैर्जलम्||१११||",
       "transliteration": "kukkuṭāśca mayūrāśca tittirikrauñcavartakāḥ|\nśālayō madirā sarpirvātagulmabhiṣagjitam||110||\nhitamuṣṇaṁ dravaṁ snigdhaṁ bhōjanaṁ vātagulminām|\nsamaṇḍavāruṇīpānaṁ pakvaṁ vā dhānyakairjalam||111||",
-      "english": "Similarly a potion of varuni wine with manda (supernatant fluid of boiled rice) or water boiled with coriander is beneficial",
-      "section": "Pathya in vata gulma"
+      "english": "Hot, liquid and unctuous diet is beneficial for the patient of vata gulma. Red rice, wine and ghee; meats of chicken, peacock, partridge (tittara), krauncha (demoiselle) and quail (vartaka) are beneficial for the patient of vata gulma.\nSimilarly a potion of varuni wine with manda (supernatant fluid of boiled rice) or water boiled with coriander is beneficial",
+      "section": "Pathya in vata gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "112",
@@ -838,7 +931,8 @@
       "sanskrit": "मन्देऽग्नौ वर्धते गुल्मो दीप्ते चाग्नौ प्रशाम्यति|\nतस्मान्ना नातिसौहित्यं कुर्यान्नातिविलङ्घनम्||११२||",
       "transliteration": "mandē'gnau vardhatē gulmō dīptē cāgnau praśāmyati|\ntasmānnā nātisauhityaṁ kuryānnātivilaṅghanam||112||",
       "english": "With decrease in digestive-power (agni) the gulma is aggravated, while on augmentation of the digestion (agni) the gulma is pacified. Therefore, to the patient of gulma neither excessive nutritional food nor excessive fasting or light food/treatment should be prescribed",
-      "section": "Protection of agni"
+      "section": "Protection of agni",
+      "verse_inferred": false
     },
     {
       "shloka_number": "113",
@@ -848,7 +942,8 @@
       "sanskrit": "सर्वत्र गुल्मे प्रथमं स्नेहस्वेदोपपादिते|\nया क्रिया क्रियते सिद्धिं सा याति न विरूक्षिते||११३||",
       "transliteration": "sarvatra gulmē prathamaṁ snēhasvēdōpapāditē|\nyā kriyā kriyatē siddhiṁ sā yāti na virūkṣitē||113||",
       "english": "In all types of gulma, only that successive treatment is fruitful which is given after subjecting first the patient to snehana and then swedana, but it never success if given after un-unctuous (ruksha) treatment",
-      "section": "Oleation therapy"
+      "section": "Oleation therapy",
+      "verse_inferred": false
     },
     {
       "shloka_number": "114",
@@ -858,57 +953,63 @@
       "sanskrit": "भिषगात्ययिकं बुद्ध्वा पित्तगुल्ममुपाचरेत्|\nवैरेचनिकसिद्धेन सर्पिषा तिक्तकेन वा||११४||",
       "transliteration": "bhiṣagātyayikaṁ buddhvā pittagulmamupācarēt|\nvairēcanikasiddhēna sarpiṣā tiktakēna vā||114||",
       "english": "Physician while dealing with pitta gulma should know that it requires immediate treatment (atyayika). Pitta gulma patient should be given ghee prepared with purgative and bitter drugs",
-      "section": "Management of pitta gulma"
+      "section": "Management of pitta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "117",
       "verse_start": 117,
       "verse_end": 117,
       "verse_part": null,
-      "sanskrit": "पिबेत् सम्मूर्च्छितं तेन गुल्मः शाम्यति पैत्तिकः|\nज्वरस्तृष्णा च शूलं च भ्रमो मूर्च्छाऽरुचिस्तथा||११७||",
-      "transliteration": "pibēt sammūrcchitaṁ tēna gulmaḥ śāmyati paittikaḥ|\njvarastr̥ṣṇā ca śūlaṁ ca bhramō mūrcchā'rucistathā||117||",
+      "sanskrit": "रोहिणीकटुकानिम्बमधुकत्रिफलात्वचः|\nकर्षांशास्त्रायमाणा च पटोलत्रिवृतोः पले||११५||\nद्वे पले च मसूराणां साध्यमष्टगुणेऽम्भसि|\nशृताच्छेषं घृतसमं सर्पिषश्च चतुष्पलम्||११६||\nपिबेत् सम्मूर्च्छितं तेन गुल्मः शाम्यति पैत्तिकः|\nज्वरस्तृष्णा च शूलं च भ्रमो मूर्च्छाऽरुचिस्तथा||११७||\nइति रोहिण्याद्यं घृतम्",
+      "transliteration": "rōhiṇīkaṭukānimbamadhukatriphalātvacaḥ|\nkarṣāṁśāstrāyamāṇā ca paṭōlatrivr̥tōḥ palē||115||\ndvē palē ca masūrāṇāṁ sādhyamaṣṭaguṇē'mbhasi|\nśr̥tācchēṣaṁ ghr̥tasamaṁ sarpiṣaśca catuṣpalam||116||\npibēt sammūrcchitaṁ tēna gulmaḥ śāmyati paittikaḥ|\njvarastr̥ṣṇā ca śūlaṁ ca bhramō mūrcchā'rucistathā||117||\niti rōhiṇyādyaṁ ghr̥tam",
       "english": "Take 10 gm each of katuka, neem, liquorices, triphala and trayamana; 40 gm each of patola and trivrita; 80 gm of lentil (masura) and add to it 8 times water; boil on low fire till it reduces to 160 ml. Add to it equal quantity of ghee i.e. 160 ml and administer it to the patient orally. It alleviates pitta gulma, fever, thirst, abdominal pain, giddiness, fainting and anorexia. Thus rohinyadi ghrita is described",
-      "section": "Rohiṇyadya ghritam"
+      "section": "Rohiṇyadya ghritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "118-121",
       "verse_start": 118,
       "verse_end": 121,
       "verse_part": null,
-      "sanskrit": "जले दशगुणे साध्यं त्रायमाणाचतुष्पलम्|\nपञ्चभागस्थितं पूतं कल्कैः संयोज्य कार्षिकैः||११८||\nरोहिणी कटुका मुस्ता त्रायमाणा दुरालभा|\nकल्कैस्तामलकीवीराजीवन्तीचन्दनोत्पलैः||११९||\nरसस्यामलकानां च क्षीरस्य च घृतस्य च|\nपलानि पृथगष्टाष्टौ दत्त्वा सम्यग्विपाचयेत्||१२०||\nपित्तरक्तभवं गुल्मं वीसर्पं पैत्तिकं ज्वरम्|\nहृद्रोगं कामलां कुष्ठं हन्यादेतद्घृतोत्तमम्||१२१||",
-      "transliteration": "jalē daśaguṇē sādhyaṁ trāyamāṇācatuṣpalam|\npañcabhāgasthitaṁ pūtaṁ kalkaiḥ saṁyōjya kārṣikaiḥ||118||\nrōhiṇī kaṭukā mustā trāyamāṇā durālabhā|\nkalkaistāmalakīvīrājīvantīcandanōtpalaiḥ||119||\nrasasyāmalakānāṁ ca kṣīrasya ca ghr̥tasya ca|\npalāni pr̥thagaṣṭāṣṭau dattvā samyagvipācayēt||120||\npittaraktabhavaṁ gulmaṁ vīsarpaṁ paittikaṁ jvaram|\nhr̥drōgaṁ kāmalāṁ kuṣṭhaṁ hanyādētadghr̥tōttamam||121||",
+      "sanskrit": "जले दशगुणे साध्यं त्रायमाणाचतुष्पलम्|\nपञ्चभागस्थितं पूतं कल्कैः संयोज्य कार्षिकैः||११८||\nरोहिणी कटुका मुस्ता त्रायमाणा दुरालभा|\nकल्कैस्तामलकीवीराजीवन्तीचन्दनोत्पलैः||११९||\nरसस्यामलकानां च क्षीरस्य च घृतस्य च|\nपलानि पृथगष्टाष्टौ दत्त्वा सम्यग्विपाचयेत्||१२०||\nपित्तरक्तभवं गुल्मं वीसर्पं पैत्तिकं ज्वरम्|\nहृद्रोगं कामलां कुष्ठं हन्यादेतद्घृतोत्तमम्||१२१||\nइति त्रायमाणाद्यं घृतम्",
+      "transliteration": "jalē daśaguṇē sādhyaṁ trāyamāṇācatuṣpalam|\npañcabhāgasthitaṁ pūtaṁ kalkaiḥ saṁyōjya kārṣikaiḥ||118||\nrōhiṇī kaṭukā mustā trāyamāṇā durālabhā|\nkalkaistāmalakīvīrājīvantīcandanōtpalaiḥ||119||\nrasasyāmalakānāṁ ca kṣīrasya ca ghr̥tasya ca|\npalāni pr̥thagaṣṭāṣṭau dattvā samyagvipācayēt||120||\npittaraktabhavaṁ gulmaṁ vīsarpaṁ paittikaṁ jvaram|\nhr̥drōgaṁ kāmalāṁ kuṣṭhaṁ hanyādētadghr̥tōttamam||121||\niti trāyamāṇādyaṁ ghr̥tam",
       "english": "Make decoction by adding 10 times of water to 160 gm of trayamana and reducing it to one fifth. To this decoction add 10 gm paste of katuka, mustaka, trayamana and duralabha; 10 gm paste of tamalaki, veera, jivanti, chandana and lotus; add to it 320 ml juice of amalaki, milk and ghee. From all these, prepare ghrita as per method of sneha pāka. It is best ghrita to cure pitta and rakta-gulma, visarpa, pitta jwara, heart disease, jaundice and kushtha. Thus trayamanadi ghritam is described",
-      "section": "Trayamaṇadi ghritam"
+      "section": "Trayamaṇadi ghritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "122",
       "verse_start": 122,
       "verse_end": 122,
       "verse_part": null,
-      "sanskrit": "रसेनामलकेक्षूणां घृतपादं विपाचयेत्|\nपथ्यापदं पिबेत्सर्पिस्तत्सिद्धं पित्तगुल्मनुत्||१२२||",
-      "transliteration": "rasēnāmalakēkṣūṇāṁ ghr̥tapādaṁ vipācayēt|\npathyāpadaṁ pibētsarpistatsiddhaṁ pittagulmanut||122||",
+      "sanskrit": "रसेनामलकेक्षूणां घृतपादं विपाचयेत्|\nपथ्यापदं पिबेत्सर्पिस्तत्सिद्धं पित्तगुल्मनुत्||१२२||\nइत्यामलकाद्यं घृतम्",
+      "transliteration": "rasēnāmalakēkṣūṇāṁ ghr̥tapādaṁ vipācayēt|\npathyāpadaṁ pibētsarpistatsiddhaṁ pittagulmanut||122||\nityāmalakādyaṁ ghr̥tam",
       "english": "Prepare ghrita with four parts of juice of amalaki and sugarcane juice, one-fourth part of paste of haritaki and one part of ghee. It is to be taken orally to cure pitta gulma. Thus amalakadyam ghritam is described",
-      "section": "Amalakadi ghritam"
+      "section": "Amalakadi ghritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "123-125",
       "verse_start": 123,
       "verse_end": 125,
       "verse_part": null,
-      "sanskrit": "द्राक्षां मधूकं खर्जूरं विदारीं सशतावरीम्|\nपरूषकाणि त्रिफलां साधयेत्पलसम्मितम्||१२३||\nजलाढके पादशेषे रसमामलकस्य च|\nघृतमिक्षुरसं क्षीरमभयाकल्कपादिकम्||१२४||\nसाधयेत्तद्घृतं सिद्धं शर्कराक्षौद्रपादिकम्|\nप्रयोगात् पित्तगुल्मघ्नं सर्वपित्तविकारनुत्||१२५||",
-      "transliteration": "drākṣāṁ madhūkaṁ kharjūraṁ vidārīṁ saśatāvarīm|\nparūṣakāṇi triphalāṁ sādhayētpalasammitam||123||\njalāḍhakē pādaśēṣē rasamāmalakasya ca|\nghr̥tamikṣurasaṁ kṣīramabhayākalkapādikam||124||\nsādhayēttadghr̥taṁ siddhaṁ śarkarākṣaudrapādikam|\nprayōgāt pittagulmaghnaṁ sarvapittavikāranut||125||",
+      "sanskrit": "द्राक्षां मधूकं खर्जूरं विदारीं सशतावरीम्|\nपरूषकाणि त्रिफलां साधयेत्पलसम्मितम्||१२३||\nजलाढके पादशेषे रसमामलकस्य च|\nघृतमिक्षुरसं क्षीरमभयाकल्कपादिकम्||१२४||\nसाधयेत्तद्घृतं सिद्धं शर्कराक्षौद्रपादिकम्|\nप्रयोगात् पित्तगुल्मघ्नं सर्वपित्तविकारनुत्||१२५||\nइति द्राक्षाद्यं घृतम्",
+      "transliteration": "drākṣāṁ madhūkaṁ kharjūraṁ vidārīṁ saśatāvarīm|\nparūṣakāṇi triphalāṁ sādhayētpalasammitam||123||\njalāḍhakē pādaśēṣē rasamāmalakasya ca|\nghr̥tamikṣurasaṁ kṣīramabhayākalkapādikam||124||\nsādhayēttadghr̥taṁ siddhaṁ śarkarākṣaudrapādikam|\nprayōgāt pittagulmaghnaṁ sarvapittavikāranut||125||\niti drākṣādyaṁ ghr̥tam",
       "english": "Take 40 gm each of raisin, madhuka (mahva), date, vidari, shatavari, parushaka and triphala and add to it 2560 ml of water and boil till reduced to one-fourth. To this decoction add 640 gm each of ghee, sugar-cane juice, juice of amalaki and milk and its one fourth part of paste of haritaki; and prepare ghrita as per method of sneha-paka. Take this ghee by adding one fourth quantities of sugar and honey. It cures pitta-gulma and all types of pitta disorders. Thus drakshdyam ghritam is described",
-      "section": "Drakshadi ghritam"
+      "section": "Drakshadi ghritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "126-127",
       "verse_start": 126,
       "verse_end": 127,
       "verse_part": null,
-      "sanskrit": "वृषं समूलमापोथ्य पचेदष्टगुणे जले|\nशेषेऽष्टभागे तस्यैव पुष्पकल्कं प्रदापयेत्||१२६||\nतेन सिद्धं घृतं शीतं सक्षौद्रं पित्तगुल्मनुत्|\nरक्तपित्तज्वरश्वासकासहृद्रोगनाशनम्||१२७||",
-      "transliteration": "vr̥ṣaṁ samūlamāpōthya pacēdaṣṭaguṇē jalē|\nśēṣē'ṣṭabhāgē tasyaiva puṣpakalkaṁ pradāpayēt||126||\niti vāsāghr̥tam\nvRuShaM samUlamApothya pacedaShTaguNe jale|\nsheShe~aShTabhAge tasyaiva puShpakalkaM pradApayet||126|\ntena siddhaM ghRutaM shItaM sakShaudraM pittagulmanut|\nraktapittajvarashvAsakAsahRudroganAshanam||127||",
+      "sanskrit": "वृषं समूलमापोथ्य पचेदष्टगुणे जले|\nशेषेऽष्टभागे तस्यैव पुष्पकल्कं प्रदापयेत्||१२६||\nतेन सिद्धं घृतं शीतं सक्षौद्रं पित्तगुल्मनुत्|\nरक्तपित्तज्वरश्वासकासहृद्रोगनाशनम्||१२७||\nइति वासाघृतम्",
+      "transliteration": "vr̥ṣaṁ samūlamāpōthya pacēdaṣṭaguṇē jalē|\nśēṣē'ṣṭabhāgē tasyaiva puṣpakalkaṁ pradāpayēt||126||\ntēna siddhaṁ ghr̥taṁ śītaṁ sakṣaudraṁ pittagulmanut|\nraktapittajvaraśvāsakāsahr̥drōganāśanam||127||\niti vāsāghr̥tam",
       "english": "Take whole plant of vasa including its root and make decoction by adding to it eight times water and reducing to one-eighth. Add to the decoction, paste of its flower and ghee and prepare the ghrita. It is to be taken with honey which cures pitta gulma, piles, fever, dyspnea, cough and heart disease. Thus vasaghritam is described",
-      "section": "Vasaghr̥itam"
+      "section": "Vasaghr̥itam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "128-129",
@@ -918,7 +1019,8 @@
       "sanskrit": "द्विपलं त्रायमाणाया जलद्विप्रस्थसाधितम्|\nअष्टभागस्थितं पूतं कोष्णं क्षीरसमं पिबेत्||१२८||\nपिबेदुपरि तस्योष्णं क्षीरमेव यथाबलम्|\nतेन निर्हृतदोषस्य गुल्मः शाम्यति पैत्तिकः||१२९||",
       "transliteration": "dvipalaṁ trāyamāṇāyā jaladviprasthasādhitam|\naṣṭabhāgasthitaṁ pūtaṁ kōṣṇaṁ kṣīrasamaṁ pibēt||128||\npibēdupari tasyōṣṇaṁ kṣīramēva yathābalam|\ntēna nirhr̥tadōṣasya gulmaḥ śāmyati paittikaḥ||129||",
       "english": "Take 80 gm of trayamana and make decoction by adding 1.280 litre of water and reducing to one-eighth and filter it. Take it by adding equal quantity of warm milk and thereafter take as much milk as one can digest. This preparation eliminates the toxic substances and thus cures pitta gulma",
-      "section": "Vasaghr̥itam"
+      "section": "Vasaghr̥itam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "130",
@@ -928,7 +1030,8 @@
       "sanskrit": "द्राक्षाभयारसं गुल्मे पैत्तिके सगुडं पिबेत्|\nलिह्यात्कम्पिल्लकं वाऽपि विरेकार्थं मधुद्रवम्||१३०||",
       "transliteration": "drākṣābhayārasaṁ gulmē paittikē saguḍaṁ pibēt|\nlihyātkampillakaṁ vā'pi virēkārthaṁ madhudravam||130||",
       "english": "In patient of pitta gulma the virechana can be performed by administration of decoction of raisins and haritaki with jaggery or by licking powder of kampillaka with honey",
-      "section": "Vasaghr̥itam"
+      "section": "Vasaghr̥itam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "131",
@@ -938,7 +1041,8 @@
       "sanskrit": "दाहप्रशमनोऽभ्यङ्गः सर्पिषा पित्तगुल्मिनाम्|\nचन्दनाद्येन तैलेन तैलेन मधुकस्य वा||१३१||",
       "transliteration": "dāhapraśamanō'bhyaṅgaḥ sarpiṣā pittagulminām|\ncandanādyēna tailēna tailēna madhukasya vā||131||",
       "english": "For relieving burning sensation in the patient of gulma, massage with ghee or chandanadi taila or medicated oil prepared with madhuka should be done",
-      "section": "Massage"
+      "section": "Massage",
+      "verse_inferred": false
     },
     {
       "shloka_number": "132",
@@ -948,7 +1052,8 @@
       "sanskrit": "ये च पित्तज्वरहराः सतिक्ताः क्षीरबस्तयः|\nहितास्ते पित्तगुल्मिभ्यो वक्ष्यन्ते ये च सिद्धिषु||१३२||",
       "transliteration": "yē ca pittajvaraharāḥ satiktāḥ kṣīrabastayaḥ|\nhitāstē pittagulmibhyō vakṣyantē yē ca siddhiṣu||132||",
       "english": "Kshira-basti comprising of bitter drugs described for pitta fever as well as which will be described in Siddhi Sthana are also beneficial for curing pitta gulma",
-      "section": "Kshira-basti for pitta gulma"
+      "section": "Kshira-basti for pitta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "133-134",
@@ -958,7 +1063,8 @@
       "sanskrit": "शालयो जाङ्गलं मांसं गव्याजे पयसी घृतम्|\nखर्जूरामलकं द्राक्षां दाडिमं सपरूषकम्||१३३||\nआहारार्थं प्रयोक्तव्यं पानार्थं सलिलं शृतम्|\nबलाविदारीगन्धाद्यैः पित्तगुल्मचिकित्सितम्||१३४||",
       "transliteration": "śālayō jāṅgalaṁ māṁsaṁ gavyājē payasī ghr̥tam|\nkharjūrāmalakaṁ drākṣāṁ dāḍimaṁ saparūṣakam||133||\nāhārārthaṁ prayōktavyaṁ pānārthaṁ salilaṁ śr̥tam|\nbalāvidārīgandhādyaiḥ pittagulmacikitsitam||134||",
       "english": "Red rice, meat of wild animals, milk and ghee of cow and goat, dates, grapes, pomegranates, amalaki and parushaka are wholesome diet articles for eating and water boiled with bala-vidarigandhadi drugs for drinking for the patient of pitta gulma",
-      "section": "Pathya for pitta gulma"
+      "section": "Pathya for pitta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "135",
@@ -968,7 +1074,8 @@
       "sanskrit": "आमान्वये पित्तगुल्मे सामे वा कफवातिके|\nयवागूभिः खडैर्यूषैः सन्धुक्ष्योऽग्निर्विलङ्घिते||१३५||",
       "transliteration": "āmānvayē pittagulmē sāmē vā kaphavātikē|\nyavāgūbhiḥ khaḍairyūṣaiḥ sandhukṣyō'gnirvilaṅghitē||135||",
       "english": "Pitta gulma or kapha-vata gulma if associated with ama, first it should be subjected to langhana and then given cooked rice (yavagu) and vegetable or pulse soup to enhance the digestion",
-      "section": "Management of ama associated gulma"
+      "section": "Management of ama associated gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "136",
@@ -978,17 +1085,19 @@
       "sanskrit": "शमप्रकोपौ दोषाणां सर्वेषामग्निसंश्रितौ|\nतस्मादग्निं सदा रक्षेन्निदानानि च वर्जयेत्||१३६||",
       "transliteration": "śamaprakōpau dōṣāṇāṁ sarvēṣāmagnisaṁśritau|\ntasmādagniṁ sadā rakṣēnnidānāni ca varjayēt||136||",
       "english": "Equilibrium or provocation of all the dosha depend upon the condition of agni (digestion and metabolism), hence one should always take its care and avoid such causes which disturb it",
-      "section": "Importance of agni"
+      "section": "Importance of agni",
+      "verse_inferred": false
     },
     {
       "shloka_number": "136",
       "verse_start": 136,
       "verse_end": 136,
       "verse_part": null,
-      "sanskrit": "शमप्रकोपौ दोषाणां सर्वेषामग्निसंश्रितौ|\nतस्मादग्निं सदा रक्षेन्निदानानि च वर्जयेत्||१३६||",
-      "transliteration": "śamaprakōpau dōṣāṇāṁ sarvēṣāmagnisaṁśritau|\ntasmādagniṁ sadā rakṣēnnidānāni ca varjayēt||136||",
+      "sanskrit": "वमनं वमनार्हाय प्रदद्यात् कफगुल्मिने|",
+      "transliteration": "vamanaṁ vamanārhāya pradadyāt kaphagulminē|",
       "english": "Vamana karma should be done in kapha gulma provided the patient is fit for it",
-      "section": "Vamana in kaphaja gulma"
+      "section": "Vamana in kaphaja gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "137-140",
@@ -997,8 +1106,9 @@
       "verse_part": null,
       "sanskrit": "स्निग्धस्विन्नशरीराय गुल्मे शैथिल्यमागते||१३७||\nपरिवेष्ट्य प्रदीप्तांस्तु बल्वजानथवा कुशान्|\nभिषक्कुम्भे समावाप्य गुल्मं घटमुखे न्यसेत्||१३८||\nसङ्गृहीतो यदा गुल्मस्तदा घटमथोद्धरेत्|\nवस्त्रान्तरं ततः कृत्वा भिन्द्याद्गुल्मं प्रमाणवित्||१३९||\nविमार्गाजपदादर्शैर्यथालाभं प्रपीडयेत्|\nमृद्नीयाद्गुल्ममेवैकं न त्वन्त्रहृदयं स्पृशेत्||१४०||",
       "transliteration": "snigdhasvinnaśarīrāya gulmē śaithilyamāgatē||137||\nparivēṣṭya pradīptāṁstu balvajānathavā kuśān|\nbhiṣakkumbhē samāvāpya gulmaṁ ghaṭamukhē nyasēt||138||\nsaṅgr̥hītō yadā gulmastadā ghaṭamathōddharēt|\nvastrāntaraṁ tataḥ kr̥tvā bhindyādgulmaṁ pramāṇavit||139||\nvimārgājapadādarśairyathālābhaṁ prapīḍayēt|\nmr̥dnīyādgulmamēvaikaṁ na tvantrahr̥dayaṁ spr̥śēt||140||",
-      "english": "Cover the brim of gulma with a piece of cloth and on the inner portion of the brim put an earthen lid containing ignited balvaja or small sacrificial grass (kusha). Then place the mouth of an inverted empty pot on it in such a way so that it covers and fit on the brim. Due to negative pressure produced inside the pot by the fire, the mouth of the pot will strongly adhere to the brim and the lump will be pulled into the pot. Then remove the pot and tightly tie the bottom of this bulged portion of the gulma and then puncture it. Thereafter, with the help of any available instruments such as vimarga, ajapada and adarsha, only the gulma part is squeezed or compressed, without touching the intestines and heart. This operation should be done only by the expert surgeon in the technique",
-      "section": "First make the kapha gulma loose (shaithilya) by snehana and swedana therapies then following operation should be performed on the patient"
+      "english": "First make the kapha gulma loose (shaithilya) by snehana and swedana therapies then following operation should be performed on the patient:\nCover the brim of gulma with a piece of cloth and on the inner portion of the brim put an earthen lid containing ignited balvaja or small sacrificial grass (kusha). Then place the mouth of an inverted empty pot on it in such a way so that it covers and fit on the brim. Due to negative pressure produced inside the pot by the fire, the mouth of the pot will strongly adhere to the brim and the lump will be pulled into the pot. Then remove the pot and tightly tie the bottom of this bulged portion of the gulma and then puncture it. Thereafter, with the help of any available instruments such as vimarga, ajapada and adarsha, only the gulma part is squeezed or compressed, without touching the intestines and heart. This operation should be done only by the expert surgeon in the technique",
+      "section": "Surgical treatment of kapha gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "141",
@@ -1008,47 +1118,52 @@
       "sanskrit": "तिलैरण्डातसीबीजसर्षपैः परिलिप्य च|\nश्लेष्मगुल्ममयःपात्रैः सुखोष्णैः स्वेदयेद्भिषक्||१४१||",
       "transliteration": "tilairaṇḍātasībījasarṣapaiḥ parilipya ca|\nślēṣmagulmamayaḥpātraiḥ sukhōṣṇaiḥ svēdayēdbhiṣak||141||",
       "english": "After the above operation apply the paste made from sesame, castor seed, linseeds and mustard seeds on the gulma and do its sudation through bearable hot iron pot",
-      "section": "Post-operative measures"
+      "section": "Post-operative measures",
+      "verse_inferred": false
     },
     {
       "shloka_number": "142",
       "verse_start": 142,
       "verse_end": 142,
       "verse_part": null,
-      "sanskrit": "सव्योषक्षारलवणं दशमूलीशृतं घृतम्|\nकफगुल्मं जयत्याशु सहिङ्गुबिडदाडिमम्||१४२||",
-      "transliteration": "savyōṣakṣāralavaṇaṁ daśamūlīśr̥taṁ ghr̥tam|\nkaphagulmaṁ jayatyāśu sahiṅgubiḍadāḍimam||142||",
+      "sanskrit": "सव्योषक्षारलवणं दशमूलीशृतं घृतम्|\nकफगुल्मं जयत्याशु सहिङ्गुबिडदाडिमम्||१४२||\nइति दशमूलीघृतम्|",
+      "transliteration": "savyōṣakṣāralavaṇaṁ daśamūlīśr̥taṁ ghr̥tam|\nkaphagulmaṁ jayatyāśu sahiṅgubiḍadāḍimam||142||\niti daśamūlīghr̥tam |",
       "english": "Prepare a medicated ghee with decoction of dashamula, paste of trikatu, yavakshara, salt, asafoetida, bid-salt and pomegranate, and ghee. Its oral use quickly subsides kapha gulma. Thus dashamuli-ghritam is described.",
-      "section": "Dashamuli ghrita"
+      "section": "Dashamuli ghrita",
+      "verse_inferred": false
     },
     {
       "shloka_number": "143-146",
       "verse_start": 143,
       "verse_end": 146,
       "verse_part": null,
-      "sanskrit": "भल्लातकानां द्विपलं पञ्चमूलं पलोन्मितम्|\nसाध्यं विदारीगन्धाद्यमापोथ्य सलिलाढके||१४३||\nपादशेषे रसे तस्मिन् पिप्पलीं नागरं वचाम्|\nविडङ्गं सैन्धवं हिङ्गु यावशूकं बिडं शटीम्||१४४||\nचित्रकं मधुकं रास्नां पिष्ट्वा कर्षसमं भिषक्|\nप्रस्थं च पयसो दत्त्वा घृतप्रस्थं विपाचयेत्||१४५||\nएतद्भल्लातकघृतं कफगुल्महरं परम्|\nप्लीहपाण्ड्वामयश्वासग्रहणीरोगकासनुत्||१४६||",
-      "transliteration": "bhallātakānāṁ dvipalaṁ pañcamūlaṁ palōnmitam|\nsādhyaṁ vidārīgandhādyamāpōthya salilāḍhakē||143||\npādaśēṣē rasē tasmin pippalīṁ nāgaraṁ vacām|\nviḍaṅgaṁ saindhavaṁ hiṅgu yāvaśūkaṁ biḍaṁ śaṭīm||144||\ncitrakaṁ madhukaṁ rāsnāṁ piṣṭvā karṣasamaṁ bhiṣak|\nprasthaṁ ca payasō dattvā ghr̥taprasthaṁ vipācayēt||145||\nētadbhallātakaghr̥taṁ kaphagulmaharaṁ param|\nplīhapāṇḍvāmayaśvāsagrahaṇīrōgakāsanut||146||",
+      "sanskrit": "भल्लातकानां द्विपलं पञ्चमूलं पलोन्मितम्|\nसाध्यं विदारीगन्धाद्यमापोथ्य सलिलाढके||१४३||\nपादशेषे रसे तस्मिन् पिप्पलीं नागरं वचाम्|\nविडङ्गं सैन्धवं हिङ्गु यावशूकं बिडं शटीम्||१४४||\nचित्रकं मधुकं रास्नां पिष्ट्वा कर्षसमं भिषक्|\nप्रस्थं च पयसो दत्त्वा घृतप्रस्थं विपाचयेत्||१४५||\nएतद्भल्लातकघृतं कफगुल्महरं परम्|\nप्लीहपाण्ड्वामयश्वासग्रहणीरोगकासनुत्||१४६||\nइति भल्लातकाद्यं घृतम्",
+      "transliteration": "bhallātakānāṁ dvipalaṁ pañcamūlaṁ palōnmitam|\nsādhyaṁ vidārīgandhādyamāpōthya salilāḍhakē||143||\npādaśēṣē rasē tasmin pippalīṁ nāgaraṁ vacām|\nviḍaṅgaṁ saindhavaṁ hiṅgu yāvaśūkaṁ biḍaṁ śaṭīm||144||\ncitrakaṁ madhukaṁ rāsnāṁ piṣṭvā karṣasamaṁ bhiṣak|\nprasthaṁ ca payasō dattvā ghr̥taprasthaṁ vipācayēt||145||\nētadbhallātakaghr̥taṁ kaphagulmaharaṁ param|\nplīhapāṇḍvāmayaśvāsagrahaṇīrōgakāsanut||146||\niti bhallātakādyaṁ ghr̥tam",
       "english": "Take coarse powder of 80 gm of bhallataka, 40 gm of laghu panchamula and 40 gm of vidarigandhadi and prepare a decoction by adding 2.5 liters of water and reducing to one-fourth. To this decoction add paste made of 10 gm each of long pepper, dry ginger, vacha, vidanga, rock and bid salts, asafoetida, yavakshara, chitraka, shati, liquorices and rasna; 640 ml each of milk and ghee and make ghrita as per method of sneha paka. Oral use of bhallatakadyam ghritam is best for providing cure to kapha gulma. It also provides relief in spleen disorders, anemia, asthma, assimilation disorders and cough. Thus bhallatakadyam ghritam is described",
-      "section": "Bhallatakadi ghritam"
+      "section": "Bhallatakadi ghritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "147-148",
       "verse_start": 147,
       "verse_end": 148,
       "verse_part": null,
-      "sanskrit": "पिप्पलीपिप्पलीमूलचव्यचित्रकनागरैः|\nपलिकैः सयवक्षारैर्घृतप्रस्थं विपाचयेत्||१४७||\nक्षीरप्रस्थं च तत् सर्पिहन्ति गुल्मं कफात्मकम्|\nग्रहणीपाण्डुरोगघ्नं प्लीहकासज्वरापहम्||१४८||",
-      "transliteration": "pippalīpippalīmūlacavyacitrakanāgaraiḥ|\npalikaiḥ sayavakṣārairghr̥taprasthaṁ vipācayēt||147||\nkṣīraprasthaṁ ca tat sarpirhanti gulmaṁ kaphātmakam|\ngrahaṇīpāṇḍurōgaghnaṁ plīhakāsajvarāpaham||148||",
+      "sanskrit": "पिप्पलीपिप्पलीमूलचव्यचित्रकनागरैः|\nपलिकैः सयवक्षारैर्घृतप्रस्थं विपाचयेत्||१४७||\nक्षीरप्रस्थं च तत् सर्पिहन्ति गुल्मं कफात्मकम्|\nग्रहणीपाण्डुरोगघ्नं प्लीहकासज्वरापहम्||१४८||\nइति क्षीरषट्पलकं घृतम्",
+      "transliteration": "pippalīpippalīmūlacavyacitrakanāgaraiḥ|\npalikaiḥ sayavakṣārairghr̥taprasthaṁ vipācayēt||147||\nkṣīraprasthaṁ ca tat sarpirhanti gulmaṁ kaphātmakam|\ngrahaṇīpāṇḍurōgaghnaṁ plīhakāsajvarāpaham||148||\niti kṣīraṣaṭpalakaṁ ghr̥tam",
       "english": "Make a paste of 40 gm each of fruits and roots of long pepper, chavya and chitraka, yavakshara and dried ginger and add to it 640 gm each of ghee and milk, and prepare a medicated ghee. This ghrita cures kapha gulma, grahani (chronic assimilation disorders), anemia, spleen disorders, cough and fever. Thus kshirashatpalakam ghritam is described",
-      "section": "Kshiraṣhaṭpalaka ghritam"
+      "section": "Kshiraṣhaṭpalaka ghritam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "149-151",
       "verse_start": 149,
       "verse_end": 151,
       "verse_part": null,
-      "sanskrit": "त्रिवृतां त्रिफलां दन्तीं दशमूलं पलोन्मितम्|\nजले चतुर्गुणे पक्त्वा चतुर्भागस्थितं रसम्||१४९||\nसर्पिरेरण्डजं तैलं क्षीरं चैकत्र साधयेत्|\nस सिद्धो मिश्रकस्नेहः सक्षौद्रः कफगुल्मनुत्||१५०||\nकफवातविबन्धेषु कुष्ठप्लीहोदरेषु च|\nप्रयोज्यो मिश्रकः स्नेहो योनिशूलेषु चाधिकम्||१५१||",
-      "transliteration": "trivr̥tāṁ triphalāṁ dantīṁ daśamūlaṁ palōnmitam|\njalē caturguṇē paktvā caturbhāgasthitaṁ rasam||149||\nsarpirēraṇḍajaṁ tailaṁ kṣīraṁ caikatra sādhayēt|\nsa siddhō miśrakasnēhaḥ sakṣaudraḥ kaphagulmanut||150||\nkaphavātavibandhēṣu kuṣṭhaplīhōdarēṣu ca|\nprayōjyō miśrakaḥ snēhō yōniśūlēṣucādhikam||151||",
-      "english": "Prepare a decoction of 40 gm each of trivrita, triphala, danti and dashamula by adding four times of water and reducing to one-fourth. In this decoction add ghee, castor oil and milk and prepare medicated ghee. This mishraka sneha taken orally by adding honey cures kapha gulma. It also provides relief in constipation due to kapha and vata, kushtha (chronic skin disorders), spleen disorders and udara-roga (generalized enlargement of abdomen) and especially useful in vaginal pain. Thus mishraka sneha is described\nNilini-ghrita already described as laxative for the cure of vata gulma should be used in double the dose for virechana in the patient of kapha gulma.",
-      "section": "Mishraka sneha"
+      "sanskrit": "त्रिवृतां त्रिफलां दन्तीं दशमूलं पलोन्मितम्|\nजले चतुर्गुणे पक्त्वा चतुर्भागस्थितं रसम्||१४९||\nसर्पिरेरण्डजं तैलं क्षीरं चैकत्र साधयेत्|\nस सिद्धो मिश्रकस्नेहः सक्षौद्रः कफगुल्मनुत्||१५०||\nकफवातविबन्धेषु कुष्ठप्लीहोदरेषु च|\nप्रयोज्यो मिश्रकः स्नेहो योनिशूलेषु चाधिकम्||१५१||\nइति मिश्रकः स्नेहः",
+      "transliteration": "trivr̥tāṁ triphalāṁ dantīṁ daśamūlaṁ palōnmitam|\njalē caturguṇē paktvā caturbhāgasthitaṁ rasam||149||\nsarpirēraṇḍajaṁ tailaṁ kṣīraṁ caikatra sādhayēt|\nsa siddhō miśrakasnēhaḥ sakṣaudraḥ kaphagulmanut||150||\nkaphavātavibandhēṣu kuṣṭhaplīhōdarēṣu ca|\nprayōjyō miśrakaḥ snēhō yōniśūlēṣucādhikam||151||\niti miśrakaḥ snēhaḥ",
+      "english": "Prepare a decoction of 40 gm each of trivrita, triphala, danti and dashamula by adding four times of water and reducing to one-fourth. In this decoction add ghee, castor oil and milk and prepare medicated ghee. This mishraka sneha taken orally by adding honey cures kapha gulma. It also provides relief in constipation due to kapha and vata, kushtha (chronic skin disorders), spleen disorders and udara-roga (generalized enlargement of abdomen) and especially useful in vaginal pain. Thus mishraka sneha is described",
+      "section": "Mishraka sneha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "152-153",
@@ -1057,18 +1172,20 @@
       "verse_part": null,
       "sanskrit": "यदुक्तं वातगुल्मघ्नं स्रंसनं नीलिनीघृतम्|\nद्विगुणं तद्विरेकार्थं प्रयोज्यं कफगुल्मिनाम्||१५२||\nसुधाक्षीरद्रवे चूर्णं त्रिवृतायाः सुभावितम्|\nकार्षिकं मधुसर्पिभ्यां लीढ्वा साधु विरिच्यते||१५३||",
       "transliteration": "yaduktaṁ vātagulmaghnaṁ sraṁsanaṁ nīlinīghr̥tam|\ndviguṇaṁ tadvirēkārthaṁ prayōjyaṁ kaphagulminām||152||\nsudhākṣīradravē cūrṇaṁ trivr̥tāyāḥ subhāvitam|\nkārṣikaṁ madhusarpibhyāṁ līḍhvā sādhu viricyatē||153||",
-      "english": "10 gm powder of trivrita well impregnated with latex of snuhi taken with ghee and honey may also be used to produce a good virechana\nPrepare a decoction of 25 haritaki and 50 gm each of danti and chitraka in 10 liters of water by reducing it to one-eighth. Add jaggery equal to quantity of danti to the decoction and filter again and add to it haritaki, 80 ml of sesame oil, 160 gm of trivrita powder and 40 gm each of long pepper and dry ginger and by heating made into constituency of the jam. On cooling add 80 gm of honey, 40 gm powder of cinnamon, cardamom, tamalapatra and keshara. Administer its 40 gm with one haritaki daily to a person who has already been prepared with snehana and swedana for a good virechana. It will remove 640 gm of morbid material (dosha prastha) without producing any side effect.",
-      "section": "Virechana in kapha gulma"
+      "english": "Nilini-ghrita already described as laxative for the cure of vata gulma should be used in double the dose for virechana in the patient of kapha gulma.\n10 gm powder of trivrita well impregnated with latex of snuhi taken with ghee and honey may also be used to produce a good virechana",
+      "section": "Virechana in kapha gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "154-160",
       "verse_start": 154,
       "verse_end": 160,
       "verse_part": null,
-      "sanskrit": "जलद्रोणे विपक्तव्या विंशतिः पञ्च चाभयाः|\nदन्त्याः पलानि तावन्ति चित्रकस्य तथैव च||१५४||\nअष्टभागावशेषं तु रसं पूतमधिक्षिपेत्|\nदन्तीसमं गुडं पूतं क्षिपेत्तत्राभयाश्च ताः||१५५||\nतैलार्धकुडवं चैव त्रिवृतायाश्चतुष्पलम्|\nचूर्णितं पलमेकं तु पिप्पलीविश्वभेषजम्||१५६||\nतत् साध्यं लेहवच्छीते तस्मिंस्तैलसमं मधु|\nक्षिपेच्चूर्णपलं चैकं त्वगेलापत्रकेशरात्||१५७||\nततो लेहपलं लीढ्वा जग्ध्वा चैकां हरीतकीम्|\nसुखं विरिच्यते स्निग्धो दोषप्रस्थमनामयम्||१५८||\nगुल्मं श्वयथुमर्शांसि पाण्डुरोगमरोचकम्|\nहृद्रोगं ग्रहणीदोषं कामलां विषमज्वरम्||१५९||\nकुष्ठं प्लीहानमानाहमेषा हन्युपसेविता|\nनिरत्ययः क्रमश्चास्या द्रवो मांसरसौदनः||१६०||",
-      "transliteration": "jaladrōṇē vipaktavyā viṁśatiḥ pañca cābhayāḥ|\ndantyāḥ palāni tāvanti citrakasya tathaiva ca||154||\naṣṭabhāgāvaśēṣaṁ tu rasaṁ pūtamadhikṣipēt|\ndantīsamaṁ guḍaṁ pūtaṁ kṣipēttatrābhayāśca tāḥ||155||\ntailārdhakuḍavaṁ caiva trivr̥tāyāścatuṣpalam|\ncūrṇitaṁ palamēkaṁ tu pippalīviśvabhēṣajam||156||\ntat sādhyaṁ lēhavacchītē tasmiṁstailasamaṁ madhu|\nkṣipēccūrṇapalaṁ caikaṁ tvagēlāpatrakēśarāt||157||\ntatō lēhapalaṁ līḍhvā jagdhvā caikāṁ harītakīm|\nsukhaṁ viricyatē snigdhō dōṣaprasthamanāmayam||158||\ngulmaṁ śvayathumarśāṁsi pāṇḍurōgamarōcakam|\nhr̥drōgaṁ grahaṇīdōṣaṁ kāmalāṁ viṣamajvaram||159||\nkuṣṭhaṁ plīhānamānāhamēṣā hanyupasēvitā|\nniratyayaḥ kramaścāsyā dravō māṁsarasaudanaḥ||160||",
-      "english": "This decoction for virechana will cure gulma, swellings, piles, anemia, anorexia, heart disease, chronic assimilation disorders, jaundice, irregular fever, kushtha, spleen disorders and distension of abdomen. The therapy does not produce any complication. During this therapy liquid diet and rice with meat soup are given to eat. Thus dantiharitaki is described",
-      "section": "Danti-haritaki"
+      "sanskrit": "जलद्रोणे विपक्तव्या विंशतिः पञ्च चाभयाः|\nदन्त्याः पलानि तावन्ति चित्रकस्य तथैव च||१५४||\nअष्टभागावशेषं तु रसं पूतमधिक्षिपेत्|\nदन्तीसमं गुडं पूतं क्षिपेत्तत्राभयाश्च ताः||१५५||\nतैलार्धकुडवं चैव त्रिवृतायाश्चतुष्पलम्|\nचूर्णितं पलमेकं तु पिप्पलीविश्वभेषजम्||१५६||\nतत् साध्यं लेहवच्छीते तस्मिंस्तैलसमं मधु|\nक्षिपेच्चूर्णपलं चैकं त्वगेलापत्रकेशरात्||१५७||\nततो लेहपलं लीढ्वा जग्ध्वा चैकां हरीतकीम्|\nसुखं विरिच्यते स्निग्धो दोषप्रस्थमनामयम्||१५८||\nगुल्मं श्वयथुमर्शांसि पाण्डुरोगमरोचकम्|\nहृद्रोगं ग्रहणीदोषं कामलां विषमज्वरम्||१५९||\nकुष्ठं प्लीहानमानाहमेषा हन्युपसेविता|\nनिरत्ययः क्रमश्चास्या द्रवो मांसरसौदनः||१६०||\nइति दन्तीहरीतकी",
+      "transliteration": "jaladrōṇē vipaktavyā viṁśatiḥ pañca cābhayāḥ|\ndantyāḥ palāni tāvanti citrakasya tathaiva ca||154||\naṣṭabhāgāvaśēṣaṁ tu rasaṁ pūtamadhikṣipēt|\ndantīsamaṁ guḍaṁ pūtaṁ kṣipēttatrābhayāśca tāḥ||155||\ntailārdhakuḍavaṁ caiva trivr̥tāyāścatuṣpalam|\ncūrṇitaṁ palamēkaṁ tu pippalīviśvabhēṣajam||156||\ntat sādhyaṁ lēhavacchītē tasmiṁstailasamaṁ madhu|\nkṣipēccūrṇapalaṁ caikaṁ tvagēlāpatrakēśarāt||157||\ntatō lēhapalaṁ līḍhvā jagdhvā caikāṁ harītakīm|\nsukhaṁ viricyatē snigdhō dōṣaprasthamanāmayam||158||\ngulmaṁ śvayathumarśāṁsi pāṇḍurōgamarōcakam|\nhr̥drōgaṁ grahaṇīdōṣaṁ kāmalāṁ viṣamajvaram||159||\nkuṣṭhaṁ plīhānamānāhamēṣā hanyupasēvitā|\nniratyayaḥ kramaścāsyā dravō māṁsarasaudanaḥ||160||\niti dantīharītakī",
+      "english": "Prepare a decoction of 25 haritaki and 50 gm each of danti and chitraka in 10 liters of water by reducing it to one-eighth. Add jaggery equal to quantity of danti to the decoction and filter again and add to it haritaki, 80 ml of sesame oil, 160 gm of trivrita powder and 40 gm each of long pepper and dry ginger and by heating made into constituency of the jam. On cooling add 80 gm of honey, 40 gm powder of cinnamon, cardamom, tamalapatra and keshara. Administer its 40 gm with one haritaki daily to a person who has already been prepared with snehana and swedana for a good virechana. It will remove 640 gm of morbid material (dosha prastha) without producing any side effect.\nThis decoction for virechana will cure gulma, swellings, piles, anemia, anorexia, heart disease, chronic assimilation disorders, jaundice, irregular fever, kushtha, spleen disorders and distension of abdomen. The therapy does not produce any complication. During this therapy liquid diet and rice with meat soup are given to eat. Thus dantiharitaki is described",
+      "section": "Danti-haritaki",
+      "verse_inferred": false
     },
     {
       "shloka_number": "161",
@@ -1078,7 +1195,8 @@
       "sanskrit": "सिद्धाः सिद्धिषु वक्ष्यन्ते निरूहाः कफगुल्मिनाम्|\nअरिष्टयोगाः सिद्धाश्च ग्रहण्यर्शश्चिकित्सिते||१६१||",
       "transliteration": "siddhāḥ siddhiṣu vakṣyantē nirūhāḥ kaphagulminām|\nariṣṭayōgāḥ siddhāśca grahaṇyarśaścikitsitē||161||",
       "english": "The most effective niruha basti for kapha gulma will be described in Siddhi Sthana and most effective medicated wines (arishta) will be described in the chapter on Grahani Chikitsa and Arsha Chikitsa",
-      "section": "Basti in kapha gulma"
+      "section": "Basti in kapha gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "162",
@@ -1088,7 +1206,8 @@
       "sanskrit": "यच्चूर्णं गुटिका याश्च विहिता वातगुल्मिनाम्|\nद्विगुणक्षारहिङ्ग्वम्लवेतसास्ताः कफे हिताः||१६२||",
       "transliteration": "yaccūrṇaṁ guṭikā yāśca vihitā vātagulminām|\ndviguṇakṣārahiṅgvamlavētasāstāḥ kaphē hitāḥ||162||",
       "english": "Powder and pills which are described for the treatment of vata gulma should also be used for kapha gulma but added with double the quantity of mixture of kshara, asafoetida and amlavetasa",
-      "section": "Powders and pills"
+      "section": "Powders and pills",
+      "verse_inferred": false
     },
     {
       "shloka_number": "163",
@@ -1098,17 +1217,19 @@
       "sanskrit": "य एव ग्रहणीदोषे क्षारास्ते कफगुल्मिनाम्|\nसिद्धा निरत्ययाः शस्ता दाहस्त्वन्ते प्रशस्यते||१६३||",
       "transliteration": "ya ēva grahaṇīdōṣē kṣārāstē kaphagulminām|\nsiddhā niratyayāḥ śastā dāhastvantē praśasyatē||163||",
       "english": "Kshara preparations mentioned in Grahani Chikitsa are also beneficial for kapha gulma without any side effect. If above mentioned treatment does not cure kapha gulma then cauterization should be done as a last resort",
-      "section": "Kshara and daha karma"
+      "section": "Kshara and daha karma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "165",
       "verse_start": 165,
       "verse_end": 165,
       "verse_part": null,
-      "sanskrit": "शुष्कमूलकयूषश्च बिल्वस्य वरुणस्य च|\nचिरबिल्वाङ्कुराणां च यवान्याश्चित्रकस्य च||१६५||",
-      "transliteration": "śuṣkamūlakayūṣaśca bilvasya varuṇasya ca|\ncirabilvāṅkurāṇāṁ ca yavānyāścitrakasya ca||165||",
+      "sanskrit": "प्रपुराणानि धान्यानि जाङ्गला मृगपक्षिणः|\nकौलत्थो मुद्गयूषश्च पिप्पल्या नागरस्य च||१६४||\nशुष्कमूलकयूषश्च बिल्वस्य वरुणस्य च|\nचिरबिल्वाङ्कुराणां च यवान्याश्चित्रकस्य च||१६५||",
+      "transliteration": "prapurāṇāni dhānyāni jāṅgalā mr̥gapakṣiṇaḥ|\nkaulatthō mudgayūṣaśca pippalyā nāgarasya ca||164||\nśuṣkamūlakayūṣaśca bilvasya varuṇasya ca|\ncirabilvāṅkurāṇāṁ ca yavānyāścitrakasya ca||165||",
       "english": "More than one year old grains, meat of wild animals and birds, soup of horse-gram (kulattha) or green gram (mudga), long pepper, dry ginger, dry radish, bilva, varuna, sprouts of chirabilva, yavani and chitraka are beneficial diet articles for the patient of kapha gulma",
-      "section": "Pathya for kapha gulma"
+      "section": "Pathya for kapha gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "166",
@@ -1118,7 +1239,8 @@
       "sanskrit": "बीजपूरकहिङ्ग्वम्लवेतसक्षारदाडिमैः|\nतक्रेण तैलसर्पिर्भ्यां व्यञ्जनान्युपकल्पयेत्||१६६||",
       "transliteration": "bījapūrakahiṅgvamlavētasakṣāradāḍimaiḥ|\ntakrēṇa tailasarpirbhyāṁ vyañjanānyupakalpayēt||166||",
       "english": "Citron, asafoetida, amlavetas, kshara, pomegranate, butter milk, oil and ghee preparations are also wholesome for kapha gulma",
-      "section": "Pathya for kapha gulma"
+      "section": "Pathya for kapha gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "167",
@@ -1128,7 +1250,8 @@
       "sanskrit": "पञ्चमूलीशृतं तोयं पुराणं वारुणीरसम्|\nकफगुल्मी पिबेत्काले जीर्णं माध्वीकमेव वा||१६७||",
       "transliteration": "pañcamūlīśr̥taṁ tōyaṁ purāṇaṁ vāruṇīrasam|\nkaphagulmī pibētkālē jīrṇaṁ mādhvīkamēva vā||167||",
       "english": "Water boiled in laghu panchamula or old varuni or old honey wine should be given to drink on getting the thirst to the patient of kapha gulma",
-      "section": "Pathya for kapha gulma"
+      "section": "Pathya for kapha gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "168",
@@ -1138,7 +1261,8 @@
       "sanskrit": "यवानीचूर्णितं तक्रं बिडेन लवणीकृतम्|\nपिबेत् सन्दीपनं वातकफमूत्रानुलोमनम् ||१६८||",
       "transliteration": "yavānīcūrṇitaṁ takraṁ biḍēna lavaṇīkr̥tam|\npibēt sandīpanaṁ vātakaphamūtrānulōmanam ||168||",
       "english": "Taking of butter milk mixed with yavani (ajwain) and salted with bid-salt acts as a digestive stimulant and the regulator of flatus, urine and kapha",
-      "section": "Pathya for kapha gulma"
+      "section": "Pathya for kapha gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "169-170",
@@ -1148,7 +1272,8 @@
       "sanskrit": "सञ्चितः क्रमशो गुल्मो महावास्तुपरिग्रहः|\nकृतमूलः सिरानद्धो यदा कूर्म इवोन्नतः||१६९||\nदौर्बल्यारुचिहृल्लासकासवम्यरतिज्वरैः |\nतृष्णातन्द्राप्रतिश्यायैर्युज्यते न स सिध्यति||१७०||",
       "transliteration": "sañcitaḥ kramaśō gulmō mahāvāstuparigrahaḥ|\nkr̥tamūlaḥ sirānaddhō yadā kūrma ivōnnataḥ||169||\ndaurbalyārucihr̥llāsakāsavamyaratijvaraiḥ |\ntr̥ṣṇātandrāpratiśyāyairyujyatē na sa sidhyati||170||",
       "english": "The gulma which gradually goes on increasing, spreading over a large area, has taken firm root, is covered by veins, has convex surface like that of tortoise, and which is accompanied with weakness, anorexia, thirst, nausea, vomiting, fever, cough, coryza and drowsiness is considered as incurable",
-      "section": "Signs and symptoms of incurable gulma"
+      "section": "Signs and symptoms of incurable gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "171",
@@ -1158,7 +1283,8 @@
       "sanskrit": "गृहीत्वा सज्वरश्वासं वम्यतीसारपीडितम्|\nहृन्नाभिहस्तपादेषु शोफः कर्षति गुल्मिनम्||१७१||",
       "transliteration": "gr̥hītvā sajvaraśvāsaṁ vamyatīsārapīḍitam|\nhr̥nnābhihastapādēṣu śōphaḥ karṣati gulminam||171||",
       "english": "The patient of gulma accompanied with fever, dyspnea, vomiting and diarrhea along with edema in the epigastric and umbilical regions and on hands and feet indicate that the patient is approaching to death",
-      "section": "Signs and symptoms of bad prognosis"
+      "section": "Signs and symptoms of bad prognosis",
+      "verse_inferred": false
     },
     {
       "shloka_number": "172",
@@ -1168,7 +1294,8 @@
       "sanskrit": "रौधिरस्य तु गुल्मस्य गर्भकालव्यतिक्रमे|\nस्निग्धस्विन्नशरीरायै दद्यात् स्नेहविरेचनम्||१७२||",
       "transliteration": "raudhirasya tu gulmasya garbhakālavyatikramē|\nsnigdhasvinnaśarīrāyai dadyāt snēhavirēcanam||172||",
       "english": "The treatment of rakta gulma should be under taken only after completion of normal period of gestation i.e. 10 months. The patient should be given unctuous virechana after preparing with snehana and swedana",
-      "section": "Treatment of rakta gulma"
+      "section": "Treatment of rakta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "173",
@@ -1178,7 +1305,8 @@
       "sanskrit": "पलाशक्षारपात्रे द्वे द्वे पात्रे तैलसर्पिषोः|\nगुल्मशैथिल्यजननीं पक्त्वा मात्रां प्रयोजयेत्||१७३||",
       "transliteration": "palāśakṣārapātrē dvē dvē pātrē tailasarpiṣōḥ|\ngulmaśaithilyajananīṁ paktvā mātrāṁ prayōjayēt||173||",
       "english": "Make a semisolid preparation by heating 5 Kg of palasha-kshara with 5 kg each of ghee and oil. Administer it in sufficient dose to make the gulma soft/loose.",
-      "section": "Treatment of rakta gulma"
+      "section": "Treatment of rakta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "174-176",
@@ -1187,8 +1315,9 @@
       "verse_part": null,
       "sanskrit": "प्रभिद्येत न यद्येवं दद्याद्योनिविशोधनम् |\nक्षारेण युक्तं पललं सुधाक्षीरेण वा पुनः||१७४||\nआभ्यां वा भावितान् दद्याद्योनौ कटुकमत्स्यकान्|\nवराहमत्स्यपित्ताभ्यां लक्तकान् वा सुभावितान्||१७५||\nअधोहरैश्चोर्ध्वहरैर्भावितान् वा समाक्षिकैः|\nकिण्वं वा सगुडक्षारं दद्याद्योनिविशोधनम्||१७६||",
       "transliteration": "prabhidyēta na yadyēvaṁ dadyādyōniviśōdhanam |\nkṣārēṇa yuktaṁ palalaṁ sudhākṣīrēṇa vā punaḥ||174||\nābhyāṁ vā bhāvitān dadyādyōnau kaṭukamatsyakān|\nvarāhamatsyapittābhyāṁ laktakān vā subhāvitān||175||\nadhōharaiścōrdhvaharairbhāvitān vā samākṣikaiḥ|\nkiṇvaṁ vā saguḍakṣāraṁ dadyādyōniviśōdhanam||176||",
-      "english": "Or yeast mixed with jaggery and honey may be used for cleansing the vagina",
-      "section": "If the above mentioned treatments do not break the rakta gulma then the preparations which cleans vagina should be used locally.\nA swab well saturated with one of the following pastes may be inserted in the vagina"
+      "english": "If the above mentioned treatments do not break the rakta gulma then the preparations which cleans vagina should be used locally.\nA swab well saturated with one of the following pastes may be inserted in the vagina:\nSesame paste mixed with kshara or latex of snuhi or\nPungent fish impregnated with both kshara and latex of snuhi\nBile of hog or fish or emetic or purgative drugs or with honey\nOr yeast mixed with jaggery and honey may be used for cleansing the vagina",
+      "section": "Treatment of rakta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "177",
@@ -1198,7 +1327,8 @@
       "sanskrit": "रक्तपित्तहरं क्षारं लेहयेन्मधुसर्पिषा|\nलशुनं मदिरां तीक्ष्णां मत्स्यांश्चास्यै प्रदापयेत्||१७७||",
       "transliteration": "raktapittaharaṁ kṣāraṁ lēhayēnmadhusarpiṣā|\nlaśunaṁ madirāṁ tīkṣṇāṁ matsyāṁścāsyai pradāpayēt||177||",
       "english": "Kshara which cures raktapitta may be licked with honey and ghee. Or garlic mixed with strong wine and fish may be given in diet",
-      "section": "If the above mentioned treatments do not break the rakta gulma then the preparations which cleans vagina should be used locally.\nA swab well saturated with one of the following pastes may be inserted in the vagina"
+      "section": "Treatment of rakta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "178",
@@ -1208,7 +1338,8 @@
       "sanskrit": "बस्तिं सक्षीरगोमूत्रं सक्षारं दाशमूलिकम्|\nअदृश्यमाने रुधिरे दद्याद्गुल्मप्रभेदनम्||१७८||",
       "transliteration": "bastiṁ sakṣīragōmūtraṁ sakṣāraṁ dāśamūlikam|\nadr̥śyamānē rudhirē dadyādgulmaprabhēdanam||178||",
       "english": "Basti prepared with milk, cow's urine, kshara and decoction of dashamula should be given. Even after all these treatments, if blood does not flow from vagina then surgical intervention is required",
-      "section": "If the above mentioned treatments do not break the rakta gulma then the preparations which cleans vagina should be used locally.\nA swab well saturated with one of the following pastes may be inserted in the vagina"
+      "section": "Treatment of rakta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "179",
@@ -1218,7 +1349,8 @@
       "sanskrit": "प्रवर्तमाने रुधिरे दद्यान्मांसरसौदनम्|\nघृततैलेन चाभ्यङ्गं पानार्थं तरुणीं सुराम्||१७९||",
       "transliteration": "pravartamānē rudhirē dadyānmāṁsarasaudanam|\nghr̥tatailēna cābhyaṅgaṁ pānārthaṁ taruṇīṁ surām||179||",
       "english": "When blood starts flowing through vagina then rice with meat soup should be given to eat. Massage with ghee or oil is done and for drink new wine may be given",
-      "section": "If the above mentioned treatments do not break the rakta gulma then the preparations which cleans vagina should be used locally.\nA swab well saturated with one of the following pastes may be inserted in the vagina"
+      "section": "Treatment of rakta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "180",
@@ -1227,8 +1359,9 @@
       "verse_part": null,
       "sanskrit": "रुधिरेऽतिप्रवृत्ते तु रक्तपित्तहरीः क्रियाः|\nकार्या वातरुगार्तायाः सर्वा वातहरीः पुनः||१८०||",
       "transliteration": "rudhirē'tipravr̥ttē tu raktapittaharīḥ kriyāḥ|\nkāryā vātarugārtāyāḥ sarvā vātaharīḥ punaḥ||180||",
-      "english": "In case of excessive bleeding, the measures curative of raktapitta should be prescribed. If the patient gets vata type of pains then all the remedies curative of vata are given\nEffusion with ghee and oil should be performed. Meat of partridge (tittara) and rooster (charanayudha), sura (wine) along with its upper fluid (manda) and ghee prepared with sour drugs may be given in diet.",
-      "section": "If the above mentioned treatments do not break the rakta gulma then the preparations which cleans vagina should be used locally.\nA swab well saturated with one of the following pastes may be inserted in the vagina"
+      "english": "In case of excessive bleeding, the measures curative of raktapitta should be prescribed. If the patient gets vata type of pains then all the remedies curative of vata are given",
+      "section": "Treatment of rakta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "181-182",
@@ -1237,8 +1370,9 @@
       "verse_part": null,
       "sanskrit": "घृततैलावसेकांश्च तित्तिरींश्चरणायुधान्|\nसुरां समण्डां पूर्वं च पानमम्लस्य सर्पिषः||१८१||\nप्रयोजयेदुत्तरं वा जीवनीयेन सर्पिषा|\nअतिप्रवृत्ते रुधिरे सतिक्तेनानुवासनम्||१८२||",
       "transliteration": "ghr̥tatailāvasēkāṁśca tittirīṁścaraṇāyudhān|\nsurāṁ samaṇḍāṁ pūrvaṁ ca pānamamlasya sarpiṣaḥ||181||\nprayōjayēduttaraṁ vā jīvanīyēna sarpiṣā|\natipravr̥ttē rudhirē satiktēnānuvāsanam||182||",
-      "english": "Uttara basti with ghee prepared with jivaniya drugs should be given. In case of the excessive blood flow, anuvasana basti with ghee/oil prepared with bitter drugs should be given\nIn this chapter, sneha, sweda, sarpi-basti, churna, brimhana, gudika, vamana, virechana and raktamokshana for the patient suffering from vata-gulma have been described.\nFor the treatment of pitta gulma, sarpi prepared with tikta drugs, kshira, samshamana-niruha basti, bloodletting, counseling (ashvasana), samshamana(preparations) have been described.\nFor pakva (suppurated) gulma, surgical procedure and poultice (upanaha) are described and for that which is ruptured internally the purification (samshodhana) and palliative (samshamana) treatments are mentioned.\nFor kapha gulma, snehana, swedana, bhedana, langhana, vamana, virechana, sarpirbasti, gutika, churna, arishta, kshara, bloodletting followed by cauterization of the gulma as a last resort have been described. Line of treatment for [rakta]]-guma occurring in women has also been described.\nUse of wholesome (pathya) eats and drinks, avoidance of the respective etiological factors, continuously protection of digestive power (agni), the instruction for the patient who has undergone snehana are described.",
-      "section": "If the above mentioned treatments do not break the rakta gulma then the preparations which cleans vagina should be used locally.\nA swab well saturated with one of the following pastes may be inserted in the vagina"
+      "english": "Effusion with ghee and oil should be performed. Meat of partridge (tittara) and rooster (charanayudha), sura (wine) along with its upper fluid (manda) and ghee prepared with sour drugs may be given in diet.\nUttara basti with ghee prepared with jivaniya drugs should be given. In case of the excessive blood flow, anuvasana basti with ghee/oil prepared with bitter drugs should be given",
+      "section": "Treatment of rakta gulma",
+      "verse_inferred": false
     },
     {
       "shloka_number": "183-189",
@@ -1247,20 +1381,22 @@
       "verse_part": null,
       "sanskrit": "तत्र श्लोकाः-\nस्नेहः स्वेदः सर्पिर्बस्तिश्चूर्णानि बृंहणं गुडिकाः|\nवमनविरेकौ मोक्षः क्षतजस्य च वातगुल्मवताम्||१८३||\nसर्पिः सतिक्तसिद्धं क्षीरं प्रस्रंसनं निरूहाश्च|\nरक्तस्य चावसेचनमाश्वासनसंशमनयोगाः||१८४||\nउपनाहनं सशस्त्रं पक्वस्याभ्यन्तरप्रभिन्नस्य|\nसंशोधनसंशमने पित्तप्रभवस्य गुल्मस्य||१८५||\nस्नेहः स्वेदो भेदो लङ्घनमुल्लेखनं विरेकश्च|\nसर्पिर्बस्तिर्गुटिकाश्चूर्णमरिष्टाश्च सक्षाराः||१८६||\nगुल्मस्यान्ते दाहः कफजस्याग्रेऽपनीतरक्तस्य|\nगुल्मस्य रौधिरस्य क्रियाक्रमः स्त्रीभवस्योक्तः||१८७||\nपथ्यान्नपानसेवा हेतूनां वर्जनं यथास्वं च|\nनित्यं चाग्निसमाधिः स्निग्धस्य च सर्वकर्माणि||१८८||\nहेतुर्लिङ्गं सिद्धिः क्रियाक्रमः साध्यता न योगाश्च|\nगुल्मचिकित्सितसङ्ग्रह एतावान् व्याहृतोऽग्निवेशस्य||१८९||",
       "transliteration": "tatra ślōkāḥ-\nsnēhaḥ svēdaḥ sarpirbastiścūrṇāni br̥ṁhaṇaṁ guḍikāḥ|\nvamanavirēkau mōkṣaḥ kṣatajasya ca vātagulmavatām||183||\nsarpiḥ satiktasiddhaṁ kṣīraṁ prasraṁsanaṁ nirūhāśca|\nraktasya cāvasēcanamāśvāsanasaṁśamanayōgāḥ||184||\nupanāhanaṁ saśastraṁ pakvasyābhyantaraprabhinnasya|\nsaṁśōdhanasaṁśamanē pittaprabhavasya gulmasya||185||\nsnēhaḥ svēdō bhēdō laṅghanamullēkhanaṁ virēkaśca|\nsarpirbastirguṭikāścūrṇamariṣṭāśca sakṣārāḥ||186||\ngulmasyāntē dāhaḥ kaphajasyāgrē'panītaraktasya|\ngulmasya raudhirasya kriyākramaḥ strībhavasyōktaḥ||187||\npathyānnapānasēvā hētūnāṁ varjanaṁ yathāsvaṁ ca|\nnityaṁ cāgnisamādhiḥ snigdhasya ca sarvakarmāṇi||188||\nhēturliṅgaṁ siddhiḥ kriyākramaḥ sādhyatā na yōgāśca|\ngulmacikitsitasaṅgraha ētāvān vyāhr̥tō'gnivēśasya||189||",
-      "english": "Etiological factors, signs and symptoms, successful line of treatment, curability and otherwise and therapeutic measures are described in concise form in this chapter of Gulma Chikitsa as described by Agnivesha",
-      "section": "Summary"
+      "english": "In this chapter, sneha, sweda, sarpi-basti, churna, brimhana, gudika, vamana, virechana and raktamokshana for the patient suffering from vata-gulma have been described.\nFor the treatment of pitta gulma, sarpi prepared with tikta drugs, kshira, samshamana-niruha basti, bloodletting, counseling (ashvasana), samshamana(preparations) have been described.\nFor pakva (suppurated) gulma, surgical procedure and poultice (upanaha) are described and for that which is ruptured internally the purification (samshodhana) and palliative (samshamana) treatments are mentioned.\nFor kapha gulma, snehana, swedana, bhedana, langhana, vamana, virechana, sarpirbasti, gutika, churna, arishta, kshara, bloodletting followed by cauterization of the gulma as a last resort have been described. Line of treatment for [rakta]]-guma occurring in women has also been described.\nUse of wholesome (pathya) eats and drinks, avoidance of the respective etiological factors, continuously protection of digestive power (agni), the instruction for the patient who has undergone snehana are described.\nEtiological factors, signs and symptoms, successful line of treatment, curability and otherwise and therapeutic measures are described in concise form in this chapter of Gulma Chikitsa as described by Agnivesha",
+      "section": "Summary",
+      "verse_inferred": false
     },
     {
       "shloka_number": "5",
       "verse_start": 5,
       "verse_end": 5,
       "verse_part": null,
-      "sanskrit": "रूक्षान्नपानैरतिसेवितैर्वा शोकेन मिथ्याप्रतिकर्मणा वा|\nविचेष्टितैर्वा विषमातिमात्रैः कोष्ठे प्रकोपं समुपैति वायुः||५||",
-      "transliteration": "rūkṣānnapānairatisēvitairvā śōkēna mithyāpratikarmaṇā vā|\nvicēṣṭitairvā viṣamātimātraiḥ kōṣṭhē prakōpaṁ samupaiti vāyuḥ||5||",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते चिकित्सितस्थाने\nगुल्मचिकित्सितं नाम पञ्चमोऽध्यायः||५||",
+      "transliteration": "ityagnivēśakr̥tē tantrē carakapratisaṁskr̥tē cikitsitasthānē\ngulmacikitsitaṁ nāma pañcamō'dhyāyaḥ||5||",
       "english": "Thus fifth chapter named Gulma Chikitsa in Chikitsa Sthana in the treatise compiled by Agnivesha and revised by Charak is completed",
-      "section": "Summary"
+      "section": "Summary",
+      "verse_inferred": false
     }
   ],
-  "total_shlokas": 125,
-  "word_count": 5305
+  "total_shlokas": 126,
+  "word_count": 5456
 }

@@ -65,9 +65,22 @@ def resolve_chapter(path: Path) -> list[dict]:
         return []
     shlokas = json.loads(counterpart.read_text(encoding="utf-8"))["shlokas"]
 
-    running = [v for v in chapter["content"] if not v.get("is_colophon")]
     decisions = []
+    for pada in sorted({v.get("pada") for v in chapter["content"]}, key=lambda p: p or 0):
+        running = [
+            v for v in chapter["content"]
+            if not v.get("is_colophon") and v.get("pada") == pada
+        ]
+        decisions.extend(_resolve_run(path, running, shlokas))
+        _reflag(running)
 
+    path.write_text(json.dumps(chapter, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return decisions
+
+
+def _resolve_run(path: Path, running: list[dict], shlokas: list[dict]) -> list[dict]:
+    """Settle the uncertain verses of one run of numbering (a chapter or a quarter)."""
+    decisions = []
     for index, verse in enumerate(running):
         if not verse.get("verse_uncertain"):
             continue
@@ -132,9 +145,6 @@ def resolve_chapter(path: Path) -> list[dict]:
         else:
             decision["outcome"] = "left uncertain (no clear match)"
         decisions.append(decision)
-
-    _reflag(running)
-    path.write_text(json.dumps(chapter, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return decisions
 
 

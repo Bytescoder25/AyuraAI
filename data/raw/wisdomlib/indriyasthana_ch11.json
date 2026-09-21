@@ -3,10 +3,9 @@
   "sthana": "Indriyasthana",
   "sthana_number": 5,
   "chapter_number": 11,
-  "chapter_part": "",
   "chapter_title": "Prognosis from the Diminished Vital-heat",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083021.html",
-  "scraped_at": "2026-09-21T06:20:52+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -270,5 +269,13 @@
     }
   ],
   "total_verses": 26,
-  "word_count": 893
+  "word_count": 893,
+  "pages": [
+    {
+      "page": "-",
+      "title": "Prognosis from the Diminished Vital-heat",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083021.html",
+      "verses": 26
+    }
+  ]
 }

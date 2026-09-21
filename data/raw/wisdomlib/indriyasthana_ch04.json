@@ -3,10 +3,9 @@
   "sthana": "Indriyasthana",
   "sthana_number": 5,
   "chapter_number": 4,
-  "chapter_part": "",
   "chapter_title": "Prognostics pertaining to senses (indriya)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083014.html",
-  "scraped_at": "2026-09-21T06:21:19+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -260,5 +259,13 @@
     }
   ],
   "total_verses": 25,
-  "word_count": 797
+  "word_count": 797,
+  "pages": [
+    {
+      "page": "-",
+      "title": "Prognostics pertaining to senses (indriya)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083014.html",
+      "verses": 25
+    }
+  ]
 }

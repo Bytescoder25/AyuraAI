@@ -3,10 +3,9 @@
   "sthana": "Indriyasthana",
   "sthana_number": 5,
   "chapter_number": 6,
-  "chapter_part": "",
   "chapter_title": "Prognosis from some General symptoms",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083016.html",
-  "scraped_at": "2026-09-21T06:21:11+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -240,5 +239,13 @@
     }
   ],
   "total_verses": 23,
-  "word_count": 628
+  "word_count": 628,
+  "pages": [
+    {
+      "page": "-",
+      "title": "Prognosis from some General symptoms",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083016.html",
+      "verses": 23
+    }
+  ]
 }

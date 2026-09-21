@@ -3,10 +3,9 @@
   "sthana": "Siddhisthana",
   "sthana_number": 8,
   "chapter_number": 3,
-  "chapter_part": "",
   "chapter_title": "The Principles of the Enema Procedure (basti-sutra-sddhi)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083079.html",
-  "scraped_at": "2026-09-21T06:17:31+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -370,5 +369,13 @@
     }
   ],
   "total_verses": 36,
-  "word_count": 3150
+  "word_count": 3150,
+  "pages": [
+    {
+      "page": "-",
+      "title": "The Principles of the Enema Procedure (basti-sutra-sddhi)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083079.html",
+      "verses": 36
+    }
+  ]
 }

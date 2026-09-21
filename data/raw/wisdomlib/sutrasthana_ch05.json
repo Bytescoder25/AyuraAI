@@ -3,10 +3,9 @@
   "sthana": "Sutrasthana",
   "sthana_number": 1,
   "chapter_number": 5,
-  "chapter_part": "",
   "chapter_title": "Measure in eating (matrashita)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627515.html",
-  "scraped_at": "2026-09-21T06:25:10+00:00",
+  "scraped_at": "2026-09-21T08:11:00+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -882,5 +881,13 @@
     }
   ],
   "total_verses": 87,
-  "word_count": 3073
+  "word_count": 3073,
+  "pages": [
+    {
+      "page": "-",
+      "title": "Measure in eating (matrashita)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627515.html",
+      "verses": 87
+    }
+  ]
 }

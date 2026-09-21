@@ -8,7 +8,7 @@
   "chapter_title_english": "Fundamental Principles of Diagnosis and Jwara",
   "wiki_page": "Jwara Nidana Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Jwara_Nidana_Adhyaya",
-  "scraped_at": "2026-09-21T06:40:19+00:00",
+  "scraped_at": "2026-09-21T08:10:46+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -17,8 +17,31 @@
       "verse_part": null,
       "sanskrit": "अथातो ज्वरनिदानं व्याख्यास्यामः||१||\nइति ह स्माह भगवानात्रेयः||२||",
       "transliteration": "athātō jwaranidānaṁ vyākhyāsyāmaḥ||1||\niti ha smāha bhagavānātrēyaḥ||2||",
-      "english": "Now we shall expound the chapter \"Jwara Nidana\"(Fundamental Principles of Diagnosis and Fever). Thus said Lord Atreya.\nThe (Somatic) diseases manifest in three types, viz.\nOthers (psychic) are of two types viz.",
-      "section": ""
+      "english": "Now we shall expound the chapter \"Jwara Nidana\"(Fundamental Principles of Diagnosis and Fever). Thus said Lord Atreya.",
+      "section": "",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "3",
+      "verse_start": 3,
+      "verse_end": 3,
+      "verse_part": null,
+      "sanskrit": "इह खलु हेतुर्निमित्तमायतनं कर्ता कारणं प्रत्ययः समुत्थानं निदानमित्यनर्थान्तरम् तत्त्रिविधम्- असात्म्येन्द्रियार्थसंयोगः, प्रज्ञापराधः, परिणामश्चेति||३||",
+      "transliteration": "iha khalu hēturnimittamāyatanaṁ kartā kāraṇaṁ pratyayaḥ samutthānaṁ nidānamityanarthāntaram tattrividham-asātmyēndriyārthasaṁyōgaḥ, prajñāparādhaḥ, pariṇāmaścēti||3||",
+      "english": "Hetu, nimitta, ayatana, karta, karana, pratyaya and samutthana are synonyms of nidana (causative factors).\nNidana is of three types:\nAsatmyendriyarthasamyoga (unsuitable contact of sense organs with their objects)\nPrajnaparadha (intellectual errors or knowingly engaging in harmful activities), and\nKala (time, seasonal, temporal factors).",
+      "section": "Synonyms of Nidana (causative factors) and its types",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "4",
+      "verse_start": 4,
+      "verse_end": 4,
+      "verse_part": null,
+      "sanskrit": "अतस्त्रिविधा व्याधयः प्रादुर्भवन्ति- आग्नेयाः, सौम्याः,वायव्याश्च;-द्विविधाश्चापरे- राजसाः, तामसाश्च||४||",
+      "transliteration": "atastrividhā vyādhayaḥ prādurbhavanti- āgnēyāḥ, saumyāḥ, vāyavyāśca; dvividhāścāparē- rājasāḥ, tāmasāśca||4||",
+      "english": "The (Somatic) diseases manifest in three types, viz.\nAgneya (pitta dosha dominant diseases)\nSaumya (kapha dosha dominant diseases)\nVayavya (vata dosha dominant diseases).\nOthers (psychic) are of two types viz.\nRajas(Rajas dosha dominant diseases)\nTamas (Tamas dosha dominant diseases).",
+      "section": "Types of diseases",
+      "verse_inferred": false
     },
     {
       "shloka_number": "5",
@@ -28,7 +51,8 @@
       "sanskrit": "तत्र व्याधिरामयो गद आतङ्को यक्ष्मा ज्वरो विकारो रोग इत्यनर्थान्तरम्||५||",
       "transliteration": "tatra vyādhirāmayō gada ātaṅkō yakṣmā jvarō vikārō rōga\nityanarthāntaram||5||",
       "english": "Vyadhi, amaya, gada, atanka, yakshma, jwara, vikara and roga are synonyms of disease.",
-      "section": "Synonyms of disease"
+      "section": "Synonyms of disease",
+      "verse_inferred": false
     },
     {
       "shloka_number": "6",
@@ -38,7 +62,8 @@
       "sanskrit": "तस्योपलब्धिर्निदानपूर्वरूपलिङ्गोपशयसम्प्राप्तितः||6 ||",
       "transliteration": "tasyōpalabdhirnidānapūrvarūpaliṅgōpaśayasamprāptitaḥ ||6 ||",
       "english": "Diseases could be diagnosed by studying their nidana (etiology), poorvarupa (premonitory symptoms), linga (sign and symptoms), upashaya (pacifying factors) and samprapti (pathogenesis).",
-      "section": "Means for knowledge of disease"
+      "section": "Means for knowledge of disease",
+      "verse_inferred": false
     },
     {
       "shloka_number": "7",
@@ -48,7 +73,8 @@
       "sanskrit": "तत्र निदानं कारणमित्युक्तमग्रे||७||",
       "transliteration": "tatra nidānaṁ kāraṇamityuktamagrē ||7||",
       "english": "Nidana is the cause or etiological factor as described earlier.",
-      "section": "Definition of Nidana"
+      "section": "Definition of Nidana",
+      "verse_inferred": false
     },
     {
       "shloka_number": "8",
@@ -58,7 +84,8 @@
       "sanskrit": "पूर्वरूपं प्रागुत्पत्ति लक्षणं व्याधेः||८||",
       "transliteration": "pūrvarūpaṁ prāgutpatti lakṣaṇaṁ vyādhēḥ||8||",
       "english": "Symptoms that manifest themselves before the appearance of the disease are known as poorvarupa.",
-      "section": "Definition of Poorvarupa (premonitory signs)"
+      "section": "Definition of Poorvarupa (premonitory signs)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "9",
@@ -68,7 +95,8 @@
       "sanskrit": "प्रादुर्भूतलक्षणं पुनर्लिङ्गम् तत्र लिङ्गमाकृतिर्लक्षणं चिह्नं संस्थानं व्यञ्जनं रूपमित्यनर्थान्तरम्||९||",
       "transliteration": "prādurbhūtalakṣaṇaṁ punarliṅgam tatra liṅgamākr̥tirlakṣaṇaṁ cihnaṁ saṁsthānaṁ vyañjanaṁ rūpamityanarthāntaram ||9||",
       "english": "Sign and symptoms when fully manifested are called as linga. Linga, akruti, lakshana, chihna, samsthana, vyanjana and rupa are synonyms of linga.",
-      "section": "Definition of Linga (sign) and its synonyms"
+      "section": "Definition of Linga (sign) and its synonyms",
+      "verse_inferred": false
     },
     {
       "shloka_number": "10",
@@ -78,7 +106,8 @@
       "sanskrit": "उपशयः पुनर्हेतुव्याधिविपरीतानां विपरीतार्थकारिणां चौषधाहारविहाराणामुपयोगः सुखानुबन्धः||१०||",
       "transliteration": "upaśayaḥ punarhētuvyādhiviparītānāṁ viparītārthakāriṇāṁ\ncauṣadhāhāravihārāṇāmupayōgaḥ sukhānubandhaḥ||10||",
       "english": "Medicines, diets and regimens that bring about relief either by acting directly on the cause of a disease or the disease itself or by producing such effects indirectly are termed upashaya (pacifying factors).",
-      "section": "Definition of Upashaya (pacifying factors)"
+      "section": "Definition of Upashaya (pacifying factors)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "11",
@@ -88,7 +117,63 @@
       "sanskrit": "सम्प्राप्तिर्जातिरागतिरित्यनर्थान्तरं व्याधेः||११||",
       "transliteration": "samprāptirjātirāgatirityanarthāntaraṁ vyādhēḥ||11||",
       "english": "Jati and agati are synonyms of Samprapti (pathogenesis) of the disease.\nLike nidana and rupa, samprapti has been described here with its synonyms which are indicative of its definition.",
-      "section": "Samprapti (pathogenesis)"
+      "section": "Definition",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "12",
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_part": null,
+      "sanskrit": "सा सङ्ख्याप्राधान्यविधिविकल्पबलकालविशेषैर्भिद्यते|१२|",
+      "transliteration": "sā saṅkhyāprādhānyavidhivikalpabalakālaviśēṣairbhidyatē|12|",
+      "english": "Samprapti can be further classified, depending upon certain specific characteristics, by sankhya (numerical classification), pradhanya (dominance of dosha), vidhi (types of diseases), vikalpa (dominance of one or the other attributes of dosha), and bala-kala vishesha (the time of manifestation or aggravation of the disease).",
+      "section": "Types of samprapti (pathogenesis)",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "12",
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_part": null,
+      "sanskrit": "सङ्ख्या तावद्यथा- अष्टौ ज्वराः, पञ्च गुल्माः, सप्त कुष्ठान्येवमादिः|१२|",
+      "transliteration": "saṅkhyā tāvadyathā-aṣṭau jvarāḥ, pañca gulmāḥ, sapta\nkuṣṭhānyēvamādiḥ|12|",
+      "english": "Sankhya type of classification of samprapti numerically groups diseases by their pathogenesis, such as, eight types of jwara(fever), five types of gulma (abdominal lump), seven types of kushtha (skin diseases), etc. [12.1].",
+      "section": "Samkhya samprapti (numerical classification)",
+      "verse_inferred": true
+    },
+    {
+      "shloka_number": "12",
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_part": null,
+      "sanskrit": "प्राधान्यं पुनर्दोषाणां तरतमाभ्यामुपलभ्यते तत्र द्वयोस्तरः, त्रिषु तम इति|१२|",
+      "transliteration": "prādhānyaṁ punardōṣāṇāṁ taratamābhyāmupalabhyatē| tatra dvayōstaraḥ, triṣu tama iti |12|",
+      "english": "Pradhanya (dominance) indicates the dominance or primacy of one particular dosha above other dosha. If two dosha get vitiated, the comparative term tara is used to indicate the predominant one. If, all the three dosha get vitiated then the superlative term tama is used to indicate the most predominant one. [12.2]",
+      "section": "Pradhanya samprapti (Classification on dominance)",
+      "verse_inferred": true
+    },
+    {
+      "shloka_number": "12",
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_part": null,
+      "sanskrit": "विधिर्नाम- द्विविधा व्याधयो निजागन्तुभेदेन,त्रिविधास्त्रिदोषभेदेन, चतुर्विधाः साध्यासाध्यमृदुदारुणभेदेन|१२|",
+      "transliteration": "vidhirnāma- dvividhā vyādhayō nijāgantubhēdēna, trividhāstridōṣabhēdēna, caturvidhāḥ sādhyāsādhyamr̥dudāruṇabhēdēna|12|",
+      "english": "Diseases are of two varieties - nija (endogenous) or agantu (exogenous). On the basis of vitiation of the doshas, diseases could be of three types; they could also be of four varieties, viz. sadhya (curable), asadhya (incurable), mrudu (mild), and daruna (severe). [12.3]",
+      "section": "Vidhi samprapti (Classification on prognosis)",
+      "verse_inferred": true
+    },
+    {
+      "shloka_number": "12",
+      "verse_start": 12,
+      "verse_end": 12,
+      "verse_part": null,
+      "sanskrit": "समवेतानां पुनर्दोषाणामंशांशबलविकल्पो विकल्पोऽस्मिन्नर्थे|१२|",
+      "transliteration": "samavētānāṁ punardōṣāṇāmaṁśāṁśabalavikalpō vikalpō'sminnarthē|12|",
+      "english": "Predominance of one or the other attribute of the three dosha (in the manifestation of the disease) is known as vikalpa here. [12.4]",
+      "section": "Vikalpa samprapti (pathogenesis on fraction of dosha)",
+      "verse_inferred": true
     },
     {
       "shloka_number": "12",
@@ -96,9 +181,10 @@
       "verse_end": 12,
       "verse_part": null,
       "sanskrit": "बलकालविशेषः पुनर्व्याधीनामृत्वहोरात्राहारकालविधिविनियतो भवति||१२||",
-      "transliteration": "balakālaviśēṣaḥ punarvyādhīnāmr̥tvahōrātrāhārakālavidhiviniyatō\nbhavati||12||",
-      "english": "Samprapti can be further classified, depending upon certain specific characteristics, by sankhya (numerical classification), pradhanya (dominance of dosha), vidhi (types of diseases), vikalpa (dominance of one or the other attributes of dosha), and bala-kala vishesha (the time of manifestation or aggravation of the disease).\nSankhya type of classification of samprapti numerically groups diseases by their pathogenesis, such as, eight types of jwara(fever), five types of gulma (abdominal lump), seven types of kushtha (skin diseases), etc. [12.1].\nPradhanya (dominance) indicates the dominance or primacy of one particular dosha above other dosha. If two dosha get vitiated, the comparative term tara is used to indicate the predominant one. If, all the three dosha get vitiated then the superlative term tama is used to indicate the most predominant one. [12.2]\nDiseases are of two varieties - nija (endogenous) or agantu (exogenous). On the basis of vitiation of the doshas, diseases could be of three types; they could also be of four varieties, viz. sadhya (curable), asadhya (incurable), mrudu (mild), and daruna (severe). [12.3]\nPredominance of one or the other attribute of the three dosha (in the manifestation of the disease) is known as vikalpa here. [12.4]\nSpecific time of aggravation and manifestation of diseases is determined on the basis of the variations in seasons, time of the day (or night), and intake of food. [12.5]",
-      "section": "Samprapti (pathogenesis)"
+      "transliteration": "balakālaviśēṣaḥ punarvyādhīnāmr̥tvahōrātrāhārakālavidhiviniyatō",
+      "english": "Specific time of aggravation and manifestation of diseases is determined on the basis of the variations in seasons, time of the day (or night), and intake of food. [12.5]",
+      "section": "Bala Kala (time of aggravation) samprapti",
+      "verse_inferred": false
     },
     {
       "shloka_number": "13",
@@ -108,7 +194,8 @@
       "sanskrit": "तस्माद्व्याधीन् भिषगनुपहतसत्त्वबुद्धिर्हेत्वादिभिर्भावैर्यथावदनुबुद्ध्येत||१३||",
       "transliteration": "tasmādvyādhīn\nbhiṣaganupahatasattvabuddhirhētvādibhirbhāvairyathāvadanubuddhyēta||13||",
       "english": "On the basis of these factors, physicians should properly diagnose a disease without any affliction in mind and intellect (i.e., without any prejudice or preconceived ideas).",
-      "section": "Samprapti (pathogenesis)"
+      "section": "Bala Kala (time of aggravation) samprapti",
+      "verse_inferred": false
     },
     {
       "shloka_number": "14",
@@ -118,9 +205,10 @@
       "sanskrit": "इत्यर्थसङ्ग्रहो निदानस्थानस्योद्दिष्टो भवति तं विस्तरेणोपदिशन्तो भूयस्तरमतोऽनुव्याख्यास्यामः||१४||",
       "transliteration": "ityarthasaṅgrahō nidānasthānasyōddiṣṭō bhavati| taṁ vistarēṇōpadiśantō\nbhūyastaramatō'nuvyākhyāsyāmaḥ||14||",
       "english": "In brief, the above topics are the objectives of this section 'Diagnosis of diseases' (Nidana Sthana). They will again be discussed in detail later in this chapter.",
-      "section": "Samprapti (pathogenesis)"
+      "section": "Bala Kala (time of aggravation) samprapti",
+      "verse_inferred": false
     }
   ],
-  "total_shlokas": 11,
-  "word_count": 450
+  "total_shlokas": 18,
+  "word_count": 517
 }

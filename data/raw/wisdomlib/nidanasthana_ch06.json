@@ -3,10 +3,9 @@
   "sthana": "Nidanasthana",
   "sthana_number": 2,
   "chapter_number": 6,
-  "chapter_part": "",
   "chapter_title": "The Pathology of Consumption (shosha-nidana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629260.html",
-  "scraped_at": "2026-09-21T06:22:36+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -260,5 +259,13 @@
     }
   ],
   "total_verses": 25,
-  "word_count": 1918
+  "word_count": 1918,
+  "pages": [
+    {
+      "page": "-",
+      "title": "The Pathology of Consumption (shosha-nidana)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629260.html",
+      "verses": 25
+    }
+  ]
 }

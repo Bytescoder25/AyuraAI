@@ -3,10 +3,9 @@
   "sthana": "Sutrasthana",
   "sthana_number": 1,
   "chapter_number": 1,
-  "chapter_part": "",
   "chapter_title": "The Quest for Longevity (dirgha-jivita)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627511.html",
-  "scraped_at": "2026-09-21T06:25:23+00:00",
+  "scraped_at": "2026-09-21T08:11:00+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -1110,5 +1109,13 @@
     }
   ],
   "total_verses": 110,
-  "word_count": 3492
+  "word_count": 3492,
+  "pages": [
+    {
+      "page": "-",
+      "title": "The Quest for Longevity (dirgha-jivita)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627511.html",
+      "verses": 110
+    }
+  ]
 }

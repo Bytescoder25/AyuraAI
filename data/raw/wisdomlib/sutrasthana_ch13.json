@@ -3,10 +3,9 @@
   "sthana": "Sutrasthana",
   "sthana_number": 1,
   "chapter_number": 13,
-  "chapter_part": "",
   "chapter_title": "Oleation Therapy (Sneha)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627523.html",
-  "scraped_at": "2026-09-21T06:24:44+00:00",
+  "scraped_at": "2026-09-21T08:11:00+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -890,5 +889,13 @@
     }
   ],
   "total_verses": 88,
-  "word_count": 2864
+  "word_count": 2864,
+  "pages": [
+    {
+      "page": "-",
+      "title": "Oleation Therapy (Sneha)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627523.html",
+      "verses": 88
+    }
+  ]
 }

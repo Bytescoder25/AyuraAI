@@ -25,6 +25,8 @@ REPORTS = ROOT / "data" / "reports"
 
 HTML_ARTIFACT_RE = re.compile(r"<[a-z/][^>]*>|&[a-z]{2,6};|&#\d+;", re.I)
 WORD_COUNT_RANGE = (300_000, 600_000)
+# "... नाम पञ्चविंशोऽध्यायः" — the Sanskrit line that closes a chapter.
+CLOSING_LINE_RE = re.compile(r"ध्यायः")
 
 
 def load(source: str) -> list[dict]:
@@ -64,6 +66,12 @@ def check_source(source: str, chapters: list[dict]) -> dict:
             f"found {got}" + (f", missing {missing}" if missing else ""),
         ))
 
+    checks.append((
+        f"One file per chapter ({TOTAL_CHAPTERS})",
+        len(chapters) == TOTAL_CHAPTERS,
+        f"{len(chapters)} files",
+    ))
+
     empty = [
         f"{c['sthana']} ch{c['chapter_number']}{c.get('chapter_part') or ''}"
         for c in chapters
@@ -73,11 +81,18 @@ def check_source(source: str, chapters: list[dict]) -> dict:
 
     entries = [entry for chapter in chapters for entry in entries_of(chapter)]
 
-    missing_english = sum(1 for entry in entries if not text_of(entry).strip())
+    # A chapter's closing Sanskrit line ("... नाम पञ्चमोऽध्यायः समाप्तः") is often
+    # left untranslated on the site; every other entry needs its translation.
+    untranslated_colophons = [
+        entry for entry in entries
+        if not text_of(entry).strip() and CLOSING_LINE_RE.search(entry.get("sanskrit", ""))
+    ]
+    missing_english = sum(1 for entry in entries if not text_of(entry).strip()) - len(untranslated_colophons)
     checks.append((
         "Text present for every verse",
         missing_english == 0,
-        f"{missing_english} of {len(entries)} verses have no text",
+        f"{missing_english} of {len(entries)} verses have no text"
+        + (f" ({len(untranslated_colophons)} untranslated closing lines allowed)" if untranslated_colophons else ""),
     ))
 
     if any("shlokas" in chapter for chapter in chapters):
@@ -91,12 +106,35 @@ def check_source(source: str, chapters: list[dict]) -> dict:
 
         backwards = [
             entry.get("shloka_number") for entry in entries
-            if entry["verse_end"] < entry["verse_start"]
+            if not isinstance(entry.get("verse_start"), int)
+            or not isinstance(entry.get("verse_end"), int)
+            or entry["verse_end"] < entry["verse_start"]
         ]
         checks.append((
             "Every shloka number is a valid range",
             not backwards,
             f"{len(backwards)} invalid: {backwards[:5]}",
+        ))
+
+        # The same Sanskrit must not be attached to two entries — the signature
+        # of pairing a translation with the wrong block. Compared per chapter,
+        # ignoring spacing; very short formulae ("thus said Atreya") repeat
+        # legitimately in the text and are skipped.
+        attached_twice = []
+        for chapter in chapters:
+            texts = [
+                (e["shloka_number"], re.sub(r"\s", "", e.get("sanskrit", "")))
+                for e in chapter["shlokas"]
+            ]
+            for i, (number, text) in enumerate(texts):
+                if len(text) < 40:
+                    continue
+                if any(j != i and text in other for j, (_, other) in enumerate(texts)):
+                    attached_twice.append(f"{chapter['sthana']} ch{chapter['chapter_number']} v{number}")
+        checks.append((
+            "No Sanskrit attached to two entries",
+            not attached_twice,
+            f"{len(attached_twice)} found: {attached_twice[:4]}",
         ))
 
         unnormalised = sum(
@@ -142,7 +180,10 @@ def check_source(source: str, chapters: list[dict]) -> dict:
                 e for e in chapter["content"]
                 if not e.get("is_colophon") and isinstance(e.get("verse_start"), int)
             ]
-            for before, here in zip(running, running[1:]):
+            # Quarters (Chikitsasthana 1, 2) restart their numbering: compare
+            # neighbours only within the same quarter.
+            pairs = [(a, b) for a, b in zip(running, running[1:]) if a.get("pada") == b.get("pada")]
+            for before, here in pairs:
                 if (
                     here["verse_start"] < before["verse_start"]
                     and not here.get("verse_uncertain")

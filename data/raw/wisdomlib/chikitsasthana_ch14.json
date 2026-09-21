@@ -3,10 +3,9 @@
   "sthana": "Chikitsasthana",
   "sthana_number": 6,
   "chapter_number": 14,
-  "chapter_part": "",
   "chapter_title": "The therapeutics of Abdominal Piles (arshas-cikitsa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083043.html",
-  "scraped_at": "2026-09-21T06:19:35+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -1730,5 +1729,13 @@
     }
   ],
   "total_verses": 172,
-  "word_count": 8355
+  "word_count": 8355,
+  "pages": [
+    {
+      "page": "-",
+      "title": "The therapeutics of Abdominal Piles (arshas-cikitsa)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083043.html",
+      "verses": 172
+    }
+  ]
 }

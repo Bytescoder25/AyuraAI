@@ -8,7 +8,7 @@
   "chapter_title_english": "Signs of instant death and incurable complications of several diseases",
   "wiki_page": "Sadyomaraneeyam Indriyam Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Sadyomaraneeyam_Indriyam_Adhyaya",
-  "scraped_at": "2026-09-21T06:38:13+00:00",
+  "scraped_at": "2026-09-21T08:10:45+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -18,7 +18,8 @@
       "sanskrit": "अथातः सद्योमरणीयमिन्द्रियं व्याख्यास्यामः||१||\nइति ह स्माह भगवानात्रेयः||२||",
       "transliteration": "athātaḥ sadyōmaraṇīyamindriyaṁ vyākhyāsyāmaḥ||1||\niti ha smāha bhagavānātrēyaḥ||2||",
       "english": "We shall now expound the chapter \"Sadyomaraneeyam Indriyam Adhyaya\" (Signs of instant death and incurable complications of several diseases). Thus said Lord Atreya.",
-      "section": ""
+      "section": "",
+      "verse_inferred": false
     },
     {
       "shloka_number": "3",
@@ -28,7 +29,8 @@
       "sanskrit": "सद्यस्तितिक्षतः प्राणाँल्लक्षणानि पृथक् पृथक्|\nअग्निवेश! प्रवक्ष्यामि संस्पृष्टो यैर्न जीवति||३||",
       "transliteration": "sadyastitikṣataḥ prāṇāmँllakṣaṇāni pr̥thak pr̥thak|\nagnivēśa! pravakṣyāmi saṁspr̥ṣṭō yairna jīvati||3||",
       "english": "Oh Agnivesha! I shall describe separately the ''signs and symptoms indicative of impending instantaneous death''. The patient afflicted with these signs and symptoms does not survive.",
-      "section": ""
+      "section": "",
+      "verse_inferred": false
     },
     {
       "shloka_number": "4",
@@ -38,17 +40,19 @@
       "sanskrit": "वाताष्ठीला सुसंवृद्धा तिष्ठन्ती दारुणा हृदि|\nतृष्णयाऽभिपरीतस्य सद्यो मुष्णाति जीवितम्||४||",
       "transliteration": "vātāṣṭhīlā susaṁvr̥ddhā tiṣṭhantī dāruṇā hr̥di|\ntr̥ṣṇayā'bhiparītasya sadyō muṣṇāti jīvitam||4||",
       "english": "The patient of painful and fully manifested vatashthila (hard tumor caused by vitiated vata) in the cardiac region if, suffers from intense thirst, then he instantly dies.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "5",
       "verse_start": 5,
       "verse_end": 5,
       "verse_part": null,
-      "sanskrit": "पिण्डिके शिथिलीकृत्य जिह्मीकृत्य च नासिकाम्|\nवायुः शरीरे विचरन् सद्यो मुष्णाति जीवितम्||५||",
-      "transliteration": "piṇḍikē śithilīkr̥tya jihmīkr̥tya ca nāsikām|\nvāyuḥ śarīrē vicaran sadyō muṣṇāti jīvitam||5||",
-      "english": "If patient develops laxity in the calf muscles and irregularity in the structure of the nose due to the movement of abnormal vata all over the body, then he instantly dies.\nIf the eye brows of patient are dislocated (drooped) and severe burning sensation in the body develops, and patient suffers from hiccup, he instantly dies..",
-      "section": "List of signs of instantaneous death"
+      "sanskrit": "पिण्डिके शिथिलीकृत्य जिह्मीकृत्य च नासिकाम्|\nवायुः शरीरे विचरन् सद्यो मुष्णाति जीवितम्||५||\nभ्रुवौ यस्य च्युते स्थानादन्तर्दाहश्च दारुणः|\nतस्य हिक्काकरो रोगः सद्यो मुष्णाति जीवितम्||६||",
+      "transliteration": "piṇḍikē śithilīkr̥tya jihmīkr̥tya ca nāsikām|\nvāyuḥ śarīrē vicaran sadyō muṣṇāti jīvitam||5||\nbhruvau yasya cyutē sthānādantardāhaśca dāruṇaḥ|\ntasya hikkākarō rōgaḥ sadyō muṣṇāti jīvitam||6||",
+      "english": "If patient develops laxity in the calf muscles and irregularity in the structure of the nose due to the movement of abnormal vata all over the body, then he instantly dies.",
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "7",
@@ -57,8 +61,9 @@
       "verse_part": null,
       "sanskrit": "क्षीणशोणितमांसस्य वायुरूर्ध्वगतिश्चरन्|\nउभे मन्ये समे यस्य सद्यो मुष्णाति जीवितम्||७||",
       "transliteration": "kṣīṇaśōṇitamāṁsasya vāyurūrdhvagatiścaran|\nubhē manyē samē yasya sadyō muṣṇāti jīvitam||7||",
-      "english": "Diminution of blood and flesh in a patient, who is suffering from distension of both the manya (carotid regions of the neck) by the abnormal vata moving upwards leads to death.",
-      "section": "List of signs of instantaneous death"
+      "english": "If the eye brows of patient are dislocated (drooped) and severe burning sensation in the body develops, and patient suffers from hiccup, he instantly dies..\nDiminution of blood and flesh in a patient, who is suffering from distension of both the manya (carotid regions of the neck) by the abnormal vata moving upwards leads to death.",
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "8",
@@ -68,7 +73,8 @@
       "sanskrit": "अन्तरेण गुदं गच्छन् नाभिं च सहसाऽनिलः|\nकृशस्य वङ्क्षणौ गृह्णन् सद्यो मुष्णाति जीवितम्||८||",
       "transliteration": "antarēṇa gudaṁ gacchan nābhiṁ ca sahasā'nilaḥ|\nkr̥śasya vaṅkṣaṇau gr̥hṇan sadyō muṣṇāti jīvitam||8||",
       "english": "If a weak patient develops suffering in the groin region due to sudden aggravation of vata between the anus and the umbilicus, then he instantly dies.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "9",
@@ -78,7 +84,8 @@
       "sanskrit": "वितत्य पर्शुकाग्राणि गृहीत्वोरश्च मारुतः|\nस्तिमितस्यायताक्षस्य सद्यो मुष्णाति जीवितम्||९||",
       "transliteration": "vitatya parśukāgrāṇi gr̥hītvōraśca mārutaḥ|\nstimitasyāyatākṣasya sadyō muṣṇāti jīvitam||9||",
       "english": "Stretching of the tip of ribs by the aggravated vata afflicting the chest of a patient, whose eyes are dilated and who feels staimitya (as if covered with a wet cloth) leads to instant death.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "10",
@@ -88,7 +95,8 @@
       "sanskrit": "हृदयं च गुदं चोभे गृहीत्वा मारुतो बली|\nदुर्बलस्य विशेषेण सद्यो मुष्णाति जीवितम्||१०||",
       "transliteration": "hr̥dayaṁ ca gudaṁ cōbhē gr̥hītvā mārutō balī|\ndurbalasya viśēṣēṇa sadyō muṣṇāti jīvitam||10||",
       "english": "Congestion/constriction of both heart and anus by strongly aggravated vata in a weak patient leads to instant death.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "11",
@@ -98,7 +106,8 @@
       "sanskrit": "वङ्क्षणं च गुदं चोभे गृहीत्वा मारुतो बली|\nश्वासं सञ्जनयञ्जन्तोः सद्यो मुष्णाति जीवितम्||११||",
       "transliteration": "vaṅkṣaṇaṁ ca gudaṁ cōbhē gr̥hītvā mārutō balī|\nśvāsaṁ sañjanayañjantōḥ sadyō muṣṇāti jīvitam||11||",
       "english": "If a patient develops severe dyspnea due to congestion/constriction of both groins and anus by strongly aggravated vata, he dies instantly.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "12",
@@ -108,7 +117,8 @@
       "sanskrit": "नाभिं मूत्रं बस्तिशीर्षं पुरीषं चापि मारुतः|\nप्रच्छिन्नं जनयञ्छूलं सद्यो मुष्णाति जीवितम्||१२||",
       "transliteration": "nābhiṁ mūtraṁ bastiśīrṣaṁ purīṣaṁ cāpi mārutaḥ|\npracchinnaṁ janayañchūlaṁ sadyō muṣṇāti jīvitam||12||",
       "english": "If a patient develops severe cutting pain in umbilicus, urination, top of urinary bladder, defecation caused by strongly aggravated vata, he dies instantly.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "13",
@@ -118,7 +128,8 @@
       "sanskrit": "भिद्येते वङ्क्षणौ यस्य वातशूलैः समन्ततः|\nभिन्नं पुरीषं तृष्णा च सद्यः प्राणाञ्जहाति सः||१३||",
       "transliteration": "bhidyētē vaṅkṣaṇau yasya vātaśūlaiḥ samantataḥ|\nbhinnaṁ purīṣaṁ tr̥ṣṇā ca sadyaḥ prāṇāñjahāti saḥ||13||",
       "english": "If a patient suffering from pricking pain in the groin region caused by the vitiated vata develops diarrhea and thirst, he dies instantly.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "14",
@@ -128,7 +139,8 @@
       "sanskrit": "आप्लुतं मारुतेनेह शरीरं यस्य केवलम्|\nभिन्नं पुरीषं तृष्णा च सद्यो जह्यात् स जीवितम्||१४||",
       "transliteration": "āplutaṁ mārutēnēha śarīraṁ yasya kēvalam|\nbhinnaṁ purīṣaṁ tr̥ṣṇā ca sadyō jahyāt sa jīvitam||14||",
       "english": "The patient whose entire body is already pervaded by aggravated vata, if suffers from diarrhea and thirst, dies instantly.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "15",
@@ -138,7 +150,8 @@
       "sanskrit": "शरीरं शोफितं यस्य वाताशोफेन देहिनः|\nभिन्नं पुरीषं तृष्णा च सद्यो जह्यात् स जीवितम्||१५||",
       "transliteration": "śarīraṁ śōphitaṁ yasya vātāśōphēna dēhinaḥ|\nbhinnaṁ purīṣaṁ tr̥ṣṇā ca sadyō jahyāt sa jīvitam||15||",
       "english": "The patient whose body is swollen because of vata dominant shotha and suffers from diarrhea and thirst, dies instantly",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "16",
@@ -148,7 +161,8 @@
       "sanskrit": "आमाशयसमुत्थाना यस्य स्यात् परिकर्तिका|\nभिन्नं पुरीषं तृष्णा च सद्यः प्राणाञ्जहाति सः||१६||",
       "transliteration": "āmāśayasamutthānā yasya syāt parikartikā|\nbhinnaṁ purīṣaṁ tr̥ṣṇā ca sadyaḥ prāṇāñjahāti saḥ||16||",
       "english": "The patient having cutting pain originated from amashaya (stomach including the small-intestine) suffers from diarrhea and thirst, dies instantly.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "17",
@@ -158,7 +172,8 @@
       "sanskrit": "पक्वाशयसमुत्थाना यस्य स्यात् परिकर्तिका|\nतृष्णा गुदग्रहश्चोग्रः सद्यो जह्यात् स जीवितम्||१७||",
       "transliteration": "pakvāśayasamutthānā yasya syāt parikartikā|\ntr̥ṣṇā gudagrahaścōgraḥ sadyō jahyāt sa jīvitam||17||",
       "english": "The patient having cutting pain originated from pakvashaya (large intestine) suffers from thirst and severe anal spasm, dies instantly.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "18",
@@ -168,7 +183,8 @@
       "sanskrit": "पक्वाशयमधिष्ठाय हत्वा सञ्ज्ञां च मारुतः|\nकण्ठे घुर्घुरकं कृत्वा सद्यो हरति जीवितम्||१८||",
       "transliteration": "pakvāśayamadhiṣṭhāya hatvā sañjñāṁ ca mārutaḥ|\nkaṇṭhē ghurghurakaṁ kr̥tvā sadyō harati jīvitam||18||",
       "english": "If abnormal vata having its site of manifestation in pakvashaya (large intestine) causes unconsciousness and develops stertorious breathing (obstruction of breathing by kapha) in the throat, the patient dies instantly.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "19",
@@ -178,7 +194,8 @@
       "sanskrit": "दन्ताः कर्दमदिग्धाभा मुखं चूर्णकसन्निभम्|\nसिप्रायन्ते च गात्राणि लिङ्गं सद्यो मरिष्यतः||१९||",
       "transliteration": "dantāḥ kardamadigdhābhā mukhaṁ cūrṇakasannibham|\nsiprāyantē ca gātrāṇi liṅgaṁ sadyō mariṣyataḥ||19||",
       "english": "Appearance of teeth as if adhered with mud, face as if covered with ashes and excessive perspiration, are signs of the patient who will die soon.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "20",
@@ -188,7 +205,8 @@
       "sanskrit": "तृष्णाश्वासशिरोरोगमोहदौर्बल्यकूजनैः|\nस्पृष्टः प्राणाञ्जहात्याशु शकृद्भेदेन चातुरः||२०||",
       "transliteration": "tr̥ṣṇāśvāsaśirōrōgamōhadaurbalyakūjanaiḥ|\nspr̥ṣṭaḥ prāṇāñjahātyāśu śakr̥dbhēdēna cāturaḥ||20||",
       "english": "Appearance of diarrhea in a patient having thirst, dyspnea, shiroroga (headache), unconsciousness, debility and groaning sound from the throat are signs of the patient who will die soon.",
-      "section": "List of signs of instantaneous death"
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false
     },
     {
       "shloka_number": "21",
@@ -198,7 +216,8 @@
       "sanskrit": "तत्र श्लोकः-\nएतानि खलु लिङ्गानि यः सम्यगवबुध्यते|\nस जीवितं च मर्त्यानां मरणं चावबुध्यते||२१||",
       "transliteration": "tatra ślōkaḥ-\nētāni khalu liṅgāni yaḥ samyagavabudhyatē|\nsa jīvitaṁ ca martyānāṁ maraṇaṁ cāvabudhyatē||21||",
       "english": "The physician who perfectly comprehends these signs can very well anticipate the survival or death of the patient.",
-      "section": "Summary"
+      "section": "Summary",
+      "verse_inferred": false
     }
   ],
   "total_shlokas": 19,

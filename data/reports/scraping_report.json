@@ -2,7 +2,7 @@
   "sources": [
     {
       "source": "wisdomlib",
-      "chapters_scraped": 142,
+      "chapters_scraped": 120,
       "distinct_chapters": 120,
       "verses": 8000,
       "word_count": 375486,
@@ -58,6 +58,11 @@
           "detail": "found 12"
         },
         {
+          "check": "One file per chapter (120)",
+          "passed": true,
+          "detail": "120 files"
+        },
+        {
           "check": "No empty chapters",
           "passed": true,
           "detail": "0 empty: []"
@@ -90,7 +95,7 @@
         {
           "check": "Website label typos repaired or flagged",
           "passed": true,
-          "detail": "54 repaired, 10 flagged uncertain (see label_note)"
+          "detail": "55 repaired, 10 flagged uncertain (see label_note)"
         },
         {
           "check": "Word count in 300,000-600,000",
@@ -104,8 +109,8 @@
       "source": "carakaonline",
       "chapters_scraped": 120,
       "distinct_chapters": 120,
-      "verses": 4550,
-      "word_count": 318959,
+      "verses": 5091,
+      "word_count": 369862,
       "checks": [
         {
           "check": "All 8 Sthanas scraped",
@@ -158,6 +163,11 @@
           "detail": "found 12"
         },
         {
+          "check": "One file per chapter (120)",
+          "passed": true,
+          "detail": "120 files"
+        },
+        {
           "check": "No empty chapters",
           "passed": true,
           "detail": "0 empty: []"
@@ -165,17 +175,22 @@
         {
           "check": "Text present for every verse",
           "passed": true,
-          "detail": "0 of 4550 verses have no text"
+          "detail": "0 of 5091 verses have no text (2 untranslated closing lines allowed)"
         },
         {
           "check": "Sanskrit present for >=90% of shlokas",
           "passed": true,
-          "detail": "4471/4550 = 98.3%"
+          "detail": "5064/5091 = 99.5%"
         },
         {
           "check": "Every shloka number is a valid range",
           "passed": true,
           "detail": "0 invalid: []"
+        },
+        {
+          "check": "No Sanskrit attached to two entries",
+          "passed": true,
+          "detail": "0 found: []"
         },
         {
           "check": "Devanagari is NFC normalized",
@@ -190,12 +205,12 @@
         {
           "check": "Every verse carries a number",
           "passed": true,
-          "detail": "0 of 4550 unnumbered"
+          "detail": "0 of 5091 unnumbered"
         },
         {
           "check": "Word count in 300,000-600,000",
           "passed": true,
-          "detail": "318,959 words"
+          "detail": "369,862 words"
         }
       ],
       "passed": true

@@ -8,7 +8,7 @@
   "chapter_title_english": "Oleation therapies",
   "wiki_page": "Sneha Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Sneha_Adhyaya",
-  "scraped_at": "2026-09-21T06:41:44+00:00",
+  "scraped_at": "2026-09-21T08:10:46+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -18,7 +18,8 @@
       "sanskrit": "अथातः स्नेहाध्यायं व्याख्यास्यामः||१|| इति ह स्माह भगवानात्रेयः||२||",
       "transliteration": "athātaḥ snēhādhyāyaṁ vyākhyāsyāmaḥ||1|| iti ha smāha bhagavānātrēyaḥ||2||",
       "english": "Now we shall expound the chapter \"Sneha\" (Oleation therapies). Thus said Lord Atreya.",
-      "section": ""
+      "section": "",
+      "verse_inferred": false
     },
     {
       "shloka_number": "3",
@@ -28,7 +29,8 @@
       "sanskrit": "साङ्ख्यैः सङ्ख्यातसङ्ख्येयैः सहासीनं पुनर्वसुम्|\nजगद्धितार्थं पप्रच्छ वह्निवेशः स्वसंशयम्||३||",
       "transliteration": "sāṅkhyaiḥ saṅkhyātasaṅkhyēyaiḥ sahāsīnaṁ punarvasum|\njagaddhitārthaṁ papraccha vahnivēśaḥ svasaṁśayam||3||",
       "english": "Noticing Punarvasu sitting among learned sages, Agnivesha shared his doubts for the wellbeing of world by asking the following questions.",
-      "section": "Questions asked by Agnivesha"
+      "section": "Questions asked by Agnivesha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "4-8",
@@ -37,8 +39,9 @@
       "verse_part": null,
       "sanskrit": "किंयोनयः कति स्नेहाः के च स्नेहगुणाः पृथक्|\nकालानुपाने के कस्य कति काश्च विचारणाः||४||\nकति मात्राः कथम्मानाः का च केषूपदिश्यते|\nकश्च केभ्यो हितः स्नेहः प्रकर्षः स्नेहने च कः||५||\nस्नेह्याः के के न च स्निग्धास्निग्धातिस्निग्धलक्षणम्|\nकिं पानात् प्रथमं पीते जीर्णे किञ्च हिताहितम्||६||\nके मृदुक्रूरकोष्ठाः का व्यापदः सिद्धयश्च काः|\nअच्छे संशोधने चैव स्नेहे का वृत्तिरिष्यते||७||\nविचारणाः केषु योज्या विधिना केन तत् प्रभो!|\nस्नेहस्यामितविज्ञान ज्ञानमिच्छामि वेदितुम्||८||",
       "transliteration": "kiṁyōnayaḥ kati snēhāḥ kē ca snēhaguṇāḥ pr̥thak|\nkālānupānē kē kasya kati kāśca vicāraṇāḥ||4||\nkati mātrāḥ kathammānāḥ kā ca kēṣūpadiśyatē|\nkaśca kēbhyō hitaḥ snēhaḥ prakarṣaḥ snēhanē ca kaḥ||5||\nsnēhyāḥ kē kē na ca snigdhāsnigdhātiSnigdhalakṣaṇam|\nkiṁ pānāt prathamaṁ pītē jīrṇē kiñca hitāhitam||6||\nkē mr̥dukrūrakōṣṭhāḥ kā vyāpadaḥ siddhayaśca kāḥ|\nacchē saṁśōdhanē caiva snēhē kā vr̥ttiriṣyatē||7||\nvicāraṇāḥ kēṣu yōjyā vidhinā kēna tat prabhō!|\nsnēhasyāmitavijñāna jñānamicchāmi vēditum||8||",
-      "english": "Through these questions, I want to know all details of snehana (oleation therapy), revered Sir.\nTo remove all doubts (of Agnivesha), Punarvasu replied, \"Dear (Agnivesha) snehayoni (sources of fats) are of two types: Sthavara (Vegetable origin) and Jangama (Animal origin).",
-      "section": "Questions asked by Agnivesha"
+      "english": "What are the sources of sneha (fats)?\nHow many kinds are there?\nWhat are the qualities of each sneha?\nAt what time should it be ingested?\nWhat are the anupana (food articles to consume after ingesting sneha)?\nHow many and which preparations or alternative methods are for administration of sneha?\nWhat are the acceptable forms of consumption of sneha?\nWhat dose is recommended of sneha?\nWhich are the manam (measurement) of sneha in preparations?\nWhich sneha is better for whom?\nWhat is the end point of oleation therapy?\nWho are suitable for oleation?\nWhat is the prakarsha (duration) of therapy?\nIn whom is oleation contraindicated?\nWhat are the visible signs of proper, inadequate and excessive oleation?\nWhat is the regimen to be followed prior to, during and after oleation therapy?\nWhat kind of people have mridu (soft) or krura (rough and/or hard) koshtha (bowel habit)?\nWhat are the complications of oleation therapy?\nWhat are the courses of treatment, if complications arise?\nWhat measures should be followed after acchapana (drinking fats), for samshodhana (purification) purposes or otherwise?\nTo whom should vicharana (alternative forms or recipes of sneha) be given and in what manner?\nThrough these questions, I want to know all details of snehana (oleation therapy), revered Sir.",
+      "section": "Questions asked by Agnivesha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "9-11",
@@ -47,18 +50,20 @@
       "verse_part": null,
       "sanskrit": "अथ तत्संशयच्छेत्ता प्रत्युवाच पुनर्वसुः|\nस्नेहानां द्विविधा सौम्य योनिः स्थावरजङ्गमा||९||\nतिलः प्रियालाभिषुकौ बिभीतकश्चित्राभयैरण्डमधूकसर्षपाः|\nकुसुम्भबिल्वारुकमूलकातसीनिकोचकाक्षोडकरञ्जशिग्रुकाः||१०||\nस्नेहाशयाः स्थावरसञ्ज्ञितास्तथा स्युर्जङ्गमा मत्स्यमृगाः सपक्षिणः|\nतेषां दधिक्षीरघृतामिषं वसा स्नेहेषु मज्जा च तथोपदिश्यते||११||",
       "transliteration": "atha tatsaṁśayacchēttā pratyuvāca punarvasuḥ|\nsnēhānāṁ dvividhā saumya yōniḥ sthāvarajaṅgamā||9||\ntilaḥ priyālābhiṣukau bibhītakaścitrābhayairaṇḍamadhūkasarṣapāḥ|\nkusumbhabilvārukamūlakātasīnikōcakākṣōḍakarañjaśigrukāḥ||10||\nsnēhāśayāḥ sthāvarasañjñitāstathā syurjaṅgamā matsyamr̥gāḥ sapakṣiṇaḥ|\ntēṣāṁ dadhikṣīraghr̥tāmiṣaṁ vasā snēhēṣu majjā ca tathōpadiśyatē||11||",
-      "english": "Among sthavara (plant fats), tila (sesame), priyala (Buchanania lanzan), abhishuka (pistacia vera Linn), vibhitaka (belliric myrobalan), chitra (Baliospermum montanum, or red physic nut), abhaya (chebulic myrobalan), eranda (Ricinus communis), madhuka (madhuka indica), sarshapa (mustard), kusumbha (Brassica nigra Koch), bilva (Aegle marmelos Corr, or bael fruit), aruka (Prunus persica Linn), mulaka (Raphanus sativas Linn, or radish), atasi- Linseed (Linum usitatissimum Linn), nikochaka(pistachio), akshoda (Aleurites moluccana, or wild walnut), karanja (Indian beech-Pongamia pinnata Merr), shigruka (Moringa oleifera Lam, or drumstick) contains fat suitable for consumption.\nAmong jangama (animal fats), matsya (fish), mriga (antelopes) and pakshi (birds), curd, milk, ghee, meat, muscle fat and bone marrow are the animal sources of fat.",
-      "section": "Sources of lipids"
+      "english": "To remove all doubts (of Agnivesha), Punarvasu replied, \"Dear (Agnivesha) snehayoni (sources of fats) are of two types: Sthavara (Vegetable origin) and Jangama (Animal origin).\nAmong sthavara (plant fats), tila (sesame), priyala (Buchanania lanzan), abhishuka (pistacia vera Linn), vibhitaka (belliric myrobalan), chitra (Baliospermum montanum, or red physic nut), abhaya (chebulic myrobalan), eranda (Ricinus communis), madhuka (madhuka indica), sarshapa (mustard), kusumbha (Brassica nigra Koch), bilva (Aegle marmelos Corr, or bael fruit), aruka (Prunus persica Linn), mulaka (Raphanus sativas Linn, or radish), atasi- Linseed (Linum usitatissimum Linn), nikochaka(pistachio), akshoda (Aleurites moluccana, or wild walnut), karanja (Indian beech-Pongamia pinnata Merr), shigruka (Moringa oleifera Lam, or drumstick) contains fat suitable for consumption.\nAmong jangama (animal fats), matsya (fish), mriga (antelopes) and pakshi (birds), curd, milk, ghee, meat, muscle fat and bone marrow are the animal sources of fat.",
+      "section": "Sources of lipids",
+      "verse_inferred": false
     },
     {
       "shloka_number": "12",
       "verse_start": 12,
       "verse_end": 12,
       "verse_part": null,
-      "sanskrit": "सर्वेषां तैलजातानां तिलतैलं विशिष्यते|\nबलार्थे स्नेहने चाग्र्यमैरण्डं तु विरेचने||१२||",
-      "transliteration": "sarvēṣāṁ tailajātānāṁ tilatailaṁ viśiṣyatē|\nbalārthē snēhanē cāgryamairaṇḍaṁ tu virēcanē||12||",
+      "sanskrit": "सर्वेषां तैलजातानां तिलतैलं विशिष्यते|\nबलार्थे स्नेहने चाग्र्यमैरण्डं तु विरेचने||१२||\n(कटूष्णं तैलमैरण्डं वातश्लेष्महरं गुरु |\nकषायस्वादुतिक्तैश्च योजितं पित्तहन्त्रपि ||१||)|",
+      "transliteration": "sarvēṣāṁ tailajātānāṁ tilatailaṁ viśiṣyatē|\nbalārthē snēhanē cāgryamairaṇḍaṁ tu virēcanē||12||\n(kaṭūṣṇaṁ tailamairaṇḍaṁ vātaślēṣmaharaṁ guru |\nkaṣāyasvādutiktaiśca yōjitaṁ Pittahantrapi ||1||)|",
       "english": "Among all varieties of oils, sesame oil is considered the best and is ideal for giving strength and unctuousness. Castor oil is the best for virechana (purgation). It is pungent, ushna virya (hot potency), alleviates vitiated vata and kapha, guru (dense, viscous or heavy) in nature and when used with astringent, sweet, bitter drugs it also helps mitigate aggravated pitta.",
-      "section": "Oils"
+      "section": "Oils",
+      "verse_inferred": false
     },
     {
       "shloka_number": "13",
@@ -68,7 +73,19 @@
       "sanskrit": "सर्पिस्तैलं वसा मज्जा सर्वस्नेहोत्तमा मताः|\nएषु चैवोत्तमं सर्पिः संस्कारस्यानुवर्तनात्||१३||",
       "transliteration": "sarpistailaṁ vasā majjā sarvasnēhōttamā matāḥ|\nēṣu caivōttamaṁ sarpiḥ saṁskārasyānuvartanāt||13||",
       "english": "Ghrita (clarified butter), oil (of sesame), vasa (muscle fat) and majja (bone marrow) are considered the best sneha. Among these, ghrita is superior as it possesses the qualities of samskara i.e. blending with other substances having different properties without losing its own properties.",
-      "section": "Four major lipids"
+      "section": "Four major lipids",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "17",
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_part": null,
+      "sanskrit": "घृतं पित्तानिलहरं रसशुक्रौजसां हितम्|\nनिर्वापणं मृदुकरं स्वरवर्णप्रसादनम्||१४||\nमारुतघ्नं न च श्लेष्मवर्धनं बलवर्धनम्|\nत्वच्यमुष्णं स्थिरकरं तैलं योनिविशोधनम्||१५||\nविद्धभग्नाहतभ्रष्टयोनिकर्णशिरोरुजि|\nपौरुषोपचये स्नेहे व्यायामे चेष्यते वसा||१६||\nबलशुक्ररसश्लेष्ममेदोमज्जविवर्धनः|\nमज्जा विशेषतोऽस्थ्नां च बलकृत् स्नेहने हितः||१७||",
+      "transliteration": "ghr̥taṁ pittānilaharaṁ rasaśukraujasāṁ hitam|\nnirvāpaṇaṁ mr̥dukaraṁ svaravarṇaprasādanam||14||\nmārutaghnaṁ na ca ślēṣmavardhanaṁ balavardhanam|\ntvacyamuṣṇaṁ sthirakaraṁ tailaṁ yōniviśōdhanam||15||\nviddhabhagnāhatabhraṣṭayōnikarṇaśirōruji|\npauruṣōpacayē snēhē vyāyāmē cēṣyatē vasā||16||\nbalaśukrarasaślēṣmamēdōMajjavivardhanaḥ|\nmajjā viśēṣatō'sthnāṁ ca balakr̥t snēhanē hitaḥ||17||",
+      "english": "Ghrita alleviates pitta and vata, and is beneficial for rasa, shukra and ojas. Provides relief from burning sensation, softens the tissues, improves voice and complexion.\nSesame oil alleviates vitiated vata, does not aggravate kapha (rather, it improves strength). It is very beneficial for the skin, ushna virya, increases stability, and purifies or cleanses the vagina/ uterus.\nVasa (muscle fat) is useful in healing punctured wounds, fractures, accidental trauma, prolapsed vagina, pain in ear and head, enhancing virility, oleation and for those doing physical exertion.\nMajja (bone marrow) improves strength, semen, rasa, kapha, meda and majja. It especially strengthens bones and useful for oleation.",
+      "section": "Benefits of lipids",
+      "verse_inferred": false
     },
     {
       "shloka_number": "18",
@@ -78,7 +95,8 @@
       "sanskrit": "सर्पिः शरदि पातव्यं वसा मज्जा च माधवे|\nतैलं प्रावृषि नात्युष्णशीते स्नेहं पिबेन्नरः||१८||",
       "transliteration": "sarpiḥ śaradi pātavyaṁ vasā majjā ca mādhavē|\ntailaṁ prāvr̥ṣi nātyuṣṇaśītē snēhaṁ pibēnnaraḥ||18||",
       "english": "Ghrita (ghee) should be consumed in sharada (autumn) season, while vasa (muscle fat) and majja (bone marrow) in madhava (spring) season, and taila (oil) during pravrita (early monsoon). Sneha should be consumed at a time when it is neither very hot nor cold.",
-      "section": "Time of administration"
+      "section": "Time of administration",
+      "verse_inferred": false
     },
     {
       "shloka_number": "19",
@@ -87,8 +105,9 @@
       "verse_part": null,
       "sanskrit": "वातपित्ताधिको रात्रावुष्णे चापि पिबेन्नरः|\nश्लेष्माधिको दिवा शीते पिबेच्चामलभास्करे||१९||",
       "transliteration": "vAtaPittadhiko rAtrAvuShNe cApi pibennaraH|\nshleShmAdhiko divA shIte pibeccAmalabhAskare||19||",
-      "english": "In case of aggravation of vata - pitta dosha, and in hot (summer) season, sneha should be consumed at night (evening time). In aggravation of kapha and in cold season, it should be consumed at day time.\nSneha consumed at day time during hot season or by person who has great aggravation of vata-pitta, can lead to diseases such as fainting, severe thirst, insanity and jaundice.",
-      "section": "Time of administration"
+      "english": "In case of aggravation of vata - pitta dosha, and in hot (summer) season, sneha should be consumed at night (evening time). In aggravation of kapha and in cold season, it should be consumed at day time.",
+      "section": "Time of administration",
+      "verse_inferred": false
     },
     {
       "shloka_number": "20-21",
@@ -97,8 +116,9 @@
       "verse_part": null,
       "sanskrit": "अत्युष्णे वा दिवा पीतो वातपित्ताधिकेन वा|\nमूर्च्छां पिपासामुन्मादं कामलां वा समीरयेत्||२०||\nशीते रात्रौ पिबन् स्नेहं नरः श्लेष्माधिकोऽपि वा|\nआनाहमरुचिं शूलं पाण्डुतां वा समृच्छति||२१||",
       "transliteration": "atyuṣṇē vā divā pītō vātapittādhikēna vā|\nmūrcchāṁ pipāsāmunmādaṁ kāmalāṁ vā samīrayēt||20||\nśītē rātrau piban snēhaṁ naraḥ ślēṣmādhikō'pi vā|\nānāhamaruciṁ śūlaṁ pāṇḍutāṁ vā samr̥cchati||21||",
-      "english": "Sneha consumed at night during cold season or by person who has great aggravation of kapha, can causes diseases such as flatulence, loss of taste, pain in abdomen, or anemia.",
-      "section": "Time of administration"
+      "english": "Sneha consumed at day time during hot season or by person who has great aggravation of vata-pitta, can lead to diseases such as fainting, severe thirst, insanity and jaundice.\nSneha consumed at night during cold season or by person who has great aggravation of kapha, can causes diseases such as flatulence, loss of taste, pain in abdomen, or anemia.",
+      "section": "Time of administration",
+      "verse_inferred": false
     },
     {
       "shloka_number": "22",
@@ -108,7 +128,8 @@
       "sanskrit": "जलमुष्णं घृते पेयं यूषस्तैलेऽनु शस्यते|\nवसामज्ज्ञोस्तु मण्डः स्यात् सर्वेषूष्णमथाम्बु वा||२२||",
       "transliteration": "jalamuṣṇaṁ ghr̥tē pēyaṁ yūṣastailē'nu śasyatē|\nvasāmajjñōstu maṇḍaḥ syāt sarvēṣūṣṇamathāmbu vā||22||",
       "english": "After consuming ghrita, hot water should be taken as anupana (after drink), and after oil yusha (pulses soup), and after consuming vasa and majja, consumption of manda (scum of gruel) is advised.",
-      "section": "Vehicle for lipids"
+      "section": "Vehicle for lipids",
+      "verse_inferred": false
     },
     {
       "shloka_number": "23-25",
@@ -118,7 +139,8 @@
       "sanskrit": "ओदनश्च विलेपी च रसो मांसं पयो दधि|\nयवागूः सूपशाकौ च यूषः काम्बलिकः खडः||२३||\nसक्तवस्तिलपिष्टं च मद्यं लेहास्तथैव च|\nभक्ष्यमभ्यञ्जनं बस्तिस्तथा चोत्तरबस्तयः||२४||\nगण्डूषः कर्णतैलं च नस्तःकर्णाक्षितर्पणम्|\nचतुर्विंशतिरित्येताः स्नेहस्य प्रविचारणाः ||२५||",
       "transliteration": "ōdanaśca vilēpī ca rasō māṁsaṁ payō dadhi|\nyavāgūḥ sūpaśākau ca yūṣaḥ kāmbalikaḥ khaḍaḥ||23||\nsaktavastilapiṣṭaṁ ca madyaṁ lēhāstathaiva ca|\nbhakṣyamabhyañjanaṁ Bastistathā cōttarabastayaḥ||24||\ngaṇḍūṣaḥ karṇatailaṁ ca nastaḥkarṇākṣitarpaṇam|\ncaturviṁśatirityētāḥ snēhasya pravicāraṇāḥ ||25||",
       "english": "Odana (boiled rice), vilepi (thick gruel), mamsa rasa (meat soup), paya (milk), dadhi (curd), yavagu (thick gruel), soup shaka (soup of green leafy vegetables), yusha (pulses soup), kambalika (Preparation of sesame with curd, oil, salt etc.), khada (cooked buttermilk), saktu (roasted flour of barli, horse gram etc.), madya (wine), leha (confections), bhakshya (snacks), abhyanjana (oil massage), basti (enema), Uttara basti (urethral and vaginal enema), gandusha (gargles), karnataila (filling ear with oil), nastakarma (nasal drops), akshitarpana (filling eye with sneha) are twenty four types of pravicharana (mode of administration of sneha).",
-      "section": "Various recipes of lipids"
+      "section": "Various recipes of lipids",
+      "verse_inferred": false
     },
     {
       "shloka_number": "26",
@@ -128,7 +150,8 @@
       "sanskrit": "अच्छपेयस्तु यः स्नेहो न तामाहुर्विचारणाम्|\nस्नेहस्य स भिषग्दृष्टः कल्पः प्राथमकल्पिकः||२६||",
       "transliteration": "acchapēyastu yaḥ snēhō na tāmāhurvicāraṇām|\nsnēhasya sa bhiṣagdr̥ṣṭaḥ kalpaḥ prāthamakalpikaḥ||26||",
       "english": "Acchapeya(drinking sneha alone) is not considered as vicharana (alternate form or recipe of administration of sneha), since physicians recommend it as the first preferred method of snehana therapy.",
-      "section": "Preferred form of lipid"
+      "section": "Preferred form of lipid",
+      "verse_inferred": false
     },
     {
       "shloka_number": "27-28",
@@ -138,7 +161,8 @@
       "sanskrit": "रसैश्चोपहितः स्नेहः समासव्यासयोगिभिः|\nषड्भिस्त्रिषष्टिधा सङ्ख्यां प्राप्नोत्येकश्च केवलः||२७||\nएवमेताश्चतुःषष्टिः स्नेहानां प्रविचारणा |\nओकर्तुव्याधिपुरुषान् प्रयोज्या जानता भवेत्||२८||",
       "transliteration": "Rasaiścōpahitaḥ snēhaḥ samāsavyāsayōgibhiḥ|\nṣaḍbhistriṣaṣṭidhā saṅkhyāṁ prāpnōtyēkaśca kēvalaḥ||27||\nēvamētāścatuḥṣaṣṭiḥ snēhānāṁ pravicāraṇā |\nōkartuvyādhipuruṣān prayōjyā jānatā bhavēt||28||",
       "english": "Sneha though is only one, depending upon permutations and combinations based on six tastes, could be of sixty three types. Thus, vicharana could be of sixty four kinds. These should be administered according to the habits, season, diseases and the constitution of the person.",
-      "section": "Preferred form of lipid"
+      "section": "Preferred form of lipid",
+      "verse_inferred": false
     },
     {
       "shloka_number": "29-30",
@@ -147,8 +171,9 @@
       "verse_part": null,
       "sanskrit": "अहोरात्रमहः कृत्स्नमर्धाहं च प्रतीक्षते|\nप्रधाना मध्यमा ह्रस्वा स्नेहमात्रा जरां प्रति||२९||\nइति तिस्रः समुद्दिष्टा मात्राः स्नेहस्य मानतः|\nतासां प्रयोगान् वक्ष्यामि पुरुषं पुरुषं प्रति||३०||",
       "transliteration": "ahōrātramahaḥ kr̥tsnamardhāhaṁ ca pratīkṣatē|\npradhānā madhyamā hrasvā snēhamātrā jarāṁ prati||29||\niti tisraḥ samuddiṣṭā mātrāḥ snēhasya mānataḥ|\ntāsāṁ prayōgān vakṣyāmi puruṣaṁ puruṣaṁ prati||30||",
-      "english": "Thus, these three doses of sneha are administered by size (or quantity) of the dose, keeping in mind their ability to get digested.\nFurther I will explain to you their usage depending upon individual patient.",
-      "section": "Dose of sneha: Dose is divided into maximum, moderate and minimum based upon the time taken for it to get digested as follows"
+      "english": "Dose of sneha: Dose is divided into maximum, moderate and minimum based upon the time taken for it to get digested as follows:\nPradhana (maximum): Dose that digests in one day and night (24 hours).\nMadhyama (moderate): Dose that digests in one day (12 hours).\nHrasva (minimum): Dose that digests in half day (6 hours).\nThus, these three doses of sneha are administered by size (or quantity) of the dose, keeping in mind their ability to get digested.\nFurther I will explain to you their usage depending upon individual patient.",
+      "section": "Doses of lipids and their indications",
+      "verse_inferred": false
     },
     {
       "shloka_number": "31-34",
@@ -157,8 +182,9 @@
       "verse_part": null,
       "sanskrit": "प्रभूतस्नेहनित्या ये क्षुत्पिपासासहा नराः|\nपावकश्चोत्तमबलो येषां ये चोत्तमा बले||३१||\nगुल्मिनः सर्पदष्टाश्च विसर्पोपहताश्च ये|\nउन्मत्ताः कृच्छ्रमूत्राश्च गाढवर्चस एव च||३२||\nपिबेयुरुत्तमां मात्रां तस्याः पाने गुणाञ्छृणु|\nविकाराञ्छमयत्येषां शीघ्रं सम्यक्प्रयोजिता||३३||\nदोषानुकर्षिणी मात्रा सर्वमार्गानुसारिणी|\nबल्या पुनर्नवकरी शरीरेन्द्रियचेतसाम्||३४||",
       "transliteration": "prabhūtasnēhanityā yē kṣutpipāsāsahā narāḥ|\npāvakaścōttamabalō yēṣāṁ yē cōttamā balē||31||\ngulminaḥ sarpadaṣṭāśca visarpōpahatāśca yē|\nunmattāḥ kr̥cchramūtrāśca gāḍhavarcasa ēva ca||32||\npibēyuruttamāṁ mātrāṁ tasyāḥ pānē guṇāñchr̥ṇu|\nvikārāñchamayatyēṣāṁ śīghraṁ samyakprayōjitā||33||\ndōṣānukarṣiṇī mātrā sarvamārgānusāriṇī|\nbalyā punarnavakarī śarīrēndriyacētasām||34||",
-      "english": "Those persons who consumes large quantity of sneha daily, those who can tolerate hunger and thirst, whose digestive and bodily strength is strong, who suffer from gulma (inflammation in digestive tract), snakebite cases, patients of visarpa (erysipelas), unmada (insanity), mutrakrichchra (dysuria) and constipation are advised to consume maximum dose of sneha.\nMaximum dose when used correctly quickly cures diseases. It removes excess of vitiated dosha out of the body, reaches all body channels, improves strength and rejuvenates the body, sense organs, and the mind.\nPatients of arushka (eruptions on scalp), sphota (vesicles), pidaka (big eruptions), itching, pama (scabies), kushtha (skin disorders), prameha (diabetics), vatashonita (gout), those who never consume large quantities of food, those with mridukoshtha (soft bowel habit),and those having moderate strength are advised to consume moderate dose of sneha.",
-      "section": "Persons suitable for maximum dose and its benefits"
+      "english": "Those persons who consumes large quantity of sneha daily, those who can tolerate hunger and thirst, whose digestive and bodily strength is strong, who suffer from gulma (inflammation in digestive tract), snakebite cases, patients of visarpa (erysipelas), unmada (insanity), mutrakrichchra (dysuria) and constipation are advised to consume maximum dose of sneha.\nMaximum dose when used correctly quickly cures diseases. It removes excess of vitiated dosha out of the body, reaches all body channels, improves strength and rejuvenates the body, sense organs, and the mind.",
+      "section": "Persons suitable for maximum dose and its benefits",
+      "verse_inferred": false
     },
     {
       "shloka_number": "35-37",
@@ -167,8 +193,9 @@
       "verse_part": null,
       "sanskrit": "अरुष्कस्फोटपिडकाकण्डूपामाभिरर्दिताः|\nकुष्ठिनश्च प्रमीढाश्च वातशोणितिकाश्च ये||३५||\nनातिबह्वाशिनश्चैव मृदुकोष्ठास्तथैव च|\nपिबेयुर्मध्यमां मात्रां मध्यमाश्चापि ये बले||३६||\nमात्रैषा मन्दविभ्रंशा न चातिबलहारिणी|\nसुखेन च स्नेहयति शोधनार्थे च युज्यते||३७||",
       "transliteration": "aruṣkasphōṭapiḍakākaṇḍūpāmābhirarditāḥ|\nkuṣṭhinaśca pramīḍhāśca vātaśōṇitikāśca yē||35||\nnātibahvāśinaścaiva mr̥dukōṣṭhāstathaiva ca|\npibēyurmadhyamāṁ mātrāṁ madhyamāścāpi yē balē||36||\nmātraiṣā Mandavibhraṁśā na cātibalahāriṇī|\nsukhēna ca snēhayati śōdhanārthē ca yujyatē||37||",
-      "english": "A moderate dose never causes any serious complication. It never reduces strength, provides oleation with ease, and can be used for shodhana (body purification).\nThose who are old, young (children), those with tender physique, living luxurious life, those who cannot tolerate hunger or have difficulty with empty stomach, those suffering from poor digestion, patients suffering from fever, diarrhea and cough, those having poor body strength are advised to consume the smallest dose of sneha.",
-      "section": "Persons suitable for moderate dose and its benefits"
+      "english": "Patients of arushka (eruptions on scalp), sphota (vesicles), pidaka (big eruptions), itching, pama (scabies), kushtha (skin disorders), prameha (diabetics), vatashonita (gout), those who never consume large quantities of food, those with mridukoshtha (soft bowel habit),and those having moderate strength are advised to consume moderate dose of sneha.\nA moderate dose never causes any serious complication. It never reduces strength, provides oleation with ease, and can be used for shodhana (body purification).",
+      "section": "Persons suitable for moderate dose and its benefits",
+      "verse_inferred": false
     },
     {
       "shloka_number": "38-40",
@@ -177,8 +204,9 @@
       "verse_part": null,
       "sanskrit": "ये तु वृद्धाश्च बालाश्च सुकुमाराः सुखोचिताः|\nरिक्तकोष्ठत्वमहितं येषां मन्दाग्नयश्च ये||३८||\nज्वरातीसारकासाश्च येषां चिरसमुत्थिताः|\nस्नेहमात्रां पिबेयुस्ते ह्रस्वां ये चावरा बले||३९||\nपरिहारे सुखा चैषा मात्रा स्नेहनबृंहणी|\nवृष्या बल्या निराबाधा चिरं चाप्यनुवर्तते||४०||",
       "transliteration": "yē tu vr̥ddhāśca bālāśca sukumārāḥ sukhōcitāḥ|\nriktakōṣṭhatvamahitaṁ yēṣāṁ mandāgnayaśca yē||38||\njvarātīsārakāsāśca yēṣāṁ ciRasamutthitāḥ|\nsnēhamātrāṁ pibēyustē hrasvāṁ yē cāvarā balē||39||\nparihārē sukhā caiṣā mātrā snēhanabr̥ṁhaṇī|\nvr̥ṣyā balyā nirābādhā ciraṁ cāpyanuvartatē||40||",
-      "english": "The lowest dose of sneha has minimal restrictions for its consumption. It does oleation and produces stoutness in the body, acts as an aphrodisiac, gives strength to the body, never causes any complication and can be used for longer duration.",
-      "section": "Persons suitable for lowest dose and its benefits"
+      "english": "Those who are old, young (children), those with tender physique, living luxurious life, those who cannot tolerate hunger or have difficulty with empty stomach, those suffering from poor digestion, patients suffering from fever, diarrhea and cough, those having poor body strength are advised to consume the smallest dose of sneha.\nThe lowest dose of sneha has minimal restrictions for its consumption. It does oleation and produces stoutness in the body, acts as an aphrodisiac, gives strength to the body, never causes any complication and can be used for longer duration.",
+      "section": "Persons suitable for lowest dose and its benefits",
+      "verse_inferred": false
     },
     {
       "shloka_number": "41-43",
@@ -188,7 +216,8 @@
       "sanskrit": "वातपित्तप्रकृत यो वातपित्तविकारिणः|\nचक्षुःकामाः क्षताः क्षीणा वृद्धा बालास्तथाऽबलाः||४१||\nआयुःप्रकर्षकामाश्च बलवर्णस्वरार्थिनः|\nपुष्टिकामाः प्रजाकामाः सौकुमार्यार्थिनश्च ये||४२||\nदीप्त्योजःस्मृतिमेधाग्निबुद्धीन्द्रियबलार्थिनः|\nपिबेयुः सर्पिरार्ताश्च दाहशस्त्रविषाग्निभिः||४३||",
       "transliteration": "vātaPittaprakr̥tayō vātaPittavikāriṇaḥ|\ncakṣuḥkāmāḥ kṣatāḥ kṣīṇā vr̥ddhā bālāstathā'balāḥ||41||\nāyuḥprakarṣakāmāśca balavarṇasvarārthinaḥ|\npuṣṭikāmāḥ prajākāmāḥ saukumāryārthinaśca yē||42||\ndīptyōjaḥsmr̥timēdhāgnibuddhīndriyabalārthinaḥ|\npibēyuḥ sarpirārtāśca dāhaśastraviṣāgnibhiḥ||43||",
       "english": "Persons having vata-pitta prakriti, those suffering from vata- pitta disorders, those desiring good eyesight, those who are wounded, emaciated, old and infirm, children and women, those willing to live long, those willing to have good strength, complexion, voice, nourishment, healthy progeny, luxurious lifestyle, good vitality, memory, intelligence, digestive strength, strength of sense organs, and those suffering from burning sensation, injury by weapon, poison and fire should drink ghrita.",
-      "section": "Persons suitable for consumption of ghee"
+      "section": "Persons suitable for consumption of ghee",
+      "verse_inferred": false
     },
     {
       "shloka_number": "44-46",
@@ -198,7 +227,8 @@
       "sanskrit": "प्रवृद्धश्लेष्ममेदस्काश्चलस्थूलगलोदराः|\nवातव्याधिभिराविष्टा वातप्रकृतयश्च ये||४४||\nबलं तनुत्वं लघुतां दृढतां स्थिरगात्रताम् |\nस्निग्धश्लक्ष्णतनुत्वक्तां ये च काङ्क्षन्ति देहिनः||४५||\nकृमिकोष्ठाः क्रूरकोष्ठास्तथा नाडीभिरर्दिताः|\nपिबेयुः शीतले काले तैलं तैलोचिताश्च ये||४६||",
       "transliteration": "pravr̥ddhaślēṣmamēdaskāścalasthūlagalōdarāḥ|\nvātavyādhibhirāviṣṭā vātaprakr̥tayaśca yē||44||\nbalaṁ tanutvaṁ laghutāṁ dr̥ḍhatāṁ sthiragātratām |\nSnigdhaślakṣṇatanutvaktāṁ yē ca kāṅkṣanti dēhinaḥ||45||\nkr̥mikōṣṭhāḥ krūrakōṣṭhāstathā nāḍībhirarditāḥ|\npibēyuḥ śītalē kālē tailaṁ tailōcitāśca yē||46||",
       "english": "Those having aggravated kapha dosha, excess meda dhatu (fat tissue), those having thick neck and abdomen (excess flabbiness with deposition of fat in the neck and abdominal region), those suffering from vata disorders, individuals with vata prakriti (predisposition), those who desire strength, slim and lean physique, dexterity and agility, sturdiness and stability of body, unctuous, smooth and silky skin, those who have worms in their abdomen, have hard bowel, those suffering sinus ulcers, and those used to consuming oils, should drink oils especially during cold season.",
-      "section": "Persons suitable for consuming oil"
+      "section": "Persons suitable for consuming oil",
+      "verse_inferred": false
     },
     {
       "shloka_number": "47-49",
@@ -208,17 +238,19 @@
       "sanskrit": "वातातपसहा ये च रूक्षा भाराध्वकर्शिताः|\nसंशुष्करेतोरुधिरा निष्पीतकफमेदसः||४७||\nअस्थिसन्धिसिरास्नायुमर्मकोष्ठमहारुजः|\nबलवान्मारुतो येषां खानि चावृत्य तिष्ठति||४८||\nमहच्चाग्निबलं येषां वसासात्म्याश्च ये नराः|\nतेषां स्नेहयितव्यानां वसापानं विधीयते||४९||",
       "transliteration": "vātātapasahā yē ca rūkṣā bhārādhvakarśitāḥ|\nsaṁśuṣkarētōrudhirā niṣpītaKaphamēdasaḥ||47||\nasthisandhisirāsnāyumarmakōṣṭhamahārujaḥ|\nbalavānmārutō yēṣāṁ khāni cāvr̥tya tiṣṭhati||48||\nmahaccāgnibalaṁ yēṣāṁ vasāsātmyāśca yē narāḥ|\ntēṣāṁ snēhayitavyānāṁ vasāpānaṁ vidhīyatē||49||",
       "english": "Those who can tolerate breeze and sunlight, who have dryness in body, those who are emaciated due to excessive weightlifting and walking, those who have depleted semen and blood, decreased levels of kapha and meda, those who suffer from severe pain in bones, joints, veins, ligaments, vital spots and alimentary tract, those in whom highly aggravated vata remains covered in blocked channels of the body, those who have strong digestive power and are used to drinking or consuming muscle fat should drink vasa (muscle fat).",
-      "section": "Persons suitable for consumption of muscle fat"
+      "section": "Persons suitable for consumption of muscle fat",
+      "verse_inferred": false
     },
     {
       "shloka_number": "50-51",
       "verse_start": 50,
       "verse_end": 51,
       "verse_part": null,
-      "sanskrit": "यःदीप्ताग्न क्लेशसहा घस्मराः स्नेहसेविनः|\nवातार्ताः क्रूरकोष्ठाश्च स्नेह्या मज्जानमाप्नुयुः||५०||\nस्नेहनस्य प्रकर्षौ तु सप्तरात्रत्रिरात्रकौ||५१||",
-      "transliteration": "dīptāgnayaḥ klēśasahā ghasmarāḥ snēhasēvinaḥ|\nvātārtāḥ krūrakōṣṭhāśca snēhyā majjānamāpnuyuḥ||50||\nsnēhanasya prakarṣau tu saptarātratrirātrakau||51||",
+      "sanskrit": "यःदीप्ताग्न क्लेशसहा घस्मराः स्नेहसेविनः|\nवातार्ताः क्रूरकोष्ठाश्च स्नेह्या मज्जानमाप्नुयुः||५०||\nयेभ्यो येभ्यो हितो यो यः स्नेहः स परिकीर्तितः|५१|",
+      "transliteration": "dīptāgnayaḥ klēśasahā ghasmarāḥ snēhasēvinaḥ|\nvātārtāḥ krūrakōṣṭhāśca snēhyā majjānamāpnuyuḥ||50||\nyēbhyō yēbhyō hitō yō yaḥ snēhaḥ sa parikīrtitaḥ|51|",
       "english": "Those having strong digestive power, are capable of tolerating excessive physical exertion, who eat large quantities of food often, who consume sneha often, those suffering from vata disorders, and those suffering from hard bowel movement are advised to consume bone marrow.",
-      "section": "Persons suitable for consumption of bone marrow"
+      "section": "Persons suitable for consumption of bone marrow",
+      "verse_inferred": false
     },
     {
       "shloka_number": "51",
@@ -228,7 +260,8 @@
       "sanskrit": "स्नेहनस्य प्रकर्षौ तु सप्तरात्रत्रिरात्रकौ||५१||",
       "transliteration": "snēhanasya prakarṣau tu saptarātratrirātrakau||51||",
       "english": "The recommended maximum duration for snehapana is either seven nights or three nights.",
-      "section": "Duration of oleation"
+      "section": "Duration of oleation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "52",
@@ -238,7 +271,8 @@
       "sanskrit": "स्वेद्याः शोधयितव्याश्च रूक्षा वातविकारिणः|\nव्यायाममद्यस्त्रीनित्याः स्नेह्याः स्युर्ये च चिन्तकाः||५२||",
       "transliteration": "svēdyāḥ śōdhayitavyāśca rūkṣā vātavikāriṇaḥ|\nvyāyāmamadyastrīnityāḥ snēhyāḥ syuryē ca cintakāḥ||52||",
       "english": "Those who are scheduled for sudation or purification therapies, those having dryness in body, those suffering for vata disorders, those doing exercise regularly, those drinking alcohol often, those indulged in sexual activities often and those suffering from mental stress are advised to undergo oleation therapy.",
-      "section": "Persons suitable for snehana (oleation)"
+      "section": "Persons suitable for snehana (oleation)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "53-56",
@@ -247,8 +281,20 @@
       "verse_part": null,
       "sanskrit": "संशोधनादृते येषां रूक्षणं सम्प्रवक्ष्यते|\nन तेषां स्नेहनं शस्तमुत्सन्नकफमेदसाम्||५३||\nअभिष्यण्णाननगुदा नित्यमन्दाग्नयश्च ये|\nतृष्णामूर्च्छापरीताश्च गर्भिण्यस्तालुशोषिणः||५४||\nअन्नद्विषश्छर्दयन्तो जठरामगरार्दिताः|\nदुर्बलाश्च प्रतान्ताश्च स्नेहग्लाना मदातुराः||५५||\nन स्नेह्या वर्तमानेषु न नस्तो बस्तिकर्मसु|\nस्नेहपानात् प्रजायन्ते तेषां रोगाः सुदारुणाः||५६||",
       "transliteration": "saṁśōdhanādr̥tē yēṣāṁ rūkṣaṇaṁ sampravakṣyatē|\nna tēṣāṁ snēhanaṁ śastamutsannaKaphamēdasām||53||\nabhiṣyaṇṇānanagudā nityamandāgnayaśca yē|\ntr̥ṣṇāmūrcchāparītāśca garbhiṇyastāluśōṣiṇaḥ||54||\nannadviṣaśchardayantō jaṭharāmagarārditāḥ|\ndurbalāśca pratāntāśca snēhaglānā madāturāḥ||55||\nna snēhyā vartamānēṣu na nastō Bastikarmasu|\nsnēhapānāt prajāyantē tēṣāṁ rōgāḥ sudāruṇāḥ||56||",
-      "english": "Those advised for therapy without undergoing body purifications and those having excessively increased kapha and meda are not advised to undergo oleation. Those having excessive secretions from their mouth and rectum, suffering from frequent bouts of indigestion, those suffering from thirst and fainting, pregnant women, those having dryness of throat, who have aversion to food, who are sick or suffer from vomiting sensation, accumulation of ama in jathara (stomach), those who have been exposed to artificial poisons, those who are weak, those in whom body tissues have depleted, those who are exhausted by the use of sneha, those having alcohol intoxication, those undergoing nasya therapy (nasal administration of drugs) or basti (medicated enema) should not consume sneha. Oleation in such patients may cause serious ailments.\nOn the day before administration of sneha, one should take warm, liquid diet in proper quantity. The food should not increase secretions, possess unctuousness or material with opposing properties.",
-      "section": "Contraindications of oleation"
+      "english": "Those advised for therapy without undergoing body purifications and those having excessively increased kapha and meda are not advised to undergo oleation. Those having excessive secretions from their mouth and rectum, suffering from frequent bouts of indigestion, those suffering from thirst and fainting, pregnant women, those having dryness of throat, who have aversion to food, who are sick or suffer from vomiting sensation, accumulation of ama in jathara (stomach), those who have been exposed to artificial poisons, those who are weak, those in whom body tissues have depleted, those who are exhausted by the use of sneha, those having alcohol intoxication, those undergoing nasya therapy (nasal administration of drugs) or basti (medicated enema) should not consume sneha. Oleation in such patients may cause serious ailments.",
+      "section": "Contraindications of oleation",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "57-59",
+      "verse_start": 57,
+      "verse_end": 59,
+      "verse_part": null,
+      "sanskrit": "पुरीषं ग्रथितं रूक्षं वायुरप्रगुणो मृदुः|\nपक्ता खरत्वं रौक्ष्यं च गात्रस्यास्निग्धलक्षणम्||५७||\nवातानुलोम्यं दीप्तोऽग्निर्वर्चः स्निग्धमसंहतम्|\nमार्दवं स्निग्धता चाङ्गे स्निग्धानामुपजायते||५८||\nपाण्डुता गौरवं जाड्यं पुरीषस्याविपक्वता|\nतन्द्रीररुचिरुत्केशः स्यादतिस्निग्धलक्षणम्||५९||",
+      "transliteration": "purīṣaṁ grathitaṁ rūkṣaṁ vāyurapraguṇō mr̥duḥ|\npaktā kharatvaṁ raukṣyaṁ ca gātrasyāSnigdhalakṣaṇam||57||\nvātānulōmyaṁ dīptō'gnirvarcaḥ Snigdhamasaṁhatam|\nmārdavaṁ Snigdhatā cāṅgē snigdhānāmupajāyatē||58||\npāṇḍutā gauravaṁ jāḍyaṁ purīṣasyāvipakvatā|\ntandrīrarucirutkēśaḥ syādatiSnigdhalakṣaṇam||59||",
+      "english": "Indication oleation | Proper oleation | Excess oleation\nHard faeces | Proper movement of vata downwards | Pallor\nDry faeces | Increased digestive power | Heaviness in body\nFlatus not moving easily and softly | Lubricated faeces which are soft and not well formed | Lassitude\nReduced digestive power | Softness and oleation of body | Improperly formed faeces\nRoughness and dryness in the body | | Stupor, Tastelessness, Nausea",
+      "section": "Signs of inadequate, proper and excess oleation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "60-61",
@@ -257,8 +303,9 @@
       "verse_part": null,
       "sanskrit": "द्रवोष्णमनभिष्यन्दि भोज्यमन्नं प्रमाणतः|\nनातिस्निग्धमसङ्कीर्णं श्वः स्नेहं पातुमिच्छता||६०||\nपिबेत् संशमनं स्नेहमन्नकाले प्रकाङ्क्षितः|\nशुद्ध्यर्थं पुनराहारे नैशे जीर्णे पिबेन्नरः||६१||",
       "transliteration": "dravōṣṇamanabhiṣyandi bhōjyamannaṁ pramāṇataḥ|\nnātiSnigdhamasaṅkīrṇaṁ śvaḥ snēhaṁ pātumicchatā||60||\npibēt saṁśamanaṁ snēhamannakālē prakāṅkṣitaḥ|\nśuddhyarthaṁ punarāhārē naiśē jīrṇē pibēnnaraḥ||61||",
-      "english": "Indication oleation | Proper oleation | Excess oleation\nHard faeces | Proper movement of vata downwards | Pallor\nDry faeces | Increased digestive power | Heaviness in body\nFlatus not moving easily and softly | Lubricated faeces which are soft and not well formed | Lassitude\nReduced digestive power | Softness and oleation of body | Improperly formed faeces\nRoughness and dryness in the body | | Stupor, Tastelessness, Nausea\nIf sneha is for the purpose of samshamana (pacification of dosha internally), it should be taken at the time of meals and if meant for shuddhi (purification) it should be given when food consumed in the previous night has been digested.",
-      "section": "Regimen before sneha consumption"
+      "english": "On the day before administration of sneha, one should take warm, liquid diet in proper quantity. The food should not increase secretions, possess unctuousness or material with opposing properties.\nIf sneha is for the purpose of samshamana (pacification of dosha internally), it should be taken at the time of meals and if meant for shuddhi (purification) it should be given when food consumed in the previous night has been digested.",
+      "section": "Regimen before sneha consumption",
+      "verse_inferred": false
     },
     {
       "shloka_number": "62-64",
@@ -267,8 +314,9 @@
       "verse_part": null,
       "sanskrit": "उष्णोदकोपचारी स्याद्ब्रह्मचारी क्षपाशयः |\nशकृन्मूत्रानिलोद्गारानुदीर्णांश्च न धारयेत्||६२||\nव्यायाममुच्चैर्वचनं क्रोधशोकौ हिमातपौ|\nवर्जयेदप्रवातं च सेवेत शयनासनम्||६३||\nस्नेहं पीत्वा नरः स्नेहं प्रतिभुञ्जान एव च|\nस्नेहमिथ्योपचाराद्धि जायन्ते दारुणा गदाः||६४||",
       "transliteration": "uṣṇōdakōpacārī syādbrahmacārī kṣapāśayaḥ |\nśakr̥nmūtrānilōdgārānudīrṇāṁśca na dhārayēt||62||\nvyāyāmamuccairvacanaṁ krōdhaśōkau himātapau|\nvarjayēdapravātaṁ ca sēvēta śayanāsanam||63||\nsnēhaṁ pītvā naraḥ snēhaṁ pratibhuñjāna ēva ca|\nsnēhamithyōpacārāddhi jāyantē dāruṇā gadāḥ||64||",
-      "english": "One who after consuming sneha takes oily food and does not follow the aforementioned guidelines gets affected by severe diseases.\nIndividuals with soft bowel movement require a maximum dose of three days of acchapana (sneha alone) while those suffering from krura koshtha (hard bowel) require the seven-day long (maximum) dose regimen.\nIndividuals with soft bowel movement require the following as purgatives: jaggery, sugarcane juice, whey of curd, milk, water of curd, milk pudding, krishara (rice cooked with black gram), ghee, juice (decoction) of kashmari (Gmelina arborea), triphala (combination of Terminalia chebula, Terminalia bellirica and Emblica officinalis), pilu (Salvadora persica Linn.), draksha (Vitis vinifera Linn), warm water or fresh wine.",
-      "section": "Do's and don'ts after sneha consumption"
+      "english": "Use warm water for all purposes\nObserve abstinence\nSleep only at night\nDo not suppress the urge to pass feces, urine, flatus and belching\nDo not engage in physical exercises and rein in emotions, talking loudly, getting angry, or becoming upset, etc\nDo not get sleep or sit while exposed to snow, sunlight and breeze\nOne who after consuming sneha takes oily food and does not follow the aforementioned guidelines gets affected by severe diseases.",
+      "section": "Do's and don'ts after sneha consumption",
+      "verse_inferred": false
     },
     {
       "shloka_number": "65-69",
@@ -277,8 +325,9 @@
       "verse_part": null,
       "sanskrit": "मृदुकोष्ठस्त्रिरात्रेण स्निह्यत्यच्छोपसेवया|\nस्निह्यति क्रूरक्रोष्ठस्तु सप्तरात्रेण मानवः||६५||\nगुडमिक्षुरसं मस्तु क्षीरमुल्लोडितं दधि|\nपायसं कृशरां सर्पिः काश्मर्यत्रिफलारसम्||६६||\nद्राक्षारसं पीलुरसं जलमुष्णमथापि वा|\nमद्यं वा तरुणं पीत्वा मृदुकोष्ठो विरिच्यते||६७||\nविरेचयन्ति नैतानि क्रूरकोष्ठं कदाचन|\nभवति क्रूरकोष्ठस्य ग्रहण्यत्युल्बणानिला||६८||\nउदीर्णपित्ताऽल्पकफा ग्रहणी मन्दमारुता|\nमृदुकोष्ठस्य तस्मात् स सुविरेच्यो नरः स्मृतः||६९||",
       "transliteration": "mr̥dukōṣṭhastrirātrēṇa snihyatyacchōpasēvayā|\nsnihyati krūrakrōṣṭhastu saptarātrēṇa mānavaḥ||65||\nguḍamikṣuRasaṁ mastu kṣīramullōḍitaṁ dadhi|\npāyasaṁ kr̥śarāṁ sarpiḥ kāśmaryatriphalāRasam||66||\ndrākṣāRasaṁ pīluRasaṁ jalamuṣṇamathāpi vā|\nmadyaṁ vā taruṇaṁ pītvā mr̥dukōṣṭhō viricyatē||67||\nvirēcayanti naitāni krūrakōṣṭhaṁ kadācana|\nbhavati krūrakōṣṭhasya grahaṇyatyulbaṇānilā||68||\nudīrṇapittā'lpakaphā grahaṇī Mandamārutā|\nmr̥dukōṣṭhasya tasmāt sa suvirēcyō naraḥ smr̥taḥ||69||",
-      "english": "These do not help an individual suffering from hard bowel movement because of the prominence of vata in their grahani (duodenum). \"Soft bowel individuals\" have predominance of pitta and less kapha and vata in their duodenum, and hence gets purgation easily.\nIndividuals with highly aggravated pitta in duodenum have excessive digestive strength, and therefore are able to digest or metabolize fat easily. Since their ojas gets displaced and their digestive power produces thirst, even great quantities of solid food consumption does not quench the fire stimulated by drinking fat, and therefore they do not find relief even with cold water. They suffer from the burning sensation of agni in them as if they have ingested snake venom.\nWhen the sneha consumed does not undergo digestion and there is thirst then the physician should get it out through emesis, make the patient drink copious amounts of cold water, eat dry food items, and then make him vomit again.\nGhrita should not be taken when only pitta is increased and especially when there is ama in the body. Consuming ghrita in such cases could change the physical complexion of the person to that of pitta, lead to loss of consciousness or even death.",
-      "section": "Features according to bowel habits"
+      "english": "Individuals with soft bowel movement require a maximum dose of three days of acchapana (sneha alone) while those suffering from krura koshtha (hard bowel) require the seven-day long (maximum) dose regimen.\nIndividuals with soft bowel movement require the following as purgatives: jaggery, sugarcane juice, whey of curd, milk, water of curd, milk pudding, krishara (rice cooked with black gram), ghee, juice (decoction) of kashmari (Gmelina arborea), triphala (combination of Terminalia chebula, Terminalia bellirica and Emblica officinalis), pilu (Salvadora persica Linn.), draksha (Vitis vinifera Linn), warm water or fresh wine.\nThese do not help an individual suffering from hard bowel movement because of the prominence of vata in their grahani (duodenum). \"Soft bowel individuals\" have predominance of pitta and less kapha and vata in their duodenum, and hence gets purgation easily.",
+      "section": "Features according to bowel habits",
+      "verse_inferred": false
     },
     {
       "shloka_number": "70-78",
@@ -287,8 +336,9 @@
       "verse_part": null,
       "sanskrit": "उदीर्णपित्ता ग्रहणी यस्य चाग्निबलं महत्|\nभस्मीभवति तस्याशु स्नेहः पीतोऽग्नितेजसा||७०||\nस जग्ध्वा स्नेहमात्रां तामोजः प्रक्षारयन् बली|\nस्नेहाग्निरुत्तमां तृष्णां सोपसर्गामुदीरयेत्||७१||\nनालं स्नेहसमृद्धस्य शमायान्नं सुगुर्वपि|\nस चेत् सुशीतं सलिलं नासादयति दह्यते|\nयथैवाशीविषः कक्षमध्यगः स्वविषाग्निना||७२||\nअजीर्णे यदि तु स्नेहे तृष्णा स्याच्छर्दयेद्भिषक्|\nशीतोदकं पुनः पीत्वा भुक्त्वा रूक्षान्नमुल्लिखेत्||७३||\nन सर्पिः केवलं पित्ते पेयं सामे विशेषतः|\nसर्वं ह्यनुरजेद्देहं हत्वा सञ्ज्ञां च मारयेत्||७४||\nतन्द्रा सोत्क्लेश आनाहो ज्वरः स्तम्भो विसञ्ज्ञता|\nकुष्ठानि कण्डूः पाण्डुत्वं शोफार्शांस्यरुचिस्तृषा||७५||\nजठरं ग्रहणीदोषाः स्तैमित्यं वाक्यनिग्रहः|\nशूलमामप्रदोषाश्च जायन्ते स्नेहविभ्रमात्||७६||\nतत्राप्युल्लेखनं शस्तं स्वेदः कालप्रतीक्षणम्|\nप्रति प्रति व्याधिबलं बुद्ध्वा स्रंसनमेव च||७७||\nतक्रारिष्टप्रयोगश्च रूक्षपानान्नसेवनम्|\nमूत्राणां त्रिफलायाश्च स्नेहव्यापत्तिभेषजम्||७८||",
       "transliteration": "udīrṇapittā grahaṇī yasya cāgnibalaṁ mahat|\nbhasmībhavati tasyāśu snēhaḥ pītō'gnitējasā||70||\nsa jagdhvā snēhamātrāṁ tāmōjaḥ prakṣārayan balī|\nsnēhāgniruttamāṁ tr̥ṣṇāṁ sōpasargāmudīrayēt||71||\nnālaṁ snēhasamr̥ddhasya śamāyānnaṁ sugurvapi|\nsa cēt suśītaṁ salilaṁ nāsādayati dahyatē|\nyathaivāśīviṣaḥ kakṣamadhyagaḥ svaviṣāgninā||72||\najīrṇē yadi tu snēhē tr̥ṣṇā syācchardayēdbhiṣak|\nśītōdakaṁ punaḥ pītvā bhuktvā rūkṣānnamullikhēt||73||\nna sarpiḥ kēvalaṁ pittē pēyaṁ sāmē viśēṣataḥ|\nsarvaṁ hyanurajēddēhaṁ hatvā sañjñāṁ ca mārayēt||74||\ntandrā sōtklēśa ānāhō jvaraḥ stambhō visañjñatā|\nkuṣṭhāni kaṇḍūḥ pāṇḍutvaṁ śōphārśāṁsyarucistr̥ṣā||75||\njaṭharaṁ grahaṇīdōṣāḥ staimityaṁ vākyanigrahaḥ|\nśūlamāmapradōṣāśca jāyantē snēhavibhramāt||76||\ntatrāpyullēkhanaṁ śastaṁ svēdaḥ kālapratīkṣaṇam|\nprati prati vyādhibalaṁ buddhvā sraṁsanamēva ca||77||\ntakrāriṣṭaprayōgaśca rūkṣapānānnasēvanam|\nmūtrāṇāṁ triphalāyāśca snēhavyāpattibhēṣajam||78||",
-      "english": "Stupor, nausea, flatulence, fever, rigidity of the body, skin diseases, itching, pallor, edema, hemorrhoids, tastelessness, diseases of stomach and duodenum, feeling of numbness, loss of speech, abdominal pain, and various diseases related with ama could be caused by improper administration of sneha. In these conditions, oleates should be ejected out of one's system using emesis or sudation. The physician should then give mild purgation, after an interval of time, and also factoring in the severity of the disease and the condition and predisposition of the patient. Administering takrarishta, using dry food items, drinking cow urine and consuming triphala are some of the medicines recommended for cure of complications caused by the consumption of sneha.",
-      "section": "Complications of improper sneha consumption and its treatment"
+      "english": "Individuals with highly aggravated pitta in duodenum have excessive digestive strength, and therefore are able to digest or metabolize fat easily. Since their ojas gets displaced and their digestive power produces thirst, even great quantities of solid food consumption does not quench the fire stimulated by drinking fat, and therefore they do not find relief even with cold water. They suffer from the burning sensation of agni in them as if they have ingested snake venom.\nWhen the sneha consumed does not undergo digestion and there is thirst then the physician should get it out through emesis, make the patient drink copious amounts of cold water, eat dry food items, and then make him vomit again.\nGhrita should not be taken when only pitta is increased and especially when there is ama in the body. Consuming ghrita in such cases could change the physical complexion of the person to that of pitta, lead to loss of consciousness or even death.\nStupor, nausea, flatulence, fever, rigidity of the body, skin diseases, itching, pallor, edema, hemorrhoids, tastelessness, diseases of stomach and duodenum, feeling of numbness, loss of speech, abdominal pain, and various diseases related with ama could be caused by improper administration of sneha. In these conditions, oleates should be ejected out of one's system using emesis or sudation. The physician should then give mild purgation, after an interval of time, and also factoring in the severity of the disease and the condition and predisposition of the patient. Administering takrarishta, using dry food items, drinking cow urine and consuming triphala are some of the medicines recommended for cure of complications caused by the consumption of sneha.",
+      "section": "Complications of improper sneha consumption and its treatment",
+      "verse_inferred": false
     },
     {
       "shloka_number": "79",
@@ -298,7 +348,8 @@
       "sanskrit": "अकाले चाहितश्चैव मात्रया न च योजितः|\nस्नेहो मिथ्योपचाराच्च व्यापद्येतातिसेवितः||७९||",
       "transliteration": "akālē cāhitaścaiva mātrayā na ca yōjitaḥ|\nsnēhō mithyōpacārācca vyāpadyētātisēvitaḥ||79||",
       "english": "Sneha given at improper time, to those it does not suit, without considering proper dose, not following guidelines, and for extended duration causes complications.",
-      "section": "Complications of improper sneha consumption and its treatment"
+      "section": "Complications of improper sneha consumption and its treatment",
+      "verse_inferred": false
     },
     {
       "shloka_number": "80-81",
@@ -307,18 +358,20 @@
       "verse_part": null,
       "sanskrit": "स्नेहात् प्रस्कन्दनं जन्तुस्त्रिरात्रोपरतः पिबेत्|\nस्नेहवद्द्रवमुष्णं च त्र्यहं भुक्त्वा रसौदनम्||८०||\nएकाहोपरतस्तद्वद्भुक्त्वा प्रच्छर्दनं पिबेत्|\nस्यात्त्वसंशोधनार्थीये वृत्तिः स्नेहे विरिक्तवत्||८१||",
       "transliteration": "snēhāt praskandanaṁ jantustrirātrōparataḥ pibēt|\nsnēhavaddravamuṣṇaṁ ca tryahaṁ bhuktvā Rasaudanam||80||\nēkāhōparatastadvadbhuktvā pracchardanaṁ pibēt|\nsyāttVasaṁśōdhanārthīyē vr̥ttiḥ snēhē viriktavat||81||",
-      "english": "Therapeutic purgatives should be given three days after sneha consumption and during these three days warm and creamy (unctuous) mamsa rasa (mutton soup) and rice should be consumed. Therapeutic emesis should be administered a day after stopping sneha, and guidelines for purgation should be followed.\nPersons who dislike sneha, use fats daily, have soft bowel, can withstand strain, and who consume alcohol often are suitable for vicharana (therapy involving administration of fats mixed with other food items or preparations). Soup of meat of lava (common quail), taittira (black partridge), peacock, swan, boar, fowl, cow, goat, urabhra (wild sheep) and fish help in oleation.\nA person with excessive dryness in body should consume the following: yava (barley), kola (Bengal gram), kulattha (two flowered dolichos) mixed with fats, jaggery and sugar, juice of dadima (pomegranate), curd added with vyosha ( combination of black pepper, ginger and long pepper), sesame consumed before food, phanita (molasses) added with fats, krishara (rice cooked along with sesame, mutton etc.) added with more fats, tila kambalika (buttermilk cooked with more of tila), phanita (molasses) and sringavera (ginger) or oil of sesame added to sura (beer), roasted meat of animals. He should take meals after this is digested.\nSesame oil mixed with scum of sura (beer) or muscle fat or bone marrow or milk added with phanita (molasses) brings about oleation of the persons of vata prakriti.\nWarm milk directly from the udder of the cow added with fat, or milk added with sugar, or dadhisara (precipitate of curd) mixed with phanita (molasses), or panchaprasrita peya, or payasa (milk pudding) mixed with powders of masha (black gram) or many fats cooked with milk acts as an effective preparation for oleation.",
-      "section": "Prescription for therapeutic purgation and emesis after oleation"
+      "english": "Therapeutic purgatives should be given three days after sneha consumption and during these three days warm and creamy (unctuous) mamsa rasa (mutton soup) and rice should be consumed. Therapeutic emesis should be administered a day after stopping sneha, and guidelines for purgation should be followed.",
+      "section": "Prescription for therapeutic purgation and emesis after oleation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "82-90",
       "verse_start": 82,
       "verse_end": 90,
       "verse_part": null,
-      "sanskrit": "स्नेहद्विषः स्नेहनित्या मृदुकोष्ठाश्च ये नराः|\nक्लेशासहा मद्यनित्यास्तेषामिष्टा विचारणा||८२||\nलावतैत्तिरमायूरहांसवाराहकौक्कुटाः|\nगव्याजौरभ्रमात्स्याश्च रसाः स्युः स्नेहने हिताः||८३||\nयवकोलकुलत्थाश्च स्नेहाः सगुडशर्कराः|\nदाडिमं दधि सव्योषं रससंयोगसङ्ग्रहः||८४||\nस्नेहयन्ति तिलाः पूर्वं जग्धाः सस्नेहफाणिताः|\nकृशराश्च बहुस्नेहास्तिलकाम्बलिकास्तथा||८५||\nफाणितं शृङ्गवेरं च तैलं च सुरया सह|\nपिबेद्रूक्षो भृतैर्मांसैर्जीर्णेऽश्नीयाच्च भोजनम्||८६||\nतैलं सुराया मण्डेन वसां मज्जानमेव वा|\nपिबन् सफाणितं क्षीरं नरः स्निह्यति वातिकः||८७||\nधारोष्णं स्नेहसंयुक्तं पीत्वा सशर्करं पयः|\nनरः स्निह्यति पीत्वा वा सरं दध्नः सफाणितम्||८८||\nपाञ्चप्रसृतिकी पेया पायसो माषमिश्रकः|\nक्षीरसिद्धो बहुस्नेहः स्नेहयेदचिरान्नरम्||८९||\nसर्पिस्तैलवसामज्जातण्डुलप्रसृतैः शृ(कृ)ता|\nपाञ्चप्रसृतिकी पेया पेया स्नेहनमिच्छता||९०||",
-      "transliteration": "snēhadviṣaḥ snēhanityā mr̥dukōṣṭhāśca yē narāḥ|\nklēśāsahā madyanityāstēṣāmiṣṭā vicāraṇā||82||\nlāvataittiramāyūrahāṁsavārāhakaukkuṭāḥ|\ngavyājaurabhramātsyāśca rasāḥ syuḥ snēhanē hitāḥ||83||\nyavakōlakulatthāśca snēhāḥ saguḍaśarkarāḥ|\ndāḍimaṁ dadhi savyōṣaṁ Rasasaṁyōgasaṅgrahaḥ||84||\nsnēhayanti tilāḥ pūrvaṁ jagdhāḥ sasnēhaphāṇitāḥ|\nkr̥śarāśca bahusnēhāstilakāmbalikāstathā||85||\nphāṇitaṁ śr̥ṅgavēraṁ ca tailaṁ ca surayā saha|\npibēdrūkṣō bhr̥tairmāṁsairjīrṇē'śnīyācca bhōjanam||86||\ntailaṁ surāyā maṇḍēna vasāṁ majjānamēva vā|\npiban saphāṇitaṁ kṣīraṁ naraḥ snihyati vātikaḥ||87||\ndhārōṣṇaṁ snēhasaṁyuktaṁ pītvā saśarkaraṁ payaḥ|\nnaraḥ snihyati pītvā vā saraṁ dadhnaḥ saphāṇitam||88||\npāñcaprasr̥tikī pēyā pāyasō māṣamiśrakaḥ|\nkṣīrasiddhō bahusnēhaḥ snēhayēdacirānnaram||89||\nsarpistailavasāmajjātaṇḍulaprasr̥taiḥ śr̥(kr̥)tā|\npāñcaprasr̥tikī pēyā pēyā snēhanamicchatā||90||",
-      "english": "Peya (gruel) prepared with one prasrita (96 gram) each of ghrita, oil, muscle fat, bone marrow and rice is known as panchaprasritiki peya. This peya, or drink, may be consumed by the person desirous of oleation.",
-      "section": "Alternative recipes for persons averse to lipids"
+      "sanskrit": "स्नेहद्विषः स्नेहनित्या मृदुकोष्ठाश्च ये नराः|\nक्लेशासहा मद्यनित्यास्तेषामिष्टा विचारणा||८२||\nलावतैत्तिरमायूरहांसवाराहकौक्कुटाः|\nगव्याजौरभ्रमात्स्याश्च रसाः स्युः स्नेहने हिताः||८३||\nयवकोलकुलत्थाश्च स्नेहाः सगुडशर्कराः|\nदाडिमं दधि सव्योषं रससंयोगसङ्ग्रहः||८४||\nस्नेहयन्ति तिलाः पूर्वं जग्धाः सस्नेहफाणिताः|\nकृशराश्च बहुस्नेहास्तिलकाम्बलिकास्तथा||८५||\nफाणितं शृङ्गवेरं च तैलं च सुरया सह|\nपिबेद्रूक्षो भृतैर्मांसैर्जीर्णेऽश्नीयाच्च भोजनम्||८६||\nतैलं सुराया मण्डेन वसां मज्जानमेव वा|\nपिबन् सफाणितं क्षीरं नरः स्निह्यति वातिकः||८७||\nधारोष्णं स्नेहसंयुक्तं पीत्वा सशर्करं पयः|\nनरः स्निह्यति पीत्वा वा सरं दध्नः सफाणितम्||८८||\nपाञ्चप्रसृतिकी पेया पायसो माषमिश्रकः|\nक्षीरसिद्धो बहुस्नेहः स्नेहयेदचिरान्नरम्||८९||\nसर्पिस्तैलवसामज्जातण्डुलप्रसृतैः शृ(कृ)ता|\nपाञ्चप्रसृतिकी पेया पेया स्नेहनमिच्छता||९०||\n(शौकरो वा रसः स्निग्धः सर्पिर्लवणसंयुतः |\nपीतो द्विर्वासरे यत्नात् स्नेहयेदचिरान्नरम् ||१||)|",
+      "transliteration": "snēhadviṣaḥ snēhanityā mr̥dukōṣṭhāśca yē narāḥ|\nklēśāsahā madyanityāstēṣāmiṣṭā vicāraṇā||82||\nlāvataittiramāyūrahāṁsavārāhakaukkuṭāḥ|\ngavyājaurabhramātsyāśca rasāḥ syuḥ snēhanē hitāḥ||83||\nyavakōlakulatthāśca snēhāḥ saguḍaśarkarāḥ|\ndāḍimaṁ dadhi savyōṣaṁ Rasasaṁyōgasaṅgrahaḥ||84||\nsnēhayanti tilāḥ pūrvaṁ jagdhāḥ sasnēhaphāṇitāḥ|\nkr̥śarāśca bahusnēhāstilakāmbalikāstathā||85||\nphāṇitaṁ śr̥ṅgavēraṁ ca tailaṁ ca surayā saha|\npibēdrūkṣō bhr̥tairmāṁsairjīrṇē'śnīyācca bhōjanam||86||\ntailaṁ surāyā maṇḍēna vasāṁ majjānamēva vā|\npiban saphāṇitaṁ kṣīraṁ naraḥ snihyati vātikaḥ||87||\ndhārōṣṇaṁ snēhasaṁyuktaṁ pītvā saśarkaraṁ payaḥ|\nnaraḥ snihyati pītvā vā saraṁ dadhnaḥ saphāṇitam||88||\npāñcaprasr̥tikī pēyā pāyasō māṣamiśrakaḥ|\nkṣīrasiddhō bahusnēhaḥ snēhayēdacirānnaram||89||\nsarpistailavasāmajjātaṇḍulaprasr̥taiḥ śr̥(kr̥)tā|\npāñcaprasr̥tikī pēyā pēyā snēhanamicchatā||90||\n(śaukarō vā Rasaḥ Snigdhaḥ sarpirlavaṇasaṁyutaḥ |\npītō dvirvāsarē yatnāt snēhayēdacirānnaram ||1||)|",
+      "english": "Persons who dislike sneha, use fats daily, have soft bowel, can withstand strain, and who consume alcohol often are suitable for vicharana (therapy involving administration of fats mixed with other food items or preparations). Soup of meat of lava (common quail), taittira (black partridge), peacock, swan, boar, fowl, cow, goat, urabhra (wild sheep) and fish help in oleation.\nA person with excessive dryness in body should consume the following: yava (barley), kola (Bengal gram), kulattha (two flowered dolichos) mixed with fats, jaggery and sugar, juice of dadima (pomegranate), curd added with vyosha ( combination of black pepper, ginger and long pepper), sesame consumed before food, phanita (molasses) added with fats, krishara (rice cooked along with sesame, mutton etc.) added with more fats, tila kambalika (buttermilk cooked with more of tila), phanita (molasses) and sringavera (ginger) or oil of sesame added to sura (beer), roasted meat of animals. He should take meals after this is digested.\nSesame oil mixed with scum of sura (beer) or muscle fat or bone marrow or milk added with phanita (molasses) brings about oleation of the persons of vata prakriti.\nWarm milk directly from the udder of the cow added with fat, or milk added with sugar, or dadhisara (precipitate of curd) mixed with phanita (molasses), or panchaprasrita peya, or payasa (milk pudding) mixed with powders of masha (black gram) or many fats cooked with milk acts as an effective preparation for oleation.\nPeya (gruel) prepared with one prasrita (96 gram) each of ghrita, oil, muscle fat, bone marrow and rice is known as panchaprasritiki peya. This peya, or drink, may be consumed by the person desirous of oleation.",
+      "section": "Alternative recipes for persons averse to lipids",
+      "verse_inferred": false
     },
     {
       "shloka_number": "91-94",
@@ -328,7 +381,8 @@
       "sanskrit": "ग्राम्यानूपौदकं मांसं गुडं दधि पयस्तिलान्|\nकुष्ठी शोथी प्रमेही च स्नेहने न प्रयोजयेत्||९१||\nस्नेहैर्यथार्हं तान् सिद्धैः स्नेहयेदविकारिभिः|\nपिप्पलीभिर्हरीतक्या सिद्धैस्त्रिफलयाऽपि वा||९२||\nद्राक्षामलकयूषाभ्यां दध्ना चाम्लेन साधयेत्|\nव्योषगर्भं भिषक् स्नेहं पीत्वा स्निह्यति तं नरः||९३||\nयवकोलकुलत्थानां रसाः क्षारः सुरा दधि|\nक्षीरसर्पिश्च तत् सिद्धं स्नेहनीयं घृतोत्तमम्||९४||",
       "transliteration": "grāmyānūpaudakaṁ māṁsaṁ guḍaṁ dadhi payastilān|\nkuṣṭhī śōthī pramēhī ca snēhanē na prayōjayēt||91||\nsnēhairyathārhaṁ tān siddhaiḥ snēhayēdavikāribhiḥ|\npippalībhirharītakyā siddhaistriphalayā'pi vā||92||\ndrākṣāmalakayūṣābhyāṁ dadhnā cāmlēna sādhayēt|\nvyōṣagarbhaṁ bhiṣak snēhaṁ pītvā snihyati taṁ naraḥ||93||\nyavakōlakulatthānāṁ rasāḥ kṣāraḥ surā dadhi|\nkṣīRasarpiśca tat siddhaṁ snēhanīyaṁ ghr̥tōttamam||94||",
       "english": "For oleation of patients suffering from skin diseases, edema and diabetes, one should not use meat of animals either domesticated, or of marshy regions or those living in water. Jaggery, curd, milk and sesame seeds are also to be avoided. They should be given suitable fat boiled with pippali, haritaki or triphala. The physician may prepare sneha by boiling it with draksha (grape), amalaki (emblica officinalis) or with sour curd added with vyosha (combination of black pepper, ginger and long pepper). The sneha processesd with decoction of yava (barley), kola (Bengal gram), kulattha (two flowered dolichos), yava kshara (alakali prepared from yava), sura(beer), curd, milk and ghee is best in these cases.",
-      "section": "Special precautions in skin disease, urinary diseases and swellings"
+      "section": "Special precautions in skin disease, urinary diseases and swellings",
+      "verse_inferred": false
     },
     {
       "shloka_number": "95",
@@ -338,7 +392,8 @@
       "sanskrit": "तैलमज्जवसासर्पिर्बदरत्रिफलारसैः|\nयोनिशुक्रप्रदोषेषु साधयित्वा प्रयोजयेत्||९५||",
       "transliteration": "tailaMajjavasāsarpirbadaratriphalāRasaiḥ|\nyōniśukrapradōṣēṣu sādhayitvā prayōjayēt||95||",
       "english": "Oil, bone marrow, muscle fat, ghrita boiled with a decoction of badara and triphala (combination of terminalia chebula, terminalia bellirica and emblica officinalis) should be used in diseases of female and male reproductive system.",
-      "section": "Special precautions in diseases of reproductive system"
+      "section": "Special precautions in diseases of reproductive system",
+      "verse_inferred": false
     },
     {
       "shloka_number": "96-97",
@@ -348,7 +403,8 @@
       "sanskrit": "गृह्णात्यम्बु यथा वस्त्रं प्रस्रवत्यधिकं यथा|\nयथाग्नि जीर्यति स्नेहस्तथा स्रवति चाधिकः||९६||\nयथा वाऽऽक्लेद्य मृत्पिण्डमासिक्तं त्वरया जलम्|\nस्रवति स्रंसते स्नेहस्तथा त्वरितसेवितः||९७||",
       "transliteration": "gr̥hṇātyambu yathā vastraṁ prasravatyadhikaṁ yathā|\nyathāgni jīryati snēhastathā sravati cādhikaḥ||96||\nyathā vāklēdya mr̥tpiṇḍamāsiktaṁ tvarayā jalam|\nsravati sraṁsatē snēhastathā tvaritasēvitaḥ||97||",
       "english": "Just as a piece of cloth only absorbs water as much as it can and leaves off the excess, similarly agni (digestive power) digests fat as much as it can and expels the excess from the body. Just as a mud ball expels excess water without getting over-moistened when water is poured over it quickly, similarly the body expels fat that has been consumed very quickly.",
-      "section": "Role of digestive power (agni) in oleation"
+      "section": "Role of digestive power (agni) in oleation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "98",
@@ -358,7 +414,8 @@
       "sanskrit": "लवणोपहिताः स्नेहाः स्नेहयन्त्यचिरान्नरम्|\nतद्ध्यभिष्यन्द्यरूक्षं च सूक्ष्ममुष्णं व्यवायि च||९८||",
       "transliteration": "lavaṇōpahitāḥ snēhāḥ snēhayantyacirānnaram|\ntaddhyabhiṣyandyarūkṣaṁ ca sūkṣmamuṣṇaṁ vyavāyi ca||98||",
       "english": "Sneha added with salt produces oleation quickly since salt is abhishyandi (produces more moisture in the tissues), not dry, subtle (enters minute pores), hot in potency and vyavayi (spreads to all parts quickly and then undergoes digestion).",
-      "section": "Use of salt to expedite oleation"
+      "section": "Use of salt to expedite oleation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "99",
@@ -368,7 +425,8 @@
       "sanskrit": "स्नेहमग्रे प्रयुञ्जीत ततः स्वेदमनन्तरम्|\nस्नेहस्वेदोपपन्नस्य संशोधनमथेतरत् ||९९||",
       "transliteration": "snēhamagrē prayuñjīta tataḥ svēdamanantaram|\nsnēhasvēdōpapanNasya saṁśōdhanamathētarat ||99||",
       "english": "Oleation should be used first, then sudation. Only after oleation and sudation should the person undergo purification and other therapies.",
-      "section": "Sequence for oleation and sudation"
+      "section": "Sequence for oleation and sudation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "100",
@@ -378,19 +436,21 @@
       "sanskrit": "तत्र श्लोकः-\nस्नेहाः स्नेहविधिः कृत्स्नव्यापत्सिद्धिः सभेषजा|\nयथाप्रश्नं भगवता व्याहृतं चान्द्रभागिना||१००||",
       "transliteration": "tatra shlokaH-\nSnehaH SnehavidhiH kRutsnavyApatsiddhiH sabheShajA|\nyathAprashnaM bhagavatA vyAhRutaM cAndrabhAginA||100||",
       "english": "Sneha, procedures of oleation, complications, their treatments all have been described by Chandrabhagi (Atreya) as was questioned (by Agnivesha).",
-      "section": "Summary"
+      "section": "Summary",
+      "verse_inferred": false
     },
     {
       "shloka_number": "13",
       "verse_start": 13,
       "verse_end": 13,
       "verse_part": null,
-      "sanskrit": "सर्पिस्तैलं वसा मज्जा सर्वस्नेहोत्तमा मताः|\nएषु चैवोत्तमं सर्पिः संस्कारस्यानुवर्तनात्||१३||",
-      "transliteration": "sarpistailaṁ vasā majjā sarvasnēhōttamā matāḥ|\nēṣu caivōttamaṁ sarpiḥ saṁskārasyānuvartanāt||13||",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने स्नेहाध्यायो नाम त्रयोदशोऽध्यायः समाप्तः||१३||",
+      "transliteration": "ityAgnivēśakr̥tē tantrē carakapratisaṁskr̥tē ślōkasthānē snēhādhyāyō nāma trayōdaśō'dhyāyaḥsamāptaḥ||13||",
       "english": "Thus ends the thirteenth chapter by name Snehadhyaya in the Sutra Sthana of Agniveshatantra redacted by Charak.",
-      "section": "Summary"
+      "section": "Summary",
+      "verse_inferred": false
     }
   ],
-  "total_shlokas": 38,
-  "word_count": 2572
+  "total_shlokas": 40,
+  "word_count": 2977
 }

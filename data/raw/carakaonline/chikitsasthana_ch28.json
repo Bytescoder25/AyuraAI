@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of diseases caused by vata dosha",
   "wiki_page": "Vatavyadhi Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Vatavyadhi_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T06:36:00+00:00",
+  "scraped_at": "2026-09-21T08:10:44+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -18,7 +18,8 @@
       "sanskrit": "अथातो वातव्याधिचिकित्सितं व्याख्यास्यामः ||१||\nइति ह स्माह भगवानात्रेयः ||२||",
       "transliteration": "athAto VātavyādhicikitśītāM vyAkhyAsyAmaH ||1||\niti ha smAha bhagavAnAtreyaH ||2||",
       "english": "Now we shall expound the chapter Vata vyadhi chikitsa (Management of diseases caused by vata dosha). Thus said Lord Atreya.",
-      "section": ""
+      "section": "",
+      "verse_inferred": false
     },
     {
       "shloka_number": "3",
@@ -28,7 +29,8 @@
       "sanskrit": "वायुरायुर्बलं वायुर्वायुर्धाता शरीरिणाम् |\nवायुर्विश्वमिदं सर्वं प्रभुर्वायुश्च कीर्तितः ||३||",
       "transliteration": "Vāyur AyurbalaM Vāyur VāyurdhAtA sharIriNAm |\nVāyur vishvamidaM sarvaM prabhurVāyushcakIrtitaH ||3||",
       "english": "Vayu is life, vayu is strength, vayu mainstays living organism, the same vayu is verily the universe, and hence the Lord Vayu is praised.",
-      "section": "Significance of vayu"
+      "section": "Significance of vayu",
+      "verse_inferred": false
     },
     {
       "shloka_number": "4",
@@ -37,8 +39,9 @@
       "verse_part": null,
       "sanskrit": "अव्याहतगतिर्यस्य स्थानस्थः प्रकृतौ स्थितः |\nवायुः स्यात्सोऽधिकं जीवेद्वीतरोगः समाः शतम् ||४||",
       "transliteration": "avyAhatagatiryasya sthānasthaH prakRutau sthitaH |\nVāyuHsyAtso~adhikaM jIvedvItarōgaH samAH shatam ||4||",
-      "english": "When normal (non vitiated) vayu is at its abode with unobstructed (free) movement, is responsible for long lifespan of hundred years devoid of diseases.\nVayu is of five types namely prana, udana, samana, vyana and apana and they mechanize the body optimally occupying their sites without any irregular movement.\nThe location of prana is vertex, thorax, trachea, tongue, mouth and nose and it performs functions of spitting, sneezing, eructation, respiration, deglutition etc.\nThe site of udana is umbilicus, thorax and trachea and is responsible for vocalization, drive, energy, strength, complexion etc.\nSamana is located in channels of sweat, humors and water and lateral to the seat of agni (digestive enzymes (agni) and yield strength to the digestive fire.\nVyana has swift movement and spreads all over the body and is responsible for gait, flexion, extension, twinkling etc.\nApana is told to be located in testicles, urinary bladder, penis, umbilicus, thighs, inguinal region and anus and performs ejaculation, micturition, defecation, expulsion of menstrual blood and fetus.",
-      "section": "Important role of vayu in health"
+      "english": "When normal (non vitiated) vayu is at its abode with unobstructed (free) movement, is responsible for long lifespan of hundred years devoid of diseases.",
+      "section": "Important role of vayu in health",
+      "verse_inferred": false
     },
     {
       "shloka_number": "5-11",
@@ -47,8 +50,9 @@
       "verse_part": null,
       "sanskrit": "प्राणोदानसमानाख्यव्यानापानैः स पञ्चधा |\nदेहं तन्त्रयते सम्यक् स्थानेष्वव्याहतश्चरन् ||५||\nस्थानं प्राणस्य मूर्धोरःकण्ठजिह्वास्यनासिकाः |\nष्ठीवनक्षवथूद्गारश्वासाहारादि कर्म च ||६||\nउदानस्य पुनः स्थानं नाभ्युरः कण्ठ एव च |\nवाक्प्रवृत्तिः प्रयत्नौर्जोबलवर्णादि कर्म च ||७||\nस्वेददोषाम्बुवाहीनि स्रोतांसि समधिष्ठितः |\nअन्तरग्नेश्च पार्श्वस्थः समानोऽग्निबलप्रदः ||८||\nदेहं व्याप्नोति सर्वं तु व्यानः शीघ्रगतिर्नृणाम् |\nगतिप्रसारणाक्षेपनिमेषादिक्रियः सदा ||९||\nवृषणौ बस्तिमेढ्रं च नाम्भूरू वङ्क्षणौ गुदम् |\nअपानस्थानमन्त्रस्थः शुक्रमूत्रशकृन्ति च ||१०||\nसृजत्यार्तवगर्भौ च युक्ताः स्थानस्थिताश्च ते |\nस्वकर्म कुर्वते देहो धार्यते तैरनामयः ||११||",
       "transliteration": "prānaodAnasamānakhya vyānapānaiH sa pa~jcadhA |\ndehaM tantrayate samyak sthAneShvavyAhatashcaran ||5||\nsthānaM prānasya mUrdhoraHkaNThajihvAsyanAsikAH |\nShThIvanakṣavathūdgArashvAsAhArAdi karma ca ||6||\nudānasya punaH sthānaM nAbhyuraH kaNTha eva ca |\nvAkpravRuttiH prayatnaurjobalavarNAdi karma ca ||7||\nsveda dōṣambuvAhIni srotAMsi samadhiShThitaH |\nantaragneshca pArshvasthaH Samānao~agnibalapradaH ||8||\ndehaM vyApnoti sarvaM tu vyānaH shIghragatirnRuNAm |\ngatiprasAraNAkShepanimeShAdikriyaH sadA ||9||\nvRuShaNau bastimeDhraM ca nAmbhUrU va~gkShaNau gudam |\napāna sthānamantrasthaH śukramūtrashakRunti ca ||10||\nsRujatyArtavagarbhau ca yuktAH sthānasthitAshca te |\nsvakarma kurvate deho dhAryate tairanAmayaH ||11||",
-      "english": "When these five are located in respective sites optimally, perform their functions, supports life without any morbidity.\nWhen dislodged or impaired, dosha harm the body by diseases according to their respective site and function, and may even lead to instantaneous death.\nEven though the diseases caused by them are innumerable, starting from nakhabheda (nail splitting), the major eighty diseases enlisted in Sutra Sthana are important.",
-      "section": "Types of vayu and their functions"
+      "english": "Vayu is of five types namely prana, udana, samana, vyana and apana and they mechanize the body optimally occupying their sites without any irregular movement.\nThe location of prana is vertex, thorax, trachea, tongue, mouth and nose and it performs functions of spitting, sneezing, eructation, respiration, deglutition etc.\nThe site of udana is umbilicus, thorax and trachea and is responsible for vocalization, drive, energy, strength, complexion etc.\nSamana is located in channels of sweat, humors and water and lateral to the seat of agni (digestive enzymes (agni) and yield strength to the digestive fire.\nVyana has swift movement and spreads all over the body and is responsible for gait, flexion, extension, twinkling etc.\nApana is told to be located in testicles, urinary bladder, penis, umbilicus, thighs, inguinal region and anus and performs ejaculation, micturition, defecation, expulsion of menstrual blood and fetus.\nWhen these five are located in respective sites optimally, perform their functions, supports life without any morbidity.",
+      "section": "Types of vayu and their functions",
+      "verse_inferred": false
     },
     {
       "shloka_number": "12-14",
@@ -57,88 +61,97 @@
       "verse_part": null,
       "sanskrit": "विमार्गस्था ह्ययुक्ता वा रोगैः स्वस्थानकर्मजैः |\nशरीरं पीडयन्त्येते प्राणानाशु हरन्ति च ||१२||\nसङ्ख्यामप्यतिवृत्तानां तज्जानां हि प्रधानतः |\nअशीतिर्नखभेदाद्या रोगाः सूत्रे निदर्शिताः ||१३||\nतानुच्यमानान् पर्यायैः सहेतूपक्रमाञ्छृणु |\nकेवलं वायुमुद्दिश्य स्थानभेदात्तथाऽऽवृतम् ||१४||",
       "transliteration": "vimArgasthA hyayuktA vA rōgaiH svasthānakarmajaiH |\nsharIraM pIDayantyete prānanAshu haranti ca ||12||\nsa~gkhyAmapyativRuttAnAM tajjAnAM hi pradhAnataH |\nashItirnakhabhedAdyA rōgaH sUtre nidarshitAH ||13||\ntAnucyamAnAn paryAyaiH sahetUpakramA~jchRuNu |\nkevalaM Vāyu muddishya sthānabhedAttathA~a~avRutam ||14||",
-      "english": "Now the aforesaid synonymous diseases with etiology and therapeutics are about to explain here, the absolute vata as per different locations as well as that got obstructed.",
-      "section": "Role of vata/vayu in causing diseases"
+      "english": "When dislodged or impaired, dosha harm the body by diseases according to their respective site and function, and may even lead to instantaneous death.\nEven though the diseases caused by them are innumerable, starting from nakhabheda (nail splitting), the major eighty diseases enlisted in Sutra Sthana are important.\nNow the aforesaid synonymous diseases with etiology and therapeutics are about to explain here, the absolute vata as per different locations as well as that got obstructed.",
+      "section": "Role of vata/vayu in causing diseases",
+      "verse_inferred": false
     },
     {
       "shloka_number": "15-19",
       "verse_start": 15,
       "verse_end": 19,
       "verse_part": null,
-      "sanskrit": "रूक्षशीताल्पलघ्वन्नव्यवायातिप्रजागरैः |\nविषमादुपचाराच्च दोषासृक्स्रवणादति ||१५||\nलङ्घनप्लवनात्यध्वव्यायामातिविचेष्टितैः |\nधातूनां सङ्क्षयाच्चिन्ताशोकरोगातिकर्षणात् ||१६||\nदुःखशय्यासनात् क्रोधाद्दिवास्वप्नाद्भयादपि |\nवेगसन्धारणादामादभिघातादभोजनात् ||१७||\nमर्माघाताद्गजोष्ट्राश्वशीघ्रयानापतंसनात् |\nदेहे स्रोतांसि रिक्तानि पूरयित्वाऽनिलो बली ||१८||\nअव्यक्तं लक्षणं तेषां पूर्वरूपमिति स्मृतम् ||१९||",
-      "transliteration": "rūkṣashItAlpalaghvannavyavAyAtiprajAgaraiH |\nviShamAdupacArAcca dōṣasRuksravaNAdati ||15||\nla~gghanaplavanAtyadhvavyAyAmAtiviceShTitaiH |\ndhātunAM sa~gkṣayaccintAshokarōgatikarShaNAt ||16||\nduHkhashayyAsanAt krodhAddivAsvapnAdbhayAdapi |\nvegasandhAraNAdAmAdabhighAtAdabhojanAt ||17||\nmarmAghAtAdgajoShTrAshvashIghrayAnApataMsanAt |\ndehe srotAMsi riktAni pUrayitvA~anilo balI ||18||\navyaktaM lakShaNaM teShAM pUrvarUpamiti smRutam ||19||",
+      "sanskrit": "रूक्षशीताल्पलघ्वन्नव्यवायातिप्रजागरैः |\nविषमादुपचाराच्च दोषासृक्स्रवणादति ||१५||\nलङ्घनप्लवनात्यध्वव्यायामातिविचेष्टितैः |\nधातूनां सङ्क्षयाच्चिन्ताशोकरोगातिकर्षणात् ||१६||\nदुःखशय्यासनात् क्रोधाद्दिवास्वप्नाद्भयादपि |\nवेगसन्धारणादामादभिघातादभोजनात् ||१७||\nमर्माघाताद्गजोष्ट्राश्वशीघ्रयानापतंसनात् |\nदेहे स्रोतांसि रिक्तानि पूरयित्वाऽनिलो बली ||१८||\nकरोति विविधान् व्याधीन् सर्वाङ्गैकाङ्गसंश्रितान् |१९|",
+      "transliteration": "rūkṣashItAlpalaghvannavyavAyAtiprajAgaraiH |\nviShamAdupacArAcca dōṣasRuksravaNAdati ||15||\nla~gghanaplavanAtyadhvavyAyAmAtiviceShTitaiH |\ndhātunAM sa~gkṣayaccintAshokarōgatikarShaNAt ||16||\nduHkhashayyAsanAt krodhAddivAsvapnAdbhayAdapi |\nvegasandhAraNAdAmAdabhighAtAdabhojanAt ||17||\nmarmAghAtAdgajoShTrAshvashIghrayAnApataMsanAt |\ndehe srotAMsi riktAni pUrayitvA~anilo balI ||18||\nkaroti vividhAn vyAdhIn sarvA~ggaikA~ggasaMshritAn |19|",
       "english": "Due to intake of dry, cold, deficient and light food; excessive sex and sleeplessness; improper treatments; expelling of dosha or blood letting; by excessive fasting, swimming, walking, exercising, and physical activity; depletion of tissue elements; worrying, grief, debilitating diseases; usage of uncomfortable beds or seats; anger, day sleep or even with fright; suppression of natural urges, indigestion, trauma, abstaining from food; injury to vital areas, falling from swift moving elephant, camel or horse etc. vata is aggravated. This gets filled in the vacuous channels in the body and leads to various generalized or localized disorders.",
-      "section": "Etiopathology"
+      "section": "Etiopathology",
+      "verse_inferred": false
     },
     {
       "shloka_number": "19-20",
       "verse_start": 19,
       "verse_end": 20,
       "verse_part": null,
-      "sanskrit": "अव्यक्तं लक्षणं तेषां पूर्वरूपमिति स्मृतम् ||१९||\nसङ्कोचः पर्वणां स्तम्भो भेदोऽस्थ्नां पर्वणामपि ||२०||",
-      "transliteration": "avyaktaM lakShaNaM teShAM pUrvarUpamiti smRutam ||19||\nsa~gkocaH parvaNAM stambho bhedo~asthnAM parvaNAmapi ||20||",
+      "sanskrit": "अव्यक्तं लक्षणं तेषां पूर्वरूपमिति स्मृतम् ||१९||\nआत्मरूपं तु तद्व्यक्तमपायो लघुता पुनः |२०|",
+      "transliteration": "avyaktaM lakShaNaM teShAM pUrvarUpamiti smRutam ||19||\nAtmarUpaM tu tadvyaktamapAyo laghutA punaH |20|",
       "english": "Indistinct manifestation of the diseases are considered as prodromal symptoms.When the cardinal feature is clearly manifested, it is called as symptom, while the lessening of features are indicative of cure.",
-      "section": "Premonitory symptoms"
+      "section": "Premonitory symptoms",
+      "verse_inferred": false
     },
     {
       "shloka_number": "20-24",
       "verse_start": 20,
       "verse_end": 24,
       "verse_part": null,
-      "sanskrit": "सङ्कोचः पर्वणां स्तम्भो भेदोऽस्थ्नां पर्वणामपि ||२०||\nलोमहर्षः प्रलापश्च पाणिपृष्ठशिरोग्रहः |\nखाञ्ज्यपाङ्गुल्यकुब्जत्वं शोषोऽङ्गानामनिद्रता ||२१||\nगर्भशुक्ररजोनाशः स्पन्दनं गात्रसुप्तता |\nशिरोनासाक्षिजत्रूणां ग्रीवायाश्चापि हुण्डनम् ||२२||\nभेदस्तोदार्तिराक्षेपो मोहश्चायास एव च |\nएवंविधानि रूपाणि करोति कुपितोऽनिलः ||२३||\nतत्र कोष्ठाश्रिते दुष्टे निग्रहो मूत्रवर्चसोः ||२४||",
-      "transliteration": "sa~gkocaH parvaNAM stambho bhedo~asthnAM parvaNAmapi ||20||\nlomaharShaH pralApashca pANipRuShThashirograhaH |\nkhA~jjyapA~ggulyakubjatvaM shoSho~a~ggAnAmanidratA ||21||\ngarbhaśukrarajonāśaH spandanaM gAtrasuptatA |\nshironAsAkShijatrUNAM grIvAyAshcApi huNDanam ||22||\nbhedastodArtirAkShepo mohashcAyAsa eva ca |\nevaMvidhAni rUpANi karoti kupito~anilaH ||23||\ntatra kōṣṭhashrite duShTe nigraho mūtravarcasoH ||24||",
+      "sanskrit": "सङ्कोचः पर्वणां स्तम्भो भेदोऽस्थ्नां पर्वणामपि ||२०||\nलोमहर्षः प्रलापश्च पाणिपृष्ठशिरोग्रहः |\nखाञ्ज्यपाङ्गुल्यकुब्जत्वं शोषोऽङ्गानामनिद्रता ||२१||\nगर्भशुक्ररजोनाशः स्पन्दनं गात्रसुप्तता |\nशिरोनासाक्षिजत्रूणां ग्रीवायाश्चापि हुण्डनम् ||२२||\nभेदस्तोदार्तिराक्षेपो मोहश्चायास एव च |\nएवंविधानि रूपाणि करोति कुपितोऽनिलः ||२३||\nहेतुस्थानविशेषाच्च भवेद्रोगविशेषकृत् |२४|",
+      "transliteration": "sa~gkocaH parvaNAM stambho bhedo~asthnAM parvaNAmapi ||20||\nlomaharShaH pralApashca pANipRuShThashirograhaH |\nkhA~jjyapA~ggulyakubjatvaM shoSho~a~ggAnAmanidratA ||21||\ngarbhaśukrarajonāśaH spandanaM gAtrasuptatA |\nshironAsAkShijatrUNAM grIvAyAshcApi huNDanam ||22||\nbhedastodArtirAkShepo mohashcAyAsa eva ca |\nevaMvidhAni rUpANi karoti kupito~anilaH ||23||\nhetusthānavisheShAcca bhavedrōgavisheShakRut |24|",
       "english": "Vitiated vata causes various symptoms like contractures, joint stiffness, splitting of bones and joints, horripilation, delirium, spasticity of hands, back and neck; limping, paraplegia, hunch back; organ atrophy, insomnia, intrauterine death of embryo and fetus, diminishing sperms and menstruation fasciculation, generalized numbness, benumbing or paralysis of muscles of head, nose, eyes, supraclavicular part and neck; splitting, pricking or aching type of pains; convulsions, loss of consciousness, fatigue etc. Different specific diseases of vata are caused by specificity in etiological factors and site of affliction.",
-      "section": "General signs and symptoms of vata vitiation"
+      "section": "General signs and symptoms of vata vitiation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "24",
       "verse_start": 24,
       "verse_end": 24,
       "verse_part": null,
-      "sanskrit": "तत्र कोष्ठाश्रिते दुष्टे निग्रहो मूत्रवर्चसोः ||२४||",
-      "transliteration": "tatra kōṣṭhashrite duShTe nigraho mūtravarcasoH ||24||",
+      "sanskrit": "तत्र कोष्ठाश्रिते दुष्टे निग्रहो मूत्रवर्चसोः ||२४||\nब्रध्नहृद्रोगगुल्मार्शःपार्श्वशूलं च मारुते |",
+      "transliteration": "tatra kōṣṭhashrite duShTe nigraho mūtravarcasoH ||24||\nbradhnahRudrōgagulmArshaHpArshvashUlaM ca mArute |",
       "english": "When vitiated vata is located in gastrointestinal tract or in abdomen it leads to urinary retention and constipation, intestinal and epigastric discomforts, gulma, piles and pain in flanks.",
-      "section": "Koshthashrita vata (vitiation at gastrointestinal tract)"
+      "section": "Koshthashrita vata (vitiation at gastrointestinal tract)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "25",
       "verse_start": 25,
       "verse_end": 25,
       "verse_part": null,
-      "sanskrit": "सर्वाङ्गुकुपिते वाते गात्रस्फुरणभञ्जने ||२५||",
-      "transliteration": "sarvA~ggukupite vAte gAtrasphuraNabha~jjane ||25||",
+      "sanskrit": "सर्वाङ्गुकुपिते वाते गात्रस्फुरणभञ्जने ||२५||\nवेदनाभिः परीतश्च स्फुटन्तीवास्य सन्धयः |",
+      "transliteration": "sarvA~ggukupite vAte gAtrasphuraNabha~jjane ||25||\nvedanAbhiH parItashca sphuTantIvAsya sandhayaH |",
       "english": "When vitiated vata is located all over the body, it produces generalized fasciculation and breaking pain; different types of pain and the generalized joint crepitus.",
-      "section": "Sarvanga kupita vata (vitiation all over body)"
+      "section": "Sarvanga kupita vata (vitiation all over body)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "26",
       "verse_start": 26,
       "verse_end": 26,
       "verse_part": null,
-      "sanskrit": "ग्रहो विण्मूत्रवातानां शूलाध्मानाश्मशर्कराः ||२६||",
-      "transliteration": "graho viNmūtravātanAM shUlAdhmAnAshmasharkarAH ||26||",
+      "sanskrit": "ग्रहो विण्मूत्रवातानां शूलाध्मानाश्मशर्कराः ||२६||\nजङ्घोरुत्रिकपात्पृष्ठरोगशोषौ गुदस्थिते |",
+      "transliteration": "graho viNmūtravātanAM shUlAdhmAnAshmasharkarAH ||26||\nja~gghorutrikapAtpRuShTharōgashoShau gudasthite |",
       "english": "When vitiated vata is located in anus, it leads to retention of feces, urine and flatus; colicky pain, flatulence, renal calculi, micro-calculi; diseases with atrophy in calf, thigh, pelvis, and the back.",
-      "section": "Guda sthita vata (vitiation at anus)"
+      "section": "Guda sthita vata (vitiation at anus)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "27",
       "verse_start": 27,
       "verse_end": 27,
       "verse_part": null,
-      "sanskrit": "हृन्नाभिपार्श्वोदररुक्तृष्णोद्गारविसूचिकाः ||२७||",
-      "transliteration": "hRunnAbhipArshvodararuktRuShNodgAravisUcikAH ||27||",
+      "sanskrit": "हृन्नाभिपार्श्वोदररुक्तृष्णोद्गारविसूचिकाः ||२७||\nकासः कण्ठास्यशोषश्च श्वासश्चामाशयस्थिते |",
+      "transliteration": "hRunnAbhipArshvodararuktRuShNodgAravisUcikAH ||27||\nkAsaH kaNThAsyashoShashca shvAsashcĀmashayasthite |",
       "english": "When vitiated vata is located in stomach, symptoms manifest as pain in epigastrium, umbilicus, flanks and abdomen; morbid thirst, eructation, acute gastroenteritis, cough, dryness of throat and mouth and breathing difficulty.",
-      "section": "Amashaya sthita vata (vitiation at stomach)"
+      "section": "Amashaya sthita vata (vitiation at stomach)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "28",
       "verse_start": 28,
       "verse_end": 28,
       "verse_part": null,
-      "sanskrit": "पक्वाशयस्थोऽन्त्रकूजं शूलाटोपौ करोति च ||२८||",
-      "transliteration": "pakvAshayastho~antrakUjaM shUlATopau karoti ca ||28||",
+      "sanskrit": "पक्वाशयस्थोऽन्त्रकूजं शूलाटोपौ करोति च ||२८||\nकृच्छ्रमूत्रपुरीषत्वमानाहं त्रिकवेदनाम् |",
+      "transliteration": "pakvAshayastho~antrakUjaM shUlATopau karoti ca ||28||\nkRucchramūtrapurIShatvamAnAhaM trikavedanAm |",
       "english": "When vitiated vata is located in colon it causes gurgling, colicky pain, tympanites, difficulty in defecation and urination, flatulence and lumbar/ sacroiliac pain.",
-      "section": "Pakwashaya sthita vata (vitiation at colon)"
+      "section": "Pakwashaya sthita vata (vitiation at colon)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "29",
@@ -148,7 +161,8 @@
       "sanskrit": "श्रोत्रादिष्विन्द्रियवधं कुर्याद्दुष्टसमीरणः ||२९||",
       "transliteration": "shrotrAdiShvindriyavadhaM kuryAdduShTasamIraNaH ||29||",
       "english": "When vitiated vata is located in ear like sense organs leads to sensorial loss in the respective organs.",
-      "section": "Indriya gata vata (vitiation in sense organs)"
+      "section": "Indriya gata vata (vitiation in sense organs)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "30",
@@ -158,7 +172,8 @@
       "sanskrit": "त्वग्रूक्षा स्फुटिता सुप्ता कृशा कृष्णा च तुद्यते |\nआतन्यते सरागा च पर्वरुक् त्वक्स्थितेऽनिले ||३०||",
       "transliteration": "tvagrūkṣa sphuTitA suptA kRushA kRuShNA ca tudyate |\nAtanyate sarAgA ca parvaruk tvaksthite~anile ||30||",
       "english": "When vitiated vata is located in skin it becomes dry, fissured, numb, thin, blackish. It causes pain along with erythema and strain and leads to pain in distal end of bones.",
-      "section": "Twaksthita vata (vitiation at skin)"
+      "section": "Twaksthita vata (vitiation at skin)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "31",
@@ -168,7 +183,8 @@
       "sanskrit": "रुजस्तीव्राः ससन्तापा वैवर्ण्यं कृशताऽरुचिः |\nगात्रे चारूंषि भुक्तस्य स्तम्भश्चासृग्गतेऽनिले ||३१||",
       "transliteration": "rujastIvrAH sasantApA vaivarNyaM kRushatA~aruciH |\ngAtre cArUMShi bhuktasya stambhashcAsRuggate~anile ||31||",
       "english": "When vitiated vata is located in blood it manifests as severe pain with warmth and discoloration; weight loss, anorexia, specific raised rashes in body and esophageal spasm.",
-      "section": "Raktagata vata(vitiation at blood)"
+      "section": "Raktagata vata(vitiation at blood)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "32",
@@ -178,7 +194,8 @@
       "sanskrit": "गुर्वङ्गं तुद्यतेऽत्यर्थं दण्डमुष्टिहतं तथा |\nसरुक् श्रमितमत्यर्थं मांसमेदोगतेऽनिले ||३२||",
       "transliteration": "gurva~ggaM tudyate~atyarthaM daNDamuShTihataM tathA |\nsaruk shramitamatyarthaM māṁsamedogate~anile ||32||",
       "english": "When vitiated vata is located in muscles and fat, it manifest as heaviness of body, pricking pain and as if beaten by a strong rod or fist cuff and painful severe fatigue.",
-      "section": "Mamsa medogata vata (vitiation in muscles and fats)"
+      "section": "Mamsa medogata vata (vitiation in muscles and fats)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "33",
@@ -188,7 +205,8 @@
       "sanskrit": "भेदोऽस्थिपर्वणां सन्धिशूलं मांसबलक्षयः |\nअस्वप्नः सन्तता रुक् च मज्जास्थिकुपितेऽनिले ||३३||",
       "transliteration": "bhedo~asthiparvaNAM sandhishUlaM māṁsabalakṣayaH |\nasvapnaH santatA ruk ca majjAsthikupite~anile ||33||",
       "english": "When vitiated vata is located in bones and marrow it leads to splitting pain of bones and joints, arthralgia, loss of muscle strength, insomnia and continuous pain.",
-      "section": "Majja-asthigata vata (vitiation in bones and marrow)"
+      "section": "Majja-asthigata vata (vitiation in bones and marrow)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "34",
@@ -198,7 +216,8 @@
       "sanskrit": "क्षिप्रं मुञ्चति बध्नाति शुक्रं गर्भमथापि वा |\nविकृतिं जनयेच्चापि शुक्रस्थः कुपितोऽनिलः ||३४||",
       "transliteration": "kShipraM mu~jcati badhnAti śukraM garbhamathApi vA |\nvikRutiM janayeccApi śukrasthaH kupito~anilaH ||34||",
       "english": "When vitiated vata is located in semen, it causes premature ejaculation or anejaculation. It may also lead to preterm or delayed labor. It may also cause deformity in fetus.",
-      "section": "Shukra gata vata (vitiation in semen)"
+      "section": "Shukra gata vata (vitiation in semen)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "35",
@@ -208,7 +227,8 @@
       "sanskrit": "बाह्याभ्यन्तरमायामं खल्लिं कुब्जत्वमेव च |\nसर्वाङ्गैकाङ्गरोगांश्च कुर्यात् स्नायुगतोऽनिलः ||३५||",
       "transliteration": "bAhyAbhyantaramAyAmaM khalliM kubjatvameva ca |\nsarvA~ggaikA~ggarōgaMshca kuryAt snAyugato~anilaH ||35||",
       "english": "When vitiated vata is located in neural tissue or tendons, it leads to ophisthotonus or emprosthotonus, radiculopathy, kyphosis, quadriplegia or hemiplegia.",
-      "section": "Snayugata vata (vitiation in tendons)"
+      "section": "Snayugata vata (vitiation in tendons)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "36",
@@ -218,27 +238,19 @@
       "sanskrit": "शरीरं मन्दरुक्शोफं शुष्यति स्पन्दते तथा |\nसुप्तास्तन्व्यो महत्यो वा सिरा वाते सिरागते ||३६||",
       "transliteration": "sharIraM mandarukśōphaM shuShyati spandate tathA |\nsuptAstanvyo mahatyo vA sirā vAte sirāgate ||36||",
       "english": "When vitiated vata is located in vascular tissue it leads to mildly painful edema in the body, emaciation, twitching, loss of pulsation along with dilation or coarctation of vessels.",
-      "section": "Siragata vata (vitiation in vascular tissue)"
+      "section": "Siragata vata (vitiation in vascular tissue)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "38",
       "verse_start": 38,
       "verse_end": 38,
       "verse_part": null,
-      "sanskrit": "अतिवृद्धः शरीरार्धमेकं वायुः प्रपद्यते |\nयदा तदोपशोष्यासृग्बाहुं पादं च जानु च ||३८||",
-      "transliteration": "ativRuddhaH sharIrArdhamekaM Vāyu H prapadyate |\nyadA tadopashoShyAsRugbAhuM pAdaM ca jAnu ca ||38||",
-      "english": "When vitiated vata is located in joints, it leads to palpatory feeling of air in joints(crepitus), swelling along with painful flexion and extension.",
-      "section": "Sandhigata vata (vitiation in joints)"
-    },
-    {
-      "shloka_number": "38",
-      "verse_start": 38,
-      "verse_end": 38,
-      "verse_part": null,
-      "sanskrit": "अतिवृद्धः शरीरार्धमेकं वायुः प्रपद्यते |\nयदा तदोपशोष्यासृग्बाहुं पादं च जानु च ||३८||",
-      "transliteration": "ativRuddhaH sharIrArdhamekaM Vāyu H prapadyate |\nyadA tadopashoShyAsRugbAhuM pAdaM ca jAnu ca ||38||",
-      "english": "Thus the symptomatology of vata according to various site are explained.\nIf the excessively increased vata affects one half of the body, as it diminishes the blood there, leads to contracture of arm, leg and knee of the affected half, and causes distortion of one side of the face and produces asymmetry of the nose, eye brow, fore head, eye and jaw.",
-      "section": "Sandhigata vata (vitiation in joints)"
+      "sanskrit": "वातपूर्णदृतिस्पर्शः शोथः सन्धिगतेऽनिले |\nप्रसारणाकुञ्चनयोः प्रवृत्तिश्च सवेदना ||३७||\n(इत्युक्तं स्थानभेदेन वायोर्लक्षणमेव च) |३८|",
+      "transliteration": "vātapUrNadRutisparshaH śōthaH sandhigate~anile |\nprasAraNAku~jcanayoH pravRuttishca savedanA ||37||\n(ityuktaM sthānabhedena vAyorlakShaNameva ca) |38|",
+      "english": "When vitiated vata is located in joints, it leads to palpatory feeling of air in joints(crepitus), swelling along with painful flexion and extension.\nThus the symptomatology of vata according to various site are explained.",
+      "section": "Sandhigata vata (vitiation in joints)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "38-42",
@@ -247,58 +259,75 @@
       "verse_part": null,
       "sanskrit": "अतिवृद्धः शरीरार्धमेकं वायुः प्रपद्यते |\nयदा तदोपशोष्यासृग्बाहुं पादं च जानु च ||३८||\nतस्मिन् सङ्कोचयत्यर्धे मुखं जिह्मं करोति च |\nवक्रीकरोति नासाभूललाटाक्षिहनूस्तथा ||३९||\nततो वक्रं व्रजत्यास्ये भोजनं वक्रनासिकम् |\nस्तब्धं नेत्रं कथयतः क्षवथुश्च निगृह्यते ||४०||\nदीना जिह्मा समुत्क्षिप्ता कला सज्जति चास्य वाक् |\nदन्ताश्चलन्ति बाध्येते श्रवणौ भिद्यते स्वरः ||४१||\nपादहस्ताक्षिजङ्घोरुशङ्खश्रवणगण्डरुक् |\nअर्धे तस्मिन्मुखार्धे वा केवले स्यात्तदर्दितम् ||४२||",
       "transliteration": "ativRuddhaH sharIrArdhamekaM Vāyu H prapadyate |\nyadA tadopashoShyAsRugbAhuM pAdaM ca jAnu ca ||38||\ntasmin sa~gkocayatyardhe mukhaM jihmaM karoti ca |\nvakrIkaroti nAsAbhUlalATAkShihanUstathA ||39||\ntato vakraM vrajatyAsye bhojanaM vakranAsikam |\nstabdhaM netraM kathayataH kṣavathūshca nigRuhyate ||40||\ndInA jihmA samutkShiptA kalA sajjati cAsya vAk |\ndantAshcalanti bAdhyete shravaNau bhidyate svaraH ||41||\npAdahastAkShija~gghorusha~gkhashravaNagaNDaruk |\nardhe tasminmukhArdhe vA kevale syAttadarditam ||42||",
-      "english": "The food goes into one side of the mouth; while speaking the nose gets curved, the eye remains rigid and without blink; the sneeze gets suppressed. His speech is feeble, distorted, strenuous and indistinct. His teeth get rickety, hearing affected and voice is hoarse. There is pain in his feet, hand, eyes, calves, thighs, temples, ears and cheek. This condition, may affect half the body or half of the face only, is called ardita (facial paralysis).",
-      "section": "Ardita (facial paralysis)"
+      "english": "If the excessively increased vata affects one half of the body, as it diminishes the blood there, leads to contracture of arm, leg and knee of the affected half, and causes distortion of one side of the face and produces asymmetry of the nose, eye brow, fore head, eye and jaw.\nThe food goes into one side of the mouth; while speaking the nose gets curved, the eye remains rigid and without blink; the sneeze gets suppressed. His speech is feeble, distorted, strenuous and indistinct. His teeth get rickety, hearing affected and voice is hoarse. There is pain in his feet, hand, eyes, calves, thighs, temples, ears and cheek. This condition, may affect half the body or half of the face only, is called ardita (facial paralysis).",
+      "section": "Ardita (facial paralysis)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "43-45",
       "verse_start": 43,
       "verse_end": 45,
       "verse_part": null,
-      "sanskrit": "मन्ये संश्रित्य वातोऽन्तर्यदा नाडीः प्रपद्यते |\nमन्यास्तम्भं तदा कुर्यादन्तरायामसञ्ज्ञितम् ||४३||\nअन्तरायम्यते ग्रीवा मन्या च स्तभ्यते भृशम् |\nदन्तानां दंशनं लाला पृष्ठायामः शिरोग्रहः ||४४||...बहिरायाम उच्यते) ||४५||",
-      "transliteration": "manye saMshritya vAto~antaryadA nADIH prapadyate |\nmanyAstambhaM tadA kuryAdantarAyAmasa~jj~jitam ||43||\nantarAyamyate grIvA manyA ca stabhyate bhRusham |\ndantAnAM daMshanaM lAlA pRuShThAyAmaH shirograhaH ||44||...bahirAyAma ucyate) ||45||",
-      "english": "When vata get localised in the manya (neck), lateral aspect of the neck and gets spread into the internal vessels, it causes manyastambha otherwise named as antarayam (Emprosthotonus). So the neck becomes convulsed inward and the lateral aspect becomes very stiff, the teeth get clenched with salivation, contraction of the back muscles and the head is stiff; yawning and lock jaw; these are the symptoms of antarayam. Thus antarayam is explained.\nBahirayama, will now be described. The potently provoked vata, on getting localized in the posterior and lateral of the neck and constricting external vessels, causes bow leg like rigidity of the body which is called as bahirayama (ophisthotonous).",
-      "section": "Antarayama (Emprosthotonous)"
+      "sanskrit": "मन्ये संश्रित्य वातोऽन्तर्यदा नाडीः प्रपद्यते |\nमन्यास्तम्भं तदा कुर्यादन्तरायामसञ्ज्ञितम् ||४३||\nअन्तरायम्यते ग्रीवा मन्या च स्तभ्यते भृशम् |\nदन्तानां दंशनं लाला पृष्ठायामः शिरोग्रहः ||४४||\nजृम्भा वदनसङ्गश्चाप्यन्तरायामलक्षणम् |\n(इत्युक्तस्त्वन्तरायामो... |४५|",
+      "transliteration": "manye saMshritya vAto~antaryadA nADIH prapadyate |\nmanyAstambhaM tadA kuryAdantarAyAmasa~jj~jitam ||43||\nantarAyamyate grIvA manyA ca stabhyate bhRusham |\ndantAnAM daMshanaM lAlA pRuShThAyAmaH shirograhaH ||44||\njRumbhA vadanasa~ggashcApyantarAyAmalakShaNam |\n(ityuktastvantarAyAmo... |45|",
+      "english": "When vata get localised in the manya (neck), lateral aspect of the neck and gets spread into the internal vessels, it causes manyastambha otherwise named as antarayam (Emprosthotonus). So the neck becomes convulsed inward and the lateral aspect becomes very stiff, the teeth get clenched with salivation, contraction of the back muscles and the head is stiff; yawning and lock jaw; these are the symptoms of antarayam. Thus antarayam is explained.",
+      "section": "Antarayama (Emprosthotonous)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "46-48",
       "verse_start": 46,
       "verse_end": 48,
       "verse_part": null,
-      "sanskrit": "पृष्ठमन्याश्रिता बाह्याः शोषयित्वा सिरा बली |\nवायुः कुर्याद्धनुस्तम्भं बहिरायामसञ्ज्ञकम् ||४६||\nचापवन्नाम्यमानस्य पृष्ठतो नीयते शिरः |\nउर उत्क्षिप्यते मन्या स्तब्धा ग्रीवाऽवमृद्यते ||४७||\nदन्तानां दशनं जृम्भा लालास्रावश्च वाग्ग्रहः |\nजातवेगो निहन्त्येष वैकल्यं वा प्रयच्छति ||४८||",
-      "transliteration": "pRuShThamanyAshritA bAhyAH shoShayitvA sirā balI |\nVāyu H kuryAddhanustambhaM bahirAyAmasa~jj~jakam ||46||\ncApavannAmyamAnasya pRuShThato nIyate shiraH |\nura utkShipyate manyA stabdhA grIvA~avamRudyate ||47||\ndantAnAM dashanaM jRumbhA lAlAsrAvashca vAggrahaH |\njAtavego nihantyeSha vaikalyaM vA prayacchati ||48||",
-      "english": "As the body being bent like a bow, the head gets retracted almost touching his back and his chest is thrown forward, the sides of the neck become rigid and the neck in total get compressed along with clenching of teeth, salivation and aphasia. The attack may lead to death of the patient or deformity.\nWhen the vata gets localized at the root of the jaws causes dislocation of the jaws and produces either a condition of stiff gaping of mouth without any pain; or by causing spasticity of the jaw, the mouth becomes fixed and cannot be opened. This is called as hanugraha (lock jaw)",
-      "section": "Bahirayama(ophisthotonous)"
+      "sanskrit": "...बहिरायाम उच्यते) ||४५||\nपृष्ठमन्याश्रिता बाह्याः शोषयित्वा सिरा बली |\nवायुः कुर्याद्धनुस्तम्भं बहिरायामसञ्ज्ञकम् ||४६||\nचापवन्नाम्यमानस्य पृष्ठतो नीयते शिरः |\nउर उत्क्षिप्यते मन्या स्तब्धा ग्रीवाऽवमृद्यते ||४७||\nदन्तानां दशनं जृम्भा लालास्रावश्च वाग्ग्रहः |\nजातवेगो निहन्त्येष वैकल्यं वा प्रयच्छति ||४८||",
+      "transliteration": "...bahirAyAma ucyate) ||45||\npRuShThamanyAshritA bAhyAH shoShayitvA sirā balI |\nVāyu H kuryAddhanustambhaM bahirAyAmasa~jj~jakam ||46||\ncApavannAmyamAnasya pRuShThato nIyate shiraH |\nura utkShipyate manyA stabdhA grIvA~avamRudyate ||47||\ndantAnAM dashanaM jRumbhA lAlAsrAvashca vAggrahaH |\njAtavego nihantyeSha vaikalyaM vA prayacchati ||48||",
+      "english": "Bahirayama, will now be described. The potently provoked vata, on getting localized in the posterior and lateral of the neck and constricting external vessels, causes bow leg like rigidity of the body which is called as bahirayama (ophisthotonous).\nAs the body being bent like a bow, the head gets retracted almost touching his back and his chest is thrown forward, the sides of the neck become rigid and the neck in total get compressed along with clenching of teeth, salivation and aphasia. The attack may lead to death of the patient or deformity.",
+      "section": "Bahirayama(ophisthotonous)",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "49",
+      "verse_start": 49,
+      "verse_end": 49,
+      "verse_part": null,
+      "sanskrit": "हनुमूले स्थितो बन्धात् संस्रयत्यनिलो हनू |\nविवृतास्यत्वमथवा कुर्यात् स्तब्धमवेदनम् ||४९||\nहनुग्रहं च संस्तभ्य हनुं(नू)संवृतवक्रताम् |५०|",
+      "transliteration": "hanumUle sthito bandhAt saMsrayatyanilo hanU |\nvivRutAsyatvamathavA kuryAt stabdhamavedanam ||49||\nhanugrahaM ca saMstabhya hanuM(nU)saMvRutavakratAm |50|",
+      "english": "When the vata gets localized at the root of the jaws causes dislocation of the jaws and produces either a condition of stiff gaping of mouth without any pain; or by causing spasticity of the jaw, the mouth becomes fixed and cannot be opened. This is called as hanugraha (lock jaw)",
+      "section": "Hanugraha (lock jaw)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "50-51",
       "verse_start": 50,
       "verse_end": 51,
       "verse_part": null,
-      "sanskrit": "मुहुराक्षिपति क्रुद्धो गात्राण्याक्षेपकोऽनिलः ||५०||\nपाणिपादशिरःपृष्ठश्रोणीः स्तभ्नाति मारुतः ||५१||",
-      "transliteration": "muhurAkShipati kruddho gAtrANyAkShepako~anilaH ||50||\npANipAdashiraHpRuShThashroNIH stabhnAti mArutaH ||51||",
+      "sanskrit": "मुहुराक्षिपति क्रुद्धो गात्राण्याक्षेपकोऽनिलः ||५०||\nपाणिपादं च संशोष्य सिराः सस्नायुकण्डराः |५१|",
+      "transliteration": "muhurAkShipati kruddho gAtrANyAkShepako~anilaH ||50||\npANipAdaM ca saMshoShya sirāH sasnAyukaNDarAH |51|",
       "english": "In akshepaka (..), the provoked vata contracts vessels, tendons and ligaments of the hands and feet cause episodic contraction in different parts of the body.",
-      "section": "Aakshepaka (episodic contractions)"
+      "section": "Aakshepaka (episodic contractions)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "51-52",
       "verse_start": 51,
       "verse_end": 52,
       "verse_part": null,
-      "sanskrit": "पाणिपादशिरःपृष्ठश्रोणीः स्तभ्नाति मारुतः ||५१||\nस्वस्थः स्यादर्दितादीनां मुहुर्वेगे गतेऽगते ||५२||",
-      "transliteration": "pANipAdashiraHpRuShThashroNIH stabhnAti mArutaH ||51||\nsvasthaH syAdarditAdInAM muhurvege gate~agate ||52||",
+      "sanskrit": "पाणिपादशिरःपृष्ठश्रोणीः स्तभ्नाति मारुतः ||५१||\nदण्डवत्स्तब्धगात्रस्य दण्डकः सोऽनुपक्रमः |५२|",
+      "transliteration": "pANipAdashiraHpRuShThashroNIH stabhnAti mArutaH ||51||\ndaNDavatstabdhagAtrasya daNDakaH so~anupakramaH |52|",
       "english": "When vata causes rigidity of muscles of the hands, feet, head, back and hips, so that the body becomes stiff as a stick, is called as dandaka, the condition is irremediable.",
-      "section": "Dandaka (stiffness of body)"
+      "section": "Dandaka (stiffness of body)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "52-53",
       "verse_start": 52,
       "verse_end": 53,
       "verse_part": null,
-      "sanskrit": "स्वस्थः स्यादर्दितादीनां मुहुर्वेगे गतेऽगते ||५२||\nहत्वैकं मारुतः पक्षं दक्षिणं वाममेव वा ||५३||",
-      "transliteration": "svasthaH syAdarditAdInAM muhurvege gate~agate ||52||\nhatvaikaM mArutaH pakShaM dakShiNaM vAmameva vA ||53||",
+      "sanskrit": "स्वस्थः स्यादर्दितादीनां मुहुर्वेगे गतेऽगते ||५२||\nपीड्यते पीडनैस्तैस्तैर्भिषगेतान् विवर्जयेत् |५३|",
+      "transliteration": "svasthaH syAdarditAdInAM muhurvege gate~agate ||52||\npIDyate pIDanaistaistairbhiShagetAn vivarjayet |53|",
       "english": "In diseases like ardita etc. when the episodic convulsions are gone, the patient returns to normal. Later as the episodes return the patient gets severely afflicted with characteristic features; the physicians should regard this condition as incurable.",
-      "section": "Episodic nature of vata disorders"
+      "section": "Episodic nature of vata disorders",
+      "verse_inferred": false
     },
     {
       "shloka_number": "53-55",
@@ -308,7 +337,8 @@
       "sanskrit": "हत्वैकं मारुतः पक्षं दक्षिणं वाममेव वा ||५३||\nकुर्याच्चेष्टानिवृत्तिं हि रुजं वाक्स्तमभमेव च |\nगृहीत्वाऽर्धं शरीरस्य सिराः स्नायूर्विशोष्य च ||५४||\nपादं सङ्कोचयत्येकं हस्तं वा तोदशूलकृत् |\nएकाङ्गरोगं तं विद्यात् सर्वाङ्गं सर्वदेहजम् ||५५||",
       "transliteration": "hatvaikaM mArutaH pakShaM dakShiNaM vAmameva vA ||53||\nkuryAcceShTAnivRuttiM hi rujaM vAkstamabhameva ca |\ngRuhItvA~ardhaM sharIrasya sirāH snAyUrvishoShya ca ||54||\npAdaM sa~gkocayatyekaM hastaM vA todashUlakRut |\nekA~ggarōgaM taM vidyAt sarvA~ggaM sarvadehajam ||55||",
       "english": "When vata paralyze one side of the body either right or left, leads to motor deficit, pain and aphasia on the affected side. [This is called as pakshaghata (hemiplegia)]. By afflicting one side of the body,vata causes diminution of the vessels and nerves lead to contraction of either one leg or one arm with aching and piercing pain. That condition is to be known ekangaroga (monoplegia). If it affects whole body it is called sarvangaroga (quadriplegia).",
-      "section": "Pakshaghata (paralysis)"
+      "section": "Pakshaghata (paralysis)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "56-57",
@@ -318,37 +348,41 @@
       "sanskrit": "स्फिक्पूर्वा कटिपृष्ठोरुजानुजङ्घापदं क्रमात् |\nगृध्रसी स्तम्भरुक्तोदैर्गृह्णाति स्पन्दते मुहुः ||५६||\nवाताद्वातकफात्तन्द्रागौरवारोचकान्विता |\nखल्ली तु पादजङ्घोरुकरमूलावमोटनी ||५७||",
       "transliteration": "sphikpUrvA kaTipRuShThorujAnuja~gghApadaM kramAt |\ngRudhrasI stambharuktodairgRuhNAti spandate muhuH ||56||\nvātadvātakaphAttandrAgauravArocakAnvitA |\nkhallI tu pAdaja~gghorukaramUlAvamoTanI ||57||",
       "english": "Gridhrasi due to vata is manifested as; stiffness, ache and pricking pain in the course of gluteal region, hip and posterior aspect of thigh, knee, calf and soles and twitching infrequently. If it is due to combined vata and kapha, there will be additional symptoms of listlessness, heaviness and anorexia. The condition is known as khalli where there is kneading pain referable to feet, calf, thigh and shoulder.",
-      "section": "Gridhrasi (sciatica) and khalli (radiculopathy)"
+      "section": "Gridhrasi (sciatica) and khalli (radiculopathy)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "58",
       "verse_start": 58,
       "verse_end": 58,
       "verse_part": null,
-      "sanskrit": "सर्वेष्वेतेषु संसर्गं पित्ताद्यैरुपलक्षयेत् ||५८||",
-      "transliteration": "sarveShveteShu saMsargaM pittAdyairupalakṣayaet ||58||",
-      "english": "The rest of the disorders should be diagnosed according to the symptoms characteristic of the seat of affection.\nIn all these disorders, the association of other dosha like pitta etc. is to be considered.",
-      "section": "Other local disorders"
+      "sanskrit": "स्थानानामनुरूपैश्च लिङ्गैः शेषान् विनिर्दिशेत् |५८|",
+      "transliteration": "sthānanAmanurUpaishca li~ggaiH sheShAn vinirdishet |58|",
+      "english": "The rest of the disorders should be diagnosed according to the symptoms characteristic of the seat of affection.",
+      "section": "Other local disorders",
+      "verse_inferred": false
     },
     {
       "shloka_number": "59-61",
       "verse_start": 59,
       "verse_end": 61,
       "verse_part": null,
-      "sanskrit": "वायोर्धातुक्षयात् कोपो मार्गस्यावरणेन च (वा) |\nवातपित्तकफा देहे सर्वस्रोतोऽनुसारिणः ||५९||\nवायुरेव हि सूक्ष्मत्वाद्द्वयोस्तत्राप्युदीरणः |\nकुपितस्तौ समुद्धूय तत्र तत्र क्षिपन् गदान् ||६०||\nलिङ्गं पित्तावृते दाहस्तृष्णा शूलं भ्रमस्तमः ||६१||",
-      "transliteration": "vAyordhātukṣayat kopo mArgasyĀvaranaena ca (vA) |\nvātapittakaphA dehe sarvasroto~anusAriNaH ||59||\nVāyu reva hi sUkShmatvAddvayostatrApyudIraNaH |\nkupitastau samuddhUya tatra tatra kShipan gadAn ||60||\nli~ggaM pittAvRute dAhastRuShNA shUlaM bhramastamaH ||61||",
-      "english": "The provocation of vata is either due to dhatukshaya, means diminution of tissue elements and/ or due to avarana means obstruction to its pathway. The vata, pitta and kapha, always circulate through all the body channels. The vata, owing to its subtle characteristics is really the impeller of the other two. When the vata is provoked, it propels the other two dosha and dislodges them about here and there, causing various diseases. Due to avarana (obstruction in its path), it further causes diminution of the body nutrient fluid and other body elements.",
-      "section": "Pathological factors"
+      "sanskrit": "सर्वेष्वेतेषु संसर्गं पित्ताद्यैरुपलक्षयेत् ||५८||\nवायोर्धातुक्षयात् कोपो मार्गस्यावरणेन च (वा) |\nवातपित्तकफा देहे सर्वस्रोतोऽनुसारिणः ||५९||\nवायुरेव हि सूक्ष्मत्वाद्द्वयोस्तत्राप्युदीरणः |\nकुपितस्तौ समुद्धूय तत्र तत्र क्षिपन् गदान् ||६०||\nकरोत्यावृतमार्गत्वाद्रसादींश्चोपशोषयेत् |६१|",
+      "transliteration": "sarveShveteShu saMsargaM pittAdyairupalakṣayaet ||58||\nvAyordhātukṣayat kopo mArgasyĀvaranaena ca (vA) |\nvātapittakaphA dehe sarvasroto~anusAriNaH ||59||\nVāyu reva hi sUkShmatvAddvayostatrApyudIraNaH |\nkupitastau samuddhUya tatra tatra kShipan gadAn ||60||\nkarotyAvRutamArgatvAdrasAdIMshcopashoShayet |61|",
+      "english": "In all these disorders, the association of other dosha like pitta etc. is to be considered.\nThe provocation of vata is either due to dhatukshaya, means diminution of tissue elements and/ or due to avarana means obstruction to its pathway. The vata, pitta and kapha, always circulate through all the body channels. The vata, owing to its subtle characteristics is really the impeller of the other two. When the vata is provoked, it propels the other two dosha and dislodges them about here and there, causing various diseases. Due to avarana (obstruction in its path), it further causes diminution of the body nutrient fluid and other body elements.",
+      "section": "Pathological factors",
+      "verse_inferred": false
     },
     {
       "shloka_number": "61",
       "verse_start": 61,
       "verse_end": 61,
       "verse_part": null,
-      "sanskrit": "लिङ्गं पित्तावृते दाहस्तृष्णा शूलं भ्रमस्तमः ||६१||",
-      "transliteration": "li~ggaM pittAvRute dAhastRuShNA shUlaM bhramastamaH ||61||",
+      "sanskrit": "लिङ्गं पित्तावृते दाहस्तृष्णा शूलं भ्रमस्तमः ||६१||\nअस्वस्थं हृदयं चैव वर्चसा त्वावृतेऽनिले |७२|",
+      "transliteration": "li~ggaM pittAvRute dAhastRuShNA shUlaM bhramastamaH ||61||\nasvasthaM hRudayaM caiva varcasA tvAvRute~anile |72|",
       "english": "The symptoms of vata occluded by pitta are burning sensation, morbid thirst, colic, giddiness, darkness of vision; heart burn on eating pungent, sour, salt and hot things and craving for cold things.",
-      "section": "Vata occluded by pitta"
+      "section": "Vata occluded by pitta",
+      "verse_inferred": false
     },
     {
       "shloka_number": "62",
@@ -358,7 +392,8 @@
       "sanskrit": "कट्वम्ललवणोष्णैश्च विदाहः शीतकामिता |\nशैत्यगौरवशूलानि कट्वाद्युपशयोऽधिकम् ||६२||",
       "transliteration": "kaTvamlalavaNoShNaishca vidAhaH shItakAmitA |\nshaityagauravashUlAni kaTvAdyupashayo~adhikam ||62||",
       "english": "If the vata is occluded by kapha, there will be excess feeling of cold, heaviness, pain, pacification by pungent and similar other articles, craving for fasting, exertion, dry and hot things.",
-      "section": "Vata occluded by kapha"
+      "section": "Vata occluded by kapha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "63",
@@ -368,7 +403,8 @@
       "sanskrit": "लङ्घनायासरूक्षोष्णकामिता च कफावृते |\nरक्तावृते सदाहार्तिस्त्वङ्मांसान्तरजो भृशम् ||६३||",
       "transliteration": "la~gghanAyAsarUkShoShNakAmitA ca kaphAvRute |\nraktAvRute sadAhArtistva~gmāṁsantarajo bhRusham ||63||",
       "english": "When it is occluded by the blood, there will be severe burning pain in the area between the skin and the flesh, along with edema and reddish tinge and round patches.",
-      "section": "Vata occluded by blood"
+      "section": "Vata occluded by blood",
+      "verse_inferred": false
     },
     {
       "shloka_number": "64",
@@ -378,7 +414,8 @@
       "sanskrit": "भवेत् सरागः श्वयथुर्जायन्ते मण्डलानि च |\nकठिनाश्च विवर्णाश्च पिडकाः श्वयथुस्तथा ||६४||",
       "transliteration": "bhavet sarAgaH shvayathurjAyante maNDalAni ca |\nkaThinAshca vivarNAshca piDakAH shvayathustathA ||64||",
       "english": "In the flesh, it causes hard, discolored boils, and swellings, horripilation and tingling.",
-      "section": "Vata occluded by mamsa dhatu"
+      "section": "Vata occluded by mamsa dhatu",
+      "verse_inferred": false
     },
     {
       "shloka_number": "65",
@@ -388,7 +425,8 @@
       "sanskrit": "हर्षः पिपीलिकानां च सञ्चार इव मांसगे |\nचलः स्निग्धो मृदुः शीतः शोफोऽङ्गेष्वरुचिस्तथा ||६५||",
       "transliteration": "harShaH pipIlikAnAM ca sa~jcAra iva māṁsage |\ncalaH snigdho mRuduH shItaH shopho~a~ggeShvarucistathA ||65||",
       "english": "When the vata is occluded in the adipose tissue, it causes movable, smooth, soft and cold swellings in the body, as well as anorexia. This condition is known as adhyavata and is difficult to cure.",
-      "section": "Vata occluded by meda dhatu"
+      "section": "Vata occluded by meda dhatu",
+      "verse_inferred": false
     },
     {
       "shloka_number": "66",
@@ -398,7 +436,8 @@
       "sanskrit": "आढ्यवात इति ज्ञेयः स कृच्छ्रो मेदसाऽऽवृतः |\nस्पर्शमस्थ्नाऽऽवृते तूष्णं पीडनं चाभिनन्दति ||६६||",
       "transliteration": "ADhyavāta iti j~jeyaH sa kRucchro medasA~a~avRutaH |\nsparshamasthnA~a~avRute tUShNaM pIDanaM cAbhinandati ||66||",
       "english": "When the vata is occluded in the osseous tissue, the patient likes hot touch (local sudation) and pressing. He has splitting pain and feels as though his body is being pricked with needles.",
-      "section": "Vata occluded by asthi dhatu"
+      "section": "Vata occluded by asthi dhatu",
+      "verse_inferred": false
     },
     {
       "shloka_number": "67",
@@ -408,7 +447,8 @@
       "sanskrit": "सम्भज्यते सीदति च सूचीभिरिव तुद्यते |\nमज्जावृते विनामः स्याज्जृम्भणं परिवेष्टनम् ||६७||",
       "transliteration": "sambhajyate sIdati ca sUcIbhiriva tudyate |\nmajjAvRute vinAmaH syAjjRumbhaNaM pariveShTanam ||67||",
       "english": "When the vata is occluded in the marrow, there will be flexure/bending/curving of the body, /pandiculation (stretching and stiffening of the trunk and extremities), excess yawning, twisting and colicky pain. The patient gets relief on pressing with the hand (gentle massage).",
-      "section": "Vata occluded by majja dhatu"
+      "section": "Vata occluded by majja dhatu",
+      "verse_inferred": false
     },
     {
       "shloka_number": "68",
@@ -417,18 +457,9 @@
       "verse_part": null,
       "sanskrit": "शूलं तु पीड्यमाने च पाणिभ्यां लभते सुखम् |\nशुक्रावेगोऽतिवेगो वा निष्फलत्वं च शुक्रगे ||६८||",
       "transliteration": "shUlaM tu pIDyamAne ca pANibhyAM labhate sukham |\nśukravego~ativego vA niShphalatvaM ca śukrage ||68||",
-      "english": "If the vata is occluded in semen, it results in ejaculation or premature ejaculation or sterility.",
-      "section": "Vata occluded by shukra dhatu"
-    },
-    {
-      "shloka_number": "68",
-      "verse_start": 68,
-      "verse_end": 68,
-      "verse_part": null,
-      "sanskrit": "शूलं तु पीड्यमाने च पाणिभ्यां लभते सुखम् |\nशुक्रावेगोऽतिवेगो वा निष्फलत्वं च शुक्रगे ||६८||",
-      "transliteration": "shUlaM tu pIDyamAne ca pANibhyAM labhate sukham |\nśukravego~ativego vA niShphalatvaM ca śukrage ||68||",
-      "english": "If the vata is occluded by food, there will be pain in the stomach on ingestion of food and disappearance of pain after digestion.",
-      "section": "Vata occluded by food"
+      "english": "If the vata is occluded in semen, it results in ejaculation or premature ejaculation or sterility.\nIf the vata is occluded by food, there will be pain in the stomach on ingestion of food and disappearance of pain after digestion.",
+      "section": "Vata occluded by shukra dhatu",
+      "verse_inferred": false
     },
     {
       "shloka_number": "69",
@@ -438,7 +469,8 @@
       "sanskrit": "भुक्ते कुक्षौ च रुग्जीर्णे शाम्यत्यन्नावृतेऽनिले |\nमूत्राप्रवृत्तिराध्मानं बस्तौ मूत्रावृतेऽनिले ||६९||",
       "transliteration": "bhukte kukShau ca rugjIrNe shAmyatyannAvRute~anile |\nmūtrapravRuttirAdhmAnaM bastau mūtravRute~anile ||69||",
       "english": "If the vata is occluded by urine leads to urinary retention and distension of bladder.",
-      "section": "Vata occluded by urine"
+      "section": "Vata occluded by urine",
+      "verse_inferred": false
     },
     {
       "shloka_number": "70-71",
@@ -448,7 +480,8 @@
       "sanskrit": "वर्चसोऽतिविबन्धोऽधः स्वे स्थाने परिकृन्तति |\nव्रजत्याशु जरां स्नेहो भुक्ते चानह्यते नरः ||७०||\nचिरात् पीडितमन्नेन दुःखं शुष्कं शकृत् सृजेत् |\nश्रोणीवङ्क्षणपृष्ठेषु रुग्विलोमश्च मारुतः ||७१||",
       "transliteration": "varcaso~ativibandho~adhaH sve sthAne parikRuntati |\nvrajatyAshu jarAM sneho bhukte cAnahyate naraH ||70||\ncirAt pIDitamannena duHkhaM shuShkaM shakRut sRujet |\nshroNIva~gkShaNapRuShTheShu rugvilomashca mArutaH ||71||",
       "english": "If the vata is occluded by the fecal matter; it leads to obstinate constipation, scissoring type pain in anal region, all unctuous matter ingested is immediately digested (due to excess dryness in colon), after food intake the person suffers from increased distension of abdomen and owing to the pressure of the food ingested the patient passes dry feces with difficulty and after long delay. He is afflicted with pain in the hips, groins and back; as the vata moves in a reverse direction causes epigastric discomfort.",
-      "section": "Vata occluded by feces"
+      "section": "Vata occluded by feces",
+      "verse_inferred": false
     },
     {
       "shloka_number": "72-74",
@@ -458,17 +491,19 @@
       "sanskrit": "सन्धिच्युतिर्हनुस्तम्भः कुञ्चनं कुब्जताऽर्दितः ||७२||\nपक्षाघातोऽङ्गसंशोषः पङ्गुत्वं खुडवातता |\nस्तम्भनं चाढ्यवातश्च रोगा मज्जास्थिगाश्च ये ||७३||\nएते स्थानस्य गाम्भीर्याद्यत्नात् सिध्यन्ति वा न वा |\nनवान् बलवतस्त्वेतान् साधयेन्निरुपद्रवान् ||७४||",
       "transliteration": "sandhicyutirhanustambhaH ku~jcanaM kubjatA~arditaH ||72||\npakShAghAto~a~ggasaMshoShaH pa~ggutvaM khuDavātatA |\nstambhanaM cADhyavātashca rōga majjAsthigAshca ye ||73||\nete sthānasya gAmbhIryAdyatnAt sidhyanti vA na vA |\nnavAn balavātastvetAn sAdhayennirupadravAn ||74||",
       "english": "Joint dislocation, lock jaw, contracture, hunch back(kyphosis), facial paralysis, hemiplegia, atrophy of a part, paraplegia, arthritis, stiffness, rheumatic conditions and disorders due to affliction of vāta in the marrow; all these on account of their seriousness of the seat affected, may or may not be cured even after deliberate treatment. These can be cured when they are of recent origin in strong patient and without any complications.",
-      "section": "Prognosis"
+      "section": "Prognosis",
+      "verse_inferred": false
     },
     {
       "shloka_number": "75-77",
       "verse_start": 75,
       "verse_end": 77,
       "verse_part": null,
-      "sanskrit": "क्रियामतः परं सिद्धां वातरोगापहां शृणु |\nकेवलं निरुपस्तम्भमादौ स्नेहैरुपाचरेत् ||७५||\nवायुं सर्पिर्वसातैलमज्जपानैर्नरं ततः |\nस्नेहक्लान्तं समाश्वास्य पयोभिः स्नेहयेत् पुनः ||७६||\nयूषैर्ग्राम्याम्बुजानूपरसैर्वा स्नेहसंयुतैः |\nपायसैः कृशरैः साम्ललवणैरनुवासनैः ||७७||",
-      "transliteration": "kriyAmataH paraM siddhAM vātarōgapahAM shRuNu |\nkevalaM nirupastambhamAdau SnēhairupAcaret ||75||\nVāyu M sarpirvasAtailamajjapāna irnaraM tataH |\nSnēhaklAntaM samAshvAsya payobhiH Snēhayet punaH ||76||\nyUShairgrAmyAmbujAnUparasairvA SnēhasaMyutaiH |\npAyasaiH kRusharaiH sAmlalavaNairanuvAsanaiH ||77||",
+      "sanskrit": "क्रियामतः परं सिद्धां वातरोगापहां शृणु |\nकेवलं निरुपस्तम्भमादौ स्नेहैरुपाचरेत् ||७५||\nवायुं सर्पिर्वसातैलमज्जपानैर्नरं ततः |\nस्नेहक्लान्तं समाश्वास्य पयोभिः स्नेहयेत् पुनः ||७६||\nयूषैर्ग्राम्याम्बुजानूपरसैर्वा स्नेहसंयुतैः |\nपायसैः कृशरैः साम्ललवणैरनुवासनैः ||७७||\nतथा स्नेहमृदौ कोष्ठे न तिष्ठन्त्यनिलामयाः |८३|",
+      "transliteration": "kriyAmataH paraM siddhAM vātarōgapahAM shRuNu |\nkevalaM nirupastambhamAdau SnēhairupAcaret ||75||\nVāyu M sarpirvasAtailamajjapāna irnaraM tataH |\nSnēhaklAntaM samAshvAsya payobhiH Snēhayet punaH ||76||\nyUShairgrAmyAmbujAnUparasairvA SnēhasaMyutaiH |\npAyasaiH kRusharaiH sAmlalavaNairanuvAsanaiH ||77||\ntathA SnēhamRudau koShThe na tiShThantyanilAmayAH |83|",
       "english": "Now listen to the effective line of treatment for the cure of diseases due to vata. If there is absolute vitiation of vata without any kind of association(obstruction), it should be treated at first with oleation therapy, such as internal administration of ghee, fat, oil and marrow. Then as the person, when saturated by the oleation, should be eased by consolation and should again be oleated with unctuous articles added milk; thin gruel of cereals and pulses or meat juice of domestic, wet-land and aquatic animals, milk or meat without bones mixed with sour and salt articles; followed with unctuous enema, nasal medications and nutritive food.",
-      "section": "Importance of snehana (oleation therapy) and swedana(sudation therapy)"
+      "section": "Importance of snehana (oleation therapy) and swedana(sudation therapy)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "78",
@@ -478,7 +513,8 @@
       "sanskrit": "नावनैस्तर्पणैश्चान्नैः सुस्निग्धं स्वेदयेत्ततः |\nस्वभ्यक्तं स्नेहसंयुक्तैर्नाडीप्रस्तरसङ्करैः ||७८||",
       "transliteration": "nAvanaistarpaNaishcAnnaiH susnigdhaM svedayettataH |\nsvabhyaktaM SnēhasaMyuktairnADIprastarasa~gkaraiH ||78||",
       "english": "When he is well oleated, he should be subjected to sudation therapy, for which oil is applied externally, and then fomentation is done through tubular, mattress or bolus method or different other types suitable to the situation.",
-      "section": "Importance of snehana (oleation therapy) and swedana(sudation therapy)"
+      "section": "Importance of snehana (oleation therapy) and swedana(sudation therapy)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "79",
@@ -488,7 +524,8 @@
       "sanskrit": "तथाऽन्यैर्विविधैः स्वेदैर्यथायोगमुपाचरेत् |\nस्नेहाक्तं स्विन्नमङ्गं तु वक्रं स्तब्धमथापि वा ||७९||",
       "transliteration": "tathA~anyairvividhaiH svedairyathAyogamupAcaret |\nSnēhaktaM svinnama~ggaM tu vakraM stabdhamathApi vA ||79||",
       "english": "By application of oleation and sudation, even a deformed stiffened limb can be slowly brought back to normality, just as it possible to bend as desired even a dried piece of wood by such measures.",
-      "section": "Importance of snehana (oleation therapy) and swedana(sudation therapy)"
+      "section": "Importance of snehana (oleation therapy) and swedana(sudation therapy)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "80",
@@ -498,7 +535,8 @@
       "sanskrit": "शनैर्नामयितुं शक्यं यथेष्टं शुष्कदारुवत् |\nहर्षतोदरुगायामशोथस्तम्भग्रहादयः ||८०||",
       "transliteration": "shanairnAmayituM shakyaM yatheShTaM shuShkadAruvat |\nharShatodarugAyAmaśōthastambhagrahAdayaH ||80||",
       "english": "Tingling numbness, pricking pain, aches, convulsions, swelling, stiffness and spasticity and similar other conditions can be quickly cured and the softness of the part restored by means of sudation.",
-      "section": "Importance of snehana (oleation therapy) and swedana(sudation therapy)"
+      "section": "Importance of snehana (oleation therapy) and swedana(sudation therapy)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "81",
@@ -508,7 +546,8 @@
       "sanskrit": "स्विन्नस्याशु प्रशाम्यन्ति मार्दवं चोपजायते |\nस्नेहश्च धातून्संशुष्कान् पुष्णात्याशु प्रयोजितः ||८१||",
       "transliteration": "svinnasyAshu prashAmyanti mArdavaM copajAyate |\nSnēhashca dhātunsaMshuShkAn puShNAtyAshu prayojitaH ||81||",
       "english": "The oleation therapy when applied quickly replenishes the diminished body elements and increases the strength, power of the digestive mechanism, robustness and the vitality.",
-      "section": "Importance of snehana (oleation therapy) and swedana(sudation therapy)"
+      "section": "Importance of snehana (oleation therapy) and swedana(sudation therapy)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "82",
@@ -518,17 +557,19 @@
       "sanskrit": "बलमग्निबलं पुष्टिं प्राणांश्चाप्यभिवर्धयेत् |\nअसकृत्तं पुनः स्नेहैः स्वेदैश्चाप्युपपादयेत् ||८२||",
       "transliteration": "balamagnibalaM puShTiM prānaMshcApyabhivardhayet |\nasakRuttaM punaH SnēhaiH svedaishcApyupapAdayet ||82||",
       "english": "The oleation and sudation procedures should be repeatedly administered so that the disorders of vata may not stay in the viscera softened by oleation procedure.",
-      "section": "Importance of snehana (oleation therapy) and swedana(sudation therapy)"
+      "section": "Importance of snehana (oleation therapy) and swedana(sudation therapy)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "83",
       "verse_start": 83,
       "verse_end": 83,
       "verse_part": null,
-      "sanskrit": "यद्यनेन सदोषत्वात् कर्मणा न प्रशाम्यति ||८३||",
-      "transliteration": "yadyanena sa dōṣatvAt karmaNA na prashAmyati ||83||",
+      "sanskrit": "यद्यनेन सदोषत्वात् कर्मणा न प्रशाम्यति ||८३||\nइति सामान्यतः प्रोक्तं वातरोगचिकित्सितम् |८९|",
+      "transliteration": "yadyanena sa dōṣatvAt karmaNA na prashAmyati ||83||\niti SamānayataH proktaM vātarōgacikitśītām |89|",
       "english": "If due to residual morbidity, the symptoms did not subside with the above procedures, then the patient should be cleansed by means of mild drugs mixed with unctuous articles.",
-      "section": "Mridu samshodhana (Mild purgation)"
+      "section": "Mridu samshodhana (Mild purgation)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "84",
@@ -538,7 +579,8 @@
       "sanskrit": "मृदुभिः स्नेहसंयुक्तैरौषधैस्तं विशोधयेत् |\nघृतं तिल्वकसिद्धं वा सातलासिद्धमेव वा ||८४||",
       "transliteration": "mRudubhiH SnēhasaMyuktairauShadhaistaM vishodhayet |\nghRutaM tilvakasiddhaM vA sAtalAsiddhameva vA ||84||",
       "english": "For this purpose the patient may take the medicated ghee prepared with tilvaka or satala, or castor oil with milk; all of these are auspicious and expel the morbid humors.",
-      "section": "Mridu samshodhana (Mild purgation)"
+      "section": "Mridu samshodhana (Mild purgation)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "85",
@@ -548,7 +590,8 @@
       "sanskrit": "पयसैरण्डतैलं वा पिबेद्दोषहरं शिवम् |\nस्निग्धाम्ललवणोष्णाद्यैराहारैर्हि मलश्चितः ||८५||",
       "transliteration": "payasairaNDatailaM vA pibed dōṣaharaM shivam |\nsnigdhAmlalavaNoShNAdyairAhArairhi malashcitaH ||85||",
       "english": "By excessive use of unctuous, sour, salty and hot articles of diet, the excretory matter gets accumulated and occluding the alimentary passage, obstructs the vata, hence anulomana of vata should be done.",
-      "section": "Mridu samshodhana (Mild purgation)"
+      "section": "Mridu samshodhana (Mild purgation)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "86",
@@ -558,7 +601,8 @@
       "sanskrit": "स्रोतो बद्ध्वाऽनिलं रुन्ध्यात्तस्मात्तमनुलोमयेत् |\nदुर्बलो योऽविरेच्यः स्यात्तं निरूहैरुपाचरेत् ||८६||",
       "transliteration": "sroto baddhvA~anilaM rundhyAttasmAttamanulomayet |\ndurbalo yo~avirecyaH syAttaM nirUhairupAcaret ||86||",
       "english": "Debilitated patients, in whom purgation is contraindicated, should be given evacuative enema followed by a diet consisting of, or mixed with, the drugs of the digestive and appetizer groups.",
-      "section": "Mridu samshodhana (Mild purgation)"
+      "section": "Mridu samshodhana (Mild purgation)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "87",
@@ -568,7 +612,8 @@
       "sanskrit": "पाचनैर्दीपनीयैर्वा भोजनैस्तद्युतैर्नरम् |\nसंशुद्धस्योत्थिते चाग्नौ स्नेहस्वेदौ पुनर्हितौ ||८७||",
       "transliteration": "pācanairdIpanIyairvA bhojanaistadyutairnaram |\nsaMshuddhasyotthite cAgnau Snēhasvedau punarhitau ||87||",
       "english": "Sudation and oleation procedures, repeated again, are beneficial for those whose digestive mechanism has been stimulated as a result of the purificatory procedure.",
-      "section": "Mridu samshodhana (Mild purgation)"
+      "section": "Mridu samshodhana (Mild purgation)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "88",
@@ -578,17 +623,19 @@
       "sanskrit": "स्वाद्वम्ललवणस्निग्धैराहारैः सततं पुनः |\nनावनैर्धूमपानैश्च सर्वानेवोपपादयेत् ||८८||",
       "transliteration": "svAdvamlalavaNasnigdhairAhAraiH satataM punaH |\nnAvanairdhUmapāna ishca sarvAnevopapAdayet ||88||",
       "english": "All diseases due to vata vitiation are always to be continually treated with sweet, sour, salty and unctuous articles of diet and nasal medication and inhalations. Thus the treatment of diseases due to vata provocation has been expounded in general.",
-      "section": "Mridu samshodhana (Mild purgation)"
+      "section": "Mridu samshodhana (Mild purgation)",
+      "verse_inferred": false
     },
     {
       "shloka_number": "89",
       "verse_start": 89,
       "verse_end": 89,
       "verse_part": null,
-      "sanskrit": "विशेषतस्तु कोष्ठस्थे वाते क्षारं पिबेन्नरः ||८९||",
-      "transliteration": "visheShatastu kōṣṭhasthe vAte kShAraM pibennaraH ||89||",
+      "sanskrit": "विशेषतस्तु कोष्ठस्थे वाते क्षारं पिबेन्नरः ||८९||\nबस्तिकर्म त्वधो नाभेः शस्यते चावपीडकः |९९|",
+      "transliteration": "visheShatastu kōṣṭhasthe vAte kShAraM pibennaraH ||89||\nbastikarma tvadho nAbheH shasyate cAvapIDakaH |99|",
       "english": "Now to be specific; in the condition of morbid vata lodged in the alimentary tract, the patient should drink alkaline drugs or digestion of humors is to be done with digestive and appetizer groups of drugs.",
-      "section": "Treatment of vata located in alimentary tract"
+      "section": "Treatment of vata located in alimentary tract",
+      "verse_inferred": false
     },
     {
       "shloka_number": "90",
@@ -597,8 +644,9 @@
       "verse_part": null,
       "sanskrit": "पाचनैर्दीपनैर्युक्तैरम्लैर्वा पाचयेन्मलान् |\nगुदपक्वाशयस्थे तु कर्मोदावर्तनुद्धितम् ||९०||",
       "transliteration": "pācanairdIpanairyuktairamlairvA pAcayenmalAn |\ngudapakvAshayasthe tu karmodAvartanuddhitam ||90||",
-      "english": "In condition of morbid vata lodged in the rectum or the colon, the treatment of udavarta should be given.\nIf it is lodged in the stomach, after the purificatory process, specific treatment as per the dosha should be given.",
-      "section": "Treatment of vata located in colon"
+      "english": "In condition of morbid vata lodged in the rectum or the colon, the treatment of udavarta should be given.",
+      "section": "Treatment of vata located in colon",
+      "verse_inferred": false
     },
     {
       "shloka_number": "91",
@@ -607,8 +655,9 @@
       "verse_part": null,
       "sanskrit": "आमाशयस्थे शुद्धस्य यथादोषहरीः क्रियाः |\nसर्वाङ्गकुपितेऽभ्यङ्गो बस्तयः सानुवासनाः ||९१||",
       "transliteration": "Āmashayasthe shuddhasya yathA dōṣaharIH kriyAH |\nsarvA~ggakupite~abhya~ggo bastayaH sAnuvAsanAH ||91||",
-      "english": "When the vata is provoked in the entire body, oil massage, evacuative enema and unctuous enema should be given.\nWhen the skin is affected, sudation, oil application, hot immersion bath and cordial food should be given.",
-      "section": "Treatment of vata located in entire body"
+      "english": "If it is lodged in the stomach, after the purificatory process, specific treatment as per the dosha should be given.\nWhen the vata is provoked in the entire body, oil massage, evacuative enema and unctuous enema should be given.",
+      "section": "Treatment of vata located in entire body",
+      "verse_inferred": false
     },
     {
       "shloka_number": "92",
@@ -617,8 +666,9 @@
       "verse_part": null,
       "sanskrit": "स्वेदाभ्यङ्गावगाहाश्च हृद्यं चान्नं त्वगाश्रिते |\nशीताः प्रदेहा रक्तस्थे विरेको रक्तमोक्षणम् ||९२||",
       "transliteration": "svedAbhya~ggAvagAhAshca hRudyaM cAnnaM tvagAshrite |\nshItAH pradehA raktasthe vireko raktamokShaNam ||92||",
-      "english": "When the blood is affected, thick and cold external applications, purgation and blood letting are to be done.\nAs the flesh and fat is affected purgation, evacuative enema and palliative measures should be administered.",
-      "section": "Treatment of vata located in blood"
+      "english": "When the skin is affected, sudation, oil application, hot immersion bath and cordial food should be given.\nWhen the blood is affected, thick and cold external applications, purgation and blood letting are to be done.",
+      "section": "Treatment of vata located in blood",
+      "verse_inferred": false
     },
     {
       "shloka_number": "93",
@@ -627,8 +677,9 @@
       "verse_part": null,
       "sanskrit": "विरेको मांसमेदःस्थे निरूहाः शमनानि च |\nबाह्याभ्यन्तरतः स्नेहैरस्थिमज्जगतं जयेत् ||९३||",
       "transliteration": "vireko māṁsamedaHsthe nirUhAH shamanAni ca |\nbAhyAbhyantarataH SnēhairasthimajjagataM jayet ||93||",
-      "english": "The osseous tissues and bone-marrow affliction should be corrected with internal and external oleation therapy.",
-      "section": "Treatment of vata located in osseous tissue and bone marrow"
+      "english": "As the flesh and fat is affected purgation, evacuative enema and palliative measures should be administered.\nThe osseous tissues and bone-marrow affliction should be corrected with internal and external oleation therapy.",
+      "section": "Treatment of vata located in osseous tissue and bone marrow",
+      "verse_inferred": false
     },
     {
       "shloka_number": "94",
@@ -638,17 +689,19 @@
       "sanskrit": "हर्षोऽन्नपानं शुक्रस्थे बलशुक्रकरं हितम् |\nविबद्धमार्गं दृष्ट्वा वा शुक्रं दद्याद्विरेचनम् ||९४||",
       "transliteration": "harSho~annapāna M śukrasthe balaśukrakaraM hitam |\nvibaddhamArgaM dRuShTvA vA śukraM dadyAdvirēcanam ||94||",
       "english": "If the semen is affected, virility enhancing food and drinks which promote strength and semen are beneficial. If the passage of semen is found to be occluded, purgation should be administered. Only after purgation and consumption of diet, the previously mentioned line of treatment should be carried out.",
-      "section": "Treatment of vata located in semen and intrauterine growth retardation"
+      "section": "Treatment of vata located in semen and intrauterine growth retardation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "95",
       "verse_start": 95,
       "verse_end": 95,
       "verse_part": null,
-      "sanskrit": "विरिक्तप्रतिभुक्तस्य पूर्वोक्तां कारयेत् क्रियाम् |\nगर्भे शुष्के तु वातेन बालानां चापि शुष्यताम् ||९५||",
-      "transliteration": "viriktapratibhuktasya pUrvoktAM kArayet kriyAm |\ngarbhe shuShke tu vAtena bAlAnAM cApi shuShyatAm ||95||",
-      "english": "When vata causes intrauterine growth retardation or new born is emaciated, then milk prepared with sugar, kashmarya and madhuka is beneficial for restoration.\nIf the provoked vata is located in the cardiac region, the milk prepared of aṁśumati is beneficial.",
-      "section": "Treatment of vata located in semen and intrauterine growth retardation"
+      "sanskrit": "विरिक्तप्रतिभुक्तस्य पूर्वोक्तां कारयेत् क्रियाम् |\nगर्भे शुष्के तु वातेन बालानां चापि शुष्यताम् ||९५||\nसिताकाश्मर्यमधुकैर्हितमुत्थापने पयः |\nहृदि प्रकुपिते सिद्धमंशुमत्या पयो हितम् ||९६||",
+      "transliteration": "viriktapratibhuktasya pUrvoktAM kArayet kriyAm |\ngarbhe shuShke tu vAtena bAlAnAM cApi shuShyatAm ||95||\nśītākAshmaryamadhukairhitamutthApānae payaH |\nhRudi prakupite siddhamaMshumatyA payo hitam ||96||",
+      "english": "When vata causes intrauterine growth retardation or new born is emaciated, then milk prepared with sugar, kashmarya and madhuka is beneficial for restoration.",
+      "section": "Treatment of vata located in semen and intrauterine growth retardation",
+      "verse_inferred": false
     },
     {
       "shloka_number": "97",
@@ -657,8 +710,9 @@
       "verse_part": null,
       "sanskrit": "मत्स्यान्नाभिप्रदेशस्थे सिद्धान् बिल्वशलाटुभिः |\nवायुना वेष्ट्यमाने तु गात्रे स्यादुपनाहनम् ||९७||",
       "transliteration": "matsyAnnAbhipradeshasthe siddhAn bilvashalATubhiH |\nVāyu nA veShTyamAne tu gAtre syAdupanAhanam ||97||",
-      "english": "If it is located in the umbilicus, fish processed with unripe bilva fruits should be given.\nIf there are cramps in any part of the body, poultice should be applied.\nIn contractures of body parts, external massage with the medicated oil prepared with black gram and rock salt should be prescribed.\nIf there is vata provocation in the shoulders nasal medication and ghee should be administered after food.",
-      "section": "Treatment of vata located in umbilicus"
+      "english": "If the provoked vata is located in the cardiac region, the milk prepared of aṁśumati is beneficial.\nIf it is located in the umbilicus, fish processed with unripe bilva fruits should be given.",
+      "section": "Treatment of vata located in umbilicus",
+      "verse_inferred": false
     },
     {
       "shloka_number": "98",
@@ -667,8 +721,9 @@
       "verse_part": null,
       "sanskrit": "तैलं सङ्कुचितेऽभ्यङ्गो माषसैन्धवसाधितम् |\nबाहुशीर्षगते नस्यं पानं चौत्तरभक्तिकम् ||९८||",
       "transliteration": "tailaM sa~gkucite~abhya~ggo mAShasaindhavasAdhitam |\nbAhushIrShagate nasyaM pAnaM cauttarabhaktikam ||98||",
-      "english": "When the morbid vata is localized below the umbilical region, enema and avapidhaka sneha are recommended.",
-      "section": "Treatment of vata located in parts of body"
+      "english": "If there are cramps in any part of the body, poultice should be applied.\nIn contractures of body parts, external massage with the medicated oil prepared with black gram and rock salt should be prescribed.\nIf there is vata provocation in the shoulders nasal medication and ghee should be administered after food.\nWhen the morbid vata is localized below the umbilical region, enema and avapidhaka sneha are recommended.",
+      "section": "Treatment of vata located in parts of body",
+      "verse_inferred": false
     },
     {
       "shloka_number": "99",
@@ -677,8 +732,9 @@
       "verse_part": null,
       "sanskrit": "अर्दिते नावनं मूर्ध्नि तैलं तर्पणमेव च ||९९||",
       "transliteration": "ardite nAvanaM mUrdhni tailaM tarpaNameva ca ||99||",
-      "english": "In facial paralysis, nasal medication, overhead application of oil, tarpaṇa, tubular fomentation and poultices prepared of the flesh of aquatic animals are beneficial.\nIn hemiplegia, sudation with unctuous preparations and purgation are beneficial.",
-      "section": "Treatment of vata disorders affecting tendon, ligaments and vessels"
+      "english": "In facial paralysis, nasal medication, overhead application of oil, tarpaṇa, tubular fomentation and poultices prepared of the flesh of aquatic animals are beneficial.",
+      "section": "Treatment of vata disorders affecting tendon, ligaments and vessels",
+      "verse_inferred": false
     },
     {
       "shloka_number": "100",
@@ -687,8 +743,9 @@
       "verse_part": null,
       "sanskrit": "नाडीस्वेदोपनाहाश्चाप्यानूपपिशितैर्हिताः |\nस्वेदनं स्नेहसंयुक्तं पक्षाघाते विरेचनम् ||१००||",
       "transliteration": "nADIsvedopanAhAshcApyAnUpapishitairhitAH |\nsvedanaM SnēhasaMyuktaM pakShAghAte virēcanam ||100||",
-      "english": "In sciatica, venesection of the vein situated between medially situated tendon (kandhara) and gulpha, enema and cauterization should be resorted.",
-      "section": "Treatment of vata disorders affecting tendon, ligaments and vessels"
+      "english": "In hemiplegia, sudation with unctuous preparations and purgation are beneficial.\nIn sciatica, venesection of the vein situated between medially situated tendon (kandhara) and gulpha, enema and cauterization should be resorted.",
+      "section": "Treatment of vata disorders affecting tendon, ligaments and vessels",
+      "verse_inferred": false
     },
     {
       "shloka_number": "101",
@@ -698,7 +755,8 @@
       "sanskrit": "अन्तराकण्डरागुल्फं सिरा बस्त्यग्निकर्म च |\nगृध्रसीषु प्रयुञ्जीत खल्ल्यां तूष्णोपनाहनम् ||१०१||",
       "transliteration": "antarAkaNDarAgulphaM sirā bastyagnikarma ca |\ngRudhrasIShu prayu~jjIta khallyAM tUShNopanAhanam ||101||",
       "english": "In khalli, hot poultices prepared with milk pudding or krishara or flesh mixed with oil and ghee are beneficial.",
-      "section": "Treatment of vata disorders affecting tendon, ligaments and vessels"
+      "section": "Treatment of vata disorders affecting tendon, ligaments and vessels",
+      "verse_inferred": false
     },
     {
       "shloka_number": "102-103",
@@ -708,27 +766,30 @@
       "sanskrit": "पायसैः कृशरैर्मांसैः शस्तं तैलघृतान्वितैः |\nव्यात्तानने हनुं स्विन्नामङ्गुष्ठाभ्यां प्रपीड्य च ||१०२||\nप्रदेशिनीभ्यां चोन्नाभ्य चिबुकोन्नामनं हितम् |\nस्रस्तं स्वं गमयेत्स्थानं स्तब्धं स्विन्नं विनामयेत् ||१०३||",
       "transliteration": "pAyasaiH kRusharairmāṁsaiH shastaM tailaghRutAnvitaiH |\nvyAttAnane hanuM svinnAma~gguShThAbhyAM prapIDya ca ||102||\npradeshinIbhyAM connAbhya cibukonnAmanaM hitam |\nsrastaM svaM gamayetsthānaM stabdhaM svinnaM vinAmayet ||103||",
       "english": "In lock jaw; in case of opened fixed mouth, the jaw should be subjected to sudation procedure first and then it should be pressed downwards by the thumbs (inserting in the mouth and pressing on the molar teeth) and pushed upwards by fingers (which are placed externally below the chin) is beneficial. So the subluxated part will reach its proper position. In stiffness it should be subjected to sudation procedure and flexed.",
-      "section": "Treatment of vata disorders affecting tendon, ligaments and vessels"
+      "section": "Treatment of vata disorders affecting tendon, ligaments and vessels",
+      "verse_inferred": false
     },
     {
       "shloka_number": "104",
       "verse_start": 104,
       "verse_end": 104,
       "verse_part": null,
-      "sanskrit": "सर्पिस्तैलवसामज्जसेकाभ्यञ्जनबस्तयः ||१०४||",
-      "transliteration": "sarpistailavasAmajjasekAbhya~jjanabastayaH ||104||",
+      "sanskrit": "प्रत्येकं स्थानदूष्यादिक्रियावैशेष्यमाचरेत् |१०४|",
+      "transliteration": "pratyekaM sthānadUShyAdikriyAvaisheShyamAcaret |104|",
       "english": "Specific line of treatment should be adopted in specific condition depending on site of affliction and the vitiated tissue involved.",
-      "section": "Specific treatment as per site and dushya"
+      "section": "Specific treatment as per site and dushya",
+      "verse_inferred": false
     },
     {
       "shloka_number": "104-106",
       "verse_start": 104,
       "verse_end": 106,
       "verse_part": null,
-      "sanskrit": "सर्पिस्तैलवसामज्जसेकाभ्यञ्जनबस्तयः ||१०४||\nस्निग्धाः स्वेदा निवातं च स्थानं प्रावरणानि च |\nरसाः पयांसि भोज्यानि स्वाद्वम्ललवणानि च ||१०५||\nबलायाः पञ्चमूलस्य दशमूलस्य वा रसे ||१०६||",
-      "transliteration": "sarpistailavasAmajjasekAbhya~jjanabastayaH ||104||\nsnigdhAH svedA nivātaM ca sthānaM prĀvaranani ca |\nrasAH payAMsi bhojyAni svAdvamlalavaNAni ca ||105||\nbalAyAH pa~jcamUlasya dashamUlasya vA rase ||106||",
+      "sanskrit": "सर्पिस्तैलवसामज्जसेकाभ्यञ्जनबस्तयः ||१०४||\nस्निग्धाः स्वेदा निवातं च स्थानं प्रावरणानि च |\nरसाः पयांसि भोज्यानि स्वाद्वम्ललवणानि च ||१०५||\nबृंहणं यच्च तत् सर्वं प्रशस्तं वातरोगिणाम् |१०६|",
+      "transliteration": "sarpistailavasAmajjasekAbhya~jjanabastayaH ||104||\nsnigdhAH svedA nivātaM ca sthānaM prĀvaranani ca |\nrasAH payAMsi bhojyAni svAdvamlalavaNAni ca ||105||\nbRuMhaNaM yacca tat sarvaM prashastaM vātarogiNAm |106|",
       "english": "Ghee, oil, fat, marrow, affusion, massage, enema, unctuous sudation, staying at calm places (without strong wind), covering with blankets, meat soups, various milks, articles of diet of sweet, sour and salt tastes and whatever is nourishing are beneficial for disorders due to vata.",
-      "section": "Brimhana (nourishment) treatment"
+      "section": "Brimhana (nourishment) treatment",
+      "verse_inferred": false
     },
     {
       "shloka_number": "106-107",
@@ -738,7 +799,8 @@
       "sanskrit": "बलायाः पञ्चमूलस्य दशमूलस्य वा रसे ||१०६||\nअजशीर्षाम्बुजानूपमांसादपिशितैः पृथक् |\nसाधयित्वा रसान् स्निग्धान्दध्यम्लव्योषसंस्कृतान् ||१०७||",
       "transliteration": "balAyAH pa~jcamUlasya dashamUlasya vA rase ||106||\najashIrShAmbujAnUpamāṁsadapishitaiH pRuthak |\nsAdhayitvA rasAn snigdhAndadhyamlavyoShasaMskRutAn ||107||",
       "english": "The patient afflicted with vata disorders should be given meat soup of the flesh of the head of the goat, or of the aquatic, wet land or carnivorous animals prepared separately in the decoction of sida species, panchamoola and dashamoola seasoned with unctuous articles, sour curds and trikatu which is salted liberally.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "108",
@@ -747,18 +809,20 @@
       "verse_part": null,
       "sanskrit": "भोजयेद्वातरोगार्तं तैर्व्यक्तलवणैर्नरम् |\nएतैरेवोपनाहांश्च पिशितैः सम्प्रकल्पयेत् ||१०८||",
       "transliteration": "bhojayedvātarōgartaM tairvyaktalavaNairnaram |\netairevopanAhAMshca pishitaiH samprakalpayet ||108||",
-      "english": "Poultices should be prepared from the same flesh as mixed with ghee, oil and sour articles, with the boneless flesh well crushed and steamed.\nFor immersion bath, vessel should be filled with the decoction of the leaves curative of vata or with medicated milk or oil.",
-      "section": "Various formulations"
+      "english": "Poultices should be prepared from the same flesh as mixed with ghee, oil and sour articles, with the boneless flesh well crushed and steamed.",
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "109",
       "verse_start": 109,
       "verse_end": 109,
       "verse_part": null,
-      "sanskrit": "घृततैलयुतैः साम्लैः क्षुण्णस्विन्नैरनस्थिभिः |\nपत्रोत्क्वाथपयस्तैलद्रोण्यः स्युरवगाहने ||१०९||",
-      "transliteration": "ghRutatailayutaiH sAmlaiH kShuNNasvinnairanasthibhiH |\npatrotkvAthapayastailadroNyaH syuravagAhane ||109||",
-      "english": "Affusion is recommended after a good oil massage to the patient suffering from vata disorder.",
-      "section": "Various formulations"
+      "sanskrit": "घृततैलयुतैः साम्लैः क्षुण्णस्विन्नैरनस्थिभिः |\nपत्रोत्क्वाथपयस्तैलद्रोण्यः स्युरवगाहने ||१०९||\nविविधान् विविधव्याधिप्रशमायामृतोपमान्|",
+      "transliteration": "ghRutatailayutaiH sAmlaiH kShuNNasvinnairanasthibhiH |\npatrotkvAthapayastailadroNyaH syuravagAhane ||109||\nvividhAn vividhavyAdhiprashamAyAmRutopamAn |",
+      "english": "For immersion bath, vessel should be filled with the decoction of the leaves curative of vata or with medicated milk or oil.\nAffusion is recommended after a good oil massage to the patient suffering from vata disorder.",
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "110-112",
@@ -768,7 +832,8 @@
       "sanskrit": "स्वभ्यक्तानां प्रशस्यन्ते सेकाश्चानिलरोगिणाम् |\nआनूपौदकमांसानि दशमूलं शतावरीम् ||११०||\nकुलत्थान् बदरान्माषांस्तिलान्रास्नां यवान् बलाम् |\nवसादध्यारनालाम्लैः सह कुम्भ्यां विपाचयेत् ||१११||\nनाडीस्वेदं प्रयुञ्जीत पिष्टैश्चाप्युपनाहनम् |\nतैश्च सिद्धं घृतं तैलमभ्यङ्गं पानमेव च ||११२||",
       "transliteration": "svabhyaktAnAM prashasyante sekAshcAnilarogiNAm |\nAnUpaudakamāṁsani dashamUlaM shatAvarIm ||110||\nkulatthAn badarAnmAShAMstilAnrāsnāM yavAn balAm |\nvasAdadhyAranAlAmlaiH saha kumbhyAM vipAcayet ||111||\nnADIsvedaM prayu~jjIta piShTaishcApyupanAhanam |\ntaishca siddhaM ghRutaM tailamabhya~ggaM pAnameva ca ||112||",
       "english": "Cook in a pot the flesh of wetland and aquatic creatures, dashamoola, asparagus, horse-gram, jujube, black gram, sesame, rasna, barley and sida along with fat, curds, acetic acid and sour articles and administer this in the form of kettle sudation. This in the form of paste may also be used as poultice. And medicated ghee and oil prepared with this may be used for external massage as well as internal administration.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "113",
@@ -778,7 +843,8 @@
       "sanskrit": "मुस्तं किण्वं तिलाः कुष्ठं सुराह्वं लवणं नतम् |\nदधिक्षीरचतुःस्नेहैः सिद्धं स्यादुपनाहनम् ||११३||",
       "transliteration": "mustaM kiNvaM tilAH kuṣṭhaM surAhvaM lavaNaM natam |\ndadhikShIracatuHSnēhaiH siddhaM syAdupanAhanam ||113||",
       "english": "The preparations made of musta, yeast, sesame, kushtha, devadaru, rock salt and nata, along with curds milk and the four varieties of unctuous articles should be used as poultice.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "114-116",
@@ -788,7 +854,8 @@
       "sanskrit": "उत्कारिकावेसवारक्षीरमाषतिलौदनैः |\nएरण्डबीजगोधूमयवकोलस्थिरादिभिः ||११४||\nसस्नेहैः सरुजं गात्रमालिप्य बहलं भिषक् |\nएरण्डपत्रैर्बध्नीयाद्रात्रौ कल्यं विमोक्षयेत् ||११५||\nक्षीराम्बुना ततः सिक्तं पुनश्चैवोपनाहितम् |\nमुञ्चेद्रात्रौ दिवाबद्धं चर्मभिश्च सलोमभिः ||११६||",
       "transliteration": "utkArikAvesavArakShIramAŚaṭīlaudānaiH |\neraṇḍabIjagodhUmayavakōlasthirAdibhiH ||114||\nsaSnēhaiH sarujaM gAtramAlipya bahalaM bhiShak |\neraṇḍapatrairbadhnIyAdrAtrau kalyaM vimokṣayaet ||115||\nkShIrAmbunA tataH siktaM punashcaivopanAhitam |\nmu~jcedrAtrau divAbaddhaM carmabhishca salomabhiH ||116||",
       "english": "The physician should give on the painful part, a thick application prepared of pancakes, vesavara preparation, milk, black gram, sesame, boiled rice, castor seeds, wheat, barley, badara, and sthira etc mixed with unctuous articles. This application should be at night and bandaged with caster leaves, and the bandage should be removed the next morning. Then the part should be poured with milk added with water and again poultice. The bandage which is applied during the day must be of leather with fur, and it should be removed at night.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "117",
@@ -798,7 +865,8 @@
       "sanskrit": "फलानां तैलयोनीनामम्लपिष्टान् सुशीतलान् |\nप्रदेहानुपनाहांश्च गन्धैर्वातहरैरपि ||११७||",
       "transliteration": "phalAnAM tailayonInAmamlapiShTAn sushItalAn |\npradehAnupanAhAMshca gandhairvātaharairapi ||117||",
       "english": "Thick applications can be made of oleiferous fruits well pasted with sour articles and be applied after it gets cool. And poultices can be made of the fragrant group of drugs curative of vata, milk pudding or krishara mixed with unctuous articles be used.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "118",
@@ -808,17 +876,19 @@
       "sanskrit": "पायसैः कृशरैश्चैव कारयेत् स्नेहसंयुतैः |११८|\nरूक्षशुद्धानिलार्तानामतः स्नेहान् प्रचक्ष्महे||११८||",
       "transliteration": "pAyasaiH kRusharaishcaiva kArayet SnēhasaMyutaiH |118|\nrūkṣashuddhAnilArtAnAmataH Snēhan pracakShmahe ||118||",
       "english": "We shall describe the various unctuous preparations which are comparable to nectar and are curative of disorders in those who are afflicted with dryness after purification and vata provocation.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "119-121",
       "verse_start": 119,
       "verse_end": 121,
       "verse_part": null,
-      "sanskrit": "द्रोणेऽम्भसः पचेद्भागान् दशमूलाच्चतुष्पलान्||११९||\nयवकोलकुलत्थानां भागैः प्रस्थोन्मितैः सह|\nपादशेषे रसे पिष्टैर्जीवनीयैः सशर्करैः||१२०||\nतथा खर्जूरकाश्मर्यद्राक्षाबदरफल्गुभिः|\nसक्षीरैः सर्पिषः प्रस्थः सिद्धः केवलवातनुत्||१२१||",
-      "transliteration": "droNe~ambhasaH pacedbhAgAn dashamUlAccatuShpalAn ||119||\nyavakōlakulatthAnAM bhAgaiH prasthonmitaiH saha |\npAdasheShe rase piShTairjIvanIyaiH sasharkaraiH ||120||\ntathA kharjUrakAshmaryadrAkShAbadaraphalgubhiH |\nsakShIraiH sarpiShaH prasthaH siddhaH kevalavātanut ||121||",
+      "sanskrit": "द्रोणेऽम्भसः पचेद्भागान् दशमूलाच्चतुष्पलान्||११९||\nयवकोलकुलत्थानां भागैः प्रस्थोन्मितैः सह|\nपादशेषे रसे पिष्टैर्जीवनीयैः सशर्करैः||१२०||\nतथा खर्जूरकाश्मर्यद्राक्षाबदरफल्गुभिः|\nसक्षीरैः सर्पिषः प्रस्थः सिद्धः केवलवातनुत्||१२१||\nकार्पासास्थिकुलत्थानां रसे सिद्धं च वातनुत्|१३६|",
+      "transliteration": "droNe~ambhasaH pacedbhAgAn dashamUlAccatuShpalAn ||119||\nyavakōlakulatthAnAM bhAgaiH prasthonmitaiH saha |\npAdasheShe rase piShTairjIvanIyaiH sasharkaraiH ||120||\ntathA kharjUrakAshmaryadrAkShAbadaraphalgubhiH |\nsakShIraiH sarpiShaH prasthaH siddhaH kevalavātanut ||121||\nkArpAsAsthikulatthAnAM rase siddhaM ca vātanut |136|",
       "english": "Four pala (192 gm) of dashamoola should be decocted in one drone of water adding 64 tolas (768 gm) of barley, badara and horse gram. When it is reduced to one fourth quantity, prepare a medicated ghee in this decoction by taking 16 pala (768 gm) of ghee and adding milk, the paste of the jeevaniya drugs, sugar, dates, white teak, grape, badara and fig. This ghee is curative of disorders due to absolute vata. This preparation is harmless and should be used for internal administration, external massage and enema.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "122",
@@ -828,7 +898,8 @@
       "sanskrit": "निरत्ययः प्रयोक्तव्यः पानाभ्यञ्जनबस्तिषु|\nचित्रकं नागरं रास्नां पौष्करं पिप्पलीं शटीम्||१२२||",
       "transliteration": "niratyayaH prayoktavyaH pAnAbhya~jjanabastiShu |\ncitrakaM nAgaraM rāsnāM pauShkaraM pippalIM śaṭīm ||122||",
       "english": "Medicated ghee, prepared with the paste of chitraka, dry-ginger, rasna, pushkara, long pepper and shathi is excellent to cure vata-disorders.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "123",
@@ -838,7 +909,8 @@
       "sanskrit": "पिष्ट्वा विपाचयेत् सर्पिर्वातरोगहरं परम्|\nबलाबिल्वशृते क्षीरे घृतमण्डं विपाचयेत्||१२३||",
       "transliteration": "piShTvA vipAcayet sarpirvātarōgaharaM param |\nbalAbilvashRute kShIre ghRutamaNDaM vipAcayet ||123||",
       "english": "The supernatant part of ghee should be prepared with the milk boiled with sida and bilva. Two or four tolas (48 gm) of this should be used as nasal medication in condition of morbid vata affecting the head.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "124-127",
@@ -848,7 +920,8 @@
       "sanskrit": "तस्य शुक्तिः प्रकुञ्चो वा नस्यं मूर्धगतेऽनिले|\nग्राम्यानूपौदकानां तु भित्वाऽस्थीनि पचेज्जले||१२४||\nतं स्नेहं दशमूलस्य कषायेण पुनः पचेत्|\nजीवकर्षभकास्फोताविदारीकपिकच्छुभिः||१२५||\nवातघ्नैर्जीवनीयैश्च कल्कैर्द्विक्षीरभागिकम्|\nतत्सिद्धं नावनाभ्यङ्गात्तथा पानानुवासनात्||१२६||\nसिरापर्वास्थिकोष्ठस्थं प्रणुदत्याशु मारुतम्|\nये स्युः प्रक्षीणमज्जानः क्षीणशुक्रौजसश्च ये||१२७||",
       "transliteration": "tasya shuktiH praku~jco vA nasyaM mUrdhagate~anile |\ngrAmyAnUpaudakAnAM tu bhitvA~asthIni pacejjale ||124||\ntaM SnēhaM dashamUlasya kaShAyeNa punaH pacet |\njIvakarShabhakAsphotAvidArIkapikacchubhiH ||125||\nvātaghnairjIvanIyaishca kalkairdvikShIrabhAgikam |\ntatsiddhaM nAvanAbhya~ggAttathA pAnAnuvAsanAt ||126||\nsirāparvAsthikōṣṭhasthaM prānaudatyAshu mArutam |\nye syuH prakShINamajjAnaH kShINaśukraujasashca ye ||127||",
       "english": "The bones of the domestic, wet-land and aquatic animals should be broken into bits and cooked in water. The unctuous fluid obtained should again be cooked in the decoction of the dashamoola, adding the paste of rishabhaka, sphota, vidari and kapikachchu and of vata-curative drugs or jeevaniya group of drugs and double the quantity of milk. By the use of this preparation as nasal medication, massage, internal administration and unctuous enema, the morbid vata affecting the vessels, joints, bones and in kushtha gets quickly cured. For those suffering from loss of marrow as well as those who suffer from loss of semen and vital essence, this imparts strength and robustness and acts like nectar.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "128",
@@ -858,7 +931,8 @@
       "sanskrit": "बलपुष्टिकरं तेषामेतत् स्यादमृतोपमम्|\nतद्वत्सिद्धा वसा नक्रमत्स्यकूर्मचुलूकजा||१२८||",
       "transliteration": "balapuShTikaraM teShAmetat syAdamRutopamam |\ntadvatsiddhA vasA nakramatsyakUrmaculUkajA ||128||",
       "english": "The fresh fat of the alligator, fish, tortoise or the porpoise prepared similarly as described above is recommended as nasal medication and for internal administration.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "129-132",
@@ -868,7 +942,8 @@
       "sanskrit": "प्रत्यग्रा विधिनाऽनेन नस्यपानेषु शस्यते|\nप्रस्थः स्यात्त्रिफलायास्तु कुलत्थकुडवद्वयम्||१२९||\nकृष्णगन्धात्वगाढक्योः पृथक् पञ्चपलं भवेत्|\nरास्नाचित्रकयोर्द्वे द्वे दशमूलं पलोन्मितम्||१३०||\nजलद्रोणे पचेत् पादशेषे प्रस्थोन्मितं पृथक्|\nसुरारनालदध्यम्लसौवीरकतुषोदकम्||१३१||\nकोलदाडिमवृक्षाम्लरसं तैलं वसां घृतम्|\nमज्जानं च पयश्चैव जीवनीयपलानि षट्||१३२||",
       "transliteration": "pratyagrA vidhinA~anena nasYāpanaeShu shasyate |\nprasthaH syAttriphalAyAstu kulatthakuDavadvayam ||129||\nkRuShNagandhAtvagADhakyoH pRuthak pa~jcapalaM bhavet |\nrāsnācitrakayordve dve dashamUlaM palonmitam ||130||\njaladroNe pacet pAdasheShe prasthonmitaM pRuthak |\nsurAranAladadhyamlasauvIrakatuShodakam ||131||\nkōladADimavRūkṣamlarasaM tailaM vasAM ghRutam |\nmajjAnaM ca payashcaiva jIvanIyapalAni ShaT ||132||",
       "english": "Take 64 tolas (768 gm) of the triphala, 32 tolas (384 gm) of horse gram, 20 tolas (240 gm) each of the bark of the krishnagandha and adhaki, 8 tolas (96 gm) each of rasna, chitraka and four tolas (48 gm) of each of the dashamoola and decoct them in 1 drone (12.288 l) of water, reduced to one fourth of its quantity. Than add 64 tolas (768 gm) each of sura, aranala, sour curds, sauveeraka, tushodakam, the decoction of small badara, pomegranate, tamarind, butter, oil, fat, ghee, marrow, milk and 24 tolas (288gm) of the paste of the jeevaniya group of drugs, and prepare the mahasneha preparation in the due manner.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "133",
@@ -878,7 +953,8 @@
       "sanskrit": "कल्कं दत्त्वा महास्नेहं सम्यगेनं विपाचयेत्|\nसिरामज्जास्थिगे वाते सर्वाङ्गैकाङ्गरोगिषु||१३३||",
       "transliteration": "kalkaM dattvA mahASnēhaM samyagenaM vipAcayet |\nsirāmajjAsthige vAte sarvA~ggaikA~ggarogiShu ||133||",
       "english": "This should be used as inunction in morbid vata affecting the vessels. Marrow and bones as well as is conditions of tremors contractions and colic, and vata disorder affecting the entire body or only a part of the body.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "134-135",
@@ -888,27 +964,30 @@
       "sanskrit": "वेपनाक्षेपशूलेषु तदभ्यङ्गे प्रयोजयेत्|\nनिर्गुण्ड्या मूलपत्राभ्यां गृहीत्वा स्वरसं ततः||१३४||\nतेन सिद्धं समं तैलं नाडीकुष्ठानिलार्तिषु|\nहितं पामापचीनां च पानाभ्यञ्जनपूरणम्||१३५||",
       "transliteration": "vepanAkShepashUleShu tadabhya~gge prayojayet |\nnirguNDyA mUlapatrAbhyAM gRuhItvA svarasaM tataH ||134||\ntena siddhaM samaM tailaM nADIkuṣṭhanilArtiShu |\nhitaM pAmApacInAM ca pAnAbhya~jjanapUraNam ||135||",
       "english": "The expressed juice of the root and leaves of nirgundi should be cooked with an equal quantity of oil. This oil can be used for internal administration, external massage and ear-fill; it is beneficial in sinuses or fistula -in -ano, dermatosis and other vata disorders as well as in scabies and scrofula. The oil prepared with the decoction of cotton seeds and horse gram is also curative of vata.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "136-137",
       "verse_start": 136,
       "verse_end": 137,
       "verse_part": null,
-      "sanskrit": "मूलकस्वरसे क्षीरसमे स्थाप्यं त्र्यहं दधि||१३६||\nतस्याम्लस्य त्रिभिः प्रस्थैस्तैलप्रस्थं विपाचयेत् |\nयष्ट्याह्वशर्करारास्नालवणार्द्रकनागरैः ||१३७||",
-      "transliteration": "mUlakasvarase kShIrasame sthApyaM tryahaM dadhi ||136||\ntasyAmlasya tribhiH prasthaistailaprasthaM vipAcayet |\nyaShTyAhvasharkarArāsnālavaNArdrakanAgaraiH ||137||",
+      "sanskrit": "मूलकस्वरसे क्षीरसमे स्थाप्यं त्र्यहं दधि||१३६||\nतस्याम्लस्य त्रिभिः प्रस्थैस्तैलप्रस्थं विपाचयेत् |\nयष्ट्याह्वशर्करारास्नालवणार्द्रकनागरैः ||१३७||\nसुपिष्टैः पलिकैः पानात्तदभ्यङ्गाच्च वातनुत् |१३८|",
+      "transliteration": "mUlakasvarase kShIrasame sthApyaM tryahaM dadhi ||136||\ntasyAmlasya tribhiH prasthaistailaprasthaM vipAcayet |\nyaShTyAhvasharkarArāsnālavaNArdrakanAgaraiH ||137||\nsupiShTaiH palikaiH pAnAttadabhya~ggAcca vātanut |138|",
       "english": "Curds should be kept for three days in a mixture of equal measures of the expressed juice of radish and milk. Prepare medicated oil by taking 64 tolas (768 gm) of oil and triple the quantity of this sour preparation adding the paste of 4 tolas (48 gm) each of liquorice, sugar, rasna, rock salt and green ginger. This oil can be used for internal administration and external application as curative of vata.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "138-139",
       "verse_start": 138,
       "verse_end": 139,
       "verse_part": null,
-      "sanskrit": "पञ्चमूलकषायेण पिण्याकं बहुवार्षिकम् ||१३८||\nपक्त्वा तस्य रसं पूत्वा तैलप्रस्थं विपाचयेत् |\nपयसाऽष्टगुणेनैतत् सर्ववातविकारनुत् ||१३९||",
-      "transliteration": "piṣṭaiḥ siddhaṁ mahāvātairārtaḥ śītē prayōjayēt|142|\npañcamūlakaṣāyēṇa piṇyākaṁ bahuvārṣikam||138||\npaktvā tasya rasaṁ pūtvā tailaprasthaṁ vipācayēt|\npayasā'ṣṭaguṇēnaitat sarvavātavikāranut||139||",
+      "sanskrit": "पञ्चमूलकषायेण पिण्याकं बहुवार्षिकम् ||१३८||\nपक्त्वा तस्य रसं पूत्वा तैलप्रस्थं विपाचयेत् |\nपयसाऽष्टगुणेनैतत् सर्ववातविकारनुत् ||१३९||\nपिष्टैः सिद्धं महावातैरार्तः शीते प्रयोजयेत् |१४२|",
+      "transliteration": "piṣṭaiḥ siddhaṁ mahāvātairārtaḥ śītē prayōjayēt|142|\npañcamūlakaṣāyēṇa piṇyākaṁ bahuvārṣikam||138||\npaktvā tasya rasaṁ pūtvā tailaprasthaṁ vipācayēt|\npayasā'ṣṭaguṇēnaitat sarvavātavikāranut||139||\npiṣṭaiḥ siddhaṁ mahāvātairārtaḥ śītē prayōjayēt|142|",
       "english": "Cook very old oil-cake in the decoction of dashamūla; strain the solution and prepare a medicated oil in this solution by taking 64 tolas (768 gm) of oil and eight times the quantity of milk. This oil is curative of all disorders of vata. This is specially recommended in conditions of vata associated with kapha.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "140-141",
@@ -918,17 +997,19 @@
       "sanskrit": "संसृष्टे श्लेष्मणा चैतद्वाते शस्तं विशेषतः |\nयवकोलकुलत्थानां श्रेयस्याः शुष्कमूलकात् ||१४०||\nबिल्वाच्चाञ्जलिमेकैकं द्रवैरम्लैर्विपाचयेत् |\nतेन तैलं कषायेण फलाम्लैः कटुभिस्तथा ||१४१||",
       "transliteration": "saṁsr̥ṣṭē ślēṣmaṇā caitadvātē śastaṁ viśēṣataḥ|\nyavakōlakulatthānāṁ śrēyasyāḥ śuṣkamūlakāt||140||\nbilvāccāñjalimēkaikaṁ dravairamlairvipācayēt|\ntēna tailaṁ kaṣāyēṇa phalāmlaiḥ kaṭubhistathā||141||",
       "english": "Take 16 tolas (192 gm) each of barley, kola, horse gram, shreyasi, dry radish and bilva and cook them in a sour solution. The medicated oil prepared with this decoction along with sour fruit and the paste of pungent spices, should be used by the patient suffering from severe disorders of vata, in the cold season.",
-      "section": "Various formulations"
+      "section": "Various formulations",
+      "verse_inferred": false
     },
     {
       "shloka_number": "142-143",
       "verse_start": 142,
       "verse_end": 143,
       "verse_part": null,
-      "sanskrit": "सर्ववातविकाराणां तैलान्यन्यान्यतः शृणु ||१४२||\nचतुष्प्रयोगाण्यायुष्यबलवर्णकराणि च |\nरजःशुक्रप्रदोषघ्नान्यपत्यजननानि च ||१४३||",
-      "transliteration": "sarvavātavikArANAM tailAnyanyAnyataH shRuNu ||142||\ncatuShprayogANyAyuShyabalavarNakarANi ca |\nrajaHśukrapra dōṣaghnAnyapatyajananAni ca ||143||",
+      "sanskrit": "सर्ववातविकाराणां तैलान्यन्यान्यतः शृणु ||१४२||\nचतुष्प्रयोगाण्यायुष्यबलवर्णकराणि च |\nरजःशुक्रप्रदोषघ्नान्यपत्यजननानि च ||१४३||\n(अग्निवेशाय गुरुणा कृष्णात्रेयेण भाषितम्) |\nइति बलातैलम् |",
+      "transliteration": "sarvavātavikArANAM tailAnyanyAnyataH shRuNu ||142||\ncatuShprayogANyAyuShyabalavarNakarANi ca |\nrajaHśukrapra dōṣaghnAnyapatyajananAni ca ||143||\n(agniveshAya guruNA kRuShNAtreyeNa bhAShitam) |\niti balAtailam |",
       "english": "Listen now to the description of other preparations of oils for all types of diseases of vata that can be used in all the four therapeutic modes; that are promotive of longevity, strength and complexion; that are curative of menstrual and seminal disorders; which are inductive of progeny; and which are free from harmful effects and are generally curative of all kinds of morbidity.",
-      "section": "Sahachara taila and baladi taila"
+      "section": "Sahachara taila and baladi taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "144-145",
@@ -938,7 +1019,8 @@
       "sanskrit": "निरत्ययानि सिद्धानि सर्वदोषहराणि च |\nसहाचरतुलायाश्च रसे तैलाढकं पचेत् ||१४४||\nमूलकल्काद्दशपलं पयो दत्त्वा चतुर्गुणम् |\nसिद्धेऽस्मिञ्छर्कराचूर्णादष्टादशपलं भिषक् ||१४५||",
       "transliteration": "niratyayAni siddhAni sarva dōṣaharANi ca |\nsahAcaratulAyAshca rase tailADhakaM pacet ||144||\nmUlakalkAddashapalaM payo dattvA caturguNam |\nsiddhe~asmi~jcharkarAcUrNAdaShTAdashapalaM bhiShak ||145||",
       "english": "Prepare medicated oil in 400 tolas (4.8 l) of the decoction of sahachara, by using 256 tolas (3.072 liters) of oil and adding 40 tolas (480 gm) of the paste of radish and four times the quantity milk is added.The physician should use this oil mixed with 72 tolas (864 gm) of powdered sugar, in severe types of vata disorder.",
-      "section": "Sahachara taila and baladi taila"
+      "section": "Sahachara taila and baladi taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "146-147",
@@ -948,47 +1030,52 @@
       "sanskrit": "विनीय दारुणेष्वेतद्वातव्याधिषु योजयेत् |\nश्वदंष्ट्रास्वरसप्रस्थौ द्वौ समौ पयसा सह ||१४६||\nषट्पलं शृङ्गवेरस्य गुडस्याष्टपलं तथा |\nतैलप्रस्थं विपक्वं तैर्दद्यात् सर्वानिलार्तिषु ||१४७||",
       "transliteration": "vinIya dAruNeShvetadVātavyādhiShu yojayet |\nshvadaMShTrAsvarasaprasthau dvau samau payasA saha ||146||\nShaTpalaM shRu~ggaverasya guDasyAShTapalaM tathA |\ntailaprasthaM vipakvaM tairdadyAt sarvAnilArtiShu ||147||",
       "english": "Prepare medicated oil by taking 64 tolas (768 ml) of oil along with 128 tolas (1.536 liters) of the expressed juice of shvadamshthra, equal quantity of milk, 24 tolas (288 gm) of dry ginger and 32 tolas (384 gm) of jaggery. This should be administered in all kinds of disorders of vata. After the dose of oil has been digested the regimen of thin gruel along with milk is recommended.",
-      "section": "Sahachara taila and baladi taila"
+      "section": "Sahachara taila and baladi taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "148-154",
       "verse_start": 148,
       "verse_end": 154,
       "verse_part": null,
-      "sanskrit": "जीर्णे तैले च दुग्धेन पेयाकल्पः प्रशस्यते |\nबलाशतं गुडूच्याश्च पादं रास्नाष्टभागिकम् ||१४८||\nजलाढकशते पक्त्वा दशभागस्थिते रसे |\nदधिमस्त्विक्षुनिर्यासशुक्तैस्तैलाढकं समैः ||१४९||\nपचेत् साजपयोऽर्धांशैः कल्कैरेभिः पलोन्मितैः |\nशटीसरलदार्वेलामञ्जिष्ठागुरुचन्दनैः ||१५०||\nपद्मकातिविषामुस्तसूर्पपर्णीहरेणुभिः |\nयष्ट्याह्वसुरसव्याघ्रनखर्षभकजीवकैः ||१५१||\nपलाशरसकस्तूरीनलिकाजातिकोषकैः |\nस्पृक्काकुङ्कुमशैलेयजातीकटुफलाम्बुभिः ||१५२||\nत्वचाकुन्दुरुकर्पूरतुरुष्कश्रीनिवासकैः |\nलवङ्गनखकक्कोलकुष्ठमांसीप्रियङ्गुभिः ||१५३||\nस्थौणेयतगरध्यामवचामदनपल्लवैः |\nसनागकेशरैः सिद्धे क्षिपेच्चात्रावतारिते ||१५४||",
-      "transliteration": "jIrNe taile ca dugdhena peyAkalpaH prashasyate |\nbalAshataM guDUcyAshca pAdaM rāsnāShTabhAgikam ||148||\njalADhakashate paktvA dashabhAgasthite rase |\ndadhimastvikShuniryAsashuktaistailADhakaM samaiH ||149||\npacet sAjapayo~ardhAMshaiH kalkairebhiH palonmitaiH |\nśaṭīsaraladArvelAma~jjiShThAgurucandanaiH ||150||\npadmakAtiviṣāmustasUrpaparNIhareNubhiH |\nyaShTyAhvasurasavyAghranakharShabhakajIvakaiH ||151||\npalAsharasakastUrInalikAjAtikoShakaiH |\nspRukkAku~gkumashaileyajAtIkaTuphalAmbubhiH ||152||\ntvacAkundurukarpUraturuShkashrInivAsakaiH |\nlava~gganakhakakkōlakuṣṭhamAMsIpriya~ggubhiH ||153||\nsthauNeyatagaradhyAmavacAmadanapallavaiH |\nsanAgakesharaiH siddhe kShipeccAtrAvātarite ||154||",
+      "sanskrit": "जीर्णे तैले च दुग्धेन पेयाकल्पः प्रशस्यते |\nबलाशतं गुडूच्याश्च पादं रास्नाष्टभागिकम् ||१४८||\nजलाढकशते पक्त्वा दशभागस्थिते रसे |\nदधिमस्त्विक्षुनिर्यासशुक्तैस्तैलाढकं समैः ||१४९||\nपचेत् साजपयोऽर्धांशैः कल्कैरेभिः पलोन्मितैः |\nशटीसरलदार्वेलामञ्जिष्ठागुरुचन्दनैः ||१५०||\nपद्मकातिविषामुस्तसूर्पपर्णीहरेणुभिः |\nयष्ट्याह्वसुरसव्याघ्रनखर्षभकजीवकैः ||१५१||\nपलाशरसकस्तूरीनलिकाजातिकोषकैः |\nस्पृक्काकुङ्कुमशैलेयजातीकटुफलाम्बुभिः ||१५२||\nत्वचाकुन्दुरुकर्पूरतुरुष्कश्रीनिवासकैः |\nलवङ्गनखकक्कोलकुष्ठमांसीप्रियङ्गुभिः ||१५३||\nस्थौणेयतगरध्यामवचामदनपल्लवैः |\nसनागकेशरैः सिद्धे क्षिपेच्चात्रावतारिते ||१५४||\nपत्रकल्कं ततः पूतं विधिना तत् प्रयोजयेत् |\nश्वासं कासं ज्वरं हिक्कां छर्दिं गुल्मान् क्षतं क्षयम् ||१५५||\nप्लीहशोषावपस्मारमलक्ष्मीं च प्रणाशयेत् |\nबलातैलमिदं श्रेष्ठं वातव्याधिविनाशनम् ||१५६||",
+      "transliteration": "jIrNe taile ca dugdhena peyAkalpaH prashasyate |\nbalAshataM guDUcyAshca pAdaM rāsnāShTabhAgikam ||148||\njalADhakashate paktvA dashabhAgasthite rase |\ndadhimastvikShuniryAsashuktaistailADhakaM samaiH ||149||\npacet sAjapayo~ardhAMshaiH kalkairebhiH palonmitaiH |\nśaṭīsaraladArvelAma~jjiShThAgurucandanaiH ||150||\npadmakAtiviṣāmustasUrpaparNIhareNubhiH |\nyaShTyAhvasurasavyAghranakharShabhakajIvakaiH ||151||\npalAsharasakastUrInalikAjAtikoShakaiH |\nspRukkAku~gkumashaileyajAtIkaTuphalAmbubhiH ||152||\ntvacAkundurukarpUraturuShkashrInivAsakaiH |\nlava~gganakhakakkōlakuṣṭhamAMsIpriya~ggubhiH ||153||\nsthauNeyatagaradhyAmavacAmadanapallavaiH |\nsanAgakesharaiH siddhe kShipeccAtrAvātarite ||154||\npatrakalkaM tataH pUtaM vidhinA tat prayojayet |\nshvAsaM kAsaM jvaraM hikkAM chardiM gulmAn kShataM kṣayam ||155||\nplIhashoShAvapasmAramalakShmIM ca prānāśayet |\nbalAtailamidaM shreShThaM Vātavyādhivināśanam ||156||",
       "english": "Take 400 tolas (4.8 kg) of bala, fourth part of guduchi and one eighth quantity of rasna and cook in 1 adhaka (307.2 l) of water till it is reduced to one tenth of the quantity. Prepare 256 tolas (3.072 l) of oil with this decoction adding equal quantities of whey, sugarcane juice and vinegar along with half the quantity of goat's milk and the paste of four tolas (48 gm) of the leaves of each of the following drugs:- shathi, sarala, darvi, ela, manjishtha, agaru, chandana, padmaka, ativisha, musta, surpaparni, harenu, yashthimadhu, surasa, vyaghranakha, rshabhaka, jeevakaih, juice of palasha, kastūrī, nalika, buds of jasmine, sprrikka, kunkuma, shaileya, jati phala, kathuphala, ambu, tvak, kunduru, karpura, aturushka, shrinivasa, lavanga, nakha, kakkoli, kushtha, mamsi, priyangu, sthauneya, tagara, dhyama, vacha, leaves of madana and nagakesar. This should then be strained and the paste of fragrant drugs are added to it and administered duly. This excellent bala oil is curative of vata disorders in general. It can be used in dyspnea, cough, fever, hiccup, vomiting, gulma, pectoral lesions, cachexia, splenic disorders, emaciation, epilepsy and lack of lustre.",
-      "section": "Sahachara taila and baladi taila"
+      "section": "Sahachara taila and baladi taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "157-164",
       "verse_start": 157,
       "verse_end": 164,
       "verse_part": null,
-      "sanskrit": "अमृतायास्तुलाः पञ्च द्रोणेष्वष्टस्वपां पचेत् ||१५७||\nपादशेषे समक्षीरं तैलस्य द्व्याढकं पचेत् |\nएलामांसीनतोशीरसारिवाकुष्ठचन्दनैः ||१५८||\nबलातामलकीमेदाशतपुष्पर्धिजीवकैः |\nकाकोलीक्षीरकाकोलीश्रावण्यतिबलानखैः ||१५९||\nमहाश्रावणिजीवन्तीविदारीकपिकच्छुभिः |\nशतावरीमहामेदाकर्कटाख्याहरेणुभिः ||१६०||\nवचागोक्षुरकैरण्डरास्नाकालासहाचरैः |\nवीराशल्लकिमुस्तत्वक्पत्रर्षभकबालकैः ||१६१||\nसहैलाकुङ्कुमस्पृक्कात्रिदशाह्वैश्च कार्षिकैः |\nमञ्जिष्ठायास्त्रिकर्षेण मधुकाष्टपलेन च ||१६२||\nकल्कैस्तत् क्षीणवीर्याग्निबलसम्मूढचेतसः |\nउन्मादारत्यपस्मारैरार्तांश्च प्रकृतिं नयेत् ||१६३||\nवातव्याधिहरं श्रेष्ठं तैलाग्र्यममृताह्वयम् |\n(कृष्णात्रेयेण गुरुणा भाषितं वैद्यपूजितम्) ||१६४||",
-      "transliteration": "amRutAyAstulAH pa~jca droNeShvaShTasvapAM pacet ||157||\npAdasheShe samakShIraM tailasya dvyADhakaM pacet |\nelAmAMsInatoshIrasArivAkuṣṭhacandanaiH ||158||\nbalAtAmalakImedAshatapuShpardhijIvakaiH |\nkAkolIkShIrakAkolIshrAvaNyatibalAnakhaiH ||159||\nmahAshrAvaNijIvantIvidArIkapikacchubhiH |\nshatAvarImahAmedAkarkaTAkhyAhareNubhiH ||160||\nvacAgokShurakairaNDarāsnākAlAsahAcaraiH |\nvIrAshallakimustatvakpatrarShabhakabAlakaiH ||161||\nsahailAku~gkumaspRukkAtridashAhvaishca kArShikaiH |\nma~jjiShThAyAstrikarSheNa madhukAShTapalena ca ||162||\nkalkaistat kShINavIryAgnibalasammUDhacetasaH |\nunmAdAratyapasmArairArtAMshca prakRutiM nayet ||163||\nVātavyādhiharaM shreShThaM tailAgryamamRutAhvayam |\n(kRuShNAtreyeNa guruNA bhAShitaM vaidyapUjitam) ||164||",
-      "english": "Prepare decoction of 2000 tolas (24 kg) of guduchi in 5 drone (98.304 l) of water by reducing to ¼th its quantity. Later add 512 tolas (60144 l) of sesame oil and equal quantity of milk in this decoction, along with paste of 1 tola (12 gm) each of cardamom, ela, mamsi, nata, ushira, sariva, kushtha, chandana, bala, tamalaki, meda, shatapushpa, riddhi, jeevaka, kakoli, ksheerakakoli, shravani, atibala, nakha, mahashravani, jeevanti,vidari, kapikacchu, shatavari, mahameda, karkata, harenu, vacha, gokshura, eranda, rasna, kala, sahachara, bala, veera, shallaki, musta, tvak, patra, rishabhaka, balaka, ela, kunkuma, sprikka and three tolas (36 gm) of manjishtha and 32 tolas (384 gm) of yashtimadhu. It restores the health of those affected with reduced semen, digestive power and vitality. Normalizes individuals with insanity and epilepsy and is excellent to cure vata disorder. This is the amritadya taila propounded by preceptor krishnatreya who was respected by reverent physicians.\nThe medicated oil is prepared by taking 1024 tolas (12.288 l) of oil and cooking it in 4000 tolas (48 l) of the decoction of rasna along with the paste of the fragrant groups of drugs grown in the Himalayas, as well as the cardamom group of drugs. This oil is curative of vata. A similar preparation of ashvagandha and prasarani and the two varieties of sida or the medicated oil of sida and other drugs may be prepared using these drugs individually in the form of decoction, paste or milk.",
-      "section": "Amritadi tailam"
+      "sanskrit": "अमृतायास्तुलाः पञ्च द्रोणेष्वष्टस्वपां पचेत् ||१५७||\nपादशेषे समक्षीरं तैलस्य द्व्याढकं पचेत् |\nएलामांसीनतोशीरसारिवाकुष्ठचन्दनैः ||१५८||\nबलातामलकीमेदाशतपुष्पर्धिजीवकैः |\nकाकोलीक्षीरकाकोलीश्रावण्यतिबलानखैः ||१५९||\nमहाश्रावणिजीवन्तीविदारीकपिकच्छुभिः |\nशतावरीमहामेदाकर्कटाख्याहरेणुभिः ||१६०||\nवचागोक्षुरकैरण्डरास्नाकालासहाचरैः |\nवीराशल्लकिमुस्तत्वक्पत्रर्षभकबालकैः ||१६१||\nसहैलाकुङ्कुमस्पृक्कात्रिदशाह्वैश्च कार्षिकैः |\nमञ्जिष्ठायास्त्रिकर्षेण मधुकाष्टपलेन च ||१६२||\nकल्कैस्तत् क्षीणवीर्याग्निबलसम्मूढचेतसः |\nउन्मादारत्यपस्मारैरार्तांश्च प्रकृतिं नयेत् ||१६३||\nवातव्याधिहरं श्रेष्ठं तैलाग्र्यममृताह्वयम् |\n(कृष्णात्रेयेण गुरुणा भाषितं वैद्यपूजितम्) ||१६४||\nइत्यमृताद्यं तैलम् |",
+      "transliteration": "amRutAyAstulAH pa~jca droNeShvaShTasvapAM pacet ||157||\npAdasheShe samakShIraM tailasya dvyADhakaM pacet |\nelAmAMsInatoshIrasArivAkuṣṭhacandanaiH ||158||\nbalAtAmalakImedAshatapuShpardhijIvakaiH |\nkAkolIkShIrakAkolIshrAvaNyatibalAnakhaiH ||159||\nmahAshrAvaNijIvantIvidArIkapikacchubhiH |\nshatAvarImahAmedAkarkaTAkhyAhareNubhiH ||160||\nvacAgokShurakairaNDarāsnākAlAsahAcaraiH |\nvIrAshallakimustatvakpatrarShabhakabAlakaiH ||161||\nsahailAku~gkumaspRukkAtridashAhvaishca kArShikaiH |\nma~jjiShThAyAstrikarSheNa madhukAShTapalena ca ||162||\nkalkaistat kShINavIryAgnibalasammUDhacetasaH |\nunmAdAratyapasmArairArtAMshca prakRutiM nayet ||163||\nVātavyādhiharaM shreShThaM tailAgryamamRutAhvayam |\n(kRuShNAtreyeNa guruNA bhAShitaM vaidyapUjitam) ||164||\nityamRutAdyaM tailam |",
+      "english": "Prepare decoction of 2000 tolas (24 kg) of guduchi in 5 drone (98.304 l) of water by reducing to ¼th its quantity. Later add 512 tolas (60144 l) of sesame oil and equal quantity of milk in this decoction, along with paste of 1 tola (12 gm) each of cardamom, ela, mamsi, nata, ushira, sariva, kushtha, chandana, bala, tamalaki, meda, shatapushpa, riddhi, jeevaka, kakoli, ksheerakakoli, shravani, atibala, nakha, mahashravani, jeevanti,vidari, kapikacchu, shatavari, mahameda, karkata, harenu, vacha, gokshura, eranda, rasna, kala, sahachara, bala, veera, shallaki, musta, tvak, patra, rishabhaka, balaka, ela, kunkuma, sprikka and three tolas (36 gm) of manjishtha and 32 tolas (384 gm) of yashtimadhu. It restores the health of those affected with reduced semen, digestive power and vitality. Normalizes individuals with insanity and epilepsy and is excellent to cure vata disorder. This is the amritadya taila propounded by preceptor krishnatreya who was respected by reverent physicians.",
+      "section": "Amritadi tailam",
+      "verse_inferred": false
     },
     {
       "shloka_number": "165-166",
       "verse_start": 165,
       "verse_end": 166,
       "verse_part": null,
-      "sanskrit": "रास्नासहस्रनिर्यूहे तैलद्रोणं विपाचयेत् |\nगन्धैर्हैमवतैः पिष्टैरेलाद्यैश्चानिलार्तिनुत् ||१६५||\nकल्पोऽयमश्वगन्धायां प्रसारण्यां बलाद्वये |\nक्वाथकल्कपयोभिर्वा बलादीनां पचेत् पृथक् ||१६६||",
-      "transliteration": "rāsnāsahasraniryUhe tailadroNaM vipAcayet |\ngandhairhaimavātaiH piShTairelAdyaishcAnilArtinut ||165||\nkalpo~ayamashvagandhAyAM prasAraNyAM balAdvaye |\nkvAthakalkapayobhirvA balAdInAM pacet pRuthak ||166||",
-      "english": "Thus, rasna taila has been explained.",
-      "section": "Rasna taila"
+      "sanskrit": "रास्नासहस्रनिर्यूहे तैलद्रोणं विपाचयेत् |\nगन्धैर्हैमवतैः पिष्टैरेलाद्यैश्चानिलार्तिनुत् ||१६५||\nकल्पोऽयमश्वगन्धायां प्रसारण्यां बलाद्वये |\nक्वाथकल्कपयोभिर्वा बलादीनां पचेत् पृथक् ||१६६||\nइति रास्नातैलम् |",
+      "transliteration": "rāsnāsahasraniryUhe tailadroNaM vipAcayet |\ngandhairhaimavātaiH piShTairelAdyaishcAnilArtinut ||165||\nkalpo~ayamashvagandhAyAM prasAraNyAM balAdvaye |\nkvAthakalkapayobhirvA balAdInAM pacet pRuthak ||166||\niti rāsnātailam |",
+      "english": "The medicated oil is prepared by taking 1024 tolas (12.288 l) of oil and cooking it in 4000 tolas (48 l) of the decoction of rasna along with the paste of the fragrant groups of drugs grown in the Himalayas, as well as the cardamom group of drugs. This oil is curative of vata. A similar preparation of ashvagandha and prasarani and the two varieties of sida or the medicated oil of sida and other drugs may be prepared using these drugs individually in the form of decoction, paste or milk.\nThus, rasna taila has been explained.",
+      "section": "Rasna taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "167-169",
       "verse_start": 167,
       "verse_end": 169,
       "verse_part": null,
-      "sanskrit": "मूलकस्वरसं क्षीरं तैलं दध्यम्लकाञ्जिकम् |\nतुल्यं विपाचयेत् कल्कैर्बलाचित्रकसैन्धवैः ||१६७||\nपिप्पल्यतिविषारास्नाचविकागुरुशिग्रुकैः |\nभल्लातकवचाकुष्ठश्वदंष्ट्राविश्वभेषजैः ||१६८||\nपुष्कराह्वशटीबिल्वशताह्वानतदारुभिः |\nतत्सिद्धं पीतमत्युग्रान् हन्ति वातात्मकान् गदान् ||१६९||",
-      "transliteration": "mUlakasvarasaM kShIraM tailaM dadhyamlakA~jjikam |\ntulyaM vipAcayet kalkairbalAcitrakasaindhavaiH ||167||\npippalyativiṣārāsnācavikAgurushigrukaiH |\nbhallAtakavacAkuṣṭhashvadaMShTrAvishvabheShajaiH ||168||\npuShkarAhvaśaṭībilvashatAhvAnatadArubhiH |\ntatsiddhaM pItamatyugrAn hanti vātatmakAn gadAn ||169||",
+      "sanskrit": "मूलकस्वरसं क्षीरं तैलं दध्यम्लकाञ्जिकम् |\nतुल्यं विपाचयेत् कल्कैर्बलाचित्रकसैन्धवैः ||१६७||\nपिप्पल्यतिविषारास्नाचविकागुरुशिग्रुकैः |\nभल्लातकवचाकुष्ठश्वदंष्ट्राविश्वभेषजैः ||१६८||\nपुष्कराह्वशटीबिल्वशताह्वानतदारुभिः |\nतत्सिद्धं पीतमत्युग्रान् हन्ति वातात्मकान् गदान् ||१६९||\nइति वृषमूलादितैलम् |",
+      "transliteration": "mUlakasvarasaM kShIraM tailaM dadhyamlakA~jjikam |\ntulyaM vipAcayet kalkairbalAcitrakasaindhavaiH ||167||\npippalyativiṣārāsnācavikAgurushigrukaiH |\nbhallAtakavacAkuṣṭhashvadaMShTrAvishvabheShajaiH ||168||\npuShkarAhvaśaṭībilvashatAhvAnatadArubhiH |\ntatsiddhaM pItamatyugrAn hanti vātatmakAn gadAn ||169||\niti vRuShamUlAditailam |",
       "english": "Medicated oil is prepared by taking 64 tolas (768 gm) of oil and cooking it in equal quantities of radish juice, milk, sour curds, and sour kanji, the paste of sida, chitraka, rock salt, pippali, ativisha, rasna, chavika, agaru, shigru, bhallataka, vacha, kushtha, shvadamishtra, vishvabheshaja, pushkara, shati, bilwa, shatahva, nata, and devadaru. This mulakadya taila, when taken internally, cures even very severe types of vata disorders.",
-      "section": "Mulakadya taila and vrishmuladi taila"
+      "section": "Mulakadya taila and vrishmuladi taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "170-171",
@@ -998,27 +1085,30 @@
       "sanskrit": "इति मूलकाद्यं तैलम् |\nवृषमूलगुडूच्योश्च द्विशतस्य शतस्य च |\nचित्रकात् साश्वगन्धाच्च क्वाथे तैलाढकं पचेत् ||१७०||\nसक्षीरं वायुना भग्ने दद्याज्जर्जरिते तथा |\nप्राक्तैलावापसिद्धं च भवेदेतद्गुणोत्तरम् ||१७१||",
       "transliteration": "iti mUlakAdyaM tailam |\nvRuShamUlaguDUcyoshca dvishatasya shatasya ca |\ncitrakAt sAshvagandhAcca kvAthe tailADhakaM pacet ||170||\nsakShIraM Vāyu nA bhagne dadyAjjarjarite tathA |\nprAktailAvApasiddhaM ca bhavedetadguNottaram ||171||",
       "english": "256 tolas (3.072 l) of sesame oil are cooked in 800 tolas (9.6 l) of the decoction of vrisha roots and guduchi, and 400 tolas (4.8 l) of the decoction of chitraka, ashvagandha and milk. This medicated oil should be prescribed in fractured or serious conditions of bone due to vata. It becomes exceedingly effective if prepared with the paste mentioned in earlier oils.",
-      "section": "Mulakadya taila and vrishmuladi taila"
+      "section": "Mulakadya taila and vrishmuladi taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "172-173",
       "verse_start": 172,
       "verse_end": 173,
       "verse_part": null,
-      "sanskrit": "रास्नाशिरीषयष्ट्याह्वशुण्ठीसहचरामृताः ||१७२||\nस्योनाकदारुशम्पाकहयगन्धात्रिकण्टकाः |\nएषां दशपलान् भागान् कषायमुपकल्पयेत् ||१७३||",
-      "transliteration": "rāsnāshirIShayaShTyAhvashuNThIsahacarAmRutAH ||172||\nsyonAkadArushampAkahayagandhAtrikaNTakAH |\neShAM dashapalAn bhAgAn kaShAyamupakalpayet ||173||",
-      "english": "Prepare a decoction by taking 40 tolas (48 gm) of each of rasna, shirisha, liquorice, dry ginger, sahachara, guduchi, syonaka, devadaru, shampaka, ashvagandha and gokshura. Then oil is prepared by taking 64 tolas (768 ml) of sesame oil and cooking it in the above said decoction along with 64 tolas (768 ml) each of curds, aranala, decoction of black gram, juices of good quality of radish, and sugar cane, adding one tola (12 gm) of the paste of each of the gandhavarga drugs.\nThis mūlaka oil is curative of splenic disorders, retention of urine, dyspnoea, cough and other vata disorders. It is also promotive of complexion, life and vitality. Thus mūlaka taila is explained.\nMedicated oil is prepared by taking sesame oil and cooking it in the decoction of barley, kola, horse gram, fish, drumstick, bael, radish, curds and milk. This is curative of all vata disorders. The medicated oil prepared in the expressed juice of garlic and the drugs mentioned above, is curative of vata roga. These different oils may be given as potion to a woman who has just taken her purificatory bath on the cessation of menses. By taking any of this medicated oil as pana, even a sterile woman will become fertile.",
-      "section": "Mulaka taila"
+      "sanskrit": "रास्नाशिरीषयष्ट्याह्वशुण्ठीसहचरामृताः ||१७२||\nस्योनाकदारुशम्पाकहयगन्धात्रिकण्टकाः |\nएषां दशपलान् भागान् कषायमुपकल्पयेत् ||१७३||\nततस्तेन कषायेण सर्वगन्धैश्च कार्षिकैः |\nदध्यारनालमाषाम्बुमूलकेक्षुरसैः शुभैः ||१७४||",
+      "transliteration": "gaNairvātaharaistasmAcchatasho~athaM sahasrashaH |\nrāsnāśirīṣayaṣṭyāhvaśuṇṭhīsahacarāmr̥tāḥ||172||\nsyōnākadāruśampākahayagandhātrikaṇṭakāḥ|\nēṣāṁ daśapalān bhāgān kaṣāyamupakalpayēt||173||\ntatastēna kaṣāyēṇa sarvagandhaiśca kārṣikaiḥ|\ndadhyāranālamāṣāmbumūlakēkṣurasaiḥ śubhaiḥ||174||",
+      "english": "Prepare a decoction by taking 40 tolas (48 gm) of each of rasna, shirisha, liquorice, dry ginger, sahachara, guduchi, syonaka, devadaru, shampaka, ashvagandha and gokshura. Then oil is prepared by taking 64 tolas (768 ml) of sesame oil and cooking it in the above said decoction along with 64 tolas (768 ml) each of curds, aranala, decoction of black gram, juices of good quality of radish, and sugar cane, adding one tola (12 gm) of the paste of each of the gandhavarga drugs.\nThis mūlaka oil is curative of splenic disorders, retention of urine, dyspnoea, cough and other vata disorders. It is also promotive of complexion, life and vitality. Thus mūlaka taila is explained.",
+      "section": "Mulaka taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "176-180",
       "verse_start": 176,
       "verse_end": 180,
       "verse_part": null,
-      "sanskrit": "एतन्मूलकतैलाख्यं वर्णायुर्बलवर्धनम् |\nइति मूलकतैलम् |\nयवकोलकुलत्थानां मत्स्यानां शिग्रुबिल्वयोः |\nरसेन मूलकानां च तैलं दधिपयोन्वितम् ||१७६||\nसाधयित्वा भिषग्दद्यात् सर्ववातामयापहम् |\nलशुनस्वरसे सिद्धं तैलमेभिश्च वातनुत् ||१७७||\nतैलान्येतान्यृतुस्नातामङ्गनां पाययेत च |\nपीत्वाऽन्यतममेषां हि वन्ध्याऽपि जनयेत् सुतम् ||१७८||\nयच्च शीतज्वरे तैलमगुर्वाद्यमुदाहृतम् |\nअनेकशतशस्तच्च सिद्धं स्याद्वातरोगनुत् ||१७९||\nवक्ष्यन्ते यानि तैलानि वातशोणितकेऽपि च |\nतानि चानिलशान्त्यर्थं सिद्धिकामः प्रयोजयेत् ||१८०||",
-      "transliteration": "etanmUlakatailAkhyaM varNAyurbalavardhanam |\niti mUlakatailam |\nyavakōlakulatthAnAM matsyAnAM shigrubilvayoH |\nrasena mUlakAnAM ca tailaM dadhipayonvitam ||176||\nsAdhayitvA bhiShagdadyAt sarvavātamayApaham |\nlashunasvarase siddhaM tailamebhishca vātanut ||177||\ntailAnyetAnyRutuṣṇā tAma~gganAM pAyayeta ca |\npItvA~anyatamameShAM hi vandhyA~api janayet sutam ||178||\nyacca shItajvare tailamagurvAdyamudAhRutam |\nanekashatashastacca siddhaM syAdvātarōganut ||179||\nvakShyante yAni tailAni vātashoNitake~api ca |\ntAni cAnilashAntyarthaM siddhikAmaH prayojayet ||180||",
-      "english": "The agurvadya oil, which has been described in the treatment of shita jwara, if processed again many hundred times, becomes curative of vata disorders. And the medicated oils, which will be described in the therapeutics of rheumatic conditions, may be prescribed for the alleviation of vāta disorders, by the physician desirous of success in treatment.\nThere exists no medication superior to oil as a remedy for vata, due to its quality of extreme spreadability, hot in potency, heaviness, unctuousness and by virtue of becoming more powerful on being medicated with the vata curative group of drugs.",
-      "section": "Mulaka taila"
+      "sanskrit": "पृथक् प्रस्थोन्मितैः सार्धं तैलप्रस्थं विपाचयेत् |\nप्लीहमूत्रग्रहश्वासकासमारुतरोगनुत् ||१७५||\nएतन्मूलकतैलाख्यं वर्णायुर्बलवर्धनम् |\nइति मूलकतैलम् |\nयवकोलकुलत्थानां मत्स्यानां शिग्रुबिल्वयोः |\nरसेन मूलकानां च तैलं दधिपयोन्वितम् ||१७६||\nसाधयित्वा भिषग्दद्यात् सर्ववातामयापहम् |\nलशुनस्वरसे सिद्धं तैलमेभिश्च वातनुत् ||१७७||\nतैलान्येतान्यृतुस्नातामङ्गनां पाययेत च |\nपीत्वाऽन्यतममेषां हि वन्ध्याऽपि जनयेत् सुतम् ||१७८||\nयच्च शीतज्वरे तैलमगुर्वाद्यमुदाहृतम् |\nअनेकशतशस्तच्च सिद्धं स्याद्वातरोगनुत् ||१७९||\nवक्ष्यन्ते यानि तैलानि वातशोणितकेऽपि च |\nतानि चानिलशान्त्यर्थं सिद्धिकामः प्रयोजयेत् ||१८०||",
+      "transliteration": "pr̥thak prasthōnmitaiḥ sārdhaṁ tailaprasthaṁ vipācayēt|\nplīhamūtragrahaśvāsakāsamārutarōganut ||175||\nētanmūlakatailākhyaṁ varṇāyurbalavardhanamiti\nmūlakatailamyavakōlakulatthānāṁ matsyānāṁśigrubilvayōḥ|\nrasēna mūlakānāṁ ca tailaṁ dadhipayōnvitam||176||\nsādhayitvā bhiṣagdadyāt sarvavātāmayāpaham|\nlaśunasvarasē siddhaṁ tailamēbhiśca vātanut||177||\ntailānyētānyr̥tusnātāmaṅganāṁ pāyayēta ca|\npītvā'nyatamamēṣāṁ hi vandhyā'pi janayēt sutam||178||\nyacca śītajvarē tailamagurvādyamudāhr̥tam|\nanēkaśataśastacca siddhaṁ syādvātarōganut||179||\nvakṣyantē yāni tailāni vātaśōṇitakē'pi ca|\ntāni cānilaśāntyarthaṁ siddhikāmaḥ prayōjayēt||180||",
+      "english": "Medicated oil is prepared by taking sesame oil and cooking it in the decoction of barley, kola, horse gram, fish, drumstick, bael, radish, curds and milk. This is curative of all vata disorders. The medicated oil prepared in the expressed juice of garlic and the drugs mentioned above, is curative of vata roga. These different oils may be given as potion to a woman who has just taken her purificatory bath on the cessation of menses. By taking any of this medicated oil as pana, even a sterile woman will become fertile.\nThe agurvadya oil, which has been described in the treatment of shita jwara, if processed again many hundred times, becomes curative of vata disorders. And the medicated oils, which will be described in the therapeutics of rheumatic conditions, may be prescribed for the alleviation of vāta disorders, by the physician desirous of success in treatment.",
+      "section": "Mulaka taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "181-182",
@@ -1026,9 +1116,10 @@
       "verse_end": 182,
       "verse_part": null,
       "sanskrit": "नास्ति तैलात् परं किञ्चिदौषधं मारुतापहम् |\nव्यवाय्युष्णगुरुस्नेहात् संस्काराद्वलवत्तरम् ||१८१||\nगणैर्वातहरैस्तस्माच्छतशोऽथं सहस्रशः |\nसिद्धं क्षिप्रतरं हन्ति सूक्ष्ममार्गस्थितान् गदान् ||१८२||",
-      "transliteration": "nAsti tailAt paraM ki~jcidauShadhaM mArutApaham |\nvyavAyyuShNaguruSnēhat saMskArAdvalavattaram ||181||\ngaNairvātaharaistasmAcchatasho~athaM sahasrashaH |\nsiddhaM kShiprataraM hanti sUkShmamArgasthitAn gadAn ||182||",
-      "english": "Being also capable of further intensification of potency, by being processed again for hundreds or thousands of times, taila very quickly cures the diseases which are located into even the minutest part of the body.",
-      "section": "Mulaka taila"
+      "transliteration": "nāsti tailāt paraṁ kiñcidauṣadhaṁ mārutāpaham|\nvyavāyyuṣṇagurusnēhāt saṁskārādvalavattaram||181||\ngaṇairvātaharaistasmācchataśō'tha sahasraśaḥ|\nsiddhaṁ kṣiprataraṁ hanti sūkṣmamārgasthitān gadān||182||",
+      "english": "There exists no medication superior to oil as a remedy for vata, due to its quality of extreme spreadability, hot in potency, heaviness, unctuousness and by virtue of becoming more powerful on being medicated with the vata curative group of drugs.\nBeing also capable of further intensification of potency, by being processed again for hundreds or thousands of times, taila very quickly cures the diseases which are located into even the minutest part of the body.",
+      "section": "Mulaka taila",
+      "verse_inferred": false
     },
     {
       "shloka_number": "183",
@@ -1037,8 +1128,9 @@
       "verse_part": null,
       "sanskrit": "क्रिया साधारणी सर्वा संसृष्टे चापि शस्यते |\nवाते पित्तादिभिः स्रोतःस्वावृतेषु विशेषतः ||१८३||",
       "transliteration": "kriyA sAdhAraNI sarvA saMsRuShTe cApi shasyate |\nvAte pittAdibhiH srotaHsvAvRuteShu visheShataH ||183||",
-      "english": "This general line of treatment is also recommended in conditions of association with morbidity of other humors, but especially when the body channels have been occluded by pitta and kapha in vata disorders.\nIn condition of occlusion of pitta, the physician should administer cold and hot lins of treatment in alternation. Here, ghee prepared of jeevaniya gana is recommended.",
-      "section": "Management of avrita vata conditions"
+      "english": "This general line of treatment is also recommended in conditions of association with morbidity of other humors, but especially when the body channels have been occluded by pitta and kapha in vata disorders.",
+      "section": "Management of avrita vata conditions",
+      "verse_inferred": false
     },
     {
       "shloka_number": "184-185",
@@ -1047,8 +1139,9 @@
       "verse_part": null,
       "sanskrit": "पित्तावृते विशेषेण शीतामुष्णां तथा क्रियाम् |\nव्यत्यासात् कारयेत् सर्पिर्जीवनीयं च शस्यते ||१८४||\nधन्वमांसं यवाः शालिर्यापनाः क्षीरबस्तयः |\nविरेकः क्षीरपानं च पञ्चमूलीबलाशृतम् ||१८५||",
       "transliteration": "pittAvRute visheSheNa shItAmuShNAM tathA kriyAm |\nvyatyAsAt kArayet sarpirjIvanIyaM ca shasyate ||184||\ndhanvamāṁsaM yavAH shAlirYāpana H kShIrabastayaH |\nvirekaH kShIrapāna M ca pa~jcamUlIbalAshRutam ||185||",
-      "english": "Diet which contains flesh of jaṇgala animals, barley and shali rice, yapana enema, milk enema, purgation, drinking of milk, decoction of panchamula and sida is also beneficial.",
-      "section": "Management of pittavrita vata"
+      "english": "In condition of occlusion of pitta, the physician should administer cold and hot lins of treatment in alternation. Here, ghee prepared of jeevaniya gana is recommended.\nDiet which contains flesh of jaṇgala animals, barley and shali rice, yapana enema, milk enema, purgation, drinking of milk, decoction of panchamula and sida is also beneficial.",
+      "section": "Management of pittavrita vata",
+      "verse_inferred": false
     },
     {
       "shloka_number": "186",
@@ -1057,8 +1150,20 @@
       "verse_part": null,
       "sanskrit": "मधुयष्टिबलातैलघृतक्षीरैश्च सेचनम् |\nपञ्चमूलकषायेण कुर्याद्वा शीतवारिणा ||१८६||",
       "transliteration": "madhuyaShTibalAtailaghRutakShIraishca secanam |\npa~jcamUlakaShAyeNa kuryAdvA shItavAriNA ||186||",
-      "english": "The patient should be given dharā with medicated oil or ghee or milk prepared with liquorice and sida, or with the decoction of panchamūla or with cold water.\nIn conditions of occlusion by kapha articles made of barley, the flesh of animals and birds of jangala area as diet is effective along with strong sudation, evacuative enema and emesis and purgation. Old ghee, sesame oil and mustard oil are also beneficial. [187-187 ½]",
-      "section": "Management of pittavrita vata"
+      "english": "The patient should be given dharā with medicated oil or ghee or milk prepared with liquorice and sida, or with the decoction of panchamūla or with cold water.",
+      "section": "Management of pittavrita vata",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "187",
+      "verse_start": 187,
+      "verse_end": 187,
+      "verse_part": null,
+      "sanskrit": "कफावृते यवान्नानि जाङ्गला मृगपक्षिणः |\nस्वेदास्तीक्ष्णा निरूहाश्च वमनं सविरेचनम् ||१८७||",
+      "transliteration": "kaphAvRute yavAnnAni jA~ggalA mRugapakShiNaH |\nsvedAstIkShNA nirUhAshca vamanaM savirēcanam ||187||",
+      "english": "In conditions of occlusion by kapha articles made of barley, the flesh of animals and birds of jangala area as diet is effective along with strong sudation, evacuative enema and emesis and purgation. Old ghee, sesame oil and mustard oil are also beneficial.",
+      "section": "Management of pittavrita vata",
+      "verse_inferred": false
     },
     {
       "shloka_number": "188",
@@ -1067,8 +1172,31 @@
       "verse_part": null,
       "sanskrit": "जीर्णं सर्पिस्तथा तैलं तिलसर्षपजं हितम् |\nसंसृष्टे कफपित्ताभ्यां पित्तमादौ विनिर्जयेत् ||१८८||",
       "transliteration": "jIrNaM sarpistathA tailaM tilasarShapajaM hitam |\nsaMsRuShTe kaphapittAbhyAM pittamAdau vinirjayet ||188||",
-      "english": "In the condition of occlusion by both kapha and pitta, pitta must be subdued first.\nOn finding that kapha is located in the stomach (amashaya), emesis should be given and if it is located in the colon (pakvashaya), the treatment of choice is purgation. If pitta has pervaded all over the body, again the same (purgation) should be given. [189-189 ½]\nAs kapha or pitta gets liquefied by sudation, and gets accumulated in the colon and the symptoms of pitta manifest, both of these should be eliminated by the use of enema. [190-190 ½]",
-      "section": "Management of pittavrita vata"
+      "english": "In the condition of occlusion by both kapha and pitta, pitta must be subdued first.",
+      "section": "Management of pittavrita vata",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "189",
+      "verse_start": 189,
+      "verse_end": 189,
+      "verse_part": null,
+      "sanskrit": "आमाशयगतं मत्वा कफं वमनमाचरेत् ||१८९||\n(इत्युक्तमावृते वाते पित्तादिभिर्यथायथम्) |१९९|",
+      "transliteration": "ĀmashayagataM matvA kaphaM vamanamAcaret ||189||\n(ityuktamAvRute vAte pittAdibhiryathAyatham) |199|",
+      "english": "On finding that kapha is located in the stomach (amashaya), emesis should be given and if it is located in the colon (pakvashaya), the treatment of choice is purgation. If pitta has pervaded all over the body, again the same (purgation) should be given.",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "190",
+      "verse_start": 190,
+      "verse_end": 190,
+      "verse_part": null,
+      "sanskrit": "पक्वाशये विरेकं तु पित्ते सर्वत्रगे तथा |\nस्वेदैर्विष्यन्दितः श्लेष्मा यदा पक्वाशये स्थितः ||१९०||",
+      "transliteration": "pakvAshaye virekaM tu pitte sarvatrage tathA |\nsvedairviShyanditaH shleShmA yadA pakvAshaye sthitaH ||190||",
+      "english": "As kapha or pitta gets liquefied by sudation, and gets accumulated in the colon and the symptoms of pitta manifest, both of these should be eliminated by the use of enema.",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
     },
     {
       "shloka_number": "191-192",
@@ -1077,8 +1205,31 @@
       "verse_part": null,
       "sanskrit": "पित्तं वा दर्शयेल्लिङ्गं बस्तिभिस्तौ विनिर्हरेत् |\nश्लेष्मणाऽनुगतं वातमुष्णैर्गोमूत्रसंयुतैः ||१९१||\nनिरूहैः पित्तसंसृष्टं निर्हरेत् क्षीरसंयुतैः |\nमधुरौषधसिद्धैश्च तैलैस्तमनुवासयेत् ||१९२||",
       "transliteration": "pittaM vA darshayelli~ggaM bastibhistau vinirharet |\nshleShmaNA~anugataM vātamuShNairgomūtrasaMyutaiH ||191||\nnirUhaiH pittasaMsRuShTaM nirharet kShIrasaMyutaiH |\nmadhurauShadhasiddhaishca tailaistamanuvAsayet ||192||",
-      "english": "If vata is associated with kapha, it should be eliminated by warm evacuative enema mixed with cow's urine. If vata is associated with pitta, it should be eliminated by evacuative enema mixed with milk. Then the patient should be given unctuous enema prepared with the madhura rasa group of drugs.\nIn condition of vata located in the head and associated with kapha, inhalation and nasal medication should be given. [192 ½]\nIf after the elimination of pitta and kapha, there remains a residual morbidity of vata in the channels of the chest region, the treatment indicated in absolute vata should be given. [193- 193 ½]",
-      "section": "Management of various condition of vata located in other sites"
+      "english": "If vata is associated with kapha, it should be eliminated by warm evacuative enema mixed with cow's urine. If vata is associated with pitta, it should be eliminated by evacuative enema mixed with milk. Then the patient should be given unctuous enema prepared with the madhura rasa group of drugs.",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "192",
+      "verse_start": 192,
+      "verse_end": 192,
+      "verse_part": null,
+      "sanskrit": "",
+      "transliteration": "",
+      "english": "In condition of vata located in the head and associated with kapha, inhalation and nasal medication should be given.",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "193",
+      "verse_start": 193,
+      "verse_end": 193,
+      "verse_part": null,
+      "sanskrit": "शिरोगते तु सकफे धूमनस्यादि कारयेत् |\nहृते पित्ते कफे यः स्यादुरःस्रोतोऽनुगोऽनिलः ||१९३||",
+      "transliteration": "shirōgate tu sakaphe dhUmanasyAdi kArayet |\nhRute pitte kaphe yaH syAduraHsroto~anugo~anilaH ||193||",
+      "english": "If after the elimination of pitta and kapha, there remains a residual morbidity of vata in the channels of the chest region, the treatment indicated in absolute vata should be given.",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
     },
     {
       "shloka_number": "194",
@@ -1087,8 +1238,20 @@
       "verse_part": null,
       "sanskrit": "सशेषः स्यात् क्रिया तत्र कार्या केवलवातिकी |\nशोणितेनावृते कुर्याद्वातशोणितकीं क्रियाम् ||१९४||",
       "transliteration": "sasheShaH syAt kriyA tatra kAryA kevalavAtikI |\nshoNitenAvRute kuryAdvātashoNitakIM kriyAm ||194||",
-      "english": "If vata is occluded by blood, the line of treatment should be the same as indicated in vatashonita.\nIn ama vata, treatment curative of prameha, vata and meda, should be given. [194 ½]",
-      "section": "Management of various condition of vata located in other sites"
+      "english": "If vata is occluded by blood, the line of treatment should be the same as indicated in vatashonita.",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "194",
+      "verse_start": 194,
+      "verse_end": 194,
+      "verse_part": null,
+      "sanskrit": "",
+      "transliteration": "",
+      "english": "In ama vata, treatment curative of prameha, vata and meda, should be given.",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
     },
     {
       "shloka_number": "195",
@@ -1097,8 +1260,20 @@
       "verse_part": null,
       "sanskrit": "प्रमेहवातमेदोघ्नीमामवाते प्रयोजयेत् |\nस्वेदाभ्यङ्गरसक्षीरस्नेहा मांसावृते हिताः ||१९५||",
       "transliteration": "pramehavātamedoghnImAmavAte prayojayet |\nsvedAbhya~ggarasakShIraSnēha māṁsavRute hitAH ||195||",
-      "english": "If vata is occluded by the flesh, than sudation, massage, meat juices, milk and unctuous medications are recommended.\nIf vata is occluded by the osseous tissue or the marrow, mahasneha should be given. If occluded in the semen, the treatment has already been described. [195 ½]",
-      "section": "Management of various condition of vata located in other sites"
+      "english": "If vata is occluded by the flesh, than sudation, massage, meat juices, milk and unctuous medications are recommended.",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "195",
+      "verse_start": 195,
+      "verse_end": 195,
+      "verse_part": null,
+      "sanskrit": "",
+      "transliteration": "",
+      "english": "If vata is occluded by the osseous tissue or the marrow, mahasneha should be given. If occluded in the semen, the treatment has already been described.",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
     },
     {
       "shloka_number": "196",
@@ -1108,7 +1283,8 @@
       "sanskrit": "महास्नेहोऽस्थिमज्जस्थे पूर्ववद्रेतसाऽऽवृते |\nअन्नावृते तदुल्लेखः पाचनं दीपनं लघु ||१९६||",
       "transliteration": "mahAsneho~asthimajjasthe pUrvavadretasA~a~avRute |\nannAvRute tadullekhaH pācanaM dIpanaM laghu ||196||",
       "english": "If vata is occluded by food, then emesis, digestives, carminatives and light diet are recommended.",
-      "section": "Management of various condition of vata located in other sites"
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
     },
     {
       "shloka_number": "197",
@@ -1118,7 +1294,8 @@
       "sanskrit": "मूत्रलानि तु मूत्रेण स्वेदाः सोत्तरबस्तयः |\nशकृता तैलमैरण्डं स्निग्धोदावर्तवत्क्रिया ||१९७||",
       "transliteration": "mūtralAni tu mUtreNa svedAH sottarabastayaH |\nshakRutA tailamairaNDaM snigdhodAvartavatkriyA ||197||",
       "english": "If occluded by urine, diuretics, sudation and trans-urethral enema are recommended. If vata is occluded by fecal matter, the remedies are castor oil and unctuous therapy as indicated in udavarta.",
-      "section": "Management of various condition of vata located in other sites"
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
     },
     {
       "shloka_number": "198",
@@ -1127,8 +1304,31 @@
       "verse_part": null,
       "sanskrit": "स्वस्थानस्थो बली दोषः प्राक् तं स्वैरौषधैर्जयेत् |\nवमनैर्वा विरेकैर्वा बस्तिभिः शमनेन वा ||१९८||",
       "transliteration": "svasthānastho balI dōṣaH prAk taM svairauShadhairjayet |\nvamanairvA virekairvA bastibhiH shamanena vA ||198||",
-      "english": "A morbid humor, while in its natural habitat, and when more powerful; it should be first subdued by its own suitable medications such as emesis, purgation, enema or sudation.\nThus has been described the treatment of conditions of occlusion of vata by pitta, etc. [198 ½]\nOh Sinless Dear! I shall next describe the mutual obstruction between the five types of vata in detailed and concised manner. [199-199 ½]",
-      "section": "Management of various condition of vata located in other sites"
+      "english": "A morbid humor, while in its natural habitat, and when more powerful; it should be first subdued by its own suitable medications such as emesis, purgation, enema or sudation.",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "198",
+      "verse_start": 198,
+      "verse_end": 198,
+      "verse_part": null,
+      "sanskrit": "",
+      "transliteration": "",
+      "english": "Thus has been described the treatment of conditions of occlusion of vata by pitta, etc.",
+      "section": "Management of various condition of vata located in other sites",
+      "verse_inferred": false
+    },
+    {
+      "shloka_number": "199",
+      "verse_start": 199,
+      "verse_end": 199,
+      "verse_part": null,
+      "sanskrit": "मारुतानां हि पञ्चानामन्योन्यावरणे शृणु ||१९९||\nशूलं चामाशये तत्र दीपनं सर्पिरिष्यते |२०६|",
+      "transliteration": "mArutAnAM hi pa~jcAnAmanyonyĀvaranae shRuNu ||199||\nshUlaM cAmAshaye tatra dIpanaM sarpiriShyate |206|",
+      "english": "Oh Sinless Dear! I shall next describe the mutual obstruction between the five types of vata in detailed and concised manner.",
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "200",
@@ -1138,7 +1338,8 @@
       "sanskrit": "लिङ्गं व्याससमासाभ्यामुच्यमानं मयाऽनघ! |\nप्राणो वृणोत्युदानादीन् प्राणं वृण्वन्ति तेऽपि च ||२००||",
       "transliteration": "li~ggaM vyAsasamAsAbhyAmucyamAnaM mayA~anagha! |\nprānao vRuNotyudānadIn prānaM vRuNvanti te~api ca ||200||",
       "english": "The prana vata occludes the udana and other types of vata while they too may occlude the prana.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "201",
@@ -1147,8 +1348,9 @@
       "verse_part": null,
       "sanskrit": "उदानाद्यास्तथाऽन्योन्यं सर्व एव यथाक्रमम् |\nविंशतिर्वरणान्येतान्युल्बणानां परस्परम् ||२०१||",
       "transliteration": "udānadyAstathA~anyonyaM sarva eva yathAkramam |\nviMśaṭīrvaraNAnyetAnyulbaNAnAM parasparam ||201||",
-      "english": "Udana and all other types of vāta may occlude one another in the same manner. There occur twenty conditions of occlusion caused by mutual obstruction of these five types of provoked vata. These should be properly debated.\nOn observing the loss of function of all the sense organs, and loss of memory and strength, it should be diagnosed as the condition of the occlusion of vyana by prana.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "english": "Udana and all other types of vāta may occlude one another in the same manner. There occur twenty conditions of occlusion caused by mutual obstruction of these five types of provoked vata. These should be properly debated.",
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "202",
@@ -1157,8 +1359,9 @@
       "verse_part": null,
       "sanskrit": "मारुतानां हि पञ्चानां तानि सम्यक् प्रतर्कयेत् |\nसर्वेन्द्रियाणां शून्यत्वं ज्ञात्वा स्मृतिबलक्षयम् ||२०२||",
       "transliteration": "mArutAnAM hi pa~jcAnAM tAni samyak pratarkayet |\nsarvendriyANAM shUnyatvaM j~jAtvA smRutibalakṣayam ||202||",
-      "english": "Here the therapeutic approaches above the supra-clavicular region of the body are to be done.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "english": "On observing the loss of function of all the sense organs, and loss of memory and strength, it should be diagnosed as the condition of the occlusion of vyana by prana.\nHere the therapeutic approaches above the supra-clavicular region of the body are to be done.",
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "203",
@@ -1168,7 +1371,8 @@
       "sanskrit": "व्याने प्राणावृते लिङ्गं कर्म तत्रोर्ध्वजत्रुकम् |\nस्वेदोऽत्यर्थं लोमहर्षस्त्वग्दोषः सुप्तगात्रता ||२०३||",
       "transliteration": "vyānae prānavRute li~ggaM karma tatrordhvajatrukam |\nsvedo~atyarthaM lomaharShastvag dōṣaH suptagAtratA ||203||",
       "english": "When prana gets occluded by vyana excessive perspiration, horripilation, skin diseases, and numbness of limbs is manifested. The treatment is purgation combined with unctuous articles.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "204",
@@ -1178,7 +1382,8 @@
       "sanskrit": "प्राणे व्यानावृते तत्र स्नेहयुक्तं विरेचनम् |\nप्राणावृते समाने स्युर्जडगद्गदमूकताः ||२०४||",
       "transliteration": "prānae vyānavRute tatra SnēhayuktaM virēcanam |\nprānavRute Samānae syurjaDagadgadamUkatAH ||204||",
       "english": "In condition of occlusion of samana by prana, the speech will be scanty, slurred or even muteness can occur. All the four modes of unctuous therapy along with yapana enema are recommended as treatment.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "205",
@@ -1187,18 +1392,20 @@
       "verse_part": null,
       "sanskrit": "चतुष्प्रयोगाः शस्यन्ते स्नेहास्तत्र सयापनाः |\nसमानेनावृतेऽपाने ग्रहणीपार्श्वहृद्गदाः ||२०५||",
       "transliteration": "catuShprayogAH shasyante Snēhastatra saYāpana H |\nSamānaenAvRute~apānae grahaNIpArshvahRudgadAH ||205||",
-      "english": "In condition of occlusion of apana by samana, grahani, pain in parshva, heart diseases and colicky pain of the stomach manifest where treatment indicated is the ghee medicated with digestive stimulants.\nIn conditions of occlusion of udana by prana, there is neck rigidity, coryza, impediment to inspiration and expiration, cardiac disorders and dryness of the mouth.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "english": "In condition of occlusion of apana by samana, grahani, pain in parshva, heart diseases and colicky pain of the stomach manifest where treatment indicated is the ghee medicated with digestive stimulants.",
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "206-207",
       "verse_start": 206,
       "verse_end": 207,
       "verse_part": null,
-      "sanskrit": "शिरोग्रहः प्रतिश्यायो निःश्वासोच्छ्वाससङ्ग्रहः ||२०६||\nहृद्रोगो मुखशोषश्चाप्युदाने प्राणसंवृते |\nतत्रोर्ध्वभागिकं कर्म कार्यमाश्वासनं तथा ||२०७||",
-      "transliteration": "shirograhaH pratishyAyo niHshvAsocchvAsasa~ggrahaH ||206||\nhRudrogo mukhashoShashcApyudānae prānasaMvRute |\ntatrordhvabhAgikaM karma kAryamAshvAsanaM tathA ||207||",
-      "english": "Here the treatment is as indicated in diseases of the parts above the supra-clavicular region and consolation.\nIn condition of occlusion of prana by udana, there will be loss of function, vital essence, strength and complexion or it may even lead to death.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "sanskrit": "शिरोग्रहः प्रतिश्यायो निःश्वासोच्छ्वाससङ्ग्रहः ||२०६||\nहृद्रोगो मुखशोषश्चाप्युदाने प्राणसंवृते |\nतत्रोर्ध्वभागिकं कर्म कार्यमाश्वासनं तथा ||२०७||\nसलिङ्गभेषजं सम्यग्बुधानां बुद्धिवृद्धये |२१७|",
+      "transliteration": "shirograhaH pratishyAyo niHshvAsocchvAsasa~ggrahaH ||206||\nhRudrogo mukhashoShashcApyudānae prānasaMvRute |\ntatrordhvabhAgikaM karma kAryamAshvAsanaM tathA ||207||\nsali~ggabheShajaM samyagbudhAnAM buddhivRuddhaye |217|",
+      "english": "In conditions of occlusion of udana by prana, there is neck rigidity, coryza, impediment to inspiration and expiration, cardiac disorders and dryness of the mouth.\nHere the treatment is as indicated in diseases of the parts above the supra-clavicular region and consolation.",
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "208",
@@ -1207,8 +1414,9 @@
       "verse_part": null,
       "sanskrit": "कर्मौजोबलवर्णानां नाशो मृत्युरथापि वा |\nउदानेनावृते प्राणे तं शनैः शीतवारिणा ||२०८||",
       "transliteration": "karmaujobalavarNAnAM nAsho mRutyurathApi vA |\nudānaenAvRute prānae taM shanaiH shItavAriNA ||208||",
-      "english": "This condition should be treated by gradual pouring with cold water and comforting measures in such a way that the patient may be restored to health.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "english": "In condition of occlusion of prana by udana, there will be loss of function, vital essence, strength and complexion or it may even lead to death.\nThis condition should be treated by gradual pouring with cold water and comforting measures in such a way that the patient may be restored to health.",
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "209",
@@ -1218,7 +1426,8 @@
       "sanskrit": "सिञ्चेदाश्वासयेच्चैनं सुखं चैवोपपादयेत् |\nउर्ध्वगेनावृतेऽपाने छर्दिश्वासादयो गदाः ||२०९||",
       "transliteration": "si~jcedAshvAsayeccainaM sukhaM caivopapAdayet |\nurdhvagenAvRute~apānae chardishvAsAdayo gadAH ||209||",
       "english": "In condition of the occlusion of apana by udana, there will be vomiting, dyspnea, and similar other disorders. The treatment is enema and similar measures, and diet inducing vata anulomana.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "210",
@@ -1228,7 +1437,8 @@
       "sanskrit": "स्युर्वाते तत्र बस्त्यादि भोज्यं चैवानुलोमनम् |\nमोहोऽल्पोऽग्निरतीसार ऊर्ध्वगेऽपानसंवृते ||२१०||",
       "transliteration": "syurvAte tatra bastyAdi bhojyaM caivAnulomanam |\nmoho~alpo~agnira'tīsāra Urdhvage~apāna saMvRute ||210||",
       "english": "In condition of the occlusion of udana by apana, there occur stupor, reduced digestive mechanism and diarrhea. The treatment measures are emesis and diet that is digestive, stimulant and grahi.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "211",
@@ -1238,7 +1448,8 @@
       "sanskrit": "वाते स्याद्वमनं तत्र दीपनं ग्राहि चाशनम् |\nवम्याध्मानमुदावर्तगुल्मार्तिपरिकर्तिकाः ||२११||",
       "transliteration": "vAte syAdvamanaM tatra dIpanaM grAhi cAshanam |\nvamyAdhmAnamudAvartagulmArtiparikartikAH ||211||",
       "english": "In condition of occlusion of apana by vyana, there occur the symptoms of vomiting, distension of abdomen, udavarta, gulma, colic and griping pain. This condition should be treated by anulomana by means of unctuous medications.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "212",
@@ -1248,7 +1459,8 @@
       "sanskrit": "लिङ्गं व्यानावृतेऽपाने तं स्निग्धैरनुलोमयेत् |\nअपानेनावृते व्याने भवेद्विण्मूत्ररेतसाम् ||२१२||",
       "transliteration": "li~ggaM vyānavRute~apānae taM snigdhairanulomayet |\napānaenAvRute vyānae bhavedviNmūtraretasAm ||212||",
       "english": "In condition of occlusion of vyana by apana, there occurs excessive discharge of feces, urine and semen. Here the treatment indicated is sangrahana therapy.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "213",
@@ -1258,7 +1470,8 @@
       "sanskrit": "अतिप्रवृत्तिस्तत्रापि सर्वं सङ्ग्रहणं मतम् |\nमूर्च्छा तन्द्रा प्रलापोऽङ्गसादोऽग्न्योजोबलक्षयः ||२१३||",
       "transliteration": "atipravRuttistatrApi sarvaM sa~ggrahaNaM matam |\nmUrcchA tandrA pralApo~a~ggasAdo~agnyojobalakṣayaH ||213||",
       "english": "In condition of occlusion of vyana by samana, there occurs fainting, stupor, garrulousness, asthenia of the limbs, reduced digestive mechanism, vital essence and strength. Exercise and light diet are indicated as treatment for this condition.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "214",
@@ -1268,7 +1481,8 @@
       "sanskrit": "समानेनावृते व्याने व्यायामो लघुभोजनम् |\nस्तब्धताऽल्पाग्निताऽस्वेदश्चेष्टाहानिर्निमीलनम् ||२१४||",
       "transliteration": "SamānaenAvRute vyānae vyAyAmo laghubhojanam |\nstabdhatA~alpAgnitA~asvedashceShTAhAnirnimIlanam ||214||",
       "english": "In condition of occlusion of vyana by udana, there occurs rigidity, decreased gastro-intestinal enzymes activity, anhidrosis, and loss of movement and absence of winking. The treatment is wholesome, measured and light diet.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "215",
@@ -1278,7 +1492,8 @@
       "sanskrit": "उदानेनावृते व्याने तत्र पथ्यं मितं लघु |\nपञ्चान्योन्यावृतानेवं वातान् बुध्येत लक्षणैः ||२१५||",
       "transliteration": "udānaenAvRute vyānae tatra pathyaM mitaM laghu |\npa~jcAnyonyAvRutAnevaM vātan budhyeta lakShaNaiH ||215||",
       "english": "By the symptoms one should diagnose the condition of mutual occlusion of these five types of vata, and it has been laid down that there will occurs either the increase or decrease of its functions as the particular type of vata is affected.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "216",
@@ -1288,37 +1503,41 @@
       "sanskrit": "एषां स्वकर्मणां हानिर्वृद्धिर्वाऽऽवरणे मता |\nयथास्थूलं समुद्दिष्टमेतदावरणेऽष्टकम् ||२१६||",
       "transliteration": "eShAM svakarmaNAM hAnirvRuddhirvA~a~āvaranae matA |\nyathAsthUlaM samuddiShTametadĀvaranae~aShTakam ||216||",
       "english": "Thus have been described in general this eight conditions of mutual occlusion along with their symptoms and treatment, in order to aid the understanding of intelligent physicians.",
-      "section": "Mutual occlusions by types of vata and their management"
+      "section": "Mutual occlusions by types of vata and their management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "217-218",
       "verse_start": 217,
       "verse_end": 218,
       "verse_part": null,
-      "sanskrit": "स्थानान्यवेक्ष्य वातानां वृद्धिं हानिं च कर्मणाम् ||२१७||\nद्वादशावरणान्यन्यान्यभिलक्ष्य भिषग्जितम् |\nकुर्यादभ्यञ्जनस्नेहपानबस्त्यादि सर्वशः ||२१८||",
-      "transliteration": "sthānanyavekShya vātanAM vRuddhiM hAniM ca karmaNAm ||217||\ndvAdashĀvarananyanyAnyabhilakShya bhiShagjitam |\nkuryAdabhya~jjanaSnēhapāna bastyAdi sarvashaH ||218||",
-      "english": "On investigating the habitat of each type of vata, as well as the signs of increase or decrease of its functions, the physician should diagnose the remaining twelve conditions of mutual occlusions and should treat them by means of external application, unctuous internal administration, enema and all other procedures, or he may be alternatively given cold and hot measures.\nThe udana should be regulated upwards and the apana downwards. The samana should be alleviated and the vyana should be treated by all the three methods. Even more carefully than the other four types of vata, the prana should be maintained, because life depends on the proper maintenance of it in its habitat.",
-      "section": "General guidelines for management"
+      "sanskrit": "स्थानान्यवेक्ष्य वातानां वृद्धिं हानिं च कर्मणाम् ||२१७||\nद्वादशावरणान्यन्यान्यभिलक्ष्य भिषग्जितम् |\nकुर्यादभ्यञ्जनस्नेहपानबस्त्यादि सर्वशः ||२१८||\nक्रममुष्णमनुष्णं वा व्यत्यासादवचारयेत् |२१९|",
+      "transliteration": "sthānanyavekShya vātanAM vRuddhiM hAniM ca karmaNAm ||217||\ndvAdashĀvarananyanyAnyabhilakShya bhiShagjitam |\nkuryAdabhya~jjanaSnēhapāna bastyAdi sarvashaH ||218||\nkramamuShNamanuShNaM vA vyatyAsAdavacArayet |219|",
+      "english": "On investigating the habitat of each type of vata, as well as the signs of increase or decrease of its functions, the physician should diagnose the remaining twelve conditions of mutual occlusions and should treat them by means of external application, unctuous internal administration, enema and all other procedures, or he may be alternatively given cold and hot measures.",
+      "section": "General guidelines for management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "219-220",
       "verse_start": 219,
       "verse_end": 220,
       "verse_part": null,
-      "sanskrit": "उदानं योजयेदूर्ध्वमपानं चानुलोमयेत् ||२१९||\nसमानं शमयेच्चैव त्रिधा व्यानं तु योजयेत् |\nप्राणो रक्ष्यश्चतुर्भ्योऽपि स्थाने ह्यस्य स्थितिर्ध्रुवा ||२२०||",
-      "transliteration": "udānaM yojayedUrdhvamapāna M cAnulomayet ||219||\nsamānaM shamayeccaiva tridhA vyānaM tu yojayet |\nprānao rakShyashcaturbhyo~api sthAne hyasya sthitirdhruvA ||220||",
-      "english": "Thus the physician should regulate and establish types of vata in their normal habitats, which have been occluded and misdirected.",
-      "section": "Specific principles of management"
+      "sanskrit": "उदानं योजयेदूर्ध्वमपानं चानुलोमयेत् ||२१९||\nसमानं शमयेच्चैव त्रिधा व्यानं तु योजयेत् |\nप्राणो रक्ष्यश्चतुर्भ्योऽपि स्थाने ह्यस्य स्थितिर्ध्रुवा ||२२०||\nस्वं स्थानं गमयेदेवं वृतानेतान् विमार्गगान् |२२१|",
+      "transliteration": "udānaM yojayedUrdhvamapāna M cAnulomayet ||219||\nsamānaM shamayeccaiva tridhA vyānaM tu yojayet |\nprānao rakShyashcaturbhyo~api sthAne hyasya sthitirdhruvA ||220||\nsvaM sthānaM gamayedevaM vRutAnetAn vimArgagAn |221|",
+      "english": "The udana should be regulated upwards and the apana downwards. The samana should be alleviated and the vyana should be treated by all the three methods. Even more carefully than the other four types of vata, the prana should be maintained, because life depends on the proper maintenance of it in its habitat.\nThus the physician should regulate and establish types of vata in their normal habitats, which have been occluded and misdirected.",
+      "section": "Specific principles of management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "221",
       "verse_start": 221,
       "verse_end": 221,
       "verse_part": null,
-      "sanskrit": "मूर्च्छा दाहो भ्रमः शूलं विदाहः शीतकामिता ||२२१||",
-      "transliteration": "mUrcchA dAho bhramaH shUlaM vidAhaH shItakAmitA ||221||",
+      "sanskrit": "मूर्च्छा दाहो भ्रमः शूलं विदाहः शीतकामिता ||२२१||\nश्लेष्मणा संवृतेऽपाने कफमेहस्य चागमः |२३१|",
+      "transliteration": "mUrcchA dAho bhramaH shUlaM vidAhaH shItakAmitA ||221||\nshleShmaNA saMvRute~apānae kaphamehasya cAgamaH |231|",
       "english": "In occlusion of prana by pitta fainting, giddiness, colic, burning sensation, craving for cold things and vomiting of acidic gastric material are seen as symptoms.",
-      "section": "Types of vata occluded by dosha"
+      "section": "Types of vata occluded by dosha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "222",
@@ -1328,7 +1547,8 @@
       "sanskrit": "छर्दनं च विदग्धस्य प्राणे पित्तसमावृते |\nष्ठीवनं क्षवथूद्गारनिःश्वासोच्छ्वाससङ्ग्रहः ||२२२||",
       "transliteration": "chardanaM ca vidagdhasya prānae pittasamAvRute |\nShThIvanaM kṣavathūdgAraniHshvAsocchvAsasa~ggrahaH ||222||",
       "english": "In occlusion of prana by kapha, there occur symptoms such as frequent spitting, sneezing, eructation, impediment to the inspiration and expiration, anorexia and vomiting.",
-      "section": "Types of vata occluded by dosha"
+      "section": "Types of vata occluded by dosha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "223",
@@ -1338,7 +1558,8 @@
       "sanskrit": "प्राणे कफावृते रूपाण्यरुचिश्छर्दिरेव च |\nमूर्च्छाद्यानि च रूपाणि दाहो नाभ्युरसः क्लमः ||२२३||",
       "transliteration": "prānae kaphAvRute rUpANyarucishchardireva ca |\nmUrcchAdyAni ca rUpANi dAho nAbhyurasaH klamaH ||223||",
       "english": "In condition of occlusion of udana by pitta, there occur symptoms such as fainting etc and burning in the umbilical region and chest, exhaustion, loss of vital essence and asthenia.",
-      "section": "Types of vata occluded by dosha"
+      "section": "Types of vata occluded by dosha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "224",
@@ -1348,7 +1569,8 @@
       "sanskrit": "ओजोभ्रंशश्च सादश्चाप्युदाने पित्तसंवृते |\nआवृते श्लेष्मणोदाने वैवर्ण्यं वाक्स्वरग्रहः ||२२४||",
       "transliteration": "ojobhraMshashca sAdashcApyudānae pittasaMvRute |\nAvRute shleShmaNodAne vaivarNyaM vAksvaragrahaH ||224||",
       "english": "In occlusion of udana by kapha, there occur discolorations, aphasia and dysarthria, debility, heaviness of the body and anorexia.",
-      "section": "Types of vata occluded by dosha"
+      "section": "Types of vata occluded by dosha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "225",
@@ -1358,7 +1580,8 @@
       "sanskrit": "दौर्बल्यं गुरुगात्रत्वमरुचिश्चोपजायते |\nअतिस्वेदस्तृषा दाहो मूर्च्छा चारुचिरेव च ||२२५||",
       "transliteration": "daurbalyaM gurugAtratvamarucishcopajAyate |\natisvedastRuShA dAho mUrcchA cArucireva ca ||225||",
       "english": "In condition of occlusion of samana by pitta, there occur hyperhidrosis, thirst, burning, fainting, anorexia, derangement of appetite and decreased gastro-intestinal enzyme activity.",
-      "section": "Types of vata occluded by dosha"
+      "section": "Types of vata occluded by dosha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "226",
@@ -1368,7 +1591,8 @@
       "sanskrit": "पित्तावृते समाने स्यादुपघातस्तथोष्मणः |\nअस्वेदो वह्निमान्द्यं च लोमहर्षस्तथैव च ||२२६||",
       "transliteration": "pittAvRute Samānae syAdupaghAtastathoShmaNaH |\nasvedo vahnimAndyaM ca lomaharShastathaiva ca ||226||",
       "english": "In condition of occlusion of the samana by kapha, there occur anhidrosis, reduced gastro-intestinal enzyme activity, horripilation and excessive coldness of the limbs.",
-      "section": "Types of vata occluded by dosha"
+      "section": "Types of vata occluded by dosha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "227",
@@ -1378,7 +1602,8 @@
       "sanskrit": "कफावृते समाने स्याद्गात्राणां चातिशीतता |\nव्याने पित्तावृते तु स्याद्दाहः सर्वाङ्गगः क्लमः ||२२७||",
       "transliteration": "kaphAvRute Samānae syAdgAtrANAM cAtishItatA |\nvyānae pittAvRute tu syAddAhaH sarvA~ggagaH klamaH ||227||",
       "english": "In condition of occlusion of vyana by pitta, there occur burning all over the body, exhaustion, chorea or poverty of movements accompanied with temperature and pain.",
-      "section": "Types of vata occluded by dosha"
+      "section": "Types of vata occluded by dosha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "228",
@@ -1388,7 +1613,8 @@
       "sanskrit": "गात्रविक्षेपसङ्गश्च ससन्तापः सवेदनः |\nगुरुता सर्वगात्राणां सर्वसन्ध्यस्थिजा रुजः ||२२८||",
       "transliteration": "gAtravikShepasa~ggashca sasantApaH savedanaH |\ngurutA sarvagAtrANAM sarvasandhyasthijA rujaH ||228||",
       "english": "In condition of occlusion of vyana by kapha, there occur symptoms such as heaviness of the limbs, pain in all the bones and joints, and impaired gait.",
-      "section": "Types of vata occluded by dosha"
+      "section": "Types of vata occluded by dosha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "229",
@@ -1398,7 +1624,8 @@
       "sanskrit": "व्याने कफावृते लिङ्गं गतिसङ्गस्तथाऽधिकः |\nहारिद्रमूत्रवर्चस्त्वं तापश्च गुदमेढ्रयोः ||२२९||",
       "transliteration": "vyānae kaphAvRute li~ggaM gatisa~ggastathA~adhikaH |\nhAridramūtravarcastvaM tApashca gudameDhrayoH ||229||",
       "english": "In condition of occlusion of apana by pitta, there occur symptoms such as yellowish discoloration of urine and feces, sensation of heat in the rectum and penis and excessive flow of the menses.",
-      "section": "Types of vata occluded by dosha"
+      "section": "Types of vata occluded by dosha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "230",
@@ -1408,17 +1635,19 @@
       "sanskrit": "लिङ्गं पित्तावृतेऽपाने रजसश्चातिवर्तनम् |\nभिन्नामश्लेष्मसंसृष्टगुरुवर्चःप्रवर्तनम् ||२३०||",
       "transliteration": "li~ggaM pittAvRute~apānae rajasashcAtivartanam |\nbhinnAmashleShmasaMsRuShTaguruvarcaHpravartanam ||230||",
       "english": "In condition of occlusion of apana by kapha, there occur stools that are loose, heavy and mixed with undigested matter and mucus and kapha dominated prameha.",
-      "section": "Types of vata occluded by dosha"
+      "section": "Types of vata occluded by dosha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "231",
       "verse_start": 231,
       "verse_end": 231,
       "verse_part": null,
-      "sanskrit": "लक्षणानां तु मिश्रत्वं पित्तस्य च कफस्य च ||२३१||",
-      "transliteration": "upēkṣaṇādasādhyāḥ syurathavā durupakramāḥ |236|\nlakṣaṇānāṁ tu miśratvaṁ pittasya ca kaphasya ca||231||",
+      "sanskrit": "लक्षणानां तु मिश्रत्वं पित्तस्य च कफस्य च ||२३१||\nउपेक्षणादसाध्याः स्युरथवा दुरुपक्रमाः |२३६|",
+      "transliteration": "upēkṣaṇādasādhyāḥ syurathavā durupakramāḥ |236|\nlakṣaṇānāṁ tu miśratvaṁ pittasya ca kaphasya ca||231||\nupēkṣaṇādasādhyāḥ syurathavā durupakramāḥ |236|",
       "english": "On observing the mixed symptoms of pitta and kapha, the learned physician should diagnose it as a condition of combined occlusion.",
-      "section": "Guidelines for diagnosis of conditions"
+      "section": "Guidelines for diagnosis of conditions",
+      "verse_inferred": false
     },
     {
       "shloka_number": "232",
@@ -1428,7 +1657,8 @@
       "sanskrit": "उपलक्ष्य भिषग्विद्वान् मिश्रमावरणं वदेत् |\nयद्यस्य वायोर्निर्दिष्टं स्थानं तत्रेतरौ स्थितौ ||२३२||",
       "transliteration": "upalakṣya bhiṣagvidvān miśramāvaraṇaṁ vadēt|\nyadyasya vāyōrnirdiṣṭaṁ sthānaṁ tatrētarau sthitau||232||",
       "english": "If the two other dosha get located in the places described as the habitat of vata, they manifest various symptoms of disorders characteristic to each of them.",
-      "section": "Guidelines for diagnosis of conditions"
+      "section": "Guidelines for diagnosis of conditions",
+      "verse_inferred": false
     },
     {
       "shloka_number": "233-234",
@@ -1438,7 +1668,8 @@
       "sanskrit": "दोषौ बहुविधान् व्याधीन् दर्शयेतां यथानिजान् |\nआवृतं श्लेष्मपित्ताभ्यां प्राणं चोदानमेव च ||२३३||\nगरीयस्त्वेन पश्यन्ति भिषजः शास्त्रचक्षुषः |\nविशेषाज्जीवितं प्राणे उदाने संश्रितं बलम् ||२३४||",
       "transliteration": "dōṣau bahuvidhān vyādhīn darśayētāṁ yathānijān|\nāvr̥taṁ ślēṣmapittābhyāṁ prāṇaṁ cōdānamēva ca||233||\ngarīyastvēna paśyanti bhiṣajaḥ śāstracakṣuṣaḥ|\nviśēṣājjīvitaṁ prāṇē udānē saṁśritaṁ balam||234||",
       "english": "Medical authorities regard, as most serious, the condition of occlusion of prana or udana by kapha and pitta combined, because life is particularly dependent on prana, and strength on udana; and occlusion of them, will result in loss of life and vitality.",
-      "section": "Guidelines for diagnosis of conditions"
+      "section": "Guidelines for diagnosis of conditions",
+      "verse_inferred": false
     },
     {
       "shloka_number": "235",
@@ -1448,7 +1679,8 @@
       "sanskrit": "स्यात्तयोः पीडनाद्धानिरायुषश्च बलस्य च |\nसर्वेऽप्येतेऽपरिज्ञाताः परिसंवत्सरास्तथा ||२३५||",
       "transliteration": "syāttayōḥ pīḍanāddhānirāyuṣaśca balasya ca|\nsarvē'pyētē'parijñātāḥ parisaṁvatsarāstathā||235||",
       "english": "If all these conditions are either undiagnosed or neglected for longer than a year, they become either incurable or extreme difficult to cure.",
-      "section": "Guidelines for diagnosis of conditions"
+      "section": "Guidelines for diagnosis of conditions",
+      "verse_inferred": false
     },
     {
       "shloka_number": "236",
@@ -1458,7 +1690,8 @@
       "sanskrit": "हृद्रोगो विद्रधिः प्लीहा गुल्मोऽतीसार एव च ||२३६||",
       "transliteration": "hRudrogo vidradhiH plIhA gulmo~a'tīsāra eva ca ||236||",
       "english": "As a result of neglecting these conditions of occlusions, there occur complications such as cardiac disorders, abscesses, splenic disorders, gulma and diarrhea.",
-      "section": "Complications and management"
+      "section": "Complications and management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "237",
@@ -1468,7 +1701,8 @@
       "sanskrit": "भवन्त्युपद्रवास्तेषामावृतानामुपेक्षणात् |\nतस्मादावरणं वैद्यः पवनस्योपलक्षयेत् ||२३७||",
       "transliteration": "bhavantyupadravAsteShAmAvRutAnAmupekShaNAt |\ntasmAdĀvaranaM vaidyaH pavanasyopalakṣayaet ||237||",
       "english": "Therefore, the physician should diagnose the condition of occlusion of the five types of vata, by vata, pitta, or kapha.",
-      "section": "Complications and management"
+      "section": "Complications and management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "238",
@@ -1478,7 +1712,8 @@
       "sanskrit": "पञ्चात्मकस्य वातेन पित्तेन श्लेष्मणाऽपि वा |\nभिषग्जितमतः सम्यगुपलक्ष्य समाचरेत् ||२३८||",
       "transliteration": "pa~jcAtmakasya vAtena pittena shleShmaNA~api vA |\nbhiShagjitamataH samyagupalakShya samAcaret ||238||",
       "english": "After having well thought about the proper medications, the physician should treat the patient by measures which are non-abhishyandi, unctuous and depurative of body channels.",
-      "section": "Complications and management"
+      "section": "Complications and management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "239",
@@ -1488,7 +1723,8 @@
       "sanskrit": "अनभिष्यन्दिभिः स्निग्धैः स्रोतसां शुद्धिकारकैः |\nकफपित्ताविरुद्धं यद्यच्च वातानुलोमनम् ||२३९||",
       "transliteration": "anabhiShyandibhiH snigdhaiH srotasAM shuddhikArakaiH |\nkaphapittAviruddhaM yadyacca vātanulomanam ||239||",
       "english": "In condition of occlusion of vata in all its habitats, taking prompt measures which are vata anulomana and at the same time not antagonistic to kapha and pitta is beneficial.",
-      "section": "Complications and management"
+      "section": "Complications and management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "240",
@@ -1498,7 +1734,8 @@
       "sanskrit": "सर्वस्थानावृतेऽप्याशु तत् कार्यं मारुते हितम् |\nयापना बस्तयः प्रायो मधुराः सानुवासनाः ||२४०||",
       "transliteration": "sarvasthānavRute~apyAshu tat kAryaM mArute hitam |\nYāpana bastayaH prAyo madhurAH sAnuvAsanAH ||240||",
       "english": "The yapana enema as well as the sweet unctuous enema is generally beneficial, and if the patient found to be sufficiently strong mild laxatives may be used.",
-      "section": "Complications and management"
+      "section": "Complications and management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "241",
@@ -1508,7 +1745,8 @@
       "sanskrit": "प्रसमीक्ष्य बलाधिक्यं मृदु वा स्रंसनं हितम् |\nरसायनानां सर्वेषामुपयोगः प्रशस्यते ||२४१||",
       "transliteration": "prasamIkShya balAdhikyaM mRudu vA sraMsanaM hitam |\nrasāyananAM sarveShAmupayogaH prashasyate ||241||",
       "english": "The use of all kinds of rasayana is highly recommended. A course of shilajatu and a course of guggulu with milk are especially beneficial.",
-      "section": "Complications and management"
+      "section": "Complications and management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "242",
@@ -1518,7 +1756,8 @@
       "sanskrit": "शैलस्य जतुनोऽत्यर्थं पयसा गुग्गुलोस्तथा |\nलेहं वा भार्गवप्रोक्तमभ्यसेत् क्षीरभुङ्नरः ||२४२||",
       "transliteration": "shailasya jatuno~atyarthaM payasA guggulostathA |\nlehaM vA bhArgavaproktamabhyaset kShIrabhu~gnaraH ||242||",
       "english": "The patient living on milk diet, may take a course of rasayana (told by Bhargava explained in Abhayamalaki Pada) containing 4400 tolas (52.8 kg) of sugar.",
-      "section": "Complications and management"
+      "section": "Complications and management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "243",
@@ -1528,7 +1767,8 @@
       "sanskrit": "अभयामलकीयोक्तमेकादशसिताशतम् |\nअपानेनावृते सर्वं दीपनं ग्राहि भेषजम् ||२४३||",
       "transliteration": "abhayAmalakIyoktamekAdashaśītāshatam |\napānaenAvRute sarvaM dIpanaM grAhi bheShajam ||243||",
       "english": "In condition of occlusion by apana, all measures that are deepana, grahi, vata anulomana and which cleanse pakvashaya constitute the treatment.",
-      "section": "Complications and management"
+      "section": "Complications and management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "244",
@@ -1537,8 +1777,9 @@
       "verse_part": null,
       "sanskrit": "वातानुलोमनं यच्च पक्वाशयविशोधनम् |\nइति सङ्क्षेपतः प्रोक्तमावृतानां चिकित्सितम् ||२४४||",
       "transliteration": "vātanulomanaM yacca pakvAshayavishodhanam |\niti sa~gkShepataH proktamAvRutAnAM cikitśītām ||244||",
-      "english": "Thus has been described in brief the line of treatment in conditions of occlusion of prana and other types of vata; the physician should use his own discretion and give the proper treatment.\nIn a condition of occlusion of vata by pitta, the physician should administer medications curative of pitta and not antagonistic to vata.",
-      "section": "Complications and management"
+      "english": "Thus has been described in brief the line of treatment in conditions of occlusion of prana and other types of vata; the physician should use his own discretion and give the proper treatment.",
+      "section": "Complications and management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "245",
@@ -1547,8 +1788,9 @@
       "verse_part": null,
       "sanskrit": "प्राणादीनां भिषक् कुर्याद्वितर्क्य स्वयमेव तत् |\nपित्तावृते तु पित्तघ्नैर्मारुतस्याविरोधिभिः |\nकफावृते कफघ्नैस्तु मारुतस्यानुलोमनैः ||२४५||",
       "transliteration": "prānadInAM bhiShak kuryAdvitarkya svayameva tat |\npittAvRute tu pittaghnairmArutasyAvirodhibhiH |\nkaphAvRute kaphaghnaistu mArutasyAnulomanaiH ||245||",
-      "english": "In a condition of occlusion of vata by kapha, medications curative of kapha and vata anulomana should be given.",
-      "section": "Complications and management"
+      "english": "In a condition of occlusion of vata by pitta, the physician should administer medications curative of pitta and not antagonistic to vata.\nIn a condition of occlusion of vata by kapha, medications curative of kapha and vata anulomana should be given.",
+      "section": "Complications and management",
+      "verse_inferred": false
     },
     {
       "shloka_number": "246",
@@ -1558,7 +1800,8 @@
       "sanskrit": "लोके वाय्वर्कसोमानां दुर्विज्ञेया यथा गतिः |\nतथा शरीरे वातस्य पित्तस्य च कफस्य च ||२४६||",
       "transliteration": "loke vAyvarkasomAnAM durvij~jeyA yathA gatiH |\ntathA sharIre vātasya pittasya ca kaphasya ca ||246||",
       "english": "Just as in the universe the courses of the air, the sun and the moon are difficult to comprehend, even so are the forces of vata, pitta and kapha in the body.",
-      "section": "Similarity in macrocosm and microcosm"
+      "section": "Similarity in macrocosm and microcosm",
+      "verse_inferred": false
     },
     {
       "shloka_number": "247",
@@ -1568,7 +1811,8 @@
       "sanskrit": "क्षयं वृद्धिं समत्वं च तथैवावरणं भिषक् |\nविज्ञाय पवनादीनां न प्रमुह्यति कर्मसु ||२४७||",
       "transliteration": "kṣayaM vRuddhiM samatvaM ca tathaivĀvaranaM bhiShak |\nvij~jAya pavanAdInAM na pramuhyati karmasu ||247||",
       "english": "The physician who understand the condition of decrease, increase, normality and occlusion of vata and other dosha, is not deluded with regard to treatment.",
-      "section": "Four states of dosha"
+      "section": "Four states of dosha",
+      "verse_inferred": false
     },
     {
       "shloka_number": "248-249",
@@ -1578,19 +1822,21 @@
       "sanskrit": "तत्र श्लोकौ-\nपञ्चात्मनः स्थानवशाच्छरीरे स्थानानि कर्माणि च देहधातोः |\nप्रकोपहेतुः कुपितश्च रोगान् स्थानेषु चान्येषु वृतोऽवृतश्च ||२४८||\nप्राणेश्वरः प्राणभृतां करोति क्रिया च तेषामखिला निरुक्ता |\nतां देशसात्म्यर्तुबलान्यवेक्ष्य प्रयोजयेच्छास्त्रमतानुसारी ||२४९||",
       "transliteration": "tatra shlokau-\npa~jcAtmanaH sthānavashAccharIre sthānani karmANi ca dehadhAtoH |\nprakopahetuH kupitashca rōgan sthAneShu cAnyeShu vRuto~avRutashca ||248||\nprānaeshvaraH prānabhRutAM karoti kriyA ca teShAmakhilA niruktA |\ntAM deshasAtmyartubalAnyavekShya prayojayecchAstramatAnusArI ||249||",
       "english": "The vata being the subject of this chapter, the habitats and functions of the five-fold body sustaining element vata, have been dealt with here. The causes of provocation, the diseases which this life controlling principle of vata gives rise to in the persons, when provoked, both in its own habitat and in other places, both in conditions of occlusion and in no occlusion, and the treatment of all those disease have been fully expounded here. The physician guided by the directions of the science, should administer the treatment, giving full consideration to factors of place, similarity, season and strength.",
-      "section": "Summary"
+      "section": "Summary",
+      "verse_inferred": false
     },
     {
       "shloka_number": "28",
       "verse_start": 28,
       "verse_end": 28,
       "verse_part": null,
-      "sanskrit": "पक्वाशयस्थोऽन्त्रकूजं शूलाटोपौ करोति च ||२८||",
-      "transliteration": "pakvAshayastho~antrakUjaM shUlATopau karoti ca ||28||",
+      "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृतेऽप्राप्ते दृढबलसम्पूरिते चिकित्सास्थाने वातव्याधिचिकित्सितं नामाष्टाविंशोऽध्यायः ||२८||",
+      "transliteration": "Ity agniveshakRute tantre carakapratisaMskRute~aprApte dRuDhabalasampUrite cikitsāsthAne VātavyādhicikitśītāM nAmAShTAviMsho~adhyAyaH ||28||",
       "english": "Thus, in the section on 'Therapeutics', in the treatise compiled by Agnivesha and revised by Charak, the twenty-eighth chapter entitled Vatavyadhi Chikitsa not being available, the same as restored by Dridhabala, is completed.",
-      "section": "Summary"
+      "section": "Summary",
+      "verse_inferred": false
     }
   ],
-  "total_shlokas": 158,
-  "word_count": 7209
+  "total_shlokas": 166,
+  "word_count": 7190
 }

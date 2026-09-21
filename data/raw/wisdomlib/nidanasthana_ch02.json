@@ -3,10 +3,9 @@
   "sthana": "Nidanasthana",
   "sthana_number": 2,
   "chapter_number": 2,
-  "chapter_part": "",
   "chapter_title": "The Pathology of Hemothermia (raktapitta-nidana)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629256.html",
-  "scraped_at": "2026-09-21T06:22:51+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -290,5 +289,13 @@
     }
   ],
   "total_verses": 28,
-  "word_count": 1211
+  "word_count": 1211,
+  "pages": [
+    {
+      "page": "-",
+      "title": "The Pathology of Hemothermia (raktapitta-nidana)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc629256.html",
+      "verses": 28
+    }
+  ]
 }

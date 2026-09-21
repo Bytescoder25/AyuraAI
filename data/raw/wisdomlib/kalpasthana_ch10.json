@@ -3,10 +3,9 @@
   "sthana": "Kalpasthana",
   "sthana_number": 7,
   "chapter_number": 10,
-  "chapter_part": "",
   "chapter_title": "The Pharmaceutics of the Thorny Milk-hedge Plant (sudha-kalpa)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083071.html",
-  "scraped_at": "2026-09-21T06:17:53+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -190,5 +189,13 @@
     }
   ],
   "total_verses": 18,
-  "word_count": 703
+  "word_count": 703,
+  "pages": [
+    {
+      "page": "-",
+      "title": "The Pharmaceutics of the Thorny Milk-hedge Plant (sudha-kalpa)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083071.html",
+      "verses": 18
+    }
+  ]
 }

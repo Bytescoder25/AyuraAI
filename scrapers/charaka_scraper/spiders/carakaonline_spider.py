@@ -11,7 +11,9 @@ English translation" laid out as repeating triples:
                                             ASCII transliteration of the same
     <p>English translation ... [6-7]</p>    translation, tagged with its verses
 
-so a shloka is assembled by matching those verse markers.
+Each Sanskrit block is paired with the translation that follows it (by position,
+not by verse number: some blocks carry no number, and a translation's
+unnumbered paragraphs precede its numbered one). See ``_extract_shlokas``.
 """
 
 import json
@@ -45,31 +47,45 @@ DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789"
 SHLOKA_MARKER_RE = re.compile(
     r"(?:\|\||॥)\s*([\d०-९]+(?:[-–][\d०-९]+)?)\s*(?:\|\||॥)\s*$"
 )
-# "[6-7]" / "[13]" / "(1-2)" at the end of an English paragraph — chapters use
-# either bracket style.
+# "[6-7]" / "[13]" / "(1-2)" / "||38||" at the end of an English paragraph —
+# chapters differ in the style.
 ENGLISH_MARKER_RE = re.compile(
-    r"[\[(]\s*(\d+\u00bd?(?:\s*[-\u2013]\s*\d+\u00bd?)?)\s*[\])]\s*$"
+    r"(?:[\[(]|\|\|)\s*(\d+(?:\s?\u00bd)?(?:\s*[-\u2013]\s*\d+(?:\s?\u00bd)?)?)\s*(?:[\])]|\|\|)\s*$"
 )
-# Prose chapters (gadya) number their segments "(२);" instead.
+# Prose chapters (gadya) number their segments "(२);" instead — Sutrasthana 26
+# adds the verse with single bars: "(१)|४३|".
 SHLOKA_PAREN_MARKER_RE = re.compile(
-    r"\(\s*([\d०-९]+(?:[-–][\d०-९]+)?)\s*\)\s*[;.,]?\s*$"
+    r"\(\s*([\d०-९]+(?:[-–][\d०-९]+)?)\s*\)\s*[;.,]?\s*(?:\|\s*[\d०-९]+\s*\|)?\s*$"
 )
 # Chapter heading printed inside the first block: "सूत्रस्थानम् - १. दीर्घञ्जीवितीयोऽध्यायः"
 SANSKRIT_HEADING_RE = re.compile(r"स्थानम्.*ध्यायः\s*$")
+# The Sanskrit line that closes a chapter: "... हिक्काश्वासचिकित्सितं नाम सप्तदशोऽध्यायः".
+CLOSING_LINE_RE = re.compile(r"ध्यायः")
 # Some chapters put several shlokas in one <p>, separated by <br>.
 BR_RE = re.compile(r"<br\s*/?>", re.I)
 
-# Chapters differ in how deeply the body is wrapped (some put everything in an
-# unclassed <div>), so walk headings, translation paragraphs and shloka blocks
-# in document order wherever they sit. Paragraphs inside a shloka block are
-# excluded: those are the Sanskrit and its transliterations.
+# Walk headings, Sanskrit lines and translation elements in document order,
+# wherever they sit: chapters differ in how deeply the body is wrapped, and one
+# (Sutrasthana 11) wrongly nests several shloka blocks, with their English,
+# inside another block. So a paragraph is classified by its script, not its
+# position: Devanagari directly inside a shloka block is Sanskrit; anything else
+# outside the transliteration area is translation. Some translations are bare
+# text inside a styled <div>, so such divs count too.
+COLLAPSIBLE = "contains(@class, 'mw-collapsible') and not(contains(@class, 'mw-collapsible-content'))"
 CONTENT_XPATH = (
-    ".//*[self::h1 or self::h2 or self::h3 or self::h4"
-    " or ((self::p or self::table)"
-    "     and not(ancestor::div[contains(@class, 'mw-collapsible')]))"
-    " or (self::div and contains(@class, 'mw-collapsible')"
-    "     and not(contains(@class, 'mw-collapsible-content')))]"
+    ".//*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6"
+    " or ((self::p or self::table or self::ul or self::ol or self::dl"
+    "      or (self::div and not(contains(@class, 'mw-collapsible')) and text()[normalize-space()]))"
+    "     and not(ancestor::div[contains(@class, 'mw-collapsible-content')])"
+    "     and not(ancestor::ul or ancestor::ol or ancestor::dl or ancestor::table))]"
 )
+
+
+def _is_sanskrit(text: str) -> bool:
+    """More Devanagari than Latin letters: a line of the text, not of translation."""
+    devanagari = sum(1 for c in text if "\u0900" <= c <= "\u097f")
+    latin = sum(1 for c in text if c.isascii() and c.isalpha())
+    return devanagari > latin
 
 
 def _api_url(**params) -> str:
@@ -178,152 +194,367 @@ class CarakaOnlineSpider(scrapy.Spider):
     # ------------------------------------------------------------------
 
     def _extract_shlokas(self, selector):
-        """Pair the Devanagari/transliteration blocks with their translations."""
-        sanskrit_by_verse: dict[int, dict] = {}
-        entries: list[dict] = []
-        section = ""
-        inside_verse_section = False
-        # Some translations are laid out as a table introduced by a lead-in
-        # paragraph, with the verse marker in a bare paragraph after it.
-        pending_tables: list[str] = []
+        """Pair each Devanagari block with the English that follows it.
+
+        The page is a run of units: a collapsible Sanskrit block, then its
+        translation as one or more paragraphs, lists or tables, the last of
+        which ends with the verse numbers ("[118-122]"). Pairing is by position,
+        not by looking verse numbers up across the page: a block may carry no
+        number at all ("... सानुबाधनम्||"), and a translation's unnumbered
+        paragraphs come *before* its numbered one.
+        """
+        units = self._units(selector)
+
+        entries = []
+        for index, unit in enumerate(units):
+            for entry in self._split_translation(unit):
+                entry["_unit"] = index
+                entries.append(entry)
+
+        # "135-36" is 135-136 and "7-1" is verse 7, part 1. Only the label-reading
+        # pass is used: these chapters legitimately restart their numbering.
+        parse_labels(entries)
+        self._infer_missing_numbers(entries)
+
+        for index, unit in enumerate(units):
+            self._attach_sanskrit(unit, [e for e in entries if e["_unit"] == index])
+
+        entries = self._fold_untranslated_blocks(entries)
+        self._number_prose_segments(entries)
+
+        shlokas = []
+        for entry in entries:
+            start, end, part = entry["verse_start"], entry["verse_end"], entry["verse_part"]
+            label = "" if start is None else (str(start) if start == end else f"{start}-{end}")
+            shlokas.append({
+                "shloka_number": f"{label}-{part}" if part else label,
+                "verse_start": start,
+                "verse_end": end,
+                "verse_part": part,
+                "sanskrit": entry["sanskrit"],
+                "transliteration": entry["transliteration"],
+                "english": entry["english"],
+                "section": entry["section"],
+                "verse_inferred": entry.get("verse_inferred", False),
+            })
+        return shlokas
+
+    @staticmethod
+    def _number_prose_segments(entries):
+        """Prose passages are cut into segments "(१);", "(२);" ... and closed by
+        the verse number "||४||". The segments are parts of that verse, not
+        verses 1, 2, 3 (Sutrasthana 19: segments 1-9 are verse 4)."""
+        def segment(entry):
+            match = SHLOKA_PAREN_MARKER_RE.search(entry["sanskrit"].strip())
+            return _to_int_range(match.group(1))[0] if match else None
+
+        def verse(entry):
+            match = SHLOKA_MARKER_RE.search(entry["sanskrit"].strip())
+            return _to_int_range(match.group(1)) if match else None
+
+        index = 0
+        while index < len(entries):
+            if segment(entries[index]) is None:
+                index += 1
+                continue
+            run_end = index
+            while run_end < len(entries) and segment(entries[run_end]) is not None:
+                run_end += 1
+            closer = entries[run_end] if run_end < len(entries) else None
+            closing = verse(closer) if closer is not None else None
+            if closing is None:
+                index = run_end
+                continue
+            start, end = closing
+            for entry in entries[index:run_end]:
+                entry["verse_start"], entry["verse_end"] = start, end
+                entry["verse_part"] = segment(entry)
+            # The closing block is the verse's last segment.
+            closer["verse_part"] = segment(entries[run_end - 1]) + 1
+            closer["verse_start"], closer["verse_end"] = start, end
+            index = run_end + 1
+
+    @staticmethod
+    def _fold_untranslated_blocks(entries):
+        """Join a Sanskrit block with no English to the translation that covers it.
+
+        Some pages print several Sanskrit blocks and then one translation for
+        all of them ("18", then "[18-19]"): the earlier blocks belong with it.
+        """
+        # Sharirasthana 1 prints eleven blocks (3 ... 13) before one "[3-15]", so
+        # look past other untranslated blocks to the next translation. Walking
+        # backwards keeps the Sanskrit in its original order.
+        folded = []
+        target = None  # the nearest following entry that has a translation
+        for index in range(len(entries) - 1, -1, -1):
+            entry = entries[index]
+            untranslated = not entry["english"] and entry["sanskrit"]
+            following = entries[index + 1] if index + 1 < len(entries) else None
+            # Chikitsasthana 17: the summary verse (151), then the chapter's
+            # closing line (numbered 17, the chapter), then one translation of
+            # both. The closing line's number is the chapter's, not a verse, so
+            # the joined entry keeps the summary's.
+            if (
+                untranslated and following is not None and following is target
+                and following["english"] and CLOSING_LINE_RE.search(following["sanskrit"])
+                and entry["verse_start"] is not None and not entry.get("verse_inferred")
+            ):
+                target["verse_start"], target["verse_end"] = entry["verse_start"], entry["verse_end"]
+                target["sanskrit"] = "\n".join(t for t in (entry["sanskrit"], target["sanskrit"]) if t)
+                target["transliteration"] = "\n".join(
+                    t for t in (entry["transliteration"], target["transliteration"]) if t
+                )
+                continue
+            numbered = (
+                untranslated and target is not None
+                and target["verse_start"] is not None and entry["verse_start"] is not None
+            )
+            covered = numbered and (
+                target["verse_start"] <= entry["verse_start"]
+                and entry["verse_end"] <= target["verse_end"]
+            )
+            # Sharirasthana 2: blocks 24 and 25 back to back, then one translation
+            # of both marked only "[25-26]". A block directly before the verses a
+            # translation starts at belongs to it too; the range is widened.
+            # Only for numbers printed on the page: widening a range from a
+            # guessed number would stack one guess on another.
+            adjacent = (
+                numbered and not entry.get("verse_inferred")
+                and entry["verse_end"] + 1 == target["verse_start"]
+            )
+            if covered or adjacent:
+                target["verse_start"] = min(target["verse_start"], entry["verse_start"])
+                target["sanskrit"] = "\n".join(t for t in (entry["sanskrit"], target["sanskrit"]) if t)
+                target["transliteration"] = "\n".join(
+                    t for t in (entry["transliteration"], target["transliteration"]) if t
+                )
+                continue
+            if entry["english"]:
+                target = entry
+            folded.append(entry)
+        folded.reverse()
+        return folded
+
+    @staticmethod
+    def _infer_missing_numbers(entries):
+        """Number the passages the site leaves unnumbered, and flag them.
+
+        The site closes a group of translation with the number covering it, so
+        an unnumbered passage belongs to the next number. If the neighbours
+        leave a gap ("40", ?, "43"), the passage fills it (41-42) instead. At the
+        end of a chapter, with nothing after, it takes the previous number.
+        """
+        numbered = [i for i, e in enumerate(entries) if e["verse_start"] is not None]
+        for i, entry in enumerate(entries):
+            if entry["verse_start"] is not None:
+                continue
+            before = next((entries[j] for j in reversed(numbered) if j < i), None)
+            after = next((entries[j] for j in numbered if j > i), None)
+            if before and after and before["verse_end"] + 1 <= after["verse_start"] - 1:
+                start, end = before["verse_end"] + 1, after["verse_start"] - 1
+            elif after:
+                start, end = after["verse_start"], after["verse_end"]
+            elif before:
+                start, end = before["verse_start"], before["verse_end"]
+            else:
+                continue
+            entry["verse_start"], entry["verse_end"] = start, end
+            entry["verse_inferred"] = True
+
+    def _units(self, selector):
+        """Walk the verse section into [Sanskrit block + following translation] units."""
+        units, current, read_blocks = [], None, set()
+        section, inside_verse_section = "", False
 
         for node in selector.css(".mw-parser-output").xpath(CONTENT_XPATH):
             tag = node.root.tag.lower()
-            classes = node.attrib.get("class", "")
 
             if tag in ("h1", "h2"):
                 inside_verse_section = bool(VERSE_SECTION_RE.match(self._headline(node)))
-                section = ""
+                section, current = "", None
                 continue
 
-            if tag in ("h3", "h4"):
+            if tag in ("h3", "h4", "h5", "h6"):
                 heading = self._headline(node)
-                # A few chapters demote the verse section to an h3.
-                if VERSE_SECTION_RE.match(heading):
-                    inside_verse_section = True
-                    section = ""
+                if VERSE_SECTION_RE.match(heading):  # some chapters demote it to h3
+                    inside_verse_section, section = True, ""
                 elif inside_verse_section:
                     section = heading
+                # A heading does not end the unit: paragraphs under a sub-heading
+                # (symptom lists, recipes) still translate the last Sanskrit block.
                 continue
 
             if not inside_verse_section:
                 continue
 
-            if tag == "div" and "mw-collapsible" in classes:
-                for verse_start, verse_end, sanskrit, translit in self._parse_collapsible(node):
-                    for verse in range(verse_start, verse_end + 1):
-                        # Keep the first match: the closing colophon of a chapter
-                        # is numbered with the chapter number and would otherwise
-                        # overwrite the opening verses.
-                        sanskrit_by_verse.setdefault(
-                            verse,
-                            {
-                                "sanskrit": sanskrit,
-                                "transliteration": translit,
-                                "range": (verse_start, verse_end),
-                            },
-                        )
+            parent = node.xpath(f"parent::div[{COLLAPSIBLE}]")
+            is_sanskrit = tag == "p" and _is_sanskrit("".join(node.css("::text").getall()))
+            if is_sanskrit and parent:
+                block_root = parent[0].root
+                if block_root not in read_blocks:  # a block's later lines are already read
+                    read_blocks.add(block_root)
+                    current = {"section": section, "translation": [], **self._read_collapsible(parent[0])}
+                    units.append(current)
+                continue
+            if is_sanskrit:
+                # Sanskrit printed as a plain paragraph, outside any block
+                # (Sutrasthana 19 verse 3; the last section of Sutrasthana 27).
+                lines = self._lines([node])
+                if current is not None and current.get("loose") and not current["translation"]:
+                    lines = current.pop("lines") + lines
+                    current.update(self._sanskrit_unit(lines, []), lines=lines)
+                else:
+                    current = {"section": section, "translation": [], "loose": True,
+                               "lines": lines, **self._sanskrit_unit(lines, [])}
+                    units.append(current)
                 continue
 
-            if tag == "table":
-                rendered = self._table_text(node)
-                if rendered:
-                    pending_tables.append(rendered)
+            text = self._block_text(node, tag)
+            if not text:
                 continue
+            if current is None:  # a translation with no Sanskrit block before it
+                current = {"section": section, "translation": [], "shlokas": [],
+                           "sanskrit": "", "transliteration": ""}
+                units.append(current)
+            current["translation"].append((text, section))
+        return units
 
-            if tag == "p":
-                text = clean_text("".join(node.css("::text").getall()), drop_footnote_markers=False)
-                if not text:
-                    continue
-                marker = ENGLISH_MARKER_RE.search(text)
-                if not marker:
-                    # Unnumbered paragraphs are either a lead-in label for the
-                    # shlokas that follow ("Three formulations for vata:") or a
-                    # note continuing the previous translation.
-                    if text.endswith(":"):
-                        section = text.rstrip(":")
-                    elif entries:
-                        entries[-1]["english"] += "\n" + text
-                    continue
-                verse_range = _to_int_range(marker.group(1))
-                if verse_range is None:
-                    continue
+    def _split_translation(self, unit):
+        """One entry per verse marker in the unit's translation."""
+        entries, pending = [], []
+        for text, section in unit["translation"]:
+            marker = ENGLISH_MARKER_RE.search(text)
+            if marker:
                 body = text[: marker.start()].strip()
-                if pending_tables:
-                    body = "\n".join([*pending_tables, body]).strip()
-                    pending_tables = []
-                entries.append(
-                    {
-                        "verse_number": marker.group(1),
-                        "english": body,
-                        "section": section,
-                    }
-                )
+                label = marker.group(1).replace(" ", "")
+                if entries and entries[-1]["verse_number"] == label and not pending:
+                    entries[-1]["parts"].append(body)  # "[13-14]" twice in a row
+                else:
+                    entries.append({"verse_number": label, "parts": [*pending, body],
+                                    "section": section})
+                pending = []
+            else:
+                pending.append(text)
 
-        if pending_tables and entries:  # a trailing table belongs to the last verse
-            entries[-1]["english"] += "\n" + "\n".join(pending_tables)
+        if pending:
+            if entries:  # a note after the numbered paragraph stays with it
+                entries[-1]["parts"].extend(pending)
+            else:        # no number in the translation: use the block's own
+                entries.append({"verse_number": None, "parts": pending,
+                                "section": unit["section"]})
+        if not entries and unit["sanskrit"]:
+            entries.append({"verse_number": None, "parts": [],  # untranslated block
+                            "section": unit["section"]})
 
-        # "135-36" is 135-136 and "7-1" is verse 7, part 1; read naively both run
-        # backwards and match no Sanskrit. Only the label-reading pass is used:
-        # these chapters legitimately restart their numbering.
-        parse_labels(entries)
-
-        shlokas, sanskrit_given = [], set()
         for entry in entries:
-            shloka = self._assemble(entry, sanskrit_by_verse)
-            if entry["verse_part"]:
-                # Parts of one verse share its Sanskrit; attach it to the first.
-                if entry["verse_start"] in sanskrit_given:
-                    shloka["sanskrit"] = shloka["transliteration"] = ""
-                sanskrit_given.add(entry["verse_start"])
-            shlokas.append(shloka)
-        return shlokas
+            if entry["verse_number"] is None:
+                numbered = [(s, e) for s, e, _, _ in unit["shlokas"] if s is not None]
+                if numbered:
+                    low, high = min(s for s, _ in numbered), max(e for _, e in numbered)
+                    entry["verse_number"] = str(low) if low == high else f"{low}-{high}"
+                else:
+                    entry["verse_number"] = ""
+            entry["english"] = "\n".join(p for p in entry.pop("parts") if p).strip()
+            entry["section"] = entry["section"] or unit["section"]
+        return entries
 
-    def _assemble(self, entry, sanskrit_by_verse):
-        """Attach every Sanskrit shloka covering this translation's verse range."""
-        sanskrit_parts, translit_parts, seen_ranges = [], [], set()
-        for verse in range(entry["verse_start"], entry["verse_end"] + 1):
-            found = sanskrit_by_verse.get(verse)
-            if not found or found["range"] in seen_ranges:
-                continue
-            seen_ranges.add(found["range"])
-            sanskrit_parts.append(found["sanskrit"])
-            translit_parts.append(found["transliteration"])
+    @staticmethod
+    def _attach_sanskrit(unit, entries):
+        """Give the unit's Sanskrit to its translation(s).
 
-        start, end, part = entry["verse_start"], entry["verse_end"], entry["verse_part"]
-        label = str(start) if start == end else f"{start}-{end}"
+        One translation takes the whole block. When a block's translation is
+        split across several markers ("[7-1]", "[7-2]"), each shloka goes to the
+        first entry whose verses cover it, so nothing is attached twice.
+        """
+        for entry in entries:
+            entry["sanskrit"] = entry["transliteration"] = ""
+        if not entries:
+            return
+        if len(entries) == 1:
+            entries[0]["sanskrit"] = unit["sanskrit"]
+            entries[0]["transliteration"] = unit["transliteration"]
+            return
+
+        assigned = {id(e): ([], []) for e in entries}
+        for start, end, sanskrit, translit in unit["shlokas"]:
+            target = next(
+                (e for e in entries
+                 if start is not None and e["verse_start"] is not None
+                 and e["verse_start"] <= end and start <= e["verse_end"]),
+                None,
+            )
+            if target is None:  # unnumbered or unmatched: nearest entry by position
+                target = entries[0] if start is None else min(
+                    entries, key=lambda e: abs((e["verse_start"] or 0) - start)
+                )
+            assigned[id(target)][0].append(sanskrit)
+            assigned[id(target)][1].append(translit)
+        for entry in entries:
+            sanskrit_parts, translit_parts = assigned[id(entry)]
+            entry["sanskrit"] = "\n".join(p for p in sanskrit_parts if p)
+            entry["transliteration"] = "\n".join(p for p in translit_parts if p)
+
+    def _read_collapsible(self, node):
+        """Sanskrit and IAST of one block, whole and split into shlokas."""
+        sanskrit_paragraphs = [
+            p for p in node.xpath("./p") if _is_sanskrit("".join(p.css("::text").getall()))
+        ]
+        return self._sanskrit_unit(
+            self._lines(sanskrit_paragraphs),
+            self._lines(node.css(".mw-collapsible-content > p")),
+        )
+
+    def _sanskrit_unit(self, sanskrit_lines, translit_lines):
+        """Sanskrit and IAST of one unit, whole and split into shlokas."""
+        sanskrit_lines = [
+            line for line in sanskrit_lines
+            if not SANSKRIT_HEADING_RE.search(line)  # chapter heading, not a shloka
+        ]
+        # The collapsed part holds the verses twice: IAST, then plain ASCII.
+        # Keep the IAST: exactly the first half when the halves match, otherwise
+        # the lines carrying diacritics (the ASCII copy has none).
+        if translit_lines and len(translit_lines) == 2 * len(sanskrit_lines):
+            iast_lines = translit_lines[: len(sanskrit_lines)]
+        else:
+            iast_lines = [l for l in translit_lines if any(ord(c) > 127 for c in l)] or translit_lines
+
+        sanskrit = "\n".join(sanskrit_lines) if has_devanagari("".join(sanskrit_lines)) else ""
+        translit_by_range = {(s, e): t for s, e, t in self._group_by_marker(iast_lines)}
+        shlokas = [
+            (s, e, text, translit_by_range.get((s, e), ""))
+            for s, e, text in self._group_by_marker(sanskrit_lines)
+            if has_devanagari(text)
+        ]
         return {
-            "shloka_number": f"{label}-{part}" if part else label,
-            "verse_start": start,
-            "verse_end": end,
-            "verse_part": part,
-            "sanskrit": "\n".join(p for p in sanskrit_parts if p),
-            "transliteration": "\n".join(p for p in translit_parts if p),
-            "english": entry["english"],
-            "section": entry["section"],
+            "sanskrit": sanskrit,
+            "transliteration": "\n".join(iast_lines) if sanskrit else "",
+            "shlokas": shlokas,
         }
 
-    def _parse_collapsible(self, node):
-        """Yield (verse_start, verse_end, sanskrit, transliteration) per shloka."""
-        sanskrit_lines = self._lines(node.xpath("./p"))
-        translit_lines = self._lines(node.css(".mw-collapsible-content > p"))
-        # The collapsed part holds the same verses twice: IAST, then a plain
-        # ASCII transliteration. Keep the IAST half.
-        sanskrit_shlokas = self._group_by_marker(sanskrit_lines)
-        translit_shlokas = self._group_by_marker(translit_lines)
-        if len(translit_shlokas) == 2 * len(sanskrit_shlokas):
-            translit_shlokas = translit_shlokas[: len(sanskrit_shlokas)]
-
-        translit_by_range = {(s, e): text for s, e, text in translit_shlokas}
-        for verse_start, verse_end, sanskrit in sanskrit_shlokas:
-            if not has_devanagari(sanskrit):
-                continue
-            yield (
-                verse_start,
-                verse_end,
-                sanskrit,
-                translit_by_range.get((verse_start, verse_end), ""),
-            )
+    def _block_text(self, node, tag):
+        """Flatten a translation element: paragraph, list or table."""
+        if tag == "table":
+            return self._table_text(node)
+        if tag in ("ul", "ol"):
+            items = [
+                clean_text("".join(li.css("::text").getall()), drop_footnote_markers=False)
+                for li in node.xpath("./li")
+            ]
+            return "\n".join(item for item in items if item)
+        if tag == "dl":
+            items = [
+                clean_text("".join(d.css("::text").getall()), drop_footnote_markers=False)
+                for d in node.xpath("./dt|./dd")
+            ]
+            return "\n".join(item for item in items if item)
+        if tag == "div":
+            # Only the div's own text: any <p> or list inside it is read separately.
+            own = node.xpath(
+                "./text() | ./*[not(self::p or self::div or self::ul or self::ol"
+                " or self::dl or self::table)]//text()"
+            ).getall()
+            return clean_text("".join(own), drop_footnote_markers=False)
+        return clean_text("".join(node.css("::text").getall()), drop_footnote_markers=False)
 
     @staticmethod
     def _table_text(node):
@@ -365,7 +596,10 @@ class CarakaOnlineSpider(scrapy.Spider):
                 verse_range = _to_int_range(marker.group(1))
                 if verse_range:
                     grouped.append((verse_range[0], verse_range[1], "\n".join(buffer)))
-                buffer = []
+                    buffer = []
+        if buffer:
+            # Lines with no closing number ("... सानुबाधनम्||") are still text.
+            grouped.append((None, None, "\n".join(buffer)))
         return grouped
 
     @staticmethod

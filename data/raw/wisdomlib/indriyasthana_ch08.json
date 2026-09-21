@@ -3,10 +3,9 @@
   "sthana": "Indriyasthana",
   "sthana_number": 5,
   "chapter_number": 8,
-  "chapter_part": "",
   "chapter_title": "Prognostics from Topsy-turvy reflection (avakshiras)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083018.html",
-  "scraped_at": "2026-09-21T06:21:04+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -280,5 +279,13 @@
     }
   ],
   "total_verses": 27,
-  "word_count": 772
+  "word_count": 772,
+  "pages": [
+    {
+      "page": "-",
+      "title": "Prognostics from Topsy-turvy reflection (avakshiras)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083018.html",
+      "verses": 27
+    }
+  ]
 }

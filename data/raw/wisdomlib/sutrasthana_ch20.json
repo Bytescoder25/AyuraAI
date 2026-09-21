@@ -3,10 +3,9 @@
   "sthana": "Sutrasthana",
   "sthana_number": 1,
   "chapter_number": 20,
-  "chapter_part": "",
   "chapter_title": "The Major List of Diseases (maharoga)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627530.html",
-  "scraped_at": "2026-09-21T06:24:20+00:00",
+  "scraped_at": "2026-09-21T08:10:59+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -484,5 +483,13 @@
     }
   ],
   "total_verses": 47,
-  "word_count": 1888
+  "word_count": 1888,
+  "pages": [
+    {
+      "page": "-",
+      "title": "The Major List of Diseases (maharoga)",
+      "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc627530.html",
+      "verses": 47
+    }
+  ]
 }
