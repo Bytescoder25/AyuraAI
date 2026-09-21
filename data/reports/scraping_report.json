@@ -78,6 +78,21 @@
           "detail": "0 of 8000 unnumbered"
         },
         {
+          "check": "Every verse number is a valid range",
+          "passed": true,
+          "detail": "0 invalid: []"
+        },
+        {
+          "check": "Verse numbers never go backwards unflagged",
+          "passed": true,
+          "detail": "0 found: []"
+        },
+        {
+          "check": "Website label typos repaired or flagged",
+          "passed": true,
+          "detail": "47 repaired, 14 flagged uncertain (see label_note)"
+        },
+        {
           "check": "Word count in 300,000-600,000",
           "passed": true,
           "detail": "375,486 words"

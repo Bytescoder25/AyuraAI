@@ -14,6 +14,7 @@ import scrapy
 from charaka_scraper.constants import normalize_sthana, STHANA_NUMBER
 from charaka_scraper.items import WisdomLibChapterItem
 from charaka_scraper.textutils import clean_text, word_count
+from charaka_scraper.verse_numbers import normalise_labels
 
 # "Chapter 27a - The group of awned cereals (Shukadhanya)"
 CHAPTER_TITLE_RE = re.compile(r"^Chapter\s+(\d+)([a-z]?)\s*[-–—:]\s*(.+)$", re.I)
@@ -96,6 +97,7 @@ class WisdomLibSpider(scrapy.Spider):
             return
 
         verses = self._extract_verses(content[0])
+        normalise_labels(verses)
 
         yield WisdomLibChapterItem(
             source="wisdomlib",

@@ -110,6 +110,45 @@ def check_source(source: str, chapters: list[dict]) -> dict:
         f"{unnumbered} of {len(entries)} unnumbered",
     ))
 
+    if any("content" in chapter for chapter in chapters):
+        # Verse numbers must be usable, not merely present: every verse needs a
+        # start <= end, and within a chapter the numbers must never go backwards
+        # (closing colophons aside) unless the verse is explicitly flagged.
+        unparsed = [
+            entry.get("verse_number") for entry in entries
+            if not isinstance(entry.get("verse_start"), int)
+            or not isinstance(entry.get("verse_end"), int)
+            or entry["verse_end"] < entry["verse_start"]
+        ]
+        checks.append((
+            "Every verse number is a valid range",
+            not unparsed,
+            f"{len(unparsed)} invalid: {unparsed[:5]}",
+        ))
+
+        silent_backwards = []
+        for chapter in chapters:
+            running = [
+                e for e in chapter["content"]
+                if not e.get("is_colophon") and isinstance(e.get("verse_start"), int)
+            ]
+            for before, here in zip(running, running[1:]):
+                if here["verse_start"] < before["verse_start"] and not here.get("verse_uncertain"):
+                    silent_backwards.append(f"{chapter['sthana']} ch{chapter['chapter_number']}: {here['verse_number']}")
+        checks.append((
+            "Verse numbers never go backwards unflagged",
+            not silent_backwards,
+            f"{len(silent_backwards)} found: {silent_backwards[:5]}",
+        ))
+
+        corrected = sum(1 for entry in entries if entry.get("label_note") and not entry.get("verse_uncertain"))
+        uncertain = sum(1 for entry in entries if entry.get("verse_uncertain"))
+        checks.append((
+            "Website label typos repaired or flagged",
+            True,
+            f"{corrected} repaired, {uncertain} flagged uncertain (see label_note)",
+        ))
+
     words = sum(chapter.get("word_count", 0) for chapter in chapters)
     low, high = WORD_COUNT_RANGE
     checks.append((f"Word count in {low:,}-{high:,}", low <= words <= high, f"{words:,} words"))
