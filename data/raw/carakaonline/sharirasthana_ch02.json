@@ -8,7 +8,7 @@
   "chapter_title_english": "Different clans and aspects of the Human Birth",
   "wiki_page": "Atulyagotriya Sharira Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Atulyagotriya_Sharira_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:25+00:00",
+  "scraped_at": "2026-09-21T11:31:22+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -20,6 +20,8 @@
       "english": "Now we shall expound the chapter \"Atulyagotriya Sharira\" (Different clans and aspects of the Human Birth). Thus said Lord Atreya.",
       "section": "",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "1-2",
       "is_colophon": false,
       "is_note": false
     },
@@ -297,15 +299,17 @@
       "is_note": false
     },
     {
-      "shloka_number": "24-26",
+      "shloka_number": "24-25",
       "verse_start": 24,
-      "verse_end": 26,
+      "verse_end": 25,
       "verse_part": null,
       "sanskrit": "सव्याङ्गचेष्टा पुरुषार्थिनी स्त्री स्त्रीस्वप्नपानाशनशीलचेष्टा|\nसव्यात्तगर्भा न च वृत्तगर्भा सव्यप्रदुग्धा स्त्रियमेव सूते||२४||\nपुत्रं त्वतो लिङ्गविपर्ययेण व्यामिश्रलिङ्गा प्रकृतिं तृतीयाम्|\nगर्भोपपत्तौ तु मनः स्त्रिया यं जन्तुं व्रजेत्तत्सदृशं प्रसूते||२५||",
       "transliteration": "savyāṅgacēṣṭā puruṣārthinī strī strīsvapnapānāśanaśīlacēṣṭā|\nsavyāttagarbhā na ca vr̥ttagarbhā savyapradugdhā striyamēva sūtē||24||\nputraṁ tvatō liṅgaviparyayēṇa vyāmiśraliṅgā prakr̥tiṁ tr̥tīyām|\ngarbhōpapattau tu manaḥ striyā yaṁ jantuṁ vrajēttatsadr̥śaṁ prasūtē||25||",
       "english": "Activities mostly to the left side of the mother, desire for man, feminine dreams, as well as feminine drinks, foods, conducts and activities, foetus stationed in the left side of the womb, gravid uterus that is not round in shape, profuse lactation in the left breast-these indicate the female foetus. Signs- symptoms contrary to the above indicate the male foetus, while a mixture of symptoms of male and female fetus indicate those of a hermaphrodite. A child resembles that person/animal to whom the mother's mind is attracted during conception.",
       "section": "Clinical signs of conception",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "25-26",
       "is_colophon": false,
       "is_note": false
     },
@@ -345,6 +349,8 @@
       "english": "Due to defects in the sperm/ovum, past deeds of the soul, uterus, time and mother's food and behavior, doshas get vitiated causing various abnormalities in shape, complexion and sense organs. Just as in the rainy season, wood, stone pieces and water current cause derangements in a tree situated in the river stream, doshas cause abnormalities in fetus situated in the womb.",
       "section": "Causes of congenital anomalies",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "29-30",
       "is_colophon": false,
       "is_note": false
     },
@@ -436,6 +442,8 @@
       "english": "The soul is never dissociated with the subtle and sense-transcending bhutas, past deeds, mind, intellect, ego and other vikara. Mind is associated with rajas and tamas, while all defects are caused by ignorance (tamas) or lack of knowledge. The cause of movement and inclination of soul from one body to another is defective mind and potent past deeds.",
       "section": "Causes of congenital anomalies",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "37-38",
       "is_colophon": false,
       "is_note": false
     },

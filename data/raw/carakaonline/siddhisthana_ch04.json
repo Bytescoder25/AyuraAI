@@ -8,7 +8,7 @@
   "chapter_title_english": "Complications of unctuous enema and their successful management",
   "wiki_page": "Snehavyapat Siddhi Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Snehavyapat_Siddhi_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:24+00:00",
+  "scraped_at": "2026-09-21T11:31:20+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -141,15 +141,17 @@
       "is_note": false
     },
     {
-      "shloka_number": "26-28",
+      "shloka_number": "26-27",
       "verse_start": 26,
-      "verse_end": 28,
+      "verse_end": 27,
       "verse_part": null,
       "sanskrit": "शीतोऽल्पो वाऽधिके वाते पित्तेऽत्युष्णः कफे मृदुः|\nअतिभुक्ते गुरुर्वर्चःसञ्चयेऽल्पबलस्तथा||२६||\nदत्तस्तैरावृतः स्नेहो न यात्यभिभवादपि |\nअभुक्तेऽनावृतत्वाच्च यात्यूर्ध्वं तस्य लक्षणम्||२७||",
       "transliteration": "śītō'lpō vā'dhikē vātē pittē'tyuṣṇaḥ kaphē mr̥duḥ|\natibhuktē gururvarcaḥsañcayē'lpabalastathā||26||\ndattastairāvr̥taḥ snēhō na yātyabhibhavādapi |\nabhuktē'nāvr̥tatvācca yātyūrdhvaṁ tasya lakṣaṇam||27||",
       "english": "If basti preparation is too cold or less than therapeutic dose and given in vata dominant patient,\nIf hot basti is given in pitta dominant patient,\nIf mild basti is given in kapha dominant patient,\nIf basti prepared with guru (those digests relatively late) drugs is given in patient who has overeaten.\nIf basti of mild nature is given in patient having stool accumulation,\nThen basti becomes occluded and does not reach its destination as it gets covered with dosha. Similarly, if basti is given in patient with empty stomach then it goes upwards as all the channels are uncovered.\nHereafter, the signs of different complications will be discussed.",
       "section": "Factors responsible for complication of sneha basti",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "26-28",
       "is_colophon": false,
       "is_note": false
     },

@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Prameha (Urinary Diseases including diabetes)",
   "wiki_page": "Prameha Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Prameha_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:25+00:00",
+  "scraped_at": "2026-09-21T11:31:21+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -154,8 +154,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "18-24",
-      "verse_start": 18,
+      "shloka_number": "19-24",
+      "verse_start": 19,
       "verse_end": 24,
       "verse_part": null,
       "sanskrit": "ये विष्किरा ये प्रतुदा विहङ्गास्तेषां रसैर्जाङ्गलजैर्मनोज्ञैः|\nयवौदनं रूक्षमथापि वाट्यमद्यात् ससक्तूनपि चाप्यपूपान्||१९||\nमुद्गादियूषैरथ तिक्तशाकैः पुराणशाल्योदनमाददीत|\nदन्तीङ्गुदीतैलयुतं प्रमेही तथाऽतसीसर्षपतैलयुक्तम्||२०||\nसषष्टिकं स्यात्तृणधान्यमन्नं यवप्रधानस्तु भवेत् प्रमेही|\nयवस्य भक्ष्यान् विविधांस्तथाऽद्यात् कफप्रमेही मधुसम्प्रयुक्तान्||२१||\nनिशिस्थितानां त्रिफलाकषाये स्युस्तर्पणाः क्षौद्रयुता यवानाम्|\nतान् सीधुयुक्तान् प्रपिबेत् प्रमेही प्रायोगिकान्मेहवधार्थमेव||२२||\nये श्लेष्ममेहे विहिताः कषायास्तैर्भावितानां च पृथग्यवानाम्|\nसक्तूनपूपान् सगुडान् सधानान् भक्ष्यांस्तथाऽन्यान् विविधांश्च खादेत्||२३||\nखराश्वगोहंसपृषद्भृतानां तथा यवानां विविधाश्च भक्ष्याः|\nदेयास्तथा वेणुयवा यवानां कल्पेन गोधूममयाश्च भक्ष्याः||२४||",
@@ -163,6 +163,8 @@
       "english": "The patient suffering from prameha should be given the following food:\nManthas (flour of different types of corn mixed with water), kashayas (decoctions), barley powder, linctus prepared of barley and other light- eatables;\nYavaudana (cooked barley) without adding any unctuous articles, vatya (barley porridge), saktu (roasted corn flour) and apupa (pancakes) mixed with the meat soup of gallinaceous and pecker birds and animals inhabiting arid land;\nOld shali rice cooked and mixed with the soup of mudga etc., and preparations of bitter vegetables; and\nCooked shashtika rice and trina dhanyas mixed with the oil of danti, ingudi, atasi and sarshapa.\nShashtika rice with shyamaka etc., truna dhanya with yava as predominant food is advised for prameha patients.\nVarious food recipes of yava with honey are indicated in kapha dominant prameha.\nBarley soaked in the decoction of triphala and kept overnight should be mixed with honey. It is a refreshing (tarpana) diet. It should be taken by the patient suffering from prameha regularly to overcome the disease. Barley should be soaked separately with each of decoctions prescribed for the treatment of kaphaja prameha and taken by the patient in the form of saktu (roasted flour), apupa (pancake), dhana (roasted barley) and other types of eatables along with jaggery.\nVarious eatables prepared from the barley or bamboo seed or wheat previously eaten by asses, horses, cows, swans and deer and collected from their dung should be given to the patient suffering from prameha.",
       "section": "Diet",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "18-24",
       "is_colophon": false,
       "is_note": false
     },

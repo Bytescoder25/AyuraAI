@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Hikka (Hiccups) and Shwasa (Dyspnea)",
   "wiki_page": "Hikka Shwasa Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Hikka_Shwasa_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:24+00:00",
+  "scraped_at": "2026-09-21T11:31:21+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -37,8 +37,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "3-7",
-      "verse_start": 3,
+      "shloka_number": "5-7",
+      "verse_start": 5,
       "verse_end": 7,
       "verse_part": null,
       "sanskrit": "अग्निवेशस्य तद्वाक्यं श्रुत्वा मतिमतां वरः |\nउवाच परमप्रीतः परमार्थविनिश्चयम् ||५||\nकामं प्राणहरा रोगा बहवो न तु ते तथा |\nयथा श्वासश्च हिक्का च प्राणानाशु निकृन्ततः ||६||\nअन्यैरप्युपसृष्टस्य रोगैर्जन्तोः पृथग्विधैः |\nअन्ते सञ्जायते हिक्का श्वासो वा तीव्रवेदनः ||७||",
@@ -46,6 +46,8 @@
       "english": "After listening to Agnivesha, Lord Punarvasu, the most prudent among the sages was very delighted and made ultimate and conclusive statement. \"In fact there are many diseases which can kill a patient. But none of the diseases is as lethal as shwasa and hikka as they can cause immediate death. The person suffering from any other disease can also get eventually afflicted with enormously painful hikka and shwasa at the time of death.\"",
       "section": "Atreya's reply and nature of disease of shwasa and hikka",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "3-7",
       "is_colophon": false,
       "is_note": false
     },
@@ -150,7 +152,8 @@
       "english": "The vayu gets slightly aggravated in the koshtha (alimentary tract), due to the physical exercises and reaches the throat and produces kshudra hikka. This does not produce much pain and does not afflict the head and vital parts (hridaya marma). In this type of hikka, the doshas do not reside or get lodged in the channels of respiration, food and drinks. This gets aggravated on exertion and subsides on taking food. Hikka gets subsided by itself also. The doshas are situated in cardiac region, kloma, throat and palate. This mild form of hikka is curable and known as kshudra hikka.",
       "section": "Kshudra hikka",
       "verse_inferred": false,
-      "range_note": "English marked 35-37; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "35-37",
       "is_colophon": false,
       "is_note": false
     },

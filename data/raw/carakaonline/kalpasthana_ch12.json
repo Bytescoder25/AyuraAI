@@ -8,7 +8,7 @@
   "chapter_title_english": "Pharmaceutical preparations of Danti and Dravanti",
   "wiki_page": "Dantidravanti Kalpa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Dantidravanti_Kalpa_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:24+00:00",
+  "scraped_at": "2026-09-21T11:31:20+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -414,8 +414,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "53-56",
-      "verse_start": 53,
+      "shloka_number": "55-56",
+      "verse_start": 55,
       "verse_end": 56,
       "verse_part": null,
       "sanskrit": "किञ्चिदेभिर्गुणैर्हीनं पूर्वोक्तैर्मात्रया तथा|\nस्निग्धस्विन्नस्य वा सम्यङ्मध्यं भवति भेषजम्||५५||\nमन्दवीर्यं विरूक्षस्य हीनमात्रं तु भेषजम्|\nअतुल्यवीर्यैः संयुक्तं मृदु स्यान्मन्दवेगवत्||५६||",
@@ -423,6 +423,8 @@
       "english": "The drugs with slightly less quality than above mentioned characteristic features used in medium dosage will produce medium action in the person who underwent proper snehana & swedana and are called as madhyama.\nThe drugs with low quality, less effective, mixed with antagonistic drugs, used in lesser doses, in person having excessive dryness in the body (without snehana & swedana) acts slowly and are called as mridu.",
       "section": "Mridu(mild)",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "53-56",
       "is_colophon": false,
       "is_note": false
     },

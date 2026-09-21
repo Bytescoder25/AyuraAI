@@ -8,7 +8,7 @@
   "chapter_title_english": "Origin of Human Beings and the best things for life",
   "wiki_page": "Yajjah Purushiya Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Yajjah_Purushiya_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:26+00:00",
+  "scraped_at": "2026-09-21T11:31:22+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -154,8 +154,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "22-25",
-      "verse_start": 22,
+      "shloka_number": "24-25",
+      "verse_start": 24,
       "verse_end": 25,
       "verse_part": null,
       "sanskrit": "तन्नेति भिक्षुरात्रेयो न ह्यपत्यं प्रजापतिः|\nप्रजाहितैषी सततं दुःखैर्युञ्ज्यादसाधुवत्||२४||\nकालजस्त्वेव पुरुषः कालजास्तस्य चामयाः|\nजगत् कालवशं सर्वं कालः सर्वत्र कारणम्||२५||",
@@ -163,6 +163,8 @@
       "english": "Bhikshu Atreya said, \"No. This is not true. Prajapati (the Lord of Creation) always seeks the well-being of all of the creation. So he would never bring misery to his creations, like some cruel friend??. Human beings and their diseases are caused by time (kala) because the whole universe is under control of kala. Kala is the origin of all.",
       "section": "The opinion of Bhikshu Atreya as Kalaja Purusha (time theory)",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "22-25",
       "is_colophon": false,
       "is_note": false
     },
@@ -375,8 +377,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "48-49",
-      "verse_start": 48,
+      "shloka_number": "49",
+      "verse_start": 49,
       "verse_end": 49,
       "verse_part": null,
       "sanskrit": "तमुवाच भगवानात्रेयः-\nधान्यफलमूलसारपुष्पकाण्डपत्रत्वचो भवन्त्यासवयोनयोऽग्निवेश! सङ्ग्रहेणाष्टौ शर्करानवमीकाः|\nतास्वेव द्रव्यसंयोगकरणतोऽपरिसङ्ख्येयासु यथापथ्यतमानामासवानां चतुरशीतिं निबोध|\nतद्यथा-\nसुरासौवीरतुषोदकमैरेयमेदकधान्याम्लाः षड् धान्यासवा भवन्ति,मृद्वीकाखर्जूरकाश्मर्यधन्वनराजादनतृणशून्यपरूषकाभयामलकमृगलिण्डिकाजाम्बवकपित्थ-\nकुवलबदरकर्कन्धुपीलुप्रियालपनसन्यग्रोधाश्वत्थप्लक्षकपीतनोदुम्बराजमोदशृङ्गाटकशाङ्खिनीफलासवाः षड्विंशतिर्भवन्ति,विदारिगन्धाश्वगन्धाकृष्णगन्धाशतावरीश्यामात्रिवृद्दन्तीद्रवन्तीबिल्वोरुबूकचित्रकमूलैरेकादश\nमूलासवा भवन्ति,शालप्रियकाश्वकर्णचन्दनस्यन्दनखदिरकदरसप्तपर्णार्जुनासनारिमेदतिन्दुककिणिहीशमी-शुक्तिशिंशपाशिरीषवञ्जलधन्वनमधूकैः सारासवा\nविंशतिर्भवन्ति,पद्मोत्पलनलिकुमुदसौगन्धिकपुण्डरीकशतपत्रमधूकप्रियङ्गुधातकीपुष्पैर्दश पुष्पासवा भवन्ति,इक्षुकाण्डेक्ष्विक्षुवालिकापुण्ड्रकचतुर्थाः काण्डासवा भवन्ति, पटोलताडकपत्रासवौ द्वौ\nभवतः,तिल्वकलोध्रैलवालुकक्रमुकचतुर्थास्त्वगासवा भवन्ति, शर्करासव एक एवेति|\nएवमेषामासवानां चतुरशीतिः परस्परेणासंसृष्टानामासवद्रव्याणामुपनिर्दिष्टा भवति|\nएषामासवानामासुतत्वादासवसञ्ज्ञा|\nद्रव्यसंयोगविभागविस्तारस्त्वेषां बहुविधकल्पः संस्कारश्च|\nयथास्वं संयोगसंस्कारसंस्कृता ह्यासवाः स्वं कर्म कुर्वन्ति|\nसंयोगसंस्कारदेशकालमात्रादयश्च भावास्तेषां तेषामासवानां ते ते समुपदिश्यन्ते तत्तत्कार्यमभिसमीक्ष्येति||४९||",
@@ -384,6 +386,8 @@
       "english": "Lord Atreya replied to him, \"O Agnivesha! In brief there are eight types of ingredients that are used in alcoholic preparations: grains, fruits, roots, pith, flowers, branches, leaves, and barks. The ninth additive is sugar. Asava is innumerable because there could be innumerable combinations of ingredients and methods for preparation. However, 84 asavas are regarded very wholesome:\nDhanyasava (alcoholic preparation from grain): There are six alcoholic preparations made from grain (dhanyasava) viz. sura, sauvira, tushodaka, maireya, medaka, and dhanyamla.\nPhalasava (alcoholic preparation from the following fruits): Grapes (draksha, vitis vinifera Linn), kharjura (phoerix sylvestrys Roxb), kashmarya (Fruit of white teak, Gmelina arborea Linn), dhanvana (Grewia tiliaefolia vohl.),rajadana (Indian ape flower, Mimusops hexanodra soland), parushaka (sweet falsah, Geusa asiatica soland, abhaya(Terminalia chebula Linn), amalaka (Emblica Officinalis Gaertn.), mṛigaliṇḍika (gooseberry, Terminalia belerica Roxb.], jambu (Syzygium cermini skills), kapittha (wood apple, Foronia limonia swingle), kuvala (jujube, zizyphus Sativa Gaertn), badara (small jujube, zizyphus jujube Lam.), karkandhu (Wild jujube, zizy phus nummularia W.A.), pilu (Salvadora Persica Linn.), priyāla (buchanan's mango, Buchanania lanzen sreng.), panas (Indian Jack, Artocarpus hetero phyllus lam.), nyagrodha (banyan, ficus bengalensis Linn.), ashvattha (holy Fig, Ficus religiosa linn), plaksha (ficus lacor Buch-Nam), kapitana (Albizzia lebbeck Benth), udumbara (Ficus recemosa Linn.), ajmoda (Trachyspermum roxburghi anum), shringataka (Trapa bispinosa Roxb.), shankhini (Etenolepsis, cansocora decussate roem.). Thus, there are twenty-six fruits from which phalasava (alcoholic preparations using fruit) are prepared.\nMulasava (alcoholic preparation from roots): There are eleven mulasava (alcoholic preparations made by root). The roots are: vidarigandha (Shalaparṇi, Desmodium gangeticum DC), ashvagandha (Withania Somnifera Dunal), kṛiṣhnagandha (drumstick, Moringa Oleifera Lam.), shatavari (climbing asparagus, Asparagus racemosus wild), shyama (Black turpeth, Operculina turpethum), trivṛit (Red physic-nut), danti (physic-nut, Baliospermum montanum Muell-Arg.), dravanti (Jatropha glandulifera Roxb), bilva (Aegle marmelos corr.), eranda (Castor-pil plant, Ricinus communis Linn) and chitraka (plumbago zeylanica Linn.).\nSarasava (alcoholic preparation from pith or tree-pulp):Shala (Shorea robusta gaertn.), priyaka (Buchanania Lanzan Spreng.) aśvakarna (small sala),chandana (Sandalwood, santalum albumlinn), syandana (timisa, oojein black wood), khadira (catechu, Acacia catechu willd), kadara (Gun arabiatree), saptaparna (Ditabark, Alstonia Scholaris R. Br.), arjuna (Terminalia arjuna), asana (aplnous Kino, Terminalia tometosa),arimeda, tinduka (False mangosteen, Diospyrus peregrine Gurke), kiṇihī (White Sirsa), shami (Thamee, prosopis spicigera Linn.), shukti (Badar, Ziyphus Jujuba Lann.), shimshapa (Dalbergia Sisso Roxb.), shirisha (Albizzia lebbeck Benth), vanjula, dhanvana (Common Indian lindem, Greusa ileaefolia vahl), madhuka (Madhuka Indica). The pulp or sara of these twenty trees are considered to be ideal for preparation of asava.\nPushpasava (alcoholic preparation from flowers): Padma (Red lotus, Nelumbo nucifera Gaertn), utpala (Blue water lily, Nymphaca alba), nalina (indigo lotus), kumuda (Night-flowering Lotus), sanghandhika (fragrant white lotus), pundarika (Nymphaea lotus linn), shatapatra (centripetal lotus), madhuka (Madhuka Indica), priyangu (perfumed cherry, Calliarpa macrophylla), and dhataki (Fulsee flower, woodfordia fruticosa kurz). These ten flowers are considered suitable for making pushpasava.\nKandasava (alcoholic preparation from stem): Ikshu (Sugar cane), kandeksu (big sugar lane, Saccharum Spontanium lim), iksuvallika (Asteracanth longifilia Ness), pundraka (white Sugercane). The kanda (stem) of these four plants are considered ideal for making kandasava (alcoholic preparation of stem).\nPatrasava (alcoholic preparation from leaves): Patola (Wild Snake gourd, Trichosanthes culumerina Linn), and padaka (palmyra palm, Borassus flabellifer lin). The leaves of these two plants are considered best suited for preparation of patrasava (alcoholic preparation from leaves).\nTwagasava (alcoholic preparation from bark): Tilvaka (Vibrunnum nervosum), lodhra (Symplocos racemosa Roxb.], elavaluka (cherry, Brunus cerasus),and karmuka (Aroca catchu linn.). The barks of these four trees are used for making twagasava (alcoholic preparations from barks).\nSharakarasava (alcoholic preparation from sugar): Sugar is the only one thing from which sharakarasava (sugar wine) is prepared.\nUsing each of these ingredients exclusively (i.e., without mixing or combining with any other additive or ingredient) results in eighty four varieties of alcoholic preparations. All these are known as asava (self generated alcoholic preparation) because of the process of fermentation involved in their preparation. The outcome or result of these asavas (alcoholic preparations) is based on the combination, properties of ingredients and the process or method of preparation. Thus, a skillful Ayurvedic practitioner proficient in the art of preparing asavas should be able to concoct a preparation with the right combination of ingredients, depending upon the doshas of the patient, his physical constitution, time, season, location, and other factors",
       "section": "Explanation by Atreya about asava (self generated fermented alcoholic preparation)",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "48-49",
       "is_colophon": false,
       "is_note": false
     },

@@ -8,7 +8,7 @@
   "chapter_title_english": "Classification of Diseases",
   "wiki_page": "Roganika Vimana Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Roganika_Vimana_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:25+00:00",
+  "scraped_at": "2026-09-21T11:31:22+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -180,8 +180,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "15-16",
-      "verse_start": 15,
+      "shloka_number": "16",
+      "verse_start": 16,
       "verse_end": 16,
       "verse_part": null,
       "sanskrit": "तत्र वातलस्य वातप्रकोपणान्यासेवमानस्य क्षिप्रं वातः प्रकोपमापद्यते, न तथेतरौ दोषौ; स तस्य प्रकोपमापन्नो यथोक्तैर्विकारैः शरीरमुपतपति बलवर्णसुखायुषामुपघाताय| तस्यावजयनं- स्नेहस्वेदौ विधियुक्तौ, मृदूनि च संशोधनानि स्नेहोष्णमधुराम्ललवणयुक्तानि, तद्वदभ्यवहार्याणि, अभ्यङ्गोपनाहनोद्वेष्टनोन्मर्दनपरिषेकावगाहनसंवाहनावपीडनवित्रासनविस्मापनविस्मारणानि, सुरासवविधानं, स्नेहाश्चानेकयोनयो दीपनीयपाचनीयवातहरविरेचनीयोपहितास्तथा शतपाकाः\nसहस्रपाकाः सर्वशश्च प्रयोगार्थाः, बस्तयः, बस्तिनियमः सुखशीलता चेति||१६||",
@@ -189,6 +189,8 @@
       "english": "If vatala type of individual resorts to such things which are aggravators of vata, vata in his body gets aggravated immediately. This does not happen in case of remaining two dosha. The aggravated vata afflicts individuals by the manifestation of disease already described, resulting in the impairment of strength, complexion, happiness and longevity. The following therapies alleviate this dosha:\nProper administration of oleation and fomentation;\nMild purgative prepared by the addition of fat, hot things and substances having sweet, sour and saline tastes;\nFood having the ingredients of the above mentioned properties.\nMassage, poultices, bandages, kneading, effusion, bath, samvahana (pressing and massaging by hand), pressing, using means of terrifying, methods of surprising and making oneself to forget (bad memories)\nUse of wine and asavas (fermented drinks)\nFats from different sources mixed with drugs having digestive, stimulant, carminative, vata alleviating and purgative properties- they may be boiled hundred and thousand times and be used for being administered in different ways, viz. internal use, massage, enema, etc., and\nObservance of enema regimens, its regulations and adopting comfort (in behavior and lifestyle)",
       "section": "Principles of management of vata dosha dominance",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "15-16",
       "is_colophon": false,
       "is_note": false
     },

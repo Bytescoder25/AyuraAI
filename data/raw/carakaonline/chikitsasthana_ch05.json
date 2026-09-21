@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Gulma",
   "wiki_page": "Gulma Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Gulma_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:25+00:00",
+  "scraped_at": "2026-09-21T11:31:21+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -540,7 +540,8 @@
       "english": "Oral administration of ghee with cleansing of the discharging ulcer with shodhana drugs are beneficial. After the cleansing, medicated ghee prepared with bitter drugs should be given with honey",
       "section": "Management of pus discharging gulma",
       "verse_inferred": false,
-      "range_note": "English marked 48; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "48",
       "is_colophon": false,
       "is_note": false
     },
@@ -697,7 +698,8 @@
       "english": "If the kapha gulma does not subside by langhana, vamana, swedana, oral administration of medicated ghee, virechana, basti, pills, powder, kshara and arishta due to its firm root in the body, then first bloodletting should be done and then cauterization with such means as arrow head should be done",
       "section": "Daha karma and raktamokshana in kapha gulma",
       "verse_inferred": false,
-      "range_note": "English marked 61; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "61",
       "is_colophon": false,
       "is_note": false
     },
@@ -1140,7 +1142,8 @@
       "english": "Take 10 gm each of katuka, neem, liquorices, triphala and trayamana; 40 gm each of patola and trivrita; 80 gm of lentil (masura) and add to it 8 times water; boil on low fire till it reduces to 160 ml. Add to it equal quantity of ghee i.e. 160 ml and administer it to the patient orally. It alleviates pitta gulma, fever, thirst, abdominal pain, giddiness, fainting and anorexia. Thus rohinyadi ghrita is described",
       "section": "Rohiṇyadya ghritam",
       "verse_inferred": false,
-      "range_note": "English marked 117; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "117",
       "is_colophon": false,
       "is_note": false
     },
@@ -1453,7 +1456,8 @@
       "english": "More than one year old grains, meat of wild animals and birds, soup of horse-gram (kulattha) or green gram (mudga), long pepper, dry ginger, dry radish, bilva, varuna, sprouts of chirabilva, yavani and chitraka are beneficial diet articles for the patient of kapha gulma",
       "section": "Pathya for kapha gulma",
       "verse_inferred": false,
-      "range_note": "English marked 165; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "165",
       "is_colophon": false,
       "is_note": false
     },

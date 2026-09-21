@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Apasmara (Seizure disorders)",
   "wiki_page": "Apasmara Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Apasmara_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:25+00:00",
+  "scraped_at": "2026-09-21T11:31:21+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -696,7 +696,8 @@
       "english": "Etiological factors of epilepsy;\nthe mode of vitiation of doshas;\nsigns and symptoms in general and of different varieties of epilepsy;\ntreatment of different types of epilepsy; and\netiology, signs and symptoms of mahagada (grave disease). Thus, in this chapter, the sage has described treatment of apasmara, in brief as well as in detail as above said.",
       "section": "Protection of patients and precautionary measures",
       "verse_inferred": false,
-      "range_note": "English marked 68; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "68",
       "is_colophon": false,
       "is_note": false
     },

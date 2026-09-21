@@ -6,13 +6,14 @@
     "uncertain_verse_number / inferred_verse_number: set verse_start and verse_end (same number for a single verse). To keep the current number, copy it in.",
     "missing_sanskrit: paste the Devanagari into 'sanskrit' (NIIMH e-Caraka is a good source), or set 'not_available' to true if no edition has it.",
     "missing_english: paste a translation into 'english', or set 'not_available' to true.",
+    "verse_number_correction: a number that looked fine but is wrong against the Sanskrit; 'your_fix' holds the corrected number (items marked 'proposed_by' were filled in for you to check).",
     "sanskrit_gap: WisdomLib translates these verses but no source has their Sanskrit (the editions number this stretch differently). Paste the Devanagari into 'sanskrit' and the verse numbers it covers into 'verse_start'/'verse_end', or set 'not_available' to true.",
     "Your answers are kept when this file is rebuilt, and 'apply' can be re-run after any crawl."
   ],
   "summary": {
     "uncertain_verse_number": 10,
-    "sanskrit_gap": 5,
-    "inferred_verse_number": 4
+    "inferred_verse_number": 4,
+    "verse_number_correction": 4
   },
   "items": [
     {
@@ -71,58 +72,6 @@
       "id": "003",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
-      "file": "data/raw/wisdomlib/indriyasthana_ch01.json",
-      "chapter": "Indriyasthana 1",
-      "website_label": "27",
-      "current": {
-        "verse_start": 27,
-        "verse_end": 27
-      },
-      "why": "numbered past the end of the chapter: NIIMH's last verse is 26",
-      "verse_before": "25: The sinking man in whom one or more of the pathological conditions of speech have suddenly appeared is sure to die.\n26 W",
-      "text": "Thus have been declared the signs and symptoms of fatal prognosis in the subject of complexion and voice [varna-svara]. He, who knows these thoroughly, well will not be confused in the art of prognosis",
-      "verse_after": "1: Thus, in the Section on Sensorial Prognosis in the treatise compiled by Agnivesha and revised by Caraka, the first chapt",
-      "hint": null,
-      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083011.html",
-      "match": {
-        "label": "27",
-        "text_starts": "Thus have been declared the signs and symptoms of fatal prognosis in the subject"
-      },
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "004",
-      "type": "uncertain_verse_number",
-      "source": "wisdomlib",
-      "file": "data/raw/wisdomlib/kalpasthana_ch12.json",
-      "chapter": "Kalpasthana 12",
-      "website_label": "108-107",
-      "current": {
-        "verse_start": 108,
-        "verse_end": 108
-      },
-      "why": "numbered past the end of the chapter: NIIMH's last verse is 107",
-      "verse_before": "105: The standard of measurement [mana] is said to be of two kinds, viz,, Kalinga and Magadha. Mensural experts regard the Ma",
-      "text": "The purpose of Pharmaceutics; the definition of the purificatory procedures; different aims in the use of each procedure; the qualities of clime etc., the qualities of emetic nut etc., and six hundred preparations; the purpose and the names of preparations and the characteristics of the strong, moderate and the mild types of preparations; the procedure with reference to the stage of disease, the t",
-      "verse_after": "12: Thus, in the Section on Pharmaceutics, in the treatise compiled by Agnivesha and revised by Caraka, the twelfth chapter ",
-      "hint": null,
-      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083073.html",
-      "match": {
-        "label": "108-107",
-        "text_starts": "The purpose of Pharmaceutics; the definition of the purificatory procedures; dif"
-      },
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null
-      }
-    },
-    {
-      "id": "005",
-      "type": "uncertain_verse_number",
-      "source": "wisdomlib",
       "file": "data/raw/wisdomlib/sharirasthana_ch02.json",
       "chapter": "Sharirasthana 2",
       "website_label": "27",
@@ -146,7 +95,7 @@
       }
     },
     {
-      "id": "006",
+      "id": "004",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/sharirasthana_ch08.json",
@@ -172,7 +121,7 @@
       }
     },
     {
-      "id": "007",
+      "id": "005",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/sutrasthana_ch19.json",
@@ -198,7 +147,7 @@
       }
     },
     {
-      "id": "008",
+      "id": "006",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/sutrasthana_ch28.json",
@@ -224,7 +173,7 @@
       }
     },
     {
-      "id": "009",
+      "id": "007",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/vimanasthana_ch03.json",
@@ -250,7 +199,7 @@
       }
     },
     {
-      "id": "010",
+      "id": "008",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/vimanasthana_ch03.json",
@@ -276,152 +225,7 @@
       }
     },
     {
-      "id": "011",
-      "type": "sanskrit_gap",
-      "source": "wisdomlib",
-      "file": "data/raw/wisdomlib/chikitsasthana_ch14.json",
-      "chapter": "Chikitsasthana 14",
-      "sthana": "Chikitsasthana",
-      "chapter_number": 14,
-      "pada": null,
-      "verses_without_sanskrit": [
-        97
-      ],
-      "why": "no source has Sanskrit for these verse numbers; around here the editions number the verses differently, so it could not be filled automatically",
-      "verse_before": "96: Now I shall describe the remedies for the person whose stools are excessively hard and scybalous.",
-      "english": "He should be given Prasanna wine salted and mixed with unctuous articles and roasted paddy-powder, after he has taken treacle with dry ginger.",
-      "verse_after": "98: The patient may be given a potion of dry ginger and Patha mixed with gur and fruit-acid or he may be given barley-alkali",
-      "hint": "find this passage on https://niimh.nic.in/ebooks/ecaraka/ (Chikitsasthana 14)",
-      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083043.html",
-      "match": {
-        "label": "97",
-        "text_starts": "He should be given Prasanna wine salted and mixed with unctuous articles and roa"
-      },
-      "your_fix": {
-        "sanskrit": null,
-        "verse_start": null,
-        "verse_end": null,
-        "not_available": null
-      }
-    },
-    {
-      "id": "012",
-      "type": "sanskrit_gap",
-      "source": "wisdomlib",
-      "file": "data/raw/wisdomlib/chikitsasthana_ch14.json",
-      "chapter": "Chikitsasthana 14",
-      "sthana": "Chikitsasthana",
-      "chapter_number": 14,
-      "pada": null,
-      "verses_without_sanskrit": [
-        98
-      ],
-      "why": "no source has Sanskrit for these verse numbers; around here the editions number the verses differently, so it could not be filled automatically",
-      "verse_before": "97: He should be given Prasanna wine salted and mixed with unctuous articles and roasted paddy-powder, after he has taken tr",
-      "english": "The patient may be given a potion of dry ginger and Patha mixed with gur and fruit-acid or he may be given barley-alkali mixed with gur and ghee.",
-      "verse_after": "99: Or, he may be given celery seeds, dry ginger, Patha, juice of pomegranate and gur mixed with butter-milk and salt. This ",
-      "hint": "find this passage on https://niimh.nic.in/ebooks/ecaraka/ (Chikitsasthana 14)",
-      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083043.html",
-      "match": {
-        "label": "98",
-        "text_starts": "The patient may be given a potion of dry ginger and Patha mixed with gur and fru"
-      },
-      "your_fix": {
-        "sanskrit": null,
-        "verse_start": null,
-        "verse_end": null,
-        "not_available": null
-      }
-    },
-    {
-      "id": "013",
-      "type": "sanskrit_gap",
-      "source": "wisdomlib",
-      "file": "data/raw/wisdomlib/chikitsasthana_ch14.json",
-      "chapter": "Chikitsasthana 14",
-      "sthana": "Chikitsasthana",
-      "chapter_number": 14,
-      "pada": null,
-      "verses_without_sanskrit": [
-        99
-      ],
-      "why": "no source has Sanskrit for these verse numbers; around here the editions number the verses differently, so it could not be filled automatically",
-      "verse_before": "98: The patient may be given a potion of dry ginger and Patha mixed with gur and fruit-acid or he may be given barley-alkali",
-      "english": "Or, he may be given celery seeds, dry ginger, Patha, juice of pomegranate and gur mixed with butter-milk and salt. This is a regulator of the downward movement of flatus and feces.",
-      "verse_after": "100: Patha when used with any of the following, viz., cretan-prickly clover, bael, celery seeds and dry. ginger relieves the ",
-      "hint": "find this passage on https://niimh.nic.in/ebooks/ecaraka/ (Chikitsasthana 14)",
-      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083043.html",
-      "match": {
-        "label": "99",
-        "text_starts": "Or, he may be given celery seeds, dry ginger, Patha, juice of pomegranate and gu"
-      },
-      "your_fix": {
-        "sanskrit": null,
-        "verse_start": null,
-        "verse_end": null,
-        "not_available": null
-      }
-    },
-    {
-      "id": "014",
-      "type": "sanskrit_gap",
-      "source": "wisdomlib",
-      "file": "data/raw/wisdomlib/chikitsasthana_ch14.json",
-      "chapter": "Chikitsasthana 14",
-      "sthana": "Chikitsasthana",
-      "chapter_number": 14,
-      "pada": null,
-      "verses_without_sanskrit": [
-        100
-      ],
-      "why": "no source has Sanskrit for these verse numbers; around here the editions number the verses differently, so it could not be filled automatically",
-      "verse_before": "99: Or, he may be given celery seeds, dry ginger, Patha, juice of pomegranate and gur mixed with butter-milk and salt. This ",
-      "english": "Patha when used with any of the following, viz., cretan-prickly clover, bael, celery seeds and dry. ginger relieves the pain in piles [arshas].",
-      "verse_after": "101: The patient may be given sprouts of Indian.beech sprinkled with roasted paddy flour, ante cibum. This is a regulator of ",
-      "hint": "find this passage on https://niimh.nic.in/ebooks/ecaraka/ (Chikitsasthana 14)",
-      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083043.html",
-      "match": {
-        "label": "100",
-        "text_starts": "Patha when used with any of the following, viz., cretan-prickly clover, bael, ce"
-      },
-      "your_fix": {
-        "sanskrit": null,
-        "verse_start": null,
-        "verse_end": null,
-        "not_available": null
-      }
-    },
-    {
-      "id": "015",
-      "type": "sanskrit_gap",
-      "source": "wisdomlib",
-      "file": "data/raw/wisdomlib/chikitsasthana_ch14.json",
-      "chapter": "Chikitsasthana 14",
-      "sthana": "Chikitsasthana",
-      "chapter_number": 14,
-      "pada": null,
-      "verses_without_sanskrit": [
-        101
-      ],
-      "why": "no source has Sanskrit for these verse numbers; around here the editions number the verses differently, so it could not be filled automatically",
-      "verse_before": "100: Patha when used with any of the following, viz., cretan-prickly clover, bael, celery seeds and dry. ginger relieves the ",
-      "english": "The patient may be given sprouts of Indian.beech sprinkled with roasted paddy flour, ante cibum. This is a regulator of the downward movement of flatus and feces.",
-      "verse_after": "102: Or, the patient may drink, ante, cibum, Madira wine with salt or the Sidhu and Sauvirake wines mixed with gur and dry gi",
-      "hint": "find this passage on https://niimh.nic.in/ebooks/ecaraka/ (Chikitsasthana 14)",
-      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083043.html",
-      "match": {
-        "label": "101",
-        "text_starts": "The patient may be given sprouts of Indian.beech sprinkled with roasted paddy fl"
-      },
-      "your_fix": {
-        "sanskrit": null,
-        "verse_start": null,
-        "verse_end": null,
-        "not_available": null
-      }
-    },
-    {
-      "id": "016",
+      "id": "009",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
@@ -447,7 +251,7 @@
       }
     },
     {
-      "id": "017",
+      "id": "010",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
@@ -473,7 +277,7 @@
       }
     },
     {
-      "id": "018",
+      "id": "011",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
@@ -499,7 +303,7 @@
       }
     },
     {
-      "id": "019",
+      "id": "012",
       "type": "inferred_verse_number",
       "source": "carakaonline",
       "file": "data/raw/carakaonline/sutrasthana_ch29.json",
@@ -522,6 +326,160 @@
       "your_fix": {
         "verse_start": null,
         "verse_end": null
+      }
+    },
+    {
+      "id": "013",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/indriyasthana_ch01.json",
+      "chapter": "Indriyasthana 1",
+      "website_label": "27",
+      "current": {
+        "verse_start": 27,
+        "verse_end": 27
+      },
+      "why": "numbered past the end of the chapter: NIIMH's last verse is 26",
+      "verse_before": "25: The sinking man in whom one or more of the pathological conditions of speech have suddenly appeared is sure to die.\n26 W",
+      "text": "Thus have been declared the signs and symptoms of fatal prognosis in the subject of complexion and voice [varna-svara]. He, who knows these thoroughly, well will not be confused in the art of prognosis",
+      "verse_after": "1: Thus, in the Section on Sensorial Prognosis in the treatise compiled by Agnivesha and revised by Caraka, the first chapt",
+      "hint": null,
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083011.html",
+      "match": {
+        "label": "27",
+        "text_starts": "Thus have been declared the signs and symptoms of fatal prognosis in the subject"
+      },
+      "your_fix": {
+        "verse_start": 26,
+        "verse_end": 26
+      },
+      "decided_by": "user: the summary verse is 26 in the Sanskrit (CarakaOnline 26, NIIMH ends at 26)"
+    },
+    {
+      "id": "014",
+      "type": "uncertain_verse_number",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/kalpasthana_ch12.json",
+      "chapter": "Kalpasthana 12",
+      "website_label": "108-107",
+      "current": {
+        "verse_start": 108,
+        "verse_end": 108
+      },
+      "why": "numbered past the end of the chapter: NIIMH's last verse is 107",
+      "verse_before": "105: The standard of measurement [mana] is said to be of two kinds, viz,, Kalinga and Magadha. Mensural experts regard the Ma",
+      "text": "The purpose of Pharmaceutics; the definition of the purificatory procedures; different aims in the use of each procedure; the qualities of clime etc., the qualities of emetic nut etc., and six hundred preparations; the purpose and the names of preparations and the characteristics of the strong, moderate and the mild types of preparations; the procedure with reference to the stage of disease, the t",
+      "verse_after": "12: Thus, in the Section on Pharmaceutics, in the treatise compiled by Agnivesha and revised by Caraka, the twelfth chapter ",
+      "hint": null,
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083073.html",
+      "match": {
+        "label": "108-107",
+        "text_starts": "The purpose of Pharmaceutics; the definition of the purificatory procedures; dif"
+      },
+      "your_fix": {
+        "verse_start": 106,
+        "verse_end": 107
+      },
+      "decided_by": "user: matches the Sanskrit (NIIMH ends at 107; previous verse is 105)"
+    },
+    {
+      "id": "015",
+      "type": "verse_number_correction",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/indriyasthana_ch01.json",
+      "chapter": "Indriyasthana 1",
+      "website_label": "22",
+      "current": {
+        "verse_start": 22,
+        "verse_end": 22
+      },
+      "why": "WisdomLib numbers verses 21-27 one ahead of the Sanskrit (it has no verse \"21\")",
+      "text": "Flower-like marks on the nails and the teeth, tartar on the teeth or powdery stuff on the teeth-these, are the symptoms of approaching death.",
+      "evidence": "WisdomLib skips \"21\"; \"Flower-like marks on the nails and teeth\" is Sanskrit verse 21",
+      "proposed_by": "Claude, from comparing the Sanskrit — please confirm or change",
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083011.html",
+      "match": {
+        "label": "22",
+        "text_starts": "Flower-like marks on the nails and the teeth, tartar on the teeth or powdery stu"
+      },
+      "your_fix": {
+        "verse_start": 21,
+        "verse_end": 21
+      }
+    },
+    {
+      "id": "016",
+      "type": "verse_number_correction",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/indriyasthana_ch01.json",
+      "chapter": "Indriyasthana 1",
+      "website_label": "23",
+      "current": {
+        "verse_start": 23,
+        "verse_end": 23
+      },
+      "why": "WisdomLib numbers verses 21-27 one ahead of the Sanskrit (it has no verse \"21\")",
+      "text": "The discoloration of lips, feet, hands, eyes urine and feces, and also of the nails in a weakened patient is a symptom of the approaching end.",
+      "evidence": "\"The discoloration of lips, feet, hands, eyes\" = Sanskrit 22 (…वैवर्ण्यमेतत्…||२२||)",
+      "proposed_by": "Claude, from comparing the Sanskrit — please confirm or change",
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083011.html",
+      "match": {
+        "label": "23",
+        "text_starts": "The discoloration of lips, feet, hands, eyes urine and feces, and also of the na"
+      },
+      "your_fix": {
+        "verse_start": 22,
+        "verse_end": 22
+      }
+    },
+    {
+      "id": "017",
+      "type": "verse_number_correction",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/indriyasthana_ch01.json",
+      "chapter": "Indriyasthana 1",
+      "website_label": "24",
+      "current": {
+        "verse_start": 24,
+        "verse_end": 24
+      },
+      "why": "WisdomLib numbers verses 21-27 one ahead of the Sanskrit (it has no verse \"21\")",
+      "text": "The wise man must recognise that the man, both of whose lips are dark-blue like ripe jambul fruit, has come to the end of his life and is about to die",
+      "evidence": "\"The wise man must recognise…\" = Sanskrit 23 (…नरो धीरो गतायुषम्||२३||)",
+      "proposed_by": "Claude, from comparing the Sanskrit — please confirm or change",
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083011.html",
+      "match": {
+        "label": "24",
+        "text_starts": "The wise man must recognise that the man, both of whose lips are dark-blue like "
+      },
+      "your_fix": {
+        "verse_start": 23,
+        "verse_end": 23
+      }
+    },
+    {
+      "id": "018",
+      "type": "verse_number_correction",
+      "source": "wisdomlib",
+      "file": "data/raw/wisdomlib/indriyasthana_ch01.json",
+      "chapter": "Indriyasthana 1",
+      "website_label": "25",
+      "current": {
+        "verse_start": 25,
+        "verse_end": 25
+      },
+      "why": "WisdomLib numbers verses 21-27 one ahead of the Sanskrit (it has no verse \"21\")",
+      "text": "The sinking man in whom one or more of the pathological conditions of speech have suddenly appeared is sure to die.\n26 Whatever other pathological conditions of complexion and voice [varna-svara] are seen in a patient, wasted of strength and flesh-all of them, denote the dawn of death.\nHere is the recapitulatory verse-",
+      "evidence": "\"The sinking man…\" = Sanskrit 24 (…हीयमानो नास्ति सः||२४||) and the \"26 Whatever other…\" inside it = Sanskrit 25 (यच्चान्यदपि…||२५||)",
+      "proposed_by": "Claude, from comparing the Sanskrit — please confirm or change",
+      "check_on": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083011.html",
+      "match": {
+        "label": "25",
+        "text_starts": "The sinking man in whom one or more of the pathological conditions of speech hav"
+      },
+      "your_fix": {
+        "verse_start": 24,
+        "verse_end": 25
       }
     }
   ]

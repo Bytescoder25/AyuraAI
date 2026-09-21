@@ -8,7 +8,7 @@
   "chapter_title_english": "Oleation therapies",
   "wiki_page": "Sneha Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Sneha_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:26+00:00",
+  "scraped_at": "2026-09-21T11:31:23+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -98,7 +98,8 @@
       "english": "Ghrita alleviates pitta and vata, and is beneficial for rasa, shukra and ojas. Provides relief from burning sensation, softens the tissues, improves voice and complexion.\nSesame oil alleviates vitiated vata, does not aggravate kapha (rather, it improves strength). It is very beneficial for the skin, ushna virya, increases stability, and purifies or cleanses the vagina/ uterus.\nVasa (muscle fat) is useful in healing punctured wounds, fractures, accidental trauma, prolapsed vagina, pain in ear and head, enhancing virility, oleation and for those doing physical exertion.\nMajja (bone marrow) improves strength, semen, rasa, kapha, meda and majja. It especially strengthens bones and useful for oleation.",
       "section": "Benefits of lipids",
       "verse_inferred": false,
-      "range_note": "English marked 17; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "17",
       "is_colophon": false,
       "is_note": false
     },

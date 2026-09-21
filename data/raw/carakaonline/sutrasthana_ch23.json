@@ -8,7 +8,7 @@
   "chapter_title_english": "Over-nutrition, under-nutrition and its disorders",
   "wiki_page": "Santarpaniya Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Santarpaniya_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:26+00:00",
+  "scraped_at": "2026-09-21T11:31:22+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -189,7 +189,8 @@
       "english": "Emaciation of the body, reduction in the power of digestion, strength, complexion, ojas (vital essence of body related with immunity and general strength), semen and muscle tissue, jwara (continuous fever and cough like condition), pain in chest and flanks, anorexia, weakness in the power of hearing sounds, psychosis, delirium, pain in cardiac region, accumulation of stool and urine, pain in calf, thigh and lumber regions, cracking pain in fingers, bones and joints, and such other diseases due to the vitiation of vata(such as urdhava vata upward movement of vata), etc. are caused due to improper nutrition and starvation.",
       "section": "Diseases due to apatarpana(under-nutrition) and their treatment",
       "verse_inferred": false,
-      "range_note": "English marked 27-29; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "27-29",
       "is_colophon": false,
       "is_note": false
     },

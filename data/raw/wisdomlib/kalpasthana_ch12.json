@@ -5,7 +5,7 @@
   "chapter_number": 12,
   "chapter_title": "The Pharmaceutics of the Physic nut [danti-dravanti-kalpa]",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083073.html",
-  "scraped_at": "2026-09-21T11:00:26+00:00",
+  "scraped_at": "2026-09-21T11:31:23+00:00",
   "split": "pages",
   "pages": [
     {
@@ -825,17 +825,18 @@
       "page": "c"
     },
     {
-      "verse_number": "108",
+      "verse_number": "106-107",
       "text": "The purpose of Pharmaceutics; the definition of the purificatory procedures; different aims in the use of each procedure; the qualities of clime etc., the qualities of emetic nut etc., and six hundred preparations; the purpose and the names of preparations and the characteristics of the strong, moderate and the mild types of preparations; the procedure with reference to the stage of disease, the table of measures and the method of preparation of unctuous articles-all this has been described herein.",
       "section": "Resume of the Section",
-      "verse_start": 108,
-      "verse_end": 108,
+      "verse_start": 106,
+      "verse_end": 107,
       "verse_part": null,
       "source_label": "108-107",
-      "label_note": "numbered past the end of the chapter: NIIMH's last verse is 107",
+      "label_note": "fixed by hand (manual_fixes.json item 004)",
       "is_colophon": false,
-      "verse_uncertain": true,
-      "page": "a"
+      "verse_uncertain": false,
+      "page": "a",
+      "verse_inferred": false
     },
     {
       "verse_number": "12",

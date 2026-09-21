@@ -8,7 +8,7 @@
   "chapter_title_english": "Classification and Regimen of food and beverages",
   "wiki_page": "Annapanavidhi Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Annapanavidhi_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:26+00:00",
+  "scraped_at": "2026-09-21T11:31:22+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -59,7 +59,8 @@
       "english": "We shall now expound the different classifications of the articles of diet.\nCorn, pulse, meat, vegetable, fruits, greens, wines, water, milk and its products, sugarcane and its products: these ten and two more, cooked food and adjuvant of foods. Of these, we shall now explain the taste, potency, post-digestive qualities and specific properties.",
       "section": "Classification of food articles",
       "verse_inferred": false,
-      "range_note": "English marked 6-7; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "6-7",
       "is_colophon": false,
       "is_note": false
     },
@@ -112,7 +113,8 @@
       "english": "Shashtika rice is cold in potency, unctuous, not heavy, and sweet. It pacifies the three dosha and stabilizes them. The white variety is the best type of shashtika rice and the dark-white comes next in order\nVaraka (Chinaka- Panicum miliaceum Linn), uddalaka (Vanakodrava- Paspalum scrobiculatum var. sommeronii Stapf.), china, sharada, ujjvala, dardura, the fragrant rice (gandhana), and kuruvinda are slightly different in quality from the shashtika rice.",
       "section": "The qualities of shashtika and vrihi",
       "verse_inferred": false,
-      "range_note": "English marked 14; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "14",
       "is_colophon": false,
       "is_note": false
     },
@@ -542,7 +544,8 @@
       "english": "The flesh of the swan is heavy, hot, unctuous, sweet, enhances voice, complexion, strength, production of semen, is nourishing, and is effective in treating vata.\nThe flesh of the rooster/fowl is unctuous, hot, aphrodisiac, and nourishing. It also helps strengthen the voice, is effective in treating vata and is sudorific (produces sweating)",
       "section": "Qualities of meat of goat and sheep",
       "verse_inferred": false,
-      "range_note": "English marked 66; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "66",
       "is_colophon": false,
       "is_note": false
     },
@@ -790,7 +793,8 @@
       "english": "The eggs of the swan, the chakor, the rooster, the peacock, and the sparrow are beneficial in oligo-spermia, cough, cardiac disorder and pulmonary lesions. They are sweet, non-irritant and immediately strengthening.\nNo other food except flesh is nourishing. Thus, the third group of meats is described.",
       "section": "Qualities of meat of goat and sheep",
       "verse_inferred": false,
-      "range_note": "English marked 85-86; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "85-86",
       "is_colophon": false,
       "is_note": false
     },
@@ -1367,8 +1371,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "141-143",
-      "verse_start": 141,
+      "shloka_number": "142-143",
+      "verse_start": 142,
       "verse_end": 143,
       "verse_part": null,
       "sanskrit": "कषायमधुरंशीतंग्राहिसिम्बि(ञ्चि)तिकाफलम्।\nगाङ्गेरुकीकरीरंचबिम्बीतोदनधन्वनम्॥१४२॥\nमधुरंसकषायंचशीतंपित्तकफापहम्।\nसम्पक्वंपनसंमोचंराजादनफलानिच॥१४३॥",
@@ -1376,6 +1380,8 @@
       "english": "The sinchitika (a type of Badara) fruit is astringent, sweet in taste, cold in potency and astringent in action. The ginkgo fruit (Grewia hirsuta Vahl.), caper berry (Capparis decidua Edgew.), scarlet-fruited gourd/ bimbi phala (Coccinia indica W & A), todan (Grewia species) and fruits of dhaman /dhanvana (Grewia tiliaefolia Vahl.) are sweet, slightly astringent in taste, cold in potency and are effective in curing pitta and kapha. The fully ripe Indian jackfruit/panasa (Artocarpus integrifolia Linn.f.), banana/Mocha (Musa paradisiaca Linn.) and fruits of Indian ape flower tree/rajadana phala (Mimusops hexandra Roxb.) are sweet, slightly astringent, unctuous, cold in potency and heavy",
       "section": "Class of fruits",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "141-143",
       "is_colophon": false,
       "is_note": false
     },
@@ -2624,7 +2630,8 @@
       "english": "The thin gruel of roasted paddy removes fatigue particularly in people ailing with weakened voice.\nThe gruel water of roasted cornflour alleviates thirst and diarrhea, maintains normalcy of tissue elements, is generally considered beneficial to health and even auspicious, stimulates agni and is effective in treating burning sensation as well as fainting. The gruel water of fried corn, well-seasoned, must be given to people suffering from weak and irregular agni, to children, the aged, women and to persons of delicate health.",
       "section": "Class of cooked food preparations",
       "verse_inferred": false,
-      "range_note": "English marked 254-255; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "254-255",
       "is_colophon": false,
       "is_note": false
     },
@@ -2937,7 +2944,8 @@
       "english": "A potion made of grapes, dates and Indian jujube/ kola is heavy and delayed in the intestines. So is the potion made of sweet parushaka (a tree), honey and the products of sugar-cane.\nThe qualities and actions of these beverages should be determined by knowing the individual nature of the substances, the quantity used and the combination of pungent and acidic tastes.",
       "section": "Class of cooked food preparations",
       "verse_inferred": false,
-      "range_note": "English marked 280; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "280",
       "is_colophon": false,
       "is_note": false
     },
@@ -3016,7 +3024,8 @@
       "english": "Til (Sesamum indicum Linn.) oil is an astringent in after-taste, mildly sweet, hot, and diffusive that aggravates pitta and causes constipation and oliguria. It does not increase kapha. It is the best among pacifiers of vata, enhances strength, is good for the skin and increases intelligence and agni. Til oil is considered a very effective vehicle for administering various drugs [286-287]\nThe medicinal properties of the Til oil have also been mentioned in the vedic scriptures - using the oil, the legendary daitya (demon) kings overcame aging, diseases, and fatigue, while gaining great strength in their battles with the Devas (Gods).",
       "section": "Class on food articles",
       "verse_inferred": false,
-      "range_note": "English marked 288; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "288",
       "is_colophon": false,
       "is_note": false
     },

@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Trimarma (diseases of three vital organs)",
   "wiki_page": "Trimarmiya Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:24+00:00",
+  "scraped_at": "2026-09-21T11:31:21+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -50,8 +50,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "5-10",
-      "verse_start": 5,
+      "shloka_number": "6-10",
+      "verse_start": 6,
       "verse_end": 10,
       "verse_part": null,
       "sanskrit": "करोतिविण्मारुतमूत्रसङ्गंक्रमादुदावर्तमतःसुघोरम्|\nरुग्बस्तिहृत्कुक्ष्युदरेष्वभीक्ष्णंसपृष्ठपार्श्वेष्वतिदारुणास्यात्||६||\nआध्मानहृल्लासविकर्तिकाश्चतोदोऽविपाकश्चसबस्तिशोथः|\nवर्चोऽप्रवृत्तिर्जठरेचगण्डान्यूर्ध्वश्चवायुर्विहतोगुदेस्यात्||७||\nकृच्छ्रेणशुष्कस्यचिरात्प्रवृत्तिःस्याद्वातनुःस्यात्खररूक्षशीता|\nततश्चरोगाज्वरमूत्रकृच्छ्रप्रवाहिकाहृद्ग्रहणीप्रदोषाः||८||\nवम्यान्ध्यबाधिर्यशिरोऽभितापवातोदराष्ठीलमनोविकाराः|\nतृष्णास्रपित्तारुचिगुल्मकासश्वासप्रतिश्यार्दितपार्श्वरोगाः||९||\nअन्येचरोगाबहवोऽनिलोत्थाभवन्त्युदाsवर्तकृताःसुघोराः|\nचिकित्सितंचास्ययथावदूर्ध्वंप्रवक्ष्यतेतच्छृणुचाग्निवेश! ||१०||",
@@ -59,6 +59,8 @@
       "english": "Intense and frequent pain in urinary bladder, cardiac region, pelvis, abdomen, and also severe pain in back and sides of chest; flatulence, nausea, cutting pain, piercing pain, indigestion, inflammation of urinary bladder; retention of stool, appearance of nodules in the abdomen, abnormal upward movement of vata, delayed and difficulty in evacuation of dry stool; body becomes rough, ununctuous, and cold and consequently disorders such as fever, dysuria, pravahika (spurious feeling of the need to evacuate stools with straining), cardiac disorders, grahani disorder (malabsorption syndrome), vomiting, blindness, deafness, burning sensation in head, vatodara (affliction of abdomen due to vata), asthila (stony hard tumours), psychological disorders, thirst, hemorrhagic disorders, anorexia, gulma (lump like feeling), cough, dyspnea, rhinitis, facial paralysis and chest pain arise. Many other severe vata disorders are caused by udavarta. Treatment of these ailments will be described hereafter you may listen Agnivesha.",
       "section": "Signs and symptoms of udavarta",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "5-10",
       "is_colophon": false,
       "is_note": false
     },
@@ -72,7 +74,8 @@
       "english": "The patient should be massaged with oil prepared with drugs alleviating sheeta jwara (fever with external cold touch) and then fomented so that the adhered dosha get detached. There after the patient should be managed with suppositories (varti), non-unctuous enema and unctuous purgatives and diet which regulates movement of vata in downward direction.",
       "section": "Treatment of udavarta",
       "verse_inferred": false,
-      "range_note": "English marked 11; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "11",
       "is_colophon": false,
       "is_note": false
     },
@@ -86,7 +89,8 @@
       "english": "Ingredients: equal parts of- shyamatrivrita (Operculina turpethum (L.)), magadhikam (Piper longum (L)), danti (Baliospermum.(Blume)), nilika (Vitex Negundo (Linn)) and 1/10 part of masha(Vigna mungo(L.)).\nMethod of preparation: Triturate the above plants/ powders in cow's urine, then add 2 parts of salt and jaggery in sufficient quantity. Make a suppository of the size and shape of thumb.\nIngredients: oil cake (pinyaka), sauvarchala (a type of salt), hingu (Ferula asafoetida (L)), mustard (Brassica nigra (L)), trikatu (shunthi-Zingiber officinale (Roscoe), maricha- Piper nigrum (Linn), pippali- Piper Longum (Linn.)), yavakshara (Hordeum vulgare (L.)), jaggery.\nIngredients: vidanga (Embelia ribes (Burm.f.)), kampillaka (Mallotus philippensis (Lam.)Muell.Arg.), Shankhinī (Xanthium strumarium (L)), latex of- snuhi (Zingiber officinale (Roscoe)), arka (Calotropis Gigantea (Linn)), Jaggery",
       "section": "Anal suppository (varti) method of preparation and the usage",
       "verse_inferred": false,
-      "range_note": "English marked 14; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "14",
       "is_colophon": false,
       "is_note": false
     },
@@ -113,7 +117,8 @@
       "english": "If the above said therapies fail to produce the desired results the physician should advise oleation and fomentation and administer niruha type of basti (ununctuous medicated enema) using a special combination of herbal decoctions which are sharp (tikshna) in nature and having emetic and purgative properties alongwith, cows urine, oil, alkali, drugs with drugs having sour taste and vata alleviating quality:\nIn vata predominance: The enema should be sour, salty and oily.\nIn pitta predominance: The enema should be with milk.\nIn kapha predominance: The enema should be with urine.\nBenefits of this enema: Relieves retention of urine, stool and flatus, it strengthens the anal region as well as the connected blood vessels.",
       "section": "Anal dusting treatment/ pradhamana (insufflation)",
       "verse_inferred": false,
-      "range_note": "English marked 16; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "16",
       "is_colophon": false,
       "is_note": false
     },
@@ -248,15 +253,17 @@
       "is_note": false
     },
     {
-      "shloka_number": "26-31",
-      "verse_start": 26,
-      "verse_end": 31,
+      "shloka_number": "27-28",
+      "verse_start": 27,
+      "verse_end": 28,
       "verse_part": null,
       "sanskrit": "(गुल्मोदरब्रध्नार्शःप्लीहोदावर्तयोनिशुक्रगदेमेदःकफसंसृष्टेमारुतरक्तेऽवगाढेच||२७||\nगृध्रसिपक्षवधादिषुविरेचनार्हेषुवातरोगेषु|\nवातेविबद्धमार्गेमेदःकफपित्तरक्तेन||२८||",
       "transliteration": "(gulmōdarabradhnārśaḥplīhōdāvartayōniśukragadē |\nmēdaḥkaphasaṁsr̥ṣṭē mārutaraktē'vagāḍhē ca||27||\ngr̥dhrasipakṣavadhādiṣu virēcanārhēṣu vātarōgēṣu|\nvātē vibaddhamārgē mēdaḥkaphapittaraktēna||28||",
       "english": "Thus ends the treatment of udavarta",
       "section": "Diagnosis associated symptoms and treatment of anaha (bloating in upper abdomen) and use of castor oil",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "26-31",
       "is_colophon": false,
       "is_note": false
     },
@@ -504,7 +511,8 @@
       "english": "The seeds of ervaruka- utilissimus (Roxb.), trapusha- Cucumis sativus Linn and kusumbha along with kumkuma- Carthamus tinctorius Linn and vasa- adhatoda vasaka Nees mixed with grape juice(drasha rasa)- Vitis vinifera Linn drink is prepared out of these ingredients which is extremely beneficial in ashmari (urinary calculus), sharkara (graveluria) and all types of dysuria.\nDrink prepared out of seeds of ervaruka- utilissimus (Roxb.), madhuka- Madhuca indica, devadaru- Cedrus deodara Loud should be taken along with tandulodaka (rice washed water)\nDrink prepared out of daruharidra-Berberis vulgaris L, juice of amalaki-Emblica officinalis Gaertn mixed with honey is helpful in pittaja mutra krucchra.",
       "section": "Remedies for pittaja dysuria",
       "verse_inferred": false,
-      "range_note": "English marked 53; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "53",
       "is_colophon": false,
       "is_note": false
     },
@@ -518,7 +526,8 @@
       "english": "In kaphaja dysuria the following remedies are useful:\nAlkaline, hot and sharp medicine and diet\nSudation (Hot fomentation therapies)\nBarley\nMedicated emesis\nNiruha type of medicated enema (non-unctuous enema)\nButtermilk\nMedicated oil prepared by bitter drugs is used for both massages as well as oral intake.",
       "section": "Treatment of kaphaja type of dysuria",
       "verse_inferred": false,
-      "range_note": "English marked 54; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "54",
       "is_colophon": false,
       "is_note": false
     },
@@ -532,7 +541,8 @@
       "english": "The following recipes are useful in kaphaja type of dysuria:\nTrikatu (sunthi, maricha- Piper nigrum Linn, pippali- Piper longum Linn), gokshura- Tribulus terrestris Linn, truti (smaller cardamom)- Elettaria cardamomum Maton and bone of cranes(sarasa) to be taken in kola pramana along with honey and cows urine.\nSmaller cardamom- Elettaria cardamomum Maton and honey along with the juice of kadali- Acacia catechu Willd or kaidarya-(mahanimba)- Ailantus malabarica DC is helpful in dysuria.\nDrink prepared out of seeds of shitivara-Celosia argentea along with butter milk\nDrink prepared out of powder of pravala (coral) along with tandulodaka (rice washed water)\nDecoction or the gruel prepared out of Sapatchchada-Alstonia scholars L. R. Br,Aragvada-Cassia fistula Linn,kebuka- Costus speciosus (Koeing) Sm.,ela-Elettaria cardamomum(L.) Maton, dhava- Anogeissus latifolia Wall.,karanja- Pongamia glabra Linn.,kutaja- Holarrhena antidysenterica (white) Wall,and guduchi- Tinospora cordifolia Miers, are consumed along with honey.",
       "section": "Treatment of kaphaja type of dysuria",
       "verse_inferred": false,
-      "range_note": "English marked 57; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "57",
       "is_colophon": false,
       "is_note": false
     },
@@ -676,7 +686,8 @@
       "english": "If the cause of obstruction is due to the vitiated semen, then the remedies should be decided depending on the dosha predominant for obstruction (vitiation of semen).",
       "section": "Treatment for dysuria caused by obstruction of semen",
       "verse_inferred": false,
-      "range_note": "English marked 69; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "69",
       "is_colophon": false,
       "is_note": false
     },
@@ -716,7 +727,8 @@
       "english": "Drink prepared out of stalk of lily (utpala), tala, kasa, iksubala, iksu, kaseruka juice along with sugar, honey.\nOne should chew sugarcane, vidari and trapusha.\nGhrita (medicated ghee) prepared out of juice of gokshura by adding eight times milk\nDecoction prepared out of drugs of sthiradi (salaparni-Desmodium gangeticum (L.) DC prishnaparni- Cyperus, brahati- Solanum indicum Linn, kantakari- Garcinia morella Desr.Gokshura- Tribulus terrestris Linn.) and kanakadi group taken as single drug or together\nUrethral douche\nMedicated milk prepared with sweet drugs/ drugs having sweet taste, or\nMilk prepared with oil of sweet fruits (seeds)\nTherapeutic measures prescribed for paittika dysuria should be applied in raktaja dysuria as well.",
       "section": "Treatment of dysuria caused by rakta (vitiated blood)",
       "verse_inferred": false,
-      "range_note": "English marked 75; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "75",
       "is_colophon": false,
       "is_note": false
     },
@@ -795,7 +807,8 @@
       "english": "Oil, sauviraka, mastu (curd water/whey), buttermilk, along with salt to be consumed in lukewarm form.\nMedicated oil prepared out of cow's urine, water and salt cures flatulence, gulma (lump like feeling in abdomen), abdominal pain and heart disease.\nDecoction prepared out of punarnava, devadaru, panchamula (roots of bilva, syonaka, gambhari, patala, ganikarnika), rasna, barley grains, bilva (fruit), kulattha, kola. Medicated oil is prepared with above mentioned decoction and used for internally as well as externally (for massage) helps in vataja type of hridroga.\nMedicated ghee prepared with paste of haritaki, sunthi, puskaramula, vayastha (guduchi), kayastha (amalaki), salt and hingu is useful in gulma (lump like feeling in abdomen), chest pain and pain in flanks caused due to aggravated vata.\nPaste of puskaramula, sunthi, sati and haritaki mixed with alkali, water, ghrita and salt cures vatika type of heart disease and vikartika (angina pain)\nDecoction of puskaramula, matulunga, palasa, bhutika, sati, and devadaru sprinkled with the powders of sunthi, jiraka, vacha, yavani, yavaksara, and salt. It should be taken in warm water.\nPaste of haritaki, sati, puskaramula, panchakola (pippali, pippalimula, chavya, chitraka, sunthi), matulunga fried with oil and ghee and to be consumed with jaggery and prasanna (scum of alcohol) and salt cures chest pain, and pain in flanks, back, abdomen, and vagina\nOne aksa each of trikatu (shunti, maricha, pippali), triphala. (Haritaki, bibhitaki, amalaki), draksa,kasmarya,kharjura,parusaka,patha,kantakari,goksura,bala,mahabala,truti(smaller cardamom), tamalaki, kapikacchu, meda, mahameda, madhuka, madhuka, salaparni, satavari, jivaka, prsniparni. All the above should be well-pounded and made into paste.\nOne prasta of ghee and buffalo's curd to be added and cook all the above together and taken in dose of one pala, mixed with half pala of honey. It useful in dyspnea, cough, anemia, halimaka (type of jaundice), heart disease and disorders of grahani (malabsorption syndrome)",
       "section": "Treatment of vataja hridroga",
       "verse_inferred": false,
-      "range_note": "English marked 86-89; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "86-89",
       "is_colophon": false,
       "is_note": false
     },
@@ -809,7 +822,8 @@
       "english": "In case of aggravated pitta dosha:\nCold anointings, affusion and purgation therapy is indicated. After purgation the patient is advised, pitta -alleviating diet combined with draksha, sugar,honey and parusaka.\nPatient can also consume the paste of yastimadhu and katu rohini along with sugar water.\nIn case of chest wound after proper examination the medicated ghrita and the recipes of sarpirguda are used\nIn pittaja hridroga, the patient should be kept on diet of soup of wild animals prepared out of cow's milk.By this all pittaja disorders located blood (diseases pertaining to the bloodstream) get pacified.\nFormulas useful in pittaja heart disease: medicated ghee prepared by buffalo's ghee and milk\nBuffalo's ghee along with milk and Paste of draksha, bala, sreyasi (rasna) and sarkara\nBuffalo's ghee along with milk, kharjura, vira, rishabhaka and utpala\nBuffalo's ghee, milk, kakoli, meda, mahameda and jivaka\nPaste of kaseruka, saivala, sringavera (sunthi), prapaundarika, madhuka, tuber of lotus stem, ghee and milk. Cooking all the above together added with honey (one fourth in quantity of ghee) alleviates paittika hridroga.\nGhee and paste of laghu panchamula. Cook the above togetherand taken with milk, grape juice or sugar cane juice is helpful in paittika hridroga.\nCold juice of sweet fruits or sugar cane is useful in paittika hridroga.",
       "section": "Treatment of pittaja hridroga",
       "verse_inferred": false,
-      "range_note": "English marked 95; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "95",
       "is_colophon": false,
       "is_note": false
     },
@@ -823,7 +837,8 @@
       "english": "Treatment should be done after the administration of fomentation/ sudation, therapeutic emesis and fasting therapies.\nDiet: Barley is to be taken as food along with the juice of kulattha and dhanyaka.\nDrinks with sharp (tikshna) attribute are wholesome.",
       "section": "Treatment of kaphaja hridroga",
       "verse_inferred": false,
-      "range_note": "English marked 96; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "96",
       "is_colophon": false,
       "is_note": false
     },
@@ -971,8 +986,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "107-109",
-      "verse_start": 107,
+      "shloka_number": "108-109",
+      "verse_start": 108,
       "verse_end": 109,
       "verse_part": null,
       "sanskrit": "ततस्तुरोगाःक्षवथुश्चनासाशोषःप्रतीनाहपरिस्रवौच|\nघ्राणस्यपूतित्वमपीनसश्चसपाकशोथार्बुदपूयरक्ताः||१०८||\nअरूंषिशीर्षश्रवणाक्षिरोगखालित्यहर्यर्जुनलोमभावाः|\nतृट्श्वासकासज्वररक्तपित्तवैस्वर्यशोषाश्चततोभवन्ति||१०९||",
@@ -980,6 +995,8 @@
       "english": "Each of the above types will turn into dushtapratishyaya if the patient neglect appropriate treatment and continues unwholesome diet, all the dosha get excessively aggravated and as a result this disease is caused.\nSigns of dushtapratishyaya:\nSneezing, dryness of nasal mucosa, pratinaha (nasal obstruction), parisrava (excessive discharge from nose), foul smell in nostrils (ozena), apinasa (chronic rhinitis), inflammation (suppurative rhinitis), swelling (edematous rhinitis), nasarbuda (growth/nasal tumor), puya rakta (purulent and sanguineous rhinitis), arumsi (furunculosis), disorders of head, ear and eye, baldness, graying of hair or whitening of body hairs, thirst, dyspnea, cough, fever, internal hemorrhage, hoarseness of voice and cachexia.",
       "section": "Dushtapratishyaya (persistent rhinitis)",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "107-109",
       "is_colophon": false,
       "is_note": false
     },
@@ -1305,7 +1322,8 @@
       "english": "Treatment of vataja pinasa (vata dominant chronic rhinitis) if associated with cough and abnormal voice (hoarseness of voice):\nConsume ghee and yavakshara\nDrink hot meat soup or warm milk\nInhalation of unctuous medicated smoke.\nVarti (smoking wick/cigarette) is to be prepared out of shatahva, twak, bala roots, bark of shyonaka, eranda root, bark of bilva, aragvadha and beeswax, muscle-fat and ghee. Use this as varti (cigarette) to smoke.\nAlternative formula can be adopted by the physician for smoke inhalation in cases of acute coryza /rhinitis: Roasted barley flour and ghee, mix together and keep in an earthen saucer, and cover it with another saucer having hole in the middle, seal the joint of these two earthen saucers then keep it over the fire. Reed should be fixed to the hole in the upper saucer. The smoke coming out of this is to be inhaled in acute rhinitis.\nIf pain in temples, head and forehead, fomentation with warm palms and poultices should be used.\nIf sneezing, nasal obstruction or discharge, etc. then fomentation with bolus type (sankara sweda) and other such types fomentation to be done after adequate massage.\nThe patient should also inhale powders of rohisha, jiraka, vacha, tarkari, chorakaor powders of- twak, patra, maricha, ela, upakunchika.\nIf there is dryness of nasal passage, shringataka (vital spot where the junction of vessels supplying nourishment to eye, nose and ear) nose and eye then oil inhalation is advisable.\nAlso, the following oil known as anu-taila:\nSesame seeds are impregnated in goat's milk paste is prepared and triturated with goat's milk again. Add madhuka and heat this paste on mild fire. Extract the oil and add decoction of dashamula and paste of rasna, madhuka and saindhava. Cook the above repeatedly for ten times. The processed in this manner is called anu-tailam.",
       "section": "Treatment of vataja pinasa",
       "verse_inferred": false,
-      "range_note": "English marked 139-140; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "139-140",
       "is_colophon": false,
       "is_note": false
     },
@@ -1358,7 +1376,8 @@
       "english": "General Treatment of pittaja pinasa:\nOne should be given ghee prepared with shringavera or milk boiled with shringavera for digestion of morbid matter.\nThere after, when the morbidity is ripened, head evacuation/errhines should be administered.",
       "section": "Treatment of pittaja pinasa",
       "verse_inferred": false,
-      "range_note": "English marked 144; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "144",
       "is_colophon": false,
       "is_note": false
     },
@@ -1372,7 +1391,8 @@
       "english": "Errhine formulas:\nFormula for ripened type of rhinitis/ Pakva-pinasa: Oil prepared out of patha, haridra, daruharidra, murva, pippali, tender leaves of jati and danti.\nTreatment of puya-rakta (purulent and sanguinous rhinitis): Decoctions and snuffs/ inhalation therapies prescribed in raktapitta should be administered.\nTreatment of inflammation, burning sensation and boils etc: Cooling ointments and affusions should be applied.\nIn pittaja type of rhinitis inhalations and the decoctions used should be sweet in taste and cooling.\nIn case of rhinitis of less aggravated pitta, purgation with unctuous drugs should be administered.\nDiet in case of coryza having mild pitta involvement: ghee, milk, barley, rice, wheat, meat soup of wild animals, cooling, sour and bitter vegetables and soup of mudga etc. are useful.",
       "section": "Treatment of pittaja pinasa",
       "verse_inferred": false,
-      "range_note": "English marked 148; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "148",
       "is_colophon": false,
       "is_note": false
     },
@@ -1425,7 +1445,8 @@
       "english": "General treatment of vataja head diseases: oleation, fomentation and snuffing/ inhalation therapy, vata alleviating diet and poultices are used.\nHot poultices/upanaha: One should use the paste of drugs of the agaru etc group, jivaniya group, sumanas (flowers of jati) or of fish or meat fried in oil and used for lukewarm poultices.\nRasnadi-tailam:\nOil Prepared out of rasna, laghu panchamula, milk and oil used for nasya cures headache.\nOil prepared out of rasna, kakoli, kshirakakoli, sharkara and such oil when used for nasya cures headache.\nBaladya-tailam: The following nasya alleviates all supraclavicular disorders caused by vata and pitta: One prastha (640 gm) of oil, bala, madhuka, yashti, vidari, chandana, utpala, jivaka, rishabhaka, draksha, sharkara, milk, 1/2 tula (2 kg) of meat soup of wild animals cooked together and oil prepared in this manner is used for nasya. [161-162]\nMayura-ghrita: This ghrita is beneficial in diseases of head, facial paralysis, diseases of ear, eye, nose, tongue, palate, mouth, throat and other supraclavicular disorders.\nPeacock (which is devoid of feathers, bile, intestines, feces, beak and feet) along with dashamula, bala, rasna, triphala, madhuka and water are mixed together. Decoction is prepared of all the above. To this one prastha (640 gm) ghee, one prastha (640 gm) milk, one karsha (10 gm) paste of madhuradi gana drugs is added and prepared ghrita is well known as mayura ghrita thus ends the description of mayura ghrita.",
       "section": "Treatment of vataja head diseases",
       "verse_inferred": false,
-      "range_note": "English marked 163-165; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "163-165",
       "is_colophon": false,
       "is_note": false
     },
@@ -1465,7 +1486,8 @@
       "english": "General Treatment of paittika head diseases: Ghee, Milk, affusions, cold pastes/poultice, snuffs of drugs having cold potency, ghee prepared out of drugs belonging to jivaniya group and pitta-alleviating diet (food and drinks) should be taken.\nOintment and affusion in pittaja diseases of head: Chandana, ushira, madhuyashti, bala, vyaghranakha, utpala and milk (for trituration) made into paste and can be anointed on the patient of paittika disease of head and also the decoction prepared out of above drugs can be used for affusion in paittika diseases of head.\nThe snuff in pittaja diseases of head:Paste prepared of twak, patra, sarkara along with rice water should be squeeze to extract out the juice and put the same in the nostrils followed by administration of ghee as nasya.\nThe nasya in diseases of head: Ghee fortified with ingredients such as madhuyashti, chandana, ananta and milk is used for nasya. Similarly medicated ghee prepared from sharkara, draksha, madhuka is useful in pittaja head disease.",
       "section": "Treatment of pittaja diseases of head",
       "verse_inferred": false,
-      "range_note": "English marked 179; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "179",
       "is_colophon": false,
       "is_note": false
     },
@@ -1505,7 +1527,8 @@
       "english": "Therapeutic measures prescribed for all the three types of head diseases should be administered in sannipatika head diseases.",
       "section": "Treatment of tridoshika/sannipatika head diseases",
       "verse_inferred": false,
-      "range_note": "English marked 183; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "183",
       "is_colophon": false,
       "is_note": false
     },
@@ -1519,26 +1542,29 @@
       "english": "Strong errhine having sharply acting (teekshna) ingredients should be administered.\nMedicated errhine prepared after fortifying oil with twak, danti, vyaghranakha, vidanga, navamallika, apamarga fruits and seeds of naktamala and shirisha, kshavaka, ashmantaka, bilva, haridra, hingu, yuthika, phanijjaka along with four times the volume in sheep urine should be used or the same herbs may also be used for insufflation. [184-185]\nThe squeezed juice prepared from seeds of sigru karanja and trikatu may be put in the nostrils/ avapeedana. Similarly decoction, fresh juice, alkali preparation, powder preparation, paste of the same drugs may also be used for avapeedana in nostrils.\nThus ends the treatment of head disease.",
       "section": "Treatment of head disease due to micro organisms/ krimija",
       "verse_inferred": false,
-      "range_note": "English marked 186; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "186",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "187",
+      "shloka_number": "187-195",
       "verse_start": 187,
-      "verse_end": 187,
+      "verse_end": 195,
       "verse_part": null,
       "sanskrit": "शुक्ततिक्तकटुक्षौद्रकषायैःकवलग्रहः|\nधूमःप्रधमनंशुद्धिरधश्छर्दनलङ्घनम्||१८७||\nभोज्यंचमुखरोगेषुयथास्वंदोषनुद्धितम्|\nपिप्पल्यगुरुदार्वीत्वग्यवक्षाररसाञ्जनम्||१८८||\nपाठांतेजोवतींपथ्यांसमभागंविचूर्णयेत्|\nमुखरोगेषुसर्वेषुसक्षौद्रंतद्विधारयेत्||१८९||\nसीधुमाधवमाध्वीकैःश्रेष्ठोऽयंकवलग्रहः|\nतेजोह्वामभयामेलांसमङ्गांकटुकांघनम्||१९०||\nपाठांज्योतिष्मतींलोध्रंदार्वींकुष्ठंचचूर्णयेत्|\nदन्तानांघर्षणंरक्तस्रावकण्डूरुजापहम्||१९१||\nपञ्चकोलकतालीसपत्रैलामरिचत्वचः|\nपलाशमुष्ककक्षारयवक्षाराश्चचूर्णिताः||१९२||\nगुडेपुराणेद्विगुणेक्वथितेगुटिकाःकृताः|\nकर्कन्धुमात्राःसप्ताहंस्थितामुष्ककभस्मनि||१९३||\nकण्ठरोगेषुसर्वेषुधार्याःस्युरमृतोपमाः|\nगृहधूमोयवक्षारःपाठाव्योषंरसाञ्जनम्||१९४||\nतेजोह्वात्रिफलालोध्रंचित्रकश्चेतिचूर्णितम्|\nसक्षौद्रंधारयेदेतद्गलरोगविनाशनम्||१९५||",
       "transliteration": "śuktatiktakaṭukṣaudrakaṣāyaiḥ kavalagrahaḥ|\ndhūmaḥ pradhamanaṁ śuddhiradhaśchardanalaṅghanam||187||\nbhōjyaṁ ca mukharōgēṣu yathāsvaṁ dōṣanuddhitam|\npippalyagurudārvītvagyavakṣārarasāñjanam||188||\npāṭhāṁ tējōvatīṁ pathyāṁ samabhāgaṁ vicūrṇayēt|\nmukharōgēṣu sarvēṣu sakṣaudraṁ tadvidhārayēt||189||\nsīdhumādhavamādhvīkaiḥ śrēṣṭhō'yaṁ kavalagrahaḥ|\ntējōhvāmabhayāmēlāṁ samaṅgāṁ kaṭukāṁ ghanam||190||\npāṭhāṁ jyōtiṣmatīṁ lōdhraṁ dārvīṁ kuṣṭhaṁ ca cūrṇayēt|\ndantānāṁ gharṣaṇaṁ raktasrāvakaṇḍūrujāpaham||191||\npañcakōlakatālīsapatrailāmaricatvacaḥ|\npalāśamuṣkakakṣārayavakṣārāśca cūrṇitāḥ||192||\nguḍē purāṇē dviguṇē kvathitē guṭikāḥ kr̥tāḥ|\nkarkandhumātrāḥ saptāhaṁ sthitā muṣkakabhasmani||193||\nkaṇṭharōgēṣu sarvēṣu dhāryāḥ syuramr̥tōpamāḥ|\ngr̥hadhūmō yavakṣāraḥ pāṭhā vyōṣaṁ rasāñjanam||194||\ntējōhvā triphalā lōdhraṁ citrakaścēti cūrṇitam|\nsakṣaudraṁ dhārayēdētadgalarōgavināśanam||195||",
       "english": "Gargling/ holding paste of drugs in mouth (kavala graha) of contents such as vinegar, decoction of bitter and pungent drug and honey. Medicated smoking, insufflation, purgation, emesis, fasting and diet which alleviates the aggravated dosha are beneficial in oral diseases.",
       "section": "General treatment of diseases of the mouth",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "187",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "204-205",
-      "verse_start": 204,
+      "shloka_number": "196-205",
+      "verse_start": 196,
       "verse_end": 205,
       "verse_part": null,
       "sanskrit": "कालकंनामतच्चूर्णंदन्तास्यगलरोगनुत्|\nइतिकालकचूर्णम्|\nमनःशिलायवक्षारोहरितालंससैन्धवम्||१९६||\nदार्वीत्वक्चेतितच्चूर्णंमाक्षिकेणसमायुतम्|\nमूर्च्छितंघृतमण्डेनकण्ठरोगेषुधारयेत्||१९७||\nमुखरोगेषुचश्रेष्ठंपीतकंनामकीर्तितम्|\nइतिपीतकचूर्णम्|\nमृद्वीकाकटुकाव्योषंदार्वीत्वक्त्रिफलाघनम्||१९८||\nमूर्च्छितंघृतमण्डेनकण्ठरोगेषुधारयेत्|\nपाठारसाञ्जनंमूर्वातेजोह्वेतिचचूर्णितम्||१९९||\nक्षौद्रयुक्तंविधातव्यंगलरोगेभिषग्जितम्|\nयोगास्त्वेतेत्रयःप्रोक्तावातपित्तकफापहाः||२००||\nकटुकातिविषापाठादार्वीमुस्तकलिङ्गकाः|\nगोमूत्रक्वथिताःपेयाःकण्ठरोगविनाशनाः||२०१||\nस्वरसःक्वथितोदार्व्याघनीभूतोरसक्रिया|\nसक्षौद्रामुखरोगासृग्दोषनाडीव्रणापहा||२०२||\nतालुशोषेत्वतृष्णस्यसर्पिरौत्तरभक्तिकम्|\nनावनंमधुराःस्निग्धाःशीताश्चैवरसाहिताः||२०३||\nमुखपाकेसिराकर्मशिरःकायविरेचनम्|\nमूत्रतैलघृतक्षौद्रक्षीरैश्चकवलग्रहाः||२०४||\nसक्षौद्रास्त्रिफलापाठामृद्वीकाजातिपल्लवाः|\nकषायतिक्तकाःशीताःक्वाथाश्चमुखधावनाः||२०५||",
@@ -1546,6 +1572,8 @@
       "english": "Pippalyadi-churna:Take equal quantity each of pippali, aguru, daruharidra bark, yavakshara, rasanjana, patha, tejovati, haritaki. Powder all the above drugs and Mix with honey. This linctus is to be kept in the mouth in all diseases of the mouth.\nMix all the above mentioned drugs by adding sidhu (wine prepared out of sugarcane juice), madhava (wine prepared out of honey) and madhvika (wine prepared out of madhuka) together and used for gargling in all diseases of the mouth.\nTejovatyadi tooth - powder: Brushing with powder of tejohva/tejabala, haritaki, ela, samanga, katuka, ghana/musta, patha, jyotismati, lodhra, daruharidra, kustha reduces bleeding, itching and pain in the teeth. [190-191]\nKshara-gutika:Panchakola (pippali, pippalimula, chavya, chitraka, nagara), talisapatra, ela, maricha, twak, alkali of palasa, mustaka and yavaksara. Powder all of the above and cooked together with two times old jaggery. Make pills the size of small karkandu (jujube/ber fruit).Keep them within the heap of ash (alkali) of muskaka for a week. These pills are like ambrosia when kept in mouth for all throat disorders. [192-194]\nKalaka- churna:Powders of grahadhooma (kitchen shoot), yavakshara, patha, trikatu, rasanjana, tejohva, triphala, lodhra, chitraka and honey mix all the above together and keep in mouth (slowly sucked) it cures throat disease. This is called as kalaka churna and it alleviates diseases of teeth, mouth and throat. Thus ends the description of kalaka churna. [194-196]\nPitaka churna:Powder of manahshila (realgar), yavakshara, haratala (orpiment), saindhava (rock-salt), daruharidra bark mixed alongwith honey and ghee-scum and is kept in the mouth for cure of oral disease. It is known as pitaka-churna, this is an excellent remedy for oral diseases.Thus ends the description of pitaka-churna. [196-198]\nMridvika, katuka, trikatu, daruharidra bark, triphala, musta and ghee-scum is to be kept in the mouth for diseases of the throat. [198-199]\nPatha, rasanjana, murva, tejohva and honey kept in the mouth for the treatment of throat diseases. [199-200]\nKatuka, ativisa, patha, daruharidra, musta, indrayava and cow's urine. Boil together; this decoction is used to cure throat disorders.\nRasakriya (the decoction of daruharidra boiled and solidified) and honey, is used to cure oral diseases and used in diseases caused by vitiation of blood and sinuses (nadi- vrana).\nIn case of dryness of palate in non polydipsia (atrishna): ghee should be given to drink after meals (uttara-bhaktikam). Also, give snuff (inhalation therapy). Meat soups having sweet, unctuous and cold qualities should be given.\nTreatment of stomatitis: Venesection (rakta mokshana therapy), head -evacuation errhines and purgation therapy, gargling (kavala-graha therapy) with cow's urine, oil, ghee, honey and milk, similarly another gargle with triphala, patha, mrdvika, tender leaves of jati and honey is helpful in stomatitis. Also mouth should be washed with astringent, bitter and cold decoctions.",
       "section": "General treatment of diseases of the mouth",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "204-205",
       "is_colophon": false,
       "is_note": false
     },
@@ -1572,7 +1600,8 @@
       "english": "Kaval graham (gargles/keeping thin paste of drugs in the mouth), dhuma (smoking therapy), mukha dhavana (mouth washes), delicious food and drink, gladdening and consolation is helpful in anorexia.",
       "section": "General treatment of anorexia",
       "verse_inferred": false,
-      "range_note": "English marked 215; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "215",
       "is_colophon": false,
       "is_note": false
     },
@@ -1586,7 +1615,8 @@
       "english": "Gargle to be used for vatika type anorexia: Gargles prepared from kustha, sauvarchala, jiraka, sharkara, maricha, bida, oil, and honey.\nGargle to be used for paittika anorexia: Gargle of amalaki/dhatri, ela, padmaka, usira, pippali, utpala, chandana, oil and honey.\nGargle to be used for kaphaja anorexia: Gargle of lodhra, tejovati, haritaki, trikatu, yavakshara, oil and honey.\nGargle to be used in tri-doshic/sannipatika anorexia: Fresh juice of pomengranate, jiraka, sarkara, oil and honey.\nKaravyadi-yoga: Karavi, maricha, jiraka, draksha, vrikshamla, dadima, sauvarchala, jaggery and honey. This (gargle) cures all types of anorexia.\nGeneral treatment of vatika anorexia is medicated enema.\nGeneral treatment of paittika anorexia is purgation therapy.\nGeneral treatment of kaphaja anorexia is medicated emesis therapy.\nGeneral treatment of psychological anorexia: Delicious favorite foods pleasing the heart, gladdening the patient should be given.\nThus ends the description of the treatment of arochaka (anorexia).",
       "section": "General treatment of anorexia",
       "verse_inferred": false,
-      "range_note": "English marked 220; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "220",
       "is_colophon": false,
       "is_note": false
     },
@@ -1600,7 +1630,8 @@
       "english": "Vata alleviating treatment on the line listed under pinasa (vatika type of rhinitis) to be applied such as anointing, drops and snuffing as prescribed for pinasa.\nSurgical measures/treatment prescribed for vrana (ulcer) should be adopted. Diet and ear drop should be used depending upon the dosha involvement.",
       "section": "Treatment of suppuration and discharge",
       "verse_inferred": false,
-      "range_note": "English marked 221; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "221",
       "is_colophon": false,
       "is_note": false
     },
@@ -1614,7 +1645,8 @@
       "english": "Hingvadi taila: Mustard oil, hingu, tumburu, sunthi cooked all together is useful for ear ache.\nDevadarvyadi-taila:Devadaru, vacha, shunthi, shatahva, kushtha, rock salt, oil and goat's urine cooked together cures earache.\nGandha-taila:Cowrie ash (one should collect cowries and burn them in new earthen pot). This ash should be washed with water (alkaline water is obtained) and paste of rasanjana and sunthi should be prepared.\nWith all the above, perfumed oil should be fortified by cooking together. Ear drop with this medicated oil cures earache.",
       "section": "Specific formulas for ear disease",
       "verse_inferred": false,
-      "range_note": "English marked 224-225; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "224-225",
       "is_colophon": false,
       "is_note": false
     },
@@ -1628,7 +1660,8 @@
       "english": "Kshara-taila: Ash of dry radish (dry radish cut into pieces and burnt to prepare ash), oil should be cooked by adding the paste of alkali preparation in total one fourth of quantity of oil of hingu, shunthi, shatapushpa, vacha, kushtha, devadaru, shigru, rasanjana, sauvarchala lavana, yavakshara, svarjika, audbhida, saindhava lavana, bhurja nodes, bida lavana, musta and four times the oil - madhusukta, juice of matulunga, kadali should be added. This kshara taila should be dropped into the ear which cures deafness, tinnitus, severe purulent discharge and parasitic infestation of the ear and ear ache. [226-229]\nTreatment in general of mouth, ear and eyes diseases:In case of mouth, ear and eye disorders, the physician should, first evaluate strength and weakness of dosha and the season, and thereafter decide the treatment/ therapies described for different types of pinasa (rhinitis). Thus ends the description of treatment of ear diseases.",
       "section": "Specific formulas for ear disease",
       "verse_inferred": false,
-      "range_note": "English marked 230; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "230",
       "is_colophon": false,
       "is_note": false
     },
@@ -1707,21 +1740,23 @@
       "english": "Paste made with all the above mentioned drugs.\nWhile application of the paste over the eye lids, the eye-lashes should not be touched. When the disease is matured, collyrium (anjana) may be applied (into the eye) every third day without touching the eyelids.",
       "section": "Treatment of sannipataja eye diseases",
       "verse_inferred": false,
-      "range_note": "English marked 236; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "236",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "240-245",
+      "shloka_number": "240-251",
       "verse_start": 240,
-      "verse_end": 245,
+      "verse_end": 251,
       "verse_part": null,
       "sanskrit": "बृहत्येरण्डमूलत्वक्शिग्रोःपुष्पंससैन्धवम्|\nअजाक्षीरेणपिष्टंस्याद्वर्तिर्वाताक्षिरोगनुत्||२४०||\nसुमनःकोरकाःशङ्ख्स्त्रिफलामधुकंबला|\nपित्तरक्तापहावर्तिःपिष्टादिव्येनवारिणा||२४१||\nसैन्धवंत्रिफलाव्योषंशङ्खनाभिःसमुद्रजः|\nफेनःशैलेयकंसर्जोवर्तिःश्लेष्माक्षिरोगनुत्||२४२||\nअमृताह्वाबिसंबिल्वंपटोलंछागलंशकृत्|\nप्रपौण्डरीकंयष्ट्याह्वंदार्वीकालानुसारिवा||२४३||\nएषामष्टपलान्भागान्सुधौताञ्जर्जरीकृतान्|\nतोयेपक्त्वारसेपूतेभूयःपक्वेरसेघने||२४४||\nकर्षंचश्वेतमरिचाज्जातीपुष्पान्नवात्पलम्|\nचूर्णंक्षिप्त्वाकृतावर्तिःसर्वघ्नीदृक्प्रसादनी||२४५||\nशङ्खप्रवालवैदूर्यलौहताम्रप्लवास्थिभिः|\nस्रोतोजश्वेतमरिचैर्वर्तिःसर्वाक्षिरोगनुत्||२४६||\nशाणार्धंमरिचाद्द्वौचपिप्पल्यर्णवफेनयोः|\nशाणार्धंसैन्धवाच्छाणानवसौवीरकाञ्जनात्||२४७||\nपिष्टंसुसूक्ष्मंचित्रायांचूर्णाञ्जनमिदंशुभम्|\nकण्डूकाचकफार्तानांमलानांचविशोधनम्||२४८||\nबस्तमूत्रेत्र्यहंस्थाप्यमेलाचूर्णंसुभावितम्|\nचूर्णाञ्जनंहितैमिर्यक्रिमिपिल्लमलापहम्||२४९||\nसौवीरमञ्जनंतुत्थंताप्योधातुर्मनःशिला|\nचक्षुष्यामधुकंलोहामणयःपौष्पमञ्जनम्||२५०||\nसैन्धवंशौकरीदंष्ट्राकतकंचाञ्जनंशुभम्|\nतिमिरादिषुचुर्णंवावर्तिर्वेयमनुत्तमा||२५१||",
       "transliteration": "br̥hatyēraṇḍamūlatvak śigrōḥ puṣpaṁ sasaindhavam|\najākṣīrēṇa piṣṭaṁ syādvartirvātākṣirōganut||240||\nsumanaḥkōrakāḥ śaṅkhastriphalā madhukaṁ balā|\npittaraktāpahā vartiḥ piṣṭā divyēna vāriṇā||241||\nsaindhavaṁ triphalā vyōṣaṁ śaṅkhanābhiḥ samudrajaḥ|\nphēnaḥ śailēyakaṁ sarjō vartiḥ ślēṣmākṣirōganut||242||\namr̥tāhvā bisaṁ bilvaṁ paṭōlaṁ chāgalaṁ śakr̥t|\nprapauṇḍarīkaṁ yaṣṭyāhvaṁ dārvī kālānusārivā||243||\nēṣāmaṣṭapalān bhāgān sudhautāñjarjarīkr̥tān|\ntōyē paktvā rasē pūtē bhūyaḥ pakvē rasē ghanē||244||\nkarṣaṁ ca śvētamaricājjātīpuṣpānnavāt palam|\ncūrṇaṁ kṣiptvā kr̥tā vartiḥ sarvaghnī dr̥kprasādanī||245||\nśaṅkhapravālavaidūryalauhatāmraplavāsthibhiḥ|\nsrōtōjaśvētamaricairvartiḥ sarvākṣirōganut||246||\nśāṇārdhaṁ maricāddvau ca pippalyarṇavaphēnayōḥ|\nśāṇārdhaṁ saindhavācchāṇā nava sauvīrakāñjanāt||247||\npiṣṭaṁ susūkṣmaṁ citrāyāṁ cūrṇāñjanamidaṁ śubham|\nkaṇḍūkācakaphārtānāṁ malānāṁ ca viśōdhanam||248||\nbastamūtrē tryahaṁ sthāpyamēlācūrṇaṁ subhāvitam|\ncūrṇāñjanaṁ hi taimiryakrimipillamalāpaham||249||\nsauvīramañjanaṁ tutthaṁ tāpyō dhāturmanaḥśilā|\ncakṣuṣyā madhukaṁ lōhā maṇayaḥ pauṣpamañjanam||250||\nsaindhavaṁ śaukarī daṁṣṭrā katakaṁ cāñjanaṁ śubham|\ntimirādiṣu curṇaṁ vā vartirvēyamanuttamā||251||",
       "english": "Ashchyotana - eye douche formulas for eye diseases.\nEye drop for vatika eye disease: Decoction is prepared of bilvadi (brihat panchamula- bilva, syonaka, gambhari, patala and ganikarnika), eranda, tarkari, brihati, madhushigru and water. Use it as eye drops while warm.\nEye drop for paittika eye disease:Decoction is prepared with prthivika, daruharidra, manjistha, laksha, two types of madhuka, utpala and water and sugar. Use it as eye drop at cold temperature. Eye drop pacifies rakta and pitta disease.\nEye drop for kaphaja disease: Decoction of shunthi, triphala, musta, nimba, vasa and water used when warm as eye drop is beneficial.\nEye drops in sannipatika eye disease: All the above formulations mixed together should be used.\nVarti (medicated bougies) for vatika eye diseases:\nBrahatyadi-varti: Pound the herbs such as brihati, root- bark of eranda, shigru flowers, saindhava lavana and goat's milk and triturate in milk. Make into a varti, and using it (after rubbing) alleviates vataja eye diseases.\nVarti in paittika eye diseases:\nSumanahkoradi-varti: Buds of jati pushpa (sumana), shankha(conch), triphala, madhuka, bala, rain water(distilled) are collected pound the above ingredients in the water. Make into a varti. This varti alleviates eye diseases caused due to rakta and pitta.\nVarti for kaphaja eye diseases:\nSaindhavadi-varti: Saindhava lavana, triphala, trikatu, sankhanabhi, samudraphena, shaileyaka, sarja (rasa). Make the above into a bougie it cures kaphaja eye disease.\nVarti for tridoshic/sannipatika eye diseases: Coarse powder each of guduchi, lotus stem, bilva, patola, goat's feces, prapaundarika,madhuyashti, daruharidra, kalanusariva in the quantity of eight pala should be washed well and boil them in water and then strain. Reheat till it is thickened. To this add one karsha (12 grams) powder of shweta maricha, one pala powder of fresh jati flowers. Make the above into a bougie. Application of this cures sannipatika eye disease and also promotes eye-sight.",
       "section": "Treatment of sannipataja eye diseases",
       "verse_inferred": false,
-      "range_note": "English marked 243-245; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "243-245",
       "is_colophon": false,
       "is_note": false
     },

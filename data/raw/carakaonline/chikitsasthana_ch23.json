@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Visha (various types of poisoning)",
   "wiki_page": "Visha Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Visha_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:24+00:00",
+  "scraped_at": "2026-09-21T11:31:21+00:00",
   "shlokas": [
     {
       "shloka_number": "1-3",
@@ -826,7 +826,8 @@
       "english": "In general the following are the signs and symptoms of spider bite-swelling, boils, white-black-red or yellow, fever, terrible dyspnea, burning sensation, hiccups and stiffness in head.",
       "section": "General features",
       "verse_inferred": false,
-      "range_note": "English marked 146; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "146",
       "is_colophon": false,
       "is_note": false
     },
@@ -1247,16 +1248,17 @@
       "is_note": false
     },
     {
-      "shloka_number": "177-179",
+      "shloka_number": "177-178",
       "verse_start": 177,
-      "verse_end": 179,
+      "verse_end": 178,
       "verse_part": null,
       "sanskrit": "कण्डूनिस्तोदवैवर्ण्यसुप्तिक्लेदोपशोषणम् |\nविदाहरागरुक्पाकाः शोफो ग्रन्थिनिकुञ्चनम् ||१७७||\nदंशावदरणं स्फोटाः कर्णिका मण्डलानि च |\nज्वरश्च सविषे लिङ्गं विपरीतं तु निर्विषे ||१७८||",
       "transliteration": "kaṇḍūnistōdavaivarṇyasuptiklēdōpaśōṣaṇam|\nvidāharāgarukpākāḥ śōphō granthinikuñcanam||177||\ndaṁśāvadaraṇaṁ sphōṭāḥ karṇikā maṇḍalāni ca|\njvaraśca saviṣē liṅgaṁ viparītaṁ tu nirviṣē||178||",
       "english": "Itching, piercing pain, discoloration, numbness, moistening, drying heat, redness, pain, suppuration, swelling, formation of cysts, shriveling, tearing down of flesh, boils, growths, rashes and fever- these are the signs and symptoms of the poisonous bites. The contrary ones are found in the non poisonous one.",
       "section": "Features of dog bite",
       "verse_inferred": false,
-      "range_note": "English marked 178-179; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "178-179",
       "is_colophon": false,
       "is_note": false
     },
@@ -1573,8 +1575,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "201-202",
-      "verse_start": 201,
+      "shloka_number": "202",
+      "verse_start": 202,
       "verse_end": 202,
       "verse_part": null,
       "sanskrit": "मधूकं मधुकं कुष्ठं शिरीषोदीच्यपाटलाः |\nसनिम्बसारिवाक्षौद्राः पानं लूताविषापहम् ||२०२||",
@@ -1582,6 +1584,8 @@
       "english": "Madhooka (Madhuca longifolia), madhuka (Glycyrrhiza glabra), kushtha (Saussurea lappa), shirisha (Albizzia lebbeck), udichya, patala (Stereospermum suaveolens), nimbi (Azadiracta indica), sariva (Hemidesmus indicus) and honey- this is taken as potion to destroy spider poison.",
       "section": "Treatment of spider poison",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "201-202",
       "is_colophon": false,
       "is_note": false
     },

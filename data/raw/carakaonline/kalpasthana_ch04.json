@@ -8,7 +8,7 @@
   "chapter_title_english": "Pharmaceutical preparations of Dhamargava",
   "wiki_page": "Dhamargava Kalpa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Dhamargava_Kalpa_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:24+00:00",
+  "scraped_at": "2026-09-21T11:31:20+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -189,7 +189,8 @@
       "english": "Powder of one or two fruits of dhamargava is added in decoction prepared out of any one of these drugs - jati (Jasminum grandiflorum Linn.), saumanasayini, Haridra (Curcuma longa Linn.), choraka (Angelica glauca Edgw.), vrischira, masaparni (Teramnus labialis Spreng), mudgaparni (Phaseolus trilobus Ait.), haimavata (Iris ensata Thumb.), bimbi (Coccinia indica W. & A.), punarnava (Boerhaavia diffusa Linn.) and kasmarda (Cassia occidentalis Linn.), should be filtered and taken as an excellent emetic in mental disorders. [16,17]\nGhee extracted from the milk boiled with the fruit of dhamargava should be prepared with phaladi (madanaphala, jimutaka, ikshavaku, indrayava and kritavedhana) drugs.",
       "section": "Different preparations",
       "verse_inferred": false,
-      "range_note": "English marked 18; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "18",
       "is_colophon": false,
       "is_note": false
     },

@@ -68,24 +68,10 @@
     },
     {
       "chapter": "Chikitsasthana 26",
-      "verses": "188-203",
+      "verses": "252-253",
       "anchors": [
         [
-          187,
-          "partial"
-        ],
-        [
-          204,
-          "full"
-        ]
-      ]
-    },
-    {
-      "chapter": "Chikitsasthana 26",
-      "verses": "246-253",
-      "anchors": [
-        [
-          245,
+          251,
           "full"
         ]
       ]
@@ -130,11 +116,6 @@
       "chapter": "Indriyasthana 1",
       "verses": "27",
       "reason": "NIIMH has no text for [27]"
-    },
-    {
-      "chapter": "Chikitsasthana 14",
-      "verses": "97-101",
-      "reason": "neighbouring verses do not match: [(96, 'mismatch'), (102, 'full')]"
     },
     {
       "chapter": "Kalpasthana 12",

@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Raktapitta (Bleeding Disorders)",
   "wiki_page": "Raktapitta Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Raktapitta_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:25+00:00",
+  "scraped_at": "2026-09-21T11:31:22+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -284,8 +284,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "72-77",
-      "verse_start": 72,
+      "shloka_number": "73-77",
+      "verse_start": 73,
       "verse_end": 77,
       "verse_part": null,
       "sanskrit": "उशीरकालीयकलोध्रपद्मकप्रियङ्गुकाकट्फलशङ्खगैरिकाः|\nपृथक् पृथक् चन्दनतुल्यभागिकाःशर्करास्तण्डुलधावनाप्लुताः||७३||\nरक्तं सपित्तं तमकं पिपासां दाहं च पीताः शमयन्ति सद्यः|\nकिराततिक्तं क्रमुकं समुस्तं कमलोत्पले च||७४||\nह्रीबेरमूलानि पटोलपत्रं दुरालभा पर्पटको मृणालम्|\nधनञ्जयोदुम्बरवेतसत्वङ्न्यग्रोधशालेययवासकत्वक्||७५||\nतुगालतावेतसतण्डुलीयंससारिवंमोचरसः समङ्गा|\nपृथक् पृथक् चन्दनयोजितानि तेनैव कल्पेन हितानि तत्र||७६||\nनिशिस्थिता वा स्वरसीकृता वा कल्कीकृतावा मृदिताः शृता वा|\nएते समस्ता गणशः पृथग्वा रक्तं सपित्तं शमयन्ति योगाः||७७||",
@@ -293,6 +293,8 @@
       "english": "Ushira, kaliyaka, lodhra, padmaka, priyangu, katphala, conch and ochre-each taken separately with equal part of sandal along with sugar and dissolved in rice water alleviate quickly internal haemorhage, fainting, thirst and burning sensation.\nKiratatikta, kramuka, musta, prapaundarika, kamala, utpala, hribera (root), patola (leaves), duralabha, parpataka, lotus stalk, bark of arjuna, udumbara, vetasa, nyagrodha, shaileya and yavashaka; tuga, lata (durva), vetasa tanduliya, sariva, mocharasa and lajjalu - each separately mixed with sandal may be administered as above. They collectively as group or separately used in the form of cold infusion, juice, paste, hot infusion or decoction check the hemorrhagic disorder.",
       "section": "Pacification therapy",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "72-77",
       "is_colophon": false,
       "is_note": false
     },
@@ -349,8 +351,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "85-87",
-      "verse_start": 85,
+      "shloka_number": "86-87",
+      "verse_start": 86,
       "verse_end": 87,
       "verse_part": null,
       "sanskrit": "विशेषतो विट्पथसम्प्रवृत्ते पयो मतं मोचरसेन सिद्धम्|\nवटावरोहैर्वटशुङ्गकैर्वा ह्रीबेरनीलोत्पलनागरैर्वा||८६||\nकषाययोगान् पयसा पुरा वा पीत्वाऽनु चाद्यात् पयसैव शालीन्|\nकषाययोगैरथवा विपक्वमेतैः पिबेत् सर्पिरतिस्रवे च||८७||",
@@ -358,6 +360,8 @@
       "english": "Particularly in haemorrhage from rectum milk boiled with mocharasa, or hanging roots or leaf-buds of vata or hribera, nilotpala and nagara (musta) should be taken. After taking the medicinal extracts with milk the patient should take ghee cooked with these extracts.",
       "section": "Treatment of per rectal bleeding",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "85-87",
       "is_colophon": false,
       "is_note": false
     },
@@ -440,8 +444,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "101-109",
-      "verse_start": 101,
+      "shloka_number": "102-109",
+      "verse_start": 102,
       "verse_end": 109,
       "verse_part": null,
       "sanskrit": "भद्रश्रियं लोहितचन्दनं च प्रपौण्डरीकं कमलोत्पले च|\nउशीरवानीरजलं मृणालं सहस्रवीर्या मधुकं पयस्या||१०२||\nशालीक्षुमूलानि यवासगुन्द्रामूलं नलानां कुशकाशयोश्च|\nकुचन्दनं शैवलमप्यनन्ता कालानुसार्या तृणमूलमृद्धिः||१०३||\nमूलापुष्पाणि च वारिजानां प्रलेपनं पुष्करिणीमृदश्च|\nउदुम्बराश्वत्थमधूकलोध्राः कषायवृक्षाः शिशिराश्च सर्वे||१०४||\nप्रदेहकल्पे परिषेचने च तथाऽवगाहे घृततैलसिद्धौ|\nरक्तस्य पित्तस्य च शान्तिमिच्छन् भद्रश्रियादीनि भिषक् प्रयुञ्ज्यात्||१०५||\nधारागृहं भूमिगृहं सुशीतं वनं च रम्यं जलवातशीतम्|\nवैदूर्यमुक्तामणिभाजनानास्पर्शाश्च दाहे शिशिराम्बुशीताः||१०६||\nपत्राणि पुष्पाणि च वारिजानां क्षौमं च शीतं कदलीदलानि|\nप्रच्छादनार्थं शयनासनानां पद्मोत्पलानां च दलाः प्रशस्ताः||१०७||\nप्रियङ्गुकाचन्दनरूषितानां स्पर्शाः प्रियाणां च वराङ्गनानाम्|\nदाहे प्रशस्ताः सजलाः सुशीताः पद्मोत्पलानां च कलापवाताः||१०८||\nसरिद्ध्रदानां हिमवद्दरीणां चन्द्रोदयानां कमलाकराणाम्|\nमनोऽनुकूलाः शिशिराश्च सर्वाः कथाः सरक्तं शमयन्ति पित्तम्||१०९||",
@@ -449,6 +453,8 @@
       "english": "Bhadrashriya, red sandal, prapaundarika, kamala, utpala, ushira, vanira, hribera, mrinala, bigger shatavari, madhuka, payasya, roots of shali, ikshu, yavasa, gundra, nala, kusha, kuchandana, shaivala, ananta, seasonal grass roots (of cold season), riddhi, roots and flowers of aquatic plants, local application of mud from pond, udumbara, ashwattha, madhuka, lodhra and other astringent and cold plants - the physician desiring allevation of raktapitta should use the drugs of the (above) bhadrashriyadi group in anointing, sprinkling, bath and preparation of ghee and oil.\nQuiet cool water chamber, underground chamber, beautiful park cooled with watery air, contact of utensils made of vaidurya, pearls, gems cooled with cold water - these are used in case of burning sensation. Moreover, the beds and chairs be covered with leaves and flowers of aquatic plants, cold silk cloth, banana leaves and leaves of lotus and water lily. Touch of the charming women anointed with priyangu and chandana, and moist and cool breezes from lotus and water lily are commended for use in burning sensation.\nVisit of rivers and lakes, glaciers, ponds having water lily and lotus flowers, shishira (winter) season, favorite and soothing narratives pacify raktapitta.",
       "section": "Treatment of nasal bleeding",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "101-109",
       "is_colophon": false,
       "is_note": false
     },
@@ -462,7 +468,8 @@
       "english": "Now the summing up verse -\nEtiology, aggravation, definition, location, symptoms, passages, curability, incurability and maintainability principle of treatment, diet indicated and contraindicated, purification and pacification measures, all this described by the teacher shall be applied for treatment of raktapitta (hemorrhagic disorder).",
       "section": "Summary",
       "verse_inferred": false,
-      "range_note": "English marked 110; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "110",
       "is_colophon": false,
       "is_note": false
     },

@@ -5,7 +5,7 @@
   "chapter_number": 1,
   "chapter_title": "Prognosis from voice and complexion (varna-svara)",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083011.html",
-  "scraped_at": "2026-09-21T11:00:27+00:00",
+  "scraped_at": "2026-09-21T11:31:24+00:00",
   "content": [
     {
       "verse_number": "1",
@@ -228,56 +228,69 @@
       "verse_uncertain": false
     },
     {
-      "verse_number": "22",
+      "verse_number": "21",
       "text": "Flower-like marks on the nails and the teeth, tartar on the teeth or powdery stuff on the teeth-these, are the symptoms of approaching death.",
+      "section": "Fatal prognostic discolorations and voice-changes",
+      "verse_start": 21,
+      "verse_end": 21,
+      "verse_part": null,
+      "is_colophon": false,
+      "verse_uncertain": false,
+      "source_label": "22",
+      "verse_inferred": false,
+      "label_note": "fixed by hand (manual_fixes.json item 015)"
+    },
+    {
+      "verse_number": "22",
+      "text": "The discoloration of lips, feet, hands, eyes urine and feces, and also of the nails in a weakened patient is a symptom of the approaching end.",
       "section": "Fatal prognostic discolorations and voice-changes",
       "verse_start": 22,
       "verse_end": 22,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "23",
+      "verse_inferred": false,
+      "label_note": "fixed by hand (manual_fixes.json item 016)"
     },
     {
       "verse_number": "23",
-      "text": "The discoloration of lips, feet, hands, eyes urine and feces, and also of the nails in a weakened patient is a symptom of the approaching end.",
+      "text": "The wise man must recognise that the man, both of whose lips are dark-blue like ripe jambul fruit, has come to the end of his life and is about to die",
       "section": "Fatal prognostic discolorations and voice-changes",
       "verse_start": 23,
       "verse_end": 23,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "24",
+      "verse_inferred": false,
+      "label_note": "fixed by hand (manual_fixes.json item 017)"
     },
     {
-      "verse_number": "24",
-      "text": "The wise man must recognise that the man, both of whose lips are dark-blue like ripe jambul fruit, has come to the end of his life and is about to die",
-      "section": "Fatal prognostic discolorations and voice-changes",
-      "verse_start": 24,
-      "verse_end": 24,
-      "verse_part": null,
-      "is_colophon": false,
-      "verse_uncertain": false
-    },
-    {
-      "verse_number": "25",
+      "verse_number": "24-25",
       "text": "The sinking man in whom one or more of the pathological conditions of speech have suddenly appeared is sure to die.\n26 Whatever other pathological conditions of complexion and voice [varna-svara] are seen in a patient, wasted of strength and flesh-all of them, denote the dawn of death.\nHere is the recapitulatory verse-",
       "section": "Fatal prognostic discolorations and voice-changes",
-      "verse_start": 25,
+      "verse_start": 24,
       "verse_end": 25,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": false
+      "verse_uncertain": false,
+      "source_label": "25",
+      "verse_inferred": false,
+      "label_note": "fixed by hand (manual_fixes.json item 018)"
     },
     {
-      "verse_number": "27",
+      "verse_number": "26",
       "text": "Thus have been declared the signs and symptoms of fatal prognosis in the subject of complexion and voice [varna-svara]. He, who knows these thoroughly, well will not be confused in the art of prognosis",
       "section": "Summary",
-      "verse_start": 27,
-      "verse_end": 27,
+      "verse_start": 26,
+      "verse_end": 26,
       "verse_part": null,
       "is_colophon": false,
-      "verse_uncertain": true,
+      "verse_uncertain": false,
       "source_label": "27",
-      "label_note": "numbered past the end of the chapter: NIIMH's last verse is 26"
+      "label_note": "fixed by hand (manual_fixes.json item 003)",
+      "verse_inferred": false
     },
     {
       "verse_number": "1",

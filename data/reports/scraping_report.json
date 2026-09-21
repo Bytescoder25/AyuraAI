@@ -95,7 +95,7 @@
         {
           "check": "Website label typos repaired or flagged",
           "passed": true,
-          "detail": "53 repaired, 10 flagged uncertain (see label_note)"
+          "detail": "59 repaired, 8 flagged uncertain (see label_note)"
         },
         {
           "check": "Word count in 300,000-600,000",
@@ -231,7 +231,7 @@
         {
           "check": "NIIMH only fills gaps",
           "passed": true,
-          "detail": "79 verses; 0 also on carakaonline: []"
+          "detail": "57 verses; 0 also on carakaonline: []"
         },
         {
           "check": "NIIMH fills checked against neighbours",

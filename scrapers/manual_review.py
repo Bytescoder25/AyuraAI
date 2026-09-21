@@ -32,6 +32,8 @@ INSTRUCTIONS = [
     "missing_sanskrit: paste the Devanagari into 'sanskrit' (NIIMH e-Caraka is a good source), "
     "or set 'not_available' to true if no edition has it.",
     "missing_english: paste a translation into 'english', or set 'not_available' to true.",
+    "verse_number_correction: a number that looked fine but is wrong against the Sanskrit; "
+    "'your_fix' holds the corrected number (items marked 'proposed_by' were filled in for you to check).",
     "sanskrit_gap: WisdomLib translates these verses but no source has their Sanskrit (the "
     "editions number this stretch differently). Paste the Devanagari into 'sanskrit' and the "
     "verse numbers it covers into 'verse_start'/'verse_end', or set 'not_available' to true.",
@@ -215,18 +217,36 @@ def build() -> int:
                     "your_fix": {"english": None, "not_available": None},
                 })
 
-    # Keep answers already written in an earlier version of the file.
-    previous = {}
+    # Keep answers already written in an earlier version of the file. An
+    # answered item stays even when its entry is no longer flagged — once the
+    # answer is applied it is not — because the next crawl rewrites data/raw and
+    # the answer must be there to apply again.
+    def key(item):
+        return item["type"], item["file"], json.dumps(item["match"], ensure_ascii=False)
+
+    def answered(item):
+        return any(value is not None for value in item["your_fix"].values())
+
+    previous = []
     if REVIEW_FILE.exists():
-        for old in json.loads(REVIEW_FILE.read_text(encoding="utf-8")).get("items", []):
-            previous[(old["type"], old["file"], json.dumps(old["match"], ensure_ascii=False))] = old["your_fix"]
+        previous = [old for old in json.loads(REVIEW_FILE.read_text(encoding="utf-8")).get("items", [])
+                    if answered(old)]
+    by_key = {key(old): old for old in previous}
     kept = 0
+    for item in items:
+        old = by_key.pop(key(item), None)
+        if old is not None:
+            item["your_fix"] = old["your_fix"]
+            for field in ("proposed_by", "evidence", "decided_by"):
+                if field in old:
+                    item[field] = old[field]
+            kept += 1
+    for old in by_key.values():  # answered earlier, no longer flagged: keep as is
+        old.pop("id", None)
+        items.append(old)
+        kept += 1
     for number, item in enumerate(items, start=1):
         item["id"] = f"{number:03d}"
-        answer = previous.get((item["type"], item["file"], json.dumps(item["match"], ensure_ascii=False)))
-        if answer and any(value is not None for value in answer.values()):
-            item["your_fix"] = answer
-            kept += 1
 
     # id first, for readability
     items = [{"id": item.pop("id"), **item} for item in items]
@@ -288,7 +308,7 @@ def apply() -> int:
             missing.append(item["id"])
             continue
 
-        if item["type"] in ("uncertain_verse_number", "inferred_verse_number"):
+        if item["type"] in ("uncertain_verse_number", "inferred_verse_number", "verse_number_correction"):
             start = fix["verse_start"]
             end = fix["verse_end"] if fix["verse_end"] is not None else start
             if start is None:  # only the end filled in: not answered yet

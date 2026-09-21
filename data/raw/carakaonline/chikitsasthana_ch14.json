@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Arsha (Hemorrhoids)",
   "wiki_page": "Arsha Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Arsha_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:25+00:00",
+  "scraped_at": "2026-09-21T11:31:21+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -362,8 +362,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "39-43",
-      "verse_start": 39,
+      "shloka_number": "42-43",
+      "verse_start": 42,
       "verse_end": 43,
       "verse_part": null,
       "sanskrit": "शक्तूनां पिण्डिकाभिर्वा स्निग्धानां तैलसर्पिषा|\nशुष्कमूलकपिण्डैर्वा पिण्डैर्वा कार्ष्णगन्धिकैः||४२||\nरास्नापिण्डैः सुखोष्णैर्वा सस्नेहैर्हापुषैरपि|\nइष्टकस्य खराह्वायाः शाकैर्गृञ्जनकस्य वा||४३||",
@@ -371,6 +371,8 @@
       "english": "Pinda containing sattu (roasted corn flour) and added with unctuous substances, like oil and ghee\nPinda containing the pulp of dry radish\nPinda containing karshnagandhika\nPinda containing rasna (Pluchea lanceolata)\nPinda containing hapusha\nThe above mentioned recipes (no. 6 to 10) should be luke-warm and should be added with fat. The hemorrhoids mass should be smeared with oil prepared by boiling with rasna (Pluchea lanceolata). Thereafter, it should be fomented, with the help of a potalli containing brick powder, kharahva (Ajamoda/Apium leptophyllum (Pers.)) and the pulp of gunjanaka (Abrus precatorius Linn.).",
       "section": "Recipes for fomentation",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "39-43",
       "is_colophon": false,
       "is_note": false
     },
@@ -410,7 +412,8 @@
       "english": "The fat black variety of cobra, pig, camel, jatuka and cat should be applied on the piles mass and also used for fumigation of piles.\nFumigation should be done with the help of human hair, serpent's slough, cat's skin, root of Arka (Calotropis procera Ait.) and leaf of shami.\nFumigation should be given with tumbi, vidang (Embelia ribes), devadaru (Cedrus deodaru) and akshat (rice) mixed with ghee. Brahati (Solanum indicum), ashvagandha (Withania somnifera), pippali (Piper longum) and surasa/tulasi (Ocimum sanctum) mixed with ghee can be used for fumigation.\nSaktu (roasted corn-flour) and ghee should be used for fumigation. Fumigation with sarjarasa mixed with ghee is also used for hemorrhoids.",
       "section": "Recipes for smearing and fumigation",
       "verse_inferred": false,
-      "range_note": "English marked 51; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "51",
       "is_colophon": false,
       "is_note": false
     },
@@ -424,7 +427,8 @@
       "english": "The following recipes should be used in the form of ointments in the management of hemorrhoids:\nTurmeric powder (Curcuma longa) mixed with latex of snuhi (Euphorbia nerifolia) paste should be applied on hemorrhoids.\nThe paste of turmeric powder (Curcuma longa) mixed with the fruits of pippali (Pipper longum) and cow's bile.\nThe paste prepared with the seeds of shirisha (Albizzia lebbeck), kushtha (Sausserea leppa), pippali (Piper longum), saindhava, jaggery, latex of arka (Calotropis procera Ait.) and snuhi (Euphorbia nerifolia) and triphala.\nThe paste prepared of pippali (Piper longum), chitraka (Plumbago zeylanica Linn.), shyama, kinva (yeast), fruit pulp of madana (Randia spinosa), turmeric (Curcuma longa) and jaggery.\nThe paste of danti (Baliospermum montanum), shyama amjtasaga and jaggery.\nThe paste prepared of elephant bone, nimba (Azadirecta indica) and bhallataka (Semecarpus anacardium)\nThe luke¬warm paste prepared of hartala mixed with the fat of camel should be applied. It cures pain and edema in the hemorrhoids mass.\nThe paste of the latex of arka (Calotropis procera Ait.), stem of snuhi (Euphorbia nerifolia), leaf of bitter variety of alabu (bottle guard), karanja (Pongamia pinnata) and urine of goat is excellent in treatment of hemorrhoids.",
       "section": "Ointment recipes",
       "verse_inferred": false,
-      "range_note": "English marked 57; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "57",
       "is_colophon": false,
       "is_note": false
     },
@@ -542,7 +546,8 @@
       "english": "The paste of the root-bark of Chitraka (Plumbago Zeylanica) should be smeared inside earthen jar and in this jar, curd or butter-milk should be prepared which relieves hemorrhoids.\nThere is no medicine better than butter-milk for the treatment of hemorrhoids caused by aggravation of vata and kapha. Butter-milk should be taken along with fat (for vata) or in an ununctuous form (for kapha).",
       "section": "Benefits of curd and butter-milk",
       "verse_inferred": false,
-      "range_note": "English marked 77; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "77",
       "is_colophon": false,
       "is_note": false
     },
@@ -569,7 +574,8 @@
       "english": "If the kayagni (digestive power and metabolism) of the patient is very weak, then only butter¬milk should be advised for morning and evening. Otherwise takra avalehik (linctus prepared by adding butter-milk to the flour of fried paddy) should be given in the evening.",
       "section": "Benefits of curd and butter-milk",
       "verse_inferred": false,
-      "range_note": "English marked 79; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "79",
       "is_colophon": false,
       "is_note": false
     },
@@ -583,7 +589,8 @@
       "english": "If butter¬milk given in the morning then takrapeya, a thin gruel prepared by adding butter-milk along with rock-salt should be given in the evening. Thereafter, Takra audana (rice mixed with butter-milk) added with oil should be given along with butter-milk as Anupan.\nVegetable soup or meat soup along with butter-milk should be given and alternatively, vegetable soup and meat soup prepared with butter¬milk can be given as diet.\nThe physician acquainted with the time (kala) and procedure of administration (karma) should not discontinue butter-milk all of a sudden. Butter-milk should be administered up to one month, and thereafter, it should be gradually withdrawn.",
       "section": "Benefits of curd and butter-milk",
       "verse_inferred": false,
-      "range_note": "English marked 82; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "82",
       "is_colophon": false,
       "is_note": false
     },
@@ -597,7 +604,8 @@
       "english": "Takra should be withdrawn gradually in the same quantity in which it was increased. While reducing butter-milk, the patients total food intake should not be reduced. Adoption of this procedure will promote and maintain his energy, maintain the strength, digestive power and promote the strength, plumpness as well as complexion.\nButter-milk is of three types:\nFrom which fat is completely removed\nFrom which half of the fat is removed\nFrom which fat is not at all removed.",
       "section": "Benefits of curd and butter-milk",
       "verse_inferred": false,
-      "range_note": "English marked 83-84; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "83-84",
       "is_colophon": false,
       "is_note": false
     },
@@ -611,7 +619,8 @@
       "english": "The physician acquainted with the nature of the dosha involved in the causation of the disease, agni (power of diges¬tion and metabolism) of the patient and his strength should administer any of the above mentioned three types of butter¬milk appropriately.\nHemorrhoids once cured by the administration of butter-milk, do not recur. The butter milk burns all the grass sprinkled over the ground, let alone the dry type of hemorrhoids in a patient whose agni (digestive power and metabolism) has been kindled through this therapy.\nButter-milk cleanses the channels of circulation as a result of which rasa (end product of the food after digestion) reaches [the tissue elements] appropriately. This produces proper nourishment, strength, complexion and exhilaration, and cures one hundred diseases including those caused by vata (80) and kapha (20). There is no medicine, better than butter-milk, for the treatment of hemorrhoids caused by vitiation of vata and kapha.",
       "section": "Benefits of curd and butter-milk",
       "verse_inferred": false,
-      "range_note": "English marked 87-88; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "87-88",
       "is_colophon": false,
       "is_note": false
     },
@@ -625,7 +634,8 @@
       "english": "Peya (thin gruel) should be prepared by cooking with pippali (piper longum), pippalimoola (root of piper longum), chitraka (Plumbago Zylanica), gaja pippali(Scindapsus officinalis Schoott.), shringvera (Zingiber officinale), ajqji (Cuminum Cyminum), karavi (Foeniculum vulgare), dhanyak (Coriandrum sativum), tumburu (Coriandrum sativum), bilva (Aegle marmelos), karkataka and patha (Cissampelos parrira). Intake of this peya (thin gruel) by adding sour fruits and sizzled with ghee and oil cures hemorrhoids. [89-90]\nWith the above mentioned ingredients, khada (a type of sour drink) should be prepared and given to the patient. Ghee boiled with the above ingredients is useful in.",
       "section": "Other Recipes",
       "verse_inferred": false,
-      "range_note": "English marked 91; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "91",
       "is_colophon": false,
       "is_note": false
     },
@@ -656,21 +666,23 @@
       "is_note": false
     },
     {
-      "shloka_number": "95-96",
+      "shloka_number": "95",
       "verse_start": 95,
-      "verse_end": 96,
+      "verse_end": 95,
       "verse_part": null,
       "sanskrit": "रक्तशालिर्महाशालिः कलमो लाङ्गलः सितः|\nशारदः षष्टिकश्चैव स्यादन्नविधिरर्शसाम्||९५||",
       "transliteration": "raktaśālirmahāśāliḥ kalamo lāṅgalaḥ sitaḥ|\nśāradaḥ ṣaṣṭikaścaiva syādannavidhirarśasām||95||",
       "english": "Rakta shali, mahashali, kalama, langala, sita, sharad and jshasthik types of rice can be given as food to the patient suffering from hemorrhoids. Thus, the therapeutic measures for the patients of hemorrhoids having loose motions are described.",
       "section": "Thick gruel",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "95-96",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "102",
-      "verse_start": 102,
+      "shloka_number": "96-102",
+      "verse_start": 96,
       "verse_end": 102,
       "verse_part": null,
       "sanskrit": "येऽत्यर्थं गाढशकृतस्तेषां वक्ष्यामि भेषजम्||९६||\nसस्नेहैः शक्तुभिर्युक्तां प्रसन्नां लवणी कृताम्|\nदद्यान्मत्स्यण्डिकां पूर्वं भक्षयित्वा सनागराम्||९७||\nगुडं सनागरं पाठां फलाम्लं पाययेच्च तम्|\nगुडं घृत यव क्षार युक्तं वाऽपि प्रयोजयेत्||९८||\nयवानीं नागरं पाठां दाडिमस्य रसं गुडम्|\nसतक्र लवणं दद्याद्वातवर्चोऽनुलोमनम्||९९||\nदुःस्पर्शकेन बिल्वेन यवान्या नागरेण वा|\nएकैकेनापि संयुक्ता पाठा हन्त्यर्शसां रुजम्||१००||\nप्राग्भक्तं यमके भृष्टान् सक्तुभिश्चावचूर्णितान्|\nकरञ्ज पल्लवान् दद्याद्वातर्चोऽनुलोमनान्||१०१||\nमदिरां वा सलवणां सीधुं सौवीरकं तथा|\nगुड नागरसंयुक्तं पिबेद्वा पौर्वभक्तिकम्||१०२||",
@@ -678,6 +690,8 @@
       "english": "Now, recipes for the treatment of patients suffering from hemorrhoids and having excessive constipation are as follows:\nThe patient should be given matsyandika (a preparation of sugar-cane juice) along with sunthi (Zingiber officinlis) and then prasanna (a type of alcoholic drink) mixed with saktu (roasted corn-flour) and salt.\nDrink of jaggery along with nagara/ dry ginger (Zingiber officinlis), patha (Cesalpinia pareira) and juice of sour fruit and jaggery mixed with ghee and yava ksara (alkali preparation of barley) should be given.\nAjvayan (Apium graveolens), nagara (Zingiber officinlis), patha (Cesalpinia pareira), pomegranate juice and jaggery along with butter-milk and salt should be used which helps in the downward movement of flatus and stool.\nPaatha (Cesalpinia pareira), along with either duralabha (Fegonia critica) or bilva (Aegle marmelons) or yavani (Trachyspermum ammi) or nagara (Zingiber officinlis), cures pain in the hemorrhoids.\nLeaves of karanja (Pongamia pinata) fried with ghee and oil, and sprinkled with the powder of saktu (roasted corn¬ flour) should be given before food which helps in the downward movement of flatus and stool.\nMadira (a type of alcohol) along with salt should be taken before food; and along with sidhu (a type of alcohol) or sauvira ( a type of vinegar) along with jaggery and nagara ( dry ginger).",
       "section": "Treatment of hemorrhoids with constipated bowels",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "102",
       "is_colophon": false,
       "is_note": false
     },
@@ -1081,7 +1095,8 @@
       "english": "The decoction of kutaja (Holarrhina antidysenterica) bark mixed with the powder of nagara (Zingiber officinalis) stops exudation of unctuous blood. The decoction of the dadima (Punica granatum), bark along with the powder of nagara and the decoction of chandana (Santalum album), mixed with the powder of nagara (Zingiber officinalis) are hemostatic in bleeding hemorrhoids.\nDecoction of chandana (Santalum album), kiratatikta (Swetia chirayita), dhanvyavasa (Fagonia criteca) and nagara (Zingiber officinalis), and the decoction of darvi (Berberis aristata), tvak (Cinnamomum zeylinicum), agaru (Aqularia agallocha), ushira (Vetiveria zizanioidis) and nimba (Azadirecta indica) are alleviators of hemorrhoids caused by the vitiation of blood (blee¬ding hemorrhoids)\nBark and fruits of kutaja (Holarrhina antidysenterica) along with ativisha (Aconitum heterophylum) and rasanjana should be mixed with honey and used as a hemostatic in hemorrhoids. If the patient is suffering from morbid thirst tandulodaka (thin rice gruel), should be given.",
       "section": "Hemostatic recipes",
       "verse_inferred": false,
-      "range_note": "English marked 187; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "187",
       "is_colophon": false,
       "is_note": false
     },
@@ -1173,7 +1188,8 @@
       "english": "Ghee cooked with the paste of the fruits of kutaja (Holarrhina antidysenterica), nagkeshar (Mesua ferrea), nilkamal (Nelumbo nucifera), lodhara (Symplocus racemosa) and dhataki (Woodfordia fruticosa) should be administered in bleeding hemorrhoids associated with pain.\nBleeding and pain in the hemorrhoids relieved with medicated ghee cooked with the juice of dadima (Pongamia granatum) and yavakshara as well as ghee cooked with nidigdhika (Solanum surratense) and dugdhika (Euphrbia thymifolia).",
       "section": "Recipes for hemorrhoids",
       "verse_inferred": false,
-      "range_note": "English marked 198; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "198",
       "is_colophon": false,
       "is_note": false
     },
@@ -1486,7 +1502,8 @@
       "english": "Avakpushpi, balamoola, daruharidra, pithavana, gokshuru and adventitious roots of nyagrodha, udumbara and ashvattha (2 pala each drug) these drugs should be added and boiled till one prastha of water remains. This decoction should be strained through a cloth. In this decoction jivanti, kutaki, pippali, pippalimoola, nagara, devadaru, indrajava, Flower of shalmali, shatavari, rakta chandana, utpala, katphala, chitraka, musta, priyangu, ativisha, sarivan, pollens of padma, utpala, majitha bhatakataiya, bilva, mocharasa and patha. All these drugs should be taken in the quantity of one karsha each and made to a paste.\nThe juice of changari in the above recipe should be added four times the quantity of ghee because this portion does not contain any other liquid sunishanyaka changeri ghrita.\nThe above mentioned decoction and paste should be added with the juice of sunijannaka and changeri, two prasthas of each and one prastha of ghee, and cooked. This medicated ghee cures hemorrhoids, diarrhea, bleeding caused by the aggravation of all the three doshas, dysentery, voiding of different types of slimy material, prolapsed rectum, urge for motion, edema and pain in anal region, suppression and anorexia. This medicated ghee helps in the promotion of strength, complexion and digestive power. This medicated ghee is harmless, and it can be administered alone or along with different types of food for digestion and strength.",
       "section": "Sunnishannak changeri ghrita",
       "verse_inferred": false,
-      "range_note": "English marked 235-242; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "235-242",
       "is_colophon": false,
       "is_note": false
     },

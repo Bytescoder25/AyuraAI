@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Madatyaya (Intoxication)",
   "wiki_page": "Madatyaya Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Madatyaya_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:24+00:00",
+  "scraped_at": "2026-09-21T11:31:21+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -241,7 +241,8 @@
       "english": "Agnivesha, (I am) consequently describing the etiology, distinct features and the treatment of madatyaya (the alcoholism).\nIf a person is emaciated due to excess sexual intercourse, grief, fear, bearing heavy weight, traveling, consuming arid, less in quantity and deficient in quality food, drinks, arid and older liquor in excess quantity at night, disturbing sleep leads to vata dominant madatyaya.\nHiccups, breathlessness, tremors in head, pain in flanks, sleeplessness, and frequent delirium are the symptoms of vata dominant madatyaya.",
       "section": "Etiology and clinical features of vata dominant madatyaya",
       "verse_inferred": false,
-      "range_note": "English marked 88-90; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "88-90",
       "is_colophon": false,
       "is_note": false
     },
@@ -255,7 +256,8 @@
       "english": "One who consumes sharply acting, hot and sour liquor in larger quantity while consuming sour, hot and sharp food items in diet and angry in nature, has exposure to the fire and the sun; gets affected with the madatyaya predominant in pitta. It either gets easily pacified or proves fatal in vata dominant prakriti persons.\nThirst, burning sensation, fever, sweating, fainting, diarrhea, giddiness and greenish discoloration are the distinct features of pitta dominant type of madatyaya.",
       "section": "Etiology and clinical features of pitta dominant madatyaya",
       "verse_inferred": false,
-      "range_note": "English marked 92-93; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "92-93",
       "is_colophon": false,
       "is_note": false
     },

@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of two types of Vrana (ulcers)",
   "wiki_page": "Dwivraniya Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Dwivraniya_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:24+00:00",
+  "scraped_at": "2026-09-21T11:31:21+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -475,7 +475,8 @@
       "english": "The physician conversant with dose, time and agni (heat) may apply alkali in cases amenable to surgical treatment and cauterization according to severity of disease and morbidity. Wounds attain hardness by being fumigated with aromatic substances and heartwood. The wounds get softened if fumigated with ghrita, marrow or muscle-fat. Through fumigation pain, discharges, odors, maggots, hardness and softness of wounds are removed. Lodhra, leaf-buds of nyagrodha, khadira, triphala and ghrita - this combination used as paste provides looseness and softness in wounds. The wounds which are painful, hard, stiff and without discharge should be pasted frequently with barley powder mixed with ghrita. Wounds may be saturated by applying frequently the paste of payasa (cereals cooked with milk) made of mudga, shashtika and shali rice or jivaniya drugs mixed with ghrita.",
       "section": "Kshara karma (application of alkali) and dhupana(fumigation)",
       "verse_inferred": false,
-      "range_note": "English marked 110-112; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "110-112",
       "is_colophon": false,
       "is_note": false
     },

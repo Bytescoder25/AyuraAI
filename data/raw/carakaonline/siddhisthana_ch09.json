@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of diseases of three vital organs",
   "wiki_page": "Trimarmiya Siddhi Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Siddhi_Adhyaya",
-  "scraped_at": "2026-09-21T11:00:24+00:00",
+  "scraped_at": "2026-09-21T11:31:20+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -46,7 +46,8 @@
       "english": "In the hridaya (heart), are situated the ten dhamani (ten great vessels arising from the heart), prana, apana, manas (mind), buddhi (intellect), chetana (life), mahabhutas (5 fundamental elements) just like spokes to the axle in the center of a wheel.\nIn the shiras (head) are situated the indriyas (the seat of special senses), the srotas (channels) pertaining to the conduction of indriya and prana like the radiating spicules of the rays of sunlight.\nThe basti (bladder) situated in the midst of sthula guda (rectum), mushka (scrotum), sevani (perineal raphe), nadis carrying mutra (urine) and shukra (semen) is the mutradhara (reservoir of urine) in to which drain all the ambuvaha srotas, similar to the udadhi (sea/ ocean) into which drain all the rivers. Hence, the body may be described to be pervaded by innumerable srotas nourishing marmas similar to the sky which is pervaded by the rays of sunlight.\nAmong all the marmas, bheda (injury) to these 3 marmas (hridaya, shiras and basti) leads to sudden loss to the body. The destruction of substance (ashraya) leads to the destruction of the substrate. Its injury leads to severe disease manifestation. Hence, these should be especially protected against external injury and vatadi doshas.",
       "section": "Description of three vital organs",
       "verse_inferred": false,
-      "range_note": "English marked 5; range widened to the verse numbers printed in its Sanskrit",
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "5",
       "is_colophon": false,
       "is_note": false
     },

@@ -340,7 +340,7 @@ def test_range_covers_verse_numbers_printed_in_the_sanskrit():
         + "<p>Take one tola each of kurroa... [117]</p>"
     )
     assert (shlokas[0]["verse_start"], shlokas[0]["verse_end"]) == (115, 117)
-    assert "range widened" in shlokas[0]["range_note"]
+    assert shlokas[0]["english_marked"] == "117"
 
 
 def test_translated_closing_line_without_sanskrit_is_a_colophon():
@@ -349,3 +349,22 @@ def test_translated_closing_line_without_sanskrit_is_a_colophon():
         + "<p>Thus, ends the sixth chapter dealing with the treatment of prameha. [6]</p>"
     )
     assert shlokas[-1]["is_colophon"] and not shlokas[-1]["sanskrit"]
+
+
+def test_sanskrit_run_decides_range_both_ways():
+    # Chikitsasthana 14: "[95-96]" prints only ||९५||; "[102]" prints 96 ... 102.
+    shlokas = extract(
+        block("रक्तशालिर्महाशालिः||९५||") + "<p>Rakta shali and other rice. [95-96]</p>"
+        + block("येऽत्यर्थं||९६||", "सस्नेहैः||९७||", "गुडं||९८||", "यवानीं||९९||",
+                "दुःस्पर्शकेन||१००||", "प्राग्भक्तं||१०१||", "मदिरां||१०२||")
+        + "<p>Now, recipes for hard stools. [102]</p>"
+    )
+    assert [(s["verse_start"], s["verse_end"]) for s in shlokas] == [(95, 95), (96, 102)]
+    assert [s["english_marked"] for s in shlokas] == ["95-96", "102"]
+
+
+def test_does_not_narrow_away_a_verse_closed_by_a_plain_bar():
+    # "अथातो ... व्याख्यास्यामः|" is verse 1 even though only ||२|| is printed.
+    shlokas = extract(block("अथातो दीर्घञ्जीवितीयं व्याख्यास्यामः|", "इति ह स्माह भगवानात्रेयः||२||")
+                      + "<p>Now we shall expound. Thus said Atreya. [1-2]</p>")
+    assert (shlokas[0]["verse_start"], shlokas[0]["verse_end"]) == (1, 2)

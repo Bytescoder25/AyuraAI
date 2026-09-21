@@ -74,7 +74,20 @@ def test_sanskrit_gap_answer_goes_to_its_own_folder(tmp_path, monkeypatch):
     record = json.loads((raw / "manual" / "sutrasthana_ch20.json").read_text())
     assert record["source"] == "manual"
     assert record["verses"][0]["verse"] == 17 and record["verses"][0]["item"] == gap["id"]
-    # once supplied, a rebuild no longer lists the gap
+    # once supplied, a rebuild keeps the answered item (so it can be applied
+    # again after a crawl) and does not add a second, unanswered one
     manual_review.build()
     items = json.loads(manual_review.REVIEW_FILE.read_text())["items"]
-    assert not any(i["type"] == "sanskrit_gap" and 17 in i["verses_without_sanskrit"] for i in items)
+    gaps = [i for i in items if i["type"] == "sanskrit_gap" and 17 in i["verses_without_sanskrit"]]
+    assert len(gaps) == 1 and gaps[0]["your_fix"]["sanskrit"] == "सप्तदशः||१७||"
+
+
+def test_applied_answer_survives_a_rebuild(tmp_path, monkeypatch):
+    raw = setup(tmp_path, monkeypatch)
+    manual_review.build()
+    answer(manual_review.REVIEW_FILE, uncertain_verse_number={"verse_start": 18, "verse_end": 18})
+    manual_review.apply()           # the verse is no longer flagged uncertain...
+    manual_review.build()           # ...so a rebuild must still keep the answer
+    items = json.loads(manual_review.REVIEW_FILE.read_text())["items"]
+    kept = [i for i in items if i["type"] == "uncertain_verse_number"]
+    assert kept and kept[0]["your_fix"]["verse_start"] == 18

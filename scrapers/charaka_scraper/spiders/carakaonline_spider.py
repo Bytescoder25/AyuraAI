@@ -18,6 +18,7 @@ unnumbered paragraphs precede its numbered one). See ``_extract_shlokas``.
 
 import json
 import re
+from collections import defaultdict
 from datetime import datetime, timezone
 from urllib.parse import quote, urlencode
 
@@ -86,6 +87,27 @@ SECTION_CLOSING_RE = re.compile(
     r"^\s*इ(?:ति|त्य).*(?:प्रथमः|द्वितीयः|तृतीयः|चतुर्थः|पञ्चमः|षष्ठः|सप्तमः|ष्टमः|नवमः|दशमः|एकादशः|द्वादशः)"
     r"\s*(?:\|\||॥)\s*[\d०-९]+\s*(?:\|\||॥)\s*$"
 )
+
+
+def _printed_ranges(sanskrit: str) -> list[tuple[int, int]]:
+    """Verse numbers printed as ||N|| at the end of Sanskrit lines, in order."""
+    found = []
+    for line in sanskrit.split("\n"):
+        match = SHLOKA_MARKER_RE.search(line.strip())
+        if match and (number := _to_int_range(match.group(1))):
+            found.append(number)
+    return found
+
+
+def _clean_run(sanskrit: str) -> tuple[int, int] | None:
+    """(first, last) if the Sanskrit is whole verses closed in order by ||N||."""
+    lines = [line.strip() for line in sanskrit.split("\n") if line.strip()]
+    if not lines or not SHLOKA_MARKER_RE.search(lines[-1]):
+        return None  # text after the last closed verse
+    runs = _printed_ranges(sanskrit)
+    if any(later[0] != earlier[1] + 1 for earlier, later in zip(runs, runs[1:])):
+        return None
+    return runs[0][0], runs[-1][1]
 
 
 ENGLISH_CLOSING_RE = re.compile(r"^\s*thus,?\s+ends\b.*\bchapter\b", re.I)
@@ -271,7 +293,8 @@ class CarakaOnlineSpider(scrapy.Spider):
                 "english": entry["english"],
                 "section": entry["section"],
                 "verse_inferred": entry.get("verse_inferred", False),
-                **({"range_note": entry["range_note"]} if entry.get("range_note") else {}),
+                **({"range_note": entry["range_note"], "english_marked": entry["english_marked"]}
+                   if entry.get("range_note") else {}),
                 # A closing line, known by its Sanskrit — or, where the site gives
                 # no Sanskrit, by its English: "Thus, ends the sixth chapter ...".
                 "is_colophon": _is_closing_line(entry["sanskrit"]) or (
@@ -285,36 +308,54 @@ class CarakaOnlineSpider(scrapy.Spider):
 
     @staticmethod
     def _cover_printed_verses(entries):
-        """An entry covers every verse number printed in its own Sanskrit.
+        """Let the verse numbers printed in the Sanskrit decide an entry's range.
 
-        The English is often marked only with its last verse: Chikitsasthana 5
-        labels "[117]" a translation whose Sanskrit carries ||११५||, ||११६|| and
-        ||११७||. The Sanskrit's numbers are authoritative for what it contains,
-        so the range is widened (never narrowed) to include them — within five
-        verses, so a stray number cannot stretch it far.
+        The English is often marked with fewer or other verses than its Sanskrit
+        holds: Chikitsasthana 14 labels "[102]" a block printed ||९६|| ... ||१०२||,
+        and "[95-96]" one that prints only ||९५|| (96 opens the next block).
+
+        * When the Sanskrit is a clean run of whole verses — every line group
+          closed by its own ||N||, in order — the range becomes that run. It
+          may widen freely, but it only narrows by a verse whose number is
+          printed in another entry: "अथातो ... व्याख्यास्यामः|" closes verse 1
+          with a plain "|", so a block printing only ||२|| still holds verse 1.
+        * Otherwise the range may only widen, and by at most five verses, to
+          numbers printed in it.
+
+        The English label is kept in ``english_marked`` whenever the range moves.
         """
-        for entry in entries:
-            if entry["verse_start"] is None or not entry["sanskrit"] or _is_closing_line(entry["sanskrit"]):
+        printed_by = defaultdict(set)  # (pada, verse) -> entries whose Sanskrit prints it
+        for index, entry in enumerate(entries):
+            for low, high in _printed_ranges(entry["sanskrit"]):
+                for n in range(low, high + 1):
+                    printed_by[(entry.get("pada"), n)].add(index)
+
+        for index, entry in enumerate(entries):
+            if (entry["verse_start"] is None or not entry["sanskrit"] or entry.get("verse_part")
+                    or _is_closing_line(entry["sanskrit"])):
                 continue
-            printed = [
-                _to_int_range(m.group(1))
-                for line in entry["sanskrit"].split("\n")
-                if (m := SHLOKA_MARKER_RE.search(line.strip()))
-            ]
-            numbers = [n for r in printed if r for n in r]
-            if not numbers:
-                continue
-            low, high = min(numbers), max(numbers)
             start, end = entry["verse_start"], entry["verse_end"]
-            if start - 5 <= low < start:
-                entry["verse_start"] = low
-            if end < high <= end + 5:
-                entry["verse_end"] = high
-            if (entry["verse_start"], entry["verse_end"]) != (start, end):
-                entry["range_note"] = (
-                    f"English marked {start}" + (f"-{end}" if end != start else "")
-                    + "; range widened to the verse numbers printed in its Sanskrit"
-                )
+            printed = _printed_ranges(entry["sanskrit"])
+            if not printed:
+                continue
+
+            def elsewhere(n):
+                return bool(printed_by[(entry.get("pada"), n)] - {index})
+
+            run = _clean_run(entry["sanskrit"])
+            if run:
+                low, high = run
+                new_start = low if low < start or all(elsewhere(n) for n in range(start, low)) else start
+                new_end = high if high > end or all(elsewhere(n) for n in range(high + 1, end + 1)) else end
+            else:
+                numbers = [n for r in printed for n in r]
+                new_start = min(numbers) if start - 5 <= min(numbers) < start else start
+                new_end = max(numbers) if end < max(numbers) <= end + 5 else end
+
+            if (new_start, new_end) != (start, end) and new_start <= new_end:
+                entry["verse_start"], entry["verse_end"] = new_start, new_end
+                entry["english_marked"] = str(start) if start == end else f"{start}-{end}"
+                entry["range_note"] = "range set by the verse numbers printed in its Sanskrit"
 
     @staticmethod
     def _join_split_verses(entries):
