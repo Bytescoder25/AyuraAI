@@ -21,7 +21,7 @@
     "niimh": "https://niimh.nic.in/ebooks/ecaraka/",
     "manual": false
   },
-  "source_version": "50ea744+dirty",
+  "source_version": "f5e9723+dirty",
   "passages": [
     {
       "passage_id": "chikitsasthana_ch26_v001-002",
@@ -470,7 +470,7 @@
       "sanskrit": "(गुल्मोदरब्रध्नार्शःप्लीहोदावर्तयोनिशुक्रगदेमेदःकफसंसृष्टेमारुतरक्तेऽवगाढेच॥२७॥\nगृध्रसिपक्षवधादिषुविरेचनार्हेषुवातरोगेषु।\nवातेविबद्धमार्गेमेदःकफपित्तरक्तेन॥२८॥\nपयसामांसरसैर्वात्रिफलारसयूषमूत्रमदिराभिः।\nदोषानुबन्धयोगात्प्रशस्तमेरण्डजंतैलम्॥२९॥\nतद्वातनुत्स्वभावात्संयोगवशाद्विरेचनाच्चजयेत्।\nमेदोसृक्पित्तकफोन्मिश्रानिलरोगजित्तस्मात्॥३०॥\nबलकोष्ठव्याधिवशादापञ्चपलाभवेन्मात्रा।\nमृदुकोष्ठाल्पबलानांसहभोज्यंतत्प्रयोज्यंस्यत्) ॥३१॥",
       "transliteration": "(gulmōdarabradhnārśaḥplīhōdāvartayōniśukragadē ।\nmēdaḥkaphasaṁsr̥ṣṭē mārutaraktē'vagāḍhē ca॥27॥\ngr̥dhrasipakṣavadhādiṣu virēcanārhēṣu vātarōgēṣu।\nvātē vibaddhamārgē mēdaḥkaphapittaraktēna॥28॥\npayasā māṁsarasairvā triphalārasayūṣamūtramadirābhiḥ।\ndōṣānubandhayōgāt praśastamēraṇḍajaṁ tailam॥29॥\ntadvātanutsvabhāvāt saṁyōgavaśādvirēcanācca jayēt।\nmēdōsr̥kpittakaphōnmiśrānilarōgajittasmāt॥30॥\nbalakōṣṭhavyādhivaśādāpañcapalā bhavēnmātrā ॥31॥",
       "transliteration_generated": false,
-      "english": "(If the vata is obstructed by fat, kapha, pitta or rakta (vitiated blood) in the disease like gulma (lump like feeling in abdomen), udara (abdominal diseases includes ascites), bradhna (inguinal swelling), piles, splenic enlargement, udavarta (abnormal upward movement of vata), yoni-roga (gynecological diseases), seminal disorders, disorders of fat by the vitiation of kapha, deep-seated vatarakta (gout), sciatica, hemiplegia etc and in such vatika disorders wherein purgation therapy is recommended for cure, Castor oil is an excellent remedy, which should be added with other such ingredients which pacifies aggravated vata and administered along with milk, meat soup, juice or triphala decoction, vegetable soup, cows urine, alcoholic drink etc.\nDue to its vata pacifying nature, due to addition of other drugs, and because of its purgative effects, it cures vatika disorders associated with vitiated fat, blood, pitta and kapha.\n\nCastor oil should be administered up to the dose of five pala depending on the strength of the person, nature of disease, and the koshta. If the person is weak and is of mridu kosta (laxed bowel) then, castor oil should be given along with food.\n\nThus ends the treatment of udavarta",
+      "english": "(If the vata is obstructed by fat, kapha, pitta or rakta (vitiated blood) in the disease like gulma (lump like feeling in abdomen), udara (abdominal diseases includes ascites), bradhna (inguinal swelling), piles, splenic enlargement, udavarta (abnormal upward movement of vata), yoni-roga (gynecological diseases), seminal disorders, disorders of fat by the vitiation of kapha, deep-seated vatarakta (gout), sciatica, hemiplegia etc and in such vatika disorders wherein purgation therapy is recommended for cure, Castor oil is an excellent remedy, which should be added with other such ingredients which pacifies aggravated vata and administered along with milk, meat soup, juice or triphala decoction, vegetable soup, cows urine, alcoholic drink etc.\nDue to its vata pacifying nature, due to addition of other drugs, and because of its purgative effects, it cures vatika disorders associated with vitiated fat, blood, pitta and kapha.\n\nCastor oil should be administered up to the dose of five pala depending on the strength of the person, nature of disease, and the koshta. If the person is weak and is of mridu kosta (laxed bowel) then, castor oil should be given along with food.",
       "english_source": "carakaonline",
       "english_alt": "In Gulma, abdominal disease, inguinal swelling, piles, splenic disorder. disorders of misperistalsis, [? gynecic?] and seminal-disorders, in deep rheumatic conditions associated with vitiation of fat and Kapha, and in sciatica and hemiplegia and other disorders of Vata wherein purgation is indicated, in such conditions, if the course of Vata is obstructed by fat, Kapha. Pitta or blood, it is best to give castor oil mixed with milk, meat-juice or the decoction of the three myrobalans, pulse-soups, cow's urine or Madira wine, according to the association of the morbid humor.\n\nOn account of its natural Vata-curative action, and on account of its allowing of various combinations and owing to its purgative action, castor oil cures disorders of Vata associated with the vitiation of fat, blood, Pitta and Kapha. Its dose should be upto 20 tolas in the case of patients who are strong and are hard-bowelled and whose morbidity is great, while it should be given mixed with their food in the case of those who are soft-bowelled and of low vitality. Thus has been described the treatment of misperistalsis.",
       "english_alt_source": "wisdomlib",
@@ -488,15 +488,20 @@
       },
       "wisdomlib_pages": null,
       "alignment": "ok",
-      "alignment_score": 0.41,
+      "alignment_score": 0.4,
       "notes": [
         {
           "source": "carakaonline",
           "label": "27-28",
           "note": "range set by the verse numbers printed in its Sanskrit"
+        },
+        {
+          "source": "carakaonline",
+          "label": "27-28",
+          "note": "bracketed verses the site prints without a translation of their own"
         }
       ],
-      "word_count": 189
+      "word_count": 183
     },
     {
       "passage_id": "chikitsasthana_ch26_v032-032",
@@ -586,38 +591,98 @@
       "word_count": 33
     },
     {
-      "passage_id": "chikitsasthana_ch26_v035-038",
+      "passage_id": "chikitsasthana_ch26_v035-035",
       "pada": null,
       "verse_start": 35,
-      "verse_end": 38,
-      "verse_label": "35-38",
+      "verse_end": 35,
+      "verse_label": "35",
       "section": "Signs of sannipata dysuria",
-      "sanskrit": "बस्तेःसलिङ्गस्यगुरुत्वशोथौमूत्रंसपिच्छंकफमूत्रकृच्छ्रे।\nसर्वाणिरूपाणितुसन्निपाताद्भवन्तितत्कृच्छ्रतमंहिकृच्छ्रम्॥३५॥\nकदम्बपुष्पाकृतिरश्मतुल्याश्लक्ष्णात्रिपुट्यप्यथवाऽपिमृद्वी।\nमूत्रस्यचेन्मार्गमुपैतिरुद्ध्वामूत्रंरुजंतस्यकरोतिबस्तौ॥३७॥\nससेवनीमेहनबस्तिशूलंविशीर्णधारंचकरोतिमूत्रम्।\nमृद्नातिमेढ्रंसतुवेदनार्तोमुहुःशकृन्मुञ्चतिमेहतेच॥३८॥\nक्षोभात्क्षतेमूत्रयतीहसासृक्तस्याःसुखंमेहतिचव्यपायात्।३९।\nविशोषयेद्बस्तिगतंसशुक्रंमूत्रंसपित्तंपवनःकफंवा।\nयदातदाऽश्मर्युपजायतेतुक्रमेणपित्तेष्विवरोचनागोः॥३६॥",
-      "transliteration": "bastēḥ saliṅgasya gurutvaśōthau mūtraṁ sapicchaṁ kaphamūtrakr̥cchrē।\nsarvāṇi rūpāṇi tu sannipātādbhavanti tat kr̥cchratamaṁ hi kr̥cchram॥35॥\nkadambapuṣpākr̥tiraśmatulyā ślakṣṇā tripuṭyapyathavā'pi mr̥dvī।\nmūtrasya cēnmārgamupaiti ruddhvā mūtraṁ rujaṁ tasya karōti bastau॥37॥\nsasēvanīmēhanabastiśūlaṁ viśīrṇadhāraṁ ca karōti mūtram।\nmr̥dnāti mēḍhraṁ sa tu vēdanārtō muhuḥ śakr̥nmuñcati mēhatē ca॥38॥\nkṣōbhāt kṣatē mūtrayatīha sāsr̥k tasyāḥ sukhaṁ mēhati ca vyapāyāt।39।\nviśōṣayēdbastigataṁ saśukraṁ mūtraṁ sapittaṁ pavanaḥ kaphaṁ vā।\nyadā tadā'śmaryupajāyatē tu kramēṇa pittēṣviva rōcanā gōḥ॥36॥",
+      "sanskrit": "बस्तेःसलिङ्गस्यगुरुत्वशोथौमूत्रंसपिच्छंकफमूत्रकृच्छ्रे।\nसर्वाणिरूपाणितुसन्निपाताद्भवन्तितत्कृच्छ्रतमंहिकृच्छ्रम्॥३५॥",
+      "transliteration": "bastēḥ saliṅgasya gurutvaśōthau mūtraṁ sapicchaṁ kaphamūtrakr̥cchrē।\nsarvāṇi rūpāṇi tu sannipātādbhavanti tat kr̥cchratamaṁ hi kr̥cchram॥35॥",
       "transliteration_generated": false,
-      "english": "Heaviness and oedema in urinary bladder and phallus and the urine is associated with slimy materials.\nAll the signs and symptoms described above are manifested as all the dosha are aggravated which is the cause for sannipatika type of dysuria which is most difficult type of dysuria for cure.\n\nWhen the aggravated vata dries up semen and urine along with pitta and kapha which is located in urinary bladder the calculus is formed gradually like gallstone in cow.\n\nWhen the calculus resembles kadamba flower, stony, smooth, prismatic (having three layers) or soft and when it comes in the urinary passage, it obstructs the flow of urine and results in pain in urinary bladder and perineum-sevani (suture below the pudendum and between two testicles), phallus and hypogastric region (region over urinary bladder). Urine is passed in divided streams and because of pain; the patient squeezes the phallus and frequently voids stool and urine.",
+      "english": "Heaviness and oedema in urinary bladder and phallus and the urine is associated with slimy materials.\nAll the signs and symptoms described above are manifested as all the dosha are aggravated which is the cause for sannipatika type of dysuria which is most difficult type of dysuria for cure.",
       "english_source": "carakaonline",
-      "english_alt": "In a condition of dysuria due to Kapha, there will be heaviness and swelling of the bladder and the phallus, and the patient passes slimy urine. In a condition of dysuria due to tridiscordance, there appear all these symptoms together. This is the most formidable type of dysuria.\n\nIf the Vata dries up the urine in the bladder along with the semen, Pitta and Kapha, then gradually a calculus is formed, just as a gall-stone is formed from the bile of the cow\n\nThis calculus is just like a stone and may be of the appearance of either Kadamba flower (mulberry oxalate stone) or it may be a smooth and three layered stone (uric acid stone) or a soft stone (phosphatic stone). If it passes into the urinary passage, it causes obstruction in the passage of urine and produces pain in the course of the urinary tract.\n\nIt causes pain in the perinium, phallus and hypogastric region and the stream of the urine gets split. Being afflicted with pain, he squeezes the phallus and frequently passes feces and urine.",
+      "english_alt": "In a condition of dysuria due to Kapha, there will be heaviness and swelling of the bladder and the phallus, and the patient passes slimy urine. In a condition of dysuria due to tridiscordance, there appear all these symptoms together. This is the most formidable type of dysuria.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
         "carakaonline": [
-          "35",
-          "36",
-          "35-38"
+          "35"
         ],
         "wisdomlib": [
-          "35",
-          "36",
+          "35"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 49
+    },
+    {
+      "passage_id": "chikitsasthana_ch26_v036-036",
+      "pada": null,
+      "verse_start": 36,
+      "verse_end": 36,
+      "verse_label": "36",
+      "section": "Pathogenesis",
+      "sanskrit": "विशोषयेद्बस्तिगतंसशुक्रंमूत्रंसपित्तंपवनःकफंवा।\nयदातदाऽश्मर्युपजायतेतुक्रमेणपित्तेष्विवरोचनागोः॥३६॥",
+      "transliteration": "viśōṣayēdbastigataṁ saśukraṁ mūtraṁ sapittaṁ pavanaḥ kaphaṁ vā।\nyadā tadā'śmaryupajāyatē tu kramēṇa pittēṣviva rōcanā gōḥ॥36॥",
+      "transliteration_generated": false,
+      "english": "When the aggravated vata dries up semen and urine along with pitta and kapha which is located in urinary bladder the calculus is formed gradually like gallstone in cow.",
+      "english_source": "carakaonline",
+      "english_alt": "If the Vata dries up the urine in the bladder along with the semen, Pitta and Kapha, then gradually a calculus is formed, just as a gall-stone is formed from the bile of the cow",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "36"
+        ],
+        "wisdomlib": [
+          "36"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.73,
+      "notes": [],
+      "word_count": 29
+    },
+    {
+      "passage_id": "chikitsasthana_ch26_v037-038",
+      "pada": null,
+      "verse_start": 37,
+      "verse_end": 38,
+      "verse_label": "37-38",
+      "section": "Signs and symptoms of urinary calculus",
+      "sanskrit": "कदम्बपुष्पाकृतिरश्मतुल्याश्लक्ष्णात्रिपुट्यप्यथवाऽपिमृद्वी।\nमूत्रस्यचेन्मार्गमुपैतिरुद्ध्वामूत्रंरुजंतस्यकरोतिबस्तौ॥३७॥\nससेवनीमेहनबस्तिशूलंविशीर्णधारंचकरोतिमूत्रम्।\nमृद्नातिमेढ्रंसतुवेदनार्तोमुहुःशकृन्मुञ्चतिमेहतेच॥३८॥\nक्षोभात्क्षतेमूत्रयतीहसासृक्तस्याःसुखंमेहतिचव्यपायात्।३९।",
+      "transliteration": "kadambapuṣpākr̥tiraśmatulyā ślakṣṇā tripuṭyapyathavā'pi mr̥dvī।\nmūtrasya cēnmārgamupaiti ruddhvā mūtraṁ rujaṁ tasya karōti bastau॥37॥\nsasēvanīmēhanabastiśūlaṁ viśīrṇadhāraṁ ca karōti mūtram।\nmr̥dnāti mēḍhraṁ sa tu vēdanārtō muhuḥ śakr̥nmuñcati mēhatē ca॥38॥\nkṣōbhāt kṣatē mūtrayatīha sāsr̥k tasyāḥ sukhaṁ mēhati ca vyapāyāt।39।",
+      "transliteration_generated": false,
+      "english": "When the calculus resembles kadamba flower, stony, smooth, prismatic (having three layers) or soft and when it comes in the urinary passage, it obstructs the flow of urine and results in pain in urinary bladder and perineum-sevani (suture below the pudendum and between two testicles), phallus and hypogastric region (region over urinary bladder). Urine is passed in divided streams and because of pain; the patient squeezes the phallus and frequently voids stool and urine.",
+      "english_source": "carakaonline",
+      "english_alt": "This calculus is just like a stone and may be of the appearance of either Kadamba flower (mulberry oxalate stone) or it may be a smooth and three layered stone (uric acid stone) or a soft stone (phosphatic stone). If it passes into the urinary passage, it causes obstruction in the passage of urine and produces pain in the course of the urinary tract.\n\nIt causes pain in the perinium, phallus and hypogastric region and the stream of the urine gets split. Being afflicted with pain, he squeezes the phallus and frequently passes feces and urine.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "37-38"
+        ],
+        "wisdomlib": [
           "37",
           "38"
         ]
       },
       "wisdomlib_pages": null,
       "alignment": "ok",
-      "alignment_score": 0.48,
-      "notes": [],
-      "word_count": 152
+      "alignment_score": 0.41,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "37-38",
+          "note": "range started before the verse printed ahead of it; starts after it"
+        }
+      ],
+      "word_count": 74
     },
     {
       "passage_id": "chikitsasthana_ch26_v039-039",
@@ -3940,6 +4005,14 @@
       "source": "carakaonline",
       "kind": "colophon",
       "pada": null,
+      "label": "27-28",
+      "sanskrit": null,
+      "english": "Thus ends the treatment of udavarta"
+    },
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
       "label": "26",
       "sanskrit": "इत्यग्निवेशकृतेतन्त्रेचरकप्रतिसंस्कृतेऽप्राप्तेदृढबलसम्पूरितेचिकित्सास्थानेत्रिमर्मीयचिकित्सितंनामषड्विंशोऽध्यायः॥२६॥",
       "english": "Thus, ends the 26th chapter of Chikitsa Sthana dealing with the treatment of diseases of the three vital organs in Agnivesha's work as redacted by Charak, and supplemented by Dridhabala."
@@ -3955,20 +4028,20 @@
   ],
   "realigned": [],
   "merge_stats": {
-    "passages": 122,
+    "passages": 124,
     "verses": 293,
-    "both_english": 112,
+    "both_english": 114,
     "carakaonline_english_only": 0,
     "wisdomlib_english_only": 10,
     "no_english": 0,
     "no_sanskrit": 0,
     "sanskrit_gap_filled": 10,
-    "alignment_checked": 112,
+    "alignment_checked": 114,
     "alignment_doubtful": 0,
     "realigned": 0,
     "agreement_score": 1.0,
-    "closing_lines": 2,
-    "words_english": 11246,
+    "closing_lines": 3,
+    "words_english": 11240,
     "words_english_alt": 9551
   }
 }

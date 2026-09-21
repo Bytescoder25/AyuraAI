@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "50ea744+dirty",
+  "source_version": "f5e9723+dirty",
   "passages": [
     {
       "passage_id": "chikitsasthana_ch07_v001-003",
@@ -143,127 +143,426 @@
       "word_count": 32
     },
     {
-      "passage_id": "chikitsasthana_ch07_v014-020",
+      "passage_id": "chikitsasthana_ch07_v014-014",
       "pada": null,
       "verse_start": 14,
-      "verse_end": 20,
-      "verse_label": "14-20",
+      "verse_end": 14,
+      "verse_label": "14",
       "section": "1. Kapala Kushtha",
-      "sanskrit": "कृष्णारुणकपालाभं यद्रूक्षं परुषं तनु।\nकापालं तोदबहुलं तत्कुष्ठं विषमं स्मृतम्॥१४॥\nइति सप्तमहाकुष्ठानि\nदाहकण्डूरुजारागपरीतं लोमपिञ्जरम्।\nउदुम्बरफलाभासं कुष्ठमौदुम्बरं विदुः॥१५॥\nश्वेतं रक्तं स्थिरं स्त्यानं स्निग्धमुत्सन्नमण्डलम्।\nकृच्छ्रमन्योन्यसंसक्तं कुष्ठं मण्डलमुच्यते॥१६॥\nकर्कशं रक्तपर्यन्तमन्तः श्यावं सवेदनम्।\nयदृष्यजिह्वासंस्थानमृष्यजिह्वं तदुच्यते॥१७॥\nसश्वेतं रक्तपर्यन्तं पुण्डरीकदलोपमम्।\nसोत्सेधं च सदाहं च पुण्डरीकं तदुच्यते॥१८॥\nश्वेतं ताम्रं तनु च यद्रजो घृष्टं विमुञ्चति।\nअलाबूपुष्पवर्णं तत् सिध्मं प्रायेण चोरसि॥१९॥\nयत् काकणन्तिकावर्णमपाकं तीव्रवेदनम्।\nत्रिदोषलिङ्गं तत् कुष्ठं काकणं नैव सिध्यति॥२०॥",
-      "transliteration": "kr̥ṣṇāruṇakapālābhaṁ yadrūkṣaṁ paruṣaṁ tanu।\nkāpālaṁ tōdabahulaṁ tatkuṣṭhaṁ viṣamaṁ smr̥tam॥14॥\niti saptamahākuṣṭhāni\ndāhakaṇḍūrujārāgaparītaṁ lōmapiñjaram।\nudumbaraphalābhāsaṁ kuṣṭhamaudumbaraṁ viduḥ॥15॥\nśvētaṁ raktaṁ sthiraṁ styānaṁ snigdhamutsannamaṇḍalam।\nkr̥cchramanyōnyasaṁsaktaṁ kuṣṭhaṁ maṇḍalamucyatē॥16॥\nkarkaśaṁ raktaparyantamantaḥ śyāvaṁ savēdanam।\nyadr̥ṣyajihvāsaṁsthānamr̥ṣyajihvaṁ taducyatē॥17॥\nsaśvētaṁ raktaparyantaṁ puṇḍarīkadalōpāmām।\nsōtsēdhaṁ ca sadāhaṁ ca puṇḍarīkaṁ taducyatē॥18॥\nśvētaṁ tāmraṁ tanu ca yadrajō ghr̥ṣṭaṁ vimuñcati।\nalābūpuṣpavarṇaṁ tat sidhmaṁ prāyēṇa cōrasi॥19॥\nyat kākaṇantikāvarṇamapākaṁ tīvravēdanam।\ntridōṣaliṅgaṁ tat kuṣṭhaṁ kākaṇaṁ naiva sidhyati॥20॥",
+      "sanskrit": "कृष्णारुणकपालाभं यद्रूक्षं परुषं तनु।\nकापालं तोदबहुलं तत्कुष्ठं विषमं स्मृतम्॥१४॥",
+      "transliteration": "kr̥ṣṇāruṇakapālābhaṁ yadrūkṣaṁ paruṣaṁ tanu।\nkāpālaṁ tōdabahulaṁ tatkuṣṭhaṁ viṣamaṁ smr̥tam॥14॥",
       "transliteration_generated": false,
-      "english": "The clinical presentation of kapala kushtha is as follows:\nColor -- kr̥ṣṇa (blackish), aruṇa (reddish)\nNature - kapāla (similar to broken piece of earthen pot)\nTouch - rūkṣa (dry), paruṣa (rough),\nTexture of skin - tanu (thin)\nAssociated symptoms - Excess pricking pain\n\nThe clinical presentation of udumbara kushtha is as follows:\nColor - Similar to udumbara fruit\nNature - rāgaparīta (redness), lōmapiñjara (hair on the patch become brown)\nAssociated symptoms - burning sensation, pruritus and pain\n\nThe clinical features of mandala kushtha are as follows:\nColor - white and red\nNature - sthira (slow progress), styāna/ghana (compact), snigdha, elevated round patches\nAssociated symptoms - patches are matted\nSadhyasadhyata - Difficult to cure\n\nThe clinical features of rishyajivha kushtha are as follows:\nColor - Rakta paryanta anta śyāvaṁ (red in edges and brown inside)\nNature - karkaśa (rough), it resembles the tongue of rṣya,a type of deer with blue testicles[ Cha.Sa. Chikitsa Sthana 7 / 17 Chakrapani]\nAssociated symptoms - pain\n\nThe clinical features of pundarika kushtha are as follows:\nColor - White with red edges\nNature - resembles lotus petals, elevated patches\nAssociated symptoms - burning sensation\n\nThe clinical features of sidhma kushtha are as follows:\nColor - white coppery, color resembles flower of alabu (lagenaria siceraria)\nNature - thin\nAssociated symptom - particles resembling dust are observed, it is located mostly on chest due to dominance of kapha on ura pradesh [Cha.Sa Chikitsa Sthana 7/19 Chakrapani].\n\nThe clinical features of Kākaṇaka kuṣṭha are as follows:\nColor - resemble gunjā (abrus precatorious) i.e. red in color\nNature - does not get suppurated\nAssociated symptoms - Pain and incurable, all the three doshas are present\n\nThis ends the explanation of seven mahakushtha.",
+      "english": "The clinical presentation of kapala kushtha is as follows:\nColor -- kr̥ṣṇa (blackish), aruṇa (reddish)\nNature - kapāla (similar to broken piece of earthen pot)\nTouch - rūkṣa (dry), paruṣa (rough),\nTexture of skin - tanu (thin)\nAssociated symptoms - Excess pricking pain",
       "english_source": "carakaonline",
-      "english_alt": "The dermatosis which is dark-red in color like the broken piece of an earthen pot, which is dry, hard, thin, very painful and irregular in shape, is named the 'Kapala' dermatosis.\n\nThe dermatosis which is accompanied with burning, pruritus, pain and redness, which is covered with tawny hair and which resembles the gular fig in color is named the 'Udumbara' dermatosis.\n\nThe dermatosis which is whitish reddish, localised, piled up, glossy elevated at the edges and overlaps one another, is named the 'Mandala' dermatosis and is formidable in nature.\n\nThe dermatosis which is hard, red in the margins and dark in the centre, painful and has resemblance in form to the tongue of a musk-deer, is named the 'Rishyajihva' dermatosis.\n\nThe dermatosis which is whitish, red in the margins, which resembles the petal of a white lotus, which is elevated and accompanied with burning, is named the 'Pundarika' dermatosis.\n\nThe dermatosis which is white or coppery, thin, which gives out fine dust when rubbed, which is of the color of the flower of the bottlegourd and which generally makes its appearance on the chest, is named the 'Sidhma' dermatosis.\n\nThe dermatosis which resembles in color the jequirity seed, which is not suppurating or acutely painful, and which displays the fully developed symptoms of tridiscordance is named the 'Kakana' dermatosis. It is incurable. Thus have been described the seven major varieties of dermatosis.",
+      "english_alt": "The dermatosis which is dark-red in color like the broken piece of an earthen pot, which is dry, hard, thin, very painful and irregular in shape, is named the 'Kapala' dermatosis.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
         "carakaonline": [
-          "14",
-          "15",
-          "16",
-          "17",
-          "18",
-          "19",
-          "20",
-          "14-20"
+          "14"
         ],
         "wisdomlib": [
-          "14",
-          "15",
-          "16",
-          "17",
-          "18",
-          "19",
-          "20"
+          "14"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.33,
+      "notes": [],
+      "word_count": 43
+    },
+    {
+      "passage_id": "chikitsasthana_ch07_v015-015",
+      "pada": null,
+      "verse_start": 15,
+      "verse_end": 15,
+      "verse_label": "15",
+      "section": "2. Udumbara kushtha",
+      "sanskrit": "दाहकण्डूरुजारागपरीतं लोमपिञ्जरम्।\nउदुम्बरफलाभासं कुष्ठमौदुम्बरं विदुः॥१५॥",
+      "transliteration": "dāhakaṇḍūrujārāgaparītaṁ lōmapiñjaram।\nudumbaraphalābhāsaṁ kuṣṭhamaudumbaraṁ viduḥ॥15॥",
+      "transliteration_generated": false,
+      "english": "The clinical presentation of udumbara kushtha is as follows:\nColor - Similar to udumbara fruit\nNature - rāgaparīta (redness), lōmapiñjara (hair on the patch become brown)\nAssociated symptoms - burning sensation, pruritus and pain",
+      "english_source": "carakaonline",
+      "english_alt": "The dermatosis which is accompanied with burning, pruritus, pain and redness, which is covered with tawny hair and which resembles the gular fig in color is named the 'Udumbara' dermatosis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "15"
+        ],
+        "wisdomlib": [
+          "15"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.39,
+      "notes": [],
+      "word_count": 34
+    },
+    {
+      "passage_id": "chikitsasthana_ch07_v016-016",
+      "pada": null,
+      "verse_start": 16,
+      "verse_end": 16,
+      "verse_label": "16",
+      "section": "3.Mandala Kushtha",
+      "sanskrit": "श्वेतं रक्तं स्थिरं स्त्यानं स्निग्धमुत्सन्नमण्डलम्।\nकृच्छ्रमन्योन्यसंसक्तं कुष्ठं मण्डलमुच्यते॥१६॥",
+      "transliteration": "śvētaṁ raktaṁ sthiraṁ styānaṁ snigdhamutsannamaṇḍalam।\nkr̥cchramanyōnyasaṁsaktaṁ kuṣṭhaṁ maṇḍalamucyatē॥16॥",
+      "transliteration_generated": false,
+      "english": "The clinical features of mandala kushtha are as follows:\nColor - white and red\nNature - sthira (slow progress), styāna/ghana (compact), snigdha, elevated round patches\nAssociated symptoms - patches are matted\nSadhyasadhyata - Difficult to cure",
+      "english_source": "carakaonline",
+      "english_alt": "The dermatosis which is whitish reddish, localised, piled up, glossy elevated at the edges and overlaps one another, is named the 'Mandala' dermatosis and is formidable in nature.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "16"
+        ],
+        "wisdomlib": [
+          "16"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.17,
+      "notes": [],
+      "word_count": 36
+    },
+    {
+      "passage_id": "chikitsasthana_ch07_v017-017",
+      "pada": null,
+      "verse_start": 17,
+      "verse_end": 17,
+      "verse_label": "17",
+      "section": "4.Rishyajivha Kushtha",
+      "sanskrit": "कर्कशं रक्तपर्यन्तमन्तः श्यावं सवेदनम्।\nयदृष्यजिह्वासंस्थानमृष्यजिह्वं तदुच्यते॥१७॥",
+      "transliteration": "karkaśaṁ raktaparyantamantaḥ śyāvaṁ savēdanam।\nyadr̥ṣyajihvāsaṁsthānamr̥ṣyajihvaṁ taducyatē॥17॥",
+      "transliteration_generated": false,
+      "english": "The clinical features of rishyajivha kushtha are as follows:\nColor - Rakta paryanta anta śyāvaṁ (red in edges and brown inside)\nNature - karkaśa (rough), it resembles the tongue of rṣya,a type of deer with blue testicles[ Cha.Sa. Chikitsa Sthana 7 / 17 Chakrapani]\nAssociated symptoms - pain",
+      "english_source": "carakaonline",
+      "english_alt": "The dermatosis which is hard, red in the margins and dark in the centre, painful and has resemblance in form to the tongue of a musk-deer, is named the 'Rishyajihva' dermatosis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "17"
+        ],
+        "wisdomlib": [
+          "17"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.11,
+      "notes": [],
+      "word_count": 48
+    },
+    {
+      "passage_id": "chikitsasthana_ch07_v018-018",
+      "pada": null,
+      "verse_start": 18,
+      "verse_end": 18,
+      "verse_label": "18",
+      "section": "5.Pundarika Kushtha",
+      "sanskrit": "सश्वेतं रक्तपर्यन्तं पुण्डरीकदलोपमम्।\nसोत्सेधं च सदाहं च पुण्डरीकं तदुच्यते॥१८॥",
+      "transliteration": "saśvētaṁ raktaparyantaṁ puṇḍarīkadalōpāmām।\nsōtsēdhaṁ ca sadāhaṁ ca puṇḍarīkaṁ taducyatē॥18॥",
+      "transliteration_generated": false,
+      "english": "The clinical features of pundarika kushtha are as follows:\nColor - White with red edges\nNature - resembles lotus petals, elevated patches\nAssociated symptoms - burning sensation",
+      "english_source": "carakaonline",
+      "english_alt": "The dermatosis which is whitish, red in the margins, which resembles the petal of a white lotus, which is elevated and accompanied with burning, is named the 'Pundarika' dermatosis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "18"
+        ],
+        "wisdomlib": [
+          "18"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.41,
+      "notes": [],
+      "word_count": 27
+    },
+    {
+      "passage_id": "chikitsasthana_ch07_v019-019",
+      "pada": null,
+      "verse_start": 19,
+      "verse_end": 19,
+      "verse_label": "19",
+      "section": "6.Sidhma Kushtha",
+      "sanskrit": "श्वेतं ताम्रं तनु च यद्रजो घृष्टं विमुञ्चति।\nअलाबूपुष्पवर्णं तत् सिध्मं प्रायेण चोरसि॥१९॥",
+      "transliteration": "śvētaṁ tāmraṁ tanu ca yadrajō ghr̥ṣṭaṁ vimuñcati।\nalābūpuṣpavarṇaṁ tat sidhmaṁ prāyēṇa cōrasi॥19॥",
+      "transliteration_generated": false,
+      "english": "The clinical features of sidhma kushtha are as follows:\nColor - white coppery, color resembles flower of alabu (lagenaria siceraria)\nNature - thin\nAssociated symptom - particles resembling dust are observed, it is located mostly on chest due to dominance of kapha on ura pradesh [Cha.Sa Chikitsa Sthana 7/19 Chakrapani].",
+      "english_source": "carakaonline",
+      "english_alt": "The dermatosis which is white or coppery, thin, which gives out fine dust when rubbed, which is of the color of the flower of the bottlegourd and which generally makes its appearance on the chest, is named the 'Sidhma' dermatosis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "19"
+        ],
+        "wisdomlib": [
+          "19"
         ]
       },
       "wisdomlib_pages": null,
       "alignment": "ok",
       "alignment_score": 0.35,
       "notes": [],
-      "word_count": 282
+      "word_count": 50
     },
     {
-      "passage_id": "chikitsasthana_ch07_v021-026",
+      "passage_id": "chikitsasthana_ch07_v020-020",
+      "pada": null,
+      "verse_start": 20,
+      "verse_end": 20,
+      "verse_label": "20",
+      "section": "7.Kakanaka Kushtha",
+      "sanskrit": "यत् काकणन्तिकावर्णमपाकं तीव्रवेदनम्।\nत्रिदोषलिङ्गं तत् कुष्ठं काकणं नैव सिध्यति॥२०॥",
+      "transliteration": "yat kākaṇantikāvarṇamapākaṁ tīvravēdanam।\ntridōṣaliṅgaṁ tat kuṣṭhaṁ kākaṇaṁ naiva sidhyati॥20॥",
+      "transliteration_generated": false,
+      "english": "The clinical features of Kākaṇaka kuṣṭha are as follows:\nColor - resemble gunjā (abrus precatorious) i.e. red in color\nNature - does not get suppurated\nAssociated symptoms - Pain and incurable, all the three doshas are present",
+      "english_source": "carakaonline",
+      "english_alt": "The dermatosis which resembles in color the jequirity seed, which is not suppurating or acutely painful, and which displays the fully developed symptoms of tridiscordance is named the 'Kakana' dermatosis. It is incurable. Thus have been described the seven major varieties of dermatosis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "20"
+        ],
+        "wisdomlib": [
+          "20"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.16,
+      "notes": [],
+      "word_count": 37
+    },
+    {
+      "passage_id": "chikitsasthana_ch07_v021-021",
       "pada": null,
       "verse_start": 21,
-      "verse_end": 26,
-      "verse_label": "21-26",
+      "verse_end": 21,
+      "verse_label": "21",
       "section": "1.Eka kuṣṭha",
-      "sanskrit": "अस्वेदनं महावास्तु यन्मत्स्यशकलोपमम्।\nतदेककुष्ठ\nचर्माख्यं बहलं हस्तिचर्मवत्॥२१॥\nइत्येकादश क्षुद्रकुष्ठानि\nश्यावं किणखरस्पर्शं परुषं किटिभं स्मृतम्।\nवैपादिकं पाणिपादस्फुटनं तीव्रवेदनम्॥२२॥\nकण्डूमद्भिः सरागैश्च गण्डैरलसकं चितम्।\nसकण्डूरागपिडकं दद्रुमण्डलमुद्गतम्॥२३॥\nरक्तं सकण्डु सस्फोटं सरुग्दलति चापि यत्।\nतच्चर्मदलमाख्यातं संस्पर्शासहमुच्यते॥२४॥\nपामाश्वेतारुणश्यावाः कण्डूलाः पिडका भृशम्।\nस्फोटाः श्वेतारुणाभासो विस्फोटाः स्युस्तनुत्वचः॥२५॥\nरक्तं श्यावं सदाहार्ति शतारुः स्याद्बहुव्रणम्।\nसकण्डूः पिडका श्यावा बहुस्रावा विचर्चिका॥२६॥",
-      "transliteration": "asvēdanaṁ mahāvāstu yanmatsyaśakalōpāmām।\ntadēkakuṣṭaṁ,\ncarmākhyaṁ bahalaṁ hasticarmavat॥21॥\nityēkādaśa kṣudrakuṣṭhāni\nśyāvaṁ kiṇakharasparśaṁ paruṣaṁ kiṭimaṁ smr̥tam।\nvaipādikaṁ pāṇipādasphuṭanaṁ tīvravēdanam॥22॥\nkaṇḍūmadbhiḥ sarāgaiśca gaṇḍairalasakaṁ citam।\nsakaṇḍūrāgapiḍakaṁ dadrumaṇḍalamudgatam॥23॥\nraktaṁ sakaṇḍu sasphōṭaṁ sarugdalati cāpi yat।\ntaccarmadalamākhyātaṁ saṁsparśāsahamucyatē॥24॥\npāmāśvētāruṇaśyāvāḥ kaṇḍūlāḥ piḍakā bhr̥śam।\nsphōṭāḥ śvētāruṇābhāsō visphōṭāḥ syustanutvacāḥ॥25॥\nraktaṁ śyāvaṁ sadāhārti śatāruḥ syādbahuvraṇam।\nsakaṇḍūḥ piḍakā śyāvā bahusrāvā vicārcikā॥26॥",
+      "sanskrit": "अस्वेदनं महावास्तु यन्मत्स्यशकलोपमम्।\nतदेककुष्ठ\nचर्माख्यं बहलं हस्तिचर्मवत्॥२१॥",
+      "transliteration": "asvēdanaṁ mahāvāstu yanmatsyaśakalōpāmām।\ntadēkakuṣṭaṁ,\ncarmākhyaṁ bahalaṁ hasticarmavat॥21॥",
       "transliteration_generated": false,
-      "english": "The clinical features of eka kushtha are as follows:\nNature - resembles scales of fish\nLocation - Extensive\n\nThe clinical features of charmakhya are as follows:\nNature - skin is thick resembling elephant skin\n\nThe clinical features of are as follows:\nColor - It is blackish brown\nNature - Rough similar to scar tissue and hard to touch\nTouch similar to the granulation process in wound.\n\nThe clinical features are as follows:\nLocation - Hand and legs\nNature - cracks in palms and sole\nAssociated symptoms - severe / excruciating pain\n\nThe clinical features are as follows:\nNature - Nodules\nAssociated symptoms - Pruritus\nColor - redness\n\nThe clinical features are as follows:\nColor - redness\nNature - Elevated circular patch with pidaka\nAssociated symptoms - Itching\n\nThe clinical features are as follows:\nColor - Redness\nNature - pustules, cracks in skin which are crusted\nAssociated symptoms - Itching\n\nThe clinical features are as follows:\nColor - white, reddish, brownish blackish\nNature - Itching\nAssociated symptoms -piḍakā (erruptions)\n\nThe clinical features are as follows:\nColor - white reddish in appearance\nNature - erruptions and pustules with thin skin\n\nThe clinical features are as follows:\nColor - reddish, blackish\nNature - ulcerated\nAssociated symptoms - burning sensation and pain\n\nThe clinical features are as follows:\nColor - blackish brown\nNature - excessive exudation, eruptions\nAssociated symptoms - pruritus\n\nThis ends the explanation of 11 ksudrakuṣṭha.",
+      "english": "The clinical features of eka kushtha are as follows:\nNature - resembles scales of fish\nLocation - Extensive\n\nThe clinical features of charmakhya are as follows:\nNature - skin is thick resembling elephant skin",
       "english_source": "carakaonline",
-      "english_alt": "That is named the 'Ekakushtha' dermatosis, which does not sweat, which is extensive in size and which resembles in form the scales of the fish. That is 'Carma-kushtha' dermatosis where the skin is thick like the elephant's skin.\n\nThat is named the 'Kitima' dermatosis which is dark in color, rough to the touch like a scar and hard. That is known as the 'Vipadika' dermatosis, where there are fissures in hands and feet attended with acute pain.\n\nThat is known as the 'Alasaka' dermatosis which is full of itching aud red papules. That is known as the 'Dadru' dermatosis which is accompanied with itching, redness and pimples. It is circular in shape and elevated.\n\nThat is known as the 'Carmadala' dermatosis which is red, itching, attended with eruption, painful and which breaks open and is tender to touch.\n\nThat is known as the 'Pama' dermatosis which has whitish, dark and red papules with severe itching. That is known as the 'Visphota' dermatosis, which has white and red papules and thin skin.\n\nThat is known as the 'Sataru' dermatosis which is red and dark, which causes burning pain and has many fissures. 'Vicarcika' dermatosis is that which has itching eruptions, which is dark and which has profuse discharge. Thus have been described the eleven minor varieties of dermatosis.",
+      "english_alt": "That is named the 'Ekakushtha' dermatosis, which does not sweat, which is extensive in size and which resembles in form the scales of the fish. That is 'Carma-kushtha' dermatosis where the skin is thick like the elephant's skin.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
         "carakaonline": [
           "21-1",
-          "21-2",
-          "22-1",
-          "22-2",
-          "23-1",
-          "23-2",
-          "24",
-          "25-1",
-          "25-2",
-          "26-1",
-          "26-2",
-          "21-26"
+          "21-2"
         ],
         "wisdomlib": [
-          "21",
-          "22",
-          "23",
-          "24",
-          "25",
+          "21"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.53,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "21",
+          "note": "fixed by hand (manual_fixes.json item 001)"
+        },
+        {
+          "source": "carakaonline",
+          "label": "21",
+          "note": "verse number set by manual"
+        }
+      ],
+      "word_count": 34
+    },
+    {
+      "passage_id": "chikitsasthana_ch07_v022-022",
+      "pada": null,
+      "verse_start": 22,
+      "verse_end": 22,
+      "verse_label": "22",
+      "section": "3.Kitibha Kushtha",
+      "sanskrit": "श्यावं किणखरस्पर्शं परुषं किटिभं स्मृतम्।\nवैपादिकं पाणिपादस्फुटनं तीव्रवेदनम्॥२२॥",
+      "transliteration": "śyāvaṁ kiṇakharasparśaṁ paruṣaṁ kiṭimaṁ smr̥tam।\nvaipādikaṁ pāṇipādasphuṭanaṁ tīvravēdanam॥22॥",
+      "transliteration_generated": false,
+      "english": "The clinical features of are as follows:\nColor - It is blackish brown\nNature - Rough similar to scar tissue and hard to touch\nTouch similar to the granulation process in wound.\n\nThe clinical features are as follows:\nLocation - Hand and legs\nNature - cracks in palms and sole\nAssociated symptoms - severe / excruciating pain",
+      "english_source": "carakaonline",
+      "english_alt": "That is named the 'Kitima' dermatosis which is dark in color, rough to the touch like a scar and hard. That is known as the 'Vipadika' dermatosis, where there are fissures in hands and feet attended with acute pain.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "22-1",
+          "22-2"
+        ],
+        "wisdomlib": [
+          "22"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "22",
+          "note": "fixed by hand (manual_fixes.json item 002)"
+        },
+        {
+          "source": "carakaonline",
+          "label": "22",
+          "note": "verse number set by manual"
+        }
+      ],
+      "word_count": 57
+    },
+    {
+      "passage_id": "chikitsasthana_ch07_v023-023",
+      "pada": null,
+      "verse_start": 23,
+      "verse_end": 23,
+      "verse_label": "23",
+      "section": "5.Alasaka Kuṣhtha",
+      "sanskrit": "कण्डूमद्भिः सरागैश्च गण्डैरलसकं चितम्।\nसकण्डूरागपिडकं दद्रुमण्डलमुद्गतम्॥२३॥",
+      "transliteration": "kaṇḍūmadbhiḥ sarāgaiśca gaṇḍairalasakaṁ citam।\nsakaṇḍūrāgapiḍakaṁ dadrumaṇḍalamudgatam॥23॥",
+      "transliteration_generated": false,
+      "english": "The clinical features are as follows:\nNature - Nodules\nAssociated symptoms - Pruritus\nColor - redness\n\nThe clinical features are as follows:\nColor - redness\nNature - Elevated circular patch with pidaka\nAssociated symptoms - Itching",
+      "english_source": "carakaonline",
+      "english_alt": "That is known as the 'Alasaka' dermatosis which is full of itching aud red papules. That is known as the 'Dadru' dermatosis which is accompanied with itching, redness and pimples. It is circular in shape and elevated.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "23-1",
+          "23-2"
+        ],
+        "wisdomlib": [
+          "23"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.29,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "23-1",
+          "note": "verse number set by niimh"
+        }
+      ],
+      "word_count": 36
+    },
+    {
+      "passage_id": "chikitsasthana_ch07_v024-024",
+      "pada": null,
+      "verse_start": 24,
+      "verse_end": 24,
+      "verse_label": "24",
+      "section": "7.Charmadala Kushtha",
+      "sanskrit": "रक्तं सकण्डु सस्फोटं सरुग्दलति चापि यत्।\nतच्चर्मदलमाख्यातं संस्पर्शासहमुच्यते॥२४॥",
+      "transliteration": "raktaṁ sakaṇḍu sasphōṭaṁ sarugdalati cāpi yat।\ntaccarmadalamākhyātaṁ saṁsparśāsahamucyatē॥24॥",
+      "transliteration_generated": false,
+      "english": "The clinical features are as follows:\nColor - Redness\nNature - pustules, cracks in skin which are crusted\nAssociated symptoms - Itching",
+      "english_source": "carakaonline",
+      "english_alt": "That is known as the 'Carmadala' dermatosis which is red, itching, attended with eruption, painful and which breaks open and is tender to touch.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "24"
+        ],
+        "wisdomlib": [
+          "24"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.08,
+      "notes": [],
+      "word_count": 22
+    },
+    {
+      "passage_id": "chikitsasthana_ch07_v025-025",
+      "pada": null,
+      "verse_start": 25,
+      "verse_end": 25,
+      "verse_label": "25",
+      "section": "8.Pāmā kuṣṭha",
+      "sanskrit": "पामाश्वेतारुणश्यावाः कण्डूलाः पिडका भृशम्।\nस्फोटाः श्वेतारुणाभासो विस्फोटाः स्युस्तनुत्वचः॥२५॥",
+      "transliteration": "pāmāśvētāruṇaśyāvāḥ kaṇḍūlāḥ piḍakā bhr̥śam।\nsphōṭāḥ śvētāruṇābhāsō visphōṭāḥ syustanutvacāḥ॥25॥",
+      "transliteration_generated": false,
+      "english": "The clinical features are as follows:\nColor - white, reddish, brownish blackish\nNature - Itching\nAssociated symptoms -piḍakā (erruptions)\n\nThe clinical features are as follows:\nColor - white reddish in appearance\nNature - erruptions and pustules with thin skin",
+      "english_source": "carakaonline",
+      "english_alt": "That is known as the 'Pama' dermatosis which has whitish, dark and red papules with severe itching. That is known as the 'Visphota' dermatosis, which has white and red papules and thin skin.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "25-1",
+          "25-2"
+        ],
+        "wisdomlib": [
+          "25"
+        ]
+      },
+      "wisdomlib_pages": null,
+      "alignment": "ok",
+      "alignment_score": 0.28,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "25-1",
+          "note": "verse number set by niimh"
+        }
+      ],
+      "word_count": 39
+    },
+    {
+      "passage_id": "chikitsasthana_ch07_v026-026",
+      "pada": null,
+      "verse_start": 26,
+      "verse_end": 26,
+      "verse_label": "26",
+      "section": "10.Śatāru kuṣṭha",
+      "sanskrit": "रक्तं श्यावं सदाहार्ति शतारुः स्याद्बहुव्रणम्।\nसकण्डूः पिडका श्यावा बहुस्रावा विचर्चिका॥२६॥",
+      "transliteration": "raktaṁ śyāvaṁ sadāhārti śatāruḥ syādbahuvraṇam।\nsakaṇḍūḥ piḍakā śyāvā bahusrāvā vicārcikā॥26॥",
+      "transliteration_generated": false,
+      "english": "The clinical features are as follows:\nColor - reddish, blackish\nNature - ulcerated\nAssociated symptoms - burning sensation and pain\n\nThe clinical features are as follows:\nColor - blackish brown\nNature - excessive exudation, eruptions\nAssociated symptoms - pruritus",
+      "english_source": "carakaonline",
+      "english_alt": "That is known as the 'Sataru' dermatosis which is red and dark, which causes burning pain and has many fissures. 'Vicarcika' dermatosis is that which has itching eruptions, which is dark and which has profuse discharge. Thus have been described the eleven minor varieties of dermatosis.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
+      "source_labels": {
+        "carakaonline": [
+          "26-1",
+          "26-2"
+        ],
+        "wisdomlib": [
           "26"
         ]
       },
       "wisdomlib_pages": null,
       "alignment": "ok",
-      "alignment_score": 0.36,
+      "alignment_score": 0.17,
       "notes": [
-        {
-          "source": "carakaonline",
-          "label": "21",
-          "note": "fixed by hand (manual_fixes.json item 011)"
-        },
-        {
-          "source": "carakaonline",
-          "label": "21",
-          "note": "verse number set by manual"
-        },
-        {
-          "source": "carakaonline",
-          "label": "22",
-          "note": "fixed by hand (manual_fixes.json item 012)"
-        },
-        {
-          "source": "carakaonline",
-          "label": "22",
-          "note": "verse number set by manual"
-        },
-        {
-          "source": "carakaonline",
-          "label": "23-1",
-          "note": "verse number set by niimh"
-        },
-        {
-          "source": "carakaonline",
-          "label": "25-1",
-          "note": "verse number set by niimh"
-        },
         {
           "source": "carakaonline",
           "label": "26-1",
           "note": "verse number set by niimh"
         }
       ],
-      "word_count": 234
+      "word_count": 39
     },
     {
       "passage_id": "chikitsasthana_ch07_v027-030",
@@ -1518,7 +1817,7 @@
         {
           "source": "wisdomlib",
           "label": "103-107",
-          "note": "fixed by hand (manual_fixes.json item 001)"
+          "note": "fixed by hand (manual_fixes.json item 005)"
         },
         {
           "source": "wisdomlib",
@@ -2583,6 +2882,22 @@
   ],
   "closing_lines": [
     {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "14-20",
+      "sanskrit": "इति सप्तमहाकुष्ठानि",
+      "english": "This ends the explanation of seven mahakushtha."
+    },
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
+      "label": "21-26",
+      "sanskrit": "इत्येकादश क्षुद्रकुष्ठानि",
+      "english": "This ends the explanation of 11 ksudrakuṣṭha."
+    },
+    {
       "source": "wisdomlib",
       "kind": "colophon",
       "pada": null,
@@ -2593,20 +2908,20 @@
   ],
   "realigned": [],
   "merge_stats": {
-    "passages": 84,
+    "passages": 95,
     "verses": 180,
-    "both_english": 84,
+    "both_english": 95,
     "carakaonline_english_only": 0,
     "wisdomlib_english_only": 0,
     "no_english": 0,
     "no_sanskrit": 0,
     "sanskrit_gap_filled": 0,
-    "alignment_checked": 82,
+    "alignment_checked": 93,
     "alignment_doubtful": 0,
     "realigned": 0,
     "agreement_score": 1.0,
-    "closing_lines": 1,
-    "words_english": 4790,
+    "closing_lines": 3,
+    "words_english": 4776,
     "words_english_alt": 5420
   }
 }

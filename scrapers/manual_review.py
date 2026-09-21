@@ -215,7 +215,8 @@ def build() -> int:
                     "your_fix": {"sanskrit": None, "not_available": None},
                 })
             # A chapter's closing line the site never translated is not a gap.
-            if not shloka["english"].strip() and not shloka.get("is_colophon"):
+            if not shloka["english"].strip() and not shloka.get("is_colophon") \
+                    and not shloka.get("untranslated_on_site"):
                 items.append({
                     "type": "missing_english", **common,
                     "verse": shloka["shloka_number"],

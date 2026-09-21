@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "50ea744+dirty",
+  "source_version": "f5e9723+dirty",
   "passages": [
     {
       "passage_id": "sutrasthana_ch07_v001-002",
@@ -29,19 +29,18 @@
       "verse_start": 1,
       "verse_end": 2,
       "verse_label": "1-2",
-      "section": "Indications to stop vyayama (exercise)",
-      "sanskrit": "अथातो नवेगान्धारणीयमध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥\n(स्वेदागमः श्वासवृद्धिर्गात्राणां लाघवं तथा।\nहृदयाद्युपरोधश्च इति व्यायामलक्षणम्॥१॥)",
-      "transliteration": "Athātō navēgāndhāraṇīyamadhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥\n(svēdāgamaḥ śvāsavr̥ddhirgātrāṇāṁ lāghavaṁ tathā।\nhr̥dayādyuparōdhaśca iti vyāyāmalakṣaṇam॥1॥)",
+      "section": null,
+      "sanskrit": "अथातो नवेगान्धारणीयमध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
+      "transliteration": "Athātō navēgāndhāraṇīyamadhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
       "transliteration_generated": false,
-      "english": "Now we shall expound the chapter \"Naveganadharaniya\" (Non-suppressible and suppressible natural urges and other factors for health). Thus said Lord Atreya.\n\nPerspiration, increase in respiratory rate, feeling of lightness of body, and congestion in cardiac (heart) region and such other organs of the body are signs of reaching threshold of exercise and one should stop the exercise.(1) (Note: This verse seems to be added later and was not a part of original text.)",
+      "english": "Now we shall expound the chapter \"Naveganadharaniya\" (Non-suppressible and suppressible natural urges and other factors for health). Thus said Lord Atreya.",
       "english_source": "carakaonline",
       "english_alt": "We shall now expound the chapter entitled \"Natural urges (vega) should not be suppressed.\"\n\nThus declared the worshipful Atreya.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
         "carakaonline": [
-          "1-2",
-          "1"
+          "1-2"
         ],
         "wisdomlib": [
           "1",
@@ -50,15 +49,9 @@
       },
       "wisdomlib_pages": null,
       "alignment": "ok",
-      "alignment_score": 0.27,
-      "notes": [
-        {
-          "source": "carakaonline",
-          "label": "1",
-          "note": "verse number set by niimh"
-        }
-      ],
-      "word_count": 73
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 21
     },
     {
       "passage_id": "sutrasthana_ch07_v003-004",
@@ -914,10 +907,10 @@
       "verse_end": 33,
       "verse_label": "33",
       "section": "Benefits of vyayama (exercise) and harmful effects of excess exercise",
-      "sanskrit": "श्रमः क्लमः क्षयस्तृष्णा रक्तपित्तं प्रतामकः।\nअतिव्यायामतः कासो ज्वरश्छर्दिश्च जायते॥३३॥",
-      "transliteration": "śramaḥ klamaḥ kṣayastr̥ṣṇā raktapittaṁ pratāmakaḥ।\nativyāyāmataḥ kāsō jvaraśchardiśca jāyatē॥33॥",
+      "sanskrit": "श्रमः क्लमः क्षयस्तृष्णा रक्तपित्तं प्रतामकः।\nअतिव्यायामतः कासो ज्वरश्छर्दिश्च जायते॥३३॥\n(स्वेदागमः श्वासवृद्धिर्गात्राणां लाघवं तथा।\nहृदयाद्युपरोधश्च इति व्यायामलक्षणम्॥१॥)",
+      "transliteration": "śramaḥ klamaḥ kṣayastr̥ṣṇā raktapittaṁ pratāmakaḥ।\nativyāyāmataḥ kāsō jvaraśchardiśca jāyatē॥33॥\n(svēdāgamaḥ śvāsavr̥ddhirgātrāṇāṁ lāghavaṁ tathā।\nhr̥dayādyuparōdhaśca iti vyāyāmalakṣaṇam॥1॥)",
       "transliteration_generated": false,
-      "english": "Exhaustion, fatigue, wasting (of body tissues), thirst, bleeding from different parts of the body (raktapitta), pratamaka (dyspnea with fainting), cough, fever and vomiting are caused by excessive physical exercise.",
+      "english": "Exhaustion, fatigue, wasting (of body tissues), thirst, bleeding from different parts of the body (raktapitta), pratamaka (dyspnea with fainting), cough, fever and vomiting are caused by excessive physical exercise.\nPerspiration, increase in respiratory rate, feeling of lightness of body, and congestion in cardiac (heart) region and such other organs of the body are signs of reaching threshold of exercise and one should stop the exercise.(1) (Note: This verse seems to be added later and was not a part of original text.)",
       "english_source": "carakaonline",
       "english_alt": "Fatigue, exhaustion, wasting, thirst, hemothermia, dyspnea, asthma, cough, fever and vomiting result from over-exercise.\n\nThe appearance of perspiration, increased respiration, lightness of limbs and a feeling of oppression in the cardiac region indicate the full measure of physical exercise.",
       "english_alt_source": "wisdomlib",
@@ -933,9 +926,9 @@
       },
       "wisdomlib_pages": null,
       "alignment": "ok",
-      "alignment_score": 0.44,
+      "alignment_score": 0.45,
       "notes": [],
-      "word_count": 29
+      "word_count": 81
     },
     {
       "passage_id": "sutrasthana_ch07_v034-034",

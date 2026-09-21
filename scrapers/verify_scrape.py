@@ -83,9 +83,12 @@ def check_source(source: str, chapters: list[dict]) -> dict:
 
     # A chapter's closing Sanskrit line ("... नाम पञ्चमोऽध्यायः समाप्तः") is often
     # left untranslated on the site; every other entry needs its translation.
+    # So is a bracketed later addition the site prints with no translation
+    # (Chikitsasthana 26, 27-28; WisdomLib translates it).
     untranslated_colophons = [
         entry for entry in entries
-        if not text_of(entry).strip() and CLOSING_LINE_RE.search(entry.get("sanskrit", ""))
+        if not text_of(entry).strip()
+        and (CLOSING_LINE_RE.search(entry.get("sanskrit", "")) or entry.get("untranslated_on_site"))
     ]
     missing_english = sum(1 for entry in entries if not text_of(entry).strip()) - len(untranslated_colophons)
     checks.append((

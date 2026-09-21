@@ -109,7 +109,7 @@
       "source": "carakaonline",
       "chapters_scraped": 120,
       "distinct_chapters": 120,
-      "verses": 5084,
+      "verses": 5083,
       "word_count": 369776,
       "checks": [
         {
@@ -175,12 +175,12 @@
         {
           "check": "Text present for every verse",
           "passed": true,
-          "detail": "0 of 5084 verses have no text (2 untranslated closing lines allowed)"
+          "detail": "0 of 5083 verses have no text (3 untranslated closing lines allowed)"
         },
         {
           "check": "Sanskrit present for >=90% of shlokas",
           "passed": true,
-          "detail": "5067/5084 = 99.7%"
+          "detail": "5066/5083 = 99.7%"
         },
         {
           "check": "Every shloka number is a valid range",
@@ -210,7 +210,7 @@
         {
           "check": "Every verse carries a number",
           "passed": true,
-          "detail": "0 of 5084 unnumbered"
+          "detail": "0 of 5083 unnumbered"
         },
         {
           "check": "Word count in 300,000-600,000",

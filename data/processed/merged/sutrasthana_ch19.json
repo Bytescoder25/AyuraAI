@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "50ea744+dirty",
+  "source_version": "f5e9723+dirty",
   "passages": [
     {
       "passage_id": "sutrasthana_ch19_v001-002",
@@ -145,7 +145,7 @@
         {
           "source": "wisdomlib",
           "label": "3-9",
-          "note": "fixed by hand (manual_fixes.json item 007)"
+          "note": "fixed by hand (manual_fixes.json item 011)"
         },
         {
           "source": "wisdomlib",

@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "50ea744+dirty",
+  "source_version": "f5e9723+dirty",
   "passages": [
     {
       "passage_id": "sutrasthana_ch17_v001-002",
@@ -29,19 +29,18 @@
       "verse_start": 1,
       "verse_end": 2,
       "verse_label": "1-2",
-      "section": "Description of ojas",
+      "section": null,
       "sanskrit": "अथातः कियन्तःशिरसीयमध्यायं व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥",
       "transliteration": "Athātaḥ kiyantaḥśirasīyamadhyāyaṁ vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥",
       "transliteration_generated": false,
-      "english": "Now we shall expound the chapter \"Kiyanta Shiraseeya\" (Diseases of three vital organs including Head and other conditions). Thus said Lord Atreya.\n\n(As honey is collected by bees from various fruits and flowers, similarly ojas is collected by the inherent vital qualities of a man from the various physiological processes that take place in the body)",
+      "english": "Now we shall expound the chapter \"Kiyanta Shiraseeya\" (Diseases of three vital organs including Head and other conditions). Thus said Lord Atreya.",
       "english_source": "carakaonline",
       "english_alt": "We shall now expound the chapter entitled \"How many are the diseases of the head (Shiroroga-śiroroga)?\"\n\nThus declared the worshipful Atreya.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
         "carakaonline": [
-          "1-2",
-          "1"
+          "1-2"
         ],
         "wisdomlib": [
           "1",
@@ -50,9 +49,9 @@
       },
       "wisdomlib_pages": null,
       "alignment": "ok",
-      "alignment_score": 0.28,
+      "alignment_score": 0.42,
       "notes": [],
-      "word_count": 56
+      "word_count": 22
     },
     {
       "passage_id": "sutrasthana_ch17_v003-004",
@@ -1595,7 +1594,7 @@
       "sanskrit": "प्रथमं जायते ह्योजः शरीरेऽस्मिञ्छरीरिणाम्।\nसर्पिर्वर्णं मधुरसं लाजगन्धि प्रजायते॥७५॥\n(भ्रमरैः फलपुष्पेभ्यो यथा सम्भ्रियते मधु।\nतद्वदोजः स्वकर्मभ्यो गुणैः सम्भ्रियते नृणाम्॥१॥)",
       "transliteration": "prathamaṁ jāyatē hyōjaḥ śarīrē'smiñcharīriṇām।\nsarpirvarṇaṁ madhurasaṁ lājagandhi prajāyatē॥75॥\n(bhramaraiḥ phalapuṣpēbhyō yathā sambhriyatē madhu।\ntadvadōjaḥ svakarmabhyō guṇaiḥ sambhriyatē nr̥ṇām॥1॥)",
       "transliteration_generated": false,
-      "english": "Ojas is the very first substance created in the body of all living beings. Its color resembles that of ghee, tastes like honey and smells like roasted paddy",
+      "english": "Ojas is the very first substance created in the body of all living beings. Its color resembles that of ghee, tastes like honey and smells like roasted paddy\n(As honey is collected by bees from various fruits and flowers, similarly ojas is collected by the inherent vital qualities of a man from the various physiological processes that take place in the body)",
       "english_source": "carakaonline",
       "english_alt": "The vital essence is the first thing created in the body of all living beings; its color is like that of ghee, its taste is like that of honey, and its smell is like that of roasted paddy.\n(1. As honey is collected by bees from various fruits and flowers, so is the vital essence collected by the inherent vital qualities of man from the various physiological processes which take place in the body.)",
       "english_alt_source": "wisdomlib",
@@ -1610,9 +1609,9 @@
       },
       "wisdomlib_pages": null,
       "alignment": "ok",
-      "alignment_score": 0.51,
+      "alignment_score": 0.82,
       "notes": [],
-      "word_count": 28
+      "word_count": 62
     },
     {
       "passage_id": "sutrasthana_ch17_v076-077",

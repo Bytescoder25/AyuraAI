@@ -111,30 +111,71 @@
       ]
     }
   ],
-  "skipped": [
+  "skipped": [],
+  "numbers_settled": [
     {
-      "chapter": "Indriyasthana 1",
-      "verses": "27",
-      "reason": "NIIMH has no text for [27]"
+      "chapter": "Chikitsasthana 7",
+      "guessed": "23-23",
+      "niimh": "23"
     },
     {
-      "chapter": "Kalpasthana 12",
-      "verses": "108",
-      "reason": "NIIMH has no text for [108]"
+      "chapter": "Chikitsasthana 7",
+      "guessed": "25-25",
+      "niimh": "25"
+    },
+    {
+      "chapter": "Chikitsasthana 7",
+      "guessed": "26-26",
+      "niimh": "26"
+    },
+    {
+      "chapter": "Chikitsasthana 9",
+      "guessed": "20-20",
+      "niimh": "20"
+    },
+    {
+      "chapter": "Chikitsasthana 9",
+      "guessed": "20-20",
+      "niimh": "20"
+    },
+    {
+      "chapter": "Chikitsasthana 9",
+      "guessed": "20-20",
+      "niimh": "20"
+    },
+    {
+      "chapter": "Chikitsasthana 9",
+      "guessed": "20-20",
+      "niimh": "20"
+    },
+    {
+      "chapter": "Chikitsasthana 9",
+      "guessed": "20-20",
+      "niimh": "20"
+    },
+    {
+      "chapter": "Chikitsasthana 9",
+      "guessed": "20-20",
+      "niimh": "20"
     }
   ],
-  "numbers_settled": [],
-  "numbers_unsettled": [],
-  "beyond_chapter_end": [
+  "numbers_unsettled": [
     {
-      "chapter": "Indriyasthana 1",
-      "verse": "27",
-      "niimh_last": 26
+      "chapter": "Sutrasthana 29",
+      "guessed": "1-2"
     },
     {
-      "chapter": "Kalpasthana 12",
-      "verse": "108",
-      "niimh_last": 107
+      "chapter": "Chikitsasthana 7",
+      "guessed": "21-21"
+    },
+    {
+      "chapter": "Chikitsasthana 7",
+      "guessed": "22-22"
+    },
+    {
+      "chapter": "Chikitsasthana 9",
+      "guessed": "20-20"
     }
-  ]
+  ],
+  "beyond_chapter_end": []
 }

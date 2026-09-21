@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Trimarma (diseases of three vital organs)",
   "wiki_page": "Trimarmiya Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Trimarmiya_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T11:31:21+00:00",
+  "scraped_at": "2026-09-21T13:12:20+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -259,12 +259,27 @@
       "verse_part": null,
       "sanskrit": "(गुल्मोदरब्रध्नार्शःप्लीहोदावर्तयोनिशुक्रगदेमेदःकफसंसृष्टेमारुतरक्तेऽवगाढेच||२७||\nगृध्रसिपक्षवधादिषुविरेचनार्हेषुवातरोगेषु|\nवातेविबद्धमार्गेमेदःकफपित्तरक्तेन||२८||",
       "transliteration": "(gulmōdarabradhnārśaḥplīhōdāvartayōniśukragadē |\nmēdaḥkaphasaṁsr̥ṣṭē mārutaraktē'vagāḍhē ca||27||\ngr̥dhrasipakṣavadhādiṣu virēcanārhēṣu vātarōgēṣu|\nvātē vibaddhamārgē mēdaḥkaphapittaraktēna||28||",
-      "english": "Thus ends the treatment of udavarta",
+      "english": "",
       "section": "Diagnosis associated symptoms and treatment of anaha (bloating in upper abdomen) and use of castor oil",
       "verse_inferred": false,
       "range_note": "range set by the verse numbers printed in its Sanskrit",
       "english_marked": "26-31",
       "is_colophon": false,
+      "is_note": false,
+      "untranslated_on_site": true,
+      "english_note": "bracketed verses the site prints without a translation of their own"
+    },
+    {
+      "shloka_number": "27-28",
+      "verse_start": 27,
+      "verse_end": 28,
+      "verse_part": null,
+      "sanskrit": "",
+      "transliteration": "",
+      "english": "Thus ends the treatment of udavarta",
+      "section": "Diagnosis associated symptoms and treatment of anaha (bloating in upper abdomen) and use of castor oil",
+      "verse_inferred": false,
+      "is_colophon": true,
       "is_note": false
     },
     {
@@ -333,8 +348,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "35-38",
-      "verse_start": 35,
+      "shloka_number": "37-38",
+      "verse_start": 37,
       "verse_end": 38,
       "verse_part": null,
       "sanskrit": "कदम्बपुष्पाकृतिरश्मतुल्याश्लक्ष्णात्रिपुट्यप्यथवाऽपिमृद्वी|\nमूत्रस्यचेन्मार्गमुपैतिरुद्ध्वामूत्रंरुजंतस्यकरोतिबस्तौ||३७||\nससेवनीमेहनबस्तिशूलंविशीर्णधारंचकरोतिमूत्रम्|\nमृद्नातिमेढ्रंसतुवेदनार्तोमुहुःशकृन्मुञ्चतिमेहतेच||३८||\nक्षोभात्क्षतेमूत्रयतीहसासृक्तस्याःसुखंमेहतिचव्यपायात्|३९|",
@@ -342,6 +357,8 @@
       "english": "When the calculus resembles kadamba flower, stony, smooth, prismatic (having three layers) or soft and when it comes in the urinary passage, it obstructs the flow of urine and results in pain in urinary bladder and perineum-sevani (suture below the pudendum and between two testicles), phallus and hypogastric region (region over urinary bladder). Urine is passed in divided streams and because of pain; the patient squeezes the phallus and frequently voids stool and urine.",
       "section": "Signs and symptoms of urinary calculus",
       "verse_inferred": false,
+      "range_note": "range started before the verse printed ahead of it; starts after it",
+      "english_marked": "35-38",
       "is_colophon": false,
       "is_note": false
     },
@@ -1917,6 +1934,6 @@
       "is_note": false
     }
   ],
-  "total_shlokas": 142,
+  "total_shlokas": 143,
   "word_count": 10851
 }

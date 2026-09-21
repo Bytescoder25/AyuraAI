@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "50ea744+dirty",
+  "source_version": "f5e9723+dirty",
   "passages": [
     {
       "passage_id": "indriyasthana_ch01_v001-002",
@@ -533,7 +533,7 @@
         {
           "source": "wisdomlib",
           "label": "27",
-          "note": "fixed by hand (manual_fixes.json item 003)"
+          "note": "fixed by hand (manual_fixes.json item 007)"
         },
         {
           "source": "wisdomlib",

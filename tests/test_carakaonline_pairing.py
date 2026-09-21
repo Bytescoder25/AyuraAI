@@ -368,3 +368,73 @@ def test_does_not_narrow_away_a_verse_closed_by_a_plain_bar():
     shlokas = extract(block("अथातो दीर्घञ्जीवितीयं व्याख्यास्यामः|", "इति ह स्माह भगवानात्रेयः||२||")
                       + "<p>Now we shall expound. Thus said Atreya. [1-2]</p>")
     assert (shlokas[0]["verse_start"], shlokas[0]["verse_end"]) == (1, 2)
+
+
+def test_section_end_without_verse_number_is_a_closing_line():
+    # Chikitsasthana 7: "इति सप्तमहाकुष्ठानि" labelled with the group's range.
+    shlokas = extract(
+        block("काकणं नैव सिध्यति||२०||") + "<p>Kakanaka kushtha. [20]</p>"
+        + block("इति सप्तमहाकुष्ठानि") + "<p>This ends the explanation of seven mahakushtha. [14-20]</p>"
+    )
+    assert [s["is_colophon"] for s in shlokas] == [False, True]
+
+
+def test_bracketed_addition_numbered_one_joins_the_verse_before():
+    # Sutrasthana 7: a later addition after verse 33, numbered (1) on its own.
+    shlokas = extract(
+        block("ज्वरश्छर्दिश्च जायते||३३||") + "<p>Exhaustion from over-exercise. [33]</p>"
+        + block("(श्रमः क्लमः इति व्यायामलक्षणम्||१||)") + "<p>Perspiration and fatigue. [1]</p>"
+    )
+    assert [s["shloka_number"] for s in shlokas] == ["33"]
+    assert "व्यायामलक्षणम्" in shlokas[0]["sanskrit"] and "Perspiration" in shlokas[0]["english"]
+
+
+def test_range_starting_before_the_previous_verse_is_cut():
+    # Sutrasthana 4: "[1-9]" after verse 8, its Sanskrit closing with ||९||.
+    shlokas = extract(
+        block("पञ्च कषायशतानि भवन्ति||८||") + "<p>Group I. [8]</p>"
+        + block("दीपनीयानि भवन्ति (६), इति षट्कः कषायवर्गः||९||") + "<p>Subgroups. [1-9]</p>"
+    )
+    assert [s["shloka_number"] for s in shlokas] == ["8", "9"]
+
+
+def test_prose_segments_ending_in_a_lone_bar():
+    # Siddhisthana 12: "(१)|१९|", "(२)|", then the block closing ||१९||.
+    shlokas = extract(
+        block("रसायनमुत्तमं विद्यात्(१)|१९|") + "<p>Oleating enemas. [1]</p>"
+        + block("व्यापन्नयोनीनांचपथ्यतमः(२)|") + "<p>Bala oil. [2]</p>"
+        + block("(३) इत्येते स्नेहबस्तयः||१९||") + "<p>These enemas. [19]</p>"
+    )
+    assert [s["shloka_number"] for s in shlokas] == ["19-1", "19-2", "19-3"]
+
+
+def test_bracketed_addition_with_a_guessed_number_joins_the_verse_before():
+    # Sutrasthana 7: the English has no marker at its end, so the entry's number
+    # is guessed (34); the "||१||)" inside the brackets shows it is the addition.
+    shlokas = extract(
+        block("ज्वरश्छर्दिश्च जायते||३३||") + "<p>Exhaustion from over-exercise. [33]</p>"
+        + block("(श्रमः इति व्यायामलक्षणम्||१||)") + "<p>Perspiration.(1) (Note: added later.)</p>"
+        + block("नोचितानपि सेवेत बुद्धिमानतिमात्रया||३४||") + "<p>Exercise and laughing. [34]</p>"
+    )
+    assert [s["shloka_number"] for s in shlokas] == ["33", "34"]
+    assert "व्यायामलक्षणम्" in shlokas[0]["sanskrit"]
+
+
+def test_one_line_section_closing_with_its_number():
+    # Sutrasthana 27: "इतीक्षुवर्गोदशमः॥१०॥" closes the tenth section.
+    shlokas = extract(
+        block("योगवाहिपरंमधु।\nइतीक्षुविकृतिप्रायोवर्गोऽयंदशमोमतः॥२४९॥") + "<p>Honey. [249]</p>"
+        + block("इतीक्षुवर्गोदशमः॥१०॥") + "<p>Thus ends this tenth section dealing with sugar-cane. [10]</p>"
+    )
+    assert [s["is_colophon"] for s in shlokas] == [False, True]
+
+
+def test_verse_with_a_bracketed_addition_at_its_end_stays():
+    # Sutrasthana 17: verse 75 and a bracketed addition share one block.
+    shlokas = extract(
+        block("शरीरे सङ्ख्यातं तन्नाशान्ना विनश्यति||७४||") + "<p>The clear substance. [74]</p>"
+        + block("प्रथमं जायते ह्योजः|\n(भ्रमरैः फलपुष्पेभ्यो गुणैः सम्भ्रियते नृणाम्||१||)") + "<p>Ojas is the first. [75]</p>"
+        + "<p>(As honey is collected by bees from flowers.) [1]</p>"
+    )
+    assert [s["shloka_number"] for s in shlokas] == ["74", "75"]
+    assert "Ojas" in shlokas[1]["english"] and "As honey" in shlokas[1]["english"]

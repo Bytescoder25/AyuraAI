@@ -59,9 +59,9 @@ ENGLISH_MARKER_RE = re.compile(
 # "... section). [7[2]]", i.e. verse 7 carrying footnote 2.
 NESTED_FOOTNOTE_RE = re.compile(r"(\[\s*[\d.\u00bd\-\u2013\s]+?)\s*\[\d+\]\s*\]")
 # Prose chapters (gadya) number their segments "(२);" instead — Sutrasthana 26
-# adds the verse with single bars: "(१)|४३|".
+# adds the verse with single bars: "(१)|४३|", Siddhisthana 12 a lone bar: "(२)|".
 SHLOKA_PAREN_MARKER_RE = re.compile(
-    r"\(\s*([\d०-९]+(?:[-–][\d०-९]+)?)\s*\)\s*[;.,]?\s*(?:\|\s*[\d०-९]+\s*\|)?\s*$"
+    r"\(\s*([\d०-९]+(?:[-–][\d०-९]+)?)\s*\)\s*[;.,]?\s*(?:\|\s*[\d०-९]*\s*\|?)?\s*$"
 )
 # Chapter heading printed inside the first block: "सूत्रस्थानम् - १. दीर्घञ्जीवितीयोऽध्यायः"
 SANSKRIT_HEADING_RE = re.compile(r"स्थानम्.*ध्यायः\s*$")
@@ -79,12 +79,13 @@ ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4}
 # heard Agnivesha's words", is an ordinary verse.)
 COLOPHON_RE = re.compile(r"^\s*(?:इत्यग्निवेशकृते|इति\s*अग्निवेशकृते)")
 # A section inside a chapter closes the same way, numbered with its ordinal:
-# "इतिमांसवर्गस्तृतीयः॥३॥" ("thus the third group, meats"), "इति स्वस्थचतुष्को
+# "इतिमांसवर्गस्तृतीयः॥३॥" ("thus the third group, meats"), "इतीक्षुवर्गोदशमः॥१०॥"
+# (iti fused as "इती"), "इति स्वस्थचतुष्को
 # द्वितीयः||२||", "इत्याहारयोगिवर्गो द्वादशः॥१२॥" (iti fused with the next word).
 # The ordinal word right before the number is what marks it; an
 # ordinary verse that merely starts with "इति" ends otherwise.
 SECTION_CLOSING_RE = re.compile(
-    r"^\s*इ(?:ति|त्य).*(?:प्रथमः|द्वितीयः|तृतीयः|चतुर्थः|पञ्चमः|षष्ठः|सप्तमः|ष्टमः|नवमः|दशमः|एकादशः|द्वादशः)"
+    r"^\s*इ(?:ति|ती|त्य).*(?:प्रथमः|द्वितीयः|तृतीयः|चतुर्थः|पञ्चमः|षष्ठः|सप्तमः|ष्टमः|नवमः|दशमः|एकादशः|द्वादशः)"
     r"\s*(?:\|\||॥)\s*[\d०-९]+\s*(?:\|\||॥)\s*$"
 )
 
@@ -111,6 +112,14 @@ def _clean_run(sanskrit: str) -> tuple[int, int] | None:
 
 
 ENGLISH_CLOSING_RE = re.compile(r"^\s*thus,?\s+ends\b.*\bchapter\b", re.I)
+# The close of a section inside a chapter: "This ends the explanation of seven
+# mahakushtha.", "Thus ends the treatment of udavarta".
+ENGLISH_SECTION_END_RE = re.compile(r"^\s*(?:this|thus),?\s+ends\b", re.I)
+# Its Sanskrit, when printed: one line opening with "iti" and carrying no verse
+# number ("इति सप्तमहाकुष्ठानि", "इत्येकादश क्षुद्रकुष्ठानि").
+SANSKRIT_SECTION_END_RE = re.compile(r"^\s*इ(?:ति|ती|त्य)[^\n|॥]*$")
+# A later addition printed in brackets with its own number: "(... ||१||)".
+BRACKETED_NUMBER_RE = re.compile(r"(?:\|\||॥)\s*([\d०-९]+)\s*(?:\|\||॥)\s*\)\s*$")
 
 
 def _is_closing_line(sanskrit: str) -> bool:
@@ -278,6 +287,9 @@ class CarakaOnlineSpider(scrapy.Spider):
         entries = self._fold_untranslated_blocks(entries)
         self._number_prose_segments(entries)
         entries = self._join_split_verses(entries)
+        entries = self._separate_section_endings(entries)
+        entries = self._fold_bracketed_additions(entries)
+        self._repair_backward_ranges(entries)
 
         shlokas = []
         for entry in entries:
@@ -297,14 +309,105 @@ class CarakaOnlineSpider(scrapy.Spider):
                    if entry.get("range_note") else {}),
                 # A closing line, known by its Sanskrit — or, where the site gives
                 # no Sanskrit, by its English: "Thus, ends the sixth chapter ...".
-                "is_colophon": _is_closing_line(entry["sanskrit"]) or (
+                "is_colophon": _is_closing_line(entry["sanskrit"]) or entry.get("_section_end", False) or (
                     not entry["sanskrit"] and bool(ENGLISH_CLOSING_RE.match(entry["english"]))),
                 # "Note: …" with no Sanskrit of its own: commentary about a
                 # verse, filed under that verse's number (Kalpasthana 4, "[6]").
                 "is_note": not entry["sanskrit"] and entry["english"].lower().startswith("note"),
                 **({"pada": entry["pada"]} if entry.get("pada") else {}),
+                **({"untranslated_on_site": True,
+                    "english_note": "bracketed verses the site prints without a translation of their own"}
+                   if entry.get("_untranslated") else {}),
             })
         return shlokas
+
+    @staticmethod
+    def _separate_section_endings(entries):
+        """Mark the close of a section inside a chapter as a closing line.
+
+        Chikitsasthana 7 closes its groups with "इति सप्तमहाकुष्ठानि" / "This ends
+        the explanation of seven mahakushtha.", labelled with the group's range
+        ("[14-20]"): not verses, so a closing line. Where such English is
+        paired with verses the site prints in brackets, a later addition given
+        no translation of its own (Chikitsasthana 26: "(... ||२८||" with "Thus
+        ends the treatment of udavarta"), the English becomes a closing line of
+        its own and the verses keep their Sanskrit. An ordinary verse may well
+        translate as "Thus ends ..." ("इति ... भाषितम्||३८||") and is left alone.
+        """
+        result = []
+        for entry in entries:
+            ending = bool(ENGLISH_SECTION_END_RE.match(entry["english"] or ""))
+            one_line_iti = "\n" not in entry["sanskrit"].strip() and entry["sanskrit"].lstrip().startswith(("इति", "इती", "इत्य"))
+            if ending and (not entry["sanskrit"] or SANSKRIT_SECTION_END_RE.match(entry["sanskrit"])
+                           or (one_line_iti and "section" in entry["english"].lower())):
+                entry["_section_end"] = True
+            elif ending and entry["sanskrit"].lstrip().startswith("(") and _printed_ranges(entry["sanskrit"]):
+                closing = {**entry, "sanskrit": "", "transliteration": "", "_section_end": True}
+                closing.pop("range_note", None)
+                entry["english"] = ""
+                entry["_untranslated"] = True
+                result.append(entry)
+                entry = closing
+            result.append(entry)
+        return result
+
+    @staticmethod
+    def _fold_bracketed_additions(entries):
+        """Join a verse the site prints in brackets, numbered 1, to the verse before.
+
+        Sutrasthana 7 and 17 print a later addition to the text after verse 33 /
+        75 in brackets, numbered on its own: "(... इति व्यायामलक्षणम्||१||)",
+        "Note: This verse seems to be added later". It is not verse 1.
+        """
+        result = []
+        for entry in entries:
+            previous = next((e for e in reversed(result) if not e.get("_section_end")), None)
+            # The number printed inside the brackets restarts ("||१||)"); the
+            # entry's own number may still be a guess from its neighbours.
+            printed = BRACKETED_NUMBER_RE.search(entry["sanskrit"].strip())
+            number = int(printed.group(1).translate(DEVANAGARI_DIGITS)) if printed else entry["verse_start"]
+            # Only a block that is all addition: Sutrasthana 17 prints verse 75
+            # and then the bracketed addition in one block, which stays verse 75.
+            bracketed = (bool(printed) and entry["sanskrit"].lstrip().startswith("(")) or (
+                not entry["sanskrit"] and entry["english"].lstrip().startswith("("))
+            restarts = (
+                previous is not None and number == 1 and entry.get("pada") == previous.get("pada")
+                and (previous["verse_start"] or 0) > 1 and not _is_closing_line(entry["sanskrit"])
+            )
+            if restarts and bracketed:
+                for field, joiner in (("sanskrit", "\n"), ("transliteration", "\n"), ("english", "\n\n")):
+                    previous[field] = joiner.join(t for t in (previous[field], entry[field]) if t)
+                continue
+            result.append(entry)
+        return result
+
+    @staticmethod
+    def _repair_backward_ranges(entries):
+        """A range that starts before the verse printed just ahead of it.
+
+        "1-9" after verse 8 (Sutrasthana 4) is verse 9: its Sanskrit closes with
+        ||९||, and 1-8 are printed before. "35-38" after 36 (Chikitsasthana 26)
+        prints no verse number: it covers 37-38. The start moves to the verse
+        after the previous one. Where the Sanskrit prints numbers that are all
+        earlier (Sutrasthana 27 prints 123-124 before 114), that is the site's
+        own order and the numbers stay.
+        """
+        previous = None
+        for entry in entries:
+            if entry.get("_section_end") or entry["verse_start"] is None or _is_closing_line(entry["sanskrit"]):
+                continue
+            if previous is not None and entry.get("pada") == previous.get("pada") \
+                    and entry["verse_start"] < previous["verse_start"]:
+                printed = _printed_ranges(entry["sanskrit"])
+                end = printed[-1][1] if printed else entry["verse_end"]
+                if end > previous["verse_end"]:
+                    entry["english_marked"] = entry.get("english_marked") or (
+                        f"{entry['verse_start']}-{entry['verse_end']}"
+                        if entry["verse_start"] != entry["verse_end"] else str(entry["verse_start"]))
+                    entry["range_note"] = "range started before the verse printed ahead of it; starts after it"
+                    entry["verse_start"], entry["verse_end"] = previous["verse_end"] + 1, end
+                    entry["verse_part"] = None
+            previous = entry
 
     @staticmethod
     def _cover_printed_verses(entries):

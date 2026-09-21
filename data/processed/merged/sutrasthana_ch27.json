@@ -93,7 +93,7 @@
     "niimh": "https://niimh.nic.in/ebooks/ecaraka/",
     "manual": false
   },
-  "source_version": "50ea744+dirty",
+  "source_version": "f5e9723+dirty",
   "passages": [
     {
       "passage_id": "sutrasthana_ch27_v001-002",
@@ -237,18 +237,17 @@
       "verse_end": 10,
       "verse_label": "8-10",
       "section": "Class of corns",
-      "sanskrit": "अथशूकधान्यवर्गः-\nरक्तशालिर्महाशालिःकलमःशकुनाहृतः\nतूर्णको दीर्घशूकश्चगौरःपाण्डुकलाङ्गुलौ॥८॥\nसुगन्धकोलोहवालःसारिवाख्यःप्रमोदकः।\nपतङ्गस्तपनीयश्चयेचान्येशालयःशुभाः॥९॥\nशीतारसेविपाकेचमधुराश्चाल्पमारुताः।\nबद्धाल्पवर्चसःस्निग्धाबृंहणाःशुक्रमूत्रलाः॥१०॥\nइतीक्षुवर्गोदशमः॥१०॥",
-      "transliteration": "atha śūkadhānyavargaḥ-\nraktaśālirmahāśāliḥ kalamaḥ śakunāhr̥taḥ ।\ntūrṇakō dīrghaśūkaśca gauraḥ pāṇḍukalāṅgulau॥8॥\nsugandhakō lōhavālaḥ sārivākhyaḥ pramōdakaḥ।\npataṅgastapanīyaśca yē cānyē śālayaḥ śubhāḥ॥9॥\nśītā rasē vipākē ca madhurāścālpamārutāḥ।\nbaddhālpavarcasaḥ snigdhā br̥ṁhaṇāḥ śukramūtralāḥ॥10॥\nitīkṣuvargō daśamaḥ ॥10॥",
+      "sanskrit": "अथशूकधान्यवर्गः-\nरक्तशालिर्महाशालिःकलमःशकुनाहृतः\nतूर्णको दीर्घशूकश्चगौरःपाण्डुकलाङ्गुलौ॥८॥\nसुगन्धकोलोहवालःसारिवाख्यःप्रमोदकः।\nपतङ्गस्तपनीयश्चयेचान्येशालयःशुभाः॥९॥\nशीतारसेविपाकेचमधुराश्चाल्पमारुताः।\nबद्धाल्पवर्चसःस्निग्धाबृंहणाःशुक्रमूत्रलाः॥१०॥",
+      "transliteration": "atha śūkadhānyavargaḥ-\nraktaśālirmahāśāliḥ kalamaḥ śakunāhr̥taḥ ।\ntūrṇakō dīrghaśūkaśca gauraḥ pāṇḍukalāṅgulau॥8॥\nsugandhakō lōhavālaḥ sārivākhyaḥ pramōdakaḥ।\npataṅgastapanīyaśca yē cānyē śālayaḥ śubhāḥ॥9॥\nśītā rasē vipākē ca madhurāścālpamārutāḥ।\nbaddhālpavarcasaḥ snigdhā br̥ṁhaṇāḥ śukramūtralāḥ॥10॥",
       "transliteration_generated": false,
-      "english": "The general qualities and varieties of rice:\nRed rice (rakta shali), big rice (maha shali), kalamah, shakunahritah, turnaka, dirghashuka, gaurah, panduka, langulau, sugandhaka (basmati rice), lohavalah, sariva, pramodakah, patanaga, tapaniya and other varieties of \"good\" rice are cold in potency, sweet in taste (after digestion), mild vata-stimulant and can lead to constipation with less faecal output. They are unctuous, nourishing, seminiferous and diuretic.\n\nThus ends this tenth section mainly dealing with sugar-cane products.",
+      "english": "The general qualities and varieties of rice:\nRed rice (rakta shali), big rice (maha shali), kalamah, shakunahritah, turnaka, dirghashuka, gaurah, panduka, langulau, sugandhaka (basmati rice), lohavalah, sariva, pramodakah, patanaga, tapaniya and other varieties of \"good\" rice are cold in potency, sweet in taste (after digestion), mild vata-stimulant and can lead to constipation with less faecal output. They are unctuous, nourishing, seminiferous and diuretic.",
       "english_source": "carakaonline",
       "english_alt": "The classification of the corn group (monocotyledons-Shukadhanya-śūkadhānya-varga).-\nThe varieties of rice known as the red rice, the big rice the Kalama the Sakunahrita [śakunāhṛta], the Turnaka [tūrṇaka], the Dirghashuka [dīrghaśūka], the Gaura, the Panduka [pāṇḍuka], the Langula [lāṅgula], the Sugandhaka, the Sarivakhya [sārivākhya], the Lohavala [lohavāla], the Sarivakhya [sārivākhya], the Pramodaka, the Patanga [pataṅga], the Tapaniya [tapanīya] and other good varieties of rice are cooling, sweet in taste and post-digestion, slightly Vata-stimulant and form condensed and scanty stools. They are unctuous, roborant, seminiferous and diuretic.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
         "carakaonline": [
-          "8-10",
-          "10"
+          "8-10"
         ],
         "wisdomlib": [
           "8-10"
@@ -258,9 +257,9 @@
         "a"
       ],
       "alignment": "ok",
-      "alignment_score": 0.34,
+      "alignment_score": 0.37,
       "notes": [],
-      "word_count": 73
+      "word_count": 63
     },
     {
       "passage_id": "sutrasthana_ch27_v011-011",
@@ -8856,6 +8855,14 @@
       "source": "carakaonline",
       "kind": "colophon",
       "pada": null,
+      "label": "10",
+      "sanskrit": "इतीक्षुवर्गोदशमः॥१०॥",
+      "english": "Thus ends this tenth section mainly dealing with sugar-cane products."
+    },
+    {
+      "source": "carakaonline",
+      "kind": "colophon",
+      "pada": null,
       "label": "11",
       "sanskrit": "इतिकृतान्नवर्गएकादशः॥११॥",
       "english": "Thus ends the eleventh section on cooked foods."
@@ -8891,8 +8898,8 @@
     "alignment_doubtful": 0,
     "realigned": 0,
     "agreement_score": 1.0,
-    "closing_lines": 6,
-    "words_english": 11333,
+    "closing_lines": 7,
+    "words_english": 11323,
     "words_english_alt": 9477
   }
 }

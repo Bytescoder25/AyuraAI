@@ -8,7 +8,7 @@
   "chapter_title_english": "The Resources of Six Hundred Evacuatives",
   "wiki_page": "Shadvirechanashatashritiya Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Shadvirechanashatashritiya_Adhyaya",
-  "scraped_at": "2026-09-21T11:31:23+00:00",
+  "scraped_at": "2026-09-21T13:12:22+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -102,8 +102,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "1-9",
-      "verse_start": 1,
+      "shloka_number": "9",
+      "verse_start": 9,
       "verse_end": 9,
       "verse_part": null,
       "sanskrit": "तद्यथा- जीवकर्षभकौमेदामहामेदाकाकोलीक्षीरकाकोलीमुद्गपर्णीमाषपर्ण्यौ जीवन्ती मधुकमिति दशेमानि जीवनीयानि भवन्ति (१),\nक्षीरिणीराजक्षवकाश्वगन्धाकाकोलीक्षीरकाकोलीवाट्यायनीभद्रौदनीभारद्वाजीपयस्यर्ष्यगन्धा इति दशेमानि बृंहणीयानि भवन्ति (२),\nमुस्तकुष्ठहरिद्रादारुहरिद्रावचातिविषाकटुरोहिणीचित्रकचिरबिल्वहैमवत्य इति दशेमानि लेखनीयानि भवन्ति (३),\nसुवहार्कोरुबुकाग्निमुखीचित्राचित्रकचिरबिल्वशङ्खिनीशकुलादनीस्वर्णक्षीरिण्य इति दशेमानि भेदनीयानि भवन्ति (४),\nमधुकमधुपर्णीपृश्निपर्ण्यम्बष्ठकीसमङ्गामोचरसधातकीलोध्रप्रियङ्गुकट्फलानीति दशेमानि सन्धानीयानि भवन्ति (५),\nपिप्पलीपिप्पलीमूलचव्यचित्रकशृङ्गवेराम्लवेतसमरिचाजमोदाभल्लातकास्थिहिङ्गुनिर्यासा इति दशेमानि दीपनीयानि भवन्ति (६),\nइति षट्कः कषायवर्गः||९||",
@@ -111,6 +111,8 @@
       "english": "Name of Subgroup | Medicines (herbs)\nJeevaniya(Vitalisers) | jívaka, rishabhaka, meda, mahameda, kakoli, kshirakakoli, mudgaparni, mashaparni, jivanti and madhuka\nBrimhaniya(Strength/bulk promoting) | kshirini, rajakshavaka, ashwagandha, kakoli, kshirakakoli, vatyayani,bhadraudani, bhardwaji, payasya and rishyagandha\nLekhaniya(emaciating) | musta, kushtha, haridra, daruharidra, vacha, ativisha, katurohini, chitraka, chirabilwa, andhaimavati\nBhedaniya(breaking mass/solid lesions) | suvaha, arka, urubuka, agnimukhi, chitra, chitraka, chirabilwa, shankhini, shakuladani and swarnakshirini\nSandhaniya(promoting union/binding) | madhuka, madhuparni, prushniparni, ambashthaki, samanga, mocharasa, dhataki, lodhra, priyangu and katphala\nDeepaniya(Appetisers) | pippali, pippalimula, chavya, chitraka, shringavera, amlavetasa, maricha, ajamoda, bhallatakasthi and higuniryasa",
       "section": "Group I: Six subgroups of medicines",
       "verse_inferred": false,
+      "range_note": "range started before the verse printed ahead of it; starts after it",
+      "english_marked": "1-9",
       "is_colophon": false,
       "is_note": false
     },

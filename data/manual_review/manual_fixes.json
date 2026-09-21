@@ -12,13 +12,126 @@
     "Your answers are kept when this file is rebuilt, and 'apply' can be re-run after any crawl."
   ],
   "summary": {
-    "uncertain_verse_number": 10,
     "inferred_verse_number": 4,
+    "uncertain_verse_number": 10,
     "verse_number_correction": 6
   },
   "items": [
     {
       "id": "001",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
+      "chapter": "Chikitsasthana 7",
+      "section": "1.Eka kuṣṭha",
+      "verse_before": "14-20: This ends the explanation of seven mahakushtha.",
+      "verse_after": "21: The clinical features of charmakhya are as follows:\nNature - skin is thick resembling elephant skin",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
+      "match": {
+        "label": "21",
+        "text_starts": "The clinical features of eka kushtha are as follows:\nNature - resembles scales o"
+      },
+      "current": {
+        "verse_start": 21,
+        "verse_end": 21
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "The clinical features of eka kushtha are as follows:\nNature - resembles scales of fish\nLocation - Extensive",
+      "sanskrit": "अस्वेदनं महावास्तु यन्मत्स्यशकलोपमम्|\nतदेककुष्ठ",
+      "your_fix": {
+        "verse_start": 21,
+        "verse_end": 21
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "\"…मत्स्यशकलोपमम्… तदेककुष्ठ\" is in NIIMH verse 21; first half of 21 (charmakhya is the second)"
+    },
+    {
+      "id": "002",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
+      "chapter": "Chikitsasthana 7",
+      "section": "3.Kitibha Kushtha",
+      "verse_before": "21: The clinical features of charmakhya are as follows:\nNature - skin is thick resembling elephant skin",
+      "verse_after": "22: The clinical features are as follows:\nLocation - Hand and legs\nNature - cracks in palms and sole\nAssociated symptoms - s",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
+      "match": {
+        "label": "22",
+        "text_starts": "The clinical features of are as follows:\nColor - It is blackish brown\nNature - R"
+      },
+      "current": {
+        "verse_start": 22,
+        "verse_end": 22
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "The clinical features of are as follows:\nColor - It is blackish brown\nNature - Rough similar to scar tissue and hard to touch\nTouch similar to the granulation process in wound.",
+      "sanskrit": "श्यावं किणखरस्पर्शं परुषं किटिभं स्मृतम्|",
+      "your_fix": {
+        "verse_start": 22,
+        "verse_end": 22
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "\"श्यावं किणखरस्पर्शं…\" is in NIIMH verse 22; first half of 22 (vaipadika is the second)"
+    },
+    {
+      "id": "003",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
+      "chapter": "Chikitsasthana 9",
+      "section": "Affliction by God",
+      "verse_before": "19: As said earlier in the diagnosis -section, prodromal features coincide with the entry of celestial beings. Now listen ab",
+      "verse_after": "20-1: One having movements, diet and speech corresponding to type of abhishapa (curse), abhichara (magical spell) or abhidhyan",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
+      "match": {
+        "label": "20",
+        "text_starts": "Gentle look, serious, unassailable, unwrathful, having no desire for sleep and f"
+      },
+      "current": {
+        "verse_start": 20,
+        "verse_end": 20
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "Gentle look, serious, unassailable, unwrathful, having no desire for sleep and food, with decreased sweat, urine, stool and flatus, auspicious smell and face like blossomed lotus flower- are the characters of unmada caused due to affliction by gods.",
+      "sanskrit": "तद्यथा-\nसौम्यदृष्टिं गम्भीरमधृष्यमकोपनमस्वप्नभोजनाभिलाषिणमल्पस्वेदमूत्रपुरीषवातं शुभगन्धंफुल्लपद्मवदनमिति देवोन्मत्तं विद्यात्;",
+      "your_fix": {
+        "verse_start": 20,
+        "verse_end": 20
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "First of the eight types of insanity in prose verse 20 (the other seven are 20-1 … 20-7)"
+    },
+    {
+      "id": "004",
+      "type": "inferred_verse_number",
+      "source": "carakaonline",
+      "file": "data/raw/carakaonline/sutrasthana_ch29.json",
+      "chapter": "Sutrasthana 29",
+      "section": "",
+      "verse_before": null,
+      "verse_after": "1-2: Now we shall expound the chapter \"Dashapranayataneeya\" (Ten principal seats of the life forces). Thus said Lord Atreya.",
+      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Dashapranayataneeya_Adhyaya",
+      "match": {
+        "label": "1-2",
+        "text_starts": "The narration of the chapter on the ten seats of the life forces begins"
+      },
+      "current": {
+        "verse_start": 1,
+        "verse_end": 2
+      },
+      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
+      "english": "The narration of the chapter on the ten seats of the life forces begins",
+      "sanskrit": "दशप्राणायतनीयाध्यायोपक्रमः",
+      "your_fix": {
+        "verse_start": null,
+        "verse_end": null,
+        "not_a_verse": true
+      },
+      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
+      "evidence": "\"दशप्राणायतनीयाध्यायोपक्रमः\" = \"the chapter on the ten seats of life begins\": a heading, not a verse"
+    },
+    {
+      "id": "005",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/chikitsasthana_ch07.json",
@@ -46,7 +159,7 @@
       "evidence": "Same passage as CarakaOnline 106-107: oil of white oleander (śvēta karavīra), kurchi, embelia, costus, mudar root"
     },
     {
-      "id": "002",
+      "id": "006",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/chikitsasthana_ch20.json",
@@ -74,7 +187,7 @@
       "evidence": "Same as CarakaOnline 6: \"Chhardi is of five types; three caused by one dosha each…\"; WisdomLib has no 6"
     },
     {
-      "id": "003",
+      "id": "007",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/indriyasthana_ch01.json",
@@ -101,7 +214,7 @@
       "decided_by": "user: the summary verse is 26 in the Sanskrit (CarakaOnline 26, NIIMH ends at 26)"
     },
     {
-      "id": "004",
+      "id": "008",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/kalpasthana_ch12.json",
@@ -128,7 +241,7 @@
       "decided_by": "user: matches the Sanskrit (NIIMH ends at 107; previous verse is 105)"
     },
     {
-      "id": "005",
+      "id": "009",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/sharirasthana_ch02.json",
@@ -156,7 +269,7 @@
       "evidence": "Second half of CarakaOnline 26-27 (\"Out of these factors … past deeds\"); the website number is right"
     },
     {
-      "id": "006",
+      "id": "010",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/sharirasthana_ch08.json",
@@ -184,7 +297,7 @@
       "evidence": "Same as CarakaOnline 27: \"Now we shall expound the specific therapeutic courses…\""
     },
     {
-      "id": "007",
+      "id": "011",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/sutrasthana_ch19.json",
@@ -212,7 +325,7 @@
       "evidence": "The chapter summary = CarakaOnline 8-9 (\"Summing up the contents…\")"
     },
     {
-      "id": "008",
+      "id": "012",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/sutrasthana_ch28.json",
@@ -240,7 +353,7 @@
       "evidence": "Last line of the summary after 45, 46, 47 (CarakaOnline 45-48); NIIMH ends at 48"
     },
     {
-      "id": "009",
+      "id": "013",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/vimanasthana_ch03.json",
@@ -269,7 +382,7 @@
       "evidence": "A 9 typed for a 0: sits between 19 and 20-2 (confirmed by CarakaOnline 19-20)"
     },
     {
-      "id": "010",
+      "id": "014",
       "type": "uncertain_verse_number",
       "source": "wisdomlib",
       "file": "data/raw/wisdomlib/vimanasthana_ch03.json",
@@ -295,119 +408,6 @@
       },
       "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
       "evidence": "A 9 typed for a 0: after 20-2 and before 21, WisdomLib writes a verse's parts, then the verse"
-    },
-    {
-      "id": "011",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
-      "chapter": "Chikitsasthana 7",
-      "section": "1.Eka kuṣṭha",
-      "verse_before": "14-20: This ends the explanation of seven mahakushtha.",
-      "verse_after": "21: The clinical features of charmakhya are as follows:\nNature - skin is thick resembling elephant skin",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
-      "match": {
-        "label": "21",
-        "text_starts": "The clinical features of eka kushtha are as follows:\nNature - resembles scales o"
-      },
-      "current": {
-        "verse_start": 21,
-        "verse_end": 21
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "The clinical features of eka kushtha are as follows:\nNature - resembles scales of fish\nLocation - Extensive",
-      "sanskrit": "अस्वेदनं महावास्तु यन्मत्स्यशकलोपमम्|\nतदेककुष्ठ",
-      "your_fix": {
-        "verse_start": 21,
-        "verse_end": 21
-      },
-      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
-      "evidence": "\"…मत्स्यशकलोपमम्… तदेककुष्ठ\" is in NIIMH verse 21; first half of 21 (charmakhya is the second)"
-    },
-    {
-      "id": "012",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch07.json",
-      "chapter": "Chikitsasthana 7",
-      "section": "3.Kitibha Kushtha",
-      "verse_before": "21: The clinical features of charmakhya are as follows:\nNature - skin is thick resembling elephant skin",
-      "verse_after": "22: The clinical features are as follows:\nLocation - Hand and legs\nNature - cracks in palms and sole\nAssociated symptoms - s",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Chikitsa_Adhyaya",
-      "match": {
-        "label": "22",
-        "text_starts": "The clinical features of are as follows:\nColor - It is blackish brown\nNature - R"
-      },
-      "current": {
-        "verse_start": 22,
-        "verse_end": 22
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "The clinical features of are as follows:\nColor - It is blackish brown\nNature - Rough similar to scar tissue and hard to touch\nTouch similar to the granulation process in wound.",
-      "sanskrit": "श्यावं किणखरस्पर्शं परुषं किटिभं स्मृतम्|",
-      "your_fix": {
-        "verse_start": 22,
-        "verse_end": 22
-      },
-      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
-      "evidence": "\"श्यावं किणखरस्पर्शं…\" is in NIIMH verse 22; first half of 22 (vaipadika is the second)"
-    },
-    {
-      "id": "013",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/chikitsasthana_ch09.json",
-      "chapter": "Chikitsasthana 9",
-      "section": "Affliction by God",
-      "verse_before": "19: As said earlier in the diagnosis -section, prodromal features coincide with the entry of celestial beings. Now listen ab",
-      "verse_after": "20-1: One having movements, diet and speech corresponding to type of abhishapa (curse), abhichara (magical spell) or abhidhyan",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Unmada_Chikitsa_Adhyaya",
-      "match": {
-        "label": "20",
-        "text_starts": "Gentle look, serious, unassailable, unwrathful, having no desire for sleep and f"
-      },
-      "current": {
-        "verse_start": 20,
-        "verse_end": 20
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "Gentle look, serious, unassailable, unwrathful, having no desire for sleep and food, with decreased sweat, urine, stool and flatus, auspicious smell and face like blossomed lotus flower- are the characters of unmada caused due to affliction by gods.",
-      "sanskrit": "तद्यथा-\nसौम्यदृष्टिं गम्भीरमधृष्यमकोपनमस्वप्नभोजनाभिलाषिणमल्पस्वेदमूत्रपुरीषवातं शुभगन्धंफुल्लपद्मवदनमिति देवोन्मत्तं विद्यात्;",
-      "your_fix": {
-        "verse_start": 20,
-        "verse_end": 20
-      },
-      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
-      "evidence": "First of the eight types of insanity in prose verse 20 (the other seven are 20-1 … 20-7)"
-    },
-    {
-      "id": "014",
-      "type": "inferred_verse_number",
-      "source": "carakaonline",
-      "file": "data/raw/carakaonline/sutrasthana_ch29.json",
-      "chapter": "Sutrasthana 29",
-      "section": "",
-      "verse_before": null,
-      "verse_after": "1-2: Now we shall expound the chapter \"Dashapranayataneeya\" (Ten principal seats of the life forces). Thus said Lord Atreya.",
-      "check_on": "https://www.carakasamhitaonline.com/index.php?title=Dashapranayataneeya_Adhyaya",
-      "match": {
-        "label": "1-2",
-        "text_starts": "The narration of the chapter on the ten seats of the life forces begins"
-      },
-      "current": {
-        "verse_start": 1,
-        "verse_end": 2
-      },
-      "why": "the website prints no verse number here; the scraper took the next number (or the gap between its neighbours)",
-      "english": "The narration of the chapter on the ten seats of the life forces begins",
-      "sanskrit": "दशप्राणायतनीयाध्यायोपक्रमः",
-      "your_fix": {
-        "verse_start": null,
-        "verse_end": null,
-        "not_a_verse": true
-      },
-      "proposed_by": "Claude, from comparing with CarakaOnline and NIIMH — please confirm or change",
-      "evidence": "\"दशप्राणायतनीयाध्यायोपक्रमः\" = \"the chapter on the ten seats of life begins\": a heading, not a verse"
     },
     {
       "id": "015",

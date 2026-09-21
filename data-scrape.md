@@ -26,7 +26,7 @@ Phase 2 (merge → chunk → tag) **without reading the scraper code**.
 | Uncertain / guessed verse numbers left | **0** |
 | English words | WisdomLib 375,096 · CarakaOnline 369,776 |
 | Automated checks (`verify_scrape.py`) | **all pass** (exit 0) |
-| Unit tests | **121 / 121 pass** (Phase 1 and Phase 2 so far) |
+| Unit tests | **128 / 128 pass** (Phase 1 and Phase 2 so far) |
 | Sanskrit spot-check vs NIIMH | **20 / 20 match** (≥ 98% character similarity) |
 | Data size | 13 MB (`data/raw/`) |
 
@@ -181,21 +181,22 @@ Entry fields (`content[]`, 8,292 entries):
 }
 ```
 
-Entry fields (`shlokas[]`, 5,084 entries):
+Entry fields (`shlokas[]`, 5,083 entries):
 
 | Field | Always? | Meaning |
 |---|---|---|
 | `shloka_number` | yes | Display label, e.g. `"1-2"`, `"12-3"` (verse 12 part 3) |
 | `verse_start`, `verse_end`, `verse_part`, `pada` | yes / quarters | See §4.1 |
-| `sanskrit` | 5,067 | Devanagari. One line per half-verse. Lines end in the site's verse markers: mostly ASCII `\|\|६\|\|` (4,663 entries) and some Devanagari `॥६॥` (287). Prose segments end `(२);`. **The markers are kept as printed.** Phase 2 should standardise them. |
+| `sanskrit` | 5,066 | Devanagari. One line per half-verse. Lines end in the site's verse markers: mostly ASCII `\|\|६\|\|` (4,663 entries) and some Devanagari `॥६॥` (287). Prose segments end `(२);`. **The markers are kept as printed.** Phase 2 standardises them. |
 | `transliteration` | 5,002 | IAST (`athātō dīrghañjīvitīyam…`), same lines and markers as `sanskrit` |
 | `english` | 5,082 | English translation. The trailing verse markers (`[6-7]`, etc.) have been removed. |
 | `section` | 4,950 | Nearest heading above (e.g. "Synonyms of Bheshaja") |
-| `is_colophon` | yes (75 true) | Closing line of a chapter/quarter/section (`इत्यग्निवेशकृते तन्त्रे…`, or "Thus ends … chapter"). Numbered with the chapter, not a verse. |
+| `is_colophon` | yes (79 true) | Closing line of a chapter/quarter/section (`इत्यग्निवेशकृते तन्त्रे…`, `इति सप्तमहाकुष्ठानि`, or "Thus ends … chapter" / "This ends the explanation of …"). Numbered with the chapter or section, not a verse. |
 | `is_note` | yes (1 true) | An editor's note, not a verse |
 | `is_heading` | rare (1) | Not a verse (a heading, by manual decision) |
 | `verse_inferred` | yes (0 true now) | Number was guessed from neighbours. All guesses were later settled by NIIMH or by hand. |
-| `range_note` + `english_marked` | 187 | The range was corrected to the verse numbers printed in the Sanskrit. `english_marked` keeps the range the English bracket gave. |
+| `range_note` + `english_marked` | 190 | The range was corrected: to the verse numbers printed in the Sanskrit, or to start after the verse printed just ahead of it (§6.2). `english_marked` keeps the range the English bracket gave. |
+| `untranslated_on_site` + `english_note` | 1 | Verses the site prints in brackets with no translation of their own (Chikitsasthana 26, 27-28). WisdomLib translates them. |
 | `number_source` | 13 | `"niimh"` (10): number taken from NIIMH, which has the same Sanskrit. `"manual"` (3): a human decision. |
 | `source_label`, `label_note` | rare | Original label and the correction note |
 
@@ -428,6 +429,30 @@ Problems handled, in processing order:
     श्रुत्वा`) is **not** marked.
 13. **Chapter heading inside the first block** (`सूत्रस्थानम् - १. …ध्यायः`)
     is recognised and not treated as a verse.
+14. **Numbered prose closed by a lone bar.** Siddhisthana 12 numbers its prose
+    `(१)|१९|`, `(२)|`, then closes with `॥१९॥`. These are verse 19, parts 1-3, not
+    verses 1 and 2 (`SHLOKA_PAREN_MARKER_RE` accepts the lone `|`).
+15. **Section closings inside a chapter** (`_separate_section_endings`). Examples:
+    `इति सप्तमहाकुष्ठानि` / "This ends the explanation of seven mahakushtha",
+    labelled with the group's range `[14-20]`, and `इतीक्षुवर्गोदशमः॥१०॥` / "Thus ends
+    this tenth section". They are closing lines, not verses. ("इती" is "iti" joined
+    to the next word.) An ordinary verse that translates as "Thus ends …"
+    (`इति … भाषितम्॥३८॥`) stays a verse. If "Thus ends the treatment of udavarta"
+    comes with verses the site prints in brackets and leaves untranslated
+    (Chikitsasthana 26, 27-28), the English becomes its own closing line and the
+    verses are marked `untranslated_on_site`.
+16. **Later additions printed in brackets** (`_fold_bracketed_additions`). A block
+    that is entirely `(… ॥१॥)`, or an English paragraph that is entirely
+    bracketed, numbered 1 in the middle of a chapter, is an addition to the verse
+    before. Sutrasthana 7 puts one after verse 33: "Note: This verse seems to be
+    added later". It is joined to that verse, not read as verse 1. A verse whose
+    block merely ends with such an addition (Sutrasthana 17 v75, Sutrasthana 1
+    v66) keeps its own number.
+17. **A range starting before the verse just ahead of it** (`_repair_backward_ranges`).
+    `[1-9]` after verse 8, with Sanskrit closing `॥९॥`, is verse 9 (Sutrasthana 4).
+    `[35-38]` after 36, with no printed number, is 37-38 (Chikitsasthana 26). The
+    site prints some verses of Sutrasthana 27 out of order (123-124 before 114,
+    and similar). Their Sanskrit numbers are right, so they stay. The merge sorts by number.
 
 **Result:** no Sanskrit is attached to two entries (265 such cases before the
 fixes), no verse number repeats in a chapter, and ~51,000 words of English
@@ -538,7 +563,7 @@ These checks run on each source:
 - every entry has text (2 untranslated CarakaOnline closing lines are allowed)
 - every entry has a number, and every number is a valid range
 - numbers never go backwards unless flagged (checked per quarter)
-- CarakaOnline has Sanskrit on ≥ 90% of entries: it has **99.7%**, 5,067 of 5,084
+- CarakaOnline has Sanskrit on ≥ 90% of entries: it has **99.7%**, 5,066 of 5,083
 - no Sanskrit is attached to two entries
 - no verse number repeats in a chapter (colophons, inferred numbers, notes and headings excepted)
 - all Devanagari is NFC
@@ -558,7 +583,7 @@ NIIMH, letter by letter, and flags anything under 98%. It understands quarters.
 can differ legitimately. The latest run matched 20 out of 20. An earlier focused run
 on quarter chapters matched 8 out of 8 at 100%.
 
-### 6.8 Tests (`tests/`, 121 passing)
+### 6.8 Tests (`tests/`, 128 passing)
 
 | File | What it tests |
 |---|---|
@@ -580,7 +605,7 @@ on quarter chapters matched 8 out of 8 at 100%.
 | Source | Files | Entries | English words | Sanskrit |
 |---|---|---|---|---|
 | WisdomLib | 120 | 8,292 (139 colophons) | 375,096 | — |
-| CarakaOnline | 120 | 5,084 (75 colophons) | 369,776 | on 5,067 entries (99.7%) |
+| CarakaOnline | 120 | 5,083 (79 colophons) | 369,776 | on 5,066 entries (99.7%) |
 | NIIMH | 6 | 61 verses | — | 61 |
 
 Coverage by distinct verse number, across all 120 chapters and counting quarters separately:
