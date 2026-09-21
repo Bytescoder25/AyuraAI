@@ -48,10 +48,15 @@ SHLOKA_MARKER_RE = re.compile(
     r"(?:\|\||॥)\s*([\d०-९]+(?:[-–][\d०-९]+)?)\s*(?:\|\||॥)\s*$"
 )
 # "[6-7]" / "[13]" / "(1-2)" / "||38||" at the end of an English paragraph —
-# chapters differ in the style.
+# chapters differ in the style. Nidanasthana 1 numbers the parts of verse 12
+# "[12.1]" ... "[12.4]" (read as 12-1 ... 12-4).
 ENGLISH_MARKER_RE = re.compile(
-    r"(?:[\[(]|\|\|)\s*(\d+(?:\s?\u00bd)?(?:\s*[-\u2013]\s*\d+(?:\s?\u00bd)?)?)\s*(?:[\])]|\|\|)\s*$"
+    r"(?:[\[(]|\|\|)\s*(\d+(?:\.\d+)?(?:\s?\u00bd)?(?:\s*[-\u2013]\s*\d+(?:\s?\u00bd)?)?)"
+    r"\s*(?:[\])]|\|\|)\s*\.?\s*$"
 )
+# A footnote link nested inside the verse marker: Indriyasthana 1 prints
+# "... section). [7[2]]", i.e. verse 7 carrying footnote 2.
+NESTED_FOOTNOTE_RE = re.compile(r"(\[\s*[\d.\u00bd\-\u2013\s]+?)\s*\[\d+\]\s*\]")
 # Prose chapters (gadya) number their segments "(२);" instead — Sutrasthana 26
 # adds the verse with single bars: "(१)|४३|".
 SHLOKA_PAREN_MARKER_RE = re.compile(
@@ -81,6 +86,9 @@ SECTION_CLOSING_RE = re.compile(
     r"^\s*इ(?:ति|त्य).*(?:प्रथमः|द्वितीयः|तृतीयः|चतुर्थः|पञ्चमः|षष्ठः|सप्तमः|ष्टमः|नवमः|दशमः|एकादशः|द्वादशः)"
     r"\s*(?:\|\||॥)\s*[\d०-९]+\s*(?:\|\||॥)\s*$"
 )
+
+
+ENGLISH_CLOSING_RE = re.compile(r"^\s*thus,?\s+ends\b.*\bchapter\b", re.I)
 
 
 def _is_closing_line(sanskrit: str) -> bool:
@@ -244,6 +252,7 @@ class CarakaOnlineSpider(scrapy.Spider):
         for index, unit in enumerate(units):
             self._attach_sanskrit(unit, [e for e in entries if e["_unit"] == index])
 
+        self._cover_printed_verses(entries)
         entries = self._fold_untranslated_blocks(entries)
         self._number_prose_segments(entries)
         entries = self._join_split_verses(entries)
@@ -262,13 +271,50 @@ class CarakaOnlineSpider(scrapy.Spider):
                 "english": entry["english"],
                 "section": entry["section"],
                 "verse_inferred": entry.get("verse_inferred", False),
-                "is_colophon": _is_closing_line(entry["sanskrit"]),
+                **({"range_note": entry["range_note"]} if entry.get("range_note") else {}),
+                # A closing line, known by its Sanskrit — or, where the site gives
+                # no Sanskrit, by its English: "Thus, ends the sixth chapter ...".
+                "is_colophon": _is_closing_line(entry["sanskrit"]) or (
+                    not entry["sanskrit"] and bool(ENGLISH_CLOSING_RE.match(entry["english"]))),
                 # "Note: …" with no Sanskrit of its own: commentary about a
                 # verse, filed under that verse's number (Kalpasthana 4, "[6]").
                 "is_note": not entry["sanskrit"] and entry["english"].lower().startswith("note"),
                 **({"pada": entry["pada"]} if entry.get("pada") else {}),
             })
         return shlokas
+
+    @staticmethod
+    def _cover_printed_verses(entries):
+        """An entry covers every verse number printed in its own Sanskrit.
+
+        The English is often marked only with its last verse: Chikitsasthana 5
+        labels "[117]" a translation whose Sanskrit carries ||११५||, ||११६|| and
+        ||११७||. The Sanskrit's numbers are authoritative for what it contains,
+        so the range is widened (never narrowed) to include them — within five
+        verses, so a stray number cannot stretch it far.
+        """
+        for entry in entries:
+            if entry["verse_start"] is None or not entry["sanskrit"] or _is_closing_line(entry["sanskrit"]):
+                continue
+            printed = [
+                _to_int_range(m.group(1))
+                for line in entry["sanskrit"].split("\n")
+                if (m := SHLOKA_MARKER_RE.search(line.strip()))
+            ]
+            numbers = [n for r in printed if r for n in r]
+            if not numbers:
+                continue
+            low, high = min(numbers), max(numbers)
+            start, end = entry["verse_start"], entry["verse_end"]
+            if start - 5 <= low < start:
+                entry["verse_start"] = low
+            if end < high <= end + 5:
+                entry["verse_end"] = high
+            if (entry["verse_start"], entry["verse_end"]) != (start, end):
+                entry["range_note"] = (
+                    f"English marked {start}" + (f"-{end}" if end != start else "")
+                    + "; range widened to the verse numbers printed in its Sanskrit"
+                )
 
     @staticmethod
     def _join_split_verses(entries):
@@ -506,10 +552,11 @@ class CarakaOnlineSpider(scrapy.Spider):
         """One entry per verse marker in the unit's translation."""
         entries, pending = [], []
         for text, section in unit["translation"]:
+            text = NESTED_FOOTNOTE_RE.sub(r"\1]", text)
             marker = ENGLISH_MARKER_RE.search(text)
             if marker:
                 body = text[: marker.start()].strip()
-                label = marker.group(1).replace(" ", "")
+                label = marker.group(1).replace(" ", "").replace(".", "-")  # "12.1" -> 12, part 1
                 if entries and entries[-1]["verse_number"] == label and not pending:
                     entries[-1]["parts"].append(body)  # "[13-14]" twice in a row
                 else:

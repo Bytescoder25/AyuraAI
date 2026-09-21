@@ -8,18 +8,19 @@
   "chapter_title_english": "Sequential effects of food and beverages",
   "wiki_page": "Vividhashitapitiya Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Vividhashitapitiya_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:20+00:00",
+  "scraped_at": "2026-09-21T11:00:26+00:00",
   "shlokas": [
     {
-      "shloka_number": "1",
+      "shloka_number": "1-2",
       "verse_start": 1,
-      "verse_end": 1,
+      "verse_end": 2,
       "verse_part": null,
       "sanskrit": "अथातो विविधाशितपीतीयमध्यायं व्याख्यास्यामः||१||\nइति ह स्माह भगवानात्रेयः||२||",
       "transliteration": "athātō vividhāśitapītīyamadhyāyaṁ vyākhyāsyāmaḥ||1||\niti ha smāha bhagavānātrēyaḥ||2||",
       "english": "Now we shall expound the chapter \"Vividhashitapitiya\" (Sequential effects of food and beverages). Thus said Lord Atreya.",
       "section": "",
       "verse_inferred": false,
+      "range_note": "English marked 1; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -323,8 +324,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "43",
-      "verse_start": 43,
+      "shloka_number": "42-43",
+      "verse_start": 42,
       "verse_end": 43,
       "verse_part": null,
       "sanskrit": "आहारस्य विधावष्टौ विशेषा हेतुसञ्ज्ञकाः|\nशुभाशुभसमुत्पत्तौ तान् परीक्ष्य प्रयोजयेत्||४२||",
@@ -332,6 +333,7 @@
       "english": "Eight special factors are to be considered while consuming food. These factors should be evaluated before consuming food, as they are responsible for good and bad effects on the body.",
       "section": "The importance of food",
       "verse_inferred": false,
+      "range_note": "English marked 43; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

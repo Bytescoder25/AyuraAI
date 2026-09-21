@@ -5,7 +5,7 @@
   "chapter_number": 12,
   "chapter_title": "The Pharmaceutics of the Physic nut [danti-dravanti-kalpa]",
   "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083073.html",
-  "scraped_at": "2026-09-21T10:34:21+00:00",
+  "scraped_at": "2026-09-21T11:00:26+00:00",
   "split": "pages",
   "pages": [
     {
@@ -832,9 +832,9 @@
       "verse_end": 108,
       "verse_part": null,
       "source_label": "108-107",
-      "label_note": "range ran backwards on the website; kept the first verse",
+      "label_note": "numbered past the end of the chapter: NIIMH's last verse is 107",
       "is_colophon": false,
-      "verse_uncertain": false,
+      "verse_uncertain": true,
       "page": "a"
     },
     {

@@ -59,35 +59,11 @@
       "outcome": "renumbered to 26"
     },
     {
-      "chapter": "siddhisthana_ch09",
-      "website_label": "1",
-      "best_match": "25-26",
-      "score": 0.54,
-      "margin": 0.29,
-      "outcome": "renumbered to 25-26"
-    },
-    {
       "chapter": "sutrasthana_ch19",
       "website_label": "3-9",
       "best_match": "3",
       "score": 0.37,
       "margin": 0.0,
-      "outcome": "left uncertain (no clear match)"
-    },
-    {
-      "chapter": "sutrasthana_ch20",
-      "website_label": "15-1",
-      "best_match": "16",
-      "score": 0.35,
-      "margin": 0.06,
-      "outcome": "left uncertain (no clear match)"
-    },
-    {
-      "chapter": "sutrasthana_ch20",
-      "website_label": "1",
-      "best_match": "17",
-      "score": 0.34,
-      "margin": 0.15,
       "outcome": "left uncertain (no clear match)"
     },
     {
@@ -115,5 +91,5 @@
       "outcome": "label confirmed"
     }
   ],
-  "remaining_uncertain": 10
+  "remaining_uncertain": 8
 }

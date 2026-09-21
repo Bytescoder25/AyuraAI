@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of disorders of genital tract",
   "wiki_page": "Yonivyapat Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Yonivyapat_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:19+00:00",
+  "scraped_at": "2026-09-21T11:00:24+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -232,23 +232,24 @@
       "is_note": false
     },
     {
-      "shloka_number": "28-1",
-      "verse_start": 28,
+      "shloka_number": "27-28",
+      "verse_start": 27,
       "verse_end": 28,
-      "verse_part": 1,
+      "verse_part": null,
       "sanskrit": "अकाले वाहमानाया गर्भेण पिहितोऽनिलः |\nकर्णिकां जनयेद्योनौ श्लेष्मरक्तेन मूर्च्छितः ||२७||\nरक्तमार्गावरोधिन्या सा तया कर्णिनी मता |२८|",
       "transliteration": "akālē vāhamānāyā garbhēṇa pihitō'nilaḥ|\nkarṇikāṁ janayēdyōnau ślēṣmaraktēna mūrcchitaḥ||27||\nraktamārgāvarōdhinyā sā tayā karṇinī matā|28|",
       "english": "If woman, without labor pain strains untimely to deliver a fetus, vayu gets obstructed by the fetus and combined with kapha and blood it produces small muscular sprouts or knots called \"Karnika\" in the yoni which obstructs the passage of menstrual blood. This is known as karnini.",
       "section": "Karnini yonivyapat",
       "verse_inferred": false,
+      "range_note": "English marked 28; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "28-2",
+      "shloka_number": "28",
       "verse_start": 28,
       "verse_end": 28,
-      "verse_part": 2,
+      "verse_part": null,
       "sanskrit": "रौक्ष्याद्वायुर्यदा गर्भं जातं जातं विनाशयेत् ||२८||\nदुष्टशोणितजं नार्याः पुत्रघ्नी नाम सा मता |२९|",
       "transliteration": "raukṣyādvāyuryadā garbhaṁ jātaṁ jātaṁ vināśayēt||28||\nduṣṭaśōṇitajaṁ nāryāḥ putraghnī nāma sā matā|29|",
       "english": "Due to dryness (consumption of ununctuous diet and lifestyle), the aggravated vayu destroys the fetus which is formed by the abnormal shonita causing repeated loss of pregnancy.",
@@ -271,8 +272,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "32",
-      "verse_start": 32,
+      "shloka_number": "31-32",
+      "verse_start": 31,
       "verse_end": 32,
       "verse_part": null,
       "sanskrit": "गर्भस्थायाः स्त्रिया रौक्ष्याद्वायुर्योनिं प्रदूषयन् ||३१||\nमातृदोषादणुद्वारां कुर्यात् सूचीमुखी तु सा |३२|",
@@ -280,12 +281,13 @@
       "english": "If pregnant woman consumes the vata aggravating ununctuous diet and lifestyle, then the yoni (genital tract) of female fetus is affected. Due to this, orifice of Yoni becomes narrow. This anatomical defect happening in female fetus is due to faulty habits of mother and it is known as suchimukhi.",
       "section": "Suchimukhi yonivyapat",
       "verse_inferred": false,
+      "range_note": "English marked 32; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "33",
-      "verse_start": 33,
+      "shloka_number": "32-33",
+      "verse_start": 32,
       "verse_end": 33,
       "verse_part": null,
       "sanskrit": "व्यवायकाले रुन्धन्त्या वेगान् प्रकुपितोऽनिलः ||३२||\nकुर्याद्विण्मूत्रसङ्गार्तिं शोषं योनिमुखस्य च |३३|",
@@ -293,12 +295,13 @@
       "english": "During coitus, if the natural urges are suppressed, then vitiated vayu causes pain and retention of feces and urine, dryness of the vaginal orifice. This is known as sushkayoni.",
       "section": "Shushka yonivyapat",
       "verse_inferred": false,
+      "range_note": "English marked 33; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "34",
-      "verse_start": 34,
+      "shloka_number": "33-34",
+      "verse_start": 33,
       "verse_end": 34,
       "verse_part": null,
       "sanskrit": "षडहात् सप्तरात्राद्वा शुक्रं गर्भाशयं गतम् ||३३||\nसरुजं नीरुजं वाऽपि या स्रवेत् सा तु वामिनी |३४|",
@@ -306,12 +309,13 @@
       "english": "The condition in which there is expulsion of the shukra with or without pain within six or seven days after entry in the uterus, is known as vamini.",
       "section": "Vamini yonivyapat",
       "verse_inferred": false,
+      "range_note": "English marked 34; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "35",
-      "verse_start": 35,
+      "shloka_number": "34-35",
+      "verse_start": 34,
       "verse_end": 35,
       "verse_part": null,
       "sanskrit": "बीजदोषात्तु गर्भस्थमारुतोपहताशया ||३४||\nनृद्वेषिण्यस्तनी चैव षण्ढी स्यादनुपक्रमा |३५|",
@@ -319,6 +323,7 @@
       "english": "Due to the genetic defects and abnormalities of sperm and ovum of the parents, the uterus of the female fetus is affected with abnormal vata. The woman dislikes the males and is having underdeveloped breasts. This is incurable and is known as shandhi.",
       "section": "Shandhi yonivyapat",
       "verse_inferred": false,
+      "range_note": "English marked 35; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -349,8 +354,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "40-41",
-      "verse_start": 40,
+      "shloka_number": "39-41",
+      "verse_start": 39,
       "verse_end": 41,
       "verse_part": null,
       "sanskrit": "आसां षोडश यास्त्वन्त्या आद्ये द्वे पित्तदोषजे ||३९||\nपरिप्लुता वामिनी च वातपित्तात्मिके मते |\nकर्णिन्युपप्लुते वातकफाच्छेषास्तु वातजाः ||४०||\nदेहं वातादयस्तासां स्वैर्लिङ्गैः पीडयन्ति हि |४१|",
@@ -358,6 +363,7 @@
       "english": "Sixteen disorders mentioned in the end (excluding those four, described first with specific dosha dominance). Among these, the first two are caused by pitta dosha.\nParipluta and vamini are caused by dominance of vata and pitta dosha.\nKarmini and upapluta are caused by vata and kapha dosha; while remaining ten disorders are [[vata]ja. Vatadi dosha afflict the genital tract with their respective symptoms.",
       "section": "Dosha dominance in yonivyapat",
       "verse_inferred": false,
+      "range_note": "English marked 40-41; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -570,23 +576,24 @@
       "is_note": false
     },
     {
-      "shloka_number": "70-1",
-      "verse_start": 70,
+      "shloka_number": "69-70",
+      "verse_start": 69,
       "verse_end": 70,
-      "verse_part": 1,
+      "verse_part": null,
       "sanskrit": "एवमेव क्षीरसर्पिर्जीवनीयोपसाधितम् ||६९||\nगर्भदं पित्तलानां च योनीनां स्याद्भिषग्जितम् |७०|",
       "transliteration": "ēvamēvakṣīrasarpirjīvanīyōpasādhitam||69||\ngarbhadaṁ pittalānāṁ ca yōnīnāṁ syādbhiṣagjitam|70|",
       "english": "Thus, milk and ghrita processed with vitalizer drugs (jivaniya varga) helps in conception and it is the best treatment for the paittika disorders of the female genital tract.",
       "section": "Brihat shatavari ghritam",
       "verse_inferred": false,
+      "range_note": "English marked 70; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "70-2",
+      "shloka_number": "70",
       "verse_start": 70,
       "verse_end": 70,
-      "verse_part": 2,
+      "verse_part": null,
       "sanskrit": "योन्यां श्लेष्मप्रदुष्टायां वर्तिः संशोधनी हिता ||७०||\nवाराहे बहुशः पित्ते भावितैर्लक्तकैः कृता |",
       "transliteration": "yōnyāṁ ślēṣmapraduṣṭāyāṁ vartiḥ saṁśōdhanī hitā||70||\nvārāhē bahuśaḥ pittē bhāvitairlaktakaiḥ kr̥tā|",
       "english": "In the kaphaja disorders of the female genital tract, the application of cleansing suppository made of piece of cloth and impregnated many times in the bile of pig is beneficial.",
@@ -804,23 +811,24 @@
       "is_note": false
     },
     {
-      "shloka_number": "100-1",
-      "verse_start": 100,
+      "shloka_number": "99-100",
+      "verse_start": 99,
       "verse_end": 100,
-      "verse_part": 1,
+      "verse_part": null,
       "sanskrit": "विरेचनं महातिक्तं पैत्तिकेऽसृग्दरे पिबेत् ||९९||\nहितं गर्भपरिस्रावे यच्चोक्तं तच्च कारयेत् |१००|",
       "transliteration": "virēcanaṁ mahātiktaṁ paittikē'sr̥gdarē pibēt||99||\nhitaṁ garbhaparisrāvē yaccōktaṁ tacca kārayēt|100|",
       "english": "In paittika type of pradara, mahatikta ghrita should be used for purgation. The beneficial measures mentioned in management of abortion should be followed.",
       "section": "Virechana in pitta dominant asrigadara",
       "verse_inferred": false,
+      "range_note": "English marked 100; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "100-2",
+      "shloka_number": "100",
       "verse_start": 100,
       "verse_end": 100,
-      "verse_part": 2,
+      "verse_part": null,
       "sanskrit": "काश्मर्यकुटजक्वाथसिद्धमुत्तरबस्तिना ||१००||\nरक्तयोन्यरजस्कानां पुत्रघ्न्याश्च हितं घृतम् |",
       "transliteration": "kāśmaryakuṭajakvāthasiddhamuttarabastinā||100||\nraktayōnyarajaskānāṁ putraghnyāśca hitaṁ ghr̥tam|",
       "english": "Ghrita prepared with the decoction of kashmarya and kutaja should be used in raktayoni, arajaska and putraghani yonivyapada, by the uttara basti.",
@@ -1116,8 +1124,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "132",
-      "verse_start": 132,
+      "shloka_number": "128-132",
+      "verse_start": 128,
       "verse_end": 132,
       "verse_part": null,
       "sanskrit": "पुनरेवाग्निवेशस्तु पप्रच्छ भिषजां वरम् ||१२८||\nआत्रेयमुपसङ्गम्य शुक्रदोषास्त्वयाऽनघ! |\nरोगाध्याये समुद्दिष्टा ह्यष्टौ पुंसामशेषतः ||१२९||\nतेषां हेतुं भिषक्श्रेष्ठ! दुष्टादुष्टस्य चाकृतिम् |\nचिकित्सितं च कार्त्स्न्येन क्लैब्यं यच्च चतुर्विधम् ||१३०||\nउपद्रवेषु योनीनां प्रदरो यश्च कीर्तितः |\nतेषां निदानं लिङ्गं च चिकित्सां चैव तत्त्वतः ||१३१||\nसमासव्यासभेदेन प्रब्रूहि भिषजांवर! |",
@@ -1125,6 +1133,7 @@
       "english": "Agnivesha approached Atreya, the best preceptor among physicians, and asked that Oh! Innocent or sinless, you have mentioned the eight defects of semen in the chapter on diseases in Sutra Sthana. Oh best among the phsyicians, you have told about the causes of eight defects of semen (shukra), symptoms of normal and abnormal semen, its proper treatment, four types of impotency and pradara (menorrhea or D.U.B.)as mentioned as a complication of disorders of genital tract or uterus. please explain me, in brief as well as in detail about etiology, symptoms and proper treatment of those disorders. [128-131]\nAtreya, the foremost or leading among the sages, said to devoted Agnivesha.",
       "section": "Agnivesha's queries about disorders of male genital tract",
       "verse_inferred": false,
+      "range_note": "English marked 132; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -1155,8 +1164,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "146",
-      "verse_start": 146,
+      "shloka_number": "145-146",
+      "verse_start": 145,
       "verse_end": 146,
       "verse_part": null,
       "sanskrit": "स्निग्धं घनं पिच्छिलं च मधुरं चाविदाहि च ||१४५||\nरेतः शुद्धं विजानीयाच्छ्वेतं स्फटिकसन्निभम् |१४६|",
@@ -1164,6 +1173,7 @@
       "english": "(Retah)virile semen which is snigdha (unctous), ghana (viscous), picchila (slimy), madhura (sweet), avidahi (non-blazing), looking like white crystal quartz; known as normal (semen).",
       "section": "Characteristics of shuddha retas (normal semen)",
       "verse_inferred": false,
+      "range_note": "English marked 146; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -1220,8 +1230,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "163-175",
-      "verse_start": 163,
+      "shloka_number": "162-175",
+      "verse_start": 162,
       "verse_end": 175,
       "verse_part": null,
       "sanskrit": "... ध्वजभङ्गकृतं शृणु ||१६२||\nअत्यम्ललवणक्षारविरुद्धासात्म्यभोजनात् |\nअत्यम्बुपानाद्विषमात् पिष्टान्नगुरुभोजनात् ||१६३||\nदधिक्षीरानूपमांससेवनाद्व्याधिकर्षणात् |\nकन्यानां चैव गमनादयोनिगमनादपि ||१६४||\nदीर्घरोगां चिरोत्सृष्टां तथैव च रजस्वलाम् |\nदुर्गन्धां दुष्टयोनिं च तथैव च परिस्रुताम् ||१६५||\nईदृशीं प्रमदां मोहाद्यो गच्छेत् कामहर्षितः |\nचतुष्पदाभिगमनाच्छेफसश्चाभिघाततः ||१६६||\nअधावनाद्वा मेढ्रस्य शस्त्रदन्तनखक्षतात् |\nकाष्ठप्रहारनिष्पेषाच्छूकानां चातिसेवनात् ||१६७||\nरेतसश्च प्रतीघाताद्ध्वजभङ्गः प्रवर्तते |\n(भवन्ति यानि रूपाणि तस्य वक्ष्याम्यतः परम्) |\nश्वयथुर्वेदना मेढ्रे रागश्चैवोपलक्ष्यते ||१६८||\nस्फोटाश्च तीव्रा जायन्ते लिङ्गपाको भवत्यपि |\nमांसवृद्धिर्भवेच्चास्य व्रणाः क्षिप्रं भवन्त्यपि ||१६९||\nपुलाकोदकसङ्काशः स्रावः श्यावारुणप्रभः |\nवलयीकुरुते चापि कठिनश्च परिग्रहः ||१७०||\nज्वरस्तृष्णा भ्रमो मूर्च्छा च्छर्दिश्चास्योपजायते |\nरक्तं कृष्णं स्रवेच्चापि नीलमाविललोहितम् ||१७१||\nअग्निनेव च दग्धस्य तीव्रो दाहः सवेदनः |\nबस्तौ वृषणयोर्वाऽपि सीवन्यां वङ्क्षणेषु च ||१७२||\nकदाचित्पिच्छिलो वाऽपि पाण्डुः स्रावश्च जायते |\nश्वयथुर्जायते मन्दः स्तिमितोऽल्पपरिस्रवः ||१७३||\nचिराच्च पाकं व्रजति शीघ्रं वाऽथ प्रमुच्यते |\nजायन्ते क्रिमयश्चापि क्लिद्यते पूतिगन्धि च ||१७४||\nविशीर्यते मणिश्चास्य मेढ्रं मुष्कावथापि च |\nध्वजभङ्गकृतं क्लैब्यमित्येतत् समुदाहृतम् ||१७५||\nएतं पञ्चविधं केचिद्ध्वजभङ्गं प्रचक्षते |१७६|",
@@ -1229,6 +1239,7 @@
       "english": "Lets us understand that (the impotency) due to erectile dysfunction.\nIntake of excess sour, salty, kshara (alkaline), incompatible and unsuitable food, drinking excess water, irregular meals, intake of floury & heavy preparations, use of curd, milk, meat of marshy animals, emaciation after the diseases, coitus with female child, other than vaginal coitus, cohabitation of with female with chronic illness, who is menstruating, with foul odor, with vaginal disorders, and excessive vaginal discharge leads to the impotency due to the erectile dysfunction.\nThe kind of coitus out of exhilaration with young females, with quadrupeds, injury to phallus, avoiding cleansing of penis, wounds on penis due to sharp instruments, teeth, nails, or strikes by wood stick, pressing, excess use of awry insects and holding back the virile semen leads to the impotency due to the erectile dysfunction.\nLet us understand its rupa (characteristics):\nSwelling, pain, & redness of the penis, appearance of severe boils, lingapaka (penile inflammation), abnormal growth of mamsa (warts), wounds occur instantaneously. Further, appearance of watery discharge like pulaka (rice water), or blackish or reddish in color, ring formation, hardening of penile circumference; fever, excess thirst, giddiness, fainting, vomiting occurs. Reddish, blackish, bluish or voilet discharge occurs with intense burning sensation & pain at bladder, scrotum, seevani(frenum of the prepuce) and inguinal region. Perhaps there is slimy, pale discharge, mild swelling, with moist feeling and scanty discharge.",
       "section": "Dhwajabhangaja klaibya (impotency due to erectile dysfunction)",
       "verse_inferred": false,
+      "range_note": "English marked 163-175; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -1272,8 +1283,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "192-195",
-      "verse_start": 192,
+      "shloka_number": "191-195",
+      "verse_start": 191,
       "verse_end": 195,
       "verse_part": null,
       "sanskrit": "चिकित्सितमतस्तूर्ध्वं समासव्यासतः शृणु ||१९१||\nशुक्रदोषेषु निर्दिष्टं भेषजं यन्मयाऽनघ! |\nक्लैब्योपशान्तये कुर्यात् क्षीणक्षतहितं च यत् ||१९२||\nबस्तयः क्षीरसर्पींषि वृष्ययोगाश्च ये मताः |\nरसायनप्रयोगाश्च सर्वानेतान् प्रयोजयेत् ||१९३||\nसमीक्ष्य देहदोषाग्निबलं भेषजकालवित् |\nव्यवायहेतुजे क्लैब्ये तथा धातुविपर्ययात् ||१९४||\nदैवव्यपाश्रयं चैव भेषजं चाभिचारजे |\nसमासेनैतदुद्दिष्टं भेषजं क्लैब्यशान्तये ||१९५||",
@@ -1281,6 +1292,7 @@
       "english": "Let's understand general and specific treatments of above mentioned (diseases)-\nWhatever remedy mentioned by me for the shukra (semen) disorders as well as the remedy beneficial for the kshataksheena shall be applied for the alleviation of impotency.\nIndications are basti, ksheera-sarpi (combination of milk and ghee), vrishya yoga (aphrodisiac), & rasayana prayoga (rejuvenating medicines); all together shall be administered here for the treatment of impotency, caused by excess coitus, dhatu viparyaya (opposite qualities of body tissues), considering deha-bala (strength of the patient), dosha-bala(degree of dosha vitiation), agni-bala (power of agni) & bheshaja-kala(time of medicine administration).\nDaivavyapashrya (spiritual) treatment modalities indicated in the impotency caused by exorcism. Altogether is the objective to alleviate the impotency.",
       "section": "Management of klaibya (impotency)",
       "verse_inferred": false,
+      "range_note": "English marked 192-195; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -1597,8 +1609,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "250",
-      "verse_start": 250,
+      "shloka_number": "249-250",
+      "verse_start": 249,
       "verse_end": 250,
       "verse_part": null,
       "sanskrit": "कफः क्षीराशयगतो गुरुत्वात् क्षीरगौरवम् ||२४९||\nकरोति गुरु तत् पीत्वा बालो हृद्रोगमृच्छति |\nअन्यांश्च विविधात्रोगान्कुर्यात्क्षीरसमाश्रितान् ||२५०||",
@@ -1606,6 +1618,7 @@
       "english": "When aggravated Kapha which is heavy in attribute afflicts the breasts, it also causes heaviness in the milk. The child who consumes this kind of milk will suffer from heart disease and other various disorders are also caused by the heavy milk.",
       "section": "Signs of kapha vitiation in breast milk and baby",
       "verse_inferred": false,
+      "range_note": "English marked 250; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

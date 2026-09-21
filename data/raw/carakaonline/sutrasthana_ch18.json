@@ -8,7 +8,7 @@
   "chapter_title_english": "Three Types of Swellings and other conditions",
   "wiki_page": "Trishothiya Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Trishothiya_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:21+00:00",
+  "scraped_at": "2026-09-21T11:00:26+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -440,15 +440,16 @@
       "is_note": false
     },
     {
-      "shloka_number": "42",
+      "shloka_number": "42-43",
       "verse_start": 42,
-      "verse_end": 42,
+      "verse_end": 43,
       "verse_part": null,
       "sanskrit": "त एवापरिसङ्ख्येया भिद्यमाना भवन्ति हि|\nरुजावर्णसमुत्थानस्थानसंस्थाननामभिः ||४२||\nव्यवस्थाकरणं तेषां यथास्थूलेषु सङ्ग्रहः|\nतथा प्रकृतिसामान्यं विकारेषूपदिश्यते||४३||",
       "transliteration": "ta ēvāparisaṅkhyēyā bhidyamānā bhavanti hi|\nrujāvarṇasamutthānasthānasaṁsthānanāmabhiḥ ||42||\nvyavasthākaraṇaṁ tēṣāṁ yathāsthūlēṣu saṅgrahaḥ|\ntathā prakr̥tisāmānyaṁ vikārēṣūpadiśyatē||43||",
       "english": "There are several diseases classified on the basis of type of pain, appearance (color), etiology, site, symptoms and name. Their systematic classification has been attempted in the form of some gross disease families or classes. However, in other cases general principle may be followed.",
       "section": "Criteria for classification of diseases",
       "verse_inferred": false,
+      "range_note": "English marked 42; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

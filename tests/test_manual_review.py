@@ -61,3 +61,20 @@ def test_rebuild_keeps_answers(tmp_path, monkeypatch):
     items = json.loads(manual_review.REVIEW_FILE.read_text())["items"]
     kept = next(i for i in items if i["type"] == "missing_sanskrit")
     assert kept["your_fix"]["not_available"] is True
+
+
+def test_sanskrit_gap_answer_goes_to_its_own_folder(tmp_path, monkeypatch):
+    raw = setup(tmp_path, monkeypatch)
+    # verse 17 of Sutrasthana 20 has English but no Sanskrit anywhere
+    manual_review.build()
+    items = json.loads(manual_review.REVIEW_FILE.read_text())["items"]
+    gap = next(i for i in items if i["type"] == "sanskrit_gap" and 17 in i["verses_without_sanskrit"])
+    answer(manual_review.REVIEW_FILE, sanskrit_gap={"sanskrit": "सप्तदशः||१७||"})
+    manual_review.apply()
+    record = json.loads((raw / "manual" / "sutrasthana_ch20.json").read_text())
+    assert record["source"] == "manual"
+    assert record["verses"][0]["verse"] == 17 and record["verses"][0]["item"] == gap["id"]
+    # once supplied, a rebuild no longer lists the gap
+    manual_review.build()
+    items = json.loads(manual_review.REVIEW_FILE.read_text())["items"]
+    assert not any(i["type"] == "sanskrit_gap" and 17 in i["verses_without_sanskrit"] for i in items)

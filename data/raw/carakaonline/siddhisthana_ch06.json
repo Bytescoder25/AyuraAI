@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of complications of improper therapeutic emesis and purgation",
   "wiki_page": "Vamana Virechana Vyapat Siddhi Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Vamana_Virechana_Vyapat_Siddhi_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:19+00:00",
+  "scraped_at": "2026-09-21T11:00:24+00:00",
   "shlokas": [
     {
       "shloka_number": "1-3",
@@ -336,8 +336,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "46-51",
-      "verse_start": 46,
+      "shloka_number": "45-51",
+      "verse_start": 45,
       "verse_end": 51,
       "verse_part": null,
       "sanskrit": "अतितीक्ष्णं क्षुधार्तस्य मृदुकोष्ठस्य भेषजम्|\nहृत्वाऽऽशु विट्पित्तकफान् धातून्विस्रावयेद्द्रवान्||४५||\nबलस्वरक्षयं दाहं कण्ठशोषं भ्रमं तृषाम्|\nकुर्याच्च मधुरैस्तत्र शेषमौषधमुल्लिखेत्||४६||\nवमने तु विरेकः स्याद्विरेके वमनं पुनः |\nपरिषेकावगाहाद्यैः सुशीतैः स्तम्भयेच्च तत्||४७||\nकषायमधुरैः शीतैरन्नपानौषधैस्तथा|\nरक्तपित्तातिसारघ्नैर्दाहज्वरहरैरपि||४८||\nअञ्जनं चन्दनोशीरमज्जासृक्शर्करोदकम्|\nलाजचूर्णैः पिबेन्मन्थमतियोगहरं परम्||४९||\nशुङ्गाभिर्वा वटादीनां सिद्धां पेयां समाक्षिकाम्|\nवर्चःसाङ्ग्राहिकैः सिद्धं क्षीरं भोज्यं च दापयेत्||५०||\nजाङ्गलैर्वा रसैर्भोज्यं पिच्छाबस्तिश्च शस्यते|\nमधुरैरनुवास्यश्च सिद्धेन क्षीरसर्पिषा||५१||",
@@ -345,6 +345,7 @@
       "english": "When a patient who is with mridukoshtha, who is affected with hunger, is provided with an exceedingly strong vamana or virechana, it results in the quick elimination of not only the faecal matter, pitta and kapha, but also the drava-dhatu (liquid content of the body). Consequently, there will be sudden depression of strength and voice, dryness of throat, giddiness and thirst. In such a condition, it is preferable to eliminate the residual drug in the koshtha using the drugs of madhura gana (mentioned in sweet category).\nIf ati-yoga happens like this during attempting vamana, the residual doshas are eliminated by initiating a virechana and vice-versa.\nThe following remedies need to be instituted fast for stambhana (To check the supra-optimal purificatory effect of therapy).\nBy providing cold irrigation (parishekam) and tub bath (avagaaham)\nBy providing foods, drinks and medicine which are sheeta (cold), kashaya (astrigent) and madhura (sweet).\nBy following appropriate regimens prescribed for rakta-pitta, atisaara, daaha and jwara.\nFor ati-yoga of virechana, sharkarodakam (sugar syrup) added with rasaanjana (Berberis aristata), chandana (Santalum album), usheera (Vetivera zizanoides), blood of goat, cornflake powder etc. can be taken to stop excessive loss of fluid. Then peya made from vata shunga (leaf buds of banyan tree) added with honey, milk or porridge processed with samgraahi substances (that which pacifies excess bowel movements) like the priyangvaadi gana, food added with jaangala maamsa rasam (meat soup of animals from arid region), picchha basti mentioned in rakta-arshas, sneha basti using ghee made out of milk processed with madhura aushadha (sweet drugs).",
       "section": "Signs of excess elimination and management",
       "verse_inferred": false,
+      "range_note": "English marked 46-51; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

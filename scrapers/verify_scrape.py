@@ -293,6 +293,14 @@ def check_across(wisdomlib: list[dict], carakaonline: list[dict]) -> dict:
         checks.append(("NIIMH fills checked against neighbours", not unchecked, f"{len(unchecked)} unchecked: {unchecked[:3]}"))
         checks.append(("NIIMH fills are Devanagari", not not_sanskrit, f"{len(not_sanskrit)} not: {not_sanskrit[:3]}"))
 
+    # Sanskrit supplied by hand through manual_review.py.
+    manual = load("manual")
+    if manual:
+        verses = [(c, v) for c in manual for v in c["verses"]]
+        bad = [f"{c['sthana']} {c['chapter_number']} v{v['verse']}" for c, v in verses
+               if not has_devanagari(v["sanskrit"])]
+        checks.append(("Sanskrit added by hand is Devanagari", not bad, f"{len(verses)} verses; {len(bad)} not: {bad[:3]}"))
+
     return {
         "source": "both",
         "checks": [{"check": name, "passed": ok, "detail": detail} for name, ok, detail in checks],

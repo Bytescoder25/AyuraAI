@@ -8,7 +8,7 @@
   "chapter_title_english": "Diagnosis and etiopathogenesis of Skin diseases",
   "wiki_page": "Kushtha Nidana Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Kushtha_Nidana_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:20+00:00",
+  "scraped_at": "2026-09-21T11:00:25+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -219,15 +219,16 @@
       "is_note": false
     },
     {
-      "shloka_number": "12-15",
+      "shloka_number": "12-16",
       "verse_start": 12,
-      "verse_end": 15,
+      "verse_end": 16,
       "verse_part": null,
       "sanskrit": "भवन्ति चात्र-\nसाध्योऽयमिति यः पूर्वं नरो रोगमुपेक्षते|\nस किञ्चित्कालमासाद्य मृत एवावबुध्यते||१२||\nयस्तु प्रागेव रोगेभ्यो रोगेषु तरुणेषु वा|\nभेषजं कुरुते सम्यक् स चिरं सुखमश्नुते||१३||\nयथा ह्यल्पेन यत्नेन छिद्यते तरुणस्तरुः|\nस एवातिप्रवृद्धस्तु छिद्यतेऽतिप्रयत्नतः||१४||\nएवमेव विकारोऽपि तरुणः साध्यते सुखम्|\nविवृद्धः साध्यते कृच्छ्रादसाध्यो वाऽपि जायते||१५||\nतत्र श्लोकः-\nसङ्ख्या द्रव्याणि दोषाश्च हेतवः पूर्वलक्षणम्|\nरूपाण्युपद्रवाश्चोक्ताः कुष्ठानां कौष्ठिके पृथक्||१६||",
       "transliteration": "bhavanti cātra- sādhyō'yamiti yaḥ pūrvaṁ narō rōgamupēkṣatē|\nsa kiñcitkālamāsādya mr̥ta ēvāvabudhyatē||12||\nyastu prāgēva rōgēbhyō rōgēṣu taruṇēṣu vā|\nbhēṣajaṁ kurutē samyak sa ciraṁ sukhamaśnutē||13||\nyathā hyalpēna yatnēna chidyatē taruṇastaruḥ|\nsa ēvātipravr̥ddhastu chidyatē'tiprayatnataḥ||14||\nēvamēva vikārō'pi taruṇaḥ sādhyatē sukham|\nvivr̥ddhaḥ sādhyatē kr̥cchrādasādhyō vā'pi jāyatē||15||\ntatra ślōkaḥ- saṅkhyā dravyāṇi dōṣāśca hētavaḥ pūrvalakṣaṇam|\nrūpāṇyupadravāścōktāḥ kuṣṭhānāṁ kauṣṭhikē pr̥thak||16||",
       "english": "The individual, who neglects the disease in early stage by assuming it as curable,( does not take treatment at early stage) can be regarded as dead after a lapse of time(due to complications). The individual who took treatment properly prior to full manifestation of disease or in its early stage attains happiness for long time. Just as a tender plant is easy to cut down with a little effort, but the same require great effort when fully grown.\nLikewise, a disease is easily curable in the early stage; it becomes incurable or difficulty to cure as it reaches the advanced stage.",
       "section": "Summary",
       "verse_inferred": false,
+      "range_note": "English marked 12-15; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

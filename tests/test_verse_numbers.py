@@ -92,3 +92,15 @@ def test_ambiguous_dip_is_flagged_not_guessed():
     verses = run("120-122", "126-127", "123-129", "130")
     assert verses[2]["verse_uncertain"]
     assert verses[1]["verse_number"] == "126-127"
+
+
+def test_end_of_a_whole_section_is_a_closing_line():
+    verses = run("89", "90", texts={1: "In the treatise compiled by Agnivesha and revised by Caraka, "
+                                       "at this point ends the whole of the Section on General Principles."})
+    assert verses[1]["is_colophon"]
+
+
+def test_verse_mentioning_agnivesha_is_not_a_closing_line():
+    verses = run("52", "53", texts={1: "Whatever is found herein of the science of therapeutics, "
+                                       "compiled by Agnivesha for the good of the world."})
+    assert not verses[1]["is_colophon"]

@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Raktapitta (Bleeding Disorders)",
   "wiki_page": "Raktapitta Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Raktapitta_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:20+00:00",
+  "scraped_at": "2026-09-21T11:00:25+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -453,15 +453,16 @@
       "is_note": false
     },
     {
-      "shloka_number": "110",
+      "shloka_number": "110-111",
       "verse_start": 110,
-      "verse_end": 110,
+      "verse_end": 111,
       "verse_part": null,
       "sanskrit": "तत्र श्लोकौ-\nहेतुं वृद्धिं सञ्ज्ञां स्थानं लिङ्गंपृथक् प्रदुष्टस्य|\nमार्गौ साध्यमसाध्यं याप्यं कार्यक्रमं चैव||११०||\nपानान्नमिष्टमेव च वर्ज्यं संशोधनं च शमनं च|\nगुरुरुक्तवान्यथावच्चिकित्सिते रक्तपित्तस्य||१११||",
       "transliteration": "tatra ślōkau-\nhētuṁ vr̥ddhiṁ sañjñāṁ sthānaṁ liṅgaṁ pr̥thakpraduṣṭasya|\nmārgau sādhyamasādhyaṁ yāpyaṁ kāryakramaṁ caiva||110||\npānānnamiṣṭamēva ca varjyaṁ saṁśōdhanaṁ ca śamanaṁ ca|\ngururuktavānyathāvaccikitsitē raktapittasya||111||",
       "english": "Now the summing up verse -\nEtiology, aggravation, definition, location, symptoms, passages, curability, incurability and maintainability principle of treatment, diet indicated and contraindicated, purification and pacification measures, all this described by the teacher shall be applied for treatment of raktapitta (hemorrhagic disorder).",
       "section": "Summary",
       "verse_inferred": false,
+      "range_note": "English marked 110; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

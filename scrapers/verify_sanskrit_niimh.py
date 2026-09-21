@@ -52,7 +52,9 @@ SLOKA_DIV_RE = re.compile(r'<div id="sloka_trans_\d+" class="hidden">(.*?)</div>
 ADHIKARANA_RE = re.compile(r'<option[^>]*trans="(\d+)\s*\(([\d\s,-]+)\)"[^>]*value="(\d+)"')
 # selAdhyaya takes a book-wide chapter id (Kalpasthana 1-12 are 97-108), not the
 # chapter number, so each sthana's list has to be read first.
-CHAPTER_OPTION_RE = re.compile(r'<option[^>]*trans="(\d+)\.\s*[^"]*"[^>]*value="(\d+)"')
+# "5. ..." for a chapter; "1/3. ..." for quarter 3 of chapter 1 (Chikitsasthana 1
+# and 2 are listed quarter by quarter).
+CHAPTER_OPTION_RE = re.compile(r'<option[^>]*trans="(\d+)(?:/(\d+))?\.\s*[^"]*"[^>]*value="(\d+)"')
 SELECT_RE = re.compile(r'name="selAdhyaya".*?</select>', re.S)
 
 # A mismatch below this is worth a human's attention.
@@ -83,13 +85,16 @@ def normalize(text: str) -> str:
     return re.sub(r"[^ऀ-ॣॱ-ॿ]", "", text)
 
 
-def fetch_chapter_ids(sthana_number: int) -> dict[int, int]:
+def fetch_chapter_ids(sthana_number: int) -> dict[tuple[int, int | None], int]:
     """Map chapter number -> NIIMH's book-wide chapter id, for one sthana."""
     html = post(selSthana=sthana_number, selSthOld=1, selAdhOld=1, scriptName="Devanagari")
     select = SELECT_RE.search(html)
     if not select:
         return {}
-    return {int(number): int(value) for number, value in CHAPTER_OPTION_RE.findall(select.group(0))}
+    return {
+        (int(number), int(quarter) if quarter else None): int(value)
+        for number, quarter, value in CHAPTER_OPTION_RE.findall(select.group(0))
+    }
 
 
 def fetch_adhikaranas(sthana_number: int, chapter_id: int) -> list[tuple[int, int, int]]:
@@ -150,19 +155,25 @@ def main() -> int:
     picks = rng.sample(chapters, min(args.sample, len(chapters)))
 
     results, checked = [], 0
-    chapter_ids: dict[int, dict[int, int]] = {}
+    chapter_ids: dict[int, dict] = {}
     for chapter in picks:
         sthana_number = STHANA_NUMBER[chapter["sthana"]]
         label = f"{chapter['sthana']} ch{chapter['chapter_number']}"
-        with_sanskrit = [s for s in chapter["shlokas"] if s["sanskrit"].strip()]
+        with_sanskrit = [
+            s for s in chapter["shlokas"]
+            if s["sanskrit"].strip() and isinstance(s.get("verse_start"), int) and not s.get("is_colophon")
+        ]
         if not with_sanskrit:
             continue
+        ours = rng.choice(with_sanskrit)
+        if ours.get("pada"):
+            label += f" quarter {ours['pada']}"
 
         try:
             if sthana_number not in chapter_ids:
                 chapter_ids[sthana_number] = fetch_chapter_ids(sthana_number)
                 time.sleep(REQUEST_DELAY)
-            chapter_id = chapter_ids[sthana_number].get(chapter["chapter_number"])
+            chapter_id = chapter_ids[sthana_number].get((chapter["chapter_number"], ours.get("pada")))
             if chapter_id is None:
                 print(f"  {label}: not listed on NIIMH")
                 continue
@@ -172,7 +183,6 @@ def main() -> int:
             print(f"  {label}: could not list verses ({error})")
             continue
 
-        ours = rng.choice(with_sanskrit)
         # NIIMH splits a chapter into adhikaranas; take those covering our verses.
         overlapping = [
             value for value, start, end in adhikaranas

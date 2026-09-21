@@ -36,7 +36,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from charaka_scraper.constants import STHANA_NUMBER, slug  # noqa: E402
 from verify_sanskrit_niimh import (  # noqa: E402
-    ADHIKARANA_RE, BASE, SELECT_RE, SLOKA_DIV_RE, USER_AGENT, normalize, to_devanagari,
+    ADHIKARANA_RE, BASE, CHAPTER_OPTION_RE, SELECT_RE, SLOKA_DIV_RE, USER_AGENT, normalize, to_devanagari,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -46,8 +46,6 @@ REPORTS = ROOT / "data" / "reports"
 CACHE = Path(__file__).resolve().parent / ".scrapy" / "niimh_cache"
 REQUEST_DELAY = 2.0
 
-# "1/3. rasAyanAdhyAyaH - karapracitIyo rasAyanapAdaH" (a quarter) or "5. ..."
-CHAPTER_OPTION_RE = re.compile(r'<option[^>]*trans="(\d+)(?:/(\d+))?\.\s*[^"]*"[^>]*value="(\d+)"')
 VERSE_END_RE = re.compile(r"॥\s*([०-९]+)\s*॥")
 DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 ANCHOR_MATCH = 0.85  # share of a NIIMH anchor verse found in CarakaOnline's Sanskrit
@@ -214,7 +212,8 @@ def main() -> int:
                 guessed[(*key, shloka.get("pada"))].append(shloka)
 
     ids: dict[int, dict] = {}
-    report = {"filled": [], "skipped": [], "numbers_settled": [], "numbers_unsettled": []}
+    report = {"filled": [], "skipped": [], "numbers_settled": [], "numbers_unsettled": [],
+              "beyond_chapter_end": []}
     written = defaultdict(list)
 
     # Two passes: settle guessed numbers first, since a corrected number can
@@ -224,8 +223,54 @@ def main() -> int:
         keys = set(guessed) if settle else set(gaps)
         _pass(settle, keys, gaps, guessed, carakaonline, ids, report, written)
 
+    flagged = _flag_beyond_chapter_end(wisdomlib, carakaonline, ids, report)
     _write(written, carakaonline, report)
+    for key in flagged:
+        chapter = wisdomlib[key]
+        (RAW / "wisdomlib" / f"{slug(*key)}.json").write_text(
+            json.dumps(chapter, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return 0
+
+
+def _flag_beyond_chapter_end(wisdomlib, carakaonline, ids, report) -> set:
+    """Flag WisdomLib verses numbered past the chapter's last verse on NIIMH.
+
+    Kalpasthana 12 ends at verse 107 on NIIMH, yet WisdomLib has a "108" (from
+    its typo "108-107"); Indriyasthana 1 ends at 26, WisdomLib's summary is
+    "27". Such a number cannot be right as it stands, so the verse goes to
+    manual review. NIIMH is asked only about chapters where WisdomLib runs
+    past CarakaOnline's last verse, which normally agrees with NIIMH.
+    """
+    changed = set()
+    for key, chapter in wisdomlib.items():
+        sthana, chapter_number = key
+        by_quarter = defaultdict(list)
+        for verse in chapter["content"]:
+            if _has_number(verse) and not verse.get("is_colophon"):
+                by_quarter[verse.get("pada")].append(verse)
+        for pada, verses in by_quarter.items():
+            co_last = max((s["verse_end"] for s in carakaonline.get(key, {}).get("shlokas", [])
+                           if _has_number(s) and s.get("pada") == pada and not s.get("is_colophon")), default=0)
+            if max(v["verse_end"] for v in verses) <= co_last:
+                continue
+            sthana_number = STHANA_NUMBER[sthana]
+            ids.setdefault(sthana_number, chapter_ids(sthana_number))
+            chapter_id = ids[sthana_number].get((chapter_number, pada))
+            if chapter_id is None:
+                continue
+            niimh_last = max((end for _, _, end in adhikaranas(sthana_number, chapter_id)), default=0)
+            for verse in verses:
+                if niimh_last and verse["verse_end"] > niimh_last and not verse.get("verse_uncertain"):
+                    verse["verse_uncertain"] = True
+                    verse.setdefault("source_label", verse["verse_number"])
+                    verse["label_note"] = (
+                        f"numbered past the end of the chapter: NIIMH's last verse is {niimh_last}"
+                    )
+                    report["beyond_chapter_end"].append(
+                        {"chapter": f"{sthana} {chapter_number}", "verse": verse["verse_number"],
+                         "niimh_last": niimh_last})
+                    changed.add(key)
+    return changed
 
 
 def _pass(settle, keys, gaps, guessed, carakaonline, ids, report, written):
@@ -352,6 +397,8 @@ def _write(written, carakaonline, report):
           f"({len(report['numbers_unsettled'])} not found)")
     for skip in report["skipped"]:
         print(f"  skipped {skip['chapter']} {skip.get('verses', '')}: {skip['reason']}")
+    for flag in report["beyond_chapter_end"]:
+        print(f"  flagged {flag['chapter']} verse {flag['verse']}: NIIMH's chapter ends at {flag['niimh_last']}")
 
 
 if __name__ == "__main__":

@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Apasmara (Seizure disorders)",
   "wiki_page": "Apasmara Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Apasmara_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:20+00:00",
+  "scraped_at": "2026-09-21T11:00:25+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -576,7 +576,7 @@
       "verse_part": null,
       "sanskrit": "यस्यानुबन्धस्त्वागन्तुर्दोषलिङ्गाधिकाकृतिः|\nदृश्येत तस्य कार्यं स्यादागन्तून्मादभेषजम्||५३||",
       "transliteration": "yasyānubandhastvāganturdōṣaliṅgādhikākr̥tiḥ|\ndr̥śyēta tasya kāryaṁ syādāgantūnmādabhēṣajam||53||",
-      "english": "In some patients of epilepsy, exogenous factors are secondarily involved and in such cases signs and symptoms are manifested over and above those of the doshas (endogenous factors). Such patients should be treated on the lines suggested for exogenous types of unmada (insanity) (refer to Chapter 9 of this section, i.e., Unmada Chikitsa)..",
+      "english": "In some patients of epilepsy, exogenous factors are secondarily involved and in such cases signs and symptoms are manifested over and above those of the doshas (endogenous factors). Such patients should be treated on the lines suggested for exogenous types of unmada (insanity) (refer to Chapter 9 of this section, i.e., Unmada Chikitsa).",
       "section": "Treatment of Aagantu apasmara",
       "verse_inferred": false,
       "is_colophon": false,
@@ -687,8 +687,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "68",
-      "verse_start": 68,
+      "shloka_number": "67-68",
+      "verse_start": 67,
       "verse_end": 68,
       "verse_part": null,
       "sanskrit": "तत्र श्लोकौ-\nहेतुं कुर्वन्त्यपस्मारं दोषाः प्रकुपिता यथा|\nसामान्यतः पृथक्त्वाच्च लिङ्गं तेषां च भेषजम्||६७||\nमहागदसमुत्थानं लिङ्गं चोवाच सौषधम्|\nमुनिर्व्याससमासाभ्यामपस्मारचिकित्सिते ||६८||",
@@ -696,6 +696,7 @@
       "english": "Etiological factors of epilepsy;\nthe mode of vitiation of doshas;\nsigns and symptoms in general and of different varieties of epilepsy;\ntreatment of different types of epilepsy; and\netiology, signs and symptoms of mahagada (grave disease). Thus, in this chapter, the sage has described treatment of apasmara, in brief as well as in detail as above said.",
       "section": "Protection of patients and precautionary measures",
       "verse_inferred": false,
+      "range_note": "English marked 68; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -709,7 +710,7 @@
       "english": "Thus, ends the tenth Chapter dealing with the treatment of apasmara in the section on therapeutics of Agnivesha's work as redacted by Charak, and not being available, restored by Dridhabala.",
       "section": "Protection of patients and precautionary measures",
       "verse_inferred": false,
-      "is_colophon": false,
+      "is_colophon": true,
       "is_note": false
     }
   ],

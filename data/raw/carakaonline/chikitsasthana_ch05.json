@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Gulma",
   "wiki_page": "Gulma Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Gulma_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:20+00:00",
+  "scraped_at": "2026-09-21T11:00:25+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -531,23 +531,24 @@
       "is_note": false
     },
     {
-      "shloka_number": "48-1",
-      "verse_start": 48,
+      "shloka_number": "47-48",
+      "verse_start": 47,
       "verse_end": 48,
-      "verse_part": 1,
+      "verse_part": null,
       "sanskrit": "अत ऊर्ध्वं हितं पानं सर्पिषः सविशोधनम्||४७||\nशुद्धस्य तिक्तं सक्षौद्रं प्रयोगे सर्पिरिष्यते|४८|",
       "transliteration": "ata ūrdhvaṁ hitaṁ pānaṁ sarpiṣaḥ saviśōdhanam||47||\nśuddhasya tiktaṁ sakṣaudraṁ prayōgē sarpiriṣyatē|48|",
       "english": "Oral administration of ghee with cleansing of the discharging ulcer with shodhana drugs are beneficial. After the cleansing, medicated ghee prepared with bitter drugs should be given with honey",
       "section": "Management of pus discharging gulma",
       "verse_inferred": false,
+      "range_note": "English marked 48; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "48-2",
+      "shloka_number": "48",
       "verse_start": 48,
       "verse_end": 48,
-      "verse_part": 2,
+      "verse_part": null,
       "sanskrit": "शीतलैर्गुरुभिः स्निग्धैर्गुल्मे जाते कफात्मके||४८||\nअवम्यस्याल्पकायाग्नेः कुर्याल्लङ्घनमादितः|",
       "transliteration": "śītalairgurubhiḥ snigdhairgulmē jātē kaphātmakē||48||\navamyasyālpakāyāgnēḥ kuryāllaṅghanamāditaḥ|",
       "english": "Kapha-gulma if caused by indulgence in cold, heavy and unctuous diet and in those not eligible for vamana, langhana (depletion) therapy should be prescribed in the beginning.",
@@ -687,8 +688,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "61",
-      "verse_start": 61,
+      "shloka_number": "60-61",
+      "verse_start": 60,
       "verse_end": 61,
       "verse_part": null,
       "sanskrit": "लङ्घनोल्लेखनैः स्वेदैः सर्पिःपानैर्विरेचनैः||६०||\nबस्तिभिर्गुटिकाचूर्णक्षारारिष्टगणैरपि|\nश्लैष्मिकः कृतमूलत्वाद्यस्य गुल्मो न शाम्यति||६१||\nतस्य दाहो हृते रक्ते शरलोहादिभिर्हितः|",
@@ -696,6 +697,7 @@
       "english": "If the kapha gulma does not subside by langhana, vamana, swedana, oral administration of medicated ghee, virechana, basti, pills, powder, kshara and arishta due to its firm root in the body, then first bloodletting should be done and then cauterization with such means as arrow head should be done",
       "section": "Daha karma and raktamokshana in kapha gulma",
       "verse_inferred": false,
+      "range_note": "English marked 61; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -1129,8 +1131,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "117",
-      "verse_start": 117,
+      "shloka_number": "115-117",
+      "verse_start": 115,
       "verse_end": 117,
       "verse_part": null,
       "sanskrit": "रोहिणीकटुकानिम्बमधुकत्रिफलात्वचः|\nकर्षांशास्त्रायमाणा च पटोलत्रिवृतोः पले||११५||\nद्वे पले च मसूराणां साध्यमष्टगुणेऽम्भसि|\nशृताच्छेषं घृतसमं सर्पिषश्च चतुष्पलम्||११६||\nपिबेत् सम्मूर्च्छितं तेन गुल्मः शाम्यति पैत्तिकः|\nज्वरस्तृष्णा च शूलं च भ्रमो मूर्च्छाऽरुचिस्तथा||११७||\nइति रोहिण्याद्यं घृतम्",
@@ -1138,6 +1140,7 @@
       "english": "Take 10 gm each of katuka, neem, liquorices, triphala and trayamana; 40 gm each of patola and trivrita; 80 gm of lentil (masura) and add to it 8 times water; boil on low fire till it reduces to 160 ml. Add to it equal quantity of ghee i.e. 160 ml and administer it to the patient orally. It alleviates pitta gulma, fever, thirst, abdominal pain, giddiness, fainting and anorexia. Thus rohinyadi ghrita is described",
       "section": "Rohiṇyadya ghritam",
       "verse_inferred": false,
+      "range_note": "English marked 117; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -1441,8 +1444,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "165",
-      "verse_start": 165,
+      "shloka_number": "164-165",
+      "verse_start": 164,
       "verse_end": 165,
       "verse_part": null,
       "sanskrit": "प्रपुराणानि धान्यानि जाङ्गला मृगपक्षिणः|\nकौलत्थो मुद्गयूषश्च पिप्पल्या नागरस्य च||१६४||\nशुष्कमूलकयूषश्च बिल्वस्य वरुणस्य च|\nचिरबिल्वाङ्कुराणां च यवान्याश्चित्रकस्य च||१६५||",
@@ -1450,6 +1453,7 @@
       "english": "More than one year old grains, meat of wild animals and birds, soup of horse-gram (kulattha) or green gram (mudga), long pepper, dry ginger, dry radish, bilva, varuna, sprouts of chirabilva, yavani and chitraka are beneficial diet articles for the patient of kapha gulma",
       "section": "Pathya for kapha gulma",
       "verse_inferred": false,
+      "range_note": "English marked 165; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

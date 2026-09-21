@@ -8,7 +8,7 @@
   "chapter_title_english": "Longevity",
   "wiki_page": "Deerghanjiviteeya Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Deerghanjiviteeya_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:21+00:00",
+  "scraped_at": "2026-09-21T11:00:26+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -63,8 +63,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "11-15",
-      "verse_start": 11,
+      "shloka_number": "8-15",
+      "verse_start": 8,
       "verse_end": 15,
       "verse_part": null,
       "sanskrit": "अङ्गिरा जमदग्निश्च वसिष्ठः कश्यपो भृगुः|\nआत्रेयो गौतमः साङ्ख्यः पुलस्त्यो नारदोऽसितः||८||\nअगस्त्यो वामदेवश्च मार्कण्डेयाश्वलायनौ|\nपारिक्षिर्भिक्षुरात्रेयो भरद्वाजः कपिञ्ज(ष्ठ)लः||९||\nविश्वामित्राश्मरथ्यौ च भार्गवश्च्यवनोऽभिजित्|\nगार्ग्यः शाण्डिल्यकौण्डिल्यौ(न्यौ)वार्क्षिर्देवलगालवौ||१०||\nसाङ्कृत्यो बैजवापिश्च कुशिको बादरायणः|\nबडिशः शरलोमा च काप्यकात्यायनावुभौ||११||\nकाङ्कायनः कैकशेयो धौम्यो मारीचकाश्यपौ|\nशर्कराक्षो हिरण्याक्षो लोकाक्षः पैङ्गिरेव च||१२||\nशौनकः शाकुनेयश्च मैत्रेयो मैमतायनिः|\nवैखानसा वालखिल्यास्तथा चान्ये महर्षयः||१३||\nब्रह्मज्ञानस्य निधयो द(य)मस्य नियमस्य च|\nतपसस्तेजसा दीप्ता हूयमाना इवाग्नयः||१४||\nसुखोपविष्टास्ते तत्र पुण्यां चक्रुः कथामिमाम्|",
@@ -72,6 +72,7 @@
       "english": "Among them were Angira, Jamadagni, Vashishtha, Kashyapa, Bhrigu, Atreya, [Gautam], Samkhya, Pulastya, Narada, Asita, Agastya, Vamadeva, Markandeya, Ashvalayana, Parikshi, Bhikshu Atreya, [Bharadwaja], Kapinjala, Vishwamitra, Ashmarathya, Bhargava, Chyavana, Abhijit Gargya, Shandilya, Kaundinya (lya), Varkshi, Devala, Galava, Sankrutya, Baijavapi, Kushika, Badarayana, Badisha, Sharaloma, Kapya, Katyayana, Kankayana, Kaikasheya, Dhaumya, Maricha, Kashyapa, Sharkaraksha, Hiranyaksha, Lokaksha, Paingi, Shaunaka, Shakunteya, Maitreya, and Maimatayani, along with the sages of Vaikhanasa and Valakhilya orders and other great sages. They all, sources of spiritual knowledge, (self control) and restraint of mind, illumined with brilliance of penance like fire, having oblations took their seats comfortably and held auspicious deliberations.",
       "section": "List of scholars participated in the conference",
       "verse_inferred": false,
+      "range_note": "English marked 11-15; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -589,7 +590,7 @@
       "verse_part": null,
       "sanskrit": "सर्पिस्तैलं वसा मज्जा स्नेहो दिष्टश्चतुर्विधः ||८६||\nपानाभ्यञ्जनबस्त्यर्थं नस्यार्थं चैव योगतः|",
       "transliteration": "sarpistailaṁ vasā majjā snēhō diṣṭaścaturvidhaḥ ||86||\npānābhyañjanabastyarthaṁ nasyārthaṁ caiva yōgataḥ|",
-      "english": "Ghee, oil, animal-fat and bone-marrow are the four major unctuous substances(mahasneha). These are used after preparing with other drugs for potion, inunction, medicated enema and errhine (nasya) therapy.",
+      "english": "Ghee, oil, animal-fat and bone-marrow are the four major unctuous substances(mahasneha). These are used after preparing with other drugs for potion, inunction, medicated enema and errhine (nasya) therapy",
       "section": "Four major unctuous substances (mahasneha)",
       "verse_inferred": false,
       "is_colophon": false,
@@ -674,13 +675,13 @@
       "is_note": false
     },
     {
-      "shloka_number": "97",
+      "shloka_number": "97-5",
       "verse_start": 97,
       "verse_end": 97,
-      "verse_part": null,
+      "verse_part": 5,
       "sanskrit": "दीपनीयं विषघ्नं च क्रिमिघ्नं चोपदिश्यते||९७||\nपाण्डुरोगोपसृष्टानामुत्तमं शर्म चोच्यते|",
       "transliteration": "dīpanīyaṁ viṣaghnaṁ ca krimighnaṁ cōpadiśyatē||97||\npāṇḍurōgōpasr̥ṣṭānāmuttamaṁ śarma cōcyatē|",
-      "english": "Urines have been prescribed as digestive stimulants, antidotes to poison and as vermicides. They are excellent for the treatment of persons suffering from pandu (anemia). [97.5]",
+      "english": "Urines have been prescribed as digestive stimulants, antidotes to poison and as vermicides. They are excellent for the treatment of persons suffering from pandu (anemia).",
       "section": "Internal uses of urine",
       "verse_inferred": false,
       "is_colophon": false,
@@ -726,13 +727,13 @@
       "is_note": false
     },
     {
-      "shloka_number": "102",
+      "shloka_number": "102-5",
       "verse_start": 102,
       "verse_end": 102,
-      "verse_part": null,
+      "verse_part": 5,
       "sanskrit": "अर्शःशोफोदरघ्नं तु सक्षारं माहिषं सरम्|\nहास्तिकं लवणं मूत्रं हितं तु क्रिमिकुष्ठिनाम्||१०२||\nप्रशस्तं बद्धविण्मूत्रविषश्लेष्मामयार्शसाम्|",
       "transliteration": "arśaḥśōphōdaraghnaṁ tu sakṣāraṁ māhiṣaṁ saram|\nhāstikaṁ lavaṇaṁ mūtraṁ hitaṁ tu krimikuṣṭhinām||102||\npraśastaṁ baddhaviṇmūtraviṣaślēṣmāmayārśasām|",
-      "english": "The urine of buffalo provides relief in piles, edema and disorders leading to general enlargement of abdomen (udara). The urine of she-elephant is salty and provides relief in worms and dermatoses (kushtha). It is also useful in the treatment of retention of feces and urine, poisoning, kapha disorders and piles. [102.5]",
+      "english": "The urine of buffalo provides relief in piles, edema and disorders leading to general enlargement of abdomen (udara). The urine of she-elephant is salty and provides relief in worms and dermatoses (kushtha). It is also useful in the treatment of retention of feces and urine, poisoning, kapha disorders and piles.",
       "section": "Properties of urine of buffalo and elephant",
       "verse_inferred": false,
       "is_colophon": false,
@@ -758,7 +759,7 @@
       "verse_part": null,
       "sanskrit": "वाजिनां तिक्तकटुकं कुष्ठव्रणविषापहम्|\nखरमूत्रमपस्मारोन्मादग्रहविनाशनम्||१०४||\nइतीहोक्तानि मूत्राणि यथासामर्थ्ययोगतः|१०५|",
       "transliteration": "vājināṁ tiktakaṭukaṁ kuṣṭhavraṇaviṣāpaham|\nkharamūtramapasmārōnmādagrahavināśanam||104||\nitīhōktāni mūtrāṇi yathāsāmarthyayōgataḥ|105|",
-      "english": "Urine of mare is bitter and pungent in taste and provides relief in dermatoses (kushtha), wounds and poisoning.\nUrine of she-donkey provides relief in epilepsy, major psychosis and severe chronic psychosomatic diseases (graha) of children.\nThus described were the medicinal properties and action of eight types of urine..",
+      "english": "Urine of mare is bitter and pungent in taste and provides relief in dermatoses (kushtha), wounds and poisoning.\nUrine of she-donkey provides relief in epilepsy, major psychosis and severe chronic psychosomatic diseases (graha) of children.\nThus described were the medicinal properties and action of eight types of urine.",
       "section": "Properties of urine of mare and she-donkey",
       "verse_inferred": false,
       "is_colophon": false,
@@ -999,8 +1000,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "130",
-      "verse_start": 130,
+      "shloka_number": "129-130",
+      "verse_start": 129,
       "verse_end": 130,
       "verse_part": null,
       "sanskrit": "दुःखिताय शयानाय श्रद्दधानाय रोगिणे|\nयो भेषजमविज्ञाय प्राज्ञमानी प्रयच्छति||१२९||\nत्यक्तधर्मस्य पापस्य मृत्युभूतस्य दुर्मतेः|\nनरो नरकपाती स्यात्तस्य सम्भाषणादपि||१३०||",
@@ -1008,6 +1009,7 @@
       "english": "The vainglorious and charlatan person, the quack, if administers medicines to the ailing bed-ridden patient who has implicit faith in him, such a quack is considered one who totally evades his duty, sinful, wicked and death incarnate. Even just by conversing with such quack may lead a person to hell.",
       "section": "Denouncing of quacks",
       "verse_inferred": false,
+      "range_note": "English marked 130; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -1135,7 +1137,7 @@
       "verse_part": null,
       "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते सूत्रस्थाने दीर्घञ्जीवितीयो नाम प्रथमोऽध्यायः||१||",
       "transliteration": "ityagnivēśakr̥tē tantrē carakapratisaṁskr̥tē sūtrasthānē dīrghañjīvitīyō nāma prathamō'dhyāyaḥ||1||",
-      "english": "Thus the first chapter entitled 'The Quest for Longevity' of the section of Sutra Sthana (general principles) of the treatise compiled by Agnivesha and revised by Charak is completed (1).",
+      "english": "Thus the first chapter entitled 'The Quest for Longevity' of the section of Sutra Sthana (general principles) of the treatise compiled by Agnivesha and revised by Charak is completed",
       "section": "Summary",
       "verse_inferred": false,
       "is_colophon": true,
@@ -1143,5 +1145,5 @@
     }
   ],
   "total_shlokas": 87,
-  "word_count": 3556
+  "word_count": 3553
 }

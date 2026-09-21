@@ -8,7 +8,7 @@
   "chapter_title_english": "Oleation therapies",
   "wiki_page": "Sneha Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Sneha_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:21+00:00",
+  "scraped_at": "2026-09-21T11:00:26+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -89,8 +89,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "17",
-      "verse_start": 17,
+      "shloka_number": "14-17",
+      "verse_start": 14,
       "verse_end": 17,
       "verse_part": null,
       "sanskrit": "घृतं पित्तानिलहरं रसशुक्रौजसां हितम्|\nनिर्वापणं मृदुकरं स्वरवर्णप्रसादनम्||१४||\nमारुतघ्नं न च श्लेष्मवर्धनं बलवर्धनम्|\nत्वच्यमुष्णं स्थिरकरं तैलं योनिविशोधनम्||१५||\nविद्धभग्नाहतभ्रष्टयोनिकर्णशिरोरुजि|\nपौरुषोपचये स्नेहे व्यायामे चेष्यते वसा||१६||\nबलशुक्ररसश्लेष्ममेदोमज्जविवर्धनः|\nमज्जा विशेषतोऽस्थ्नां च बलकृत् स्नेहने हितः||१७||",
@@ -98,6 +98,7 @@
       "english": "Ghrita alleviates pitta and vata, and is beneficial for rasa, shukra and ojas. Provides relief from burning sensation, softens the tissues, improves voice and complexion.\nSesame oil alleviates vitiated vata, does not aggravate kapha (rather, it improves strength). It is very beneficial for the skin, ushna virya, increases stability, and purifies or cleanses the vagina/ uterus.\nVasa (muscle fat) is useful in healing punctured wounds, fractures, accidental trauma, prolapsed vagina, pain in ear and head, enhancing virility, oleation and for those doing physical exertion.\nMajja (bone marrow) improves strength, semen, rasa, kapha, meda and majja. It especially strengthens bones and useful for oleation.",
       "section": "Benefits of lipids",
       "verse_inferred": false,
+      "range_note": "English marked 17; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

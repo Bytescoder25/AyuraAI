@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of two types of Vrana (ulcers)",
   "wiki_page": "Dwivraniya Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Dwivraniya_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:19+00:00",
+  "scraped_at": "2026-09-21T11:00:24+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -466,8 +466,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "110-112",
-      "verse_start": 110,
+      "shloka_number": "107-112",
+      "verse_start": 107,
       "verse_end": 112,
       "verse_part": null,
       "sanskrit": "रोगदोषबलापेक्षी मात्राकालाग्निकोविदः |\nशस्त्रकर्माग्निकृत्येषु क्षारमप्यवचारयेत् ||१०७||\nकठिनत्वं व्रणा यान्ति गन्धैः सारैश्च धूपिताः |\nसर्पिर्मज्जवसाधूपैः शैथिल्यं यान्ति हि व्रणाः ||१०८||\nरुजः स्रावाश्च गन्धाश्च कृमयश्च व्रणाश्रिताः |\nशैथिल्यं मार्दवं चापि धूपनेनोपशाम्यति ||१०९||\nलोध्रन्यग्रोधशुङ्गानि खदिरस्त्रिफला घृतम् |\nप्रलेपो व्रणशैथिल्यसौकुमार्यप्रसाधनः ||११०||\nसरुजः कठिनाः स्तब्धा निरास्रावाश्च ये व्रणाः |\nयवचूर्णैः ससर्पिष्कैर्बहुशस्तान् प्रलेपयेत् ||१११||\nमुद्गषष्टिकशालीनां पायसैर्वा यथाक्रमम् |\nसघृतैर्जीवनीयैर्वा तर्पयेत्तानभीक्ष्णशः ||११२||",
@@ -475,6 +475,7 @@
       "english": "The physician conversant with dose, time and agni (heat) may apply alkali in cases amenable to surgical treatment and cauterization according to severity of disease and morbidity. Wounds attain hardness by being fumigated with aromatic substances and heartwood. The wounds get softened if fumigated with ghrita, marrow or muscle-fat. Through fumigation pain, discharges, odors, maggots, hardness and softness of wounds are removed. Lodhra, leaf-buds of nyagrodha, khadira, triphala and ghrita - this combination used as paste provides looseness and softness in wounds. The wounds which are painful, hard, stiff and without discharge should be pasted frequently with barley powder mixed with ghrita. Wounds may be saturated by applying frequently the paste of payasa (cereals cooked with milk) made of mudga, shashtika and shali rice or jivaniya drugs mixed with ghrita.",
       "section": "Kshara karma (application of alkali) and dhupana(fumigation)",
       "verse_inferred": false,
+      "range_note": "English marked 110-112; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

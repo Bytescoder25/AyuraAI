@@ -8,7 +8,7 @@
   "chapter_title_english": "Diagnosis and etiopathogenesis of Bleeding Disorders",
   "wiki_page": "Raktapitta Nidana Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Raktapitta_Nidana_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:20+00:00",
+  "scraped_at": "2026-09-21T11:00:26+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -167,15 +167,16 @@
       "is_note": false
     },
     {
-      "shloka_number": "18-20",
+      "shloka_number": "18-21",
       "verse_start": 18,
-      "verse_end": 20,
+      "verse_end": 21,
       "verse_part": null,
       "sanskrit": "रक्तपित्तं तु यन्मार्गौ द्वावपि प्रतिपद्यते|\nअसाध्यमिति तज्ज्ञेयं पूर्वोक्तादेव कारणात्||१८||\nनहि संशोधनं किञ्चिदस्त्यस्य प्रतिमार्गगम्|\nप्रतिमार्गं च हरणं रक्तपित्ते विधीयते||१९||\nएवमेवोपशमनं सर्वशो नास्य विद्यते|\nसंसृष्टेषु च दोषेषु सर्वजिच्छमनं मतम् ||२०||\nइत्युक्तं त्रिविधोदर्कं रक्तं मार्गविशेषतः||२१||",
       "transliteration": "raktapittaṁ tu yanmārgau dvāvapi pratipadyatē|\nasādhyamiti tajjñēyaṁ pūrvōktādēva kāraṇāt||18||\nnahi saṁśōdhanaṁ kiñcidastyasya pratimārgagam|\npratimārgaṁ ca haraṇaṁ raktapittē vidhīyatē||19||\nēvamēvōpaśamanaṁ sarvaśō nāsya vidyatē|\nsaṁsr̥ṣṭēṣu ca dōṣēṣu sarvajicchamanaṁ matam ||20||\nityuktaṁ trividhōdarkaṁ raktaṁ mārgaviśēṣataḥ|21|",
       "english": "In cases where blood comes out from both the routes, raktapitta is incurable because no effective evacuative measure is applicable. In raktapitta, elimination of dosha from the opposite route is recommended. Thus, the three types (on the basis of the routes of bleeding) of raktapitta progression (udarka) have been described.",
       "section": "Poor prognosis in severe bleeding",
       "verse_inferred": false,
+      "range_note": "English marked 18-20; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

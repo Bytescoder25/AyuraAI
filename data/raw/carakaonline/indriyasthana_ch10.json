@@ -8,7 +8,7 @@
   "chapter_title_english": "Signs of instant death and incurable complications of several diseases",
   "wiki_page": "Sadyomaraneeyam Indriyam Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Sadyomaraneeyam_Indriyam_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:20+00:00",
+  "scraped_at": "2026-09-21T11:00:25+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -54,9 +54,22 @@
       "verse_start": 5,
       "verse_end": 5,
       "verse_part": null,
-      "sanskrit": "पिण्डिके शिथिलीकृत्य जिह्मीकृत्य च नासिकाम्|\nवायुः शरीरे विचरन् सद्यो मुष्णाति जीवितम्||५||\nभ्रुवौ यस्य च्युते स्थानादन्तर्दाहश्च दारुणः|\nतस्य हिक्काकरो रोगः सद्यो मुष्णाति जीवितम्||६||",
-      "transliteration": "piṇḍikē śithilīkr̥tya jihmīkr̥tya ca nāsikām|\nvāyuḥ śarīrē vicaran sadyō muṣṇāti jīvitam||5||\nbhruvau yasya cyutē sthānādantardāhaśca dāruṇaḥ|\ntasya hikkākarō rōgaḥ sadyō muṣṇāti jīvitam||6||",
+      "sanskrit": "पिण्डिके शिथिलीकृत्य जिह्मीकृत्य च नासिकाम्|\nवायुः शरीरे विचरन् सद्यो मुष्णाति जीवितम्||५||",
+      "transliteration": "piṇḍikē śithilīkr̥tya jihmīkr̥tya ca nāsikām|\nvāyuḥ śarīrē vicaran sadyō muṣṇāti jīvitam||5||",
       "english": "If patient develops laxity in the calf muscles and irregularity in the structure of the nose due to the movement of abnormal vata all over the body, then he instantly dies.",
+      "section": "List of signs of instantaneous death",
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
+    },
+    {
+      "shloka_number": "6",
+      "verse_start": 6,
+      "verse_end": 6,
+      "verse_part": null,
+      "sanskrit": "भ्रुवौ यस्य च्युते स्थानादन्तर्दाहश्च दारुणः|\nतस्य हिक्काकरो रोगः सद्यो मुष्णाति जीवितम्||६||",
+      "transliteration": "bhruvau yasya cyutē sthānādantardāhaśca dāruṇaḥ|\ntasya hikkākarō rōgaḥ sadyō muṣṇāti jīvitam||6||",
+      "english": "If the eye brows of patient are dislocated (drooped) and severe burning sensation in the body develops, and patient suffers from hiccup, he instantly dies.",
       "section": "List of signs of instantaneous death",
       "verse_inferred": false,
       "is_colophon": false,
@@ -69,7 +82,7 @@
       "verse_part": null,
       "sanskrit": "क्षीणशोणितमांसस्य वायुरूर्ध्वगतिश्चरन्|\nउभे मन्ये समे यस्य सद्यो मुष्णाति जीवितम्||७||",
       "transliteration": "kṣīṇaśōṇitamāṁsasya vāyurūrdhvagatiścaran|\nubhē manyē samē yasya sadyō muṣṇāti jīvitam||7||",
-      "english": "If the eye brows of patient are dislocated (drooped) and severe burning sensation in the body develops, and patient suffers from hiccup, he instantly dies..\nDiminution of blood and flesh in a patient, who is suffering from distension of both the manya (carotid regions of the neck) by the abnormal vata moving upwards leads to death.",
+      "english": "Diminution of blood and flesh in a patient, who is suffering from distension of both the manya (carotid regions of the neck) by the abnormal vata moving upwards leads to death.",
       "section": "List of signs of instantaneous death",
       "verse_inferred": false,
       "is_colophon": false,
@@ -258,6 +271,6 @@
       "is_note": false
     }
   ],
-  "total_shlokas": 19,
+  "total_shlokas": 20,
   "word_count": 487
 }

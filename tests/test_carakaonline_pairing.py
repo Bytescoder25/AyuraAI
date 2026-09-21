@@ -256,10 +256,20 @@ def test_closing_line_is_marked_but_similar_verse_is_not():
 def test_one_verse_split_over_two_blocks_becomes_two_parts():
     # Chikitsasthana 5, verse 48: "…|४८|" then "…||४८||", each marked "[48]".
     shlokas = extract(
-        block("अत ऊर्ध्वं हितं पानं||४७||", "शुद्धस्य तिक्तं सक्षौद्रं|४८|") + "<p>Ghee is beneficial. [48]</p>"
+        block("शुद्धस्य तिक्तं सक्षौद्रं|४८|") + "<p>Ghee is beneficial. [48]</p>"
         + block("शीतलैर्गुरुभिः स्निग्धैर्||४८||") + "<p>Kapha gulma. [48]</p>"
     )
     assert [(s["verse_start"], s["verse_part"]) for s in shlokas] == [(48, 1), (48, 2)]
+
+
+def test_first_half_block_that_also_holds_the_previous_verse_is_widened():
+    # The same split, when the first block also carries all of verse 47: it
+    # holds 47 and half of 48, so it is 47-48, and the second half stays 48.
+    shlokas = extract(
+        block("अत ऊर्ध्वं हितं पानं||४७||", "शुद्धस्य तिक्तं सक्षौद्रं|४८|") + "<p>Ghee is beneficial. [48]</p>"
+        + block("शीतलैर्गुरुभिः स्निग्धैर्||४८||") + "<p>Kapha gulma. [48]</p>"
+    )
+    assert [(s["verse_start"], s["verse_end"]) for s in shlokas] == [(47, 48), (48, 48)]
 
 
 def test_translation_continued_without_sanskrit_is_joined():
@@ -304,3 +314,38 @@ def test_note_without_sanskrit_is_marked():
     )
     notes = [s for s in shlokas if s["is_note"]]
     assert len(notes) == 1 and notes[0]["verse_start"] == 6
+
+
+def test_decimal_markers_are_parts_of_a_verse():
+    # Nidanasthana 1: "[12.1]" ... "[12.2]".
+    shlokas = extract(
+        block("सङ्ख्या तावद्यथा|१२|") + "<p>Sankhya type of classification. [12.1].</p>"
+        + block("प्राधान्यं पुनर्दोषाणां|१२|") + "<p>Pradhanya indicates dominance. [12.2]</p>"
+    )
+    assert [(s["verse_start"], s["verse_part"]) for s in shlokas] == [(12, 1), (12, 2)]
+    assert not any(s["verse_inferred"] for s in shlokas)
+
+
+def test_footnote_nested_in_the_verse_marker():
+    # Indriyasthana 1: "... section). [7[2]]" is verse 7 carrying footnote 2.
+    shlokas = extract(block("लक्ष्यनिमित्ता|७|") + "<p>Based on etiological factors. [7[2]]</p>")
+    assert shlokas[0]["verse_start"] == 7 and not shlokas[0]["verse_inferred"]
+    assert shlokas[0]["english"] == "Based on etiological factors."
+
+
+def test_range_covers_verse_numbers_printed_in_the_sanskrit():
+    # Chikitsasthana 5: English "[117]", Sanskrit carries 115, 116, 117.
+    shlokas = extract(
+        block("रोहिणीकटुका||११५||", "द्वे पले च मसूराणां||११६||", "पिबेत् सम्मूर्च्छितं||११७||")
+        + "<p>Take one tola each of kurroa... [117]</p>"
+    )
+    assert (shlokas[0]["verse_start"], shlokas[0]["verse_end"]) == (115, 117)
+    assert "range widened" in shlokas[0]["range_note"]
+
+
+def test_translated_closing_line_without_sanskrit_is_a_colophon():
+    shlokas = extract(
+        block("अन्तिमः||६१||") + "<p>Recapitulation. [59-61]</p>"
+        + "<p>Thus, ends the sixth chapter dealing with the treatment of prameha. [6]</p>"
+    )
+    assert shlokas[-1]["is_colophon"] and not shlokas[-1]["sanskrit"]

@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Hikka (Hiccups) and Shwasa (Dyspnea)",
   "wiki_page": "Hikka Shwasa Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Hikka_Shwasa_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:19+00:00",
+  "scraped_at": "2026-09-21T11:00:24+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -141,8 +141,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "35-37",
-      "verse_start": 35,
+      "shloka_number": "34-37",
+      "verse_start": 34,
       "verse_end": 37,
       "verse_part": null,
       "sanskrit": "क्षुद्रवातो यदा कोष्ठाद्व्यायामपरिघट्टितः |\nकण्ठे प्रपद्यते हिक्कां तदा क्षुद्रां करोति सः ||३४||\nअतिदुःखा न सा चोरःशिरोमर्मप्रबाधिनी |\nन चोच्छ्वासान्नपानानां मार्गमावृत्य तिष्ठति ||३५||\nवृद्धिमायस्यतो याति भुक्तमात्रे च मार्दवम् |\nयतः प्रवर्तते पूर्वं तत एव निवर्तते ||३६||\nहृदयं क्लोम कण्ठं च तालुकं च समाश्रिता |\nमृद्वी सा क्षुद्रहिक्केति नृणां साध्या प्रकीर्तिता ||३७||\nइति क्षुद्रहिक्का |",
@@ -150,6 +150,7 @@
       "english": "The vayu gets slightly aggravated in the koshtha (alimentary tract), due to the physical exercises and reaches the throat and produces kshudra hikka. This does not produce much pain and does not afflict the head and vital parts (hridaya marma). In this type of hikka, the doshas do not reside or get lodged in the channels of respiration, food and drinks. This gets aggravated on exertion and subsides on taking food. Hikka gets subsided by itself also. The doshas are situated in cardiac region, kloma, throat and palate. This mild form of hikka is curable and known as kshudra hikka.",
       "section": "Kshudra hikka",
       "verse_inferred": false,
+      "range_note": "English marked 35-37; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

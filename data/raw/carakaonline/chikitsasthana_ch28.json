@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of diseases caused by vata dosha",
   "wiki_page": "Vatavyadhi Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Vatavyadhi_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:19+00:00",
+  "scraped_at": "2026-09-21T11:00:24+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -284,8 +284,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "38",
-      "verse_start": 38,
+      "shloka_number": "37-38",
+      "verse_start": 37,
       "verse_end": 38,
       "verse_part": null,
       "sanskrit": "वातपूर्णदृतिस्पर्शः शोथः सन्धिगतेऽनिले |\nप्रसारणाकुञ्चनयोः प्रवृत्तिश्च सवेदना ||३७||\n(इत्युक्तं स्थानभेदेन वायोर्लक्षणमेव च) |३८|",
@@ -293,6 +293,7 @@
       "english": "When vitiated vata is located in joints, it leads to palpatory feeling of air in joints(crepitus), swelling along with painful flexion and extension.\nThus the symptomatology of vata according to various site are explained.",
       "section": "Sandhigata vata (vitiation in joints)",
       "verse_inferred": false,
+      "range_note": "English marked 38; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -323,8 +324,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "46-48",
-      "verse_start": 46,
+      "shloka_number": "45-48",
+      "verse_start": 45,
       "verse_end": 48,
       "verse_part": null,
       "sanskrit": "...बहिरायाम उच्यते) ||४५||\nपृष्ठमन्याश्रिता बाह्याः शोषयित्वा सिरा बली |\nवायुः कुर्याद्धनुस्तम्भं बहिरायामसञ्ज्ञकम् ||४६||\nचापवन्नाम्यमानस्य पृष्ठतो नीयते शिरः |\nउर उत्क्षिप्यते मन्या स्तब्धा ग्रीवाऽवमृद्यते ||४७||\nदन्तानां दशनं जृम्भा लालास्रावश्च वाग्ग्रहः |\nजातवेगो निहन्त्येष वैकल्यं वा प्रयच्छति ||४८||",
@@ -332,6 +333,7 @@
       "english": "Bahirayama, will now be described. The potently provoked vata, on getting localized in the posterior and lateral of the neck and constricting external vessels, causes bow leg like rigidity of the body which is called as bahirayama (ophisthotonous).\nAs the body being bent like a bow, the head gets retracted almost touching his back and his chest is thrown forward, the sides of the neck become rigid and the neck in total get compressed along with clenching of teeth, salivation and aphasia. The attack may lead to death of the patient or deformity.",
       "section": "Bahirayama(ophisthotonous)",
       "verse_inferred": false,
+      "range_note": "English marked 46-48; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -427,8 +429,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "59-61",
-      "verse_start": 59,
+      "shloka_number": "58-61",
+      "verse_start": 58,
       "verse_end": 61,
       "verse_part": null,
       "sanskrit": "सर्वेष्वेतेषु संसर्गं पित्ताद्यैरुपलक्षयेत् ||५८||\nवायोर्धातुक्षयात् कोपो मार्गस्यावरणेन च (वा) |\nवातपित्तकफा देहे सर्वस्रोतोऽनुसारिणः ||५९||\nवायुरेव हि सूक्ष्मत्वाद्द्वयोस्तत्राप्युदीरणः |\nकुपितस्तौ समुद्धूय तत्र तत्र क्षिपन् गदान् ||६०||\nकरोत्यावृतमार्गत्वाद्रसादींश्चोपशोषयेत् |६१|",
@@ -436,6 +438,7 @@
       "english": "In all these disorders, the association of other dosha like pitta etc. is to be considered.\nThe provocation of vata is either due to dhatukshaya, means diminution of tissue elements and/ or due to avarana means obstruction to its pathway. The vata, pitta and kapha, always circulate through all the body channels. The vata, owing to its subtle characteristics is really the impeller of the other two. When the vata is provoked, it propels the other two dosha and dislodges them about here and there, causing various diseases. Due to avarana (obstruction in its path), it further causes diminution of the body nutrient fluid and other body elements.",
       "section": "Pathological factors",
       "verse_inferred": false,
+      "range_note": "English marked 59-61; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -817,15 +820,16 @@
       "is_note": false
     },
     {
-      "shloka_number": "95",
+      "shloka_number": "95-96",
       "verse_start": 95,
-      "verse_end": 95,
+      "verse_end": 96,
       "verse_part": null,
       "sanskrit": "विरिक्तप्रतिभुक्तस्य पूर्वोक्तां कारयेत् क्रियाम् |\nगर्भे शुष्के तु वातेन बालानां चापि शुष्यताम् ||९५||\nसिताकाश्मर्यमधुकैर्हितमुत्थापने पयः |\nहृदि प्रकुपिते सिद्धमंशुमत्या पयो हितम् ||९६||",
       "transliteration": "viriktapratibhuktasya pUrvoktAM kArayet kriyAm |\ngarbhe shuShke tu vAtena bAlAnAM cApi shuShyatAm ||95||\nśītākAshmaryamadhukairhitamutthApānae payaH |\nhRudi prakupite siddhamaMshumatyA payo hitam ||96||",
       "english": "When vata causes intrauterine growth retardation or new born is emaciated, then milk prepared with sugar, kashmarya and madhuka is beneficial for restoration.",
       "section": "Treatment of vata located in semen and intrauterine growth retardation",
       "verse_inferred": false,
+      "range_note": "English marked 95; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -1220,15 +1224,16 @@
       "is_note": false
     },
     {
-      "shloka_number": "148-154",
+      "shloka_number": "148-156",
       "verse_start": 148,
-      "verse_end": 154,
+      "verse_end": 156,
       "verse_part": null,
       "sanskrit": "जीर्णे तैले च दुग्धेन पेयाकल्पः प्रशस्यते |\nबलाशतं गुडूच्याश्च पादं रास्नाष्टभागिकम् ||१४८||\nजलाढकशते पक्त्वा दशभागस्थिते रसे |\nदधिमस्त्विक्षुनिर्यासशुक्तैस्तैलाढकं समैः ||१४९||\nपचेत् साजपयोऽर्धांशैः कल्कैरेभिः पलोन्मितैः |\nशटीसरलदार्वेलामञ्जिष्ठागुरुचन्दनैः ||१५०||\nपद्मकातिविषामुस्तसूर्पपर्णीहरेणुभिः |\nयष्ट्याह्वसुरसव्याघ्रनखर्षभकजीवकैः ||१५१||\nपलाशरसकस्तूरीनलिकाजातिकोषकैः |\nस्पृक्काकुङ्कुमशैलेयजातीकटुफलाम्बुभिः ||१५२||\nत्वचाकुन्दुरुकर्पूरतुरुष्कश्रीनिवासकैः |\nलवङ्गनखकक्कोलकुष्ठमांसीप्रियङ्गुभिः ||१५३||\nस्थौणेयतगरध्यामवचामदनपल्लवैः |\nसनागकेशरैः सिद्धे क्षिपेच्चात्रावतारिते ||१५४||\nपत्रकल्कं ततः पूतं विधिना तत् प्रयोजयेत् |\nश्वासं कासं ज्वरं हिक्कां छर्दिं गुल्मान् क्षतं क्षयम् ||१५५||\nप्लीहशोषावपस्मारमलक्ष्मीं च प्रणाशयेत् |\nबलातैलमिदं श्रेष्ठं वातव्याधिविनाशनम् ||१५६||",
       "transliteration": "jIrNe taile ca dugdhena peyAkalpaH prashasyate |\nbalAshataM guDUcyAshca pAdaM rāsnāShTabhAgikam ||148||\njalADhakashate paktvA dashabhAgasthite rase |\ndadhimastvikShuniryAsashuktaistailADhakaM samaiH ||149||\npacet sAjapayo~ardhAMshaiH kalkairebhiH palonmitaiH |\nśaṭīsaraladArvelAma~jjiShThAgurucandanaiH ||150||\npadmakAtiviṣāmustasUrpaparNIhareNubhiH |\nyaShTyAhvasurasavyAghranakharShabhakajIvakaiH ||151||\npalAsharasakastUrInalikAjAtikoShakaiH |\nspRukkAku~gkumashaileyajAtIkaTuphalAmbubhiH ||152||\ntvacAkundurukarpUraturuShkashrInivAsakaiH |\nlava~gganakhakakkōlakuṣṭhamAMsIpriya~ggubhiH ||153||\nsthauNeyatagaradhyAmavacAmadanapallavaiH |\nsanAgakesharaiH siddhe kShipeccAtrAvātarite ||154||\npatrakalkaM tataH pUtaM vidhinA tat prayojayet |\nshvAsaM kAsaM jvaraM hikkAM chardiM gulmAn kShataM kṣayam ||155||\nplIhashoShAvapasmAramalakShmIM ca prānāśayet |\nbalAtailamidaM shreShThaM Vātavyādhivināśanam ||156||",
       "english": "Take 400 tolas (4.8 kg) of bala, fourth part of guduchi and one eighth quantity of rasna and cook in 1 adhaka (307.2 l) of water till it is reduced to one tenth of the quantity. Prepare 256 tolas (3.072 l) of oil with this decoction adding equal quantities of whey, sugarcane juice and vinegar along with half the quantity of goat's milk and the paste of four tolas (48 gm) of the leaves of each of the following drugs:- shathi, sarala, darvi, ela, manjishtha, agaru, chandana, padmaka, ativisha, musta, surpaparni, harenu, yashthimadhu, surasa, vyaghranakha, rshabhaka, jeevakaih, juice of palasha, kastūrī, nalika, buds of jasmine, sprrikka, kunkuma, shaileya, jati phala, kathuphala, ambu, tvak, kunduru, karpura, aturushka, shrinivasa, lavanga, nakha, kakkoli, kushtha, mamsi, priyangu, sthauneya, tagara, dhyama, vacha, leaves of madana and nagakesar. This should then be strained and the paste of fragrant drugs are added to it and administered duly. This excellent bala oil is curative of vata disorders in general. It can be used in dyspnea, cough, fever, hiccup, vomiting, gulma, pectoral lesions, cachexia, splenic disorders, emaciation, epilepsy and lack of lustre.",
       "section": "Sahachara taila and baladi taila",
       "verse_inferred": false,
+      "range_note": "English marked 148-154; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -1285,21 +1290,22 @@
       "is_note": false
     },
     {
-      "shloka_number": "172-173",
+      "shloka_number": "172-174",
       "verse_start": 172,
-      "verse_end": 173,
+      "verse_end": 174,
       "verse_part": null,
       "sanskrit": "रास्नाशिरीषयष्ट्याह्वशुण्ठीसहचरामृताः ||१७२||\nस्योनाकदारुशम्पाकहयगन्धात्रिकण्टकाः |\nएषां दशपलान् भागान् कषायमुपकल्पयेत् ||१७३||\nततस्तेन कषायेण सर्वगन्धैश्च कार्षिकैः |\nदध्यारनालमाषाम्बुमूलकेक्षुरसैः शुभैः ||१७४||",
       "transliteration": "gaNairvātaharaistasmAcchatasho~athaM sahasrashaH |\nrāsnāśirīṣayaṣṭyāhvaśuṇṭhīsahacarāmr̥tāḥ||172||\nsyōnākadāruśampākahayagandhātrikaṇṭakāḥ|\nēṣāṁ daśapalān bhāgān kaṣāyamupakalpayēt||173||\ntatastēna kaṣāyēṇa sarvagandhaiśca kārṣikaiḥ|\ndadhyāranālamāṣāmbumūlakēkṣurasaiḥ śubhaiḥ||174||",
       "english": "Prepare a decoction by taking 40 tolas (48 gm) of each of rasna, shirisha, liquorice, dry ginger, sahachara, guduchi, syonaka, devadaru, shampaka, ashvagandha and gokshura. Then oil is prepared by taking 64 tolas (768 ml) of sesame oil and cooking it in the above said decoction along with 64 tolas (768 ml) each of curds, aranala, decoction of black gram, juices of good quality of radish, and sugar cane, adding one tola (12 gm) of the paste of each of the gandhavarga drugs.\nThis mūlaka oil is curative of splenic disorders, retention of urine, dyspnoea, cough and other vata disorders. It is also promotive of complexion, life and vitality. Thus mūlaka taila is explained.",
       "section": "Mulaka taila",
       "verse_inferred": false,
+      "range_note": "English marked 172-173; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "176-180",
-      "verse_start": 176,
+      "shloka_number": "175-180",
+      "verse_start": 175,
       "verse_end": 180,
       "verse_part": null,
       "sanskrit": "पृथक् प्रस्थोन्मितैः सार्धं तैलप्रस्थं विपाचयेत् |\nप्लीहमूत्रग्रहश्वासकासमारुतरोगनुत् ||१७५||\nएतन्मूलकतैलाख्यं वर्णायुर्बलवर्धनम् |\nइति मूलकतैलम् |\nयवकोलकुलत्थानां मत्स्यानां शिग्रुबिल्वयोः |\nरसेन मूलकानां च तैलं दधिपयोन्वितम् ||१७६||\nसाधयित्वा भिषग्दद्यात् सर्ववातामयापहम् |\nलशुनस्वरसे सिद्धं तैलमेभिश्च वातनुत् ||१७७||\nतैलान्येतान्यृतुस्नातामङ्गनां पाययेत च |\nपीत्वाऽन्यतममेषां हि वन्ध्याऽपि जनयेत् सुतम् ||१७८||\nयच्च शीतज्वरे तैलमगुर्वाद्यमुदाहृतम् |\nअनेकशतशस्तच्च सिद्धं स्याद्वातरोगनुत् ||१७९||\nवक्ष्यन्ते यानि तैलानि वातशोणितकेऽपि च |\nतानि चानिलशान्त्यर्थं सिद्धिकामः प्रयोजयेत् ||१८०||",
@@ -1307,6 +1313,7 @@
       "english": "Medicated oil is prepared by taking sesame oil and cooking it in the decoction of barley, kola, horse gram, fish, drumstick, bael, radish, curds and milk. This is curative of all vata disorders. The medicated oil prepared in the expressed juice of garlic and the drugs mentioned above, is curative of vata roga. These different oils may be given as potion to a woman who has just taken her purificatory bath on the cessation of menses. By taking any of this medicated oil as pana, even a sterile woman will become fertile.\nThe agurvadya oil, which has been described in the treatment of shita jwara, if processed again many hundred times, becomes curative of vata disorders. And the medicated oils, which will be described in the therapeutics of rheumatic conditions, may be prescribed for the alleviation of vāta disorders, by the physician desirous of success in treatment.",
       "section": "Mulaka taila",
       "verse_inferred": false,
+      "range_note": "English marked 176-180; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

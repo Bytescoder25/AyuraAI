@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Visha (various types of poisoning)",
   "wiki_page": "Visha Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Visha_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:19+00:00",
+  "scraped_at": "2026-09-21T11:00:24+00:00",
   "shlokas": [
     {
       "shloka_number": "1-3",
@@ -817,8 +817,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "146",
-      "verse_start": 146,
+      "shloka_number": "145-146",
+      "verse_start": 145,
       "verse_end": 146,
       "verse_part": null,
       "sanskrit": "सर्वासामेव तासां च दंशे लक्षणमुच्यते ||१४५||\nशोफः श्वेतासिता रक्ताः पीता वा पिडका ज्वरः |\nप्राणान्तिको भवेच्छ्वासो दाहहिक्काशिरोग्रहाः ||१४६||",
@@ -826,6 +826,7 @@
       "english": "In general the following are the signs and symptoms of spider bite-swelling, boils, white-black-red or yellow, fever, terrible dyspnea, burning sensation, hiccups and stiffness in head.",
       "section": "General features",
       "verse_inferred": false,
+      "range_note": "English marked 146; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -1246,8 +1247,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "178-179",
-      "verse_start": 178,
+      "shloka_number": "177-179",
+      "verse_start": 177,
       "verse_end": 179,
       "verse_part": null,
       "sanskrit": "कण्डूनिस्तोदवैवर्ण्यसुप्तिक्लेदोपशोषणम् |\nविदाहरागरुक्पाकाः शोफो ग्रन्थिनिकुञ्चनम् ||१७७||\nदंशावदरणं स्फोटाः कर्णिका मण्डलानि च |\nज्वरश्च सविषे लिङ्गं विपरीतं तु निर्विषे ||१७८||",
@@ -1255,6 +1256,7 @@
       "english": "Itching, piercing pain, discoloration, numbness, moistening, drying heat, redness, pain, suppuration, swelling, formation of cysts, shriveling, tearing down of flesh, boils, growths, rashes and fever- these are the signs and symptoms of the poisonous bites. The contrary ones are found in the non poisonous one.",
       "section": "Features of dog bite",
       "verse_inferred": false,
+      "range_note": "English marked 178-179; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

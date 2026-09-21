@@ -42,6 +42,27 @@ UNLISTED_CHAPTERS = [
 ]
 
 
+def _continues_a_list(label: str, body: str, previous: str) -> bool:
+    """Is a paragraph opening "31 ..." item 31 of a numbered list, not verse 31?
+
+    Sutrasthana 20 lists forty Pitta disorders inside verse 14, and a paragraph
+    of that list opens "31 Metallic taste, 32 Fetor Oris, 33 polydypsia ...".
+    It is a list item when the next two numbers follow closely in its own text
+    and the paragraph before ends the list so far (with n-1, or with ":-" when
+    the list starts at 1).
+    """
+    if not label.isdigit():
+        return False
+    n = int(label)
+    head = body[:200]
+    following = [re.search(rf"(?<!\d){k}\s*[.,]?\s+[A-Za-z]", head) for k in (n + 1, n + 2)]
+    if not all(following) or not following[0].start() < following[1].start() < following[0].start() + 120:
+        return False
+    if n == 1:
+        return previous.rstrip().endswith((":", ":-", "-"))
+    return bool(re.search(rf"(?<!\d){n - 1}\s*[.,]?\s+[A-Za-z]", previous[-300:]))
+
+
 class WisdomLibSpider(scrapy.Spider):
     name = "wisdomlib"
     output_dir = "wisdomlib"
@@ -142,6 +163,8 @@ class WisdomLibSpider(scrapy.Spider):
                 continue
 
             marker = VERSE_MARKER_RE.match(text) or VERSE_OPENER_RE.match(text)
+            if marker and verses and _continues_a_list(marker.group(1), text[marker.end():], verses[-1]["text"]):
+                marker = None  # "31 Metallic taste, 32 Fetor Oris, ..." is list item 31, not verse 31
             if marker:
                 verses.append(
                     {

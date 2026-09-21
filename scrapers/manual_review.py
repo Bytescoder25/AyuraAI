@@ -32,6 +32,9 @@ INSTRUCTIONS = [
     "missing_sanskrit: paste the Devanagari into 'sanskrit' (NIIMH e-Caraka is a good source), "
     "or set 'not_available' to true if no edition has it.",
     "missing_english: paste a translation into 'english', or set 'not_available' to true.",
+    "sanskrit_gap: WisdomLib translates these verses but no source has their Sanskrit (the "
+    "editions number this stretch differently). Paste the Devanagari into 'sanskrit' and the "
+    "verse numbers it covers into 'verse_start'/'verse_end', or set 'not_available' to true.",
     "Your answers are kept when this file is rebuilt, and 'apply' can be re-run after any crawl.",
 ]
 
@@ -80,12 +83,24 @@ def build() -> int:
                 f"(word overlap {decision['score']}, lead {decision['margin']}) — too weak to use"
             )
 
-    # Verses whose Sanskrit NIIMH supplied (fill_from_niimh.py) need no review.
+    # Verses whose Sanskrit NIIMH supplied (fill_from_niimh.py), or that were
+    # supplied by hand earlier, need no review.
     from_niimh = set()
-    for path in sorted((RAW / "niimh").glob("*.json")):
-        record = json.loads(path.read_text(encoding="utf-8"))
-        for verse in record["verses"]:
-            from_niimh.add((record["sthana"], record["chapter_number"], verse.get("pada"), verse["verse"]))
+    for folder in ("niimh", "manual"):
+        for path in sorted((RAW / folder).glob("*.json")):
+            record = json.loads(path.read_text(encoding="utf-8"))
+            for verse in record["verses"]:
+                for n in range(verse["verse"], verse.get("verse_end", verse["verse"]) + 1):
+                    from_niimh.add((record["sthana"], record["chapter_number"], verse.get("pada"), n))
+
+    # Every verse number that has Sanskrit somewhere, per chapter and quarter.
+    has_sanskrit = set(from_niimh)
+    for path in sorted((RAW / "carakaonline").glob("*.json")):
+        chapter = json.loads(path.read_text(encoding="utf-8"))
+        for shloka in chapter["shlokas"]:
+            if shloka["sanskrit"].strip() and isinstance(shloka.get("verse_start"), int):
+                for n in range(shloka["verse_start"], shloka["verse_end"] + 1):
+                    has_sanskrit.add((chapter["sthana"], chapter["chapter_number"], shloka.get("pada"), n))
 
     items = []
 
@@ -114,6 +129,40 @@ def build() -> int:
                 "your_fix": {"verse_start": None, "verse_end": None},
             })
 
+    for path in sorted((RAW / "wisdomlib").glob("*.json")):
+        chapter = json.loads(path.read_text(encoding="utf-8"))
+        content = chapter["content"]
+        pages = {p["page"]: p["url"] for p in chapter.get("pages", [])}
+        for index, verse in enumerate(content):
+            if verse.get("is_colophon") or verse.get("verse_uncertain") or not isinstance(verse.get("verse_start"), int):
+                continue
+            missing = [
+                n for n in range(verse["verse_start"], verse["verse_end"] + 1)
+                if (chapter["sthana"], chapter["chapter_number"], verse.get("pada"), n) not in has_sanskrit
+            ]
+            if not missing:
+                continue
+            items.append({
+                "type": "sanskrit_gap",
+                "source": "wisdomlib",
+                "file": str(path.relative_to(ROOT)),
+                "chapter": f"{chapter['sthana']} {chapter['chapter_number']}"
+                + (f", quarter {verse['pada']}" if verse.get("pada") else ""),
+                "sthana": chapter["sthana"],
+                "chapter_number": chapter["chapter_number"],
+                "pada": verse.get("pada"),
+                "verses_without_sanskrit": missing,
+                "why": "no source has Sanskrit for these verse numbers; around here the editions "
+                       "number the verses differently, so it could not be filled automatically",
+                "verse_before": _neighbour(content, index - 1, "verse_number", "text"),
+                "english": verse["text"][:400],
+                "verse_after": _neighbour(content, index + 1, "verse_number", "text"),
+                "hint": f"find this passage on {NIIMH} ({chapter['sthana']} {chapter['chapter_number']})",
+                "check_on": pages.get(verse.get("page"), chapter["url"]),
+                "match": _match_key(verse, "verse_number"),
+                "your_fix": {"sanskrit": None, "verse_start": None, "verse_end": None, "not_available": None},
+            })
+
     for path in sorted((RAW / "carakaonline").glob("*.json")):
         chapter = json.loads(path.read_text(encoding="utf-8"))
         shlokas = chapter["shlokas"]
@@ -139,11 +188,15 @@ def build() -> int:
                     "sanskrit": shloka["sanskrit"][:300],
                     "your_fix": {"verse_start": None, "verse_end": None},
                 })
+            # Its verses may have Sanskrit elsewhere: in another entry (the other
+            # half of a split verse), from NIIMH, or added by hand.
             covered_by_niimh = isinstance(shloka.get("verse_start"), int) and all(
-                (chapter["sthana"], chapter["chapter_number"], shloka.get("pada"), n) in from_niimh
+                (chapter["sthana"], chapter["chapter_number"], shloka.get("pada"), n) in has_sanskrit
                 for n in range(shloka["verse_start"], shloka["verse_end"] + 1)
             )
-            if not shloka["sanskrit"].strip() and not covered_by_niimh:
+            # A note, or a closing line, needs no Sanskrit of its own.
+            needs_sanskrit = not (shloka.get("is_note") or shloka.get("is_colophon"))
+            if not shloka["sanskrit"].strip() and not covered_by_niimh and needs_sanskrit:
                 items.append({
                     "type": "missing_sanskrit", **common,
                     "verse": shloka["shloka_number"],
@@ -205,10 +258,26 @@ def apply() -> int:
 
     applied, waiting, missing = 0, 0, []
     chapters: dict[str, dict] = {}
+    by_hand: dict[tuple[str, int], dict] = {}
     for item in items:
         fix = item["your_fix"]
         if all(value is None for value in fix.values()):
             waiting += 1
+            continue
+        if item["type"] == "sanskrit_gap":
+            if fix.get("sanskrit"):
+                start = fix.get("verse_start") or item["verses_without_sanskrit"][0]
+                end = fix.get("verse_end") or item["verses_without_sanskrit"][-1]
+                record = by_hand.setdefault((item["sthana"], item["chapter_number"]), {
+                    "source": "manual", "sthana": item["sthana"], "chapter_number": item["chapter_number"],
+                    "verses": [],
+                })
+                record["verses"].append({
+                    "verse": start, "verse_end": end, "sanskrit": fix["sanskrit"].strip(),
+                    "checked_against": ["by hand"], "item": item["id"],
+                    **({"pada": item["pada"]} if item.get("pada") else {}),
+                })
+            applied += 1
             continue
         path = ROOT / item["file"]
         chapter = chapters.setdefault(item["file"], json.loads(path.read_text(encoding="utf-8")))
@@ -242,6 +311,15 @@ def apply() -> int:
 
     for relative, chapter in chapters.items():
         (ROOT / relative).write_text(json.dumps(chapter, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    # Sanskrit supplied by hand lives in its own folder, rebuilt from the answers.
+    manual_dir = RAW / "manual"
+    for old in manual_dir.glob("*.json"):
+        old.unlink()
+    for (sthana, chapter_number), record in by_hand.items():
+        manual_dir.mkdir(parents=True, exist_ok=True)
+        (manual_dir / f"{sthana.lower()}_ch{chapter_number:02d}.json").write_text(
+            json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     print(f"Applied {applied}, waiting for an answer {waiting}.")
     if missing:

@@ -39,9 +39,19 @@ _COLOPHON_WORDS_RE = re.compile(
 )
 
 
+# The end of a whole section: "In the treatise compiled by Agnivesha and revised
+# by Caraka, at this point ends the whole of the Section on General Principles."
+# (Two real verses of Siddhisthana 12 mention "compiled by Agnivesha" too, so
+# the line must open with it and say "ends".)
+_SECTION_END_RE = re.compile(r"^\s*in the treatise compiled by agnivesha\b.*\bends\b", re.I)
+
+
 def _is_colophon(text: str) -> bool:
     head = (text or "")[:250]
-    return bool(_COLOPHON_START_RE.match(head) and _COLOPHON_WORDS_RE.search(head))
+    return bool(
+        (_COLOPHON_START_RE.match(head) and _COLOPHON_WORDS_RE.search(head))
+        or _SECTION_END_RE.match(head)
+    )
 
 
 # ----------------------------------------------------------------------

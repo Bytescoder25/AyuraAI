@@ -8,7 +8,7 @@
   "chapter_title_english": "Dosha specific classification of diseases",
   "wiki_page": "Maharoga Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Maharoga_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:21+00:00",
+  "scraped_at": "2026-09-21T11:00:26+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -102,8 +102,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "10",
-      "verse_start": 10,
+      "shloka_number": "9-10",
+      "verse_start": 9,
       "verse_end": 10,
       "verse_part": null,
       "sanskrit": "सर्वशरीरचरास्तु वातपित्तश्लेष्माणः सर्वस्मिञ्छरीरे कुपिताकुपिताः शुभाशुभानि कुर्वन्ति- प्रकृतिभूताःशुभान्युपचयबलवर्णप्रसादादीनि, अशुभानि पुनर्विकृतिमापन्ना विकारसञ्ज्ञकानि||९||\nतत्र विकाराः सामान्यजा, नानात्मजाश्च|\nतत्र सामान्यजाः पूर्वमष्टोदरीये व्याख्याताः, नानात्मजांस्त्विहाध्यायेऽनुव्याख्यास्यामः|\nतद्यथा- अशीतिर्वातविकाराः, चत्वारिंशत् पित्तविकाराः, विंशतिः श्लेष्मविकाराः||१०||",
@@ -111,14 +111,15 @@
       "english": "The entire body is the abode of all the three dosha, the normal or abnormal states of which are responsible for good or bad outcomes respectively. Examples of good outcomes include growth, strength, complexion, happiness, etc, while the bad outcomes, manifested due to abnormal states of dosha, cause various types of diseases.\nEndogenous diseases again are of two types - diseases caused due to vitiation of two or more dosha, and diseases that are caused by single-dosha. The previous chapter dealt with general diseases. This chapter focuses on the latter. There are 140 types of single-doshadiseases, including 80 types caused by vata, 40 by pitta, and 20 by kapha.",
       "section": "Specific diseases caused by dosha",
       "verse_inferred": false,
+      "range_note": "English marked 10; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
     {
-      "shloka_number": "11-1",
+      "shloka_number": "11",
       "verse_start": 11,
       "verse_end": 11,
-      "verse_part": 1,
+      "verse_part": null,
       "sanskrit": "तत्रादौ वातविकाराननुव्याख्यास्यामः|\nतद्यथा- नखभेदश्च, विपादिका च, पादशूलं च, पादभ्रंशश्च, पादसुप्तता च, वातखुड्डता च, गुल्फग्रहश्च, पिण्डिकोद्वेष्टनं च,गृध्रसी च, जानुभेदश्च, जानुविश्लेषश्च, ऊरुस्तम्भश्च, ऊरुसादश्च, पाङ्गुल्यं च, गुदभ्रंशश्च, गुदार्तिश्च, वृषणाक्षेपश्च,शेफस्तम्भश्च, वङ्क्षणानाहश्च, श्रोणिभेदश्च, विड्भेदश्च, उदावर्तश्च, खञ्जत्वं च, कुब्जत्वं च, वामनत्वं च, त्रिकग्रहश्च,पृष्ठग्रहश्च, पार्श्वावमर्दश्च, उदरावेष्टश्च, हृन्मोहश्च, हृद्द्रवश्च, वक्षौद्घर्षश्च, वक्षौपरोधश्च, वक्षस्तोदश्च, बाहुशोषश्च,ग्रीवास्तम्भश्च, मन्यास्तम्भश्च, कण्ठोद्ध्वंसश्च, हनुभेदश्च, ओष्ठभेदश्च, अक्षिभेदश्च, दन्तभेदश्च, दन्तशैथिल्यं च,मूकत्वं च, वाक्सङ्गश्च, कषायास्यता च, मुखशोषश्च, अरसज्ञता च, घ्राणनाशश्च, कर्णशूलं च, अशब्दश्रवणं च,उच्चैःश्रुतिश्च, बाधिर्यं च, वर्त्मस्तम्भश्च, वर्त्मसङ्कोचश्च, तिमिरं च, अक्षिशूलं च, अक्षिव्युदासश्च, भ्रूव्युदासश्च,शङ्खभेदश्च, ललाटभेदश्च, शिरोरुक् च, केशभूमिस्फुटनं च, अर्दितं च, एकाङ्गरोगश्च, सर्वाङ्गरोगश्च, पक्षवधश्च,आक्षेपकश्च, दण्डकश्च, तमश्च, भ्रमश्च, वेपथुश्च, जृम्भा च, हिक्का च, विषादश्च, अतिप्रलापश्च, रौक्ष्यं च, पारुष्यं च,श्यावारुणावभासता च, अस्वप्नश्च, अनवस्थितचित्तत्वं च; इत्यशीतिर्वातविकारावातविकाराणामपरिसङ्ख्येयानामाविष्कृततमा व्याख्याताः||११||",
       "transliteration": "tatrādau vātavikārānanuvyākhyāsyāmaḥ|\ntadyathā- nakhabhēdaśca, vipādikā ca, pādaśūlaṁ ca, pādabhraṁśaśca, pādasuptatā ca, vātakhuḍḍatāca, gulphagrahaśca, piṇḍikōdvēṣṭanaṁ ca, gr̥dhrasī ca, jānubhēdaśca, jānuviślēṣaśca, ūrustambhaśca,ūrusādaśca, pāṅgulyaṁ ca, gudabhraṁśaśca, gudārtiśca, vr̥ṣaṇākṣēpaśca, śēphastambhaśca,vaṅkṣaṇānāhaśca, śrōṇibhēdaśca, viḍbhēdaśca, udāvartaśca, khañjatvaṁ ca, kubjatvaṁ ca,vāmanatvaṁ ca, trikagrahaśca, pr̥ṣṭhagrahaśca, pārśvāvamardaśca, udarāvēṣṭaśca, hr̥nmōhaśca,hr̥ddravaśca, vakṣaudgharṣaśca, vakṣauparōdhaśca, vakṣastōdaśca, bāhuśōṣaśca, grīvāstambhaśca,manyāstambhaśca, kaṇṭhōddhvaṁsaśca, hanubhēdaśca, ōṣṭhabhēdaśca, akṣibhēdaśca,dantabhēdaśca, dantaśaithilyaṁ ca, mūkatvaṁ ca, vāksaṅgaśca, kaṣāyāsyatā ca, mukhaśōṣaśca,arasajñatā ca, ghrāṇanāśaśca, karṇaśūlaṁ ca, aśabdaśravaṇaṁ ca, uccaiḥśrutiśca, bādhiryaṁ ca,vartmastambhaśca, vartmasaṅkōcaśca, timiraṁ ca, akṣiśūlaṁ ca, akṣivyudāsaśca, bhrūvyudāsaśca,śaṅkhabhēdaśca, lalāṭabhēdaśca, śirōruk ca, kēśabhūmisphuṭanaṁ ca, arditaṁ ca, ēkāṅgarōgaśca,sarvāṅgarōgaśca, pakṣavadhaśca, ākṣēpakaśca, daṇḍakaśca, tamaśca, bhramaśca, vēpathuśca,jr̥mbhā ca, hikkā ca, viṣādaśca, atipralāpaśca, raukṣyaṁ ca, pāruṣyaṁ ca, śyāvāruṇāvabhāsatā ca,asvapnaśca, anavasthitacittatvaṁ ca; ityaśītirvātavikārā vātavikārāṇāmaparisaṅkhyēyānāmāviṣkr̥tatamāvyākhyātāḥ||11||",
       "english": "While there could be innumerable types of vataja nanatmaja vikaras (also known as vataja nanatmaja vyadhis, the 80 known or prevalent types are as follows:\nNakhabheda (Cracking of nails)\nVipadika (Cracking of soles)\nPada shula (Pain in foot)\nPada bhramsha (Foot drop)\nPada suptata (Numbness in feet)\nVata khuddata (Pain in ankle region)\nGulphagraha (Stiffness in ankle region)\nPindikodveshtana (Cramps in calf muscles)\nGridhrasi (Sciatica)\nJanubheda (Tearing pain in knee)\nJanu Vishlesha (Dislocation in knee joint)\nUrustambha (Stiffness in thigh)\nUrusada (Loss of movement in thigh)\nPangulya (Paraplegia)\nGuda bhramsha (Rectum prolapse)\nGudarti (Pain in anus)\nVrushana Kshepa (Pain in scroatum)\nShephastambha (stiffness in penis)\nVankshananaha (sprain in groin)\nShronibheda (Pain in pelvis girdle)\nVid bheda (Diarrhoea)\nUdavarta (reverse direction of vata)\nKhanjatva (Limping)\nKubjatva (Kyphosis)\nVamanatva (Dwarfism)\nTrikgraha (Stiffness in sacral region)\nPrusthagraha (Stiffness in back)\nParshvavamarda (Compression in sides)\nUdaravesta (Twisting pain in abdomen)\nHrinmoha (Cardiac dysfunction)\nHriddrava (Tachycardia)\nVaksha uddharsa (Rubbing pain in chest)\nVaksha uparodha (Constriction in chest)\nVaksha toda (Pricking pain in chest)\nBahu shosha (Wasting of arm)\nGrivastambha (Stiffness in neck)\nManyastambha (Torticollis)\nKanthoddhvamsa (Hoarseness of voice)\nHanubheda (Cracking pain in jaw)\nOshthabheda (Cracking pain in lips)\nAksibheda (Cracking pain in eyes)\nDantabheda (Cracking pain in teeth)\nDanta Shaithilya (Loose teeth)\nMookatva (Aphasia)\nVaksanga (Stammering speech)\nKashayasyata (Astringent taste in mouth)\nMukhashosha (Dryness in mouth)\nArasajnata (Loss of taste sensation)\nGhrana-nasha (Loss of smell sensation)\nKarnashoola (Ear ache)\nAshabdashravana (Tinnitus)\nUcchaishruti (Hard of hearing))\nBadhirya (Deafness)\nVartmastambha (Stiffness in eyelids)\nVartma sankocha (Entropion)\nTimira (Loss of vision)\nAkshishula (Pain in eyes)\nAkshivyudasa (Squint eye)\nBhruvyudasa (Twisting in eye brows)\nShankhabheda (Cracking pain in temporal region of head)\nLalata bheda (Cracking pain in frontal region of head)\nShiro ruk (Headache)\nKeshabhoomisphutana (Cracking of scalp)\nArdita (Facial paralysis)\nEkanga roga (Monoplegia)\nSarvanga roga (Quadriplegia)\nPakshavadha (Hemiplegia)\nAkshepaka (Clonic convulsions)\nDandaka (Tonic convulsions)\nTama (Feeling of darkness in front of eye or fainting)\nBhrama (Giddiness)\nVepathu (Tremor)\nJrumbha (Yawning)\nHikka (Hiccup)\nVishada (Depression or asthenia)\nAtipralapa (Excessive delirium)\nRaukshya (Roughness)\nParushya (Coarseness)\nSyavarunavabhasata (Black reddish appearance)\nAsvapna (Insomnia)\n(Anavasthita chittatva (Unstable mind))",
@@ -128,15 +129,16 @@
       "is_note": false
     },
     {
-      "shloka_number": "11-2",
+      "shloka_number": "11-12",
       "verse_start": 11,
-      "verse_end": 11,
-      "verse_part": 2,
+      "verse_end": 12,
+      "verse_part": null,
       "sanskrit": "सर्वेष्वपि खल्वेतेषु वातविकारेषूक्तेष्वन्येषु चानुक्तेषु वायोरिदमात्मरूपमपरिणामि कर्मणश्च स्वलक्षणं, यदुपलभ्य तदवयवंवा विमुक्तसन्देहा वातविकारमेवाध्यवस्यन्ति कुशलाः; तद्यथा- रौक्ष्यं शैत्यं लाघवं वैशद्यं गतिरमूर्तत्वमनवस्थितत्वं चेतिवायोरात्मरूपाणि; एवंविधत्वाच्च वायोः कर्मणः स्वलक्षणमिदमस्य भवति तं तं शरीरावयवमाविशतः; तद्यथा-स्रंसभ्रंसव्याससङ्गभेदसादहर्षतर्षकम्पवर्तचालतोदव्यथाचेष्टादीनि, तथाखरपरुषविशदसुषिरारुणवर्णकषायविरसमुखत्वशोषशूलसुप्तिसङ्कोचनस्तम्भनखञ्जतादीनि च वायोः कर्माणि; तैरन्वितंवातविकारमेवाध्यवस्येत्||१२||",
       "transliteration": "sarvēṣvapi khalvētēṣu vātavikārēṣūktēṣvanyēṣu cānuktēṣu vāyōridamātmarūpamapariṇāmi karmaṇaścasvalakṣaṇaṁ, yadupalabhya tadavayavaṁ vā vimuktasandēhā vātavikāramēvādhyavasyanti kuśalāḥ;tadyathā- raukṣyaṁ śaityaṁ lāghavaṁ vaiśadyaṁ gatiramūrtatvamanavasthitatvaṁ cēti vāyōrātmarūpāṇi;ēvaṁvidhatvācca vāyōḥ karmaṇaḥ svalakṣaṇamidamasya bhavati taṁ taṁ śarīrāvayavamāviśataḥ;tadyathā- sraṁsabhraṁsavyāsasaṅgabhēdasādaharṣatarṣakampavartacālatōdavyathācēṣṭādīni, tathākharaparuṣaviśadasuṣirāruṇavarṇakaṣāyavirasamukhatvaśōṣaśūlasuptisaṅkōcanastambhanakhañjatādīnica vāyōḥ karmāṇi; tairanvitaṁ vātavikāramēvādhyavasyēt||12||",
       "english": "In all the vataja variety of diseases enumerated, even when the inherent properties of vata are manifested partially, these are diagnosed and treated as the disorders of vata. For example, while roughness, coolness, lightness, non-sliminess, motion, shapelessness and instability are known to be the typical characteristics associated with vata, there are various other manifestations of the dosha depending upon the organ it afflicts:\nStramsa - Looseness\nBhramsha - Dislocation\nVyasa - Expansion/division\nSanga - Obstruction\nBheda - Separation\nSada - Depression/general malaise\nHarsha - Excitation\nTarsha - Thirst/desire\nKampa - Tremors\nVarta - Circumvention\nChala - Motion\nToda - Piercing pain\nVyatha - Aching pain\nCheshta - Actions\nKhara - Coarseness\nParusha - Roughness\nVishada - Non-sliminess\nSushira - Porousness\nAruna Varna - Reddishness/red colour\nKashaya - Astringent taste\nVirasa mukhatva - Tastelessness in mouth\nShosha - Wasting\nShoola - Colic type of pain\nSupti - Numbness\nSankocha - Contraction\nStambha - Stiffness\nKhanja - Lameness etc.",
       "section": "Properties and pathogenic effects of vata dosha",
       "verse_inferred": false,
+      "range_note": "English marked 11; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },

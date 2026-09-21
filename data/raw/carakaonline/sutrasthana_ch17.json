@@ -8,7 +8,7 @@
   "chapter_title_english": "Diseases of three vital organs including Head and other conditions",
   "wiki_page": "Kiyanta Shiraseeya Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Kiyanta_Shiraseeya_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:21+00:00",
+  "scraped_at": "2026-09-21T11:00:26+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -414,8 +414,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "46",
-      "verse_start": 46,
+      "shloka_number": "45-46",
+      "verse_start": 45,
       "verse_end": 46,
       "verse_part": null,
       "sanskrit": "प्रकृतिस्थं यदा पित्तं मारुतः श्लेष्मणः क्षये|\nस्थानादादाय गात्रेषु यत्र यत्र विसर्पति||४५||\nतदा भेदश्च दाहश्च तत्र तत्रानवस्थितः|\nगात्रदेशे भवत्यस्य श्रमो दौर्बल्यमेव च||४६||",
@@ -423,6 +423,7 @@
       "english": "In a condition where kapha is decreased, vata that takes out normal pitta from its site and spreads it within the body. Wherever this pitta is placed, there is intermittent breaking pain and burning sensation as well as fatigue and weakness",
       "section": "1. Normal pitta, decreased kapha and increased vata sannipata",
       "verse_inferred": false,
+      "range_note": "English marked 46; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -537,7 +538,7 @@
       "verse_part": null,
       "sanskrit": "वातपित्तक्षये श्लेष्मा स्रोतांस्यपिदधद्भृशम्|\nचेष्टाप्रणाशं मूर्च्छां च वाक्सङ्गं च करोति हि||५९||",
       "transliteration": "vātapittakṣayē ślēṣmā srōtāṁsyapidadhadbhr̥śam|\ncēṣṭāpraṇāśaṁ mūrcchāṁ ca vāksaṅgaṁ ca karōti hi||59||",
-      "english": "In case of decreased vata and pitta and an increased kapha, obstruction of srotas causes complete loss of movement, loss of speech and fainting (59).",
+      "english": "In case of decreased vata and pitta and an increased kapha, obstruction of srotas causes complete loss of movement, loss of speech and fainting",
       "section": "10. Decreased vata and pitta and increased kapha sannipata",
       "verse_inferred": false,
       "is_colophon": false,
@@ -550,7 +551,7 @@
       "verse_part": null,
       "sanskrit": "वातश्लेष्मक्षये पित्तं देहौजः स्रंसयच्चरेत्|\nग्लानिमिन्द्रियदौर्बल्यं तृष्णां मूर्च्छां क्रियाक्षयम्||६०||",
       "transliteration": "vātaślēṣmakṣayē pittaṁ dēhaujaḥ sraṁsayaccarēt|\nglānimindriyadaurbalyaṁ tr̥ṣṇāṁ mūrcchāṁ kriyākṣayam||60||",
-      "english": "In case of decreased vata and kapha with an increased pitta, by affecting the ojas causes malaise (glani), asthenia of senses, thirst, fainting and decreased physiological functions (60).",
+      "english": "In case of decreased vata and kapha with an increased pitta, by affecting the ojas causes malaise (glani), asthenia of senses, thirst, fainting and decreased physiological functions",
       "section": "11. Decreased vata and kapha and increased pitta sannipata",
       "verse_inferred": false,
       "is_colophon": false,
@@ -758,7 +759,20 @@
       "verse_part": null,
       "sanskrit": "प्रथमं जायते ह्योजः शरीरेऽस्मिञ्छरीरिणाम्|\nसर्पिर्वर्णं मधुरसं लाजगन्धि प्रजायते||७५||\n(भ्रमरैः फलपुष्पेभ्यो यथा सम्भ्रियते मधु|\nतद्वदोजः स्वकर्मभ्यो गुणैः सम्भ्रियते नृणाम्||१||)",
       "transliteration": "prathamaṁ jāyatē hyōjaḥ śarīrē'smiñcharīriṇām|\nsarpirvarṇaṁ madhurasaṁ lājagandhi prajāyatē||75||\n(bhramaraiḥ phalapuṣpēbhyō yathā sambhriyatē madhu|\ntadvadōjaḥ svakarmabhyō guṇaiḥ sambhriyatē nr̥ṇām||1||)",
-      "english": "Ojas is the very first substance created in the body of all living beings. Its color resembles that of ghee, tastes like honey and smells like roasted paddy\n(As honey is collected by bees from various fruits and flowers, similarly ojas is collected by the inherent vital qualities of a man from the various physiological processes that take place in the body)(1).",
+      "english": "Ojas is the very first substance created in the body of all living beings. Its color resembles that of ghee, tastes like honey and smells like roasted paddy",
+      "section": "Description of ojas",
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
+    },
+    {
+      "shloka_number": "1",
+      "verse_start": 1,
+      "verse_end": 1,
+      "verse_part": null,
+      "sanskrit": "",
+      "transliteration": "",
+      "english": "(As honey is collected by bees from various fruits and flowers, similarly ojas is collected by the inherent vital qualities of a man from the various physiological processes that take place in the body)",
       "section": "Description of ojas",
       "verse_inferred": false,
       "is_colophon": false,
@@ -1174,13 +1188,13 @@
       "verse_part": null,
       "sanskrit": "इत्यग्निवेशकृते तन्त्रे चरकप्रतिसंस्कृते श्लोकस्थाने कियन्तःशिरसीयो नाम सप्तदशोऽध्यायः||१७||",
       "transliteration": "Ityagniveśakr̥te Tantre Carakapratisamskr̥te ślokasthāne kiyantaḥśirasīyo Nāma saptadaśoadhyāyaḥ ||17||",
-      "english": "Thus seventeenth chapter of Sutra Sthana compiled by Agnivesha and revised by Charak entitled Kiyanta Shiraseeya Adhyaya is completed (17).",
+      "english": "Thus seventeenth chapter of Sutra Sthana compiled by Agnivesha and revised by Charak entitled Kiyanta Shiraseeya Adhyaya is completed",
       "section": "Summary",
       "verse_inferred": false,
       "is_colophon": true,
       "is_note": false
     }
   ],
-  "total_shlokas": 90,
-  "word_count": 3654
+  "total_shlokas": 91,
+  "word_count": 3651
 }

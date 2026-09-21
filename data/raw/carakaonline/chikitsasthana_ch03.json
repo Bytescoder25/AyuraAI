@@ -8,7 +8,7 @@
   "chapter_title_english": "Management of Jwara (different types of fever)",
   "wiki_page": "Jwara Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Jwara_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-21T10:34:20+00:00",
+  "scraped_at": "2026-09-21T11:00:25+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -284,8 +284,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "70-72",
-      "verse_start": 70,
+      "shloka_number": "68-72",
+      "verse_start": 68,
       "verse_end": 72,
       "verse_part": null,
       "sanskrit": "अधिशेते यथा भूमिं बीजं काले च रोहति|\nअधिशेते तथा धातुं दोषः काले च कुप्यति||६८||\nस वृद्धिं बलकालं च प्राप्य दोषस्तृतीयकम्|\nचतुर्थकं च कुरुते प्रत्यनीकबलक्षयात्||६९||\nकृत्वा वेगं गतबलाः स्वे स्वे स्थाने व्यवस्थिताः|\nपुनर्विवृद्धाः स्वे काले ज्वरयन्ति नरं मलाः||७०||\nकफपित्तात्त्रिकग्राही पृष्ठाद्वातकफात्मकः|\nवातपित्ताच्छिरोग्राही त्रिविधः स्यात्तृतीयकः||७१||\nचतुर्थको दर्शयति प्रभावं द्विविधं ज्वरः|\nजङ्घाभ्यां श्लैष्मिकः पूर्वं शिरस्तोऽनिलसम्भवः||७२||",
@@ -293,6 +293,7 @@
       "english": "As a seed remains dormant in the soil and germinates at a favorable time, similarly the doshas remain in dormant condition in the dhatu and get aggravated at a favorable time. These dosha gain strength at an appropriate time and when the power of the inhibiting (disease preventing) factors has subsided, then the tritiyaka and chaturthaka jwara manifest.\nThe dosha lose their strength after manifesting their signs and symptoms of aggravation and get lodged in their respective places. They again get aggravated and afflict the person with jwara.\nThe tritiyaka jwara manifests in three types -\nWhen the kapha and pitta dosha are aggravated then it afflicts the trika pradesh (sacral region)\nWhen the vata and kapha dosha are aggravated then the back (prishtha) region are affected\nThe head region is affected in the case of aggravation of vata and pitta dosha.\nSimilarly chaturthaka jwara is also of two types -\nCalf region is afflicted in the in the beginning by the vitiation of kapha\nHead region is afflicted in the beginning by the vitiation of vata.",
       "section": "Cause of alterations in jwara episodes",
       "verse_inferred": false,
+      "range_note": "English marked 70-72; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -557,8 +558,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "147",
-      "verse_start": 147,
+      "shloka_number": "146-147",
+      "verse_start": 146,
       "verse_end": 147,
       "verse_part": null,
       "sanskrit": "कफप्रधानानुत्क्लिष्टान् दोषानामाशयस्थितान्||१४६||\nबुद्ध्वा ज्वरकरान् काले वम्यानां वमनैर्हरेत्|१४७|",
@@ -566,6 +567,7 @@
       "english": "If the jwara is predominantly caused by vitiated kapha dosha, located in the amashaya (stomach) and is in a stage of utklesha (in a stage of being on the verge of coming out of its place), then it should be eliminated by the administration of emetics.\nNote: The status of kapha should be ascertained clearly before the administration of drug and emetics should be given only to those patients who are found suitable for emesis.",
       "section": "Indication of vamana (therapeutic emesis)",
       "verse_inferred": false,
+      "range_note": "English marked 147; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -713,15 +715,16 @@
       "is_note": false
     },
     {
-      "shloka_number": "169-170",
+      "shloka_number": "169-171",
       "verse_start": 169,
-      "verse_end": 170,
+      "verse_end": 171,
       "verse_part": null,
       "sanskrit": "ज्वरक्षीणस्य न हितं वमनं न विरेचनम्||१६९||\nकामं तु पयसा तस्य निरूहैर्वा हरेन्मलान्|\nनिरूहो बलमग्निं च विज्वरत्वं मुदं रुचिम्||१७०||\nपरिपक्वेषु दोषेषु प्रयुक्तः शीघ्रमावहेत्|\nपित्तं वा कफपित्तं वा पित्ताशयगतं हरेत्||१७१||\nस्रंसनं त्रीन्मलान् बस्तिर्हरेत् पक्वाशयस्थितान्|१७२|",
       "transliteration": "jvarakṣīṇasya na hitaṁ vamanaṁ na virēcanam||169||\nkāmaṁ tu payasā tasya nirūhairvā harēnmalān|\nnirūhō balamagniṁ ca vijvaratvaṁ mudaṁ rucim||170||\nparipakvēṣu dōṣēṣu prayuktaḥ śīghramāvahēt|\npittaṁ vā kaphapittaṁ vā pittāśayagataṁ harēt||171||\nsraṁsanaṁ trīnmalān bastirharēt pakvāśayasthitān|172|",
       "english": "Neither vamana (emesis) nor virechana (purgation) is useful for patients emaciated by fever. It is thus desirable to remove their malas by the administration of milk or niruha (ununctuous type of medicated enema prepared by decoctions etc.)\nNiruha basti administered when the dosha are in paripakva stage immediately promotes the strength and the power of digestion, alleviates fever and causes happiness and brings relish for food.\nPurgation (stransana) eliminates kapha or kapha pitta dosha from the pittashaya (lower portion of the stomach and small intestine). Basti eliminates all the three dosha lodged in the pakwashaya.",
       "section": "Indications of niruha (enema with decoction)",
       "verse_inferred": false,
+      "range_note": "English marked 169-170; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -1025,8 +1028,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "241-253",
-      "verse_start": 241,
+      "shloka_number": "240-253",
+      "verse_start": 240,
       "verse_end": 253,
       "verse_part": null,
       "sanskrit": "प्रयोजयेज्ज्वरहरान्निरूहान् सानुवासनान्|\nपक्वाशयगते दोषे वक्ष्यन्ते ये च सिद्धिषु||२४०||\nपटोलारिष्टपत्राणि सोशीरश्चतुरङ्गुलः|\nह्रीबेरं रोहिणी तिक्ता श्वदंष्ट्रा मदनानि च||२४१||\nस्थिरा बला च तत् सर्वं पयस्यर्धोदके शृतम्|\nक्षीरावशेषं निर्यूहं संयुक्तं मधुसर्पिषा||२४२||\nकल्कैर्मदनमुस्तानां पिप्पल्या मधुकस्य च|\nवत्सकस्य च संयुक्तं बस्तिं दद्याज्ज्वरापहम्||२४३||\nशुद्धे मार्गे हृते दोषे विप्रसन्नेषु धातुषु|\nगताङ्गशूलो लघ्वङ्गः सद्यो भवति विज्वरः||२४४||\nआरग्वधमुशीरं च मदनस्य फलं तथा|\nचतस्रः पर्णिनीश्चैव निर्यूहमुपकल्पयेत्||२४५||\nप्रियङ्गुर्मदनं मुस्तं शताह्वा मधुयष्टिका|\nकल्कः सर्पिर्गुडः क्षौद्रं ज्वरघ्नो बस्तिरुत्तमः||२४६||\nगुडूचीं त्रायमाणां च चन्दनं मधुकं वृषम्|\nस्थिरां बलां पृश्निपर्णीं मदनं चेति साधयेत्||२४७||\nरसं जाङ्गलमांसस्य रसेन सहितं भिषक्|\nपिप्पलीफलमुस्तानां कल्केन मधुकस्य च||२४८||\nईषत्सलवणं युक्त्या निरूहं मधुसर्पिषा|\nज्वरप्रशमनं दद्याद्बलस्वेदरुचिप्रदम्||२४९||\nजीवन्तीं मधुकं मेदां पिप्पलीं मदनं वचाम्|\nऋद्धिं रास्नां बलां विश्वं शतपुष्पां शतावरीम्||२५०||\nपिष्ट्वा क्षीरं जलं सर्पिस्तैलं च विपचेद्भिषक्|\nआनुवासनिकं स्नेहमेतं विद्याज्ज्वरापहम्||२५१||\nपटोलपिचुमर्दाभ्यां गुडूच्या मधुकेन च|\nमदनैश्च शृतः स्नेहो ज्वरघ्नमनुवासनम्||२५२||\nचन्दनागुरुकाश्मर्यपटोलमधुकोत्पलैः|\nसिद्धः स्नेहो ज्वरहरः स्नेहबस्तिः प्रशस्यते||२५३||",
@@ -1034,6 +1037,7 @@
       "english": "Niruha and anuvasana types of bastis (medicated enemas) which will be described in the Siddhi Sthana should be administered when the doshas are lodged in the pakvashaya, for the treatment of jwara.\nPatola, arishtha leaves, ushira, chaturangula, hribera, rohini, tikta, shvadanshtrā, madana, sthira and bala - these drugs should be boiled in milk by adding water which should be taken in equal the quantity of milk. This should be boiled till the amount equal to that of milk is left. To this mixture honey and ghrita should be added along with the kalka of madana, musta, pippali, madhuka and vatsaka. This portion should be administered in the form of enema for the cure jwara. When the margas (channels) are clean, the doshas are eliminated and the dhatus are refreshed. Then the pain in the body disappears and the body becomes light and instantaneously free from fever.\nA decoction prepared from aragvadha, ushira, fruits of madana, shalaparni, prishniparni, mashaparni and mudgaparni, mixed with the paste of priyangu, madana, musta, shatavha and madhuyashti should be used as an enema, for the cure of jwara.\nA decoction prepared from guduchi, trayamana, chandana, madhuka, vrisha, sthira, bala, prishniparni and madana, to which meat soup of jangala type of animals (those inhabiting in arid lands) and the paste of pippali, phala, musta and madhuka has been added.\nA small quantity of rock salt should also be added to this decoction along with honey and ghrita and used as niruha type of medicated enema for the alleviation of jwara as it promotes strength, sweating and taste appreciation.\nA medicated ghrita prepared from the paste of jeevanti, madhuka, meda, pippali, madana, vacha, riddhi, rasna, bala, vishva, shatapushpa and shatavari, boiled with milk, water, ghrita and oil, should be used as anuvasana basti for the treatment of jwara.\nThe sneha (ghrita and oil) boiled with paṭola, pichumarda, guduchi, madhuka and madana should also be used as anuvasana basti for the treatment of jwara.\nThe sneha boiled with chandana, aguru, kashmarya, patola, madhuka and utpala is exceedingly useful for the administration as anuvasana basti to cure jwara.",
       "section": "Medicated enemas",
       "verse_inferred": false,
+      "range_note": "English marked 241-253; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     },
@@ -1376,8 +1380,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "347",
-      "verse_start": 347,
+      "shloka_number": "346-347",
+      "verse_start": 346,
       "verse_end": 347,
       "verse_part": null,
       "sanskrit": "तत्र श्लोकः-\nयथाक्रमं यथाप्रश्नमुक्तं ज्वरचिकित्सितम्|\nआत्रेयेणाग्निवेशाय भूतानां हितकाम्यया||३४६||",
@@ -1385,6 +1389,7 @@
       "english": "With a desire for the welfare of the living creatures, Atreya has furnished the replies to the queries of Agniveśa regarding the treatment of jwara.",
       "section": "Summary",
       "verse_inferred": false,
+      "range_note": "English marked 347; range widened to the verse numbers printed in its Sanskrit",
       "is_colophon": false,
       "is_note": false
     }
