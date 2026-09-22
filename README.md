@@ -11,7 +11,7 @@ See [project-plan.md](project-plan.md) for the full ten-phase plan and
 | Phase | Scope | State |
 |-------|-------------------------------|-------------|
 | 1 | Data collection (scraping) | complete |
-| 2 | Processing & chunking | merge + chunking done; tagging next |
+| 2 | Processing & chunking | merge + chunking done (explicit links only); tags pending |
 | 3 | Embedding & database | not started |
 | 4 | RAG backend (FastAPI) | not started |
 | 5 | Multilingual support | not started |

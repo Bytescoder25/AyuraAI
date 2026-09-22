@@ -62,6 +62,10 @@ MIN_WORDS = 60     # words: a smaller last chunk joins the one before
 OVERLAP_MAX = 120  # words: the longest passage repeated across a break
 TOKENS_PER_WORD = 1.4
 TOKEN_LIMIT = 8000
+# Topic links are off for production (2026-09-22): about 1 in 10 would point to a
+# loosely related verse, and only certain links are wanted. The thresholds are
+# still measured and reported; switch this on to add them (pending task).
+TOPIC_LINKS = False
 TOPIC_PRECISION = 0.9  # a wrong link is worse than none: every commentary chunk is searchable on its own
 TOPIC_MIN_EVALUATED = 30
 
@@ -572,7 +576,9 @@ def main() -> int:
             matchers.setdefault((chunk["sthana"], chunk["chapter_number"]), []).append(chunk)
     matchers = {key: ChapterMatcher(value) for key, value in matchers.items()}
     scored, choice = evaluate_topic_links(chunks, matchers)
-    link_by_topic(scored, choice)
+    choice["enabled"] = TOPIC_LINKS
+    if TOPIC_LINKS:
+        link_by_topic(scored, choice)
     link_back(chunks)
 
     problems = check(chunks, chapters, commentaries)

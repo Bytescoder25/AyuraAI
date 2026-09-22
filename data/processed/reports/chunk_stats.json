@@ -1,5 +1,5 @@
 {
-  "source_version": "8399c35+dirty",
+  "source_version": "73e5655",
   "settings": {
     "target_min": 150,
     "target_max": 350,
@@ -27,7 +27,7 @@
     },
     "parts_of_long_passages": 113,
     "with_overlap": 107,
-    "with_commentary": 540
+    "with_commentary": 359
   },
   "commentary_chunks": {
     "words": {
@@ -53,11 +53,10 @@
       "research": 9
     },
     "explains_links": {
-      "explicit": 537,
-      "topic": 355
+      "explicit": 537
     },
-    "linked_to_a_verse_chunk": 631,
-    "only_chapter_level": 857,
+    "linked_to_a_verse_chunk": 276,
+    "only_chapter_level": 1212,
     "with_cross_chapter_citations": 190
   },
   "topic_link_thresholds": {
@@ -65,7 +64,8 @@
     "lead": 0.08,
     "precision": 0.902,
     "evaluated": 276,
-    "recall": 0.37
+    "recall": 0.37,
+    "enabled": false
   },
   "embedding_tokens_total": 1689894,
   "problems": []

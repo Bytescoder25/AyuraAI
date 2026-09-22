@@ -274,3 +274,13 @@ This is roughly 2–3 working sessions. The only external cost is the optional t
 | Very long passages give poor embeddings | split at sentences, keeping the full citation |
 | Near-duplicate chunks from overlap | overlap only inside one section |
 | Tag noise from the LLM | a controlled vocabulary, JSON validation, cached and reviewable output |
+
+## 10. Pending tasks (to add later)
+
+| # | Task | State | How |
+|---|---|---|---|
+| 1 | **Topic links** between commentary and verses | Built but **off** (`TOPIC_LINKS = False` in `chunk.py`). About 90% precise, so about 1 in 10 would be loosely related | Switch on, or improve first (for example, confirm each link with an LLM), then re-run `chunk.py` |
+| 2 | **Topic tags** (step 4) | Not started | §4: a free dictionary layer, then optional GPT-4o-mini |
+| 3 | **Chakrapani's *Ayurveda Dipika*** | Not started | A new source with its own `commentary_source`, never merged with the modern commentary (commentary-plan.md §4a) |
+
+Production uses only certain links: 537 explicit commentary → verse links.
