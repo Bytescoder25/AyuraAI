@@ -109,8 +109,8 @@
       "source": "carakaonline",
       "chapters_scraped": 120,
       "distinct_chapters": 120,
-      "verses": 5083,
-      "word_count": 369776,
+      "verses": 5111,
+      "word_count": 371585,
       "checks": [
         {
           "check": "All 8 Sthanas scraped",
@@ -175,12 +175,12 @@
         {
           "check": "Text present for every verse",
           "passed": true,
-          "detail": "0 of 5083 verses have no text (3 untranslated closing lines allowed)"
+          "detail": "0 of 5111 verses have no text (3 untranslated closing lines allowed)"
         },
         {
           "check": "Sanskrit present for >=90% of shlokas",
           "passed": true,
-          "detail": "5066/5083 = 99.7%"
+          "detail": "5093/5111 = 99.6%"
         },
         {
           "check": "Every shloka number is a valid range",
@@ -210,12 +210,12 @@
         {
           "check": "Every verse carries a number",
           "passed": true,
-          "detail": "0 of 5083 unnumbered"
+          "detail": "0 of 5111 unnumbered"
         },
         {
           "check": "Word count in 300,000-600,000",
           "passed": true,
-          "detail": "369,776 words"
+          "detail": "371,585 words"
         }
       ],
       "passed": true
@@ -231,7 +231,7 @@
         {
           "check": "NIIMH only fills gaps",
           "passed": true,
-          "detail": "61 verses; 0 also on carakaonline: []"
+          "detail": "29 verses; 0 also on carakaonline: []"
         },
         {
           "check": "NIIMH fills checked against neighbours",
@@ -242,6 +242,52 @@
           "check": "NIIMH fills are Devanagari",
           "passed": true,
           "detail": "0 not: []"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "source": "carakaonline_commentary",
+      "checks": [
+        {
+          "check": "One commentary file per chapter (120)",
+          "passed": true,
+          "detail": "120 files"
+        },
+        {
+          "check": "Introduction, Tattva and Vidhi in every chapter",
+          "passed": true,
+          "detail": "0 missing: []"
+        },
+        {
+          "check": "Every file names its commentary",
+          "passed": true,
+          "detail": "0 without commentary_source"
+        },
+        {
+          "check": "No HTML or edit links left",
+          "passed": true,
+          "detail": "0 sections: []"
+        },
+        {
+          "check": "No verse blocks inside the commentary",
+          "passed": true,
+          "detail": "0 sections: []"
+        },
+        {
+          "check": "Verse links point to real verses",
+          "passed": true,
+          "detail": "724 links; 0 bad: []"
+        },
+        {
+          "check": "Charaka citations resolve (>= 90%)",
+          "passed": true,
+          "detail": "794 citations, 98.5% resolve; unresolved: ['Chikitsasthana 27/111-111', 'Chikitsasthana 27/125-125', 'Chikitsasthana 27/242-242', 'Chikitsasthana 27/250-250']"
+        },
+        {
+          "check": "Word count in 300,000-500,000",
+          "passed": true,
+          "detail": "370,472 words in 1697 sections"
         }
       ],
       "passed": true

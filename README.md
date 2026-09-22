@@ -41,7 +41,7 @@ uv pip install --python .venv/bin/python -r scrapers/requirements.txt
 ```bash
 cd scrapers
 ../.venv/bin/scrapy crawl wisdomlib      # ~150 pages, 3s delay, ~10 min
-../.venv/bin/scrapy crawl carakaonline   # 120 chapters via api.php
+../.venv/bin/scrapy crawl carakaonline   # 120 chapters via api.php (verses + commentary)
 
 ../.venv/bin/python resolve_uncertain_verses.py # settle doubtful English verse numbers
 ../.venv/bin/python split_unnumbered_paragraphs.py # number paragraphs WisdomLib printed without one

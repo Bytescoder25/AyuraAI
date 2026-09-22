@@ -35,3 +35,6 @@ class CarakaOnlineChapterItem(scrapy.Item):
     shlokas = scrapy.Field()  # [{shloka_number, sanskrit, transliteration, english, section}]
     total_shlokas = scrapy.Field()
     word_count = scrapy.Field()
+    # The page's commentary sections (see commentary.py); saved to their own
+    # folder, data/raw/carakaonline_commentary/, not into the verse file.
+    commentary = scrapy.Field()

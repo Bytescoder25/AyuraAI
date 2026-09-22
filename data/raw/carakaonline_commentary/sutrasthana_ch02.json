@@ -1,0 +1,247 @@
+{
+  "source": "carakasamhitaonline",
+  "kind": "commentary",
+  "commentary_source": "carakaonline_modern",
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 2,
+  "chapter_title_sanskrit": "Apamarga Tanduliya Adhyaya",
+  "chapter_title_english": "Dehusked Seeds of Apamarga and other medicines",
+  "wiki_page": "Apamarga Tanduliya Adhyaya",
+  "url": "https://www.carakasamhitaonline.com/index.php?title=Apamarga_Tanduliya_Adhyaya",
+  "scraped_at": "2026-09-22T05:46:09+00:00",
+  "sections": [
+    {
+      "section": "introduction",
+      "heading": "Introduction",
+      "order": 1,
+      "text": "The aim of Ayurveda is to maintain the health of a healthy individual and cure diseases of an unhealthy one. Purificatory procedures (such as Panchakarma, or five purificatory procedures) play a pivotal role to protect and promote the health of the individual. In the previous chapter of Deerghanjiviteeya Adhyaya, plants with therapeutic qualities (in their roots and fruits particularly) have been described for use in purification therapies. The present chapter is written with a view to enumerate the remaining drugs that are useful for various bio-purificatory procedures, along with an explanation of their properties and the objectives of those procedures. It has been named as Apamarga tanduliya to stress that the dehusked seeds of Apamarga (Achyranthes aspera), rather than husked ones, are to be prescribed for therapeutic purposes. In addition to the bio-purification procedures, this chapter also explains the need for post-purification dietary regimen ( samsarjana krama) to be followed in order to re-kindle agni (digestive powers). It includes importance of gruels to eradicate specific diseases and re-kindle jatharagni (digestive powers) and provides detailed descriptions and procedures for yavagukalpana (preparation of yavagu, or a special form of gruel). Among this yavagu, some are ahara pradhana (or diet-centric), while others are aushadha pradhana (medication-centric). The chapter also emphasizes the importance of dosage ( matra), timing and frequency ( kala), and rational judgement ( yukti) required for effective administration of the purificatory procedures. The chapter begins with an explanation of medicines for shirovirechana (catharsis of cephalic region) and then explains purificatory procedures for vamana (therapeutic emesis), virechana (therapeutic purgation), anuvasana basti (oil enemata), and niruha basti (decoction enemata). The reason for such a beginning is the importance or superiority of head among all body parts. [Cha.Sa. Sutra Sthana 17/2]\nIt further lists down Panchakarma dravya (drugs useful for purificatory procedures), description of yavagu (food preparation) and characteristics of an ideal physician eligible to administer these procedures and preparations.",
+      "verse_refs": [],
+      "charaka_refs": [
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 17,
+          "pada": null,
+          "start": 2,
+          "end": 2
+        }
+      ],
+      "word_count": 316
+    },
+    {
+      "section": "tattva_vimarsha",
+      "heading": "Tattva Vimarsha (Fundamental Principles)",
+      "order": 2,
+      "text": "- Body purification is an important method for disease management. Shirovirechana (catharsis of the cephalic region) is indicated for disease in head region. Vamana (therapeutic emesis) is indicated for vitiated kapha disorders. Virechana (therapeutic purgation) is indicated for vitiated pitta disorders. Aasthapana (enema with decoction) and Anuvasana (enema with oil/unctuous substances) are indicated in vitiation of disorders of vata.\n- Specific yavagu (gruel) processed with various herbs are indicated for treatment of specific curable diseases as well as re-kindling jatharagni (digestive powers).\n- Physicians require good memory, knowledge of etiology of diseases, self-restraint, and good presence of mind to be able to formulate Ayurvedic preparations and administer them to the patients.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 111
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences)",
+      "order": 3,
+      "text": "In the previous chapter ( Deerghanjiviteeya Adhyaya (Quest for longevity), plants and their different useful parts have been explained. There are however some other plants like Pippali (Piper longum Linn.), Maricha (Piper nigrum Linn.) which are also useful for panchakarma (five purificatory procedures), but not described in that chapter. Hence in this chapter remaining drugs which are useful for various bio-purificatory therapies and the objectives of applications are enumerated. The drugs mentioned in each group can be used either individually or in a combination of as many as are available. [Su.Sa.Sutra Sthana 36/33]",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 93
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Herbs used for Shirovirechana (catharsis of cephalic region)",
+      "order": 4,
+      "text": "The drug Apamarga (Achyranthes aspera Linn.) is considered to be the potential drug to eliminate vitiating factors from head. [Cha.Sa. Sutra Sthana 25/40] Surasa (Ocimum sanctum Linn.), Shweta Surasa (Ocimum sanctum Linn.), Phanijjaka (Origanum majorana), Kutheraka (Ocimum canum) are the drugs of Surasadi gana. [Su.Sa.Sutra Sthana 38], and are said to be krimighna (antimicrobial) and kaphaghna (which alleviate phlegm). Chakrapanidatta terms Ajagandha as Ajamoda (Apium graveolens Linn.). The reference of krimi (microbe) in the context of those invading the head and not the body. [verse 1-6]",
+      "verse_refs": [
+        {
+          "start": 1,
+          "end": 6
+        }
+      ],
+      "charaka_refs": [
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 25,
+          "pada": null,
+          "start": 40,
+          "end": 40
+        }
+      ],
+      "word_count": 86
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Herbs used for Shirovirechana (catharsis of cephalic region) › Herbs used in vamana (therapeutic emesis)",
+      "order": 5,
+      "text": "These refer to the plants used for emesis for a disease that originates from the site of kapha; the upper portion of amashaya (stomach). Pitta vitiation may not require emesis, but when this aggravated pitta reaches the site of kapha, then it is to be eliminated through emesis. Different sites or parts of the body are associated with different dosha. So when a vitiated dosha leaves its own \"site\" and occupies the site of another dosha, then it is to be treated on the lines of treatment for the latter. [Cha.Sa. Chikitsa Sthana 3/142] Among all plants enumerated for emesis Madnaphala (Catunaregam spinosa) is considered important owing to its lesser side effects[Cha.Sa. Kalpa Sthana 1/13] and its strong effect. [Cha.Sa. Sutra Sthana 25/40]\nTherefore, it is widely used in clinical practice. Apart from Madanaphala, five other drugs, and in total 355 formulations are described; One of these formulations is Kritavedhana (Luffa acutangula) kalpa (formulations). It is specially indicated to be effective for treating cases of kushtha (skin diseases), garavisha (slow poison) etc for therapeutic emesis. [verse 7-8]",
+      "verse_refs": [
+        {
+          "start": 7,
+          "end": 8
+        }
+      ],
+      "charaka_refs": [
+        {
+          "sthana": "Chikitsasthana",
+          "chapter": 3,
+          "pada": null,
+          "start": 142,
+          "end": 142
+        },
+        {
+          "sthana": "Kalpasthana",
+          "chapter": 1,
+          "pada": null,
+          "start": 13,
+          "end": 13
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 25,
+          "pada": null,
+          "start": 40,
+          "end": 40
+        }
+      ],
+      "word_count": 177
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Herbs used for Shirovirechana (catharsis of cephalic region) › Herbs for virechana [therapeutic purgation]",
+      "order": 6,
+      "text": "Evacuation of the fecal matter and other accumulated dosha (vitiated factors) in the lower gastrointestinal tract through the anal route is known as virechana karma.[Cha.Sa. Kalpa Sthana 1/4) Among the three dosha the morbid accumulation of pitta dosha is best eliminated by this procedure. Abnormal accumulation of kapha dosha in the lower gastro-intestinal tract or pitta sthana (place) is also treated by the virechana karma. This also includes treatment of vitiated dosha of the stomach, small intestine, liver and gall bladder, as well as a method of bringing them to the gastro-intestinal tract for their eventual expulsion from the body through rectum. This process not only eradicates the diseases of pitta and blood, but also it helps in rejuvenating all the tissues and organs in the abdomen, improving skin complexion, imparting longevity and increasing immunity.[Cha.Sa. Sutra Sthana 15/23]; [Su.Sa.Chikitsa Sthana 33/18] [Cha.Sa. Sutra Sthana 15/23]; [Su.Sa.Chikitsa Sthana 33/18]\nThe selection of medicines for purgation depends upon, softness or hardness of bowel movements and constitution of the patient. Among the plants for purgation, Trivrit (Operculina turpethum) is considered the best because it causes comfortable evacuation. [Cha.Sa. Sutra Sthana 25/40]\nOperculina turpethum has anthraquinone glycoside also known as emodin. Unabsorbed in the small intestine, they are passed to the colon where bacteria liberates the active form, which either acts locally or is absorbed into circulation and gets excreted in bile to act on small intestine. The active principle is believed to work on myenteric plexus to increase peristalsis and decrease segmentation.\nCassia fistula's laxative action comes from a group of well documented compounds called anthraquinones that are found in all cassia and senna plants in varying degrees.\nEranda (Ricinus communis) is used widely as purgative. It mainly contains triglyceride of ricinoleic acid which is a polar long chain fatty acid. It is hydrolysed in the ileum by lipase to ricinoleic acid and glycerol. It is believed to irritate the mucosa and stimulate intestinal contractions.[ verse 9-10]",
+      "verse_refs": [
+        {
+          "start": 9,
+          "end": 10
+        }
+      ],
+      "charaka_refs": [
+        {
+          "sthana": "Kalpasthana",
+          "chapter": 1,
+          "pada": null,
+          "start": 4,
+          "end": 4
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 15,
+          "pada": null,
+          "start": 23,
+          "end": 23
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 25,
+          "pada": null,
+          "start": 40,
+          "end": 40
+        }
+      ],
+      "word_count": 324
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Herbs used for Shirovirechana (catharsis of cephalic region) › Herbs used in enema",
+      "order": 7,
+      "text": "Administration of liquid medicine through the rectal, urethral or vaginal route is collectively known by the term basti (enema) (Sha. Ut. 5/1). In general basti (enema) refers to the administration of medicine through any of the above said routes, but more particularly it refers to the therapeutic enema using the decoction through the rectal route. Administration of medicine done through the urethral or vaginal route is specifically known by the name uttara basti. Moreover the procedure is also practiced to administer the medicine into a sinus wound, where it is referred by the name vrana basti (wound enema).\nBasti (enema) is a prime procedure among purificatory procedures. It is described as the best line of treatment to cure the imbalances of vata. Simultaneously it is also true that this procedure is equally effective in rectifying the abnormal accumulation of pitta as well as kapha dosha.\nDepending upon the composition of medicines used in the administration of enema, it is said to be of two types: asthapana or niruha (with decoction) and anuvasana (with oil).\nThe decoction of herbs used for niruha or asthapana helps in keeping the body healthy as well as prolongs the life span. The enema administered using such herbs is referred as asthapana basti. [Su.Sa.Chikitsa Sthana 35/17-18]\nLikewise, the enema administered predominantly containing sneha (oil) is known as anuvasana basti. Among these two types of enema, niruha (decoction enema) is considered superior to anuvasana (oil enema) because it is more effective in the elimination of vitiated factors. Details about these drugs have been mentioned in Vimana Sthana. [Cha.Sa. Vimana Sthana 8/138-144]\nThe pharmacodynamics of systemic effect of basti (enema) may be understood through the absorption mechanism, concept of systems biology, neural stimulation mechanism, and excretory mechanism. As it is a homogenous emulsion mixture of honey, saindhava (salt), sneha dravya (oil/unctuous material), kalka (paste of drugs), and decoction of crude drugs which is given through rectum. Through rectal route large quantity of drugs can be delivered for systemic circulation. The concept of systems biology is that a change at cellular level can bring changes in tissues, organs and consequently in the whole body. As per recent advancements in medicine, the intestine not only is a highly vascular organ, but is also a highly innervated organ that forms an \"enteric nervous system\" (ENS). ENS may work synergistically with the central nervous system of body. The cleansing action of basti (enema) is related to the facilitation of excretion of morbid substances responsible for the disease process into the colon, from where it is evacuated. [verse 11-14]",
+      "verse_refs": [
+        {
+          "start": 11,
+          "end": 14
+        }
+      ],
+      "charaka_refs": [
+        {
+          "sthana": "Vimanasthana",
+          "chapter": 8,
+          "pada": null,
+          "start": 138,
+          "end": 144
+        }
+      ],
+      "word_count": 426
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Herbs used for Shirovirechana (catharsis of cephalic region) › Panchakarma therapy",
+      "order": 8,
+      "text": "The Sanskrit term Panchakarma denotes five therapeutic procedures. Pancha (five), and karma (work) refer to the therapy that brings about homeostasis. Vamana (emesis), virechana (purgation), asthapana basti (enema), anuvasana basti (purgation) and nasya (nasal therapy) are the five procedures comprising Panchakarma. Sushruta enumerates vamana (emesis), virechana (purgation), basti (enema), nasya (nasal therapy) and raktamokshana (blood-letting) under five purificatory procedure.\nBesides these five purificatory procedures, there are several other therapies like ashchotana, a method of administering medicine in to the eye that are capable of bringing about evacuation of the morbid vitiated factors from the body. However, only five major procedures are referred as Panchakarma procedures. Ability of evacuation, superiority of efficacy, and enormity of the procedure, target dosha (vitiated factor) eradication and various other actions are characteristics of Panchakarma. Though specific procedures like anjana and ashchotana (application of medicine to eye) are capable of evacuating morbid vitiated factors, their efficacy is minimum and restricted to one organ. That is why these procedures are not enlisted in the class of Panchakarma treatment.\nElimination of vitiated factors from the body is the main aim of Panchakarma. Pre-therapeutic procedures, snehana (oleation) and swedana (sudation) are done to shift dosha from peripheral tissues to gut for removal by Panchakarma.\nThere are certain situations in which snehana (oleation) and swedana (sudation) karma may not be necessary before administering bio-purificatory measures. In suitable cases and at appropriate times, a physician is required to eliminate, vitiated factors from gastro-intestinal tract, dominated by kapha, responsible for causing fever by using emetic therapy. In this case emesis is administered even without oleation and sudation therapy.\nAdministration of fatty substances either through the internal route or external route is referred to as snehana chikitsa (oleation). Before evacuation, oleation helps in the mobilization of vitiated factors from the site of morbidity to the site of elimination.\nThe procedure of inducing perspiration by different methods of applying heat to the body is known as swedana (sudation). This procedure helps in the mobilization of vitiated factors into the gastro-intestinal tract from where they are eliminated out of the body.\nThese two preliminary procedures are termed as purvakarma and help in easy and effective administration of the five eliminatory procedures of Panchakarma. These preliminary procedures do not eliminate vitiated factors out of the body, whereas Panchakarma (five eliminatory) therapies have direct role in expelling out vitiated factors. Hence these two preliminary procedures cannot be enumerated under Panchakarma. [15]",
+      "verse_refs": [
+        {
+          "start": 15,
+          "end": 15
+        }
+      ],
+      "charaka_refs": [],
+      "word_count": 404
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Herbs used for Shirovirechana (catharsis of cephalic region) › Medicated gruels",
+      "order": 9,
+      "text": "Shodhana (purificatory) procedures are likely to cause debility in recipients by decreasing the functions of agni. There are specific dietetic regimen prescribed such as samsarjana karma that could restore normal functions of agni.\nJust as a small particle of fire kindled with the help of grass, cow dung etc. starts fire, similarly appetite is enhanced and stabilized with the help of medicated gruel. [Cha.Sa. Siddhi Sthana 1/12-13] [17]\nIn total, 28 gruels are explained which are to be used after the administration of Panchakarma to help re-kindle the digestive fire, simultaneously providing nutrition to the body. Gruels are made of two types of ingredients- cereals and herbs. Rice, barley and other cereals are major food staples, whereas herbs having medicinal properties are second type of ingredients known as veerya pradhana (potency). These herbs are typically classified by their potency - mridu (mild), madhyama (medium) and teekshna (strong). Amalaki (Emblica officinalis), Bilwa (Aegle marmelose), Shunthi (Zingiber officinalis) are respective examples for these three potencies.\nThe detailed methods of preparation of gruel, quantity of water, proportion of medicaments etc. are to be referred from Sudashastra (text book on cookery). [17]\nA proper diet is considered more effective than a hundred medicines and no medication will help a patient who does not observe a strict regimen of diet. In modern science, food articles are primarily classified by their chemical composition such as carbohydrates, proteins, fats, vitamins, minerals etc. But in Ayurveda, such classification is based on the biological action of the food articles and their rasa (taste). For example, while modern science may treat all varieties of rice as one group on the basis of their carbohydrate content, Ayurveda considers that freshly harvested rice, heavy for digestion and aggravates kapha, while old rice stored over six months is considered to be light and easier to digest for an average person. According to modern science, yavagu (gruel) considered sources of carbohydrates, but according to Ayurveda, these gruel not only have nutritive value but also help in curing diseases. Thus, yavagu kalpana (gruel preparation process), a recommended post purificatory formulation for helping in kindling digestive fire, also tones the intestine besides giving the nutrition. [18-33]\nGeneral use and applicability of drugs in relation to bio-purificatory therapies have been described in the first chapter. But in this chapter detailed explanation of these five bio-purificatory therapies along with their particular drug index have been provided. [35]",
+      "verse_refs": [
+        {
+          "start": 18,
+          "end": 33
+        },
+        {
+          "start": 35,
+          "end": 35
+        }
+      ],
+      "verse_refs_dropped": [
+        {
+          "start": 17,
+          "end": 17,
+          "reason": "sentence does not resemble verse 17 (rank None)"
+        },
+        {
+          "start": 17,
+          "end": 17,
+          "reason": "sentence does not resemble verse 17 (rank None)"
+        }
+      ],
+      "charaka_refs": [
+        {
+          "sthana": "Siddhisthana",
+          "chapter": 1,
+          "pada": null,
+          "start": 12,
+          "end": 13
+        }
+      ],
+      "word_count": 399
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Herbs used for Shirovirechana (catharsis of cephalic region) › Medicated gruels › Chart 1: Anna Kalpana (Verse 2/ 17 Chakrapani)",
+      "order": 10,
+      "text": "Sr. No. | Anna kalpana (type of recipe) | Amount of water to be added for cooking\n1. | vilepi | 4 times the quantity of dravya(food material)\n2. | annam | 5 times the quantity of dravya(food material)\n3. | yavagu | 6 times the quantity of dravya(food material)\n4. | peya | 14 times the quantity of dravya(food material)\n5. | manḍa | 14 times the quantity of dravya(food material)",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 72
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Herbs used for Shirovirechana (catharsis of cephalic region) › Medicated gruels › Contemporary researches",
+      "order": 11,
+      "text": "A case study by Kambale et.al. showed that rukshana upakrama therapy in the form of Takra Siddha Yavagu (Gruel for adverse effects due to improper administration of ghee)and Udvartana helped in normalizing lipid profile, reduction of weight; BMI, body circumference and skin fold thickness in case of dyslipidemia.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 48
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Further reading and reference books",
+      "order": 12,
+      "text": "- Acharya Shrinivas Vamana Karma during the Attack of Bronchial Asthma; Ayurmedline; Sixth edition.\n- Ashtanga Hridya of Vagbhatacharya; Text with Sanskrit Commentary 'Sarvanaga sundari'; Edited by Pt. Hari Sadashiva Shastri Paradakara, Published by Nirany Sagar press, Mumbai, Sixth revised edition in 1939. Rprinted by Chaukambha Surabharati Prakashana, Varanasi, 1997.\n- Bhavaprakasha of Bhavamishra, Text with Vidyotini Hindi Commentary; Edited by Mishra Brahmashanakara; Chaukhambha Sanskrit Samsthana; Fifth edition, 1980.\n- Bhagavan Bhise and Singh Gurdip; A clinical study on the Role of Madhutailika Basti and Kokilakshadi Churna in the Management of Vataja Shukradushti with special reference to Teratozoospermia; Ayurmedline, Volume 2 May 2001.\n- Charak Samhita of Agnivesha, Redacted by Charak and Dridhabala; Text with Sanskrit Commentary of Chakrapanidatta, Edited by Vaidya Yadavaji Trikamaji Acharya, Published by Nirany Sagara Press, Mumbai, Third revised edition in 1941. Reprinted by Chaukambha Surabharati Prakashana, Varanasi; 1984.\n- Chakradatta of Chakrapani; Chaukambha orientalia, Varanasi; 1992\n- Dhanukkar Sharadini, Thatte Urmila; The fourth Dimension Time; Ayurveda Unraveled; National Book Trust, India, 1996.\n- Savanur H.V.; A Hnad Book of Ayurvedic Materia medica; Volume 1; Jathar and Sons, Maruthi street, Belgaum; 1950.\n- Haridas Shreedhar Kasture; Ayurvediya Panchakarma Vijnana; Baidyanath Ayurveda Bhavan Limited; 1979.\n- Sharangadhara; Sharangadhara Samhita; Translated inti English by Srikanthamurthy K.R.; Chaukambha Orientalia, Varanasi; 1997.\n- Singh R.H. The classical Ayurvediya Panchakarma Therapy; Recent advances in Panchakarma Therapy; Chaukamabha Sanskrit Series Office; First edition, 1992.\n- Sushruta Samhita of Sushruta, Text with Sanskrit Commentary 'Nibandhasamgraha' of Dalhana, Edited by Jadavaji Trikamaji Acharaya, Published by Nirnaya Sagar Press, Mumbai, Third edition in 1938. Reprinted by Chaukamaba Surabharati Prakashan, Varanasi 2003.\nSend us your suggestions and feedback on this page.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 275
+    }
+  ],
+  "total_sections": 12,
+  "word_count": 2731
+}

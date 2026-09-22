@@ -312,6 +312,72 @@ def check_across(wisdomlib: list[dict], carakaonline: list[dict]) -> dict:
     }
 
 
+COMMENTARY_WORDS = (300_000, 500_000)
+COMMENTARY_LEFTOVER_RE = re.compile(r"<[a-z/][a-z]*|\[\s*edit\b|&#\d+;|&[a-z]{2,6};", re.I)
+
+
+def check_commentary(commentary: list[dict], carakaonline: list[dict]) -> dict:
+    """CarakaOnline's commentary: every chapter, clean text, verse links that exist."""
+    verses = {
+        (c["sthana"], c["chapter_number"]): {
+            v for s in c["shlokas"] if s.get("verse_start") is not None and not s.get("is_colophon")
+            for v in range(s["verse_start"], s["verse_end"] + 1)
+        }
+        for c in carakaonline
+    }
+    for c in load("niimh"):  # verses CarakaOnline lacks, filled from NIIMH
+        verses.setdefault((c["sthana"], c["chapter_number"]), set()).update(v["verse"] for v in c["verses"])
+    sections = [(c, s) for c in commentary for s in c["sections"]]
+    words = sum(s["word_count"] for _, s in sections)
+    missing = [
+        f"{c['sthana']} {c['chapter_number']}: {sorted(need - {s['section'] for s in c['sections']})}"
+        for c in commentary
+        for need in [{"introduction", "tattva_vimarsha", "vidhi_vimarsha"}]
+        if not need <= {s["section"] for s in c["sections"]}
+    ]
+    leftovers = [f"{c['sthana']} {c['chapter_number']} {s['heading'][:40]}" for c, s in sections
+                 if COMMENTARY_LEFTOVER_RE.search(s["text"])]
+    bad_refs = [
+        f"{c['sthana']} {c['chapter_number']} [{r['start']}-{r['end']}]"
+        for c, s in sections for r in s["verse_refs"]
+        if not verses.get((c["sthana"], c["chapter_number"]), set()).issuperset(range(r["start"], r["end"] + 1))
+    ]
+    unnamed = [f"{c['sthana']} {c['chapter_number']}" for c in commentary if not c.get("commentary_source")]
+    # Verses slipping into the commentary (Chikitsasthana 26 nests them under a
+    # sub-heading). Commentary quotes Sanskrit words, even lists of drug names
+    # (Chikitsasthana 23), but not numbered verses: "...||१६||" / "...॥१६॥".
+    verse_like = [
+        f"{c['sthana']} {c['chapter_number']} {s['heading'][:40]}" for c, s in sections
+        if len(re.findall(r"(?:\|\||॥)\s*[०-९]+\s*(?:\|\||॥)", s["text"])) >= 2
+    ]
+    # Citations of the whole text ("Cha.Sa. Sutra Sthana 13/76"). The commentary
+    # sometimes follows another edition's numbering, so most, not all, must resolve.
+    cited = [r for _, s in sections for r in s.get("charaka_refs", [])]
+    unresolved = [
+        f"{r['sthana']} {r['chapter']}/{r['start']}-{r['end']}" for r in cited
+        if not verses.get((r["sthana"], r["chapter"]), set()).issuperset(range(r["start"], r["end"] + 1))
+    ]
+    resolved = 1 - len(unresolved) / len(cited) if cited else 1.0
+    checks = [
+        ("One commentary file per chapter (120)", len(commentary) == TOTAL_CHAPTERS, f"{len(commentary)} files"),
+        ("Introduction, Tattva and Vidhi in every chapter", not missing, f"{len(missing)} missing: {missing[:3]}"),
+        ("Every file names its commentary", not unnamed, f"{len(unnamed)} without commentary_source"),
+        ("No HTML or edit links left", not leftovers, f"{len(leftovers)} sections: {leftovers[:3]}"),
+        ("No verse blocks inside the commentary", not verse_like, f"{len(verse_like)} sections: {verse_like[:3]}"),
+        ("Verse links point to real verses", not bad_refs,
+         f"{sum(len(s['verse_refs']) for _, s in sections)} links; {len(bad_refs)} bad: {bad_refs[:3]}"),
+        ("Charaka citations resolve (>= 90%)", resolved >= 0.9,
+         f"{len(cited)} citations, {resolved:.1%} resolve; unresolved: {unresolved[:4]}"),
+        (f"Word count in {COMMENTARY_WORDS[0]:,}-{COMMENTARY_WORDS[1]:,}",
+         COMMENTARY_WORDS[0] <= words <= COMMENTARY_WORDS[1], f"{words:,} words in {len(sections)} sections"),
+    ]
+    return {
+        "source": "carakaonline_commentary",
+        "checks": [{"check": name, "passed": ok, "detail": detail} for name, ok, detail in checks],
+        "passed": all(ok for _, ok, _ in checks),
+    }
+
+
 def main() -> int:
     report = {"sources": []}
     all_passed = True
@@ -341,6 +407,15 @@ def main() -> int:
             print(f"  [{mark}] {check['check']:<42} {check['detail']}")
         all_passed &= result["passed"]
         report["sources"].append(result)
+
+    commentary = load("carakaonline_commentary")
+    print(f"\n=== carakaonline_commentary — {len(commentary)} files ===")
+    result = check_commentary(commentary, carakaonline)
+    for check in result["checks"]:
+        mark = "PASS" if check["passed"] else "FAIL"
+        print(f"  [{mark}] {check['check']:<42} {check['detail']}")
+    all_passed &= result["passed"]
+    report["sources"].append(result)
 
     REPORTS.mkdir(parents=True, exist_ok=True)
     (REPORTS / "scraping_report.json").write_text(

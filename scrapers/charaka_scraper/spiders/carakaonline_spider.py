@@ -25,6 +25,7 @@ from urllib.parse import quote, urlencode
 import scrapy
 from parsel import Selector
 
+from charaka_scraper.commentary import COMMENTARY_SOURCE, extract_commentary, is_verse_section
 from charaka_scraper.constants import normalize_sthana, STHANA_NUMBER
 from charaka_scraper.items import CarakaOnlineChapterItem
 from charaka_scraper.textutils import clean_text, has_devanagari, strip_tags, word_count
@@ -231,6 +232,11 @@ class CarakaOnlineSpider(scrapy.Spider):
 
         selector = Selector(text=payload["parse"]["text"])
         shlokas = self._extract_shlokas(selector)
+        verse_entries = [
+            {"start": s["verse_start"], "end": s["verse_end"], "english": s["english"]}
+            for s in shlokas if s["verse_start"] is not None and not s["is_colophon"]
+        ]
+        commentary = extract_commentary(payload["parse"]["text"], verse_entries, sthana, chapter_number)
 
         # Labels read "English name (Sanskrit Name Adhyaya)".
         title_match = re.match(r"^(.*?)\s*\(([^)]*Adhyaya[^)]*)\)\s*$", label, re.I)
@@ -251,6 +257,14 @@ class CarakaOnlineSpider(scrapy.Spider):
             shlokas=shlokas,
             total_shlokas=len(shlokas),
             word_count=sum(word_count(s["english"]) for s in shlokas),
+            commentary={
+                "source": "carakasamhitaonline",
+                "kind": "commentary",
+                "commentary_source": COMMENTARY_SOURCE,
+                "sections": commentary,
+                "total_sections": len(commentary),
+                "word_count": sum(s["word_count"] for s in commentary),
+            },
         )
 
     # ------------------------------------------------------------------
@@ -635,12 +649,23 @@ class CarakaOnlineSpider(scrapy.Spider):
         units, current, read_blocks = [], None, set()
         pada = None
         section, inside_verse_section = "", False
+        # Sections holding verse blocks under another title: Nidanasthana 1
+        # prints verses 15-44 under "Knowledge of Jwara (fever)", Kalpasthana 11
+        # its closing verses under "Summary".
+        page = selector.css(".mw-parser-output").get() or ""
+        pieces = H2_SPLIT_RE.split(page)
+        verse_titles = {
+            clean_text(strip_tags(pieces[i])).strip()
+            for i in range(1, len(pieces), 2) if is_verse_section(pieces[i + 1])
+        }
 
         for node in selector.css(".mw-parser-output").xpath(CONTENT_XPATH):
             tag = node.root.tag.lower()
 
             if tag in ("h1", "h2"):
-                inside_verse_section = bool(VERSE_SECTION_RE.match(self._headline(node)))
+                headline = self._headline(node)
+                inside_verse_section = bool(VERSE_SECTION_RE.match(headline)) or bool(headline) and any(
+                    title.startswith(headline) for title in verse_titles)
                 section, current = "", None
                 continue
 

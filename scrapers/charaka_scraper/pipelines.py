@@ -97,6 +97,9 @@ class SaveJsonPipeline:
 
     def process_item(self, item, spider):
         adapter = ItemAdapter(item)
+        if adapter.get("commentary") is not None:
+            self._write_commentary(adapter.asdict())
+            del adapter["commentary"]
         if "chapter_part" in adapter.field_names() and "content" in adapter.field_names():
             key = (adapter["sthana"], adapter["chapter_number"])
             self.pages.setdefault(key, []).append(adapter.asdict())
@@ -109,6 +112,20 @@ class SaveJsonPipeline:
             pages.sort(key=lambda page: page.get("chapter_part") or "")
             self._write(merge_pages(pages))
         logger.info("Wrote %d chapter files to %s", len(self.written), self.out_dir)
+
+    def _write_commentary(self, record: dict) -> None:
+        """CarakaOnline's commentary goes to its own folder, beside the verses."""
+        out_dir = DATA_RAW / "carakaonline_commentary"
+        out_dir.mkdir(parents=True, exist_ok=True)
+        keep = ("sthana", "sthana_number", "chapter_number", "chapter_title_sanskrit",
+                "chapter_title_english", "wiki_page", "url", "scraped_at")
+        commentary = {**record["commentary"], **{key: record[key] for key in keep}}
+        # Source fields first, then the chapter, then the sections.
+        ordered = {key: commentary[key] for key in ("source", "kind", "commentary_source", *keep)}
+        ordered.update(sections=commentary["sections"], total_sections=commentary["total_sections"],
+                       word_count=commentary["word_count"])
+        path = out_dir / f"{slug(record['sthana'], record['chapter_number'])}.json"
+        path.write_text(json.dumps(ordered, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     def _write(self, record: dict) -> None:
         path = self.out_dir / f"{slug(record['sthana'], record['chapter_number'])}.json"

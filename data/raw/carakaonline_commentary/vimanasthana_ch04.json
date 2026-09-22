@@ -1,0 +1,164 @@
+{
+  "source": "carakasamhitaonline",
+  "kind": "commentary",
+  "commentary_source": "carakaonline_modern",
+  "sthana": "Vimanasthana",
+  "sthana_number": 3,
+  "chapter_number": 4,
+  "chapter_title_sanskrit": "Trividha Roga Vishesha Vijnaniya Vimana Adhyaya",
+  "chapter_title_english": "Three methods for knowledge of disease",
+  "wiki_page": "Trividha Roga Vishesha Vijnaniya Vimana Adhyaya",
+  "url": "https://www.carakasamhitaonline.com/index.php?title=Trividha_Roga_Vishesha_Vijnaniya_Vimana_Adhyaya",
+  "scraped_at": "2026-09-22T05:46:08+00:00",
+  "sections": [
+    {
+      "section": "introduction",
+      "heading": "Introduction",
+      "order": 1,
+      "text": "Ayurveda has emphasized the importance, need and application of examination, and has stressed that even truth should be examined first and only then should be accepted. In Sutra Sthana, Chapter 11, four methods of examination of all existing and non-existing subjects of knowledge to be examined have been given.[Cha.Sa. Sutra Sthana 11/17] These four specific methods of examination are aptopadesha (knowledge from authoritative person and scriptures), Pratyaksha (direct observation), Anumana (inference) and yukti (logic based interpretation). For clinical examination of a patient, yukti pramana is included in Anumana because inference should be included in tarka (logic) and yukti [Cha.Sa. Vimana Sthana 4/3-4]. The author did not feel the need for yukti to be done separately in clinical experiment, therefore three-fold ( trividha) method of examination has been described.\nThere are, however, limitations to these tools because all the three examinations should be applied, though sequentially (described later in the chapter), since one cannot rely completely on any one of these examinations. A wise physician should use all three tools together for a thorough assessment of the disease and then reach the final diagnosis. A physician who understands and exercises such practice does not commit any mistake in the treatment of the patients. [Cha.Sa. Vimana Sthana 4/11]\nIt is also interesting to know that these three methods of examination have been defined (with little difference) in Sutra Sthana 11th chapter Tistraishaniya too. On the basis of critical analysis of the subject, it could be opined that the description of three examination methods in Vimana Sthana is much more scientific and applicable in clinical methods while the description of Sutra Sthana chapter Tistraishaniya is applicable in other fields.",
+      "verse_refs": [
+        {
+          "start": 3,
+          "end": 4
+        },
+        {
+          "start": 11,
+          "end": 11
+        }
+      ],
+      "charaka_refs": [
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 11,
+          "pada": null,
+          "start": 17,
+          "end": 17
+        },
+        {
+          "sthana": "Vimanasthana",
+          "chapter": 4,
+          "pada": null,
+          "start": 3,
+          "end": 4
+        },
+        {
+          "sthana": "Vimanasthana",
+          "chapter": 4,
+          "pada": null,
+          "start": 11,
+          "end": 11
+        }
+      ],
+      "word_count": 276
+    },
+    {
+      "section": "tattva_vimarsha",
+      "heading": "Tattva Vimarsha (Fundamental Principles)",
+      "order": 2,
+      "text": "- Diagnosis of a disease should be done thoroughly using the trividha pariksha consisting of aptopadesha (authoritative knowledge), Pratyaksha (physical examination by direct observation) and Anumana (interpretation, evaluation and assessment).",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 30
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Methods of clinical examination",
+      "order": 3,
+      "text": "This chapter solely deals with the methods of clinical examination of the patient. Various types of examinations viz. examination of disease (roga pariksha), patient (rogi pariksha), three types of examination (trividha pariksha), six types (shadvidha pariksha), eight types (ashtavidha pariksha), and ten types (dashavidha pariksha) are described in Ayurveda for the examination of the patient and the diagnosis of the disease. All these examinations can be included under umbrella of three types (trividha pariksha) described in this chapter.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 78
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Methods of clinical examination › Authoritative instructions (Aptopadesha)",
+      "order": 4,
+      "text": "The experience based knowledge by authorities ( aptopadesha) gives all the details of the disease i.e. its causative factors, pathogenesis and treatment and thus, provides all the theoretical knowledge of the disease which is helpful during clinical examination.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 38
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Methods of clinical examination › Direct perception (Pratyaksha)",
+      "order": 5,
+      "text": "Knowledge by direct perception ( Pratyaksha) deals with direct examination of the patient by the physician. The physician has to use all his senses during the examination, in which he has to look for various signs and symptoms, changes in the color etc. Any information collected through inference (anumana) and direct perception ( Pratyaksha) provide only limited details of existing pathologies in the body. Now the physician has to use his own intellect and tries to establish the relation between the signs and symptoms and the likely pathologies in the body. He has to use his logic and reasoning and apply it properly in finalizing the vitiated dosha in the body.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 111
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Methods of clinical examination › Inference",
+      "order": 6,
+      "text": "Inference (anumana) helps the physician to deduce and draw inferences, where it is not possible to visualize or see, in order to draw certain conclusions or understand causation of an ailment.\nThe methods of clinical examination are comprehensively described in this chapter. In Ayurveda, emphasis is given to the use of the five senses in examining a patient. First hand information gathered through the physical examination by five senses is critical to the process of diagnosis. These three types of examinations are also used to assess bad prognosis of the disease and to identify the arishta (signs and symptoms of imminent death) also. [Cha.Sa. Indriya Sthana 1/4]",
+      "verse_refs": [],
+      "charaka_refs": [
+        {
+          "sthana": "Indriyasthana",
+          "chapter": 1,
+          "pada": null,
+          "start": 4,
+          "end": 4
+        }
+      ],
+      "word_count": 107
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Updates from Ayurveda texts",
+      "order": 7,
+      "text": "In other texts of Ayurveda, various references of one type, two types, three types, four types, six types, eight types, ten types, eleven types, and twelve types of examination of the patient are described. Some important are as given below:\ni)In Sushruta samhita,three fold like inspection(darshana), palpation (sparshana) and interrogation (prashana) are described. Six fold examination (5 sense ( indriya) and interrogation (prashana pareeksha)) is also described.\nii)Yogaratnakar text describes eight fold examination viz. pulse(nadi), bowel habit/stool examination ( mala), urine examination ( mutra), tongue (jihwa), sound (shabda), touch (sparsha), sight (drik) and features (akriti). This is widely used in general examination of the patient.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 105
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Contemporary methods",
+      "order": 8,
+      "text": "Examinations like inspection, palpation, percussion and auscultation are part of direct perception ( Pratyaksha pariksha). Nowadays, various new techniques like X-ray, USG, CT Scan, MRI etc. are in use that augment direct perception. Abnormal findings suggest the underlying pathologies in the body with the use of inference (anumana pariksha). But over-dependence on technology has made the doctors move away from the use of their sensory perception and from prima facie clinical diagnosis. Excessive use of technology makes the process of diagnosis more complicated, costly and time consuming. The most important disadvantage of using technology is that it is reducing the use of logic and reasoning ( yukti) by a physician. It also has influence on the doctor patient relationship. The most important thing which has been described is to perceive in to the soul of the patient to make correct diagnosis and is somewhere missing due to excessive use of technology. Proper use of the three types (trividha pariksha) by a physician with required use of technology, will help him to reach up to the diagnosis immediately, correctly and will also be cost effective to the patient.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 187
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Principles of knowledge of new diseases (anukta vyadhi)",
+      "order": 9,
+      "text": "The disease which are not described in the Ayurveda texts or newly introduced disease can be identified by applying the principles described in this chapter. It can be applied for knowing the complete details of the newer diseases including treatment.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 40
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Fundamental principles of clinical research",
+      "order": 10,
+      "text": "This chapter also mentions fundamental principles of clinical research. The methods of diagnosis of disease and examination of patient can be applied in clinical research.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 25
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Scope of further research",
+      "order": 11,
+      "text": "There is a wide scope of research on the following topics and concepts described in this chapter:\n- Principle of Clinical Research in Ayurveda\n- Clinical Diagnosis in Ayurveda\n- Principle of development of tools for examination of the patients\n- Principle of detailed description of newer/unknown diseases",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 48
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Related chapters",
+      "order": 12,
+      "text": "Tistraishaniya Adhyaya, Rogabhishagjitiya Vimana",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 4
+    }
+  ],
+  "total_sections": 12,
+  "word_count": 1049
+}

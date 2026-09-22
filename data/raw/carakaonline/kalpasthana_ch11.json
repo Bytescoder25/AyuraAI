@@ -8,7 +8,7 @@
   "chapter_title_english": "Pharmaceutical preparations of Saptala and Shankhini",
   "wiki_page": "Saptalashankhini Kalpa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Saptalashankhini_Kalpa_Adhyaya",
-  "scraped_at": "2026-09-21T13:12:20+00:00",
+  "scraped_at": "2026-09-22T05:46:06+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -178,8 +178,21 @@
       "verse_inferred": false,
       "is_colophon": false,
       "is_note": false
+    },
+    {
+      "shloka_number": "18-19",
+      "verse_start": 18,
+      "verse_end": 19,
+      "verse_part": null,
+      "sanskrit": "तत्र श्लोकौ-\nकषाया दश षट् चैव षट् तैलेऽष्टौ च सर्पिषि|\nपञ्च मद्ये त्रयो लेहा योगः कम्पिल्लके तथा||१८||\nसप्तलाशङ्खिनीभ्यां ते त्रिंशदुक्ता नवाधिकाः|\nयोगाः सिद्धाः समस्ताभ्यामेकशोऽपि च ते हिताः||१९||",
+      "transliteration": "tatra ślōkau-\nkaṣāyā daśa ṣaṭ caiva ṣaṭ tailē'ṣṭau ca sarpiṣi|\npañca madyē trayō lēhā yōgaḥ kampillakē tathā||18||\nsaptalāśaṅkhinībhyāṁ tē triṁśaduktā navādhikāḥ|\nyōgāḥ siddhāḥ samastābhyāmēkaśō'pi ca tē hitāḥ||19||",
+      "english": "Sixteen preparations with decoctions, six in oil, eight in ghee, five in fermented liquors, three as linctus and one with kampillaka thus total thirty nine tested formulations of saptala & shankhini have been described. They are useful in combination or separately.",
+      "section": "",
+      "verse_inferred": false,
+      "is_colophon": false,
+      "is_note": false
     }
   ],
-  "total_shlokas": 13,
-  "word_count": 566
+  "total_shlokas": 14,
+  "word_count": 607
 }

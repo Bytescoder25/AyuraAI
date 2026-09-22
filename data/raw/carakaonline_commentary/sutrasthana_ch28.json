@@ -1,0 +1,241 @@
+{
+  "source": "carakasamhitaonline",
+  "kind": "commentary",
+  "commentary_source": "carakaonline_modern",
+  "sthana": "Sutrasthana",
+  "sthana_number": 1,
+  "chapter_number": 28,
+  "chapter_title_sanskrit": "Vividhashitapitiya Adhyaya",
+  "chapter_title_english": "Sequential effects of food and beverages",
+  "wiki_page": "Vividhashitapitiya Adhyaya",
+  "url": "https://www.carakasamhitaonline.com/index.php?title=Vividhashitapitiya_Adhyaya",
+  "scraped_at": "2026-09-22T05:46:09+00:00",
+  "sections": [
+    {
+      "section": "introduction",
+      "heading": "Introduction",
+      "order": 1,
+      "text": "The preceding chapter dealt with properties of various dietary articles and preparations, while this one explains digestion and metabolism processes in brief. Even though Vividhashitapitiyam means different kinds of eatables and drinks, the chapter gives a detailed explanation of assimilation of food and its transformation into body tissues and diseases caused due to an abnormality of dhatus along with their line of treatment. Some references to this are also available later in the Charak Samhita Chikitsa Sthana 15th chapter ( Grahani Chikitsa).\nWholesome food is vital for the nourishment of human body, the creation of healthy tissues, maintenance of health, and for the prevention of disease. Not following a wholesome food regimen causes vitiation of dosha. These dosha then reside within dhatu (tissue elements), upadhatu(tissues formed from the essence of dhatu during transformation process), or mala (metabolic wastes). In certain situations, the vitiated dosha get aggravated to cause diseases. The entire process is explained with clinical features of association of vitiated dosha with the respective pathogen. The causative factors for movement of dosha from the periphery to the gut and vice versa are important to understand the disease and prescribe the appropriate purification process. Digestion and assimilation are the most important physiological process in the body. Any abnormality in this process results in the improper formation of the dhatu thus resulting in either deficiency or excessive formation of dhatu resulting in disorders. The causes for the movement of vitiated dosha from alimentary tract ( koshtha) to the raktadi dhatu and skin ( shakha) results in the occurrence of diseases. Moving the dosha back to alimentary tract ( koshtha) and after that removing them eliminates diseases. The line of treatment of various diseases due to an abnormality in the dhatu is mentioned in this chapter. Thus, the chapter presents important aspects of food, digestion, metabolism, immunity, diseases of affected tissues, and guidelines for their treatment.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 314
+    },
+    {
+      "section": "tattva_vimarsha",
+      "heading": "Tattva Vimarsha (Fundamental Principles)",
+      "order": 2,
+      "text": "- Food is considered as prana or vital force, hence in this chapter, the process of transformation of this food into dhatu or body tissue into a fuel that sustains prana has been mentioned elaborately. [2]\n- Panchabhutagnis are responsible for the digestion of specific components of food.\n- If dhatavagni, dhatvahi strotas and dhatuposhakrasavahi vyana vayu (enzymes for tissue metabolism, specific channels, and specific nutrient transporters) are normal, then normal tissues are created. All tissues, throughout life, continuously help in the nourishment of other tissues.\n- The metabolic process of ahara rasa (the end product of digestion) results in the formation of nourishing and waste products.\n- The body is formed from food, and even diseases also originate from food. Wholesome and unwholesome foods are responsible for happiness and unhappiness respectively. [Cha.Sa. Sutra Sthana 28/45]\n- Apart from unwholesome food, many other etiological factors for disease production are present, like a change of season, intellectual errors, unwholesome contacts (excessive, wrong and over-utilization) of senses of sound, touch, vision, taste and smell. [Cha.Sa. Sutra Sthana 28/7]\n- All unwholesome food articles are not equally harmful, all the dosha are not of equal strength, and all the bodies are not capable of preventing disease. [Cha.Sa.[[Sutra Sthana 28/7]\n- The doshas become acute and extremely difficult to manage when they get associated with multiple factors, get further aggravated or complicated when treated with a mutually contradictory therapy, become deep rooted, chronic, get vitiated in one of the ten seats of prana, and afflict vital centers of the body known as marma. [Cha.Sa. Sutra Sthana 28/7]\n- Individuals, who are excessively obese, emaciated, whose muscles, blood and bone are depleted, who are very weak physically, who are habituated to unwholesome food, who consume inadequate quantities of food, and who possess weak mind cannot withstand diseases. [Cha.Sa. Sutra Sthana 28/7]\n- The specific diseases ( dhatu pradoshaja vikara) are caused due to an interplay between dosha and dushya and manifest as systemic disorders. [Cha.Sa. Sutra Sthana 28/8]\n- All living beings strive to attain the goal of happiness and follow the right and the wrong path depending on their awareness and ignorance. [Cha.Sa. Sutra Sthana 28/35]\n- Multiple factors are responsible for health and disease - a healthy person can contract a disease despite following a very healthy lifestyle.",
+      "verse_refs": [
+        {
+          "start": 2,
+          "end": 2
+        },
+        {
+          "start": 45,
+          "end": 45
+        },
+        {
+          "start": 7,
+          "end": 7
+        },
+        {
+          "start": 8,
+          "end": 8
+        },
+        {
+          "start": 35,
+          "end": 35
+        }
+      ],
+      "charaka_refs": [
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 28,
+          "pada": null,
+          "start": 45,
+          "end": 45
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 28,
+          "pada": null,
+          "start": 7,
+          "end": 7
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 28,
+          "pada": null,
+          "start": 8,
+          "end": 8
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 28,
+          "pada": null,
+          "start": 35,
+          "end": 35
+        }
+      ],
+      "word_count": 385
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Kshira Dadhi Nyaya (milk-curd transformation phenomena/ analogy)",
+      "order": 3,
+      "text": "- The formation of dhatu involves the transformation of rasa dhatu into rakta dhatu, rakta dhatu into mamsa dhatu, etc., in the presence of respective dhatvagni in a similar manner as milk gets converted into curd, curds into butter and butter into ghee. According to Acharya Harita, within seven days rasa dhatu gets transformed into shukra dhatu. Even though this theory appears to be hypothetical, recent modern research has shown that this kind of transformation is possible. A team of Japanese and American scientists has managed to convert human skin cells into formed embryos by bathing them in weak citric acid for a duration of 30 minutes. Researchers at Stanford University transformed skin fibroblast cells from mice into working neurons by inserting genes that encode transcription factors. Researchers at Wake Forest University School of Medicine have successfully isolated stem cells from human skin, expanded them in the laboratory and coaxed them into becoming fat, muscle and bone cells. More recently, scientists have successfully made immature sperm cells from human bone marrow samples. Therefore, the formation of shukra dhatu from majja dhatu is proved by these scientific evidence.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 187
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Kedari Kulya Nyaya (vascular network)",
+      "order": 4,
+      "text": "- According to Kedari Kulya Nyaya innumerable microvascular channels transport nourishment to their respective sites in dhatu [tissues] in the body. The cells and tissues are bathed with nutrient plasma. But mere tissue perfusion is not enough to complete the process of nourishment. It needs the complementary play of two subsequent nyayas. [Cha.Sa.Sutra Sthana 28/4], [Cha.Sa.Chikitsa Sthana 15/36]\n- Per modern science, vesicles transport nutrients to the target organs and get controlled by a set of genes [discovered by Randy Schekman]. Further, James Rothman found out that protein machinery allows vesicles to fuse with their targets and permits transfer of nutrients to their target tissue. Thomas Sudhof revealed how signals instruct vesicles to release their cargo with precision. Through their discoveries, Rothman, Schekman and Sudhof have revealed the exquisitely precise control system for the transport and delivery of cellular cargo. Disturbances in this system have deleterious effects and contribute to conditions such as neurological diseases, diabetes, and immunological disorders.",
+      "verse_refs": [
+        {
+          "start": 4,
+          "end": 4
+        }
+      ],
+      "charaka_refs": [
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 28,
+          "pada": null,
+          "start": 4,
+          "end": 4
+        },
+        {
+          "sthana": "Chikitsasthana",
+          "chapter": 15,
+          "pada": null,
+          "start": 36,
+          "end": 36
+        }
+      ],
+      "word_count": 159
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Khale Kapota Nyaya (distribution system)",
+      "order": 5,
+      "text": "- According to Khale Kapota Nyaya [distribution system], nutrients get directly absorbed by tissues selectively just as pigeons eat the grain of their choice. As per modern research, nutrients are transported to target tissues using vesicles and plasma binding/ transporter proteins when vesicles fuse with target membranes. Cells in those tissues have different organelles that produce various molecules like hormones, neurotransmitters, cytokines and enzymes etc. having specific functions that trigger at the right time and the target site.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 78
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Cross references of physiological aspects",
+      "order": 6,
+      "text": "- Rakta vibaddhamargatvan mamsa sinna prapadyate.: If a channel is obstructed, the sequential transformation of tissue is impaired.\n- Langhana (reducing therapy) is the line of treatment for all the rasa dhatuja [body fluids] disorders [Cha.Sa. Sutra Sthana 28/25].\n- Treatment of raktaja [blood] disorders is mentioned in Vidhishonitiya Adhyaya [Cha.Sa. Sutra Sthana 24]. The treatment for raktaja vikara should be planned as per raktapitta, along with virechana, upavasa and raktamokshana [purgation, fasting, and bloodletting] [Cha.Sa. Sutra Sthana 24/18], [Cha.Sa Sutra Sthana 28/25]\n- The mamsa dhatuja disorders should be treated with purification, surgery, usage of alkali and agnikarma [cauterization]. [Cha.Sa Sutra Sthana 28/26]\n- The treatment of meda dhatuja disorders is mentioned in Ashtauninditiya Adhyaya. [Cha.Sa. Sutra Sthana 21]\n- Guru Chatarpanam Dadhyat Sthulanam Karshanam Prati diet modification, exercise, purification, and drugs. [Cha.Sa Sutra Sthana 21/20] [Cha.Sa Sutra Sthana 28/26]\n- Asthi dhatugata disorders should be treated with Panchakarma, especially basti (enema) prepared from bitter drugs, milk and ghee should be administered. [Cha.Sa Sutra Sthana 28/27]\n- Majja dhatu and shukra dhatugata disorders should be treated with food and drugs having a sweet and bitter taste. Coitus, exercise and timely purification as required should be engaged in [Cha.Sa Sutra Sthana 28/28].\n- The treatment of disorders of sense organs is mentioned in Trimarmiya Chikitsa, [Cha.Sa. Chikitsa Sthana 26] [Cha.Sa Sutra Sthana 28/29].\n- The treatment of disorders of ligaments, blood vessels, and tendons is mentioned in Vatavyadhi Chikitsa [Cha.Sa. Chikitsa Sthana 28] [Cha.Sa Sutra Sthana 28/30].\n- The treatment of disorders of waste products is mentioned in Naveganadharaniya Adhyaya [Cha.Sa. Sutra Sthana 7] and few aspects in other sections [Cha.Sa., Sutra Sthana 28/30].",
+      "verse_refs": [
+        {
+          "start": 25,
+          "end": 25
+        },
+        {
+          "start": 26,
+          "end": 26
+        },
+        {
+          "start": 27,
+          "end": 27
+        },
+        {
+          "start": 28,
+          "end": 28
+        },
+        {
+          "start": 29,
+          "end": 29
+        },
+        {
+          "start": 30,
+          "end": 30
+        }
+      ],
+      "charaka_refs": [
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 28,
+          "pada": null,
+          "start": 25,
+          "end": 25
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 24,
+          "pada": null,
+          "start": 18,
+          "end": 18
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 28,
+          "pada": null,
+          "start": 26,
+          "end": 26
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 21,
+          "pada": null,
+          "start": 20,
+          "end": 20
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 28,
+          "pada": null,
+          "start": 27,
+          "end": 27
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 28,
+          "pada": null,
+          "start": 28,
+          "end": 28
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 28,
+          "pada": null,
+          "start": 29,
+          "end": 29
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 28,
+          "pada": null,
+          "start": 30,
+          "end": 30
+        }
+      ],
+      "word_count": 274
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Abbreviations",
+      "order": 7,
+      "text": "Cha. = Charak, Sa. = Samhita",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 6
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Related Chapters",
+      "order": 8,
+      "text": "Sroto Vimana\nSend us your suggestions and feedback on this page.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 11
+    }
+  ],
+  "total_sections": 8,
+  "word_count": 1414
+}

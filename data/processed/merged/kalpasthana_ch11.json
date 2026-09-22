@@ -18,10 +18,10 @@
         "verses": 15
       }
     ],
-    "niimh": "https://niimh.nic.in/ebooks/ecaraka/",
+    "niimh": null,
     "manual": false
   },
-  "source_version": "f5e9723+dirty",
+  "source_version": "f57bc15+dirty",
   "passages": [
     {
       "passage_id": "kalpasthana_ch11_v001-002",
@@ -380,39 +380,27 @@
       "verse_end": 19,
       "verse_label": "18-19",
       "section": "Summary",
-      "sanskrit": "तत्र श्लोकौ- कषाया दश षट् चैव षट् तैलेऽष्टौ च सर्पिषि। पञ्च मद्ये त्रयो लेहा योगः कम्पिल्लके तथा॥१८॥\nसप्तलाशङ्खिनीभ्यां ते त्रिंशदुक्ता नवाधिकाः। योगाः सिद्धाः समस्ताभ्यामेकशोऽपि च ते हिताः॥१९॥",
-      "transliteration": "tatra ślōkau- kaṣāyā daśa ṣaṭ caiva ṣaṭ tailē'ṣṭau ca sarpiṣi। pañca madyē trayō lēhā yōgaḥ kampillakē tathā॥18॥\nsaptalāśaṅkhinībhyāṁ tē triṁśaduktā navādhikāḥ। yōgāḥ siddhāḥ samastābhyāmēkaśō'pi ca tē hitāḥ॥19॥",
-      "transliteration_generated": true,
-      "english": "Sixteen preparations of decoctions, six preparations in oil, eight in ghee, five in wine, three preparations of linctuses and one preparation with kamala, thus, in all, thirty-nine tested preparations are there of soap-pod and clenolepis used in combination. They (soap-pod and clenolepis) are beneficial, used either together or even singly.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
+      "sanskrit": "तत्र श्लोकौ-\nकषाया दश षट् चैव षट् तैलेऽष्टौ च सर्पिषि।\nपञ्च मद्ये त्रयो लेहा योगः कम्पिल्लके तथा॥१८॥\nसप्तलाशङ्खिनीभ्यां ते त्रिंशदुक्ता नवाधिकाः।\nयोगाः सिद्धाः समस्ताभ्यामेकशोऽपि च ते हिताः॥१९॥",
+      "transliteration": "tatra ślōkau-\nkaṣāyā daśa ṣaṭ caiva ṣaṭ tailē'ṣṭau ca sarpiṣi।\npañca madyē trayō lēhā yōgaḥ kampillakē tathā॥18॥\nsaptalāśaṅkhinībhyāṁ tē triṁśaduktā navādhikāḥ।\nyōgāḥ siddhāḥ samastābhyāmēkaśō'pi ca tē hitāḥ॥19॥",
+      "transliteration_generated": false,
+      "english": "Sixteen preparations with decoctions, six in oil, eight in ghee, five in fermented liquors, three as linctus and one with kampillaka thus total thirty nine tested formulations of saptala & shankhini have been described. They are useful in combination or separately.",
+      "english_source": "carakaonline",
+      "english_alt": "Sixteen preparations of decoctions, six preparations in oil, eight in ghee, five in wine, three preparations of linctuses and one preparation with kamala, thus, in all, thirty-nine tested preparations are there of soap-pod and clenolepis used in combination. They (soap-pod and clenolepis) are beneficial, used either together or even singly.",
+      "english_alt_source": "wisdomlib",
+      "sanskrit_source": "carakaonline",
       "source_labels": {
-        "wisdomlib": [
+        "carakaonline": [
           "18-19"
         ],
-        "niimh": [
-          "18",
-          "19"
+        "wisdomlib": [
+          "18-19"
         ]
       },
       "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "18",
-          "note": "Sanskrit from niimh, checked against [17]"
-        },
-        {
-          "source": "niimh",
-          "label": "19",
-          "note": "Sanskrit from niimh, checked against [17]"
-        }
-      ],
-      "word_count": 50
+      "alignment": "ok",
+      "alignment_score": 0.5,
+      "notes": [],
+      "word_count": 41
     }
   ],
   "closing_lines": [
@@ -429,18 +417,18 @@
   "merge_stats": {
     "passages": 13,
     "verses": 19,
-    "both_english": 12,
+    "both_english": 13,
     "carakaonline_english_only": 0,
-    "wisdomlib_english_only": 1,
+    "wisdomlib_english_only": 0,
     "no_english": 0,
     "no_sanskrit": 0,
-    "sanskrit_gap_filled": 1,
-    "alignment_checked": 12,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 13,
     "alignment_doubtful": 0,
     "realigned": 0,
     "agreement_score": 1.0,
     "closing_lines": 1,
-    "words_english": 616,
-    "words_english_alt": 503
+    "words_english": 607,
+    "words_english_alt": 553
   }
 }

@@ -1,0 +1,225 @@
+{
+  "source": "carakasamhitaonline",
+  "kind": "commentary",
+  "commentary_source": "carakaonline_modern",
+  "sthana": "Chikitsasthana",
+  "sthana_number": 6,
+  "chapter_number": 20,
+  "chapter_title_sanskrit": "Chhardi Chikitsa Adhyaya",
+  "chapter_title_english": "Management of Chhardi (vomiting)",
+  "wiki_page": "Chhardi Chikitsa Adhyaya",
+  "url": "https://www.carakasamhitaonline.com/index.php?title=Chhardi_Chikitsa_Adhyaya",
+  "scraped_at": "2026-09-22T05:46:07+00:00",
+  "sections": [
+    {
+      "section": "introduction",
+      "heading": "Introduction",
+      "order": 1,
+      "text": "After explaining the Atisara Chikitsa (treatment of diarrhea), there is a description of Chhardi Chikitsa. The word chhardi is derived from the root chhard vamane. The word chhad means gripping ( avritta or achhadana) and ard means pain ( peedha). The other words like chhardah, chhardana, chhardi, chhardika, etc. are considered as the synonyms of chhardi. The words chhardi and vamana, both are used in the sense of vomiting but have basic differences. Chhardi is a pathological condition where the sufferer is exposed to particular predisposing factors for vomiting and as a result, suffers from the particular condition called chhardi. On the other hand vamana is one of the purification therapies of Panchakarma (five purification procedures in Ayurveda) where the physician intends to induce vomiting to expel out vitiated kapha and pitta. In general, the vitiated dosha accumulate in stomach and are thrown out from the body through various channels. There are two major channels from which the body generally does such excretory mechanism. The one is adhomārga (excretion through downward channel) for which the description of atisara is given in previous chapter and the other one is urdhvabhaga (excretion through the upward channel) where the description of chhardi is discussed here. Chhardi comes under the category of koshtha rasayani shrita vyadhi (diseases of GI tract) whose roots are in mahasrotas (GI tract) and manovaha (mind) srotasa. The amashaya and rasayani are the involved avayavas (organs) in this disease. The management of this disease is by the pharmacological treatment through various herbs/combinations, dietary modifications and psychological counseling. The preventive aspect includes avoidance of causative factors and enhancement in psychological strength to specific items/factors. The curative treatment focuses on pharmacotherapy depending upon dosha dominance and mild samshodhana (expelling out the vitiated dosha).",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 291
+    },
+    {
+      "section": "tattva_vimarsha",
+      "heading": "Tattva Vimarsha (Fundamental Principles)",
+      "order": 2,
+      "text": "- Chhardi (vomiting) can be either caused by vitiation of endogenous dosha or by exogenous factors like in dvistartha-yogaja-chhardi (that results from contact with unpleasant sense objects).\n- The dosha vitiation due to their own specific causative factors lead to irritation of stomach, spread through rasayani (channels carrying rasa) resulting in chhardi. Different types of chhardi shall be diagnosed based on the specific etio-pathogenesis and clinical presentation.\n- Mind and sense objects play significant role in pathogenesis of chhardi due to exposure to unwholesome objects.\n- The prognosis of chhardi depends upon strength of patient, bouts, presence of associated disorders and complications, contents of vomitus.\n- All the types of vomiting are considered originating from the agitations of the dosha in the stomach. Therefore, fasting therapy is first principle of treatment. Purification therapies of kapha and pitta are administered to expel out vitiated dosha. These therapies are contraindicated in cases of vata dominance. The choice of therapy depends upon strength of patient and type of vitiated dosha.\n- The drugs having nutritive properties, carminative, dosha pacifying actions are prescribed in the treatment of chhardi.\n- Sublingual, pleasant tasting linctus, mild purgative to open the channel to lower G I tract.\n- During initial stage of chhardi, because of irritated stomach, anti-emetic treatment is not advised. Soothing, taste enhancing and nutritive liquid substances should be given. Mind diverting and entertaining activities are also advised.\n- The treatment of complications arising from vomiting should be done according to the lines suggested in respect of each of those ailments.\n- In persistent vomiting vata invariably gets aggravated because of loss of tissue elements. Therefore, in case of chronic vomiting medications that are bulk promoting, vata pacifying, upastambhana (astringents) and brimhana (nutritive) should be administered.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 291
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Pathogenesis",
+      "order": 3,
+      "text": "Mahasrotus (gastrointestinal tract) has two parts, upper part is annavaha srotus and lower part is purishavaha srotus. Atisara is related to purishavaha srotus and chhardi is to annavaha srotus. Etiological factors of chhardi are irritating food and practices to amashaya (stomach). They are vata vitiating, impairing annavaha srotus. Even before the digestion process starts the food comes out because of action of urdhvavata or udanavata, therefore, there is no involvement of agni. Chhardi is a defense mechanism to expel the toxins out of the stomach. There is vacuum created by repeated expulsion of stomach contents and rasayinis (villi) instead of their normal function of absorption, they start secreting body fluids into to the stomach.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 114
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Types of chhardi",
+      "order": 4,
+      "text": "Diseases are classified according to the dominance of dosha -involved and their mutual amalgamation, which are of four types. The 5th type of chhardi ( dwishtarthayoga) is due to aversive food related to the involvement of panchagyanendriyas (five sense organs) and their vishaya upalabdhi [Cha. Sa. Sutra Sthana 1/54] (perceivance of senses). The contact through rupa (visible) or rasa (taste) or gandha (smell) or sparsha (touch) or shabda (hear) or in combination with each other, stimulates body mechanism which results in dwistarthayoga chhardi (vomiting due to aversion). One cannot exclude the role of manah (mind) as predisposing factor in causing dwistarthayoga chhardi.\nDouhruda janita (pregnancy induced vomitting), satmya prakopaja (vomiting due to inadequacy of substances) and krimija (vomiting due to microbial infection) type of chhardi are other causes of chhardi.",
+      "verse_refs": [],
+      "charaka_refs": [
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 1,
+          "pada": null,
+          "start": 54,
+          "end": 54
+        }
+      ],
+      "word_count": 130
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Types of chhardi › Vataja chhardi",
+      "order": 5,
+      "text": "There are many factors that increase vata in the sharira. Particular ahara (food), vihara (lifestyle) and mental factors increase vata and its gunas (properties). This aggravation of vata gunas like rukshata (dryness), laghuta (lightness), etc. plays a role in causing vataja chhardi. [ Cha. Sa. Sutra Sthana 1/59] dosha conjugate ( sammurchhana [ Cha. Sa. Sutra Sthana 18/46] with a particular organ ( mahasrotas, amashaya, marma (vital organ), urdhwabhaga (upper trunk, etc) as dushyas (affected dhatu) to cause vataja chhardi (as utkshepana (upward movement), adhahkshepana (downward movement), etc are the karmas (actions) of vayu)-(7-9).",
+      "verse_refs": [],
+      "charaka_refs": [
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 1,
+          "pada": null,
+          "start": 59,
+          "end": 59
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 18,
+          "pada": null,
+          "start": 46,
+          "end": 46
+        }
+      ],
+      "word_count": 94
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Types of chhardi › Pittaja chhardi",
+      "order": 6,
+      "text": "Nidanas of pittaprakopaka increase pitta in nature and cause provocation of gunas like ushna (hot), tikshna (sharp), snigdha (unctous), etc. [ Cha. Sa. Sutra Sthana 1/60] in the body. This aggravated pitta joins ( sammurchhana) with a particular organ ( rasayani, amashaya, marma, urdhwabhaga, etc) as dushyas. The conjugation of dosha and dushya has affinity towards urdhwabhaga which results in pittaja chhardi (10-11).",
+      "verse_refs": [],
+      "charaka_refs": [
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 1,
+          "pada": null,
+          "start": 60,
+          "end": 60
+        }
+      ],
+      "word_count": 63
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Types of chhardi › Kaphaja chhardi",
+      "order": 7,
+      "text": "Nidanas of kaphaprakopaka increase kapha in nature which causes provocation of guna like guru (heavyness), sheeta (coldness), manda (slowness), etc. [ Cha. Sa. Sutra Sthana 1/60] in the body. This aggravated kapha joins ( sammurchhana) with a particular organ ( urah (chest), shirah (head), rasayani marma, urdhwabhaga, etc.) as dushyas. This amalgamation of dosha and dushya has affinity towards urdhwabhaga which results in kaphaja chhardi(12-13).",
+      "verse_refs": [],
+      "charaka_refs": [
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 1,
+          "pada": null,
+          "start": 60,
+          "end": 60
+        }
+      ],
+      "word_count": 65
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Types of chhardi › Sannipataja chhardi",
+      "order": 8,
+      "text": "Intake of diet containing all rasas or tastes ideal but the intake of food with imbalances in rasas leads to the vitiation of tridoshas [Cha.Sa.Sutra Sthana 26/90-101]and causes sannipataja chhardi which has varied manifestations covering broad signs of tridosha involvement ( verses 14-15).\nThe sama-varna-gandha (color & smell similar to) of vomitus is due to conjugation with purisha (stool) and mutra (urine). This conjugation indicates involvement of multiple srotasas and have tendency towards asadhyata (incurable)[Cha. Sa. Vimana Sthana 5/3] ( verses 16-17).\nExcessive loss of any dhatu ( rasa dhatu - rakta -vasa, etc) due to physical exercise or vamana vega (bouts) or arising out of any complications in the form of diseases like kasa (cough), shwasa (asthama), jwara (fever), etc. are considered to be life threatening.",
+      "verse_refs": [],
+      "charaka_refs": [
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 26,
+          "pada": null,
+          "start": 90,
+          "end": 101
+        },
+        {
+          "sthana": "Vimanasthana",
+          "chapter": 5,
+          "pada": null,
+          "start": 3,
+          "end": 3
+        }
+      ],
+      "word_count": 127
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Treatment",
+      "order": 9,
+      "text": "- Langhana becomes the first line of treatment in chhardi as shamana chikitsa (pacificatory treatment). Samshodha can be preferred where dosha are in utklishtha stage and ready to be expelled out. Vamana is recommended when dosha are accumulated in amashaya or amashayottha (originating from stomach or upper gastro-intestinal tract). Whereas virechana is recommended in case of post- amashayottha (in lower gastro-intestinal tract) accumulated dosha, considering nearest route of samshodhana. The choice of drugs should be done as per the doshanashakatva (capacity to subside the vitiated dosha) ( verse 20).\n- Haritaki is known for its laxative action ( anulomaneeya). It not only tridoshahara but also possesses many more qualities [Cha. Sa. Chikitsa Sthana 1/1/29-34] which can be helpful for samprapti vighanatana (breaking pathogenesis) in chhardi. The choice of hridaya dravya (liking to mind) is recommended in chhardi which should be given with madya (alcohol) and dugdha (cow milk) as an anupana. Madya due to its specific guna [Cha.Sa. Sutra Sthana 27/ 193-195] results in quick absorption of the dravya and hastens the mode of action. Dugdha (cow milk) along with many other qualities [ Cha. Sa. Sutra Sthana 27/217-18] is naturally saraka (purgative) in nature which makes anulomana gati (natural movements) of vayu.\n- As the dosha are already in utklishta avastha (stage of aggravation or ready to come out), the choice of valliphala for vamana is considered as a mridu (mild). On the other hand if the patient is weak and cannot tolerate the vamana effort, shamana chikitsa should be considered. The treatment planning should be done keeping manah as center point. The diet or pathya should be a manah prasannakara (mind pleasing) [ Cha. Sa. Chikitsa Sthana 20/ 41-42]. It should be preferably mamsarasa, dry food or liquid diet which is easily digestible ( verses 21-22).\n- In vataja chhardi, laghu susanskrita mamsarasa (processed meat soup) is helpful in easy digestion and gives strength due to vata pacifying property. The yusha prepared from amlarasatmaka (sour taste) is not only vata pacifying but also stimulates the heart and leads to anulomana gati of vayu. Ghrita as sanskaranuvartana (synergistically increases the properties of associated drugs) [ Cha. Sa. Sutra Sthana 27/231-32] and [ Cha. Sa. Sutra Sthana 13/13] can be beneficial in vataja hridroga.\n- If the aggravated dosha are in distal part of amashaya (post- amashaya) the nearest route to remove pitta is through virechana procedure. If the aggravated pitta is in amashaya then the nearest route to remove pitta is through vamana. Both these procedures should be adopted in balavana rogi (physically strong patient) judiciously clubbing with proper samsarjana krama (protocol after purification procedure) to prevent aggravation of vata dosha.\n- For shamana treatment the selection of drugs should be pitta pacifying, manapralhadakara (mind pleasing) and balya (strength of patient) criteria. The mechanism of action of these drugs can be through hetu viparita (anti-etiology), vyadhi viparita (anti-disease) or hetu-vyadhi veeparita chikitsa (anti-cause & disease treatment).\n- For kaphaja chhardi chikitsa, as the dosha are situated in kaphashaya ( amashaya / ura) the nearest and ideal route is vamana. The choice of dravyas for vamana should be kaphahara like pippali, sarshapa, nimbatoya, madanaphala, etc. The choice of treatment is based on aggravated dosha, sanchayasthana (place of accumulation), sannikrishtha marga (nearest route), dosha-shamaka guna of dravyas, etc.\n- Various types of yusha, ragashadava, panaka [ Cha. Sa. Sutra Sthana 27/279-281] are kaphahara, madhura-amlarasatmaka (sweet & sour), deepaneeya-pachaneeya (appetizer & digestant) in nature.\n- For chhardinigrahana (anti-emetic group), the drugs should be kashaya rasatmaka (astringent taste), sheetaveerya (cool potency) and kaphaghna ( kapha alleviators) in nature. The manahshiladi yoga (a formulation) is considered to be vyadhiviparitarthakari (anti-disease) measures.\n- In case of dwistarthayoga chhardi (vomiting due to hate/ aversion), the treatment includes ashvasana (assurance), vartalapa (conversation), mitramandali (friend circle), mananusarena ahara-vihara (preferable food & lifestyle). By doing so one can easily overcome the disease for the time being and once the vegavastha (vomiting bouts) is overcome, actual conceptual treatment can be adopted.\n- The vegakalina or chronic chhardi, whether mild or severe, involves constant irritation of involved body parts/systems which leads to poor nourishment of dhatu resulting in dhatuksheenata. Such a long term dhatukshaya (loss of dhatu) increases vata in the body. The management should be purely vatashamaka treatment especially stambhana (which restricts the vamana vega) in combination with brimhana (nourishment to dhatu).\nThe selection of drugs plays very important role here. Most of the dravyas mentioned here are vichitrapratyarabhadha (extraordinary) in nature which achieve stambhana but would not increase vata. The description about sarpiguda (a formulation), kalyanaka ghrita (a formulation), vrishya yoga (a formulation), avalehas (a formulation) etc. are the desired formulations for the management may have synergistic action.",
+      "verse_refs": [
+        {
+          "start": 41,
+          "end": 42
+        }
+      ],
+      "charaka_refs": [
+        {
+          "sthana": "Chikitsasthana",
+          "chapter": 1,
+          "pada": 1,
+          "start": 29,
+          "end": 34
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 27,
+          "pada": null,
+          "start": 193,
+          "end": 195
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 27,
+          "pada": null,
+          "start": 217,
+          "end": 217
+        },
+        {
+          "sthana": "Chikitsasthana",
+          "chapter": 20,
+          "pada": null,
+          "start": 41,
+          "end": 42
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 27,
+          "pada": null,
+          "start": 231,
+          "end": 231
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 13,
+          "pada": null,
+          "start": 13,
+          "end": 13
+        },
+        {
+          "sthana": "Sutrasthana",
+          "chapter": 27,
+          "pada": null,
+          "start": 279,
+          "end": 281
+        }
+      ],
+      "word_count": 779
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Current clinical practice for management of chhardi (referred from Chikitsa Pradeep page 25)",
+      "order": 10,
+      "text": "Type | Medicine | Dosage | Time | Anupana\nVata dominant and vata - pitta dominant | Shankha bhasma | 60-120 mg | Frequently | Nimbu Panaka (lemon water)\nPitta dominant | Sutashekhara kalpa | 500-1000 mg | Frequently | Dadimavaleha\nKapha dominant | Mayu piccha mashi | 1 - 3 gms | Frequently | Ardrakavaleha\nTri doshaja | Brihad vata chintamani | 50 - 100 mg | Frequently | Ardraka swarasa + sugar + honey\nDauhridaja (in pregnancy) | Swarnashekhara mixture | 250-500 mg | After meals | Ardraka swarasa + Nimbu swarasa + rock salt\nKrimija | Vidanga-yavani phanta | 20-40 ml | Empty stomach, two times | -",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 111
+    },
+    {
+      "section": "vidhi_vimarsha",
+      "heading": "Vidhi Vimarsha (Applied Inferences) › Further researches",
+      "order": 11,
+      "text": "Many parenteral and oral medicines are available in conventional medical systems for management of dehydration and emergency conditions. The ayurveada drugs listed in this chaper need to be researched further for evaluating their efficacy specifically in conditions where the parenteral administration is contra-indicated and in case of drug intorerance.\nSend us your suggestions and feedback on this page.",
+      "verse_refs": [],
+      "charaka_refs": [],
+      "word_count": 58
+    }
+  ],
+  "total_sections": 11,
+  "word_count": 2123
+}

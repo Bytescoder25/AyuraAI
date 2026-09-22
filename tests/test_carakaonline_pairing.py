@@ -438,3 +438,21 @@ def test_verse_with_a_bracketed_addition_at_its_end_stays():
     )
     assert [s["shloka_number"] for s in shlokas] == ["74", "75"]
     assert "Ojas" in shlokas[1]["english"] and "As honey" in shlokas[1]["english"]
+
+
+def test_verses_under_a_section_with_another_title_are_read():
+    # Nidanasthana 1 prints verses 15-44 under "Knowledge of Jwara (fever)",
+    # after the Tattva/Vidhi-free verse section; Introduction text is not a verse.
+    html = (
+        '<div class="mw-parser-output">'
+        '<h2><span class="mw-headline">Introduction</span></h2><p>The chapter on fever.</p>'
+        '<h2><span class="mw-headline">Sanskrit text, transliteration and English translation</span></h2>'
+        + block("अथातो ज्वरनिदानं व्याख्यास्यामः||१||") + "<p>Now the diagnosis of fever. [1]</p>"
+        + '<h2><span class="mw-headline">Knowledge of Jwara (fever)</span></h2><h4>Types</h4>'
+        + block("अथ खल्वष्टाभ्यः कारणेभ्यो ज्वरः सञ्जायते||१६||") + "<p>Fever arises from eight causes. [16]</p>"
+        + '<h2><span class="mw-headline">Tattva Vimarsha</span></h2><ul><li>Jwara is first. [16]</li></ul>'
+        + "</div>"
+    )
+    shlokas = CarakaOnlineSpider()._extract_shlokas(Selector(text=html))
+    assert [(s["shloka_number"], s["english"]) for s in shlokas] == [
+        ("1", "Now the diagnosis of fever."), ("16", "Fever arises from eight causes.")]
