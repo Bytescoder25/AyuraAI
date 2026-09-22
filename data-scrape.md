@@ -26,8 +26,8 @@ Phase 2 (merge → chunk → tag) **without reading the scraper code**.
 | Uncertain / guessed verse numbers left | **0** |
 | English words | WisdomLib 375,096 · CarakaOnline 371,584 |
 | Automated checks (`verify_scrape.py`) | **all pass** (exit 0) |
-| Unit tests | **149 / 149 pass** (Phase 1 and Phase 2 so far) |
-| Sanskrit spot-check vs NIIMH | **20 / 20 match** (≥ 98% character similarity) |
+| Unit tests | **151 / 151 pass** (Phase 1 and Phase 2 so far) |
+| Sanskrit spot-check vs NIIMH | **30 / 30 match** on a fresh sample (seed 2026), and 20 / 20 before |
 | Data size | 13 MB (`data/raw/`) |
 
 **Every verse number has text.** Chikitsasthana 26 verse 254, once thought
@@ -266,7 +266,7 @@ files are unchanged by it.
 | `verse_refs_dropped` | Single numbers not taken as verse links, with the reason. They are mostly bibliography numbers typed as text ("…cure rate was 41.3%. [1]"). The text keeps them as written |
 | `charaka_refs` | **Every** full citation of the Charaka Samhita, often to other chapters: `Cha.Sa. Sutra Sthana 13/76`, `Cha.Su. 4/9`, `Chikitsa Sthana 2/1/44` (chapter 2, quarter 1). Some are the commentary's own mistakes (for example "Sutrasthana 33", which doesn't exist). Chunking links only the ones that resolve |
 
-Numbers: **120 files, 1,697 sections, 370,472 words**. That is 123 introduction
+Numbers: **120 files, 1,697 sections, 370,950 words**. That is 123 introduction
 pieces, 124 Tattva Vimarsha, 1,440 Vidhi Vimarsha sub-topics and 10 research
 pieces. There are 724 verse links (67 single numbers dropped) and 794 Charaka
 citations, of which 98.5% resolve.
@@ -304,6 +304,11 @@ Handled while extracting:
   Kashyapa `K.S.`/`Ka.Sa.`.
 - Skipped sections: References, Further reading, Related chapters and articles,
   Contents, and the verses (scraped separately).
+- Nothing on the page is lost: table captions ("Table 1: …"), figure captions
+  ("Fig.1: …"), and loose text between blocks or inside a box with links
+  ("The medicated <a>ghrita</a> …") are all kept, in page order. Navigation
+  such as "Back to the Top" is left out. The letter-count check in §7b confirms
+  every English letter of every commentary section is in the file.
 
 ### 4.6 `manual_fixes.json`
 
@@ -692,7 +697,7 @@ NIIMH, letter by letter, and flags anything under 98%. It understands quarters.
 can differ legitimately. The latest run matched 20 out of 20. An earlier focused run
 on quarter chapters matched 8 out of 8 at 100%.
 
-### 6.8 Tests (`tests/`, 149 passing)
+### 6.8 Tests (`tests/`, 151 passing)
 
 | File | What it tests |
 |---|---|
@@ -768,6 +773,32 @@ Flagged but correct, and left as printed:
 - 48 site transliterations miss a verse number. They stay in `data/raw/`; the merged output uses a generated one.
 
 Fixed: invisible left-to-right marks (U+200E) are stripped by `clean_text`.
+
+## 7b. Final independent check (2026-09-22): every letter accounted for
+
+The checks above ask whether the data *looks* right. This one asks whether
+**anything was lost or added**. It counts letters on the cached web pages with
+plain `lxml` code, independent of the spiders, and compares them with the files.
+
+| What | Web pages | Our files | Result |
+|---|---|---|---|
+| CarakaOnline Devanagari letters (verse boxes, plus Sanskrit printed outside a box, minus the chapter heading line) | 962,377 | 962,377 | ✅ all 120 chapters exact |
+| CarakaOnline English letters in the verse sections | 1,944,377 | 1,944,377 | ✅ 120 exact. Sutrasthana 11 keeps 1,827 letters the site nests inside verse boxes |
+| WisdomLib English letters (142 pages) | 1,860,833 | 1,860,820 | ✅ the 13 letters are exactly the known typing slips in verse markers (`8-(l)`, `I95`, `13-14J`, `35a`) |
+| CarakaOnline commentary English letters | 1,942,586 | 1,942,586 | ✅ 120 exact (after keeping captions and loose text, §4.5) |
+| Merged output vs raw: Sanskrit lines | 19,789 | 19,789 | ✅ the same lines, each once |
+| Merged output vs raw: English letters (CarakaOnline / WisdomLib) | 1,944,377 / 1,860,820 | the same | ✅ |
+
+Printed verse numbers, read in page order across every chapter:
+- A number going backwards happens 8 times, and each is the website's own order
+  (6 in Sutrasthana 27, the bracketed verse in Chikitsasthana 26, and the
+  addition in Sutrasthana 7).
+- A number printed twice happens 5 times, and each is the site's layout: prose
+  parts that each end with the verse number (Nidanasthana 8 v8, Sharirasthana 3
+  v4), a verse split over two blocks (Nidanasthana 2 v21), a typo
+  (Chikitsasthana 26 v256), and an addition (Sutrasthana 7).
+- 29 verses never print `॥N॥`. All 29 have their Sanskrit: 21 end in a single
+  bar `|N|`, 6 are unnumbered inside a block's range, and 2 come from NIIMH.
 
 ## 8. Numbering agreement between the sources (important for Phase 2)
 

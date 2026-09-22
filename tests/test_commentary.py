@@ -136,3 +136,19 @@ def test_verses_under_another_title_are_not_commentary():
     page = (h2("Knowledge of Jwara (fever)") + "<h4>Types</h4>" + block + "<p>Fever arises from eight causes. [16]</p>"
             + h2("Tattva Vimarsha") + "<ul><li>Jwara is the first of diseases.</li></ul>")
     assert [s["section"] for s in extract_commentary(page, VERSES)] == ["tattva_vimarsha"]
+
+
+def test_table_caption_and_text_only_div_are_kept():
+    page = (h2("Vidhi Vimarsha") + "<div>The medicated <a href='#'>ghrita</a> enhances intellect and memory.</div>"
+            + "<table><caption>Table 1: Conditions denoting poor prognosis</caption><tr><td>Fever</td></tr></table>"
+            + "<div><span><a href='#top'>Back to the Top</a></span></div>")
+    [piece] = extract_commentary(page, VERSES)
+    assert piece["text"] == ("The medicated ghrita enhances intellect and memory.\n"
+                             "Table 1: Conditions denoting poor prognosis\nFever")
+
+
+def test_figure_caption_is_kept():
+    page = (h2("Vidhi Vimarsha") + "<p>Food quantity depends on digestion.</p>"
+            + '<figure><a href="#"><img src="x.png"/></a><figcaption>Fig.1: Extrinsic factors influencing quantity of food</figcaption></figure>')
+    assert extract_commentary(page, VERSES)[0]["text"] == \
+        "Food quantity depends on digestion.\nFig.1: Extrinsic factors influencing quantity of food"

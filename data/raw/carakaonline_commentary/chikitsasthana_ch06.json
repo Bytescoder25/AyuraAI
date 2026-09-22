@@ -9,7 +9,7 @@
   "chapter_title_english": "Management of Prameha (Urinary Diseases including diabetes)",
   "wiki_page": "Prameha Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Prameha_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-22T06:01:35+00:00",
+  "scraped_at": "2026-09-22T06:16:41+00:00",
   "sections": [
     {
       "section": "introduction",
@@ -42,10 +42,10 @@
       "section": "vidhi_vimarsha",
       "heading": "Vidhi Vimarsha (Applied Inferences) › Role of obesity and pathogenesis in sthula prameha",
       "order": 4,
-      "text": "Excessive consumption of fats and sedentary life style causes obesity. Obesity causes derangement in lipid metabolism and storage which in turn leads to prameha as shown in the following chart 1:",
+      "text": "Excessive consumption of fats and sedentary life style causes obesity. Obesity causes derangement in lipid metabolism and storage which in turn leads to prameha as shown in the following chart 1:\nChart 1: Role of obesity in diabetes",
       "verse_refs": [],
       "charaka_refs": [],
-      "word_count": 31
+      "word_count": 38
     },
     {
       "section": "vidhi_vimarsha",
@@ -220,5 +220,5 @@
     }
   ],
   "total_sections": 23,
-  "word_count": 4391
+  "word_count": 4398
 }

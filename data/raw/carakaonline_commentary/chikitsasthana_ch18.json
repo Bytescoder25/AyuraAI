@@ -9,7 +9,7 @@
   "chapter_title_english": "Management of Kasa (Cough of various origins)",
   "wiki_page": "Kasa Chikitsa Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Kasa_Chikitsa_Adhyaya",
-  "scraped_at": "2026-09-22T06:01:35+00:00",
+  "scraped_at": "2026-09-22T06:16:41+00:00",
   "sections": [
     {
       "section": "introduction",
@@ -218,7 +218,7 @@
       "section": "vidhi_vimarsha",
       "heading": "Vidhi Vimarsha (Applied Inferences) › Pathogenesis",
       "order": 9,
-      "text": "- Dosha: Vata, Kapha\n- Dushya: Rasa\n- Srotasa: pranavaha, rasavaha\n- Site of origin: amashaya (stomach)\n- Site of manifestation/clinical presentation: Throat (kantha) and chest (uras)\n- Type of pathogenesis: Obstruction (sanga), Movement of dosha in the wrong direction (vimargagamana)[Cha.Sa. Chikitsa Sthana 18/6-8]",
+      "text": "Image 1: Samprapti of Kasa\n- Dosha: Vata, Kapha\n- Dushya: Rasa\n- Srotasa: pranavaha, rasavaha\n- Site of origin: amashaya (stomach)\n- Site of manifestation/clinical presentation: Throat (kantha) and chest (uras)\n- Type of pathogenesis: Obstruction (sanga), Movement of dosha in the wrong direction (vimargagamana)[Cha.Sa. Chikitsa Sthana 18/6-8]",
       "verse_refs": [
         {
           "start": 6,
@@ -234,7 +234,7 @@
           "end": 8
         }
       ],
-      "word_count": 44
+      "word_count": 49
     },
     {
       "section": "vidhi_vimarsha",
@@ -787,5 +787,5 @@
     }
   ],
   "total_sections": 33,
-  "word_count": 3203
+  "word_count": 3208
 }

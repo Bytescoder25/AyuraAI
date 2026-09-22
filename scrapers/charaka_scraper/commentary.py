@@ -71,6 +71,9 @@ SKIPPED_RE = re.compile(
     re.I,
 )
 H2_RE = re.compile(r"(<h2[^>]*>.*?</h2>)", re.S)
+# Text-level tags: their words belong to the surrounding paragraph.
+INLINE_TAGS = {"a", "abbr", "b", "big", "br", "em", "font", "i", "small", "span", "strong", "sub", "sup", "u", "s", "q"}
+NAVIGATION_RE = re.compile(r"^\s*(back to (the )?top|go to top|top)\s*$", re.I)
 VERSE_SECTION_RE = re.compile(r"sanskrit\s+text", re.I)
 # A verse block: Devanagari in a collapsible box, its transliteration inside.
 VERSE_BLOCK_RE = re.compile(r'<div class="mw-collapsible[ "][^>]*>\s*<p>[^<]*[\u0900-\u097f]')
@@ -152,7 +155,7 @@ def _block_text(element) -> str:
         items = [_text(li) for li in element.xpath("./li")]
         return "\n".join(f"- {item}" for item in items if item)
     if tag == "table":
-        rows = []
+        rows = [_text(caption) for caption in element.xpath("./caption")]  # "Table 1: ..."
         for row in element.xpath(".//tr"):
             cells = [_text(cell) for cell in row.xpath("./th|./td")]
             if any(cells):
@@ -241,28 +244,49 @@ def _pieces(section_html: str, section_title: str):
 
     skip_below = None  # level of a verse-section sub-heading being skipped
 
+    def keep(text):
+        if skip_below is None and text and not NAVIGATION_RE.match(text):
+            blocks.append(text)
+
     def walk(parent):
+        """Blocks in order, and the loose text between them ("The medicated
+        <a>ghrita</a> ...", words after a table) gathered into paragraphs."""
         nonlocal skip_below
+        loose = [parent.text or ""]
+
+        def end_loose():
+            keep(clean_text(" ".join(loose), drop_footnote_markers=False))
+            loose.clear()
+
         for element in parent:
             tag = element.tag if isinstance(element.tag, str) else ""
+            if tag in INLINE_TAGS:
+                loose.extend((" ".join(element.itertext()), element.tail or ""))
+                continue
+            end_loose()
             if tag in ("h3", "h4", "h5"):
                 level = int(tag[1]) - 2  # h3 -> 1, h4 -> 2
                 title = EDIT_RE.sub("", _text(element)).strip()
                 if skip_below is not None and level > skip_below:
+                    loose.append(element.tail or "")
                     continue  # a topic heading inside the skipped verse section
                 skip_below = None
                 yield from flush()
                 if VERSE_SECTION_RE.search(title):
                     skip_below = level  # verses, scraped separately
-                    continue
-                del headings[level:]
-                headings.append(title)
-            elif skip_below is not None:
-                continue
-            elif tag == "div" and not (element.text or "").strip() and len(element):
-                yield from walk(element)  # a wrapper: look inside it
-            elif tag in ("p", "ul", "ol", "table", "dl", "div", "blockquote", "pre"):
-                blocks.append(_block_text(element))
+                else:
+                    del headings[level:]
+                    headings.append(title)
+            elif tag in ("div", "center", "blockquote") and element.xpath(
+                    "./p|./ul|./ol|./table|./dl|./div|./blockquote|./center|./h3|./h4|./h5"):
+                yield from walk(element)  # a wrapper around blocks: look inside it
+            elif tag in ("p", "ul", "ol", "table", "dl", "div", "center", "blockquote", "pre"):
+                keep(_block_text(element))
+            elif tag == "figure":  # an image: keep its caption ("Fig.1: Extrinsic factors ...")
+                for caption in element.xpath(".//figcaption"):
+                    keep(_text(caption))
+            loose.append(element.tail or "")
+        end_loose()
 
     yield from walk(root)
     yield from flush()

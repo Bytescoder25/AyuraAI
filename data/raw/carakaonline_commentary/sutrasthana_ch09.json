@@ -9,7 +9,7 @@
   "chapter_title_english": "The four fundamental components of Healthcare",
   "wiki_page": "Khuddakachatushpada Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Khuddakachatushpada_Adhyaya",
-  "scraped_at": "2026-09-22T06:01:37+00:00",
+  "scraped_at": "2026-09-22T06:16:43+00:00",
   "sections": [
     {
       "section": "introduction",
@@ -94,7 +94,7 @@
       "section": "vidhi_vimarsha",
       "heading": "Vidhi Vimarsha (Applied Inferences)",
       "order": 3,
-      "text": "There are four components of healthcare system. (Chart 1: Four components of healthcare)\nOf the four components of healthcare management, the role of the physician is of utmost importance because he/she is the person who is responsible for the planning of medicine, management of disease and the patient, and for all the instructions to the nursing staff. To establish a new healthcare facility, physicians should be appointed first. Then all necessary medicines (or ingredients required to formulate Ayurvedic preparations), including emergency medicines should be made available. Finally, able nursing staff should be appointed. If all these prerequisites are planned and provided for, then patients will come. Instead if one believes that physicians, medicines and nursing staff could be acquired once patients start coming, it would be wrong thinking.[3]",
+      "text": "There are four components of healthcare system. (Chart 1: Four components of healthcare)\nComponents of Healthcare\nOf the four components of healthcare management, the role of the physician is of utmost importance because he/she is the person who is responsible for the planning of medicine, management of disease and the patient, and for all the instructions to the nursing staff. To establish a new healthcare facility, physicians should be appointed first. Then all necessary medicines (or ingredients required to formulate Ayurvedic preparations), including emergency medicines should be made available. Finally, able nursing staff should be appointed. If all these prerequisites are planned and provided for, then patients will come. Instead if one believes that physicians, medicines and nursing staff could be acquired once patients start coming, it would be wrong thinking.[3]",
       "verse_refs": [
         {
           "start": 3,
@@ -102,7 +102,7 @@
         }
       ],
       "charaka_refs": [],
-      "word_count": 128
+      "word_count": 131
     },
     {
       "section": "vidhi_vimarsha",
@@ -216,5 +216,5 @@
     }
   ],
   "total_sections": 10,
-  "word_count": 2093
+  "word_count": 2096
 }
