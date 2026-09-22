@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "f57bc15+dirty",
+  "source_version": "b994179+dirty",
   "passages": [
     {
       "passage_id": "sutrasthana_ch13_v001-002",
@@ -286,8 +286,8 @@
       "verse_label": "19",
       "section": "Time of administration",
       "sanskrit": "वातपित्ताधिको रात्रावुष्णे चापि पिबेन्नरः।\nश्लेष्माधिको दिवा शीते पिबेच्चामलभास्करे॥१९॥",
-      "transliteration": "vAtaPittadhiko rAtrAvuShNe cApi pibennaraH।\nshleShmAdhiko divA shIte pibeccAmalabhAskare॥19॥",
-      "transliteration_generated": false,
+      "transliteration": "vātapittādhikō rātrāvuṣṇē cāpi pibēnnaraḥ।\nślēṣmādhikō divā śītē pibēccāmalabhāskarē॥19॥",
+      "transliteration_generated": true,
       "english": "In case of aggravation of vata - pitta dosha, and in hot (summer) season, sneha should be consumed at night (evening time). In aggravation of kapha and in cold season, it should be consumed at day time.",
       "english_source": "carakaonline",
       "english_alt": "A man who has excess of vata and pitta may take the oleation (sneha) dose at night even in very hot weather, and a man who has excess of kapha, may take it by day even during the cold season, when the sun is clear and bright.",
@@ -1166,8 +1166,8 @@
       "verse_label": "100",
       "section": "Summary",
       "sanskrit": "तत्र श्लोकः-\nस्नेहाः स्नेहविधिः कृत्स्नव्यापत्सिद्धिः सभेषजा।\nयथाप्रश्नं भगवता व्याहृतं चान्द्रभागिना॥१००॥",
-      "transliteration": "tatra shlokaH-\nSnehaH SnehavidhiH kRutsnavyApatsiddhiH sabheShajA।\nyathAprashnaM bhagavatA vyAhRutaM cAndrabhAginA॥100॥",
-      "transliteration_generated": false,
+      "transliteration": "tatra ślōkaḥ-\nsnēhāḥ snēhavidhiḥ kr̥tsnavyāpatsiddhiḥ sabhēṣajā।\nyathāpraśnaṁ bhagavatā vyāhr̥taṁ cāndrabhāginā॥100॥",
+      "transliteration_generated": true,
       "english": "Sneha, procedures of oleation, complications, their treatments all have been described by Chandrabhagi (Atreya) as was questioned (by Agnivesha).",
       "english_source": "carakaonline",
       "english_alt": "Here is a recapitulatory verse-\nUnctuous articles, the full procedure of oleation (sneha), the likely complications and their remedies together with drugs required-all these, have been described by the worshipful son of Candrabhaga, in accordance with the questions asked.",

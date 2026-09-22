@@ -110,7 +110,7 @@
       "chapters_scraped": 120,
       "distinct_chapters": 120,
       "verses": 5111,
-      "word_count": 371585,
+      "word_count": 371584,
       "checks": [
         {
           "check": "All 8 Sthanas scraped",
@@ -215,7 +215,7 @@
         {
           "check": "Word count in 300,000-600,000",
           "passed": true,
-          "detail": "371,585 words"
+          "detail": "371,584 words"
         }
       ],
       "passed": true
@@ -231,7 +231,7 @@
         {
           "check": "NIIMH only fills gaps",
           "passed": true,
-          "detail": "29 verses; 0 also on carakaonline: []"
+          "detail": "2 verses; 0 also on carakaonline: []"
         },
         {
           "check": "NIIMH fills checked against neighbours",

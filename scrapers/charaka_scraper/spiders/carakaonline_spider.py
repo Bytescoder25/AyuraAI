@@ -123,6 +123,42 @@ SANSKRIT_SECTION_END_RE = re.compile(r"^\s*इ(?:ति|ती|त्य)[^\n|�
 BRACKETED_NUMBER_RE = re.compile(r"(?:\|\||॥)\s*([\d०-९]+)\s*(?:\|\||॥)\s*\)\s*$")
 
 
+# The ASCII transliteration: no diacritics, capitals inside words for long
+# vowels and retroflexes ("kaNTakArI", "pRuthak") and "~" for nasals ("pa~jca").
+_ASCII_COPY_RE = re.compile(r"[a-z][A-Z]|~")
+
+
+# Latin-1 letters IAST never uses (it uses ā ī ū ṛ ṣ ṇ … and ñ): the site shows
+# some transliterations in an old font encoding as "yadÁ puruÒo durbalo".
+_OLD_FONT_RE = re.compile("[\u00c0-\u00d0\u00d2-\u00f0\u00f2-\u00ff]")
+
+
+def _looks_ascii(line: str) -> bool:
+    """A line of the ASCII copy, even with a stray diacritic: "athAto Vātavyādhi...
+    vyAkhyAsyAmaH". One capital inside a word is a typo in genuine IAST
+    ("janayantyUdaraṁ"); the ASCII copy has several per line."""
+    if _OLD_FONT_RE.search(line):
+        return True  # text in an old font encoding, shown garbled: "yadÁ puruÒo"
+    signals = len(_ASCII_COPY_RE.findall(line))
+    return signals >= 3 or (signals >= 2 and signals > sum(1 for c in line if ord(c) > 127 and c.isalpha()))
+
+
+def _mostly_ascii(line: str) -> bool:
+    """More ASCII-copy capitals than diacritics: "Adito vA~alpadōṣaNAM kriyA bAhyA"
+    goes, "puṣyanti tvāhārarasādRasarudhiramāṁsamēdōsthiMajjā" stays."""
+    signals = len(_ASCII_COPY_RE.findall(line))
+    return bool(_OLD_FONT_RE.search(line)) or (
+        signals >= 2 and signals > sum(1 for c in line if ord(c) > 127 and c.isalpha()))
+
+
+def _without_ascii_copy(line: str) -> str:
+    """A transliteration line with its plain-ASCII parts (split at "|") removed."""
+    def ascii_copy(part):
+        letters = re.findall(r"[^\W\d_]", part)
+        return bool(letters) and all(ord(c) < 128 for c in letters) and bool(_ASCII_COPY_RE.search(part))
+    return " ".join(p for p in re.split(r"(?<=\|)\s+", line) if not ascii_copy(p)).strip()
+
+
 def _is_closing_line(sanskrit: str) -> bool:
     text = sanskrit.strip()
     return bool(COLOPHON_RE.match(text) or ("\n" not in text and SECTION_CLOSING_RE.match(text)))
@@ -437,7 +473,13 @@ class CarakaOnlineSpider(scrapy.Spider):
           printed in another entry: "अथातो ... व्याख्यास्यामः|" closes verse 1
           with a plain "|", so a block printing only ||२|| still holds verse 1.
         * Otherwise the range may only widen, and by at most five verses, to
-          numbers printed in it.
+          numbers printed in it — or further when the numbers printed below it
+          run unbroken up to its first verse and no other entry prints them.
+          Chikitsasthana 3 labels "[103-109]" a block printing ||८९|| ... ||१०२||
+          and then 103-109; Chikitsasthana 26 "[155]" one printing 149-154
+          and "[260-262]" one printing 252-259. A later addition in brackets,
+          "(... ॥२७७॥)" opening the block of 278 (Sutrasthana 27), counts as
+          printed; an addition numbered 1 ("... ||१||)") does not.
 
         The English label is kept in ``english_marked`` whenever the range moves.
         """
@@ -459,15 +501,23 @@ class CarakaOnlineSpider(scrapy.Spider):
             def elsewhere(n):
                 return bool(printed_by[(entry.get("pada"), n)] - {index})
 
+            numbers = [n for r in printed for n in r]
+            bracketed = [int(m.group(1).translate(DEVANAGARI_DIGITS))
+                         for line in entry["sanskrit"].split("\n")
+                         for m in [BRACKETED_NUMBER_RE.search(line.strip())] if m]
+            below = sorted({n for n in numbers + [b for b in bracketed if b > 1] if n < start})
+            unbroken = bool(below) and below == list(range(below[0], start)) and not any(elsewhere(n) for n in below)
+
             run = _clean_run(entry["sanskrit"])
             if run:
                 low, high = run
                 new_start = low if low < start or all(elsewhere(n) for n in range(start, low)) else start
                 new_end = high if high > end or all(elsewhere(n) for n in range(high + 1, end + 1)) else end
             else:
-                numbers = [n for r in printed for n in r]
                 new_start = min(numbers) if start - 5 <= min(numbers) < start else start
                 new_end = max(numbers) if end < max(numbers) <= end + 5 else end
+            if unbroken:
+                new_start = min(new_start, below[0])  # an unbroken run up to the first verse
 
             if (new_start, new_end) != (start, end) and new_start <= new_end:
                 entry["verse_start"], entry["verse_end"] = new_start, new_end
@@ -817,6 +867,16 @@ class CarakaOnlineSpider(scrapy.Spider):
             iast_lines = translit_lines[: len(sanskrit_lines)]
         else:
             iast_lines = [l for l in translit_lines if any(ord(c) > 127 for c in l)] or translit_lines
+        # The site also mixes the two inside a line ("iti kaṇṭakārīghr̥tam|
+        # kaNTakArIguDUcIbhyAM ...") or gives only the ASCII copy: drop every
+        # part that is the ASCII copy. Where nothing is left, the transliteration
+        # is generated from the Devanagari later (processing/clean.py).
+        if sum(map(_looks_ascii, iast_lines)) * 2 >= len(iast_lines):
+            iast_lines = []  # mostly the ASCII copy, stray diacritics or not (Chikitsasthana 28)
+        iast_lines = [line for line in (_without_ascii_copy(l) for l in iast_lines)
+                      if line and not _mostly_ascii(line)]
+        if not any(ord(c) > 127 for line in iast_lines for c in line):
+            iast_lines = []  # no diacritic at all: only the ASCII copy was given (Sutrasthana 10)
 
         sanskrit = "\n".join(sanskrit_lines) if has_devanagari("".join(sanskrit_lines)) else ""
         translit_by_range = {(s, e): t for s, e, t in self._group_by_marker(iast_lines)}

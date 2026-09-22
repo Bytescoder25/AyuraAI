@@ -180,9 +180,11 @@ def build_passage(name: str, pada: int | None, group: list[dict]) -> dict:
 
     transliterations, generated = [], False
     for piece in pieces:
-        if piece["transliteration"]:
+        if clean.transliteration_matches(piece["sanskrit"], piece["transliteration"]):
             transliterations.append(piece["transliteration"])
         else:
+            # none on the site, or one missing a verse / carrying a stray Devanagari
+            # letter ("āmँll"): generated from the Devanagari instead
             transliterations.append(clean.transliterate(piece["sanskrit"]))
             generated = True
 

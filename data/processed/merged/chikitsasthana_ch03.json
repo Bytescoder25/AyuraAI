@@ -18,10 +18,10 @@
         "verses": 283
       }
     ],
-    "niimh": "https://niimh.nic.in/ebooks/ecaraka/",
+    "niimh": null,
     "manual": false
   },
-  "source_version": "f57bc15+dirty",
+  "source_version": "b994179+dirty",
   "passages": [
     {
       "passage_id": "chikitsasthana_ch03_v001-002",
@@ -574,493 +574,44 @@
       "word_count": 348
     },
     {
-      "passage_id": "chikitsasthana_ch03_v084-090",
+      "passage_id": "chikitsasthana_ch03_v084-110",
       "pada": null,
       "verse_start": 84,
-      "verse_end": 90,
-      "verse_label": "84-90",
+      "verse_end": 110,
+      "verse_label": "84-110",
       "section": "Clinical features of jwara due to combination of two dosha",
-      "sanskrit": "हेतुभिर्लक्षणैश्चोक्तः पूर्वमष्टविधो ज्वरः।\nसमासेनोपदिष्टस्य व्यासतः शृणु लक्षणम्॥८४॥\nशिरोरुक् पर्वणां भेदो दाहो रोम्णां प्रहर्षणम्।\nकण्ठास्यशोषो वमथुस्तृष्णा मूर्च्छा भ्रमोऽरुचिः॥८५॥\nस्वप्ननाशोऽतिवाग्जृम्भा वातपित्तज्वराकृतिः।\nशीतको गौरवं तन्द्रा स्तैमित्यं पर्वणां च रुक्॥८६॥\nशिरोग्रहः प्रतिश्यायः कासः स्वेदाप्रवर्तनम्।\nसन्तापो मध्यवेगश्च वातश्लेष्मज्वराकृतिः॥८७॥\nमुहुर्दाहो मुहुः शीतं स्वेदस्तम्भो मुहुर्मुहुः।\nमोहः कासोऽरुचिस्तृष्णा श्लेष्मपित्तप्रवर्तनम्॥८८॥\nलिप्ततिक्तास्यता तन्द्रा श्लेष्मपित्तज्वराकृतिः।\nइत्येते द्वन्द्वजाः प्रोक्ताः...।८९।\nसन्निपातज्वरस्योर्ध्वं त्रयोदशविधस्य हि। प्राक्सूत्रितस्य वक्ष्यामि लक्षणं वै पृथक् पृथक्॥९०॥",
-      "transliteration": "hētubhirlakṣaṇaiścōktaḥ pūrvamaṣṭavidhō jwaraḥ।\nsamāsēnōpadiṣṭasya vyāsataḥ śr̥ṇu lakṣaṇam॥84॥\nśirōruk parvaṇāṁ bhēdō dāhō rōmṇāṁ praharṣaṇam।\nkaṇṭhāsyaśōṣō vamathustr̥ṣṇā mūrcchā bhramō'ruciḥ॥85॥\nsvapnanāśō'tivāgjr̥mbhā vātapittajvarākr̥tiḥ।\nśītakō gauravaṁ tandrā staimityaṁ parvaṇāṁ ca ruk॥86॥\nśirōgrahaḥ pratiśyāyaḥ kāsaḥ svēdāpravartanam।\nsantāpō madhyavēgaśca vātaślēṣmajvarākr̥tiḥ॥87॥\nmuhurdāhō muhuḥ śītaṁ svēdastambhō muhurmuhuḥ।\nmōhaḥ kāsō'rucistr̥ṣṇā ślēṣmapittapravartanam॥88॥\nliptatiktāsyatā tandrā ślēṣmapittajvarākr̥tiḥ।\nityētē dvandvajāḥ prōktāḥ...।89।\nsannipātajvarasyōrdhvaṁ trayōdaśavidhasya hi। prāksūtritasya vakṣyāmi lakṣaṇaṁ vai pr̥thak pr̥thak॥90॥",
-      "transliteration_generated": true,
-      "english": "Signs and symptoms of jwara by combination of vata and pitta:\nIn Nidana Sthana the eight varieties of jwara along with their causative factors, signs and symptoms have been described in brief. Now their signs and symptoms will be described in detail:\nHeadache, breaking pain in joints, burning sensation, horripilation, dryness of throat and mouth, nausea, thirst, fainting, giddiness, anorexia, sleeplessness, talkativeness and yawning - all these are the signs and symptoms of jwara by combination of vata and pitta.\nSigns and symptoms of jwara by combination of vata and kapha:\nFeeling cold, heaviness, drowsiness, timidity, pain in joints, feeling of stiffness of head (sirograha), coryza, cough, impaired sweating and moderate rise in temperature are the signs and symptoms of jwara caused by vata and kapha.\nSigns and symptoms of jwara by combination of kapha and pitta:\nFrequently changing sensation of hot and cold, frequent increased or decreased sweating, delusions, cough, anorexia, thirst, elimination of phlegm and bile, coating and bitterness in the mouth and drowsiness - all are the clinical features of jwara caused by kapha and pitta.\nThus, here the features of different types of jwara caused by the simultaneous vitiation of two dosha have been described.",
+      "sanskrit": "हेतुभिर्लक्षणैश्चोक्तः पूर्वमष्टविधो ज्वरः।\nसमासेनोपदिष्टस्य व्यासतः शृणु लक्षणम्॥८४॥\nशिरोरुक् पर्वणां भेदो दाहो रोम्णां प्रहर्षणम्।\nकण्ठास्यशोषो वमथुस्तृष्णा मूर्च्छा भ्रमोऽरुचिः॥८५॥\nस्वप्ननाशोऽतिवाग्जृम्भा वातपित्तज्वराकृतिः।\nशीतको गौरवं तन्द्रा स्तैमित्यं पर्वणां च रुक्॥८६॥\nशिरोग्रहः प्रतिश्यायः कासः स्वेदाप्रवर्तनम्।\nसन्तापो मध्यवेगश्च वातश्लेष्मज्वराकृतिः॥८७॥\nमुहुर्दाहो मुहुः शीतं स्वेदस्तम्भो मुहुर्मुहुः।\nमोहः कासोऽरुचिस्तृष्णा श्लेष्मपित्तप्रवर्तनम्॥८८॥\nलिप्ततिक्तास्यता तन्द्रा श्लेष्मपित्तज्वराकृतिः।\nइत्येते द्वन्द्वजाः प्रोक्ताः...।८९।\n... सन्निपातज उच्यते॥८९॥\nसन्निपातज्वरस्योर्ध्वं त्रयोदशविधस्य हि।\nप्राक्सूत्रितस्य वक्ष्यामि लक्षणं वै पृथक् पृथक्॥९०॥\nभ्रमः पिपासा दाहश्च गौरवं शिरसोऽतिरुक्।\nवातपित्तोल्बणे विद्याल्लिङ्गं मन्दकफे ज्वरे॥९१॥\nशैत्यं कासोऽरुचिस्तन्द्रापिपासादाहरुग्व्यथाः।\nवातश्लेष्मोल्बणे व्याधौ लिङ्गं पित्तावरे विदुः॥९२॥\nछर्दिः शैत्यं मुहुर्दाहस्तृष्णा मोहोऽस्थिवेदना।\nमन्दवाते व्यवस्यन्ति लिङ्गं पित्तकफोल्बणे॥९३॥\nसन्ध्यस्थिशिरसः शूलं प्रलापो गौरवं भ्रमः।\nवातोल्बणे स्याद् द्व्यनुगे तृष्णा कण्ठास्यशुष्कता॥९४॥\nरक्तविण्मूत्रता दाहः स्वेदस्तृड् बलसङ्क्षयः।\nमूर्च्छा चेति त्रिदोषे स्याल्लिङ्गं पित्ते गरीयसि॥९५॥\nआलस्यारुचिहृल्लासदाहवम्यरतिभ्रमैः।\nकफोल्बणं सन्निपातं तन्द्राकासेन चादिशेत्॥९६॥\nप्रतिश्या छर्दिरालस्यं तन्द्राऽरुच्यग्निमार्दवम्।\nहीनवाते पित्तमध्ये लिङ्गं श्लेष्माधिके मतम्॥९७॥\nहारिद्रमूत्रनेत्रत्वं दाहस्तृष्णा भ्रमोऽरुचिः।\nहीनवाते मध्यकफे लिङ्गं पित्ताधिके मतम्॥९८॥\nशिरोरुग्वेपथुः श्वासः प्रलापश्छर्द्यरोचकौ।\nहीनपित्ते मध्यकफे लिङ्गं स्यान्मारुताधिके॥९९॥\nशीतको गौरवं तन्द्रा प्रलापोऽस्थिशिरोऽतिरुक्।\nहीनपित्ते वातमध्ये लिङ्गं श्लेष्माधिके विदुः॥१००॥\nश्वासः कासः प्रतिश्यायो मुखशोषोऽतिपार्श्वरुक्।\nकफहीने पित्तमध्ये लिङ्गं वाताधिके मतम्॥१०१॥\nवर्चोभेदोऽग्निदौर्बल्यं तृष्णा दाहोऽरुचिर्भ्रमः।\nकफहीने वातमध्ये लिङ्गं पित्ताधिके विदुः॥१०२॥\nसन्निपातज्वरस्योर्ध्वमतो वक्ष्यामि लक्षणम्।\nक्षणे दाहः क्षणे शीतमस्थिसन्धिशिरोरुजा॥१०३॥\nसास्रावे कलुषे रक्ते निर्भुग्ने चापि दर्शने ।\nसस्वनौ सरुजौ कर्णौ कण्ठः शूकैरिवावृतः॥१०४॥\nतन्द्रा मोहः प्रलापश्च कासः श्वासोऽरुचिर्भ्रमः।\nपरिदग्धा खरस्पर्शा जिह्वा स्रस्ताङ्गता परम्॥१०५॥\nष्ठीवनं रक्तपित्तस्य कफेनोन्मिश्रितस्य च।\nशिरसो लोठनं तृष्णा निद्रानाशो हृदि व्यथा॥१०६॥\nस्वेदमूत्रपुरीषाणां चिराद्दर्शनमल्पशः।\nकृशत्वं नातिगात्राणां प्रततं कण्ठकूजनम्॥१०७॥\nकोठानां श्यावरक्तानां मण्डलानां च दर्शनम्।\nमूकत्वं स्रोतसां पाको गुरुत्वमुदरस्य च॥१०८॥\nचिरात् पाकश्च दोषाणां सन्निपातज्वराकृतिः।१०९।\nदोषे विबद्धे नष्टेऽग्नौ सर्वसम्पूर्णलक्षणः॥१०९॥\nसन्निपातज्वरोऽसाध्यः कृच्छ्रसाध्यस्त्वतोऽन्यथा।\nनिदाने त्रिविधा प्रोक्ता या पृथग्जज्वराकृतिः॥११०॥\nसंसर्गसन्निपातानां तया चोक्तं स्वलक्षणम्।१११।",
+      "transliteration": "hētubhirlakṣaṇaiścōktaḥ pūrvamaṣṭavidhō jwaraḥ।\nsamāsēnōpadiṣṭasya vyāsataḥ śr̥ṇu lakṣaṇam॥84॥\nśirōruk parvaṇāṁ bhēdō dāhō rōmṇāṁ praharṣaṇam।\nkaṇṭhāsyaśōṣō vamathustr̥ṣṇā mūrcchā bhramō'ruciḥ॥85॥\nsvapnanāśō'tivāgjr̥mbhā vātapittajvarākr̥tiḥ।\nśītakō gauravaṁ tandrā staimityaṁ parvaṇāṁ ca ruk॥86॥\nśirōgrahaḥ pratiśyāyaḥ kāsaḥ svēdāpravartanam।\nsantāpō madhyavēgaśca vātaślēṣmajvarākr̥tiḥ॥87॥\nmuhurdāhō muhuḥ śītaṁ svēdastambhō muhurmuhuḥ।\nmōhaḥ kāsō'rucistr̥ṣṇā ślēṣmapittapravartanam॥88॥\nliptatiktāsyatā tandrā ślēṣmapittajvarākr̥tiḥ।\nityētē dvandvajāḥ prōktāḥ...।89।\n... sannipātaja ucyatē॥89॥\nsannipātajwarasyōrdhvaṁ trayōdaśavidhasya hi।\nprāksūtritasya vakṣyāmi lakṣaṇaṁ vai pr̥thak pr̥thak॥90॥\nbhramaḥ pipāsā dāhaśca gauravaṁ śirasō'tiruk।\nvātapittōlbaṇē vidyālliṅgaṁ mandakaphē jvarē॥91॥\nśaityaṁ kāsō'rucistandrāpipāsādāharugvyathāḥ।\nvātaślēṣmōlbaṇē vyādhau liṅgaṁ pittāvarē viduḥ॥92॥\nchardiḥ śaityaṁ muhurdāhastr̥ṣṇā mōhō'sthivēdanā।\nmandavātē vyavasyanti liṅgaṁ pittakaphōlbaṇē॥93॥\nsandhyasthiśirasaḥ śūlaṁ pralāpō gauravaṁ bhramaḥ।\nvātōlbaṇē syād dvyanugē tr̥ṣṇā kaṇṭhāsyaśuṣkatā॥94॥\nraktaviṇmūtratā dāhaḥ svēdastr̥ḍ balasaṅkṣayaḥ।\nmūrcchā cēti tridōṣē syālliṅgaṁ pittē garīyasi॥95॥\nālasyārucihr̥llāsadāhavamyaratibhramaiḥ।\nkaphōlbaṇaṁ sannipātaṁ tandrākāsēna cādiśēt॥96॥\npratiśyā chardirālasyaṁ tandrā'rucyagnimārdavam।\nhīnavātē pittamadhyē liṅgaṁ ślēṣmādhikē matam॥97॥\nhāridramūtranētratvaṁ dāhastr̥ṣṇā bhramō'ruciḥ।\nhīnavātē madhyakaphē liṅgaṁ pittādhikē matam॥98॥\nśirōrugvēpathuḥ śvāsaḥ pralāpaśchardyarōcakau।\nhīnapittē madhyakaphē liṅgaṁ syānmārutādhikē॥99॥\nśītakō gauravaṁ tandrā pralāpō'sthiśirō'tiruk।\nhīnapittē vātamadhyē liṅgaṁ ślēṣmādhikē viduḥ॥100॥\nśvāsaḥ kāsaḥ pratiśyāyō mukhaśōṣō'tipārśvaruk।\nkaphahīnē pittamadhyē liṅgaṁ vātādhikē matam॥101॥\nvarcōbhēdō'gnidaurbalyaṁ tr̥ṣṇā dāhō'rucirbhramaḥ।\nkaphahīnē vātamadhyē liṅgaṁ pittādhikē viduḥ॥102॥\nsannipātajwarasyōrdhvamatō vakṣyāmi lakṣaṇam।\nkṣaṇē dāhaḥ kṣaṇē śītamasthisandhiśirōrujā॥103॥\nsāsrāvē kaluṣē raktē nirbhugnē cāpi darśanē ।\nsasvanau sarujau karṇau kaṇṭhaḥ śūkairivāvr̥taḥ॥104॥\ntandrā mōhaḥ pralāpaśca kāsaḥ śvāsō'rucirbhramaḥ।\nparidagdhā kharasparśā jihvā srastāṅgatā param॥105॥\nṣṭhīvanaṁ raktapittasya kaphēnōnmiśritasya ca।\nśirasō lōṭhanaṁ tr̥ṣṇā nidrānāśō hr̥di vyathā॥106॥\nsvēdamūtrapurīṣāṇāṁ cirāddarśanamalpaśaḥ।\nkr̥śatvaṁ nātigātrāṇāṁ pratataṁ kaṇṭhakūjanam॥107॥\nkōṭhānāṁ śyāvaraktānāṁ maṇḍalānāṁ ca darśanam।\nmūkatvaṁ srōtasāṁ pākō gurutvamudarasya ca॥108॥\ncirāt pākaśca dōṣāṇāṁ sannipātajvarākr̥tiḥ।109।\ndōṣē vibaddhē naṣṭē'gnau sarvasampūrṇalakṣaṇaḥ॥109॥\nsannipātajvarō'sādhyaḥ kr̥cchrasādhyastvatō'nyathā।\nnidānē trividhā prōktā yā pr̥thagjajvarākr̥tiḥ॥110॥\nsaṁsargasannipātānāṁ tayā cōktaṁ svalakṣaṇam।111।",
+      "transliteration_generated": false,
+      "english": "Signs and symptoms of jwara by combination of vata and pitta:\nIn Nidana Sthana the eight varieties of jwara along with their causative factors, signs and symptoms have been described in brief. Now their signs and symptoms will be described in detail:\nHeadache, breaking pain in joints, burning sensation, horripilation, dryness of throat and mouth, nausea, thirst, fainting, giddiness, anorexia, sleeplessness, talkativeness and yawning - all these are the signs and symptoms of jwara by combination of vata and pitta.\nSigns and symptoms of jwara by combination of vata and kapha:\nFeeling cold, heaviness, drowsiness, timidity, pain in joints, feeling of stiffness of head (sirograha), coryza, cough, impaired sweating and moderate rise in temperature are the signs and symptoms of jwara caused by vata and kapha.\nSigns and symptoms of jwara by combination of kapha and pitta:\nFrequently changing sensation of hot and cold, frequent increased or decreased sweating, delusions, cough, anorexia, thirst, elimination of phlegm and bile, coating and bitterness in the mouth and drowsiness - all are the clinical features of jwara caused by kapha and pitta.\nThus, here the features of different types of jwara caused by the simultaneous vitiation of two dosha have been described.\n\nDescription of sannipataja jwara (caused by combined tridosha):\nThe sannipataja variety of jwara, has thirteen sub types have been described in Nidana Sthana. Now the clinical features of each type will be described separately:\nSannipataja jwara in which vata and pitta are codominant while kapha is recessive has the following clinical features - giddiness, thirst, burning sensation, heaviness and excessive headache.\nSannipataja jwara in which vata and kapha are codominant while pitta is recessive has the following clinical features - Coldness, cough, anorexia, drowsiness, thirst, burning sensation and pain.\nSannipataja jwara in which pitta and kapha are codominant while vata is recessive has the following clinical features - Emesis, coldness, frequent burning sensation, thirst, unconsciousness and pain in the bones.\nSannipataja jwara in which vitiated vata predominates over the other two doshas presents with the following signs and symptoms **pain in the joints, bones and head; delirium, heaviness, giddiness, thirst and dryness of the throat as well as the mouth\nSannipataja jwara in which vitiated pitta predominates over the other two doshas presents with the following signs and symptoms - blood in stool and urine, burning sensation, vomiting, arati (disliking for doing any work), giddiness, drowsiness and cough.\nSannipataja jwara in which vitiated kapha predominates over the other two doshas presents with the following signs and symptoms - laziness, anorexia, nausea, burning sensation, vomiting, arati (restlessness), giddiness, drowsiness and cough.\nSannipataja jwara in which vitiated kapha is excessively vitiated, pitta moderately vitiated and vata is less vitiated presents with the following clinical features - coryza, vomiting, laziness, drowsiness, anorexia and weak digestion.\nSannipataja jwara in which vitiated pitta is excessively vitiated, kapha moderately vitiated and vata is less vitiated presents with the following clinical features - yellowish discoloration of urine and eyes, burning sensation, thirst, giddiness and anorexia.\nSannipataja jwara in which vitiated vata is excessively vitiated, kapha moderately vitiated and pitta is less vitiated presents with the following clinical features - headache, trembling, breathlessness, delirium, vomiting and anorexia.\nSannipataja jwara in which vitiated kapha is excessively vitiated, vata moderately vitiated and pitta is less vitiated presents with the following clinical features - coldness, heaviness, drowsiness, delirium and excessive pain in bones as well as head.\nSannipataja jwara in which vitiated vata is excessively vitiated, pitta moderately vitiated and kapha is less vitiated presents with the following clinical features - dyspnoea, cough, coryza, dryness of the mouth and excessive pain in the flanks.\nSannipataja jwara in which vitiated pitta is excessively vitiated, vata moderately vitiated and kapha is less vitiated presents with the following clinical features - diarrhea, weak digestion, thirst, burning sensation, anorexia and giddiness.\nIn sannipataja jwara with all the three doshas vitiated to the same extent, following signs and symptoms are observed:\nPatient has feeling of burning sensation sometimes and sometimes feeling of cold\nPain in the bones, joints and head\nEyes are with excessive lacrimation, dull, reddish with eyeballs protruded out.\nRinging sound and pain in the ears\nPricking pain in throat like thorn of grain\nDrowsiness, delusion, delirium, cough, breathlessness, anorexia and giddiness\nBurning sensation of tongue, and turns rough to touch\nExcessive fatigue\nSpitting of blood and bile mixed with phlegm (sputum)\nSwaying movements of head, thirst, sleeplessness and pain in the cardiac region\nSweat, urine and stool reduced in amount with delayed evacuation.\nBody is not excessively emaciated (due to accumulated dosha)\nConstant kujana (cooing sound)\nUrticaria and bluish - black or reddish circular patches appear on the skin\nPatient speaks less or unable to speak\nInflammation of srotasa\nHeaviness in the abdomen\nThe doshas undergo paka after a very long time (conversion into the healthy state of the doshas do not occur early).\n\nIf there is obstruction (or non - elimination) of the dosha, the agnis are completely destroyed and if all the signs and symptoms are fully manifested, then sannipata jwara is incurable; otherwise it is treatable with difficulty.\nThe clinical features of jwaras caused by the individual doshas vata, pitta and kapha have been described separately in the Nidana Sthana. From these sign and symptoms, the features of dwandaja types and the sannipataja types can be known and decided.",
       "english_source": "carakaonline",
-      "english_alt": "Of the eight varieties of fever [jvara] which were described earlier in the Section on Pathology with reference to their causes and symptoms, listen now to a fuller description of what was then referred to in brief, viz., the fevers arising from the discordance of two humors.\n\nOf the fever arising from, the discordance of Vata and Pitta,.the symptoms are-head-ache, breaking pain in the joints, burning, horripilation, dryness of the throat and mouth, vomiting, thirst, fainting, giddiness, anorexia, insomnia, excessive talk and yawning.\n\nOf the fever arising from Vata and Kapha, the following are the symptoms-chilliness, heaviness, torpor, rigidity, breaking pain in the joints, head-ache, coryza, cough, anhidrosis and moderate temperature.\n\nOf the fever arising from the discordance of Kapha and Pitta; the following are the symptoms-frequent stoppage of perspiration, stupefaction, cough, anorexia, thirst, discharge of phlegm and bile, furred condition and bitter taste of the mouth and somnolence. Thus the fevers born of the bi-discordance have been described.\n\nThe fever born of the tridiscordance will now be described. From now onward we shall describe the individual symptoms of each of the thirteen varieties of fever arising from the triple or total discordance, which varieties were out-lined earlier in the Section on General Principles.",
+      "english_alt": "Of the eight varieties of fever [jvara] which were described earlier in the Section on Pathology with reference to their causes and symptoms, listen now to a fuller description of what was then referred to in brief, viz., the fevers arising from the discordance of two humors.\n\nOf the fever arising from, the discordance of Vata and Pitta,.the symptoms are-head-ache, breaking pain in the joints, burning, horripilation, dryness of the throat and mouth, vomiting, thirst, fainting, giddiness, anorexia, insomnia, excessive talk and yawning.\n\nOf the fever arising from Vata and Kapha, the following are the symptoms-chilliness, heaviness, torpor, rigidity, breaking pain in the joints, head-ache, coryza, cough, anhidrosis and moderate temperature.\n\nOf the fever arising from the discordance of Kapha and Pitta; the following are the symptoms-frequent stoppage of perspiration, stupefaction, cough, anorexia, thirst, discharge of phlegm and bile, furred condition and bitter taste of the mouth and somnolence. Thus the fevers born of the bi-discordance have been described.\n\nThe fever born of the tridiscordance will now be described. From now onward we shall describe the individual symptoms of each of the thirteen varieties of fever arising from the triple or total discordance, which varieties were out-lined earlier in the Section on General Principles.\n\nIn the fever arising from the condition of the tridiscordance wherein the Vata and Pitta show severe, and kapha moderate aggravation, the symptoms are:-giddiness, thirst, burning, heaviness and severe head-ache.\n\nIn the fever [jvara] wherein the discordance of the Vata and Kapha is severe and that of the Pitta less marked, the symptoms observed are-chilliness, cough, anorexia, torpor, thirst, burning, aches and pain.\n\nIn the fever wherein the discordance of the Pitta and the Kapha is severe and that of Vata moderate, the symptoms observed are-vomiting, chilliness, alternating fits of burning, thirst, stupefaction and aches in the bones.\n\nIn the fever wherein the discordance of the Vata is great and that of the other two factors less marked, the symptoms observed are-piercing pains in the joints, bones and the head, raving, heaviness, giddiness, thirst and dryness of the throat and mouth.\n\nIn the fever of the triple discordance wherein the Pitta is comparatively severe, the symptoms observed are-sticky stools and urine, burning, perspiration, thirst, decline of strength and fainting.\n\nIn the fever of the tridiscordance wherein the Kapha is more provoked thau the rest, the following should be known as the symptoms-weariness, anorexia, nausea, burning, vomiting, apathy, giddiness, torpor and cough.\n\nIn the fever wherein the discordance of Kapha is severe, of Pitta moderate and of Vata slight, the following are considered to be the symptoms-coryza, vomiting, weariness, torpor, anorexia and dullness of the gastric fire\n\nIn the fever [jvara] wherein the discordance of Pitta is great, of Kapha moderate and of Vata slight, the symptoms are considered to be yellowish urine and eyes, burning, thirst, giddiness and anorexia.\n\nIn the fever wherein the discordance of Vata is great, of Kapha moderate, and of Pitta slight, the following are the symptoms-headache, tremors, dyspnea, raving, vomiting and anorexia\n\nIn the fever wherein the discordance of Kapha is great, of Vata moderate and of Pitta slight, the following are known to be the symptoms ' chilliness, heaviness, torpor, raving and severe pain in head and bones.\n\nIn the fever wherein the discordance of the Vata is great, of the Pitta moderate, and of the Kapha slight, the following are considered to be the symptoms -dyspnea, cough, coryza, dryness of the mouth and severe pain iu the sides.\n\nIn the fever [jvara] wherein the discordance of the Pitta is great, of the Vata is moderate and of the Kapha slight, the following symptoms are observed-loose stools, weakness of the gastric fire, thirst, burning, anorexia and giddiness.\n\nWe shall now describe the characteristics of fever wherein the discordance of the three humors is equally severe. Sudden alternation of burning and cold, aches in the bones, joints and the head; eyes watering, dull, injected with blood and twisted awry; pain and buzzing noise in the ears; sensation in the throat as if pricked on all sides by thorns; torpor, stupefaction, raving, cough, dyspnea, anorexia, giddiness, tongue scorched as though by fire and rough to the touch; utter lassitude of the limbs, spitting of blood or bile mixed with phlegm, restless tossing of the head, thirst, loss of sleep, pain in the chest, delayed and scanty discharge of perspiration, urine and stools, slight emaciation of the limbs, continuous stertorous sounds in the throat, emergence of circular wheals or rashes of dark-red color, inaudibility of voice, inflammation of the body channels, heaviness of the stomach and delayed maturing of the morbid humors-these are the manifestations of the fever of tridiscordance type.\n\nThe fever [jvara] born of tridiscordance, if marked by the retention of impurities and loss of the dgestive fire and attended with all its symptoms, is impossible of cure. If otherwise, it may, with difficulty, be brought under control,\n\nThe three-fold division of fever arising from the discordance, of one or the other of the humors has been delineated in the Section on. Pathology, in view of which have also been described, in greater detail, the pathognomic symptoms of the fevers born of tri and bi discordances of the humors.",
       "english_alt_source": "wisdomlib",
-      "sanskrit_source": "carakaonline+niimh",
+      "sanskrit_source": "carakaonline",
       "source_labels": {
         "carakaonline": [
-          "84-89"
+          "84-89",
+          "89-109",
+          "109-110"
         ],
         "wisdomlib": [
           "84",
           "85",
           "86-87",
           "88-88¾",
-          "89-90"
-        ],
-        "niimh": [
-          "90"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "ok",
-      "alignment_score": 0.41,
-      "notes": [
-        {
-          "source": "wisdomlib",
-          "label": "85-851",
-          "note": "half-verse mark garbled on the website; read as a single verse"
-        },
-        {
-          "source": "niimh",
-          "label": "90",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 199
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v091-091",
-      "pada": null,
-      "verse_start": 91,
-      "verse_end": 91,
-      "verse_label": "91",
-      "section": "Thirteen types of tridiscordant fever",
-      "sanskrit": "भ्रमः पिपासा दाहश्च गौरवं शिरसोऽतिरुक्। वातपित्तोल्बणे विद्याल्लिङ्गं मन्दकफे ज्वरे॥९१॥",
-      "transliteration": "bhramaḥ pipāsā dāhaśca gauravaṁ śirasō'tiruk। vātapittōlbaṇē vidyālliṅgaṁ mandakaphē jvarē॥91॥",
-      "transliteration_generated": true,
-      "english": "In the fever arising from the condition of the tridiscordance wherein the Vata and Pitta show severe, and kapha moderate aggravation, the symptoms are:-giddiness, thirst, burning, heaviness and severe head-ache.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "91"
-        ],
-        "niimh": [
-          "91"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "91",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 30
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v092-092",
-      "pada": null,
-      "verse_start": 92,
-      "verse_end": 92,
-      "verse_label": "92",
-      "section": "Thirteen types of tridiscordant fever",
-      "sanskrit": "शैत्यं कासोऽरुचिस्तन्द्रापिपासादाहरुग्व्यथाः। वातश्लेष्मोल्बणे व्याधौ लिङ्गं पित्तावरे विदुः॥९२॥",
-      "transliteration": "śaityaṁ kāsō'rucistandrāpipāsādāharugvyathāḥ। vātaślēṣmōlbaṇē vyādhau liṅgaṁ pittāvarē viduḥ॥92॥",
-      "transliteration_generated": true,
-      "english": "In the fever [jvara] wherein the discordance of the Vata and Kapha is severe and that of the Pitta less marked, the symptoms observed are-chilliness, cough, anorexia, torpor, thirst, burning, aches and pain.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "92"
-        ],
-        "niimh": [
-          "92"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "92",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 33
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v093-093",
-      "pada": null,
-      "verse_start": 93,
-      "verse_end": 93,
-      "verse_label": "93",
-      "section": "Thirteen types of tridiscordant fever",
-      "sanskrit": "चर्दिः शैत्यं मुहुर्दाहस्तृष्णा मोहोऽस्थिवेदना। मन्दवाते व्यवस्यन्ति लिङ्गं पित्तकफोल्बणे॥९३॥",
-      "transliteration": "cardiḥ śaityaṁ muhurdāhastr̥ṣṇā mōhō'sthivēdanā। mandavātē vyavasyanti liṅgaṁ pittakaphōlbaṇē॥93॥",
-      "transliteration_generated": true,
-      "english": "In the fever wherein the discordance of the Pitta and the Kapha is severe and that of Vata moderate, the symptoms observed are-vomiting, chilliness, alternating fits of burning, thirst, stupefaction and aches in the bones.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "93"
-        ],
-        "niimh": [
-          "93"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "93",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 35
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v094-094",
-      "pada": null,
-      "verse_start": 94,
-      "verse_end": 94,
-      "verse_label": "94",
-      "section": "Thirteen types of tridiscordant fever",
-      "sanskrit": "सन्ध्यस्थिशिरसः शूलं प्रलापो गौरवं भ्रमः। वातोल्बणे स्याद् द्व्यनुगे तृष्णा कण्ठास्यशुष्कता॥९४॥",
-      "transliteration": "sandhyasthiśirasaḥ śūlaṁ pralāpō gauravaṁ bhramaḥ। vātōlbaṇē syād dvyanugē tr̥ṣṇā kaṇṭhāsyaśuṣkatā॥94॥",
-      "transliteration_generated": true,
-      "english": "In the fever wherein the discordance of the Vata is great and that of the other two factors less marked, the symptoms observed are-piercing pains in the joints, bones and the head, raving, heaviness, giddiness, thirst and dryness of the throat and mouth.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "94"
-        ],
-        "niimh": [
-          "94"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "94",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 43
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v095-095",
-      "pada": null,
-      "verse_start": 95,
-      "verse_end": 95,
-      "verse_label": "95",
-      "section": "Thirteen types of tridiscordant fever",
-      "sanskrit": "रक्तविण्मूत्रता दाहः स्वेदस्तृड् बलसङ्क्षयः। मूर्च्चा चेति त्रिदोषे स्याल्लिङ्गं पित्ते गरीयसि॥९५॥",
-      "transliteration": "raktaviṇmūtratā dāhaḥ svēdastr̥ḍ balasaṅkṣayaḥ। mūrccā cēti tridōṣē syālliṅgaṁ pittē garīyasi॥95॥",
-      "transliteration_generated": true,
-      "english": "In the fever of the triple discordance wherein the Pitta is comparatively severe, the symptoms observed are-sticky stools and urine, burning, perspiration, thirst, decline of strength and fainting.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "95"
-        ],
-        "niimh": [
-          "95"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "95",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 28
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v096-096",
-      "pada": null,
-      "verse_start": 96,
-      "verse_end": 96,
-      "verse_label": "96",
-      "section": "Thirteen types of tridiscordant fever",
-      "sanskrit": "आलस्यारुचिहृल्लासदाहवम्यरतिभ्रमैः। कफोल्बणं सन्निपातं तन्द्राकासेन चादिशेत्॥९६॥",
-      "transliteration": "ālasyārucihr̥llāsadāhavamyaratibhramaiḥ। kaphōlbaṇaṁ sannipātaṁ tandrākāsēna cādiśēt॥96॥",
-      "transliteration_generated": true,
-      "english": "In the fever of the tridiscordance wherein the Kapha is more provoked thau the rest, the following should be known as the symptoms-weariness, anorexia, nausea, burning, vomiting, apathy, giddiness, torpor and cough.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "96"
-        ],
-        "niimh": [
-          "96"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "96",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 32
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v097-097",
-      "pada": null,
-      "verse_start": 97,
-      "verse_end": 97,
-      "verse_label": "97",
-      "section": "Thirteen types of tridiscordant fever",
-      "sanskrit": "प्रतिश्या चर्दिरालस्यं तन्द्राऽरुच्यग्निमार्दवम्। हीनवाते पित्तमध्ये लिङ्गं श्लेष्माधिके मतम्॥९७॥",
-      "transliteration": "pratiśyā cardirālasyaṁ tandrā'rucyagnimārdavam। hīnavātē pittamadhyē liṅgaṁ ślēṣmādhikē matam॥97॥",
-      "transliteration_generated": true,
-      "english": "In the fever wherein the discordance of Kapha is severe, of Pitta moderate and of Vata slight, the following are considered to be the symptoms-coryza, vomiting, weariness, torpor, anorexia and dullness of the gastric fire",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "97"
-        ],
-        "niimh": [
-          "97"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "97",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 35
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v098-098",
-      "pada": null,
-      "verse_start": 98,
-      "verse_end": 98,
-      "verse_label": "98",
-      "section": "Thirteen types of tridiscordant fever",
-      "sanskrit": "हारिद्रमूत्रनेत्रत्वं दाहस्तृष्णा भ्रमोऽरुचिः। हीनवाते मध्यकफे लिङ्गं पित्ताधिके मतम्॥९८॥",
-      "transliteration": "hāridramūtranētratvaṁ dāhastr̥ṣṇā bhramō'ruciḥ। hīnavātē madhyakaphē liṅgaṁ pittādhikē matam॥98॥",
-      "transliteration_generated": true,
-      "english": "In the fever [jvara] wherein the discordance of Pitta is great, of Kapha moderate and of Vata slight, the symptoms are considered to be yellowish urine and eyes, burning, thirst, giddiness and anorexia.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "98"
-        ],
-        "niimh": [
-          "98"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "98",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 33
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v099-099",
-      "pada": null,
-      "verse_start": 99,
-      "verse_end": 99,
-      "verse_label": "99",
-      "section": "Thirteen types of tridiscordant fever",
-      "sanskrit": "शिरोरुग्वेपथुः श्वासः प्रलापश्चर्द्यरोचकौ। हीनपित्ते मध्यकफे लिङ्गं स्यान्मारुताधिके॥९९॥",
-      "transliteration": "śirōrugvēpathuḥ śvāsaḥ pralāpaścardyarōcakau। hīnapittē madhyakaphē liṅgaṁ syānmārutādhikē॥99॥",
-      "transliteration_generated": true,
-      "english": "In the fever wherein the discordance of Vata is great, of Kapha moderate, and of Pitta slight, the following are the symptoms-headache, tremors, dyspnea, raving, vomiting and anorexia",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "99"
-        ],
-        "niimh": [
-          "99"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "99",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 28
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v100-100",
-      "pada": null,
-      "verse_start": 100,
-      "verse_end": 100,
-      "verse_label": "100",
-      "section": "Thirteen types of tridiscordant fever",
-      "sanskrit": "शीतको गौरवं तन्द्रा प्रलापोऽस्थिशिरोऽतिरुक्। हीनपित्ते वातमध्ये लिङ्गं श्लेष्माधिके विदुः॥१००॥",
-      "transliteration": "śītakō gauravaṁ tandrā pralāpō'sthiśirō'tiruk। hīnapittē vātamadhyē liṅgaṁ ślēṣmādhikē viduḥ॥100॥",
-      "transliteration_generated": true,
-      "english": "In the fever wherein the discordance of Kapha is great, of Vata moderate and of Pitta slight, the following are known to be the symptoms ' chilliness, heaviness, torpor, raving and severe pain in head and bones.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "100"
-        ],
-        "niimh": [
-          "100"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "100",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 37
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v101-101",
-      "pada": null,
-      "verse_start": 101,
-      "verse_end": 101,
-      "verse_label": "101",
-      "section": "Thirteen types of tridiscordant fever",
-      "sanskrit": "श्वासः कासः प्रतिश्यायो मुखशोषोऽतिपार्श्वरुक्। कफहीने पित्तमध्ये लिङ्गं वाताधिके मतम्॥१०१॥",
-      "transliteration": "śvāsaḥ kāsaḥ pratiśyāyō mukhaśōṣō'tipārśvaruk। kaphahīnē pittamadhyē liṅgaṁ vātādhikē matam॥101॥",
-      "transliteration_generated": true,
-      "english": "In the fever wherein the discordance of the Vata is great, of the Pitta moderate, and of the Kapha slight, the following are considered to be the symptoms -dyspnea, cough, coryza, dryness of the mouth and severe pain iu the sides.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "101"
-        ],
-        "niimh": [
-          "101"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "101",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 41
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v102-102",
-      "pada": null,
-      "verse_start": 102,
-      "verse_end": 102,
-      "verse_label": "102",
-      "section": "Thirteen types of tridiscordant fever",
-      "sanskrit": "वर्चोभेदोऽग्निदौर्बल्यं तृष्णा दाहोऽरुचिर्भ्रमः। कफहीने वातमध्ये लिङ्गं पित्ताधिके विदुः॥१०२॥",
-      "transliteration": "varcōbhēdō'gnidaurbalyaṁ tr̥ṣṇā dāhō'rucirbhramaḥ। kaphahīnē vātamadhyē liṅgaṁ pittādhikē viduḥ॥102॥",
-      "transliteration_generated": true,
-      "english": "In the fever [jvara] wherein the discordance of the Pitta is great, of the Vata is moderate and of the Kapha slight, the following symptoms are observed-loose stools, weakness of the gastric fire, thirst, burning, anorexia and giddiness.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "102"
-        ],
-        "niimh": [
-          "102"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "102",
-          "note": "Sanskrit from niimh, checked against [89, 103]"
-        }
-      ],
-      "word_count": 38
-    },
-    {
-      "passage_id": "chikitsasthana_ch03_v103-110",
-      "pada": null,
-      "verse_start": 103,
-      "verse_end": 110,
-      "verse_label": "103-110",
-      "section": "Sannipataja jwara",
-      "sanskrit": "... सन्निपातज उच्यते॥८९॥\nसन्निपातज्वरस्योर्ध्वं त्रयोदशविधस्य हि।\nप्राक्सूत्रितस्य वक्ष्यामि लक्षणं वै पृथक् पृथक्॥९०॥\nभ्रमः पिपासा दाहश्च गौरवं शिरसोऽतिरुक्।\nवातपित्तोल्बणे विद्याल्लिङ्गं मन्दकफे ज्वरे॥९१॥\nशैत्यं कासोऽरुचिस्तन्द्रापिपासादाहरुग्व्यथाः।\nवातश्लेष्मोल्बणे व्याधौ लिङ्गं पित्तावरे विदुः॥९२॥\nछर्दिः शैत्यं मुहुर्दाहस्तृष्णा मोहोऽस्थिवेदना।\nमन्दवाते व्यवस्यन्ति लिङ्गं पित्तकफोल्बणे॥९३॥\nसन्ध्यस्थिशिरसः शूलं प्रलापो गौरवं भ्रमः।\nवातोल्बणे स्याद् द्व्यनुगे तृष्णा कण्ठास्यशुष्कता॥९४॥\nरक्तविण्मूत्रता दाहः स्वेदस्तृड् बलसङ्क्षयः।\nमूर्च्छा चेति त्रिदोषे स्याल्लिङ्गं पित्ते गरीयसि॥९५॥\nआलस्यारुचिहृल्लासदाहवम्यरतिभ्रमैः।\nकफोल्बणं सन्निपातं तन्द्राकासेन चादिशेत्॥९६॥\nप्रतिश्या छर्दिरालस्यं तन्द्राऽरुच्यग्निमार्दवम्।\nहीनवाते पित्तमध्ये लिङ्गं श्लेष्माधिके मतम्॥९७॥\nहारिद्रमूत्रनेत्रत्वं दाहस्तृष्णा भ्रमोऽरुचिः।\nहीनवाते मध्यकफे लिङ्गं पित्ताधिके मतम्॥९८॥\nशिरोरुग्वेपथुः श्वासः प्रलापश्छर्द्यरोचकौ।\nहीनपित्ते मध्यकफे लिङ्गं स्यान्मारुताधिके॥९९॥\nशीतको गौरवं तन्द्रा प्रलापोऽस्थिशिरोऽतिरुक्।\nहीनपित्ते वातमध्ये लिङ्गं श्लेष्माधिके विदुः॥१००॥\nश्वासः कासः प्रतिश्यायो मुखशोषोऽतिपार्श्वरुक्।\nकफहीने पित्तमध्ये लिङ्गं वाताधिके मतम्॥१०१॥\nवर्चोभेदोऽग्निदौर्बल्यं तृष्णा दाहोऽरुचिर्भ्रमः।\nकफहीने वातमध्ये लिङ्गं पित्ताधिके विदुः॥१०२॥\nसन्निपातज्वरस्योर्ध्वमतो वक्ष्यामि लक्षणम्।\nक्षणे दाहः क्षणे शीतमस्थिसन्धिशिरोरुजा॥१०३॥\nसास्रावे कलुषे रक्ते निर्भुग्ने चापि दर्शने ।\nसस्वनौ सरुजौ कर्णौ कण्ठः शूकैरिवावृतः॥१०४॥\nतन्द्रा मोहः प्रलापश्च कासः श्वासोऽरुचिर्भ्रमः।\nपरिदग्धा खरस्पर्शा जिह्वा स्रस्ताङ्गता परम्॥१०५॥\nष्ठीवनं रक्तपित्तस्य कफेनोन्मिश्रितस्य च।\nशिरसो लोठनं तृष्णा निद्रानाशो हृदि व्यथा॥१०६॥\nस्वेदमूत्रपुरीषाणां चिराद्दर्शनमल्पशः।\nकृशत्वं नातिगात्राणां प्रततं कण्ठकूजनम्॥१०७॥\nकोठानां श्यावरक्तानां मण्डलानां च दर्शनम्।\nमूकत्वं स्रोतसां पाको गुरुत्वमुदरस्य च॥१०८॥\nचिरात् पाकश्च दोषाणां सन्निपातज्वराकृतिः।१०९।\nदोषे विबद्धे नष्टेऽग्नौ सर्वसम्पूर्णलक्षणः॥१०९॥\nसन्निपातज्वरोऽसाध्यः कृच्छ्रसाध्यस्त्वतोऽन्यथा।\nनिदाने त्रिविधा प्रोक्ता या पृथग्जज्वराकृतिः॥११०॥\nसंसर्गसन्निपातानां तया चोक्तं स्वलक्षणम्।१११।",
-      "transliteration": "... sannipātaja ucyatē॥89॥\nsannipātajwarasyōrdhvaṁ trayōdaśavidhasya hi।\nprāksūtritasya vakṣyāmi lakṣaṇaṁ vai pr̥thak pr̥thak॥90॥\nbhramaḥ pipāsā dāhaśca gauravaṁ śirasō'tiruk।\nvātapittōlbaṇē vidyālliṅgaṁ mandakaphē jvarē॥91॥\nśaityaṁ kāsō'rucistandrāpipāsādāharugvyathāḥ।\nvātaślēṣmōlbaṇē vyādhau liṅgaṁ pittāvarē viduḥ॥92॥\nchardiḥ śaityaṁ muhurdāhastr̥ṣṇā mōhō'sthivēdanā।\nmandavātē vyavasyanti liṅgaṁ pittakaphōlbaṇē॥93॥\nsandhyasthiśirasaḥ śūlaṁ pralāpō gauravaṁ bhramaḥ।\nvātōlbaṇē syād dvyanugē tr̥ṣṇā kaṇṭhāsyaśuṣkatā॥94॥\nraktaviṇmūtratā dāhaḥ svēdastr̥ḍ balasaṅkṣayaḥ।\nmūrcchā cēti tridōṣē syālliṅgaṁ pittē garīyasi॥95॥\nālasyārucihr̥llāsadāhavamyaratibhramaiḥ।\nkaphōlbaṇaṁ sannipātaṁ tandrākāsēna cādiśēt॥96॥\npratiśyā chardirālasyaṁ tandrā'rucyagnimārdavam।\nhīnavātē pittamadhyē liṅgaṁ ślēṣmādhikē matam॥97॥\nhāridramūtranētratvaṁ dāhastr̥ṣṇā bhramō'ruciḥ।\nhīnavātē madhyakaphē liṅgaṁ pittādhikē matam॥98॥\nśirōrugvēpathuḥ śvāsaḥ pralāpaśchardyarōcakau।\nhīnapittē madhyakaphē liṅgaṁ syānmārutādhikē॥99॥\nśītakō gauravaṁ tandrā pralāpō'sthiśirō'tiruk।\nhīnapittē vātamadhyē liṅgaṁ ślēṣmādhikē viduḥ॥100॥\nśvāsaḥ kāsaḥ pratiśyāyō mukhaśōṣō'tipārśvaruk।\nkaphahīnē pittamadhyē liṅgaṁ vātādhikē matam॥101॥\nvarcōbhēdō'gnidaurbalyaṁ tr̥ṣṇā dāhō'rucirbhramaḥ।\nkaphahīnē vātamadhyē liṅgaṁ pittādhikē viduḥ॥102॥\nsannipātajwarasyōrdhvamatō vakṣyāmi lakṣaṇam।\nkṣaṇē dāhaḥ kṣaṇē śītamasthisandhiśirōrujā॥103॥\nsāsrāvē kaluṣē raktē nirbhugnē cāpi darśanē ।\nsasvanau sarujau karṇau kaṇṭhaḥ śūkairivāvr̥taḥ॥104॥\ntandrā mōhaḥ pralāpaśca kāsaḥ śvāsō'rucirbhramaḥ।\nparidagdhā kharasparśā jihvā srastāṅgatā param॥105॥\nṣṭhīvanaṁ raktapittasya kaphēnōnmiśritasya ca।\nśirasō lōṭhanaṁ tr̥ṣṇā nidrānāśō hr̥di vyathā॥106॥\nsvēdamūtrapurīṣāṇāṁ cirāddarśanamalpaśaḥ।\nkr̥śatvaṁ nātigātrāṇāṁ pratataṁ kaṇṭhakūjanam॥107॥\nkōṭhānāṁ śyāvaraktānāṁ maṇḍalānāṁ ca darśanam।\nmūkatvaṁ srōtasāṁ pākō gurutvamudarasya ca॥108॥\ncirāt pākaśca dōṣāṇāṁ sannipātajvarākr̥tiḥ।109।\ndōṣē vibaddhē naṣṭē'gnau sarvasampūrṇalakṣaṇaḥ॥109॥\nsannipātajvarō'sādhyaḥ kr̥cchrasādhyastvatō'nyathā।\nnidānē trividhā prōktā yā pr̥thagjajvarākr̥tiḥ॥110॥\nsaṁsargasannipātānāṁ tayā cōktaṁ svalakṣaṇam।111।",
-      "transliteration_generated": false,
-      "english": "Description of sannipataja jwara (caused by combined tridosha):\nThe sannipataja variety of jwara, has thirteen sub types have been described in Nidana Sthana. Now the clinical features of each type will be described separately:\nSannipataja jwara in which vata and pitta are codominant while kapha is recessive has the following clinical features - giddiness, thirst, burning sensation, heaviness and excessive headache.\nSannipataja jwara in which vata and kapha are codominant while pitta is recessive has the following clinical features - Coldness, cough, anorexia, drowsiness, thirst, burning sensation and pain.\nSannipataja jwara in which pitta and kapha are codominant while vata is recessive has the following clinical features - Emesis, coldness, frequent burning sensation, thirst, unconsciousness and pain in the bones.\nSannipataja jwara in which vitiated vata predominates over the other two doshas presents with the following signs and symptoms **pain in the joints, bones and head; delirium, heaviness, giddiness, thirst and dryness of the throat as well as the mouth\nSannipataja jwara in which vitiated pitta predominates over the other two doshas presents with the following signs and symptoms - blood in stool and urine, burning sensation, vomiting, arati (disliking for doing any work), giddiness, drowsiness and cough.\nSannipataja jwara in which vitiated kapha predominates over the other two doshas presents with the following signs and symptoms - laziness, anorexia, nausea, burning sensation, vomiting, arati (restlessness), giddiness, drowsiness and cough.\nSannipataja jwara in which vitiated kapha is excessively vitiated, pitta moderately vitiated and vata is less vitiated presents with the following clinical features - coryza, vomiting, laziness, drowsiness, anorexia and weak digestion.\nSannipataja jwara in which vitiated pitta is excessively vitiated, kapha moderately vitiated and vata is less vitiated presents with the following clinical features - yellowish discoloration of urine and eyes, burning sensation, thirst, giddiness and anorexia.\nSannipataja jwara in which vitiated vata is excessively vitiated, kapha moderately vitiated and pitta is less vitiated presents with the following clinical features - headache, trembling, breathlessness, delirium, vomiting and anorexia.\nSannipataja jwara in which vitiated kapha is excessively vitiated, vata moderately vitiated and pitta is less vitiated presents with the following clinical features - coldness, heaviness, drowsiness, delirium and excessive pain in bones as well as head.\nSannipataja jwara in which vitiated vata is excessively vitiated, pitta moderately vitiated and kapha is less vitiated presents with the following clinical features - dyspnoea, cough, coryza, dryness of the mouth and excessive pain in the flanks.\nSannipataja jwara in which vitiated pitta is excessively vitiated, vata moderately vitiated and kapha is less vitiated presents with the following clinical features - diarrhea, weak digestion, thirst, burning sensation, anorexia and giddiness.\nIn sannipataja jwara with all the three doshas vitiated to the same extent, following signs and symptoms are observed:\nPatient has feeling of burning sensation sometimes and sometimes feeling of cold\nPain in the bones, joints and head\nEyes are with excessive lacrimation, dull, reddish with eyeballs protruded out.\nRinging sound and pain in the ears\nPricking pain in throat like thorn of grain\nDrowsiness, delusion, delirium, cough, breathlessness, anorexia and giddiness\nBurning sensation of tongue, and turns rough to touch\nExcessive fatigue\nSpitting of blood and bile mixed with phlegm (sputum)\nSwaying movements of head, thirst, sleeplessness and pain in the cardiac region\nSweat, urine and stool reduced in amount with delayed evacuation.\nBody is not excessively emaciated (due to accumulated dosha)\nConstant kujana (cooing sound)\nUrticaria and bluish - black or reddish circular patches appear on the skin\nPatient speaks less or unable to speak\nInflammation of srotasa\nHeaviness in the abdomen\nThe doshas undergo paka after a very long time (conversion into the healthy state of the doshas do not occur early).\n\nIf there is obstruction (or non - elimination) of the dosha, the agnis are completely destroyed and if all the signs and symptoms are fully manifested, then sannipata jwara is incurable; otherwise it is treatable with difficulty.\nThe clinical features of jwaras caused by the individual doshas vata, pitta and kapha have been described separately in the Nidana Sthana. From these sign and symptoms, the features of dwandaja types and the sannipataja types can be known and decided.",
-      "english_source": "carakaonline",
-      "english_alt": "We shall now describe the characteristics of fever wherein the discordance of the three humors is equally severe. Sudden alternation of burning and cold, aches in the bones, joints and the head; eyes watering, dull, injected with blood and twisted awry; pain and buzzing noise in the ears; sensation in the throat as if pricked on all sides by thorns; torpor, stupefaction, raving, cough, dyspnea, anorexia, giddiness, tongue scorched as though by fire and rough to the touch; utter lassitude of the limbs, spitting of blood or bile mixed with phlegm, restless tossing of the head, thirst, loss of sleep, pain in the chest, delayed and scanty discharge of perspiration, urine and stools, slight emaciation of the limbs, continuous stertorous sounds in the throat, emergence of circular wheals or rashes of dark-red color, inaudibility of voice, inflammation of the body channels, heaviness of the stomach and delayed maturing of the morbid humors-these are the manifestations of the fever of tridiscordance type.\n\nThe fever [jvara] born of tridiscordance, if marked by the retention of impurities and loss of the dgestive fire and attended with all its symptoms, is impossible of cure. If otherwise, it may, with difficulty, be brought under control,\n\nThe three-fold division of fever arising from the discordance, of one or the other of the humors has been delineated in the Section on. Pathology, in view of which have also been described, in greater detail, the pathognomic symptoms of the fevers born of tri and bi discordances of the humors.",
-      "english_alt_source": "wisdomlib",
-      "sanskrit_source": "carakaonline",
-      "source_labels": {
-        "carakaonline": [
-          "103-109",
-          "109-110"
-        ],
-        "wisdomlib": [
+          "89-90",
+          "91",
+          "92",
+          "93",
+          "94",
+          "95",
+          "96",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
           "103-108½",
           "109-109½",
           "110-110½"
@@ -1068,9 +619,20 @@
       },
       "wisdomlib_pages": null,
       "alignment": "ok",
-      "alignment_score": 0.26,
-      "notes": [],
-      "word_count": 689
+      "alignment_score": 0.34,
+      "notes": [
+        {
+          "source": "wisdomlib",
+          "label": "85-851",
+          "note": "half-verse mark garbled on the website; read as a single verse"
+        },
+        {
+          "source": "carakaonline",
+          "label": "89-109",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 888
     },
     {
       "passage_id": "chikitsasthana_ch03_v111-111",
@@ -1529,8 +1091,8 @@
       "verse_label": "200-203",
       "section": "Kashaya in vishama jwara",
       "sanskrit": "कलिङ्गकाः पटोलस्य पत्रं कटुकरोहिणी॥२००॥\nपटोलः सारिवा मुस्तं पाठा कटुकरोहिणी।\nनिम्बः पटोलस्त्रिफला मृद्वीका मुस्तवत्सकौ॥ २०१॥\nकिराततिक्तममृता चन्दनं विश्वभेषजम्।\nगुडूच्यामलकं मुस्तमर्धश्लोकसमापनाः॥c०२॥\nकषायाः शमयन्त्याशु पञ्च पञ्चविधाञ्ज्वरान्।\nसन्ततं सततान्येद्युस्तृतीयकचतुर्थकान्॥२०३॥",
-      "transliteration": "kaliṅgakāḥ paṭōlasya patraṁ kaṭukarōhiṇī॥200॥\npaṭōlaḥ sārivā mustaṁ pāṭhā kaṭukarōhiṇī।\nnimbaḥ paṭōlastriphalā mr̥dvīkā mustavatsakau॥101॥\nkirātatiktamamr̥tā candanaṁ viśvabhēṣajam।\nguḍūcyāmalakaṁ mustamardhaślōkasamāpanāḥ॥202॥\nkaṣāyāḥ śamayantyāśu pañca pañcavidhāñjvarān।\nsantataṁ satatānyēdyustr̥tīyakacaturthakān॥203॥",
-      "transliteration_generated": false,
+      "transliteration": "kaliṅgakāḥ paṭōlasya patraṁ kaṭukarōhiṇī॥200॥\npaṭōlaḥ sārivā mustaṁ pāṭhā kaṭukarōhiṇī।\nnimbaḥ paṭōlastriphalā mr̥dvīkā mustavatsakau॥ 201॥\nkirātatiktamamr̥tā candanaṁ viśvabhēṣajam।\nguḍūcyāmalakaṁ mustamardhaślōkasamāpanāḥ॥c02॥\nkaṣāyāḥ śamayantyāśu pañca pañcavidhāñjvarān।\nsantataṁ satatānyēdyustr̥tīyakacaturthakān॥203॥",
+      "transliteration_generated": true,
       "english": "The five types of jwara named the santata, satata, anyedyushka, tritiyaka and chaturthaka are quickly cured by the five types of decoctions made from drugs described below:\nKalingaka, patola leaves and katuka rohini\nPatola, sariva, musta, patha and katuka rohini\nNimba, patola, triphala, mrudvika, musta and vatsaka\nKiratatikta, amrita, chandana, vishva bheshaja; and\nGuduchi, amalaka and musta.",
       "english_source": "carakaonline",
       "english_alt": "(1) Kurchi seeds, leaves of wild snake-gourd and kurroa; (2) wild snake-gourd, Indian sarsaparilla, nut-gass, Patha and kurroa; (3) Neem, snake-gourd, the three myrobalans, grapes, nut-grass and kurchi seeds; (4) chiretta, guduch, sandalwood and cry ginger; (5) guduch, emblic myrobalan and nut-grass; these five prescriptions, one in each hemistich of the above verses, soon cure the five kinds of fevers viz., continuous, remittent, quotidian, tertian and quartan.",
@@ -2536,20 +2098,20 @@
   ],
   "realigned": [],
   "merge_stats": {
-    "passages": 73,
+    "passages": 60,
     "verses": 347,
-    "both_english": 61,
+    "both_english": 60,
     "carakaonline_english_only": 0,
-    "wisdomlib_english_only": 12,
+    "wisdomlib_english_only": 0,
     "no_english": 0,
     "no_sanskrit": 0,
-    "sanskrit_gap_filled": 13,
-    "alignment_checked": 61,
+    "sanskrit_gap_filled": 0,
+    "alignment_checked": 60,
     "alignment_doubtful": 0,
     "realigned": 0,
     "agreement_score": 1.0,
     "closing_lines": 2,
-    "words_english": 11957,
-    "words_english_alt": 10296
+    "words_english": 11544,
+    "words_english_alt": 10709
   }
 }

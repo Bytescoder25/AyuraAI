@@ -38,3 +38,11 @@ def test_blank_lines_and_spacing_tidied():
 def test_is_devanagari():
     assert clean.is_devanagari("हितम्॥३॥")
     assert not clean.is_devanagari("Chikitsa (measures) हित")
+
+
+def test_transliteration_is_usable_only_if_complete():
+    sanskrit = "अथातो व्याख्यास्यामः॥१॥\nइति ह स्माह भगवानात्रेयः॥२॥"
+    assert clean.transliteration_matches(sanskrit, "athātō vyākhyāsyāmaḥ॥1॥\niti ha smāha bhagavānātrēyaḥ॥2॥")
+    assert not clean.transliteration_matches(sanskrit, "athātō vyākhyāsyāmaḥ॥1॥")  # a verse missing
+    assert not clean.transliteration_matches(sanskrit, "yādyāmँllōbha॥1॥ iti॥2॥")  # Devanagari typed in
+    assert not clean.transliteration_matches(sanskrit, "")

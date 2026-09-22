@@ -456,3 +456,60 @@ def test_verses_under_a_section_with_another_title_are_read():
     shlokas = CarakaOnlineSpider()._extract_shlokas(Selector(text=html))
     assert [(s["shloka_number"], s["english"]) for s in shlokas] == [
         ("1", "Now the diagnosis of fever."), ("16", "Fever arises from eight causes.")]
+
+
+def test_block_printing_many_verses_before_its_label_is_widened():
+    # Chikitsasthana 26: "[155]" labels a block printing 149-154, then 155, then a closing phrase.
+    lines = [f"श्लोकः||{d}||" for d in ("१४९", "१५०", "१५१", "१५२", "१५३", "१५४")] + ["अन्त्यः", "इतिपीनसनासारोगचिकित्सा|"]
+    shlokas = extract(block("पूर्वः||१४८||") + "<p>Before. [148]</p>" + block(*lines) + "<p>Kaphaja pinasa. [155]</p>")
+    assert [s["shloka_number"] for s in shlokas] == ["148", "149-155"]
+
+
+def test_long_widening_never_takes_verses_printed_in_another_block():
+    # Widening by more than five verses needs numbers no other block prints.
+    digits = "०१२३४५६७८९"
+    dev = lambda n: "".join(digits[int(c)] for c in str(n))  # noqa: E731
+    shlokas = extract(
+        block(*[f"अ||{dev(n)}||" for n in range(140, 146)]) + "<p>First. [140-145]</p>"
+        + block(*[f"इ||{dev(n)}||" for n in range(140, 152)], "ऊ|") + "<p>Second. [152]</p>"
+    )
+    assert shlokas[1]["verse_start"] == 152
+
+
+def test_ascii_transliteration_mixed_into_a_line_is_dropped():
+    from charaka_scraper.spiders.carakaonline_spider import _without_ascii_copy
+    assert _without_ascii_copy("iti kaṇṭakārīghr̥tam| kaNTakArIguDUcIbhyAM pRuthak triMshatpalAdrase|") == \
+        "iti kaṇṭakārīghr̥tam|"
+    assert _without_ascii_copy("shRuNu ja~ggamasyAtaH |") == ""
+    # Genuine IAST with the site's odd capital stays.
+    assert _without_ascii_copy("prāṇāgnyapānān sandūṣya janayantyUdaraṁ nr̥ṇām||20||") == \
+        "prāṇāgnyapānān sandūṣya janayantyUdaraṁ nr̥ṇām||20||"
+
+
+def test_bracketed_verse_opening_a_clean_block_widens_it():
+    # Sutrasthana 27: "(... ॥२७७॥)" opens the block of 278.
+    shlokas = extract(block("(नानाद्रव्यैः समायुक्तः।", "विमर्दको गुरुर्हृद्यो॥२७७॥)", "रसाला बृंहणी वृष्या॥२७८॥")
+                      + "<p>Rasala is nourishing. [278]</p>")
+    assert shlokas[0]["shloka_number"] == "277-278"
+
+
+def test_transliteration_given_only_in_ascii_is_left_empty():
+    html = ('<div class="mw-parser-output"><h2><span class="mw-headline">Sanskrit text</span></h2>'
+            '<div class="mw-collapsible mw-collapsed"><p>ततश्चिन्त्यते भेषजम् ||४||</p>'
+            '<div class="mw-collapsible-content"><p>tatashcintyate bheShajam ||4||</p><p>tatrashlokau-</p></div></div>'
+            '<p>Then medicine is considered. [4]</p></div>')
+    [shloka] = CarakaOnlineSpider()._extract_shlokas(Selector(text=html))
+    assert shloka["transliteration"] == ""
+
+
+def test_ascii_copy_with_stray_diacritics_is_dropped_whole():
+    from charaka_scraper.spiders.carakaonline_spider import _looks_ascii
+    assert _looks_ascii("athAto VātavyādhicikitśītāM vyAkhyAsyAmaH ||1||")
+    assert _looks_ascii("iti ha smAha bhagavAnAtreyaH ||2||")
+    assert not _looks_ascii("prāṇāgnyapānān sandūṣya janayantyUdaraṁ nr̥ṇām||20||")
+
+
+def test_old_font_transliteration_is_not_iast():
+    from charaka_scraper.spiders.carakaonline_spider import _looks_ascii
+    assert _looks_ascii("yadÁ puruÒo durbalo hi san balavatÁ saha vigruhnÁti")
+    assert not _looks_ascii("athātō dīrghañjīvitīyam adhyāyaṁ vyākhyāsyāmaḥ||1||")  # ñ is IAST

@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "f57bc15+dirty",
+  "source_version": "b994179+dirty",
   "passages": [
     {
       "passage_id": "sutrasthana_ch01_v001-002",
@@ -622,8 +622,8 @@
       "verse_label": "51",
       "section": "Definition of Dravya",
       "sanskrit": "यत्राश्रिताः कर्मगुणाः कारणं समवायि यत्।\nतद्द्रव्यं\nसमवायी तु निश्चेष्टः कारणं गुणः॥५१॥",
-      "transliteration": "yatrāśritāḥ karmaguṇāḥ kāraṇaṁ samavāyi yat।\ntaddravyaṁ ॥51॥\nsamavāyī tu niścēṣṭaḥ kāraṇaṁ guṇaḥ॥51॥",
-      "transliteration_generated": false,
+      "transliteration": "yatrāśritāḥ karmaguṇāḥ kāraṇaṁ samavāyi yat।\ntaddravyaṁ\nsamavāyī tu niścēṣṭaḥ kāraṇaṁ guṇaḥ॥51॥",
+      "transliteration_generated": true,
       "english": "Dravya (element including drugs) is the substratum for karma (actions) and guna (properties) and that which is the intrinsic or material cause of its effect (samavayi karana).\n\nGuna (property) is related with samavaya (inseparable concomitance to dravya), is devoid of action and is, i.e., non-inherent cause of its effect(asamavayi).",
       "english_source": "carakaonline",
       "english_alt": "'Quality' is the coexistent and inactive cause.",

@@ -20,18 +20,22 @@ Phase 2 (merge → chunk → tag) **without reading the scraper code**.
 | | |
 |---|---|
 | Chapters | **120 / 120** in each source, all 8 sthanas |
-| Distinct verse numbers covered | **9,541** (chapter-, quarter- and verse-level) |
-| Verses with English **and** Sanskrit | **9,541 (100% of numbered verses with text)** |
+| Distinct verse numbers covered | **9,542** (chapter-, quarter- and verse-level) |
+| Verses with English **and** Sanskrit | **9,542 (100%)** |
 | Verses with English but no Sanskrit | **0** |
 | Uncertain / guessed verse numbers left | **0** |
-| English words | WisdomLib 375,096 · CarakaOnline 371,585 |
+| English words | WisdomLib 375,096 · CarakaOnline 371,584 |
 | Automated checks (`verify_scrape.py`) | **all pass** (exit 0) |
-| Unit tests | **141 / 141 pass** (Phase 1 and Phase 2 so far) |
+| Unit tests | **149 / 149 pass** (Phase 1 and Phase 2 so far) |
 | Sanskrit spot-check vs NIIMH | **20 / 20 match** (≥ 98% character similarity) |
 | Data size | 13 MB (`data/raw/`) |
 
-Only one verse number in the whole text has no text in any source:
-Chikitsasthana 26 verse 254 (see §9).
+**Every verse number has text.** Chikitsasthana 26 verse 254, once thought
+missing from all sources, is on CarakaOnline inside the block for 260-262
+(§6.2 item 19).
+
+A full audit of all data was run on 2026-09-22; its findings and what was done
+about each are in §7a.
 
 ---
 
@@ -66,7 +70,7 @@ Canonical names and counts live in
 |---|---|---|---|---|
 | **WisdomLib** | wisdomlib.org (`charaka-samhita-english`) | English translation (P.V. Sharma-style numbering), verse by verse | Scrapy spider `wisdomlib`, static HTML | `data/raw/wisdomlib/` (120 files) |
 | **CarakaSamhitaOnline** | carakasamhitaonline.com (MediaWiki) | **Sanskrit (Devanagari)** + IAST transliteration + a second, more scholarly English translation | Scrapy spider `carakaonline`, MediaWiki API (`api.php?action=parse&prop=text&redirects=1`) | `data/raw/carakaonline/` (120 files) |
-| **NIIMH e-Caraka** | niimh.nic.in/ebooks/ecaraka (Govt. of India, National Institute of Indian Medical Heritage) | Independent edition. Used to (a) **verify** our Sanskrit, (b) **fill** Sanskrit that CarakaOnline lacks, (c) **settle** verse numbers | Plain HTTP POSTs from `fill_from_niimh.py` / `verify_sanskrit_niimh.py`, cached | `data/raw/niimh/` (4 files, 29 verses) |
+| **NIIMH e-Caraka** | niimh.nic.in/ebooks/ecaraka (Govt. of India, National Institute of Indian Medical Heritage) | Independent edition. Used to (a) **verify** our Sanskrit, (b) **fill** Sanskrit that CarakaOnline lacks, (c) **settle** verse numbers | Plain HTTP POSTs from `fill_from_niimh.py` / `verify_sanskrit_niimh.py`, cached | `data/raw/niimh/` (2 files, 2 verses) |
 | Internet Archive PDF | — | Backup only | **Not used** (not needed) | — |
 
 **Commentary:** CarakaOnline's modern English commentary (Introduction,
@@ -90,7 +94,7 @@ data/
 │   ├── wisdomlib/<sthana>_chNN.json      120 files — English
 │   ├── carakaonline/<sthana>_chNN.json   120 files — Sanskrit + IAST + English
 │   ├── carakaonline_commentary/<sthana>_chNN.json  120 files — modern English commentary
-│   └── niimh/<sthana>_chNN.json            4 files — Sanskrit filling gaps
+│   └── niimh/<sthana>_chNN.json            2 files — Sanskrit filling gaps
 ├── reports/
 │   ├── scraping_report.json              all checks, per source (verify_scrape.py)
 │   ├── sanskrit_verification.json        NIIMH spot-check (verify_sanskrit_niimh.py)
@@ -221,10 +225,10 @@ WisdomLib translates.
 compared with CarakaOnline's and found to match (§6.5). NIIMH files have no
 transliteration and no English. The English for these verses is in WisdomLib.
 
-The 29 verses are in: Sutrasthana 27 (32, 277), Chikitsasthana 3 (90–102),
-Chikitsasthana 26 (149–154, 252–253, 255–259) and Kalpasthana 2 (11). (Earlier
-there were also Nidanasthana 1 15–44 and Kalpasthana 11 18–19, until the
-CarakaOnline spider found those verses on the site itself, §6.2 item 18.)
+Only **2 verses** need it now: Sutrasthana 27 v32 and Kalpasthana 2 v11.
+Earlier NIIMH filled up to 61 verses. Most of them turned out to be on
+CarakaOnline after all: under another section title (§6.2 item 18), or inside
+a block labelled only with its last verses (§6.2 item 19).
 
 ### 4.5 CarakaOnline commentary file (`data/raw/carakaonline_commentary/*.json`)
 
@@ -539,6 +543,26 @@ Problems handled, in processing order:
     looked only at the section titled "Sanskrit text…", so those 32 verses had
     been taken from WisdomLib and NIIMH instead.
 
+19. **Blocks labelled with only their last verses.** Chikitsasthana 3 labels
+    `[103-109]` a block that prints ॥८९॥…॥१०२॥ and then 103-109. Chikitsasthana
+    26 does the same with `[155]` (printing 149-154) and `[260-262]` (printing
+    252-259, including 254). Sutrasthana 27 opens the block of 278 with the
+    bracketed verse `(… ॥२७७॥)`. A block now widens beyond the 5-verse limit
+    when the numbers printed below its label run **unbroken** up to its first
+    verse and **no other entry prints them**, so it can never take another
+    block's Sanskrit.
+20. **Transliteration.** The site prints the Roman transliteration (IAST) and a
+    plain-ASCII copy (`kaNTakArIguDUcIbhyAM`). It sometimes mixes them in one
+    line, gives only the ASCII copy (Sutrasthana 10), gives ASCII with stray
+    diacritics (`athAto VātavyādhicikitśītāM`), or shows an old font encoding
+    (`yadÁ puruÒo`, Nidanasthana 6). ASCII parts and lines are dropped: a line
+    goes when its in-word capitals outnumber its diacritics, and a whole block
+    goes when most of its lines are like that. A single site typo such as
+    `janayantyUdaraṁ` stays. What is left empty is generated from the
+    Devanagari in Phase 2. The merge also generates it when the site's version
+    misses a verse or has a Devanagari letter typed in, so every merged passage
+    has a transliteration that matches its Sanskrit.
+
 **Result:** no Sanskrit is attached to two entries (265 such cases before the
 fixes), no verse number repeats in a chapter, and ~51,000 words of English
 that were missing or attached to the wrong verse were recovered.
@@ -668,7 +692,7 @@ NIIMH, letter by letter, and flags anything under 98%. It understands quarters.
 can differ legitimately. The latest run matched 20 out of 20. An earlier focused run
 on quarter chapters matched 8 out of 8 at 100%.
 
-### 6.8 Tests (`tests/`, 141 passing)
+### 6.8 Tests (`tests/`, 149 passing)
 
 | File | What it tests |
 |---|---|
@@ -691,17 +715,17 @@ on quarter chapters matched 8 out of 8 at 100%.
 | Source | Files | Entries | English words | Sanskrit |
 |---|---|---|---|---|
 | WisdomLib | 120 | 8,292 (139 colophons) | 375,096 | — |
-| CarakaOnline | 120 | 5,111 (80 colophons) | 371,585 | on 5,093 entries (99.6%) |
-| NIIMH | 4 | 29 verses | — | 29 |
+| CarakaOnline | 120 | 5,111 (80 colophons) | 371,584 | on 5,093 entries (99.6%) |
+| NIIMH | 2 | 2 verses | — | 2 |
 
 Coverage by distinct verse number, across all 120 chapters and counting quarters separately:
 
 | | Verses |
 |---|---|
 | Verse numbers with English in either source | **9,541** |
-| … English in **both** sources | 9,483 |
-| … English only in CarakaOnline | 29 |
-| … English only in WisdomLib | 29 |
+| … English in **both** sources | 9,509 |
+| … English only in CarakaOnline | 30 |
+| … English only in WisdomLib | 3 |
 | … with Sanskrit (CarakaOnline or NIIMH) | **9,541 (all)** |
 
 Entry sizes (English words per entry):
@@ -717,6 +741,33 @@ long prose passages. Chunking must split them.
 Verses per entry: WisdomLib median 1 (max 13), CarakaOnline median 1 (max 33).
 
 ---
+
+## 7a. Full audit (2026-09-22)
+
+Every source was checked again, one check at a time. The audit code is in
+the session scratchpad; the checks that matter are also in `verify_scrape.py`.
+
+| Check | Result |
+|---|---|
+| Files: 120 per source, commentary and merged | ✅ all present |
+| Both sources hold the same chapter (their first verses share words) | ✅ 120 / 120 |
+| Chapter's last verse agrees between the sources (within 2) | ✅ 120 / 120 |
+| A verse's own printed ॥N॥ agrees with its number | ✅ after fix 19. The 16 left are expected: 6 bracketed later additions numbered 1, 6 Sutrasthana 27 section closings (`इतिशाकवर्गश्चतुर्थः॥४॥`), 4 chapter closing lines glued to the last verse |
+| CarakaOnline entries without Sanskrit | ✅ 11. Each is an English-only piece of a verse whose Sanskrit is in its other piece, or is filled from NIIMH |
+| Verse numbers with no text in any source | ✅ 0 |
+| The same English twice in a chapter | ✅ 0 |
+| Transliteration matches its Sanskrit in every merged passage | ✅ after fix 20 |
+| Manual answers applied | ✅ 20 / 20 |
+| Merged verses = raw verses | ✅ 9,542 = 9,542 |
+
+Flagged but correct, and left as printed:
+- WisdomLib Sutrasthana 4 ends lines with `(3)`, `(8)`: the numbers of the 50 groups of decoctives.
+- WisdomLib Sutrasthana 20 "1. dryness, 2. coldness…" and CarakaOnline Kalpasthana 12 "20. Churna Yoga…": list and formulation numbers.
+- WisdomLib Sharirasthana 8 v23 "for <he embryo": a typo on the website.
+- Sutrasthana 2 and 22 share a 49-word research paragraph: the website reuses it.
+- 48 site transliterations miss a verse number. They stay in `data/raw/`; the merged output uses a generated one.
+
+Fixed: invisible left-to-right marks (U+200E) are stripped by `clean_text`.
 
 ## 8. Numbering agreement between the sources (important for Phase 2)
 
@@ -761,8 +812,8 @@ the printed Sanskrit and NIIMH (plan §4.2.3).
    both numbers, so the merge puts them in the same passage anyway. The
    fourth, Chikitsasthana 15 v73 ("Or with the decoction of emetic-nut…"),
    reads as an alternative recipe for verse 73 and matches nothing else, so it stays.
-3. **One verse number has no text in any source**: Chikitsasthana 26 verse 254.
-   WisdomLib, CarakaOnline and NIIMH all skip it. It is a numbering gap, not missing text.
+3. **Every verse number has text.** Chikitsasthana 26 v254 was found inside
+   CarakaOnline's block for 260-262.
 4. **Translation accuracy is not verified.** The checks confirm the text is
    complete and attached to the right verse, not that the translation is correct.
    That needs an Ayurveda expert.

@@ -8,7 +8,7 @@
   "chapter_title_english": "Classification and Regimen of food and beverages",
   "wiki_page": "Annapanavidhi Adhyaya",
   "url": "https://www.carakasamhitaonline.com/index.php?title=Annapanavidhi_Adhyaya",
-  "scraped_at": "2026-09-22T05:46:09+00:00",
+  "scraped_at": "2026-09-22T06:01:36+00:00",
   "shlokas": [
     {
       "shloka_number": "1-2",
@@ -2719,7 +2719,7 @@
       "verse_end": 263,
       "verse_part": null,
       "sanskrit": "सक्तवोवातलारूक्षाबहुवर्चोनुलोमिनः।\nतर्पयन्तिनरंसद्यःपीताःसद्योबलाश्चते॥२६३॥",
-      "transliteration": "saktavo vAtalA rUkShA bahuvarconulominaH|\ntarpayanti naraM sadyaH pItAH sadyobalAshca te||263||",
+      "transliteration": "",
       "english": "Roasted flour is dry, aggravates vata, increases fecal matter and regulates peristalsis. When taken, it immediately nourishes and strengthens the person.",
       "section": "Class of cooked food preparations",
       "verse_inferred": false,
@@ -2732,7 +2732,7 @@
       "verse_end": 264,
       "verse_part": null,
       "sanskrit": "मधुरालघवःशीताःसक्तवःशालिसम्भवाः।\nग्राहिणोरक्तपित्तघ्नास्तृष्णाच्छर्दिज्वरापहाः॥२६४॥",
-      "transliteration": "madhurA laghavaH shItAH saktavaH shAlisambhavAH|\ngrAhiNo raktapittaghnAstRuShNAcchardijvarApahAH||264||",
+      "transliteration": "",
       "english": "The flour of roasted shali rice is sweet, light, cold in potency, astringent, and is effective in treating raktapitta, thirst, vomiting and fever.",
       "section": "Class of cooked food preparations",
       "verse_inferred": false,
@@ -2909,8 +2909,8 @@
       "is_note": false
     },
     {
-      "shloka_number": "278",
-      "verse_start": 278,
+      "shloka_number": "277-278",
+      "verse_start": 277,
       "verse_end": 278,
       "verse_part": null,
       "sanskrit": "(नानाद्रव्यैः समायुक्तःपक्वामक्लिन्नभर्जितैः।\nविमर्दकोगुरुर्हृद्योवृष्योबलवतांहितः॥२७७॥)\nरसालाबृंहणीवृष्यास्निग्धाबल्यारुचिप्रदा।\nस्नेहनंतर्पणंहृद्यंवातघ्नंसगुडंदधि॥२७८॥",
@@ -2918,6 +2918,8 @@
       "english": "The preparation called rasala (curds or puddings mixed sugar and spices) is nourishing, aphrodisiac, unctuous, strengthening and an appetizer. Curds taken with guda enhances unctuousness, is nourishing, cordial and is effective in treating vata.",
       "section": "Class of cooked food preparations",
       "verse_inferred": false,
+      "range_note": "range set by the verse numbers printed in its Sanskrit",
+      "english_marked": "278",
       "is_colophon": false,
       "is_note": false
     },

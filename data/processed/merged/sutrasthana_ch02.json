@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "f57bc15+dirty",
+  "source_version": "b994179+dirty",
   "passages": [
     {
       "passage_id": "sutrasthana_ch02_v001-002",
@@ -121,7 +121,7 @@
       "sanskrit": "त्रिवृतां त्रिफलां दन्तीं नीलिनीं सप्तलां वचाम्।\nकम्पिल्लकं गवाक्षीं च क्षीरिणीमुदकीर्यकाम्॥९॥\nपीलून्यारग्वधं द्राक्षां द्रवन्तीं निचुलानि च।\nपक्वाशयगते दोषे विरेकार्थं प्रयोजयेत्॥१०॥",
       "transliteration": "trivr̥tāṁ triphalāṁ dantīṁ nīlinīṁ saptalāṁ vacām।\nkampillakaṁ gavākṣīṁ ca kṣīriṇīmudakīryakām॥9॥\npīlūnyāragvadhaṁ drākṣāṁ dravantīṁ niculāni ca।\npakvāśayagatē dōṣē virēkārthaṁ prayōjayēt॥10॥",
       "transliteration_generated": false,
-      "english": "‎\nTrivrit (Operculina turpethum (Linn.) Silva Manso), Triphala (Three myrobalans), Danti (Baliospermum montanum (Wild.) Muell-Arg.), Nilini (Indigofera tinctoria Linn.), Saptala (Acacia concinna DC.), Vacha (Acorus calamus Linn.), Kampillaka(Mallotus philippensis (Lam.) Muell.- Arg.), Gavakshi (Citrullus colocynthis (Linn.) Schrader), Kshirini (Mimusops hexandra Roxb.), Udakeerya(Pongamia pinnata (Linn.) Pierre), Pilu (Salvadora persica Linn.), Aragwadha (Cassia fistula Linn.), Draksha (Vitis vinifera Linn.), Dravanti (Croton tinglium Linn.), Nichula (Barringtonia acutangula (Linn.) Gaertn.) are the drugs used for purgation when vitiating factors are located in Pakwashaya (colon).\nTrivrit Operculina turpethum | Hareetaki Terminalia chebula | Bibhitaki Terminalia bellerica | Amalaki Emblica officinalis\nDanti Baliospermum montanum | Nilini Indigofera tinctoria | Saptala Acacia concinna | Vacha Acorus calamus\nKampillaka Mallotus philippensis | Gavakshi Citrullus colocynthis | Kshirini Mimusops hexandra | Udakeerya Pongamia pinnata\nPilu Salvadora persica | Aragwadha Cassia fistula | Draksha Vitis vinifera | Dravanti Croton tiglium\nNichula Barringtonia acutangula",
+      "english": "Trivrit (Operculina turpethum (Linn.) Silva Manso), Triphala (Three myrobalans), Danti (Baliospermum montanum (Wild.) Muell-Arg.), Nilini (Indigofera tinctoria Linn.), Saptala (Acacia concinna DC.), Vacha (Acorus calamus Linn.), Kampillaka(Mallotus philippensis (Lam.) Muell.- Arg.), Gavakshi (Citrullus colocynthis (Linn.) Schrader), Kshirini (Mimusops hexandra Roxb.), Udakeerya(Pongamia pinnata (Linn.) Pierre), Pilu (Salvadora persica Linn.), Aragwadha (Cassia fistula Linn.), Draksha (Vitis vinifera Linn.), Dravanti (Croton tinglium Linn.), Nichula (Barringtonia acutangula (Linn.) Gaertn.) are the drugs used for purgation when vitiating factors are located in Pakwashaya (colon).\nTrivrit Operculina turpethum | Hareetaki Terminalia chebula | Bibhitaki Terminalia bellerica | Amalaki Emblica officinalis\nDanti Baliospermum montanum | Nilini Indigofera tinctoria | Saptala Acacia concinna | Vacha Acorus calamus\nKampillaka Mallotus philippensis | Gavakshi Citrullus colocynthis | Kshirini Mimusops hexandra | Udakeerya Pongamia pinnata\nPilu Salvadora persica | Aragwadha Cassia fistula | Draksha Vitis vinifera | Dravanti Croton tiglium\nNichula Barringtonia acutangula",
       "english_source": "carakaonline",
       "english_alt": "Turpeth, the three myrobalans, red physic nut, indigo, soap-pod, sweet flag, kamala, colocynth, hiritz prickly brazil wood, toothbrush tree purging cassia, grapes, physicnut, and hijjal:-these should be prescribed for purgation when the morbid humors have accumulated in the colon.",
       "english_alt_source": "wisdomlib",
@@ -138,7 +138,7 @@
       "alignment": "ok",
       "alignment_score": 0.11,
       "notes": [],
-      "word_count": 143
+      "word_count": 142
     },
     {
       "passage_id": "sutrasthana_ch02_v011-014",
@@ -177,7 +177,7 @@
       "verse_end": 15,
       "verse_label": "15",
       "section": "Pre-requisites of Panchakarma Procedure",
-      "sanskrit": "‎तान्युपस्थितदोषाणां स्नेहस्वेदोपपादनैः।\nपञ्चकर्माणि कुर्वीत मात्राकालौ विचारयन्॥१५॥",
+      "sanskrit": "तान्युपस्थितदोषाणां स्नेहस्वेदोपपादनैः।\nपञ्चकर्माणि कुर्वीत मात्राकालौ विचारयन्॥१५॥",
       "transliteration": "tānyupasthitadōṣāṇāṁ snēhasvēdōpapādanaiḥ।\npañcakarmāṇi kurvīta mātrākālau vicārayan॥15॥",
       "transliteration_generated": false,
       "english": "In the event of vitiated 'dosha (vitiated factors) brought to koshtha (gut) by oleation and sudation therapies, a physician should administer five bio-purificatory therapies by duly considering the matra (dose) and kala (time).",
@@ -842,7 +842,7 @@
     "realigned": 0,
     "agreement_score": 1.0,
     "closing_lines": 2,
-    "words_english": 1527,
+    "words_english": 1526,
     "words_english_alt": 912
   }
 }

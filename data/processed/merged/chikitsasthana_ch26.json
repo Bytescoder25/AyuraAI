@@ -18,10 +18,10 @@
         "verses": 212
       }
     ],
-    "niimh": "https://niimh.nic.in/ebooks/ecaraka/",
+    "niimh": null,
     "manual": false
   },
-  "source_version": "f57bc15+dirty",
+  "source_version": "b994179+dirty",
   "passages": [
     {
       "passage_id": "chikitsasthana_ch26_v001-002",
@@ -381,8 +381,8 @@
       "verse_label": "23",
       "section": "Sthiradi Ghrita preparation",
       "sanskrit": "स्थिरादिवर्गस्यपुनर्नवायाःशम्पाकपूतीककरञ्जयोश्च।\nसिद्धःकषायेद्विपलांशिकानांप्रस्थोघृतात्स्यात्प्रतिरुद्धवाते॥२३॥",
-      "transliteration": "sthirAdivargasya punarnavAyAH shampAkapUtIkakara~jjayoshca ।\nsiddhaH kaShAye dvipalAMshikAnAM prastho ghRutAt syAt pratiruddhavAte ॥23॥",
-      "transliteration_generated": false,
+      "transliteration": "sthirādivargasyapunarnavāyāḥśampākapūtīkakarañjayōśca।\nsiddhaḥkaṣāyēdvipalāṁśikānāṁprasthōghr̥tātsyātpratiruddhavātē॥23॥",
+      "transliteration_generated": true,
       "english": "Ingredients:\nDecoction prepared out of two pala (80 grams) of each drugs of sthiradivarga (shalaparni-Desmodium gangeticum DC, Prishnaparni- Cyperus sp, brahati- Solanum indicum Linn./ anguivi Lam, kantakari- Garcinia morella Desr, gokshura- Tribulus terrestris Linn), punarnava- Boerhaavia diffusa Linn, champaka (aragvadha)-Cassia fistula Linn and putikarnja- Caesalpinia crista Linn cooked with one prasta (640 gms) of ghee.\nIntake of this medicated ghee cures pratiruddha vata (obstructed flatus)",
       "english_source": "carakaonline",
       "english_alt": "Prepare a medicated ghee from 64 tolas of cows ghee, with the decoction of 8 tolas each of the drugs of the tick-trefoil group and 8 tolas of hog's weed, purging cassia, bonduc, Indian beech and jungle cork tree; this should be given when the movement of Vata is obstructed.",
@@ -439,7 +439,7 @@
       "verse_label": "26",
       "section": "Diagnosis associated symptoms and treatment of anaha (bloating in upper abdomen) and use of castor oil",
       "sanskrit": "हृत्स्तम्भमूर्धामयगौरवाभ्यामुद्गारसङ्गेनसपीनसेन।\nआनाहमामप्रभवंजयेत्तुप्रच्छर्दनैर्लङ्घनपाचनैश्च॥२६॥\nइत्युदावर्तचिकित्सा।",
-      "transliteration": "hr̥tstambhamūrdhāmayagauravābhyāmudgārasaṅgēna sapīnasēna।\nānāhamāmaprabhavaṁ jayēttu pracchardanairlaṅghanapācanaiśca॥26॥\nhRutstambhamUrdhAmayagauravAbhyAmudgArasa~ggena sapInasena ।",
+      "transliteration": "hr̥tstambhamūrdhāmayagauravābhyāmudgārasaṅgēna sapīnasēna।\nānāhamāmaprabhavaṁ jayēttu pracchardanairlaṅghanapācanaiśca॥26॥",
       "transliteration_generated": false,
       "english": "Anaha (bloating in upper abdomen) as caused by ama (improperly digested food/product of improper digestion), associated with stiffness in cardiac region, diseases of head and heaviness, retention of belching, common cold should be treated with emesis therapy, langhana (fasting therapy) and pachana (carminatives).",
       "english_source": "carakaonline",
@@ -1752,8 +1752,8 @@
       "verse_label": "103",
       "section": "Treatment of non-cardiac chest pain",
       "sanskrit": "... सर्वंकृमिघ्नंकृमिहृद्गदेच॥१०३॥\nइतिहृद्रोगचिकित्सा।",
-      "transliteration": "... sarvaM kRumighnaM kRumihRudgade ca ॥103॥\niti hRudrogacikitsA ।",
-      "transliteration_generated": false,
+      "transliteration": "... sarvaṁkr̥mighnaṁkr̥mihr̥dgadēca॥103॥\nitihr̥drōgacikitsā।",
+      "transliteration_generated": true,
       "english": "Often vata gets aggravated due to the obstruction in its movement in the amashaya (stomach including small intestine). Hence purgative measures should be adopted along with langhana (fasting therapy) and pachana (carminative therapy).\n\nGeneral Treatment for krimi hridroga (heart disease caused by micro organisms): all anthelmintic measures (all measures of destruction of these micro-organisms) should be applied.\nThus ends the description of treatment of hridroga (heart disease)",
       "english_source": "carakaonline",
       "english_alt": "Generally in all cardiac disorders, the Vata, getting obstructed, is provoked and lodged in the stomach. Hence, only purification and the lightening and digestive therapies should be done. And in parasitic condition of the heart, treatment curative of parasites should be undertaken. Thus has been described 'The treatment of Cardiac Disorders'.",
@@ -1813,7 +1813,7 @@
       "verse_label": "107-109",
       "section": "Classification and signs and symptoms of pratishyaya",
       "sanskrit": "सर्वाणिरूपाणितुसन्निपातात्स्युःपीनसेतीव्ररुजेऽतिदुःखे।१०७।\nसर्वोऽतिवृद्धोऽहितभोजनात्तुदुष्टप्रतिश्यायउपेक्षितःस्यात्॥१०७॥\nततस्तुरोगाःक्षवथुश्चनासाशोषःप्रतीनाहपरिस्रवौच।\nघ्राणस्यपूतित्वमपीनसश्चसपाकशोथार्बुदपूयरक्ताः॥१०८॥\nअरूंषिशीर्षश्रवणाक्षिरोगखालित्यहर्यर्जुनलोमभावाः।\nतृट्श्वासकासज्वररक्तपित्तवैस्वर्यशोषाश्चततोभवन्ति॥१०९॥",
-      "transliteration": "sarvāṇirūpāṇitusannipātātsyuḥpīnasētīvrarujē'tiduḥkhē।107।\nsarvō'tivr̥ddhō'hitabhōjanāttuduṣṭapratiśyāyaupēkṣitaḥsyāt॥107॥\nsarvō'tivr̥ddhō'hitabhōjanāttu duṣṭapratiśyāya upēkṣitaḥ syāt॥107॥\ntatastu rōgāḥ kṣavathuśca nāsāśōṣaḥ pratīnāhaparisravau ca।\nghrāṇasya pūtitvamapīnasaśca sapākaśōthārbudapūyaraktāḥ॥108॥\narūṁṣi śīrṣaśravaṇākṣirōgakhālityaharyarjunalōmabhāvāḥ।\ntr̥ṭśvāsakāsajwararaktapittavaisvaryaśōṣāśca tatō bhavanti॥109॥",
+      "transliteration": "sarvāṇirūpāṇitusannipātātsyuḥpīnasētīvrarujē'tiduḥkhē।107।\nsarvō'tivr̥ddhō'hitabhōjanāttuduṣṭapratiśyāyaupēkṣitaḥsyāt॥107॥\ntatasturōgāḥkṣavathuścanāsāśōṣaḥpratīnāhaparisravauca।\nghrāṇasyapūtitvamapīnasaścasapākaśōthārbudapūyaraktāḥ॥108॥\narūṁṣiśīrṣaśravaṇākṣirōgakhālityaharyarjunalōmabhāvāḥ।\ntr̥ṭśvāsakāsajvararaktapittavaisvaryaśōṣāścatatōbhavanti॥109॥",
       "transliteration_generated": true,
       "english": "Signs of sannipatika pratishyaya (caused by aggregation of three dosha):\nAll the above symptoms along with intense pain and distress.\n\nEach of the above types will turn into dushtapratishyaya if the patient neglect appropriate treatment and continues unwholesome diet, all the dosha get excessively aggravated and as a result this disease is caused.\nSigns of dushtapratishyaya:\nSneezing, dryness of nasal mucosa, pratinaha (nasal obstruction), parisrava (excessive discharge from nose), foul smell in nostrils (ozena), apinasa (chronic rhinitis), inflammation (suppurative rhinitis), swelling (edematous rhinitis), nasarbuda (growth/nasal tumor), puya rakta (purulent and sanguineous rhinitis), arumsi (furunculosis), disorders of head, ear and eye, baldness, graying of hair or whitening of body hairs, thirst, dyspnea, cough, fever, internal hemorrhage, hoarseness of voice and cachexia.",
       "english_source": "carakaonline",
@@ -2375,8 +2375,8 @@
       "verse_label": "132",
       "section": "Hair diseases",
       "sanskrit": "तेजोऽनिलाद्यैःसहकेशभूमिंदग्ध्वाऽऽशुकुर्यात्खलतिंनरस्य।\nकिञ्चित्तुदग्ध्वापलितानिकुर्याद्धरिप्रभत्वंचशिरोरुहाणाम्॥१३२॥\nइतिखालित्यरोगनिदानम्।",
-      "transliteration": "tejo~anilAdyaiH saha keshabhUmiM dagdhvA~a~ashu kuryAt khalatiM narasya ।\nki~jcittu dagdhvA palitAni kuryAddhariprabhatvaM ca shiroruhANAm ॥132॥\niti khAlityaroganidAnam ।",
-      "transliteration_generated": false,
+      "transliteration": "tējō'nilādyaiḥsahakēśabhūmiṁdagdhvā''śukuryātkhalatiṁnarasya।\nkiñcittudagdhvāpalitānikuryāddhariprabhatvaṁcaśirōruhāṇām॥132॥\nitikhālityarōganidānam।",
+      "transliteration_generated": true,
       "english": "Pathogenesis of alopecia:\nThe body heat along with vatadi dosha burns the hair root (scalp) instantaneously and thus causes alopecia in men. If there is slight burning of hair root, it produces whiteness or greying of head hairs.",
       "english_source": "carakaonline",
       "english_alt": "The thermal element, combined with the Vata and other humors, scorches up the scalp and produces alopecia. By partial scorching, it causes greyness or tawny color of the hair.",
@@ -2404,8 +2404,8 @@
       "verse_label": "133",
       "section": "Hair diseases",
       "sanskrit": "इत्यूर्ध्वजत्रूत्थगदैकदेशस्तन्त्रेनिबद्धोऽयमशून्यतार्थम्।\nअतःपरंभेषजसङ्ग्रहंतुनिबोधसङ्क्षेपतउच्यमानम्॥१३३॥",
-      "transliteration": "ityUrdhvajatrUtthagadaikadeshastantre nibaddho~ayamashUnyatArtham ।\nataH paraM bheShajasa~ggrahaM tu nibodha sa~gkShepata ucyamAnam ॥133॥",
-      "transliteration_generated": false,
+      "transliteration": "ityūrdhvajatrūtthagadaikadēśastantrēnibaddhō'yamaśūnyatārtham।\nataḥparaṁbhēṣajasaṅgrahaṁtunibōdhasaṅkṣēpataucyamānam॥133॥",
+      "transliteration_generated": true,
       "english": "Only some of the ailments affecting the organs of head and neck are described here, in order to prevent the allegation of absolute omission of these ailments in this text. Thus, ends description of diagnosis of disease of alopecia.",
       "english_source": "carakaonline",
       "english_alt": "The local affections, occurring in the upper supra-clavicular part of the body is described here, in order to obviate the censure of an absolute omission of them in this treatise. Henceforth, listen to the excellent epitome of their therapeusis succinctly described. Thus has been described 'The pathology of Alopecia'.",
@@ -2599,214 +2599,44 @@
       "word_count": 120
     },
     {
-      "passage_id": "chikitsasthana_ch26_v149-149",
+      "passage_id": "chikitsasthana_ch26_v149-156",
       "pada": null,
       "verse_start": 149,
-      "verse_end": 149,
-      "verse_label": "149",
-      "section": "Treatment",
-      "sanskrit": "गौरवारोचकेष्वादौ लङ्घनं कफपीनसे। स्वेदाः सेकाश्च पाकार्थं लिप्ते शिरसि सर्पिषा॥१४९॥",
-      "transliteration": "gauravārōcakēṣvādau laṅghanaṁ kaphapīnasē। svēdāḥ sēkāśca pākārthaṁ liptē śirasi sarpiṣā॥149॥",
-      "transliteration_generated": true,
-      "english": "In heaviness, anorexia and other conditions appearing in coryza due to Kapha, lightening therapy should be given in the beginning and in order to ripen it, sudation and hot affusions should be given, after anointing the head with ghee.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "149"
-        ],
-        "niimh": [
-          "149"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "149",
-          "note": "Sanskrit from niimh, checked against [148, 155]"
-        }
-      ],
-      "word_count": 39
-    },
-    {
-      "passage_id": "chikitsasthana_ch26_v150-150",
-      "pada": null,
-      "verse_start": 150,
-      "verse_end": 150,
-      "verse_label": "150",
-      "section": "Treatment",
-      "sanskrit": "लशुनं मुद्गचूर्णेन व्योषक्षारघृतैर्युतम्। देयं कफघ्नवमनमुत्क्लिष्टश्लेष्मणे हितम्॥१५०॥",
-      "transliteration": "laśunaṁ mudgacūrṇēna vyōṣakṣāraghr̥tairyutam। dēyaṁ kaphaghnavamanamutkliṣṭaślēṣmaṇē hitam॥150॥",
-      "transliteration_generated": true,
-      "english": "Garlic mixed with the flour of green gram and the three spices alkali and ghee should be given: and when the Kapha is precipitate emesis with Kapha-curing drugs is beneficial.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "150"
-        ],
-        "niimh": [
-          "150"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "150",
-          "note": "Sanskrit from niimh, checked against [148, 155]"
-        }
-      ],
-      "word_count": 30
-    },
-    {
-      "passage_id": "chikitsasthana_ch26_v151-151",
-      "pada": null,
-      "verse_start": 151,
-      "verse_end": 151,
-      "verse_label": "151",
-      "section": "Treatment",
-      "sanskrit": "अपीनसे पूतिनस्ये घ्राणस्रावे सकण्डुके। धूमः शस्तोऽवपीडश्च कटुभिः कफपीनसे॥१५१॥",
-      "transliteration": "apīnasē pūtinasyē ghrāṇasrāvē sakaṇḍukē। dhūmaḥ śastō'vapīḍaśca kaṭubhiḥ kaphapīnasē॥151॥",
-      "transliteration_generated": true,
-      "english": "In condition of chronic rhinitis in nasal catarrh accompanied with itching, and in coryza due to Kapila, inhalation and nasal drops, prepared with pungent articles, should be given.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "151"
-        ],
-        "niimh": [
-          "151"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "151",
-          "note": "Sanskrit from niimh, checked against [148, 155]"
-        }
-      ],
-      "word_count": 28
-    },
-    {
-      "passage_id": "chikitsasthana_ch26_v152-152",
-      "pada": null,
-      "verse_start": 152,
-      "verse_end": 152,
-      "verse_label": "152",
-      "section": "Treatment",
-      "sanskrit": "मनःशिला वचा व्योषं विडङ्गं हिङ्गु गुग्गुलुः। चूर्णो घ्रेयः प्रधमनं कटुभिश्च फलैस्तथा॥१५२॥",
-      "transliteration": "manaḥśilā vacā vyōṣaṁ viḍaṅgaṁ hiṅgu gugguluḥ। cūrṇō ghrēyaḥ pradhamanaṁ kaṭubhiśca phalaistathā॥152॥",
-      "transliteration_generated": true,
-      "english": "The powder of red arsenic, sweet flag, the three spices, embelia, asafoetida and gum-guggul may be inhaled, or insufflation should be done with pungent fruits.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "152"
-        ],
-        "niimh": [
-          "152"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "152",
-          "note": "Sanskrit from niimh, checked against [148, 155]"
-        }
-      ],
-      "word_count": 25
-    },
-    {
-      "passage_id": "chikitsasthana_ch26_v153-154",
-      "pada": null,
-      "verse_start": 153,
-      "verse_end": 154,
-      "verse_label": "153-154",
-      "section": "Treatment",
-      "sanskrit": "भार्गीमदनतर्कारीसुरसादिविपाचिते। मूत्रे लाक्षा वचा लम्बा विडङ्गं कुष्ठपिप्पली॥१५३॥\nकृत्वा कल्कं करञ्जं च तैलं तैः सार्षपं पचेत्। पाकान्मुक्ते घने नस्यमेतन्मेदोनिभे कफे॥१५४॥",
-      "transliteration": "bhārgīmadanatarkārīsurasādivipācitē। mūtrē lākṣā vacā lambā viḍaṅgaṁ kuṣṭhapippalī॥153॥\nkr̥tvā kalkaṁ karañjaṁ ca tailaṁ taiḥ sārṣapaṁ pacēt। pākānmuktē ghanē nasyamētanmēdōnibhē kaphē॥154॥",
-      "transliteration_generated": true,
-      "english": "Decoct in cow's urine beetle-killer, emetic nut, wind killer, holy basil and other articles. Prepare a medicated oil from rape-seed oil and the above decoction with the paste of lac, sweet-flag, gourd, embelia, costus, long pepper and Indian beech. This should be used as nasal medication, when the coryza has ripened and thick mucus of the color of yellow fat is being discharged.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "153-154"
-        ],
-        "niimh": [
-          "153",
-          "154"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "153",
-          "note": "Sanskrit from niimh, checked against [148, 155]"
-        },
-        {
-          "source": "niimh",
-          "label": "154",
-          "note": "Sanskrit from niimh, checked against [148, 155]"
-        }
-      ],
-      "word_count": 63
-    },
-    {
-      "passage_id": "chikitsasthana_ch26_v155-156",
-      "pada": null,
-      "verse_start": 155,
       "verse_end": 156,
-      "verse_label": "155-156",
+      "verse_label": "149-156",
       "section": "Treatment of kaphaja pinasa",
       "sanskrit": "गौरवारोचकेष्वादौ लङ्घनं कफपीनसे ।\nस्वेदाःसेकाश्चपाकार्थंलिप्तेशिरसिसर्पिषा॥१४९॥\nलशुनंमुद्गचूर्णेनव्योषक्षारघृतैर्युतम्।\nदेयंकफघ्नवमनमुत्क्लिष्टश्लेष्मणेहितम्॥१५०॥\nअपीनसेपूतिनस्येव्राणस्रावेसकण्डुके।\nधूमःशस्तोऽवपीडश्चकटुभिःकफपीनसे॥१५१॥\nमनःशिलावचाव्योषंविडङ्गंहिङ्गुगुग्गुलुः।\nचूर्णोघ्रेयःप्रधमनंकटुभिश्चफलैस्तथा॥१५२॥\nभार्गीमदनतर्कारीसुरसादिविपाचिते।\nमूत्रेलाक्षावचालम्बाविडङ्गंकुष्ठपिप्पली॥१५३॥\nकृत्वाकल्कंकरञ्जंचतैलंतैःसार्षपंपचेत्।\nपाकान्मुक्तेघनेनस्यमेतन्मेदोनिभेकफे॥१५४॥\nस्निग्धस्यव्याहतेवेगेच्छर्दनंकफपीनसे।\nवमनीयशृतक्षीरतिलमाषयवागुना॥१५५॥\nइतिपीनसनासारोगचिकित्सा।\nवार्ताककुलकव्योषकुलत्थाढकिमुद्गजाः।\nयूषाःकफघ्नमन्नंचशस्तमुष्णाम्बुसेच(व)नम्॥१५६॥",
       "transliteration": "gauravārōcakēṣvādau laṅghanaṁ kaphapīnasē।\nsvēdāḥ sēkāśca pākārthaṁ liptē śirasi sarpiṣā॥149॥\nlaśunaṁ mudgacūrṇēna vyōṣakṣāraghr̥tairyutam।\ndēyaṁ kaphaghnavamanamutkliṣṭaślēṣmaṇē hitam॥150॥\napīnasē pūtinasyē ghrāṇasrāvē sakaṇḍukē।\ndhūmaḥ śastō'vapīḍaśca kaṭubhiḥ kaphapīnasē॥151॥\nmanaḥśilā vacā vyōṣaṁ viḍaṅgaṁ hiṅgu gugguluḥ।\ncūrṇō ghrēyaḥ pradhamanaṁ kaṭubhiśca phalaistathā॥152॥\nbhārgīmadanatarkārīsurasādivipācitē।\nmūtrē lākṣā vacā lambā viḍaṅgaṁ kuṣṭhapippalī॥153॥\nkr̥tvā kalkaṁ karañjaṁ ca tailaṁ taiḥ sārṣapaṁ pacēt।\npākānmuktē ghanē nasyamētanmēdōnibhē kaphē॥154॥\nsnigdhasya vyāhatē vēgē cchardanaṁ kaphapīnasē।\nvamanīyaśr̥takṣīratilamāṣayavāgunā॥155॥\niti pīnasanāsārōgacikitsā।\nvārtākakulakavyōṣakulatthāḍhakimudgajāḥ।\nyūṣāḥ kaphaghnamannaṁ ca śastamuṣṇāmbusēca(va)nam॥156॥",
       "transliteration_generated": false,
       "english": "In kaphaja pinasa, associated with heaviness and anorexia, fasting therapy should be advised. For digestion (of impurity) head should be smeared with ghee and then, fomentation and affusion therapies should be administered.\nGarlic mixed with powder of green gram, trikatu, yavakshara and ghee should be given to reduce the alleviated kapha. When kapha is in excess alleviated condition then emetic therapy should be given with kapha alleviating medicines.\nIn case of kaphaja pinasa, apinasa, puti nasya, running nose and itching medicated smoke inhalation therapy and avapeedana/ expressed juice of pungent drugs to be given.\nOne should inhale the powder of manahshila, vacha, trikatu, vidanga, hingu and guggulu.\nThe powder of pungent fruits should be sniffed / inhaled into the patient's nose.\nIn case of thick, fat-like mucous discharge which comes out when the rhinitis is ripened (pakva) should be advised snuff with mustard oil, cow's urine, bharangi, madana, tarkari, drugs of the surasadi group. Boil the above together and cooked by adding paste of laksha, vacha, bittergourd, vidanga, kushtha, pippali, karanja. [153-154]\nTreatment for diminished/ milder kaphaja pinasa: The patient should be given oleation therapy followed by emetic therapy. Gruel prepared out of tila and black gram by adding milk boiled with emetic drugs should be used in this emetic therapy.\n\nSoups of vartaka, patola, trikatu, kulattha, adhaki, mudga and kapha alleviating cereals and affusion of hot water is to be advised.",
       "english_source": "carakaonline",
-      "english_alt": "When the coryza due to Kapha is reduced to a mild state, emesis should be administered, after previous oleation of the patient, with milk or gruel of til and black gram, medicated with the emetic group of drugs. Soups of brinjals, carilla. fruit,\nthe three spices, horse-gram, pigeon pea and green gram and a diet of articles curative of Kapha and affusion (and potion) of warm water, are beneficial.",
+      "english_alt": "In heaviness, anorexia and other conditions appearing in coryza due to Kapha, lightening therapy should be given in the beginning and in order to ripen it, sudation and hot affusions should be given, after anointing the head with ghee.\n\nGarlic mixed with the flour of green gram and the three spices alkali and ghee should be given: and when the Kapha is precipitate emesis with Kapha-curing drugs is beneficial.\n\nIn condition of chronic rhinitis in nasal catarrh accompanied with itching, and in coryza due to Kapila, inhalation and nasal drops, prepared with pungent articles, should be given.\n\nThe powder of red arsenic, sweet flag, the three spices, embelia, asafoetida and gum-guggul may be inhaled, or insufflation should be done with pungent fruits.\n\nDecoct in cow's urine beetle-killer, emetic nut, wind killer, holy basil and other articles. Prepare a medicated oil from rape-seed oil and the above decoction with the paste of lac, sweet-flag, gourd, embelia, costus, long pepper and Indian beech. This should be used as nasal medication, when the coryza has ripened and thick mucus of the color of yellow fat is being discharged.\n\nWhen the coryza due to Kapha is reduced to a mild state, emesis should be administered, after previous oleation of the patient, with milk or gruel of til and black gram, medicated with the emetic group of drugs. Soups of brinjals, carilla. fruit,\nthe three spices, horse-gram, pigeon pea and green gram and a diet of articles curative of Kapha and affusion (and potion) of warm water, are beneficial.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
         "carakaonline": [
-          "155",
+          "149-155",
           "156"
         ],
         "wisdomlib": [
+          "149",
+          "150",
+          "151",
+          "152",
+          "153-154",
           "155-156"
         ]
       },
       "wisdomlib_pages": null,
       "alignment": "ok",
-      "alignment_score": 0.27,
-      "notes": [],
+      "alignment_score": 0.37,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "149-155",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
       "word_count": 232
     },
     {
@@ -3507,213 +3337,31 @@
       "word_count": 300
     },
     {
-      "passage_id": "chikitsasthana_ch26_v252-253",
+      "passage_id": "chikitsasthana_ch26_v252-282",
       "pada": null,
       "verse_start": 252,
-      "verse_end": 253,
-      "verse_label": "252-253",
-      "section": "Treatment in Eye-diseases",
-      "sanskrit": "कतकस्य फलं शङ्खः सैन्धवं त्र्यूषणं सिता। फेनो रसाञ्जनं क्षौद्रं विडङ्गानि मनःशिला॥२५२॥\nकुक्कुटाण्डकपालानि वर्तिरेषा व्यपोहति। तिमिरं पटलं काचं मलं चाशु सुखावती॥२५३॥",
-      "transliteration": "katakasya phalaṁ śaṅkhaḥ saindhavaṁ tryūṣaṇaṁ sitā। phēnō rasāñjanaṁ kṣaudraṁ viḍaṅgāni manaḥśilā॥252॥\nkukkuṭāṇḍakapālāni vartirēṣā vyapōhati। timiraṁ paṭalaṁ kācaṁ malaṁ cāśu sukhāvatī॥253॥",
-      "transliteration_generated": true,
-      "english": "Take clearing nut, conch, rocksalt, the three spices, sugar, cuttie fish bone, dry extract of Indian berberry, honey, embelia and red arsenic and the shell of hen's egg, and prepare a bougie out of this, known as the 'Pleasant bougie' which quickly cures disease of vision, palate and Kaca and discharge. Thus has been described 'The Pleasant bogie.'",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "252-253"
-        ],
-        "niimh": [
-          "252",
-          "253"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "252",
-          "note": "Sanskrit from niimh, checked against [251]"
-        },
-        {
-          "source": "niimh",
-          "label": "253",
-          "note": "Sanskrit from niimh, checked against [251]"
-        }
-      ],
-      "word_count": 58
-    },
-    {
-      "passage_id": "chikitsasthana_ch26_v255-255",
-      "pada": null,
-      "verse_start": 255,
-      "verse_end": 255,
-      "verse_label": "255",
-      "section": "Treatment in Eye-diseases",
-      "sanskrit": "आजेन पयसा पिष्ट्वा भावयेत्ताम्रभाजने। सप्तरात्रं स्थितं भूयः पिष्ट्वा क्षीरेण वर्तयेत्॥२५५॥",
-      "transliteration": "ājēna payasā piṣṭvā bhāvayēttāmrabhājanē। saptarātraṁ sthitaṁ bhūyaḥ piṣṭvā kṣīrēṇa vartayēt॥255॥",
-      "transliteration_generated": true,
-      "english": "Make a paste of the three myrobalans, the shell of hen's egg, iron sulphide, iron dust, blue waterlily, embelia, and cuttle fish bone, with goat's milk and saturate it in the same milk, placing it in a copper vessel for 7 nights; then again rub it and roll into bougie with milk; this bougie bestows sight on those who have gone blind but whose eyes have not undergone organic change or damage. Thus has been described 'The Sight-bestowing bougie'.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "255-255½"
-        ],
-        "niimh": [
-          "255"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "255",
-          "note": "Sanskrit from niimh, checked against [260]"
-        }
-      ],
-      "word_count": 79
-    },
-    {
-      "passage_id": "chikitsasthana_ch26_v256-257",
-      "pada": null,
-      "verse_start": 256,
-      "verse_end": 257,
-      "verse_label": "256-257",
-      "section": "Treatment in Eye-diseases",
-      "sanskrit": "एषा दृष्टिप्रदा वर्तिरन्धस्याभिन्नचक्षुषः॥२५६॥\nततस्तस्मात् समृद्धृत्य सुशुष्कं चूर्णयेद्बुधः। सुमनःकोरकैः शुष्कैरर्धांशैः सैन्धवेन च॥२५७॥",
-      "transliteration": "ēṣā dr̥ṣṭipradā vartirandhasyābhinnacakṣuṣaḥ॥256॥\ntatastasmāt samr̥ddhr̥tya suśuṣkaṁ cūrṇayēdbudhaḥ। sumanaḥkōrakaiḥ śuṣkairardhāṁśaiḥ saindhavēna ca॥257॥",
-      "transliteration_generated": true,
-      "english": "The wise physician should place antimony sulphide in the mouth of a dead black cobra for a month and taking it out, triturate it adding half that quantity of dried jasmine-buds and rock-salt. Made into a collyrium this is the best remedy for dimness of vision.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "256-257½"
-        ],
-        "niimh": [
-          "256",
-          "257"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "256",
-          "note": "Sanskrit from niimh, checked against [260]"
-        },
-        {
-          "source": "niimh",
-          "label": "257",
-          "note": "Sanskrit from niimh, checked against [260]"
-        }
-      ],
-      "word_count": 46
-    },
-    {
-      "passage_id": "chikitsasthana_ch26_v258-258",
-      "pada": null,
-      "verse_start": 258,
-      "verse_end": 258,
-      "verse_label": "258",
-      "section": "Treatment in Eye-diseases",
-      "sanskrit": "एतन्नेत्राञ्जनं कार्यं तिमिरघ्नमनुत्तमम्। पिप्पल्यः किंशुकरसो वसा सर्पस्य सैन्धवम्॥२५८॥",
-      "transliteration": "ētannētrāñjanaṁ kāryaṁ timiraghnamanuttamam। pippalyaḥ kiṁśukarasō vasā sarpasya saindhavam॥258॥",
-      "transliteration_generated": true,
-      "english": "Take long pepper, palas flower juice, snake's fat, rock-salt and old ghee and prepare a soft extract out of this. It is curative of all kinds of eye-disorders.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "258-258½"
-        ],
-        "niimh": [
-          "258"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "258",
-          "note": "Sanskrit from niimh, checked against [260]"
-        }
-      ],
-      "word_count": 28
-    },
-    {
-      "passage_id": "chikitsasthana_ch26_v259-259",
-      "pada": null,
-      "verse_start": 259,
-      "verse_end": 259,
-      "verse_label": "259",
-      "section": "Treatment in Eye-diseases",
-      "sanskrit": "जीर्णं घृतं च सर्वाक्षिरोगघ्नी स्याद्रसक्रिया। कृष्णसर्पवसा क्षौद्रं रसो धात्र्या रसक्रियाः॥२५९॥",
-      "transliteration": "jīrṇaṁ ghr̥taṁ ca sarvākṣirōgaghnī syādrasakriyā। kr̥ṣṇasarpavasā kṣaudraṁ rasō dhātryā rasakriyāḥ॥259॥",
-      "transliteration_generated": true,
-      "english": "The soft extract prepared of the fat of black cobra, honey and juice of emblic myrobalan, is recommended in all kinds of eye-diseases, Kaca, tumor and discharge of excreta.",
-      "english_source": "wisdomlib",
-      "english_alt": null,
-      "english_alt_source": null,
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "wisdomlib": [
-          "259-259½"
-        ],
-        "niimh": [
-          "259"
-        ]
-      },
-      "wisdomlib_pages": null,
-      "alignment": "single_translation",
-      "alignment_score": null,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "259",
-          "note": "Sanskrit from niimh, checked against [260]"
-        }
-      ],
-      "word_count": 29
-    },
-    {
-      "passage_id": "chikitsasthana_ch26_v260-282",
-      "pada": null,
-      "verse_start": 260,
       "verse_end": 282,
-      "verse_label": "260-282",
+      "verse_label": "252-282",
       "section": "Formulas for other eye diseases",
       "sanskrit": "कतकस्यफलंशङ्खःसैन्धवंत्र्यूषणंसिता।\nफेनोरसाञ्जनंक्षौद्रंविडङ्गानिमनःशिला॥२५२॥\nकुक्कुटाण्डकपालानिवर्तिरेषाव्यपोहति।\nतिमिरंपटलंकाचंमलंचाशुसुखावती॥२५३॥\nइतिसुखावतीवर्तिः।\nत्रिफलाकुक्कुटाण्डत्वक्कासीसमयसोरजः।\nनीलोत्पलंविडङ्गानिफेनंचसरितांपतेः॥२५४॥\nआजेनपयसापिष्ट्वाभावयेत्ताम्रभाजने।\nसप्तरात्रंस्थितंभूयःपिष्ट्वाक्षीरेणवर्तयेत्॥२५५॥\nएषादृष्टिप्रदावर्तिरन्धस्याभिन्नचक्षुषः॥२५६॥\nइतिदृष्टिप्रदावर्तिः।\nवदनेकृष्णसर्पस्यनिहितंमासमञ्जनम्॥२५६॥\nततस्तस्मात्समृद्धृत्यसुशुष्कंचूर्णयेद्बुधः।\nसुमनःकोरकैःशुष्कैरर्धांशैःसैन्धवेनच॥२५७॥\nएतन्नेत्राञ्जनंकार्यंतिमिरघ्नमनुत्तमम्।\nपिप्पल्यःकिंशुकरसोवसासर्पस्यसैन्धवम्॥२५८॥\nजीर्णंघृतंचसर्वाक्षिरोगघ्नीस्याद्रसक्रिया।\nकृष्णसर्पवसाक्षौद्रंरसोधात्र्यारसक्रियाः॥२५९॥\nशस्तासर्वाक्षिरोगेषुकाचार्बुदमलेषुच।\nधात्रीरसाञ्जनक्षौद्रसर्पिर्भिस्तुरसक्रिया॥२६०॥\nपित्तरक्ताक्षिरोगघ्नीतैमिर्यपटलापहा।\nधात्रीसैन्धवपिप्पल्यःस्युरल्पमरिचाःसमाः॥२६१॥\nखालित्येपलितेवल्यांहरिलोम्निचशोधितम्॥२६२॥\nनस्यैस्तैलैःशिरोवक्रप्रलेपैश्चाप्युपाचरेत्।\nसिद्धंविदारीगन्धाद्यैर्जीवनीयैरथापिच॥२६३॥\nनस्यंस्यादणुतैलंवाखालित्यपलितापहम्।\nक्षीरात्सहचराद्भृङ्गराजाच्चसौरसाद्रसात्॥२६४॥\nप्रस्थैस्तुकुडवस्तैलाद्यष्ट्याह्वपलकल्कितः।\nसिद्धःशिलासमेभाण्डेमेषशृङ्गादिषुस्थितः॥२६५॥\nनस्यंस्याद्भिषजासम्यग्योजितंपलितापहम्।\nभिषजाक्षीरपिष्टौवादुग्धिकाकरवीरकौ॥२६६॥\nउत्पाट्यपलितेदेयौतावुभौपलितापहौ।\nमार्कवस्वरसात्क्षीराद्द्विप्रस्थंमधुकात्पलम्॥२६७॥\nतैःपचेत्कुडवंतैलात्तन्नस्यंपलितापहम्।\nआदित्यवल्ल्यामूलानिकृष्णशैरेयकस्यच॥२६८॥\nसुरसस्यचपत्राणिपत्रंकृष्णशणस्यच।\nमार्कवःकाकमाचीचमधुकंदेवदारुच॥२६९॥\nपृथग्दशपलांशानिपिप्पल्यस्त्रिफलाऽञ्जनम्।\nप्रपौण्डरीकंमञ्जिष्ठालोध्रंकृष्णागुरूत्पलम्॥२७०॥\nआम्रास्थिकर्दमःकृष्णोमृणालंरक्तचन्दनम्।\nनीलीभल्लातकास्थीनिकासीसंमदयन्तिका॥२७१॥\nसोमराज्यसनःशस्त्रंकृष्णौपिण्डीतचित्रकौ।\nपुष्करार्जुनकाश्मर्याण्याम्रजम्बूफलानिच॥२७२॥\nपृथक्पञ्चपलांशानितैःपिष्टैराढकंपचेत्।\nबैभीतकस्यतैलस्यधात्रीरसचतुर्गुणम्॥२७३॥\nकुर्यादादित्यपाकंवायावच्छुष्कोभवेद्रसः।\nलोहपात्रेततःपूतंसंशुद्धमुपयोजयेत्॥२७४॥\nपानेनस्यक्रियायांचशिरोभ्यङ्गेतथैवच।\nएतच्चक्षुष्यमायुष्यंशिरसःसर्वरोगनुत्॥२७५॥\nमहानीलमितिख्यातंपलितघ्नमनुत्तमम्।\nइतिमहानीलतैलम्।\nप्रपौण्डरीकमधुकपिप्पलीचन्दनोत्पलैः॥२७६॥\nकार्षिकैस्तैलकुडवोद्विगुणामलकीरसः।\nसिद्धःसप्रतिमर्शःस्यात्सर्वमूर्धगदापहः॥२७७॥\n(पलितघ्नोविशेषेणकृष्णात्रेयेणभाषितः।)\nक्षीरंप्रियालयष्ट्याह्वेजीवकाद्योगणस्तिलाः॥२७८॥\nकृष्णावक्त्रेप्रलेपःस्याद्धरिलोमनिवारणः।\nतिलाःसामलकाश्चैवकिञ्जल्कोमधुकंमधु॥२७९॥\nबृंहयेद्रञ्जयेचैतत्केशान्मूर्धप्रलेपनात्।\nपचेत्सैन्धवशुक्ताम्लैरयश्चूर्णंसतण्डुलम्॥२८०॥\nतेनालिप्तंशिरःशुद्धमस्निग्धमुषितंनिशि।\nतत्प्रातस्त्रिफलाधौतंस्यात्कृष्णमृदुमूर्धजम्॥२८१॥\nअयश्चूर्णोऽम्लपिष्टश्चरागःसत्रिफलोवरः।\nकुर्याच्छेषेषुरोगेषुक्रियांस्वांस्वाच्चिकित्सितात्।\nशेषेष्वादौचनिर्दिष्टासिद्धौचान्याप्रवक्ष्यते॥२८२॥\nइतिखालित्यादिचिकित्सा।",
       "transliteration": "katakasya phalaṁ śaṅkhaḥ saindhavaṁ tryūṣaṇaṁ sitā।\nphēnō rasāñjanaṁ kṣaudraṁ viḍaṅgāni manaḥśilā॥252॥\nkukkuṭāṇḍakapālāni vartirēṣā vyapōhati।\ntimiraṁ paṭalaṁ kācaṁ malaṁ cāśu sukhāvatī॥253॥\niti sukhāvatī vartiḥ ।\ntriphalākukkuṭāṇḍatvakkāsīsamayasō rajaḥ।\nnīlōtpalaṁ viḍaṅgāni phēnaṁ ca saritāṁ patēḥ॥254॥\nājēna payasā piṣṭvā bhāvayēttāmrabhājanē।\nsaptarātraṁ sthitaṁ bhūyaḥ piṣṭvā kṣīrēṇa vartayēt॥255॥\niti dr̥ṣṭipradā vartiḥ ।\nvadanē kr̥ṣṇasarpasya nihitaṁ māsamañjanam॥256॥\niti dr̥ṣṭipradā vartiḥ ।\nvadanē kr̥ṣṇasarpasya nihitaṁ māsamañjanam॥256॥\ntatastasmāt samr̥ddhr̥tya suśuṣkaṁ cūrṇayēdbudhaḥ।\nsumanaḥkōrakaiḥ śuṣkairardhāṁśaiḥ saindhavēna ca॥257॥\nētannētrāñjanaṁ kāryaṁ timiraghnamanuttamam।\npippalyaḥ kiṁśukarasō vasā sarpasya saindhavam॥258॥\njīrṇaṁ ghr̥taṁ ca sarvākṣirōgaghnī syādrasakriyā।\nkr̥ṣṇasarpavasā kṣaudraṁ rasō dhātryā rasakriyāḥ॥259॥\nśastā sarvākṣirōgēṣu kācārbudamalēṣu ca।\ndhātrīrasāñjanakṣaudrasarpirbhistu rasakriyā॥260॥\npittaraktākṣirōgaghnī taimiryapaṭalāpahā।\ndhātrīsaindhavapippalyaḥ syuralpamaricāḥ samāḥ॥261॥\nkhālityē palitē valyāṁ harilōmni ca śōdhitam॥262॥\nnasyaistailaiḥ śirōvakrapralēpaiścāpyupācarēt।\nsiddhaṁ vidārīgandhādyairjīvanīyairathāpi ca॥263॥\nnasyaṁ syādaṇutailaṁ vā khālityapalitāpaham।\nkṣīrāt sahacarādbhr̥ṅgarājācca saurasādrasāt॥264॥\nprasthaistu kuḍavastailādyaṣṭyāhvapalakalkitaḥ।\nsiddhaḥ śilāsamē bhāṇḍē mēṣaśr̥ṅgādiṣu sthitaḥ॥265॥\nnasyaṁ syādbhiṣajā samyagyōjitaṁ palitāpaham।\nbhiṣajā kṣīrapiṣṭau vā dugdhikākaravīrakau॥266॥\nutpāṭya palitē dēyau tāvubhau palitāpahau।\nmārkavasvarasāt kṣīrāddviprasthaṁ madhukāt palam॥267॥\ntaiḥ pacēt kuḍavaṁ tailāttannasyaṁ palitāpaham।\nādityavallyā mūlāni kr̥ṣṇaśairēyakasya ca॥268॥\nsurasasya ca patrāṇi patraṁ kr̥ṣṇaśaṇasya ca।\nmārkavaḥ kākamācī ca madhukaṁ dēvadāru ca॥269॥\npr̥thagdaśapalāṁśāni pippalyastriphalā'ñjanam।\nprapauṇḍarīkaṁ mañjiṣṭhā lōdhraṁ kr̥ṣṇāgurūtpalam॥270॥\nāmrāsthi kardamaḥ kr̥ṣṇō mr̥ṇālaṁ raktacandanam।\nnīlī bhallātakāsthīni kāsīsaṁ madayantikā॥271॥\nsōmarājyasanaḥ śastraṁ kr̥ṣṇau piṇḍītacitrakau।\npuṣkarārjunakāśmaryāṇyāmrajambūphalāni ca॥272॥\npr̥thak pañcapalāṁśāni taiḥ piṣṭairāḍhakaṁ pacēt।\nbaibhītakasya tailasya dhātrīrasacaturguṇam॥273॥\nkuryādādityapākaṁ vā yāvacchuṣkō bhavēdrasaḥ।\nlōhapātrē tataḥ pūtaṁ saṁśuddhamupayōjayēt॥274॥\npānē nasyakriyāyāṁ ca śirōbhyaṅgē tathaiva ca।\nētaccakṣuṣyamāyuṣyaṁ śirasaḥ sarvarōganut॥275॥\nmahānīlamiti khyātaṁ palitaghnamanuttamam।\niti mahānīlatailam।\nprapauṇḍarīkamadhukapippalīcandanōtpalaiḥ॥276॥\nkārṣikaistailakuḍavō dviguṇāmalakīrasaḥ।\nsiddhaḥ sa pratimarśaḥ syāt sarvamūrdhagadāpahaḥ॥277॥\n(palitaghnō viśēṣēṇa kr̥ṣṇātrēyēṇa bhāṣitaḥ।)\nkṣīraṁ priyālayaṣṭyāhvē jīvakādyō gaṇastilāḥ॥278॥\nkr̥ṣṇā vaktrē pralēpaḥ syāddharilōmanivāraṇaḥ।\ntilāḥsāmalakāścaiva kiñjalkō madhukaṁ madhu॥279॥\nbr̥ṁhayēdrañjayēcaitat kēśānmūrdhapralēpanāt।\npacētsaindhavaśuktāmlairayaścūrṇaṁ sataṇḍulam॥280॥\ntēnāliptaṁ śiraḥ śuddhamasnigdhamuṣitaṁ niśi।\ntat prātastriphalādhautaṁ syāt kr̥ṣṇamr̥dumūrdhajam॥281॥\nayaścūrṇō'mlapiṣṭaśca rāgaḥ satriphalō varaḥ।\nkuryācchēṣēṣu rōgēṣu kriyāṁ svāṁ svāccikitsitāt।\nśēṣēṣvādau ca nirdiṣṭā siddhau cānyā pravakṣyatē॥282॥\niti khālityādicikitsā।",
       "transliteration_generated": false,
       "english": "Shankhadi-varti: Varti (bougie) prepared of sankha bhasma, pravala bhasma, vaidurya pishti, lauha bhasma (iron), tamra bhasma (copper), bhasma of the bone of plava (pelican- bird called prasevaka-gala), srotonjana and sveta- maricha cures all types of eye diseases.\nChurnanjana: Half shana ( 1 shana = 3 grams) of maricha (Black pepper fruit - piper nigrum), two shana of pippali - Piper longum, and samudraphena, half shana of saindhava lavana, nine shana of sauviranjana should be triturated and made to a fine powder during chitra constellation.This powder collyrium is beneficial in itching, cataract and kaphaja eye diseases and eliminates impurities. [247-248]\nSeeds of ela (Cardamom-Elattaria cardamom), goat's urine (dip the cardamom in the urine for three days), let the cardamom be well-impregnated and dried and made to a powder. Application of this powder in the form of collyrium cures timira (a type of cataract), krimi (parasitic infestation), patala (another type of cataract) and discharge of mucoid matter from the eyes.\nSauviranjana, tuttha, tapya-dhatu (maksika), manahshila, chaksushya (variety of kulattha), madhuka (Licorice - Glycyrrhiza glabra), loha bhasma(iron), precious stones, pushpanjana, saindhava, tusk of boar, kataka - strychnos potatorum may be used in the form of either powder or varti as collyrium which is excellent remedies for timira (cataract) and such other eye-diseases. [250-251]\nSukhavati varti: Kataka (Strychnos potatorum), shankha, saindhava (rock salt), shunthi, pippali - long pepper fruit, maricha - Black pepper fruit, sugar, samudraphena, rasanjana (aqueous extract of berberis aristata), honey, vidanga - Embelia ribes, manahshila and shell of hen's egg. Varti prepared out of these ingredients alleviates blurred vision, patala (covering), kacha (type of cataract) and putrid discharge from the eyes quickly. Thus, ends the description of sukhavati- varti. [252-253]\nDrishtiprada varti: Triturate together triphala, crust of hen's eggs, kasisa, iron powder, nilotpala, vidanga, samudraphena in goat's milk and impregnate with the same in a copper vessel for 1 week and rolled in the form of varti. This is called as drishti-prada varti. This varti revives vision even in the blind provided the pupils of his eyes have not undergone any physical change or been damaged. Thus ends the prescription of drishtiprada varti. [254-255]\nCollyrium for timira: A wise physician should keep anjana inside the buccal cavity of a dead black snake cobra for one month.Then, after taking it out, one should dry it well and powder it. To this equal quantity of dried buds of jati pushpa, half quantity- rock salt/ saindhava is to be added. Mix all the above together made to a fine powder. This is wonderful recipe for the cure of timira (cataract/ blurred vision). [256-257]\nPippalyadi rasakriya: Rasa-kriya (thin paste) prepared out of pippali - Piper longum, juice of kimsuka - Butea monosperma, snake's fat, saindhva/ rock salt and old ghee cures all types of eye-diseases. [258-259]\nKrishna sarpa vasadi -rasakriya: Rasakriya (thin paste) prepared of the fat of black snake cobra, honey, the juice of amalaki - phyllanthus emblicais useful in curing all eye-diseases like kacha (cataract), arbuda (tumor in the eyes) and discharge from the eyes. [259-260]\nOther recipes for eye diseases:\nThe rasakriya (thin paste) prepared of dhatri, rasanjana (aqueous extract of berberis aristata), honey and ghee cures eye-diseases caused by the vitiation of pitta and rakta (blood), timira (cataract /blurred vision) and patala (another type of cataract).\nOne parts each of amalaka, pippali, white maricha, one part of rock salt and honey. This rasakriya alleviates blindness and patala.\nThus, ends the description of the treatment of eye diseases.\n\nIn case of khalitya (alopecia), palitya (graying of the hair), vali (appearance of wrinkles over the face) and hari lomana (tawny hair), the patient should be managed after elimination/ detoxification therapies in the beginning and thereafter be given nasya (inhalation therapy) with medicated oil, and application of paste of drugs over the head and face. [262 1/2- 263½]\nThe following drugs and oils should be used to alleviate baldness and greying of hair: Drugs of vidarigandhadi group (vidarigandha-Pueraria tuberosa, shalaparni, prishnaparni, brihati - Solanum indicum, kantakari - Garcinia Morella and gokshura - Tribulus terrestris) or jeevaneeya group (vitalizer drugs) (jeevaka - Malaxiz acuminata, rishabhaka - Manilkara hexandra, meda - Polygonatum cirrhifolium, maha-meda - Polygonatum verticillatum, kakoli - Fritillaria roylei, mudga - Green gram- parni and masha-parni - Teramnus labialis.) and Oil.\nMedicated oil is prepared by cooking all above ingredients. Inhalation therapy with these medicated oils or with anu taila cures alopecia and graying of the hair. [263-264]\nOne prastha (640 grams) of milk and juice of sahachara - Barleria prionitis, bhringaraja - Eclipta alba, surasa -Cinnamonum zeylanica, one kudava of oil, one pala paste of yastimadhu - glychrizza glabra is cooked and kept inside a pot of stone or the horn of sheep. Appropriately administered by the physician for inhalation therapy, this medicated oil cures graying of hair. [264-265]\nDugdhika - Euphorbia hirta, karavira - Nerium indicumare made to a paste by triturating them with milk. After pulling out gray hair, the physician should apply this paste over the head of the patient for curing graying of hair. [265-266]\nOne kudava of oil is cooked by adding one prastha of the juice of markava (bhringaraja - Eclipta alba) and milk.To this one pala of yashtimadhu - Glychriza glabra is added. Administration of this medicated oil for inhalation therapy cures graying of hair. [266 ½- 268½]\nMahaneela taila: Paste of ten pala of each of the root of adityavalli and black variety of saireyaka - Barleria prionitis, leaves of surasa - Cinnamonum zeylanica, black variety of sana - Brassica alba, markava (bhringaraja - Eclipta alba), kakamachi - Solanum nigrum, yastimadhu -Glycrrhiza glabra and devadaru - Cedrus deodara. Five pala each of pippali - Piper longum, triphala (haritaki-Terminalia chebula, vibhitaka -Terminalia bellerica, amalaki-Phyllanthus emblica), anjana, prapaundarika, manjistha - Rubia cordifolia, lodhra - Symplocos racemose, black variety of aguru - Aquallaria agallocha, utpala - Nymphaea alba, amrasthi (seeds of Mango -Mangifera indica), krishna - kardama (black mud), mrinala - Lotus stalk, rakta chandana- Pterocapus santalinus Linn. F, Nili - Indigofera tinctoria, seeds of bhallataka - Semecarpus anacardium Linn., kasisa, madayantika - Lawsonia alba, somaraji - Psorelea corylifolia, asana - Terminalia crenulata, sastra bhasma of tiksna (type of iron), black variety of pinditaka (Madana -Randia dumetorum), chitraka - Leadword - Plumbago zeylanica, pushkara - Inula racemose, arjuna - Terminalia arjuna, kasmarya - Gmelina arborea, fruits of amra - mango - Mangifera indica as well as jambu - Syzmium cumini. Pound all the above ingredients and cooked with one adhaka of oil extracted from the seeds of vibhitaka - Terminalia bellerica, four adhaka of juice of amalaki - Phyllanthus emblica in an iron pot by solar heat till the water is evaporated. This medicated oil is given to a patient whose body is cleansed/ detoxified (by purgation therapy etc), in the form of inhalation therapy or massage over the head. It promotes eye-sight and longevity and cures all the diseases of the head. This is called mahanila taila which is a wonder cure of gray hair.Thus, ends the description of mahaneela taila. [268 ½ -276½]\nPrapaundarikadya taila: Paste of one karsa each of prapaundarika, yastimadhu - Glycrrhiza glabra, Pippali - Long pepper fruit - Piper longum, chandana - sandalwood - Santalum album and utpala - Nymphaea alba. One kudava of oil and two kudava of the juice of amalaki - Phyllanthus emblica. Cook all the above ingredients and obtain medicated oil. Administration of pratimarsa nasya (errhine therapy wherein dose of drops to be put in nostrils is minimum (two drops per nostrils)) quantity and it cures all the diseases of the head. According to Krsnatreya, this therapy is especially useful for curing graying of hair. [276 ½- 278½]\nOintment for tawny hair: Application of the paste prepared of milk, priyala (Buchanania lanzan), yastimadhu - Glycrrchiza glabra, jeevaka - Malaxis acuminata, rishabhaka - Manilkara hexandra, meda - Polygonatum cirrhifolium, maha-meda - Polygonatum cirrhifolium, kakoli - Fritillaria roylei, kshira-kakoli, mudgaparni - Phaseolus trilobus, mashaparni - Teramnus labialis, jeevanti -Leptadenia reticulata, madhuka, honey, tila - Sesame Sesamum indicum) and pippali - Piper longum cures tawny hair. [278 ½- 279½]\nRecipe for restoration of hair: Application of the paste of tila - sesame (Sesamum indicum), amalaki - Phyllanthus emblica, kinjalka, madhuka- Licorice - Glycyrrhiza glabra and honey over the head restores the color of hair, and promotes hair growth. [279 ½- 280½]\nRecipes for dyeing and softening hair: Lauha powder (bhasma), saindhava lavana, shuktamla (sour vinegar) and rice (all taken in equal quantities) to be cooked together. In the morning, the head is washed with the decoction of haritaki - Terminalia chebula, bibhitaka - Terminalia bellerica and amalaki - Phyllanthus emblica to make it free from oily matter and thereafter this paste is applied over the scalp, and kept overnight with this therapy, the hair becomes black and soft. Lauha powder (bhasma) triturated with sour articles and triphala is an excellent hair-dye. [280 ½- 2821/3]\nTreatment of the remaining disorders which appear as complications of the diseases described above, the treatment suitable for these has been said partially in the beginning and will be explained further in Siddhi Sthana. Thus, ends the treatment of alopecia etc. [282 2/3]",
       "english_source": "carakaonline",
-      "english_alt": "The soft extract prepared of emblic myrobalan, dry extract of Indian beberry [berberry?], honey and ghee is curative of eye diseases due to morbid Pitta and blood, and also of dimness of vision and Patala.\n\nThe soft extract of emblic myrobalan, rocksalt and long pepper in equal proportions mixed with a little of black pepper and honey, cures blindness and Patala. Thus has been described 'The treatment of eye diseases'.\n\nIn conditions of falling of hair, grey hair, wrinkles in the face and tawny hair, the patient, after being duly cleansed, should be treated with oily medication and with applications over the head and face.\n\nNasal medication with oil prepared with the tick trefoil group of drugs, or life-promoter group of drugs, or with Anu oil, is curative of alopecia and greyness of hair.\n\nTake 64 tolas of milk, juice of crested purple nail-dye, trailing eclipta and holy basil, 16 tolas of oil and 4 tolas of the paste of liquorice and prepare a medicated oil out of it. When it is prepared, keep it in a receptacle made of stone or sheep's horn. Nasal medication with this, well administered by the physician, is curative of grey hair.\n\nThe physician may apply asthma-weed or Indian oleander, pasted with milk, over the scalp after pulling out the grey hair. Both these drugs are curative of grey hair.\n\nTake 128 tolas of milk and the juice of trailing eclipta, four tolas of the paste of liquorice and prepare 16 tolas of oil with them. Nasal medication with this oil is curative of grey hair.\n\nTake 40 tolas of roots of heliotrope and purple nail-dye, the leaves of holy basil, blue flowered flax-hemp, trailing eclipta, black nightshade, liquorice, deodar, 20 tolas each of long pepper, the three myrobalans, dry extract of. Indian berberry, lotus rhizomes, madder, lodh, black eagle wood, blue waterlily, mango stone, slush of black earth, lotus-stalk, red saudal, indigo, marking nut, iron-sulphide, henna, babchi, spinous kino, steel, black emetic nut, blue flowered leadwort, flowers of Pushkara, Arjun, white teak, fruits of mango and jambool. With the paste of these articles and 4 times the quantity of the juice of emblic myrobalans, prepare 256 tolas of beleric myrobalan-oil with either fire-heat or with solar heat till all the watery portion is evaporated from the iron vessel; then filter and purify it; this may be used as potion, and nasal medication or as inunction of the head. This is beneficial to the eyes, life-giving and curative of all head-affections; this oil, known as the Great Black Oil is unsurpassed as a cure for grey hair. Thus has been described 'The Great Black Oil.'\n\nPrepare 16 tolas of oil with one tola each of the paste of tubers of the white lotus, liquorice, long pepper, sandal and blue waterlily in double its quantity of the juice of emblic myrobalan. This when used [????????] medication, cures [?????? if????] (Kṛṣṇa Ātreya is of opinion that it is specially curative of greyness).\n\nThe application, made of milk, Buchanan's mango, liquorice, the Jivaka group of drugs, til and long pepper, applied over the scalp is curative of tawny hair.\n\nTil, emblic myrobalan, lotus-antlers, liquorice and honey, if applied over the scalp, promote the growth and color of the hair.\n\nBoil iron powder with rock salt, honey, vinegar and rice; apply it over the scalp, after cleansing the head and making it free free from greediness, and go to sleep with it. In the morning, the head should be washed with the decoction of the three myrobalans. This promotes the growth of black and soft hair.\n\nIron powder, rubbed with acid articles and the three myrobalans, makes an excellent hair-dye.\n\nIn the remaining diseases, treatment suited to the condition, should be given. These measures have already been briefly indicated at the very beginning of this chapter. The tested remedies will be described in the Section on \"Success in Treatment.\" Thus has been described 'The treatment of alopecia etc'.",
+      "english_alt": "Take clearing nut, conch, rocksalt, the three spices, sugar, cuttie fish bone, dry extract of Indian berberry, honey, embelia and red arsenic and the shell of hen's egg, and prepare a bougie out of this, known as the 'Pleasant bougie' which quickly cures disease of vision, palate and Kaca and discharge. Thus has been described 'The Pleasant bogie.'\n\nMake a paste of the three myrobalans, the shell of hen's egg, iron sulphide, iron dust, blue waterlily, embelia, and cuttle fish bone, with goat's milk and saturate it in the same milk, placing it in a copper vessel for 7 nights; then again rub it and roll into bougie with milk; this bougie bestows sight on those who have gone blind but whose eyes have not undergone organic change or damage. Thus has been described 'The Sight-bestowing bougie'.\n\nThe wise physician should place antimony sulphide in the mouth of a dead black cobra for a month and taking it out, triturate it adding half that quantity of dried jasmine-buds and rock-salt. Made into a collyrium this is the best remedy for dimness of vision.\n\nTake long pepper, palas flower juice, snake's fat, rock-salt and old ghee and prepare a soft extract out of this. It is curative of all kinds of eye-disorders.\n\nThe soft extract prepared of the fat of black cobra, honey and juice of emblic myrobalan, is recommended in all kinds of eye-diseases, Kaca, tumor and discharge of excreta.\n\nThe soft extract prepared of emblic myrobalan, dry extract of Indian beberry [berberry?], honey and ghee is curative of eye diseases due to morbid Pitta and blood, and also of dimness of vision and Patala.\n\nThe soft extract of emblic myrobalan, rocksalt and long pepper in equal proportions mixed with a little of black pepper and honey, cures blindness and Patala. Thus has been described 'The treatment of eye diseases'.\n\nIn conditions of falling of hair, grey hair, wrinkles in the face and tawny hair, the patient, after being duly cleansed, should be treated with oily medication and with applications over the head and face.\n\nNasal medication with oil prepared with the tick trefoil group of drugs, or life-promoter group of drugs, or with Anu oil, is curative of alopecia and greyness of hair.\n\nTake 64 tolas of milk, juice of crested purple nail-dye, trailing eclipta and holy basil, 16 tolas of oil and 4 tolas of the paste of liquorice and prepare a medicated oil out of it. When it is prepared, keep it in a receptacle made of stone or sheep's horn. Nasal medication with this, well administered by the physician, is curative of grey hair.\n\nThe physician may apply asthma-weed or Indian oleander, pasted with milk, over the scalp after pulling out the grey hair. Both these drugs are curative of grey hair.\n\nTake 128 tolas of milk and the juice of trailing eclipta, four tolas of the paste of liquorice and prepare 16 tolas of oil with them. Nasal medication with this oil is curative of grey hair.\n\nTake 40 tolas of roots of heliotrope and purple nail-dye, the leaves of holy basil, blue flowered flax-hemp, trailing eclipta, black nightshade, liquorice, deodar, 20 tolas each of long pepper, the three myrobalans, dry extract of. Indian berberry, lotus rhizomes, madder, lodh, black eagle wood, blue waterlily, mango stone, slush of black earth, lotus-stalk, red saudal, indigo, marking nut, iron-sulphide, henna, babchi, spinous kino, steel, black emetic nut, blue flowered leadwort, flowers of Pushkara, Arjun, white teak, fruits of mango and jambool. With the paste of these articles and 4 times the quantity of the juice of emblic myrobalans, prepare 256 tolas of beleric myrobalan-oil with either fire-heat or with solar heat till all the watery portion is evaporated from the iron vessel; then filter and purify it; this may be used as potion, and nasal medication or as inunction of the head. This is beneficial to the eyes, life-giving and curative of all head-affections; this oil, known as the Great Black Oil is unsurpassed as a cure for grey hair. Thus has been described 'The Great Black Oil.'\n\nPrepare 16 tolas of oil with one tola each of the paste of tubers of the white lotus, liquorice, long pepper, sandal and blue waterlily in double its quantity of the juice of emblic myrobalan. This when used [????????] medication, cures [?????? if????] (Kṛṣṇa Ātreya is of opinion that it is specially curative of greyness).\n\nThe application, made of milk, Buchanan's mango, liquorice, the Jivaka group of drugs, til and long pepper, applied over the scalp is curative of tawny hair.\n\nTil, emblic myrobalan, lotus-antlers, liquorice and honey, if applied over the scalp, promote the growth and color of the hair.\n\nBoil iron powder with rock salt, honey, vinegar and rice; apply it over the scalp, after cleansing the head and making it free free from greediness, and go to sleep with it. In the morning, the head should be washed with the decoction of the three myrobalans. This promotes the growth of black and soft hair.\n\nIron powder, rubbed with acid articles and the three myrobalans, makes an excellent hair-dye.\n\nIn the remaining diseases, treatment suited to the condition, should be given. These measures have already been briefly indicated at the very beginning of this chapter. The tested remedies will be described in the Section on \"Success in Treatment.\" Thus has been described 'The treatment of alopecia etc'.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
         "carakaonline": [
-          "260-262",
+          "252-262",
           "262-282"
         ],
         "wisdomlib": [
+          "252-253",
+          "255-255½",
+          "256-257½",
+          "258-258½",
+          "259-259½",
           "260-260½",
           "261-261½",
           "262-262½",
@@ -3732,8 +3380,14 @@
       },
       "wisdomlib_pages": null,
       "alignment": "ok",
-      "alignment_score": 0.27,
-      "notes": [],
+      "alignment_score": 0.32,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "252-262",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
       "word_count": 1516
     },
     {
@@ -4028,20 +3682,20 @@
   ],
   "realigned": [],
   "merge_stats": {
-    "passages": 124,
-    "verses": 293,
+    "passages": 114,
+    "verses": 294,
     "both_english": 114,
     "carakaonline_english_only": 0,
-    "wisdomlib_english_only": 10,
+    "wisdomlib_english_only": 0,
     "no_english": 0,
     "no_sanskrit": 0,
-    "sanskrit_gap_filled": 10,
+    "sanskrit_gap_filled": 0,
     "alignment_checked": 114,
     "alignment_doubtful": 0,
     "realigned": 0,
     "agreement_score": 1.0,
     "closing_lines": 3,
-    "words_english": 11240,
-    "words_english_alt": 9551
+    "words_english": 10815,
+    "words_english_alt": 9976
   }
 }

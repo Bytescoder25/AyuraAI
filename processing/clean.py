@@ -8,9 +8,11 @@ What is left is small and specific to the merged output:
   ("||६||", "|") in most chapters and the Devanagari danda ("॥६॥", "।") in a
   few; NIIMH uses the danda. Everything becomes the danda, in the Devanagari
   and in its transliteration alike.
-* Some Sanskrit has no transliteration (82 CarakaOnline entries, all NIIMH
-  verses). It is generated from the Devanagari in ISO 15919, the scheme the
-  site's own transliteration follows ("vyākhyāsyāmaḥ", "ātrēyaḥ", "saṁ").
+* Some Sanskrit has no usable transliteration: none on the site, only the
+  site's plain-ASCII copy (dropped by the spider), one missing a verse, or one
+  with a Devanagari letter typed into it ("āmँll"); NIIMH verses have none.
+  It is generated from the Devanagari in ISO 15919, the scheme the site's own
+  transliteration follows ("vyākhyāsyāmaḥ", "ātrēyaḥ", "saṁ").
 
 These are pure functions; merge.py applies them.
 """
@@ -51,6 +53,16 @@ def clean_english(text: str) -> str:
 def transliterate(devanagari: str) -> str:
     """ISO 15919 transliteration of cleaned Devanagari (markers kept, digits Latin)."""
     return _tidy(sanscript.transliterate(devanagari, sanscript.DEVANAGARI, sanscript.ISO))
+
+
+_VERSE_NUMBER_RE = re.compile(r"॥\s*[0-9०-९]+")
+
+
+def transliteration_matches(sanskrit: str, transliteration: str) -> bool:
+    """The site's transliteration is usable: present, free of Devanagari, and
+    carrying the same verse numbers as the Sanskrit (none missing)."""
+    return bool(transliteration) and not _DEVANAGARI_LETTER_RE.search(transliteration) and (
+        len(_VERSE_NUMBER_RE.findall(sanskrit)) == len(_VERSE_NUMBER_RE.findall(transliteration)))
 
 
 def is_devanagari(text: str) -> bool:

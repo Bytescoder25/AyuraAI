@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "f57bc15+dirty",
+  "source_version": "b994179+dirty",
   "passages": [
     {
       "passage_id": "vimanasthana_ch02_v001-002",
@@ -267,8 +267,8 @@
       "verse_label": "10",
       "section": "Two types of ama disorders",
       "sanskrit": "तं द्विविधमामप्रदोषमाचक्षते भिषजः- विसूचिकाम्, अलसकं च॥१०॥",
-      "transliteration": "tam dvividhamAmapradoShamAcakShate bhiShajaH-visUcikAm,AlasakaM ca॥10॥",
-      "transliteration_generated": false,
+      "transliteration": "taṁ dvividhamāmapradōṣamācakṣatē bhiṣajaḥ- visūcikām, alasakaṁ ca॥10॥",
+      "transliteration_generated": true,
       "english": "Physicians describe two types of diseases caused by ama dosha -visuchika (non infectious gastroenteritis) and alasaka (sluggish bowels).",
       "english_source": "carakaonline",
       "english_alt": "The physicians divide the chyme-disorders into two classes viz., acute alimentary irritation, and intestinal torpor.",

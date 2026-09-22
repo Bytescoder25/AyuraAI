@@ -13,6 +13,9 @@ _BLANKLINES_RE = re.compile(r"\n{3,}")
 # Removing a reference marker leaves "Bharadwaja , a great scholar".
 _SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:!?)\]])")
 _DEVANAGARI_RE = re.compile(r"[ऀ-ॿ]")
+# Invisible formatting characters left by the sites (left-to-right mark, zero-width
+# space, byte-order mark). Zero-width joiner/non-joiner are kept: Devanagari uses them.
+_INVISIBLE_RE = re.compile("[\u200b\u200e\u200f\u2060\ufeff]")
 
 _SMART_QUOTES = {
     "‘": "'", "’": "'", "“": '"', "”": '"',
@@ -36,6 +39,7 @@ def clean_text(raw: str, *, drop_footnote_markers: bool = True) -> str:
     for bad, good in _SMART_QUOTES.items():
         text = text.replace(bad, good)
     text = unicodedata.normalize("NFC", text)
+    text = _INVISIBLE_RE.sub("", text)
     text = _WS_RE.sub(" ", text)
     text = _SPACE_BEFORE_PUNCT_RE.sub(r"\1", text)
     text = _BLANKLINES_RE.sub("\n\n", text)

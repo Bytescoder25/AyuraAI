@@ -93,7 +93,7 @@
     "niimh": "https://niimh.nic.in/ebooks/ecaraka/",
     "manual": false
   },
-  "source_version": "f57bc15+dirty",
+  "source_version": "b994179+dirty",
   "passages": [
     {
       "passage_id": "sutrasthana_ch27_v001-002",
@@ -2421,8 +2421,8 @@
       "verse_label": "114",
       "section": "Class of vegetables",
       "sanskrit": "केलूटंचकदम्बंचनदीमाषकमैन्दुकम्।\nविशदंगुरुशीतंचसमभिष्यन्दिचोच्यते॥११४॥\nइतिशाकवर्गश्चतुर्थः॥४॥",
-      "transliteration": "kēlūṭaṁ ca kadambaṁ ca nadīmāṣakamaindukam।\nviśadaṁ guru śītaṁ ca samabhiṣyandi cōcyatē॥114॥",
-      "transliteration_generated": false,
+      "transliteration": "kēlūṭaṁcakadambaṁcanadīmāṣakamaindukam।\nviśadaṁguruśītaṁcasamabhiṣyandicōcyatē॥114॥\nitiśākavargaścaturthaḥ॥4॥",
+      "transliteration_generated": true,
       "english": "The qualities of the keluta etc.:\nThe keluta, kadamba (Anthocephalus cadamba Miq), nadi-mashaka and ainduka- common mountain ebony are non-slim, heavy, cold in potency and are said to increase discharges in body.",
       "english_source": "carakaonline",
       "english_alt": "The Keluta [kelūṭa], Cadamba [kadamba], Nadimashaka [nadīmāṣaka] and common mountain ebony are limpid, heavy, cooling and are said to be powerful humidifies.",
@@ -2737,8 +2737,8 @@
       "verse_label": "125-126",
       "section": "Class of fruits",
       "sanskrit": "अथफलवर्गः-\nतृष्णादाहज्वरश्वासरक्तपित्तक्षतक्षयान्।\nवातपित्तमुदावर्तंस्वरभेदंमदात्ययम्॥१२५॥\nतिक्तास्यतामास्यशोषंकासंचाशुव्यपोहति।\nमृद्वीकाबृंहणीवृष्यामधुरास्निग्धशीतला॥१२६॥\nइतिफलवर्गः॥५॥",
-      "transliteration": "atha phalavargaḥ-\ntr̥ṣṇādāhajvaraśvāsaraktapittakṣatakṣayān।\nvātapittamudāvartaṁ svarabhēdaṁ madātyayam॥125॥\ntiktāsyatāmāsyaśōṣaṁ kāsaṁ cāśu vyapōhati।\nmr̥dvīkā br̥ṁhaṇī vr̥ṣyā madhurā snigdhaśītalā॥126॥",
-      "transliteration_generated": false,
+      "transliteration": "athaphalavargaḥ-\ntr̥ṣṇādāhajvaraśvāsaraktapittakṣatakṣayān।\nvātapittamudāvartaṁsvarabhēdaṁmadātyayam॥125॥\ntiktāsyatāmāsyaśōṣaṁkāsaṁcāśuvyapōhati।\nmr̥dvīkābr̥ṁhaṇīvr̥ṣyāmadhurāsnigdhaśītalā॥126॥\nitiphalavargaḥ॥5॥",
+      "transliteration_generated": true,
       "english": "Now begins the section on fruits. The grape / mridvika (Vitis vinifera Linn.) quickly is effective in treating thirst, burning fever, dyspnea, raktapitta, pectoral lesions, wasting disorders of vata and pitta, mis-peristalsis, hoarseness of voice, chronic alcoholism, bitter taste in the mouth, and cough. It is nourishing, and aphrodisiac, sweet, unctuous and cold in potency.",
       "english_source": "carakaonline",
       "english_alt": "Now begins the section on fruits (Phala-phalavarga):-\nThe grape, quickly cures thirst, burning, fever, dyspnea, hemothermia, pectoral lesions, wasting disorders of Vata and Pitta, misperistalsis, cacophonia, chronic alcoholism, bitter taste in the mouth and cough. It is roborant, aphrodisiac, sweet unctuous and cooling",
@@ -3749,8 +3749,8 @@
       "verse_label": "166",
       "section": "Class of green herbs",
       "sanskrit": "अथहरितवर्गः-\nरोचनंदीपनंवृष्यमार्द्रकंविश्वभेषजम्।\nवातश्लेष्मविबन्धेषुरसस्तस्योपदिश्यते॥१६६॥\nइतिहरितवर्गः॥४॥",
-      "transliteration": "atha haritavargaḥ-\nrōcanaṁ dīpanaṁ vr̥ṣyamārdrakaṁ viśvabhēṣajam।\nvātaślēṣmavibandhēṣu rasastasyōpadiśyatē॥166॥",
-      "transliteration_generated": false,
+      "transliteration": "athaharitavargaḥ-\nrōcanaṁdīpanaṁvr̥ṣyamārdrakaṁviśvabhēṣajam।\nvātaślēṣmavibandhēṣurasastasyōpadiśyatē॥166॥\nitiharitavargaḥ॥4॥",
+      "transliteration_generated": true,
       "english": "Now begins the section on greens. The green ginger/adraka (Zingiber officinale Rosc.) is an appetizer, digestion-stimulant, aphrodisiac and its juice is prescribed in cases of obstruction due to vata and kapha.",
       "english_source": "carakaonline",
       "english_alt": "Now begins the section on greens (Harita-haritavarga):-\nThe green ginger is appetizer, digestive-stimulant, aphrodisiac and its juice is prescribed in cases of obstruction due to Vata and Kapha.",
@@ -4152,8 +4152,8 @@
       "verse_label": "179",
       "section": "Class of wines and alcoholic preparations",
       "sanskrit": "कृशानांसक्तमूत्राणांग्रहण्यर्शोविकारिणाम्।\nसुराप्रशस्तावातघ्नीस्तन्यरक्तक्षयेषुच॥१७९॥\nइतिमद्यवर्गःसप्तमः॥७॥",
-      "transliteration": "kr̥śānāṁ saktamūtrāṇāṁ grahaṇyarśōvikāriṇām।\nsurā praśastā vātaghnī stanyaraktakṣayēṣu ca॥179॥",
-      "transliteration_generated": false,
+      "transliteration": "kr̥śānāṁsaktamūtrāṇāṁgrahaṇyarśōvikāriṇām।\nsurāpraśastāvātaghnīstanyaraktakṣayēṣuca॥179॥\nitimadyavargaḥsaptamaḥ॥7॥",
+      "transliteration_generated": true,
       "english": "Sura wine is recommended in cases of emaciation, suppression of urine, assimilation-disorders, piles, deficiency of milk and blood, and is effective in treating vata.",
       "english_source": "carakaonline",
       "english_alt": "The sura wine is recommended in emaciation, suppressin of urine, assimilation-disorders, piles, deficiency of milk and of blood and is curative of Vata",
@@ -5613,8 +5613,8 @@
       "verse_label": "237",
       "section": "Class of sugarcane and its products",
       "sanskrit": "अथेक्षुवर्गः-\nवृष्यःशीतःसरःस्निग्धोबृंहणोमधुरोरसः।\nशैत्यात्प्रसादान्माधुर्यात्पौण्ड्रकाद्वंशकोवरः।",
-      "transliteration": "athēkṣuvargaḥ-\nvr̥ṣyaḥ śītaḥ saraḥ snigdhō br̥ṁhaṇō madhurō rasaḥ।\nślēṣmalō bhakṣitasyēkṣōryāntrikastu vidahyatē॥237॥\nśaityāt prasādānmādhuryāt pauṇḍrakādvaṁśakō varaḥ।238।",
-      "transliteration_generated": false,
+      "transliteration": "athēkṣuvargaḥ-\nvr̥ṣyaḥśītaḥsaraḥsnigdhōbr̥ṁhaṇōmadhurōrasaḥ।\nśaityātprasādānmādhuryātpauṇḍrakādvaṁśakōvaraḥ।",
+      "transliteration_generated": true,
       "english": "Now described are sugarcane juices and derived products. Sugarcane juice should ideally be consumed right off the cane by chewing. Machine-pressed juice does not have the same quality and can be irritating. Sugarcane juice is an aphrodisiac, cold in potency, laxative, unctuous, nourishing, sweet, and increases kapha. The vamshaka variety of sugarcane is considered inferior to the white variety (paundraka) in the matter of coolness.",
       "english_source": "carakaonline",
       "english_alt": "Now begins the class of sugarcane and its products (Ikshu-ikṣu-varga):-\nThe juice of the sugar-cane obtained by chewing, and sucking is aphrodisiac, cooling, laxative, unctuous, roborant, sweet and increases Kapha. The machine-pressed juice is irritating. The Vamshaka [vaṃśaka] variety is inferior to the white variety in the matter of coolness.",
@@ -6287,8 +6287,8 @@
       "verse_label": "263",
       "section": "Class of cooked food preparations",
       "sanskrit": "सक्तवोवातलारूक्षाबहुवर्चोनुलोमिनः।\nतर्पयन्तिनरंसद्यःपीताःसद्योबलाश्चते॥२६३॥",
-      "transliteration": "saktavo vAtalA rUkShA bahuvarconulominaH।\ntarpayanti naraM sadyaH pItAH sadyobalAshca te॥263॥",
-      "transliteration_generated": false,
+      "transliteration": "saktavōvātalārūkṣābahuvarcōnulōminaḥ।\ntarpayantinaraṁsadyaḥpītāḥsadyōbalāścatē॥263॥",
+      "transliteration_generated": true,
       "english": "Roasted flour is dry, aggravates vata, increases fecal matter and regulates peristalsis. When taken, it immediately nourishes and strengthens the person.",
       "english_source": "carakaonline",
       "english_alt": "The roasted corn flour is provocative of Vata, dry, increases the fecal matter and regulates peristalsis. When drunk, it immediately nourishes the man and strengthens him at once.",
@@ -6318,8 +6318,8 @@
       "verse_label": "264",
       "section": "Class of cooked food preparations",
       "sanskrit": "मधुरालघवःशीताःसक्तवःशालिसम्भवाः।\nग्राहिणोरक्तपित्तघ्नास्तृष्णाच्छर्दिज्वरापहाः॥२६४॥",
-      "transliteration": "madhurA laghavaH shItAH saktavaH shAlisambhavAH।\ngrAhiNo raktapittaghnAstRuShNAcchardijvarApahAH॥264॥",
-      "transliteration_generated": false,
+      "transliteration": "madhurālaghavaḥśītāḥsaktavaḥśālisambhavāḥ।\ngrāhiṇōraktapittaghnāstr̥ṣṇācchardijvarāpahāḥ॥264॥",
+      "transliteration_generated": true,
       "english": "The flour of roasted shali rice is sweet, light, cold in potency, astringent, and is effective in treating raktapitta, thirst, vomiting and fever.",
       "english_source": "carakaonline",
       "english_alt": "The flour of roasted Shali-rice is sweet, light, cooling, astringent, curative of hemothermia, thirst, vomiting and fever.",
@@ -6714,65 +6714,27 @@
       "word_count": 28
     },
     {
-      "passage_id": "sutrasthana_ch27_v277-277",
+      "passage_id": "sutrasthana_ch27_v277-278",
       "pada": null,
       "verse_start": 277,
-      "verse_end": 277,
-      "verse_label": "277",
-      "section": "Class of cooked food preparations",
-      "sanskrit": "(नानाद्रव्यैः समायुक्तः पक्वामक्लिन्नभर्जितैः। विमर्दको गुरुर्हृद्यो वृष्यो बलवतां हितः)॥२७७॥",
-      "transliteration": "(nānādravyaiḥ samāyuktaḥ pakvāmaklinnabharjitaiḥ। vimardakō gururhr̥dyō vr̥ṣyō balavatāṁ hitaḥ)॥277॥",
-      "transliteration_generated": true,
-      "english": "Vimardaka (Cassia tora) prepared with ripe, unripe, softened and roasted substances is heavy, cordial, aphrodisiac and well-suited to physically strong individuals.",
-      "english_source": "carakaonline",
-      "english_alt": "Vimardaka prepared with ripe, unripe, softened and roasted substances is heavy, cordial aphrodisiac and well-suited to strong men.",
-      "english_alt_source": "wisdomlib",
-      "sanskrit_source": "niimh",
-      "source_labels": {
-        "carakaonline": [
-          "277"
-        ],
-        "wisdomlib": [
-          "277"
-        ],
-        "niimh": [
-          "277"
-        ]
-      },
-      "wisdomlib_pages": [
-        "k"
-      ],
-      "alignment": "ok",
-      "alignment_score": 0.87,
-      "notes": [
-        {
-          "source": "niimh",
-          "label": "277",
-          "note": "Sanskrit from niimh, checked against [276, 278]"
-        }
-      ],
-      "word_count": 21
-    },
-    {
-      "passage_id": "sutrasthana_ch27_v278-278",
-      "pada": null,
-      "verse_start": 278,
       "verse_end": 278,
-      "verse_label": "278",
+      "verse_label": "277-278",
       "section": "Class of cooked food preparations",
       "sanskrit": "(नानाद्रव्यैः समायुक्तःपक्वामक्लिन्नभर्जितैः।\nविमर्दकोगुरुर्हृद्योवृष्योबलवतांहितः॥२७७॥)\nरसालाबृंहणीवृष्यास्निग्धाबल्यारुचिप्रदा।\nस्नेहनंतर्पणंहृद्यंवातघ्नंसगुडंदधि॥२७८॥",
-      "transliteration": "rasālā br̥ṁhaṇī vr̥ṣyā snigdhā balyā rucipradā।\nsnēhanaṁ tarpaṇaṁ hr̥dyaṁ vātaghnaṁ saguḍaṁ dadhi॥278॥",
-      "transliteration_generated": false,
-      "english": "The preparation called rasala (curds or puddings mixed sugar and spices) is nourishing, aphrodisiac, unctuous, strengthening and an appetizer. Curds taken with guda enhances unctuousness, is nourishing, cordial and is effective in treating vata.",
+      "transliteration": "(nānādravyaiḥ samāyuktaḥpakvāmaklinnabharjitaiḥ।\nvimardakōgururhr̥dyōvr̥ṣyōbalavatāṁhitaḥ॥277॥)\nrasālābr̥ṁhaṇīvr̥ṣyāsnigdhābalyārucipradā।\nsnēhanaṁtarpaṇaṁhr̥dyaṁvātaghnaṁsaguḍaṁdadhi॥278॥",
+      "transliteration_generated": true,
+      "english": "Vimardaka (Cassia tora) prepared with ripe, unripe, softened and roasted substances is heavy, cordial, aphrodisiac and well-suited to physically strong individuals.\n\nThe preparation called rasala (curds or puddings mixed sugar and spices) is nourishing, aphrodisiac, unctuous, strengthening and an appetizer. Curds taken with guda enhances unctuousness, is nourishing, cordial and is effective in treating vata.",
       "english_source": "carakaonline",
-      "english_alt": "The preparation called Rasala [rasālā] is roborant, aphrodisiac, unctuous, strengthening and an appetizer, Curds taken with gur increases the unctuous element, is nourishing, cordial and curative of Vata.",
+      "english_alt": "Vimardaka prepared with ripe, unripe, softened and roasted substances is heavy, cordial aphrodisiac and well-suited to strong men.\n\nThe preparation called Rasala [rasālā] is roborant, aphrodisiac, unctuous, strengthening and an appetizer, Curds taken with gur increases the unctuous element, is nourishing, cordial and curative of Vata.",
       "english_alt_source": "wisdomlib",
       "sanskrit_source": "carakaonline",
       "source_labels": {
         "carakaonline": [
-          "278"
+          "277",
+          "277-278"
         ],
         "wisdomlib": [
+          "277",
           "278"
         ]
       },
@@ -6780,9 +6742,15 @@
         "k"
       ],
       "alignment": "ok",
-      "alignment_score": 0.65,
-      "notes": [],
-      "word_count": 34
+      "alignment_score": 0.74,
+      "notes": [
+        {
+          "source": "carakaonline",
+          "label": "277-278",
+          "note": "range set by the verse numbers printed in its Sanskrit"
+        }
+      ],
+      "word_count": 55
     },
     {
       "passage_id": "sutrasthana_ch27_v279-280",
@@ -8886,15 +8854,15 @@
   ],
   "realigned": [],
   "merge_stats": {
-    "passages": 277,
+    "passages": 276,
     "verses": 352,
-    "both_english": 277,
+    "both_english": 276,
     "carakaonline_english_only": 0,
     "wisdomlib_english_only": 0,
     "no_english": 0,
     "no_sanskrit": 0,
-    "sanskrit_gap_filled": 2,
-    "alignment_checked": 271,
+    "sanskrit_gap_filled": 1,
+    "alignment_checked": 270,
     "alignment_doubtful": 0,
     "realigned": 0,
     "agreement_score": 1.0,

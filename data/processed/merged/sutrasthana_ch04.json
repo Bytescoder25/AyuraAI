@@ -21,7 +21,7 @@
     "niimh": null,
     "manual": false
   },
-  "source_version": "f57bc15+dirty",
+  "source_version": "b994179+dirty",
   "passages": [
     {
       "passage_id": "sutrasthana_ch04_v001-002",
@@ -464,8 +464,8 @@
       "verse_label": "19",
       "section": "Group X: Five subgroups of medicines",
       "sanskrit": "इति पञ्चकषायशतान्यभिसमस्य पञ्चाशन्महाकषाया महतां च कषायाणां लक्षणोदाहरणार्थं व्याख्याता भवन्ति॥१९॥",
-      "transliteration": "iti pañcakaṣāyaśatānyabhisamasya pañcāśanmahākaṣāyā\nmahatāṁ ca kaṣāyāṇāṁ lakṣaṇōdāharaṇārthaṁ vyākhyātā",
-      "transliteration_generated": false,
+      "transliteration": "iti pañcakaṣāyaśatānyabhisamasya pañcāśanmahākaṣāyā mahatāṁ ca kaṣāyāṇāṁ lakṣaṇōdāharaṇārthaṁ vyākhyātā bhavanti॥19॥",
+      "transliteration_generated": true,
       "english": "Thus five hundred medicines grouped in fifty classes have been mentioned alongwith definition and examples.",
       "english_source": "carakaonline",
       "english_alt": "This is the exposition of the five hundred decoctives classified into fifty principal groups of decoctives with a view to illustrate their actions.",
@@ -522,8 +522,8 @@
       "verse_label": "21",
       "section": "Limitations and guidelines for description in Samhita",
       "sanskrit": "एवंवादिनं भगवन्तमात्रेयमग्निवेश उवाच- नैतानि भगवन्!\nपञ्च कषायशतानि पूर्यन्ते, तानि तानि ह्येवाङ्गान्युपप्लवन्ते तेषु तेषु महाकषायेष्विति॥२१॥",
-      "transliteration": "ēvaṁvādinaṁ bhagavantamātrēyamagnivēśa\nuvāca- naitāni bhagavan! pañca kaṣāyaśatāni pūryantē,",
-      "transliteration_generated": false,
+      "transliteration": "ēvaṁvādinaṁ bhagavantamātrēyamagnivēśa uvāca- naitāni bhagavan!\npañca kaṣāyaśatāni pūryantē, tāni tāni hyēvāṅgānyupaplavantē tēṣu tēṣu mahākaṣāyēṣviti॥21॥",
+      "transliteration_generated": true,
       "english": "While Lord Atreya was saying thus, Agnivesha, inquired, \"Sir, the number five hundred does not match with regards to medicines (or medicinal herbs) because the same constituents are repeated in these classes of medicines.\"",
       "english_source": "carakaonline",
       "english_alt": "To the worshipful Atreya who had thus spoken, Agnivesha said \"O Lord! these five hundred decoctives do not comprise five-hundred drugs, because some common constituent decoctives keep recurring in these principal groups.",
