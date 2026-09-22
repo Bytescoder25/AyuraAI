@@ -11,7 +11,7 @@ See [project-plan.md](project-plan.md) for the full ten-phase plan and
 | Phase | Scope | State |
 |-------|-------------------------------|-------------|
 | 1 | Data collection (scraping) | complete |
-| 2 | Processing & chunking | not started |
+| 2 | Processing & chunking | merge + chunking done; tagging next |
 | 3 | Embedding & database | not started |
 | 4 | RAG backend (FastAPI) | not started |
 | 5 | Multilingual support | not started |
@@ -86,6 +86,15 @@ rebuild from the cache without touching the site:
 ```bash
 ../.venv/bin/scrapy crawl carakaonline -s HTTPCACHE_ENABLED=1 \
     -s HTTPCACHE_IGNORE_MISSING=1 -s DOWNLOAD_DELAY=0 -s AUTOTHROTTLE_ENABLED=0
+```
+
+## Phase 2 — Processing
+
+See [phase-2-plan.md](phase-2-plan.md).
+
+```bash
+.venv/bin/python processing/merge.py   # 120 merged chapters -> data/processed/merged/
+.venv/bin/python processing/chunk.py   # verse + commentary chunks, linked -> data/processed/chunks/
 ```
 
 Tests: `.venv/bin/python -m pytest tests`.

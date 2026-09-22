@@ -97,65 +97,93 @@ Merged file (`data/processed/merged/<sthana>_chNN.json`):
 
 `passage_id` = `{sthana}_ch{NN}[_p{pada}]_v{start:03d}-{end:03d}`.
 
-## 3. Step 3: Chunk (`processing/chunk.py`)
+## 3. Step 3: Chunk (`processing/chunk.py`), verse chunks and commentary chunks, linked
 
-The project plan fixes 4 verses per chunk. Verse lengths here vary from about 10 to
-2,000 words, so this plan packs **passages by word count** and **breaks at
-section headings**.
+Measured on the merged data (2026-09-22). There are 4,575 verse passages, with a
+median of 49 English words (90% ≤ 169, 46 over 450, 2,690 under 60), and 1,697
+commentary pieces, with a median of 130 words (174 over 450, 395 under 60).
+CarakaOnline's section headings are very fine-grained: 3,034 heading changes
+in 4,575 passages. So a heading ends a chunk only once the chunk is big enough.
 
-| Setting | Value | Why |
+### 3a. Verse chunks (`chunk_type: "verse"`)
+
+| Rule | Value | Why |
 |---|---|---|
-| Unit | passage (never split, unless it is too long) | keeps each Sanskrit block whole with its translation |
-| Target size | **150–350 words** of primary English | the plan's "~200–400" |
-| Hard maximum | 450 words of primary English | so that both translations together stay well under the embedding limit |
-| Minimum | 60 words; smaller chunks merge with a neighbour in the same section | no fragment chunks |
-| Boundaries | a new `section` heading starts a new chunk once the current one is ≥ 60 words; never across chapters or quarters | topics follow the book's own headings |
-| Overlap | 1 passage, **only when one section runs over several chunks** | keeps context without near-duplicate hits across topics |
-| Passages > 450 words (~26) | split at sentence ends into parts `k/n`; each part keeps the full verse range and Sanskrit | there is no per-verse English to split by |
+| Unit | a merged passage, never split unless it is over 450 words | keeps Sanskrit and its translations together |
+| Packing | consecutive passages of one chapter (and one quarter in Chikitsasthana 1–2) | a chunk never crosses a chapter or quarter |
+| Break | once the chunk has **≥ 150** words, at the next heading change; always before it would pass **350** | simulated: about 1,650 chunks, median 207 words |
+| Hard maximum | 450 words (primary English) | both translations stay well under the embedding limit |
+| Tiny tail | a last chunk under 60 words joins the one before it | no fragment chunks |
+| Overlap | when a chunk breaks for size **inside one heading**, the next one repeats its last passage, if that passage is ≤ 120 words | context across the break, without duplicating long text |
+| Long passage (> 450) | split at sentence ends into parts `k/n`. The WisdomLib English is cut in the same proportion. Each part keeps the full verse range and Sanskrit | 46 passages |
 
-**Text that gets embedded** (`embedding_text`):
+`embedding_text`: `Charaka Samhita, <Sthana>, Chapter N: <title> — Verses a-b` +
+`Section: <headings>` + the CarakaOnline English + `Alternative translation:` + the WisdomLib English.
 
-```
-Charaka Samhita, Sutrasthana, Chapter 1: Longevity — Verses 1-4
-Section: <section heading>
+### 3b. Commentary chunks (`chunk_type: "commentary"`)
 
-<CarakaOnline English>
+| Rule | Value |
+|---|---|
+| Unit | a commentary piece (one sub-topic, with its heading path) |
+| Packing | consecutive pieces of the **same section kind** (Introduction / Tattva / Vidhi / research) until ≥ 150 words, never past 350. Different kinds never mix |
+| Long piece (> 450) | split at its own lines (paragraphs, list items), then at sentences |
+| Label | `commentary_source: "carakaonline_modern"` on every chunk. Chakrapani will later have his own source name and his own chunks |
 
-Alternative translation: <WisdomLib English>
-```
+`embedding_text`: `Charaka Samhita, <Sthana>, Chapter N: <title> — Commentary
+(<section>, CarakaSamhitaOnline)` + `Topic: <headings>` + `Explains verses: …` + text.
 
-Sanskrit is **stored but not embedded**. Queries will be in English or be translated to English
-(Phase 5), and Devanagari adds noise to the embedding vector.
+### 3c. Linking verse ↔ commentary (the grouping)
 
-Chunk record (`data/processed/chunks/all_chunks.json`). The fields match the `chunks` table in plan §5.2:
+Every link records **how** it was made:
 
-```json
-{
-  "chunk_id": "sutrasthana_ch01_v001-004",
-  "sthana": "Sutrasthana", "sthana_number": 1, "chapter_number": 1, "pada": null,
-  "chapter_title": "Longevity",
-  "section": "...",
-  "verse_range": "1-4", "verse_start": 1, "verse_end": 4,
-  "citation": "Charaka Samhita, Sutrasthana 1.1-4",
-  "passage_ids": ["sutrasthana_ch01_v001-002", "sutrasthana_ch01_v003-004"],
-  "embedding_text": "...",
-  "english_text": "...", "english_alt_text": "...",
-  "sanskrit_text": "...", "transliteration": "...",
-  "commentary": null,
-  "topic_tags": [],
-  "source": "charaka_samhita", "source_version": "<git commit of data/raw>",
-  "source_urls": ["..."],
-  "word_count": 280, "embedding_tokens_est": 520,
-  "language": "english"
-}
-```
+1. **`explicit`**: the commentary names the verse (`[9-13]`, `[verse 14]`, or
+   `Cha.Sa. Sutra Sthana 13/9`, all already verified in Phase 1). This links to
+   every verse chunk holding one of those verses.
+2. **`cites`**: a citation of **another** chapter (`Cha.Sa. Sutra Sthana 20/8`).
+   It resolves to that chapter's verse chunk and is stored apart from
+   "explains". Citations that don't resolve (the commentary's own mistakes) are dropped.
+3. **`topic`**: 85% of the commentary names no verse. Each commentary chunk is
+   compared by distinctive-word similarity with the verse chunks of **its own
+   chapter**. The best match becomes a link only if its score passes a
+   threshold and clearly beats the second best. The threshold is **measured,
+   not guessed**: the explicit links are the answer key, and it is set where
+   topic links agree with them at least 80% of the time. The measured
+   precision goes in the report.
 
-For quarter chapters, `chunk_id` gets `_p{pada}` and the citation reads
-`Chikitsasthana 1.2.15-18`, meaning chapter 1, quarter 2, verses 15–18. This is the standard form
-for citing the Charaka Samhita.
+Links go both ways. A commentary chunk has `explains_chunk_ids` and `cites_chunk_ids`; a verse
+chunk has `commentary_chunk_ids`. Each carries its link type, so retrieval can
+trust `explicit` more than `topic`. In Chikitsasthana 1–2 a bare `[12]` could be
+any of four quarters, so there it is not used as an explicit link (none occur).
 
-**Expected size:** about 1,600–2,200 chunks (the plan estimated 2,000–3,000), and about 1.2M embedding
-tokens, which costs **about $0.16** with text-embedding-3-large in Phase 3.
+### 3d. Checks (in `chunk.py`, failing loudly)
+
+- Every merged passage is in at least one verse chunk. Every commentary piece
+  is in at least one commentary chunk, and **no text is lost**: the chunk
+  English letters equal the source letters, apart from the known overlap.
+- No chunk crosses a chapter or quarter. Sizes are within the bounds (parts of
+  long passages excepted).
+- `chunk_id` values are unique, and every link points to an existing chunk.
+- The `embedding_text` estimate stays under 8,000 tokens.
+
+Output: `data/processed/chunks/all_chunks.json` and
+`data/processed/reports/chunk_stats.json` (counts, sizes, links by type, topic-link precision).
+
+### 3e. Status (2026-09-22): done
+
+`python processing/chunk.py` gives **3,136 chunks**, and every check passes:
+
+| | Result |
+|---|---|
+| Verse chunks | 1,648. Median 213 words (10% ≤ 153, 90% ≤ 337). Parts of long passages end at a line or sentence end; 109 chunks repeat a short passage across a break |
+| Commentary chunks | 1,488: Introduction, Tattva, Vidhi and research, never mixed. Median 253 words. 18 are under 60 words because they are whole, short sections; they are kept |
+| Meaning kept together | A chunk never ends on something that announces what follows ("replied as follows.", "explained to you:", a label line such as "Gudagata vata:"), and never starts with a continuation ("And we see…", "Moreover…"). The hard limit still applies (`ANNOUNCES_RE`, `CONTINUES_RE`). Checked: 0 boundaries cut a thought. The only chunk ending in ":" is the last verse of Kalpasthana 7 ("Colophon:") |
+| No verse split | every passage is in a chunk; a passage is in two chunks only when it is a long one cut into parts (46) or a short one repeated on purpose (109); no verse number is in two passages |
+| Commentary → verse links | 537 explicit and 355 topic; 631 commentary chunks are linked to verse chunks, and 540 verse chunks have commentary. The rest are linked at chapter level only and can still be found by search. **No link is a guess**: topic links need 90% measured precision (thresholds score ≥ 0.21, lead ≥ 0.08, measured on 276 explicit links) |
+| Cross-chapter citations | commentary chunks citing other chapters' verse chunks (`cites`) |
+| Embedding size | about 1.69M tokens, at most about 1,700 in one chunk (limit 8,000). About $0.22 with text-embedding-3-large |
+| No text lost | verse English letters equal the passages plus the repeated overlaps; commentary letters equal the pieces |
+
+Tests: `tests/test_chunk.py`.
 
 ## 4. Step 4: Topic tags (`processing/tag_topics.py`)
 
