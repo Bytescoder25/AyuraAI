@@ -185,28 +185,83 @@ Output: `data/processed/chunks/all_chunks.json` and
 
 Tests: `tests/test_chunk.py`.
 
-## 4. Step 4: Topic tags (`processing/tag_topics.py`)
+## 4. Step 4: Topic tags (`processing/vocab.py`, `processing/tag_topics.py`)
 
-Two layers. The free one always runs. The LLM one is optional.
+### 4a. What the data gives us (measured 2026-09-28)
 
-1. **Dictionary tags (free, no API key).** A curated vocabulary is matched in the
-   English and section text, including spelling variants:
-   - doshas: vata, pitta, kapha
-   - dhatus
-   - agni, ojas, srotas, prakriti
-   - rasas
-   - disease names (jvara/fever, kushtha/skin disease, …)
-   - treatments (panchakarma, rasayana, vajikarana, …)
-   - the main herbs
+CarakaOnline's translation glosses its Sanskrit: "jwara (fever)", "pippali
+(Piper longum)". Over the 3,136 chunks there are **13,721 such term–meaning
+pairs**, so the vocabulary is **built from our own text**, not typed from memory.
 
-   The list is stored in `processing/vocab.json` so it can be edited.
-2. **GPT-4o-mini tags (plan §4.4).** These use the Batch API at a 50% discount, costing
-   **under $0.50** for all chunks. The model must pick from the same vocabulary
-   plus free tags, and the output is validated as a JSON array of 3–8 lowercase
-   tags. Results are cached per `chunk_id` and text hash, so a re-run costs nothing.
-   This layer runs only when `OPENAI_API_KEY` is set.
+- **1,010 terms are glossed with a Latin plant name** → they are herbs, found automatically.
+- 771 terms are glossed in 5 or more chunks; 315 in 10 or more.
+- A 200-term vocabulary appears in **99%** of chunks, a 400-term one in 100%.
+- But one chunk can name 30 herbs, so matching every term gives noisy tags.
 
-`topic_tags` is the union of the two layers, and the report counts how often each tag is used.
+### 4b. Two fields, because they answer different questions
+
+| Field | Made by | What it holds | Use |
+|---|---|---|---|
+| `mentions` | dictionary matching (free, deterministic) | **every** vocabulary term the chunk names, by category: dosha, taste, disease, therapy, body, herb, concept | filters ("show chunks naming haritaki"), analytics, an audit trail |
+| `topic_tags` | GPT-4o-mini | the **3-8 main topics** of the chunk, from the controlled list (plus at most 2 new ones) | browsing, showing a chunk's subject, boosting search |
+
+Both are **kept out of `embedding_text`** and stored as their own fields, so they
+can be added, corrected or re-generated **without re-embedding**.
+
+### 4c. Building the vocabulary (`processing/vocab.py` → `processing/vocab.json`)
+
+1. Harvest every "term (gloss)" pair from the merged text and the commentary.
+2. Categorise: a Latin plant gloss ⇒ **herb**; a term in the curated seed list ⇒
+   its category (dosha, taste, dhatu, mala, srotas, agni, therapy, disease,
+   body, concept, life stage, diet); anything else stays a **candidate** for review.
+3. Keep a term when it is in the seed list, or is a herb, or is glossed in at
+   least 5 chunks. English words that slip in ("body", "factors") are dropped by
+   a stop list.
+4. Each entry: canonical Sanskrit tag, English meaning, category, spelling
+   variants (jwara / jvara, shwasa / svasa), and how many chunks name it.
+5. `vocab.json` is committed and editable by hand; re-running never overwrites a
+   hand-made change (a `reviewed` flag).
+
+### 4d. Dictionary tagging
+
+Match every vocabulary entry (canonical form, variants, English meaning) in the
+chunk's English, its alternative translation and its headings. Store them in
+`mentions` by category, with the chapter title's disease or subject added as a
+chapter-level tag. This is exact, repeatable and free.
+
+### 4e. LLM tagging (GPT-4o-mini, `OPENAI_API_KEY` from `.env`)
+
+For each chunk: the header, the text (up to 400 words) and the allowed tag list;
+it returns a JSON array of 3-8 tags, preferring the list, with at most 2 new
+lowercase tags allowed. Answers are validated (lowercase, length, known or new),
+cached by model and text hash (so a re-run is free), and the run is resumable.
+Cost estimate: about 1.9M input tokens ⇒ **about $0.35** (about half that through
+the Batch API). A sample of 30 chunks is run first, with its cost and quality
+shown, before the full run.
+
+Report: `data/processed/reports/topic_tags_summary.json` — tag frequencies, how
+many chunks got tags, new tags the model proposed (for review), and the cost.
+
+### 4f. Status (2026-09-28): done
+
+`python processing/vocab.py` then `python processing/tag_topics.py --llm`.
+
+| | Result |
+|---|---|
+| Vocabulary | **1,230 entries**, 1,046 used for tagging: 711 herbs, 61 diseases (plus the ones the model showed were missing: sthaulya, gridhrasi, kshatakshina, pradara, karshya), 60+ concepts, 56 therapies, and doshas, tastes, dhatus, srotas, agni, body, diet, seasons. **184 candidates** await a human decision |
+| `mentions` | median **10** per chunk (90% ≤ 28, max 116). By category: concept 2,113 chunks, disease 2,040, dosha 1,859, therapy 1,793, herb 1,320, quality 1,081, body 960, dhatu 874, diet 860, taste 714, agni 531, mala 292, season 228, srotas 114. 51 chunks name no known term (philosophy, ethics) |
+| `topic_tags` | **3,134 of 3,136** chunks, 3 to 8 each (most have 5). 1,768 distinct tags. Most common: vata 739, dosha 613, kapha 533, pitta 455, agni 285, basti 273, jwara 260 |
+| Cost | **$0.22** in total for 3,136 chunks with GPT-4o-mini |
+| Where they live | `mentions` and `topic_tags` on each chunk, **not** in `embedding_text`: they can be regenerated at any time without re-embedding |
+
+Learned while running it:
+- The API answers **429 Too Many Requests** when asked too fast. The run now waits
+  (honouring `retry-after`, then 4s, 8s, 16s…), uses 4 parallel requests, saves the
+  cache every 100 answers and keeps what it has if it stops. A re-run resumes free.
+- The model's own suggestions were the best guide to what the vocabulary lacked.
+  Its English proposals are folded into our terms by `ALIASES` ("purgation" →
+  virechana, "obesity" → sthaulya), and diacritics are folded too ("kuṣṭha" → kushtha).
+  A new alias takes effect on a plain re-run, without asking the model again.
 
 ## 5. Step 5: Validate (`processing/validate.py`)
 

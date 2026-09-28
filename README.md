@@ -11,7 +11,7 @@ See [project-plan.md](project-plan.md) for the full ten-phase plan and
 | Phase | Scope | State |
 |-------|-------------------------------|-------------|
 | 1 | Data collection (scraping) | complete |
-| 2 | Processing & chunking | merge + chunking done (explicit links only); tags pending |
+| 2 | Processing & chunking | complete: merge, chunking, tags |
 | 3 | Embedding & database | not started |
 | 4 | RAG backend (FastAPI) | not started |
 | 5 | Multilingual support | not started |
@@ -95,6 +95,8 @@ See [phase-2-plan.md](phase-2-plan.md).
 ```bash
 .venv/bin/python processing/merge.py   # 120 merged chapters -> data/processed/merged/
 .venv/bin/python processing/chunk.py   # verse + commentary chunks, linked -> data/processed/chunks/
+.venv/bin/python processing/vocab.py       # Ayurveda vocabulary from the text -> processing/vocab.json
+.venv/bin/python processing/tag_topics.py --llm   # mentions (free) + main topics (GPT-4o-mini, ~$0.22)
 ```
 
 Tests: `.venv/bin/python -m pytest tests`.
