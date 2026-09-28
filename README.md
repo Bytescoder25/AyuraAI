@@ -8,12 +8,15 @@ exists today; the code is the detail, these are the map.
 
 | Read this | For |
 |---|---|
+| [data-level.md](data-level.md) | **The state of the data in percentages** — data, chunk and tag level, what is missing, and the verdict on going to production |
 | [data-scrape.md](data-scrape.md) | **Phase 1 data**: the three sources, every field of `data/raw/`, every website problem and how it was handled, the checks and the numbers |
 | [processed-data.md](processed-data.md) | **Phase 2 data**: `data/processed/` — merged chapters, the 3,136 chunks, the verse ↔ commentary links, the tags, the checks, what is still open |
 | [phase-2-plan.md](phase-2-plan.md) | Phase 2 plan, decisions and status, including the pending tasks |
 | [commentary-plan.md](commentary-plan.md) | How the commentary is collected, and how Chakrapani will be added later as a separate voice |
 | [project-plan.md](project-plan.md) | The original ten-phase plan (Phases 3-9 are still as planned) |
 | [decisions.md](decisions.md) | The locked-in stack: OpenAI embeddings, pgvector, FastAPI, Next.js, Hetzner |
+| [TODO.md](TODO.md) | Improvements for after launch: topic links, Chakrapani's commentary, an expert check of the translations |
+| [processing/vocab_candidates.md](processing/vocab_candidates.md) | 184 vocabulary terms waiting for a yes/no, with a suggestion for each |
 
 ## What exists today, in one table
 

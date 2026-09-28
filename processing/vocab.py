@@ -18,6 +18,9 @@ CarakaSamhitaOnline glosses its Sanskrit as it goes — "jwara (fever)", "pippal
 * Any other term glossed in at least ``MIN_CHUNKS`` chunks is kept as a
   ``candidate`` for a human to categorise or delete.
 
+``vocab_review.json`` holds the decisions made on candidates — a category, or
+``delete`` — and is applied on every rebuild, so a decision is never lost.
+
 Each entry keeps its English meaning, spelling variants (jwara / jvara / jwar),
 how many chunks name it, and ``reviewed``. A hand-edited entry is never
 overwritten by a later run: set ``reviewed: true`` and it is kept as it is.
@@ -37,6 +40,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 CHUNKS = ROOT / "data" / "processed" / "chunks" / "all_chunks.json"
 VOCAB = Path(__file__).resolve().parent / "vocab.json"
+REVIEW = Path(__file__).resolve().parent / "vocab_review.json"  # human decisions on candidates
 
 MIN_CHUNKS = 5  # a term glossed in fewer chunks is not kept as a candidate
 ENGLISH_WORDS = Path("/usr/share/dict/words")  # used when present; see skipped_english
@@ -295,6 +299,15 @@ def build(chunks: list[dict], previous: dict) -> dict:
                              "variants": variants(term), "chunks": chunk_count[term],
                              "from": "glossed often", "reviewed": False}
     entries.update(kept)  # never overwrite a hand-reviewed entry
+
+    # Decisions made on candidates (processing/vocab_review.json).
+    decisions = json.loads(REVIEW.read_text(encoding="utf-8"))["terms"] if REVIEW.exists() else {}
+    for tag, decision in decisions.items():
+        if decision == "delete":
+            entries.pop(tag, None)
+        elif tag in entries:
+            fix = decision if isinstance(decision, dict) else {"category": decision}
+            entries[tag] = {**entries[tag], **fix, "from": "reviewed", "reviewed": True}
 
     # One entry per term, with its other spellings as variants.
     merged: dict[str, dict] = {}

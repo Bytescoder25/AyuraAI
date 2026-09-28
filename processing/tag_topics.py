@@ -75,6 +75,7 @@ RETRIES = 6
 BACKOFF = 4           # seconds, doubling: the API answers 429 when asked too fast
 
 # An English meaning too general to match on: "oil", "water", "food" would tag everything.
+COMMON_SURFACE = 0.15   # an English meaning found in more chunks than this is not searched for
 TOO_GENERAL = {
     "oil", "water", "milk", "food", "time", "season", "action", "disease", "measure", "site",
     "body", "quality", "taste", "strength", "medicine", "substance", "sign", "cause", "stage",
@@ -132,17 +133,46 @@ def surfaces(entry: dict) -> list[str]:
     return sorted({f for f in forms if len(f) > 3})
 
 
-def matcher(vocab: dict):
-    """One regular expression per entry; entries still to review are not used."""
+def matcher(vocab: dict, chunks: list[dict] | None = None):
+    """One regular expression per entry; entries still to review are not used.
+
+    An English meaning is only searched for when it is distinctive in this text.
+    Some meanings come from a rough gloss ("graha" glossed as "diseases",
+    "pana" as "administration") and would otherwise tag most of the book, so a
+    meaning found in more than COMMON_SURFACE of the chunks is dropped. The
+    Sanskrit forms are always searched for.
+    """
     usable = [e for e in vocab["entries"] if e["category"] != "candidate"]
-    return [(e, re.compile(r"\b(?:%s)\b" % "|".join(re.escape(f) for f in surfaces(e)), re.I))
-            for e in usable if surfaces(e)]
+    texts = [searchable(c).lower() for c in (chunks or [])]
+    limit = COMMON_SURFACE * len(texts)
+
+    def wanted(entry):
+        forms = surfaces(entry)
+        english = [f for f in forms if " " in f or f == (entry["english"] or "").lower().strip()]
+        if texts:
+            for form in english:
+                pattern = re.compile(r"\b%s\b" % re.escape(form))
+                if sum(1 for t in texts if pattern.search(t)) > limit:
+                    forms.remove(form)
+        return forms
+
+    out = []
+    for entry in usable:
+        forms = wanted(entry)
+        if forms:
+            out.append((entry, re.compile(r"\b(?:%s)\b" % "|".join(re.escape(f) for f in forms), re.I)))
+    return out
+
+
+def searchable(chunk: dict) -> str:
+    """Everything a term may be found in — the same fields for counting and matching."""
+    return " ".join(filter(None, [
+        chunk.get("english_text"), chunk.get("english_alt_text"), chunk.get("chapter_title"),
+        " ".join(chunk.get("sections") or []), " ".join(chunk.get("headings") or [])]))
 
 
 def mentions_of(chunk: dict, entries) -> dict:
-    text = " ".join(filter(None, [
-        chunk.get("english_text"), chunk.get("english_alt_text"), chunk.get("chapter_title"),
-        " ".join(chunk.get("sections") or []), " ".join(chunk.get("headings") or [])]))
+    text = searchable(chunk)
     found = defaultdict(list)
     for entry, pattern in entries:
         if pattern.search(text):
@@ -289,7 +319,7 @@ def main() -> int:
 
     chunks = json.loads(CHUNKS.read_text(encoding="utf-8"))
     vocab = json.loads(VOCAB.read_text(encoding="utf-8"))
-    entries = matcher(vocab)
+    entries = matcher(vocab, chunks)
 
     known_tags = {e["tag"] for e in vocab["entries"]}
     for chunk in chunks:

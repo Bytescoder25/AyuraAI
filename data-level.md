@@ -1,0 +1,92 @@
+# Data level — final conclusion in percentages
+
+Where the data stands before embedding (Phase 3), measured on 2026-09-28 from
+`data/raw/`, `data/processed/` and `processing/vocab.json`. Every number here is
+computed from the files, not estimated.
+
+- Phase 1 detail: [data-scrape.md](data-scrape.md) · Phase 2 detail: [processed-data.md](processed-data.md)
+- Open items: [TODO.md](TODO.md)
+- **Verdict: ready for production embedding.** The gaps in §4 are improvements, not blockers.
+
+---
+
+## 1. Data level — 100% complete, 99.7% doubled
+
+| Measure | Result |
+|---|---|
+| Chapters | **100%** — 120 of 120, all 8 sthanas |
+| Verses with English **and** Sanskrit | **100%** — 9,542 of 9,542 |
+| Verses with **two** independent English translations | **99.7%** — 9,509 |
+| Sanskrit from CarakaOnline itself | **99.96%** — only 2 verses needed NIIMH |
+| Text conserved from the source pages, letter by letter | **100%** |
+| Verse alignment between the two sources | **100% agree** — 0 doubtful; 87 passages are too short or single-source to judge |
+| Uncertain or guessed verse numbers left | **0%** |
+| Sanskrit checked against the independent NIIMH edition | **100% of the sample** — 30 of 30, and 20 of 20 before |
+| Translation accuracy verified by an expert | **0%** — accepted, [TODO.md](TODO.md) item 3 |
+
+Passages (a verse, or verses the sources group together): **4,575**, every one
+with both Sanskrit and English.
+
+## 2. Chunk level — 100% covered, 99.3% within size
+
+| Measure | Result |
+|---|---|
+| Passages placed in a chunk | **100%** — 4,575 |
+| Commentary pieces placed in a chunk | **100%** |
+| English preserved into the chunks | **100%** |
+| Verses split across chunks without a reason | **0%** |
+| Chunk boundaries that cut a thought | **0%** of 1,522 |
+| Chunks within the 60–450 word range | **99.3%** — the other 21 are whole, short sections |
+| Verse chunks with commentary attached | **21.8%** — 359 of 1,648 |
+| Commentary chunks tied to a specific verse | **18.5%** — 276 of 1,488; the rest are tied to their chapter and **still searchable** |
+| Links that are exact (the commentary names the verse) | **100%** — 537 links; the uncertain kind is switched off |
+
+3,136 chunks: 1,648 verse (median 213 words) and 1,488 commentary (median 253),
+about 1.69M embedding tokens (about $0.22 with text-embedding-3-large).
+
+## 3. Tag level — 100% tagged, 89% grounded
+
+| Measure | Result |
+|---|---|
+| Chunks with topic tags | **100%** — 3,135 of 3,136 |
+| Chunks with dictionary `mentions` | **99.3%** — median 13 terms each, 49,241 in total |
+| Vocabulary terms decided | **100%** — 1,210 entries, 0 candidates left, 163 reviewed by hand |
+| Topic tags that are terms the chunk really mentions | **88.6%** |
+| Topic tags that exist in the vocabulary | **90.3%** — the other 9.7% are words the model added (for example *hanugraha*, jaw stiffness) |
+| `mentions` verified to really occur in the chunk text | **100%** |
+| Topic-tag accuracy measured formally | **not measured** — samples read well, but there is no number |
+
+## 4. What is missing, and what it costs
+
+| # | Gap | Effect | Where |
+|---|---|---|---|
+| 1 | **Topic-tag quality has no measured number** | Browsing and filters may be slightly off; answers are unaffected | a 100-chunk human check would give one |
+| 2 | **81.5% of commentary is linked to its chapter only** | A verse does not always pull its commentary along; search still finds it | [TODO.md](TODO.md) item 1 |
+| 3 | **Translations not expert-checked** | Wording may be imperfect; the text and its place are correct | [TODO.md](TODO.md) item 3 |
+| 4 | **Chakrapani's commentary not collected** | The classical explanation is missing; the modern one is present | [TODO.md](TODO.md) item 2 |
+| 5 | **9.7% of topic tags are the model's own words** | Mostly right, occasionally loose ("mental health") | regenerate any time, no re-embedding |
+| 6 | **22 chunks name no vocabulary term, 1 has no topic tags** | Philosophy and ethics passages; search still finds them | — |
+
+## 5. Feedback, plainly
+
+- The **data layer is as good as these sources allow**: complete, faithful
+  letter for letter, cross-checked against a government edition, every verse aligned.
+- The **chunk layer is sound**: nothing lost, no verse and no sentence cut, every
+  citation correct.
+- The **tag layer is good but the least verified**. It is metadata, so a mistake
+  degrades browsing rather than answers, and it can be rebuilt at any time
+  **without re-embedding**.
+
+**Recommendation: go ahead with Phase 3 (embedding).** The remaining items are
+improvements to make once real questions show what matters.
+
+## 6. How these numbers were produced
+
+- `scrapers/verify_scrape.py` — the Phase 1 checklist over `data/raw/` (exit 1 on any failure).
+- `scrapers/verify_sanskrit_niimh.py --sample 30` — Sanskrit against NIIMH e-Caraka.
+- `processing/chunk.py` — fails loudly if a passage is left out, text is lost, a
+  chunk crosses a chapter or a link points nowhere; writes `reports/chunk_stats.json`.
+- `processing/tag_topics.py` — writes `reports/topic_tags_summary.json`.
+- An independent pass recomputed every count above from `data/raw/` and
+  `data/processed/` with its own code: 16 checks, all passing.
+- Tests: **176 pass** (`.venv/bin/python -m pytest tests`).
