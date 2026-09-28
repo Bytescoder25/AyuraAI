@@ -40,9 +40,9 @@
     },
     "embedding_tokens": {
       "count": 1488,
-      "min": 38,
-      "p10": 237,
-      "median": 396,
+      "min": 31,
+      "p10": 234,
+      "median": 395,
       "p90": 522,
       "max": 690
     },
@@ -67,6 +67,6 @@
     "recall": 0.37,
     "enabled": false
   },
-  "embedding_tokens_total": 1689894,
+  "embedding_tokens_total": 1687527,
   "problems": []
 }

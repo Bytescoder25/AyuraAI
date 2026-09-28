@@ -5,8 +5,10 @@ the output files and every field in them, the pipeline and run order, each
 problem found in the source websites and how it was handled, the verification
 checks, the final numbers, and what is still open.
 
-It is written so that a developer or another LLM can pick up the data for
-Phase 2 (merge → chunk → tag) **without reading the scraper code**.
+It is written so that a developer or another LLM can pick up the data
+**without reading the scraper code**. For what Phase 2 then made of it — the
+merged chapters, the 3,136 chunks and their tags — see
+[processed-data.md](processed-data.md).
 
 - Project: AyuraAI, a RAG agent over the *Charaka Samhita* (see
   [project-plan.md](project-plan.md), [decisions.md](decisions.md))

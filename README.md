@@ -3,8 +3,27 @@
 A Charaka Samhita RAG agent — answers questions about Ayurveda grounded in the
 text itself, with citations down to Sthana, chapter and verse.
 
-See [project-plan.md](project-plan.md) for the full ten-phase plan and
-[decisions.md](decisions.md) for the locked-in stack.
+**Start here if you are new (human or LLM).** The documents below describe what
+exists today; the code is the detail, these are the map.
+
+| Read this | For |
+|---|---|
+| [data-scrape.md](data-scrape.md) | **Phase 1 data**: the three sources, every field of `data/raw/`, every website problem and how it was handled, the checks and the numbers |
+| [processed-data.md](processed-data.md) | **Phase 2 data**: `data/processed/` — merged chapters, the 3,136 chunks, the verse ↔ commentary links, the tags, the checks, what is still open |
+| [phase-2-plan.md](phase-2-plan.md) | Phase 2 plan, decisions and status, including the pending tasks |
+| [commentary-plan.md](commentary-plan.md) | How the commentary is collected, and how Chakrapani will be added later as a separate voice |
+| [project-plan.md](project-plan.md) | The original ten-phase plan (Phases 3-9 are still as planned) |
+| [decisions.md](decisions.md) | The locked-in stack: OpenAI embeddings, pgvector, FastAPI, Next.js, Hetzner |
+
+## What exists today, in one table
+
+| | |
+|---|---|
+| Text | all **120 chapters**, 8 sthanas, **9,542 verses**, every one with English **and** Sanskrit |
+| Sources | wisdomlib.org (English), carakasamhitaonline.com (Sanskrit + IAST + English + modern commentary), NIIMH e-Caraka (verification, and 2 verses of Sanskrit) |
+| Ready for search | **3,136 chunks** (1,648 verse, 1,488 commentary) with citations, 537 exact commentary → verse links, and tags |
+| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **176 tests pass** |
+| Not done yet | Phase 3 onwards: embedding, database, API, frontend |
 
 ## Status
 
@@ -90,13 +109,43 @@ rebuild from the cache without touching the site:
 
 ## Phase 2 — Processing
 
-See [phase-2-plan.md](phase-2-plan.md).
+Plan and decisions: [phase-2-plan.md](phase-2-plan.md). What it produced:
+[processed-data.md](processed-data.md).
 
 ```bash
-.venv/bin/python processing/merge.py   # 120 merged chapters -> data/processed/merged/
-.venv/bin/python processing/chunk.py   # verse + commentary chunks, linked -> data/processed/chunks/
+.venv/bin/python processing/merge.py       # 120 merged chapters -> data/processed/merged/
+.venv/bin/python processing/chunk.py       # verse + commentary chunks, linked -> data/processed/chunks/
 .venv/bin/python processing/vocab.py       # Ayurveda vocabulary from the text -> processing/vocab.json
-.venv/bin/python processing/tag_topics.py --llm   # mentions (free) + main topics (GPT-4o-mini, ~$0.22)
+.venv/bin/python processing/tag_topics.py --llm   # mentions (free) + main topics (GPT-4o-mini, ~$0.29 so far)
 ```
 
-Tests: `.venv/bin/python -m pytest tests`.
+Run them in that order; each reads what the one before wrote. `chunk.py` keeps
+the tags of unchanged chunks, and `tag_topics.py` caches every answer, so
+re-running costs nothing unless the text or the vocabulary changed.
+`--llm` needs `OPENAI_API_KEY` in `.env` (git-ignored).
+
+## Where the data lives
+
+```
+data/raw/            Phase 1, source-faithful — see data-scrape.md
+  wisdomlib/         120 files, English
+  carakaonline/      120 files, Sanskrit + IAST + English
+  carakaonline_commentary/  120 files, modern English commentary
+  niimh/             2 files, Sanskrit filling gaps
+  manual/            Sanskrit supplied by hand (empty today)
+data/reports/        Phase 1 verification reports
+data/manual_review/  manual_fixes.json — human decisions, re-applied after every crawl
+data/processed/      Phase 2 — see processed-data.md
+  merged/            120 chapters, sources joined verse by verse
+  chunks/            all_chunks.json — 3,136 chunks for embedding
+  reports/           merge, chunk and tag reports
+processing/          Phase 2 code and vocab.json
+scrapers/            Phase 1 code
+tests/               176 tests
+```
+
+## Tests
+
+`.venv/bin/python -m pytest tests` — 176 tests covering both phases: verse-number
+parsing, the page layouts of both sites, commentary extraction, merging,
+chunking, links and tagging.

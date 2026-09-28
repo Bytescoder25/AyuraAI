@@ -342,7 +342,9 @@ def commentary_chunks(record: dict, chapter: dict) -> list[dict]:
             kind = group[0]["section"]
             text = "\n\n".join(u["text"] for u in group)
             headings = _unique(u["heading"] for u in group)
-            topics = [h.split(" › ", 1)[1] if " › " in h else h for h in headings]
+            # The sub-topic, or nothing when the piece sits directly under the section
+            # (then the citation names the section alone).
+            topics = [h.split(" › ", 1)[1] for h in headings if " › " in h]
             refs = []
             for unit in group:
                 refs.extend(_refs_in(unit))
@@ -350,7 +352,7 @@ def commentary_chunks(record: dict, chapter: dict) -> list[dict]:
             explains = ", ".join(verse_label(r["start"], r["end"]) for r in refs)
             header = (f"Charaka Samhita, {chapter['sthana']}, Chapter {chapter['chapter_number']}: {title}"
                       f" — Commentary ({SECTION_NAMES.get(kind, kind)}, CarakaSamhitaOnline)")
-            embedding = "\n".join([header, f"Topic: {'; '.join(topics)}"]
+            embedding = "\n".join([header] + ([f"Topic: {'; '.join(topics)}"] if topics else [])
                                   + ([f"Explains verses: {explains}"] if explains else []) + ["", text])
             chunks.append({
                 "chunk_id": f"{chapter['chapter_slug']}_com_{kind}_{len(chunks) + 1:03d}",
@@ -365,7 +367,8 @@ def commentary_chunks(record: dict, chapter: dict) -> list[dict]:
                 "section": kind,
                 "headings": headings,
                 "citation": (f"CarakaSamhitaOnline commentary, {chapter['sthana']} {chapter['chapter_number']}"
-                             f" — {SECTION_NAMES.get(kind, kind)}: {'; '.join(topics)}"),
+                             f" — {SECTION_NAMES.get(kind, kind)}"
+                             + (f": {'; '.join(topics)}" if topics else "")),
                 "piece_orders": _unique(u["piece"]["order"] for u in group),
                 "part": ({"index": group[0]["part"][0], "of": group[0]["part"][1]}
                          if len(group) == 1 and group[0]["part"] else None),
@@ -511,6 +514,23 @@ def link_back(chunks: list[dict]) -> None:
 # Checks
 # ----------------------------------------------------------------------
 
+def carry_over_tags(chunks: list[dict]) -> int:
+    """Keep the tags of chunks whose text has not changed, so re-running this step
+    never throws away the work of step 4 (processing/tag_topics.py)."""
+    path = OUT / "all_chunks.json"
+    if not path.exists():
+        return 0
+    before = {c["chunk_id"]: c for c in json.loads(path.read_text(encoding="utf-8"))}
+    kept = 0
+    for chunk in chunks:
+        old = before.get(chunk["chunk_id"])
+        if old and old.get("english_text") == chunk["english_text"] and (old.get("topic_tags") or old.get("mentions")):
+            chunk["topic_tags"] = old.get("topic_tags", [])
+            chunk["mentions"] = old.get("mentions", {})
+            kept += 1
+    return kept
+
+
 def check(chunks: list[dict], chapters: list[dict], commentaries: list[dict]) -> list[str]:
     problems = []
     ids = Counter(c["chunk_id"] for c in chunks)
@@ -581,6 +601,7 @@ def main() -> int:
         link_by_topic(scored, choice)
     link_back(chunks)
 
+    carried = carry_over_tags(chunks)
     problems = check(chunks, chapters, commentaries)
 
     OUT.mkdir(parents=True, exist_ok=True)
@@ -627,6 +648,7 @@ def main() -> int:
     print(f"  topic-link thresholds {choice}")
     print(f"  verse chunks with commentary {stats['verse_chunks']['with_commentary']:,}; "
           f"embedding tokens ≈ {stats['embedding_tokens_total']:,}")
+    print(f"  tags carried over from the previous run: {carried:,}")
     print("  problems:", problems[:10] if problems else "none")
     return 1 if problems else 0
 
