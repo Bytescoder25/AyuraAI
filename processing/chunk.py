@@ -19,6 +19,15 @@ next repeats its last passage if that is short (OVERLAP_MAX).
 pieces are cut at their own lines. Every chunk carries ``commentary_source``,
 so Chakrapani's commentary can later be added as a separate voice.
 
+**Closing lines** (the colophon that ends every chapter, "Thus, in the Section on
+Therapeutics ... the third chapter ends") are not chunked: they teach nothing and
+would only pollute search. They are still part of the book, so they are written
+to ``closing_lines.json`` beside the chunks, to be stored and shown when browsing
+a chapter — but never embedded. A handful of lines sit in the same place in the
+sources yet are **not** colophons: notes that carry real instruction (Kalpasthana
+4 on gathering dhamargava fruit). Those become ``note`` chunks, embedded like any
+other text, so search can reach them.
+
 **Links** between them record how they were made:
 
 * ``explicit`` — the commentary names the verse ("[9-13]", "Cha.Sa. Sutra Sthana 13/9");
@@ -514,6 +523,85 @@ def link_back(chunks: list[dict]) -> None:
 # Checks
 # ----------------------------------------------------------------------
 
+def note_chunks(chapters: list[dict], chunks: list[dict]) -> list[dict]:
+    """The lines that end a section but teach something — an editor's note on how to
+    gather and store a drug, say. Unlike a colophon these are embedded, and they point
+    at the verse they follow."""
+    index = _verse_index(chunks)
+    notes = []
+    for chapter in chapters:
+        for line in chapter["closing_lines"]:
+            if line["kind"] != "note":
+                continue
+            title = chapter["chapter_title_english"] or chapter["chapter_title_english_alt"]
+            place = f"{chapter['chapter_number']}.{line['pada']}" if line["pada"] else str(chapter["chapter_number"])
+            label = line["label"] or ""
+            numbers = [int(n) for n in re.findall(r"\d+", label)]
+            start, end = (min(numbers), max(numbers)) if numbers else (0, 0)
+            about = _unique(cid for verse in range(start, end + 1)
+                            for cid in index.get((chapter["sthana"], chapter["chapter_number"], line["pada"], verse), []))
+            text = line["english"] or line["sanskrit"]
+            header = (f"Charaka Samhita, {chapter['sthana']}, Chapter {chapter['chapter_number']}"
+                      + (f", quarter {line['pada']}" if line["pada"] else "") + f": {title} — Note"
+                      + (f" after verse {label}" if label else ""))
+            notes.append({
+                "chunk_id": f"{chapter['chapter_slug']}_note_{len(notes) + 1:03d}",
+                "chunk_type": "note",
+                "sthana": chapter["sthana"],
+                "sthana_number": chapter["sthana_number"],
+                "chapter_number": chapter["chapter_number"],
+                "pada": line["pada"],
+                "chapter_title": title,
+                "chapter_title_sanskrit": chapter["chapter_title_sanskrit"],
+                "section": None,
+                "sections": [],
+                "verse_range": label or None,
+                "verse_start": start or None,
+                "verse_end": end or None,
+                "part": None,
+                "citation": (f"Charaka Samhita, {chapter['sthana']} {place}"
+                             + (f".{label}" if label else "") + " — note"),
+                "about_verses": about,
+                "embedding_text": "\n".join([header, "", text]),
+                "english_text": line["english"] or "",
+                "english_alt_text": None,
+                "sanskrit_text": line["sanskrit"] or None,
+                "transliteration": None,
+                "english_sources": [line["source"]] if line["english"] else [],
+                "sanskrit_sources": [line["source"]] if line["sanskrit"] else [],
+                "topic_tags": [],
+                "source": "charaka_samhita",
+                "source_version": chapter["source_version"],
+                "source_urls": _unique([chapter["sources"]["carakaonline"], chapter["sources"]["wisdomlib"]]),
+                "word_count": words(text),
+                "embedding_tokens_est": round(words("\n".join([header, text])) * TOKENS_PER_WORD),
+                "language": "english",
+            })
+    return notes
+
+
+def closing_lines(chapters: list[dict]) -> list[dict]:
+    """The colophons, for browsing and reference: stored, never embedded."""
+    rows = []
+    for chapter in chapters:
+        for line in chapter["closing_lines"]:
+            if line["kind"] == "note":
+                continue  # real content, not a closing formula: it becomes a chunk instead
+            place = f"{chapter['chapter_number']}.{line['pada']}" if line["pada"] else str(chapter["chapter_number"])
+            rows.append({
+                "closing_line_id": f"{chapter['chapter_slug']}_close_{len(rows) + 1:03d}",
+                "chapter_slug": chapter["chapter_slug"],
+                "sthana": chapter["sthana"], "sthana_number": chapter["sthana_number"],
+                "chapter_number": chapter["chapter_number"], "pada": line["pada"],
+                "chapter_title": chapter["chapter_title_english"] or chapter["chapter_title_english_alt"],
+                "kind": line["kind"], "label": line["label"],
+                "sanskrit": line["sanskrit"], "english": line["english"], "source": line["source"],
+                "citation": f"Charaka Samhita, {chapter['sthana']} {place} — closing line",
+                "source_version": chapter["source_version"],
+            })
+    return rows
+
+
 def carry_over_tags(chunks: list[dict]) -> int:
     """Keep the tags of chunks whose text has not changed, so re-running this step
     never throws away the work of step 4 (processing/tag_topics.py)."""
@@ -554,6 +642,18 @@ def check(chunks: list[dict], chapters: list[dict], commentaries: list[dict]) ->
     chunked = sum(letters(c["english_text"]) + letters(c["english_alt_text"]) for c in chunks if c["chunk_type"] == "verse")
     if chunked != source + overlap:
         problems.append(f"verse English letters {chunked:,} != source {source:,} + overlap {overlap:,}")
+    exported = len(closing_lines(chapters))
+    lines = [l for c in chapters for l in c["closing_lines"]]
+    expected = sum(1 for l in lines if l["kind"] != "note")
+    if exported != expected:
+        problems.append(f"{exported} closing lines exported, {expected} in the merged chapters")
+    # Every note becomes a chunk, letter for letter: nothing of the book is only stored.
+    note_source = sum(letters(l["english"] or l["sanskrit"]) for l in lines if l["kind"] == "note")
+    note_chunked = sum(letters(c["english_text"] or c["sanskrit_text"]) for c in chunks if c["chunk_type"] == "note")
+    if note_source != note_chunked:
+        problems.append(f"note letters {note_chunked:,} != source {note_source:,}")
+    if sum(1 for l in lines if l["kind"] == "note") != sum(1 for c in chunks if c["chunk_type"] == "note"):
+        problems.append("a note line reached no chunk")
     com_source = sum(letters(p["text"]) for r in commentaries for p in r["sections"])
     com_chunked = sum(letters(c["english_text"]) for c in chunks if c["chunk_type"] == "commentary")
     if com_source != com_chunked:
@@ -588,6 +688,7 @@ def main() -> int:
             commentaries.append(record)
             chunks.extend(verse_chunks(chapter))
             chunks.extend(commentary_chunks(record, chapter))
+    chunks.extend(note_chunks(chapters, chunks))
 
     link_explicit(chunks)
     matchers = {}
@@ -607,9 +708,12 @@ def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     REPORTS.mkdir(parents=True, exist_ok=True)
     (OUT / "all_chunks.json").write_text(json.dumps(chunks, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    closing = closing_lines(chapters)
+    (OUT / "closing_lines.json").write_text(json.dumps(closing, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     verse = [c for c in chunks if c["chunk_type"] == "verse"]
     comm = [c for c in chunks if c["chunk_type"] == "commentary"]
+    notes = [c for c in chunks if c["chunk_type"] == "note"]
 
     def spread(values):
         values = sorted(values)
@@ -622,6 +726,8 @@ def main() -> int:
         "settings": {"target_min": TARGET_MIN, "target_max": TARGET_MAX, "hard_max": HARD_MAX,
                      "min_words": MIN_WORDS, "overlap_max": OVERLAP_MAX},
         "chunks": len(chunks),
+        "note_chunks": len(notes),
+        "closing_lines": len(closing),
         "verse_chunks": {"words": spread([c["word_count"] for c in verse]),
                          "embedding_tokens": spread([c["embedding_tokens_est"] for c in verse]),
                          "parts_of_long_passages": sum(1 for c in verse if c["part"]),
@@ -640,7 +746,8 @@ def main() -> int:
     }
     (REPORTS / "chunk_stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print(f"{len(chunks):,} chunks: {len(verse):,} verse, {len(comm):,} commentary")
+    print(f"{len(chunks):,} chunks: {len(verse):,} verse, {len(comm):,} commentary, {len(notes)} note; "
+          f"{len(closing):,} closing lines (stored, not embedded)")
     print(f"  verse words       {stats['verse_chunks']['words']}")
     print(f"  commentary words  {stats['commentary_chunks']['words']}")
     print(f"  commentary → verse links {dict(links)}; linked {stats['commentary_chunks']['linked_to_a_verse_chunk']:,}, "

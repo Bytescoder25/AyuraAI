@@ -16,15 +16,15 @@
       "disease": 2220,
       "therapy": 1864,
       "dosha": 1862,
-      "herb": 1324,
-      "quality": 1228,
+      "herb": 1325,
+      "quality": 1229,
       "body": 1009,
       "diet": 973,
       "dhatu": 905,
       "taste": 714,
       "agni": 535,
       "mala": 323,
-      "season": 231,
+      "season": 232,
       "srotas": 114
     },
     "most_common": {
@@ -80,7 +80,7 @@
     ]
   },
   "topic_tags": {
-    "chunks_with_tags": 3135,
+    "chunks_with_tags": 3137,
     "most_common": {
       "vata": 731,
       "dosha": 615,
@@ -123,6 +123,20 @@
       "indriya": 83,
       "madhumeha": 83
     },
-    "llm": null
+    "llm": {
+      "model": "gpt-4o-mini",
+      "chunks_tagged": 2,
+      "asked": 2,
+      "from_cache": 0,
+      "input_tokens": 932,
+      "output_tokens": 38,
+      "cost_usd": 0.0002,
+      "stopped_early": null,
+      "new_tags_proposed": {
+        "vakchchala": 1,
+        "samanyachhala": 1,
+        "fruits": 1
+      }
+    }
   }
 }

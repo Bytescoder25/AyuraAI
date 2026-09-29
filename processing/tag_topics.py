@@ -189,12 +189,15 @@ def new_tags_allowed(chunk: dict) -> int:
     return MAX_NEW_TAGS if chunk["mentions"] else NEW_TAGS_WITHOUT_MENTIONS
 
 
+KINDS = {"verse": "verses", "commentary": "commentary", "note": "an editorial note"}
+
+
 def prompt_for(chunk: dict) -> str:
     mentioned = [tag for tags in chunk["mentions"].values() for tag in tags]
     text = " ".join(chunk["english_text"].split()[:MAX_WORDS])
     return PROMPT.format(low=3, high=MAX_TAGS, new=new_tags_allowed(chunk),
                          mentions=", ".join(mentioned) or "(none found)",
-                         kind="verses" if chunk["chunk_type"] == "verse" else "commentary",
+                         kind=KINDS.get(chunk["chunk_type"], chunk["chunk_type"]),
                          citation=chunk["citation"], text=text)
 
 

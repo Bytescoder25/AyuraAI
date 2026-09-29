@@ -170,7 +170,7 @@ Output: `data/processed/chunks/all_chunks.json` and
 
 ### 3e. Status (2026-09-22): done
 
-`python processing/chunk.py` gives **3,136 chunks**, and every check passes:
+`python processing/chunk.py` gives **3,137 chunks**, and every check passes:
 
 | | Result |
 |---|---|
@@ -187,10 +187,10 @@ Tests: `tests/test_chunk.py`.
 
 ## 4. Step 4: Topic tags (`processing/vocab.py`, `processing/tag_topics.py`)
 
-### 4a. What the data gives us (measured 2026-09-28)
+### 4a. What the data gives us (measured 2026-09-29)
 
 CarakaOnline's translation glosses its Sanskrit: "jwara (fever)", "pippali
-(Piper longum)". Over the 3,136 chunks there are **13,721 such term–meaning
+(Piper longum)". Over the chunks there are **13,721 such term–meaning
 pairs**, so the vocabulary is **built from our own text**, not typed from memory.
 
 - **1,010 terms are glossed with a Latin plant name** → they are herbs, found automatically.
@@ -248,10 +248,10 @@ many chunks got tags, new tags the model proposed (for review), and the cost.
 
 | | Result |
 |---|---|
-| Vocabulary | **1,230 entries**, 1,046 used for tagging: 711 herbs, 61 diseases (plus the ones the model showed were missing: sthaulya, gridhrasi, kshatakshina, pradara, karshya), 60+ concepts, 56 therapies, and doshas, tastes, dhatus, srotas, agni, body, diet, seasons. **184 candidates** await a human decision |
-| `mentions` | median **10** per chunk (90% ≤ 28, max 116). By category: concept 2,113 chunks, disease 2,040, dosha 1,859, therapy 1,793, herb 1,320, quality 1,081, body 960, dhatu 874, diet 860, taste 714, agni 531, mala 292, season 228, srotas 114. 51 chunks name no known term (philosophy, ethics) |
-| `topic_tags` | **3,134 of 3,136** chunks, 3 to 8 each (most have 5). 1,768 distinct tags. Most common: vata 739, dosha 613, kapha 533, pitta 455, agni 285, basti 273, jwara 260 |
-| Cost | **$0.22** in total for 3,136 chunks with GPT-4o-mini |
+| Vocabulary | **1,210 entries**, 1,203 found in the text: 716 herbs, 105 diseases (plus the ones the model showed were missing: sthaulya, gridhrasi, kshatakshina, pradara, karshya), 105 concepts, 76 therapies, 51 diet, 42 quality, 37 body, and doshas, tastes, dhatus, srotas, agni, seasons. **0 candidates left** — all 184 reviewed, 163 marked `reviewed` |
+| `mentions` | median **13** per chunk (90% ≤ 32, max 117; 49,245 in total). By category: concept 2,567 chunks, disease 2,220, therapy 1,864, dosha 1,862, herb 1,325, quality 1,229, body 1,009, diet 973, dhatu 905, taste 714, agni 535, mala 323, season 232, srotas 114. 22 chunks name no known term (philosophy, ethics) |
+| `topic_tags` | **all 3,137** chunks, 1 to 8 each (most have 5). 1,747 distinct tags. Most common: vata 731, dosha 615, kapha 529, pitta 450, agni 282, basti 277, jwara 258 |
+| Cost | **about $0.29** in total for 3,137 chunks with GPT-4o-mini |
 | Where they live | `mentions` and `topic_tags` on each chunk, **not** in `embedding_text`: they can be regenerated at any time without re-embedding |
 
 Learned while running it:

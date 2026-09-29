@@ -1,6 +1,6 @@
 # Data level — final conclusion in percentages
 
-Where the data stands before embedding (Phase 3), measured on 2026-09-28 from
+Where the data stands before embedding (Phase 3), measured on 2026-09-29 from
 `data/raw/`, `data/processed/` and `processing/vocab.json`. Every number here is
 computed from the files, not estimated.
 
@@ -32,6 +32,7 @@ with both Sanskrit and English.
 | Measure | Result |
 |---|---|
 | Passages placed in a chunk | **100%** — 4,575 |
+| Collected text that is either embedded or stored | **100%** — nothing lives only in the merged files |
 | Commentary pieces placed in a chunk | **100%** |
 | English preserved into the chunks | **100%** |
 | Verses split across chunks without a reason | **0%** |
@@ -41,17 +42,22 @@ with both Sanskrit and English.
 | Commentary chunks tied to a specific verse | **18.5%** — 276 of 1,488; the rest are tied to their chapter and **still searchable** |
 | Links that are exact (the commentary names the verse) | **100%** — 537 links; the uncertain kind is switched off |
 
-3,136 chunks: 1,648 verse (median 213 words) and 1,488 commentary (median 253),
-about 1.69M embedding tokens (about $0.22 with text-embedding-3-large).
+3,137 chunks: 1,648 verse (median 213 words), 1,488 commentary (median 253) and
+1 note, about 1.69M embedding tokens (about $0.22 with text-embedding-3-large).
+The 220 closing lines (colophons) are exported separately, to be stored and
+browsed but never embedded, so **100% of the collected text reaches the
+database** — and everything that teaches something is embedded, including the one
+note (Kalpasthana 4.6, gathering dhamargava fruit) that had been filed as a
+closing line.
 
 ## 3. Tag level — 100% tagged, 89% grounded
 
 | Measure | Result |
 |---|---|
-| Chunks with topic tags | **100%** — 3,135 of 3,136 |
-| Chunks with dictionary `mentions` | **99.3%** — median 13 terms each, 49,241 in total |
+| Chunks with topic tags | **100%** — 3,137 of 3,137 |
+| Chunks with dictionary `mentions` | **99.3%** — median 13 terms each, 49,245 in total |
 | Vocabulary terms decided | **100%** — 1,210 entries, 0 candidates left, 163 reviewed by hand |
-| Topic tags that are terms the chunk really mentions | **88.6%** |
+| Topic tags that are terms the chunk really mentions | **88.5%** of 15,405 |
 | Topic tags that exist in the vocabulary | **90.3%** — the other 9.7% are words the model added (for example *hanugraha*, jaw stiffness) |
 | `mentions` verified to really occur in the chunk text | **100%** |
 | Topic-tag accuracy measured formally | **not measured** — samples read well, but there is no number |
@@ -65,7 +71,7 @@ about 1.69M embedding tokens (about $0.22 with text-embedding-3-large).
 | 3 | **Translations not expert-checked** | Wording may be imperfect; the text and its place are correct | [TODO.md](TODO.md) item 3 |
 | 4 | **Chakrapani's commentary not collected** | The classical explanation is missing; the modern one is present | [TODO.md](TODO.md) item 2 |
 | 5 | **9.7% of topic tags are the model's own words** | Mostly right, occasionally loose ("mental health") | regenerate any time, no re-embedding |
-| 6 | **22 chunks name no vocabulary term, 1 has no topic tags** | Philosophy and ethics passages; search still finds them | — |
+| 6 | **22 chunks name no vocabulary term** | Philosophy and ethics passages; every chunk has topic tags, and search still finds them | — |
 
 ## 5. Feedback, plainly
 
@@ -87,6 +93,8 @@ improvements to make once real questions show what matters.
 - `processing/chunk.py` — fails loudly if a passage is left out, text is lost, a
   chunk crosses a chapter or a link points nowhere; writes `reports/chunk_stats.json`.
 - `processing/tag_topics.py` — writes `reports/topic_tags_summary.json`.
-- An independent pass recomputed every count above from `data/raw/` and
-  `data/processed/` with its own code: 16 checks, all passing.
-- Tests: **176 pass** (`.venv/bin/python -m pytest tests`).
+- `processing/verify_processed.py` — the independent second opinion: it reads the
+  *written* files and recomputes coverage, letter counts, Sanskrit, chunk
+  boundaries, citations, links and tags from `data/raw/` and `data/processed/`
+  with its own code. **19 checks, all passing** (exit 1 on any failure).
+- Tests: **178 pass** (`.venv/bin/python -m pytest tests`).

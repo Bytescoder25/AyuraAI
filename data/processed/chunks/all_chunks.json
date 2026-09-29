@@ -85613,7 +85613,11 @@
   ],
   "commentary": null,
   "commentary_links": [],
-  "topic_tags": [],
+  "topic_tags": [
+   "chala",
+   "vakchchala",
+   "samanyachhala"
+  ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
   "source_urls": [
@@ -256291,6 +256295,61 @@
    ],
    "therapy": [
     "basti"
+   ]
+  }
+ },
+ {
+  "chunk_id": "kalpasthana_ch04_note_001",
+  "chunk_type": "note",
+  "sthana": "Kalpasthana",
+  "sthana_number": 7,
+  "chapter_number": 4,
+  "pada": null,
+  "chapter_title": "Pharmaceutical preparations of Dhamargava",
+  "chapter_title_sanskrit": "Dhamargava Kalpa Adhyaya",
+  "section": null,
+  "sections": [],
+  "verse_range": "6",
+  "verse_start": 6,
+  "verse_end": 6,
+  "part": null,
+  "citation": "Charaka Samhita, Kalpasthana 4.6 — note",
+  "about_verses": [
+   "kalpasthana_ch04_v001-010"
+  ],
+  "embedding_text": "Charaka Samhita, Kalpasthana, Chapter 4: Pharmaceutical preparations of Dhamargava — Note after verse 6\n\nNote: Collection of fruits: Fruits of dhamargava are plucked in spring or autumn season when there are abundant flowers that are growing on flat, even lands that are well nurtured by the kusha and rohisa. These plants should not be grown directly in sun, and neither along the river bank nor has chasms and crevices or anthills. The fruits themselves ought to be fully developed, ripen and with their juice well formed. A wise physician picking up such fruits should place them covered in a granary of yava or that of the husks for seven nights. (Bhela Samhita)",
+  "english_text": "Note: Collection of fruits: Fruits of dhamargava are plucked in spring or autumn season when there are abundant flowers that are growing on flat, even lands that are well nurtured by the kusha and rohisa. These plants should not be grown directly in sun, and neither along the river bank nor has chasms and crevices or anthills. The fruits themselves ought to be fully developed, ripen and with their juice well formed. A wise physician picking up such fruits should place them covered in a granary of yava or that of the husks for seven nights. (Bhela Samhita)",
+  "english_alt_text": null,
+  "sanskrit_text": null,
+  "transliteration": null,
+  "english_sources": [
+   "carakaonline"
+  ],
+  "sanskrit_sources": [],
+  "topic_tags": [
+   "dhamargava",
+   "vasanta",
+   "fruits"
+  ],
+  "source": "charaka_samhita",
+  "source_version": "73e5655",
+  "source_urls": [
+   "https://www.carakasamhitaonline.com/index.php?title=Dhamargava_Kalpa_Adhyaya",
+   "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083065.html"
+  ],
+  "word_count": 98,
+  "embedding_tokens_est": 157,
+  "language": "english",
+  "mentions": {
+   "herb": [
+    "dhamargava"
+   ],
+   "quality": [
+    "bahu"
+   ],
+   "season": [
+    "sharad",
+    "vasanta"
    ]
   }
  }

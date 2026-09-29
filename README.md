@@ -10,13 +10,13 @@ exists today; the code is the detail, these are the map.
 |---|---|
 | [data-level.md](data-level.md) | **The state of the data in percentages** — data, chunk and tag level, what is missing, and the verdict on going to production |
 | [data-scrape.md](data-scrape.md) | **Phase 1 data**: the three sources, every field of `data/raw/`, every website problem and how it was handled, the checks and the numbers |
-| [processed-data.md](processed-data.md) | **Phase 2 data**: `data/processed/` — merged chapters, the 3,136 chunks, the verse ↔ commentary links, the tags, the checks, what is still open |
+| [processed-data.md](processed-data.md) | **Phase 2 data**: `data/processed/` — merged chapters, the 3,137 chunks, the verse ↔ commentary links, the tags, the checks, what is still open |
 | [phase-2-plan.md](phase-2-plan.md) | Phase 2 plan, decisions and status, including the pending tasks |
 | [commentary-plan.md](commentary-plan.md) | How the commentary is collected, and how Chakrapani will be added later as a separate voice |
 | [project-plan.md](project-plan.md) | The original ten-phase plan (Phases 3-9 are still as planned) |
 | [decisions.md](decisions.md) | The locked-in stack: OpenAI embeddings, pgvector, FastAPI, Next.js, Hetzner |
 | [TODO.md](TODO.md) | Improvements for after launch: topic links, Chakrapani's commentary, an expert check of the translations |
-| [processing/vocab_candidates.md](processing/vocab_candidates.md) | 184 vocabulary terms waiting for a yes/no, with a suggestion for each |
+| [processing/vocab_candidates.md](processing/vocab_candidates.md) | The 184 reviewed vocabulary terms — the decision taken on each, kept so a rebuild reproduces it |
 
 ## What exists today, in one table
 
@@ -24,8 +24,8 @@ exists today; the code is the detail, these are the map.
 |---|---|
 | Text | all **120 chapters**, 8 sthanas, **9,542 verses**, every one with English **and** Sanskrit |
 | Sources | wisdomlib.org (English), carakasamhitaonline.com (Sanskrit + IAST + English + modern commentary), NIIMH e-Caraka (verification, and 2 verses of Sanskrit) |
-| Ready for search | **3,136 chunks** (1,648 verse, 1,488 commentary) with citations, 537 exact commentary → verse links, and tags |
-| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **176 tests pass** |
+| Ready for search | **3,137 chunks** (1,648 verse, 1,488 commentary, 1 note) with citations, 537 exact commentary → verse links, and tags; plus **220 closing lines** stored but not embedded |
+| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **178 tests pass** |
 | Not done yet | Phase 3 onwards: embedding, database, API, frontend |
 
 ## Status
@@ -120,12 +120,16 @@ Plan and decisions: [phase-2-plan.md](phase-2-plan.md). What it produced:
 .venv/bin/python processing/chunk.py       # verse + commentary chunks, linked -> data/processed/chunks/
 .venv/bin/python processing/vocab.py       # Ayurveda vocabulary from the text -> processing/vocab.json
 .venv/bin/python processing/tag_topics.py --llm   # mentions (free) + main topics (GPT-4o-mini, ~$0.29 so far)
+.venv/bin/python processing/verify_processed.py   # independent recheck of everything above (19 checks)
 ```
 
 Run them in that order; each reads what the one before wrote. `chunk.py` keeps
 the tags of unchanged chunks, and `tag_topics.py` caches every answer, so
 re-running costs nothing unless the text or the vocabulary changed.
 `--llm` needs `OPENAI_API_KEY` in `.env` (git-ignored).
+`verify_processed.py` re-derives the counts, coverage, citations, links and tags
+from the raw pages instead of trusting the pipeline's own checks; run it after
+any change here.
 
 ## Where the data lives
 
@@ -140,15 +144,16 @@ data/reports/        Phase 1 verification reports
 data/manual_review/  manual_fixes.json — human decisions, re-applied after every crawl
 data/processed/      Phase 2 — see processed-data.md
   merged/            120 chapters, sources joined verse by verse
-  chunks/            all_chunks.json — 3,136 chunks for embedding
+  chunks/            all_chunks.json — 3,137 chunks for embedding
+                     closing_lines.json — 220 colophons, stored only
   reports/           merge, chunk and tag reports
 processing/          Phase 2 code and vocab.json
 scrapers/            Phase 1 code
-tests/               176 tests
+tests/               178 tests
 ```
 
 ## Tests
 
-`.venv/bin/python -m pytest tests` — 176 tests covering both phases: verse-number
+`.venv/bin/python -m pytest tests` — 178 tests covering both phases: verse-number
 parsing, the page layouts of both sites, commentary extraction, merging,
 chunking, links and tagging.

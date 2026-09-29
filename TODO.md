@@ -27,14 +27,16 @@ is faithful is a separate question.
 **To do later:** have an Ayurveda expert review, guided by what users actually ask.
 Both translations are kept on every chunk, so a reader can compare.
 
-## 4. Vocabulary candidates (184 terms)
-**State:** listed in `processing/vocab_candidates.md`, not used for tagging.
-**To do later:** give each a category or delete it, then rebuild. Optional: tagging
-already works with the 1,046 terms in use.
+## 4. Vocabulary candidates — done (2026-09-28)
+All 184 were reviewed: each was given a category or dropped, with the meanings you
+supplied for the doubtful Sanskrit terms. `processing/vocab.json` now holds 1,210
+entries, 0 candidates, 163 marked `reviewed`. The review itself is kept in
+`processing/vocab_review.json` and `processing/vocab_candidates.md` so a rebuild
+reproduces it. Nothing left to do here.
 
 ## 5. Smaller things
 - `data/processed/reports/topic_tags_summary.json` lists the new tags the model
   proposed; the good ones can be added to the vocabulary.
-- 51 chunks name no vocabulary term (philosophy, ethics); 1 chunk has no topic tags.
+- 22 chunks name no vocabulary term (philosophy, ethics); every chunk has topic tags.
 - `processing/validate.py` from the plan was not needed: `chunk.py` and
   `verify_scrape.py` already fail loudly on any problem.

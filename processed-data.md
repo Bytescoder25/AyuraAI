@@ -19,11 +19,12 @@ it **without reading the code**.
 | Merged chapters | **120** files, `data/processed/merged/` |
 | Passages (a verse, or verses the sources group together) | **4,575** |
 | Verses covered | **9,542**, every one with English **and** Sanskrit |
-| Chunks for search | **3,136** — 1,648 verse, 1,488 commentary (`data/processed/chunks/all_chunks.json`, 26 MB) |
+| Chunks for search | **3,137** — 1,648 verse, 1,488 commentary, 1 note (`data/processed/chunks/all_chunks.json`, 26 MB) |
+| Closing lines (colophons) | **220** in `data/processed/chunks/closing_lines.json` — stored and shown when browsing, never embedded |
 | Commentary → verse links | **537**, all `explicit` (the commentary names the verse) |
-| Tags | `mentions` on 3,085 chunks (median 10), `topic_tags` on 3,135 |
+| Tags | `mentions` on 3,115 chunks (median 13), `topic_tags` on all 3,137 |
 | Embedding size | about **1.69M tokens** (about $0.22 with text-embedding-3-large) |
-| Tests | **176 pass** |
+| Tests | **178 pass** |
 | Checks | every one passes: no text lost, no verse split, every link resolves |
 
 Everything here is rebuilt from `data/raw/` by three commands, in order:
@@ -99,7 +100,8 @@ is right for its edition.
 
 ## 3. `data/processed/chunks/all_chunks.json` — what the search will hold
 
-One list of **3,136** chunks. Two kinds, told apart by `chunk_type`.
+One list of **3,137** chunks. Three kinds, told apart by `chunk_type`: verse, commentary,
+and one `note` (§3.5).
 
 ### 3.1 A verse chunk (1,648)
 
@@ -174,6 +176,31 @@ Links go both ways: **359 verse chunks** carry `commentary_links`. The other
 1,212 commentary chunks are tied to their chapter only and are still found by
 search.
 
+### 3.4 `data/processed/chunks/closing_lines.json` — the colophons
+
+Every chapter (and every quarter) ends with a line such as "Thus, in the Section
+on Therapeutics in the treatise compiled by Agnivesha and revised by Caraka, the
+third chapter ends". There are **220**, 75 of them with Sanskrit.
+
+They are **not chunked**: they teach nothing and would only pollute search
+results. They are still part of the book, so each is exported with
+`closing_line_id`, its chapter and quarter, `kind` (colophon or heading), the
+website's `label`, `sanskrit`, `english`, `source` and a `citation`. Store them
+for browsing a chapter; do not embed them.
+
+### 3.5 `note` chunks (1)
+
+Not every line in that position is a closing formula. One is an editor's note
+carrying real instruction — Kalpasthana 4, after verse 6, on when and where to
+gather *dhamargava* fruit and how to store it, credited to the Bhela Samhita. A
+line like that would be lost to search if it were only stored, so it becomes a
+chunk of its own: `chunk_type: "note"`, the same fields as a verse chunk, tagged
+and embedded like any other text, with `about_verses` naming the verse chunk it
+follows (`kalpasthana_ch04_v001-010`).
+
+`verify_processed.py` fails if a `note` line ever ends up in `closing_lines.json`
+instead, so a future re-scrape cannot quietly bury content there again.
+
 ---
 
 ## 4. Tags: `mentions` and `topic_tags`
@@ -196,35 +223,40 @@ Built from our own text: the translation glosses its Sanskrit as it goes ("jwara
 | `from` | `seed`, `curated`, `latin gloss`, `glossed often` |
 | `reviewed` | a hand-edited entry; **a rebuild never overwrites it** |
 
-**1,230 entries**, 1,046 used: 711 herbs (recognised by their Latin names), 61
-diseases, 60+ concepts, 56 therapies, and the classical categories. **184
-`candidate` entries await a human decision and are not used for tagging.**
+**1,210 entries**, 1,203 of them actually found in the text: 716 herbs (recognised
+by their Latin names), 105 diseases, 105 concepts, 76 therapies, 51 diet terms, 42
+qualities, 37 body terms, and the classical categories (dosha 20, srotas 14, dhatu
+12, agni 11, season 9, taste 7, mala 5). **No `candidate` entries are left** — all
+184 were reviewed and either given a category or dropped; 163 entries carry
+`reviewed: true`.
 
 ### 4.2 `mentions` — everything the chunk names
 
 Exact, free, repeatable: every vocabulary term found in the chunk's English, the
 alternative translation, the chapter title and the headings, grouped by
-category. Median **10** per chunk (90% ≤ 28, max 116). By category, the number of
-chunks: concept 2,113, disease 2,040, dosha 1,859, therapy 1,793, herb 1,320,
-quality 1,081, body 960, dhatu 874, diet 860, taste 714, agni 531, mala 292,
-season 228, srotas 114. 51 chunks name no known term (philosophy, ethics).
+category. Median **13** per chunk (90% ≤ 32, max 117; 49,245 in total). By
+category, the number of chunks: concept 2,567, disease 2,220, therapy 1,864,
+dosha 1,862, herb 1,325, quality 1,229, body 1,009, diet 973, dhatu 905, taste
+714, agni 535, mala 323, season 232, srotas 114. **22** chunks name no known term
+(philosophy, ethics).
 
 Use it for filters ("chunks naming haritaki"), for analytics, and as an audit trail.
 
 ### 4.3 `topic_tags` — what the chunk is mainly about
 
 GPT-4o-mini picks 3 to 8 subjects from the terms the chunk mentions, and may add
-at most 2 of its own (5 where the chunk names no known term). **3,135 of 3,136**
-chunks are tagged, 1,808 distinct tags, most common vata 731, dosha 615, kapha
-529, pitta 450, agni 282, basti 277, jwara 258.
+at most 2 of its own (5 where the chunk names no known term). **All 3,137**
+chunks are tagged (1 to 8 each, median 5), 1,747 distinct tags, most common vata
+731, dosha 615, kapha 529, pitta 450, agni 282, basti 277, jwara 258.
 
-- **87%** of the tags are terms the chunk itself mentions; 10% are words the model
-  added (anorexia, jivaniya, mental health); the rest are vocabulary terms it inferred.
+- **88.5%** of the 15,405 tags are terms the chunk itself mentions and **90.3%**
+  exist in the vocabulary; the rest are words the model added (anorexia, jivaniya,
+  mental health).
 - English or diacritic forms are folded into our terms by `ALIASES`
   ("purgation" → virechana, "obesity" → sthaulya, "kuṣṭha" → kushtha). A new
   alias takes effect on a plain re-run, without asking the model again.
 - Generic words (disease, therapy, treatment, pain …) are rejected.
-- Total cost so far: **about $0.29** for 3,136 chunks.
+- Total cost so far: **about $0.29** for 3,137 chunks.
 
 ---
 
@@ -238,10 +270,12 @@ chunks are tagged, 1,808 distinct tags, most common vata 731, dosha 615, kapha
 
 ---
 
-## 6. What was checked (2026-09-28)
+## 6. What was checked (2026-09-29)
 
-Run again with the scripts' own checks (`chunk.py` fails loudly) and with an
-independent pass that recomputes everything from `data/processed` and `data/raw`:
+Run again with the scripts' own checks (`chunk.py` fails loudly) and with
+`processing/verify_processed.py`, an independent pass that recomputes everything
+from `data/processed` and `data/raw` with its own code (19 checks, exit 1 on any
+failure) — re-run it after any change to the pipeline:
 
 | Check | Result |
 |---|---|
@@ -255,6 +289,9 @@ independent pass that recomputes everything from `data/processed` and `data/raw`
 | Every cross-chapter citation resolves to the right chapter and verse | ✅ |
 | Every `mentions` tag exists in the vocabulary, with that category, and really occurs in the text | ✅ |
 | No generic, long or upper-case topic tags; at most 8 per chunk | ✅ |
+| All 220 closing lines exported, and the 1 note line became a chunk instead | ✅ |
+| Closing-line text found verbatim in the raw pages; no raw colophon lost | ✅ |
+| Note letters conserved into its chunk; every chunk has topic tags | ✅ 453 letters |
 
 ---
 
@@ -264,16 +301,14 @@ independent pass that recomputes everything from `data/processed` and `data/raw`
    lead ≥ 0.08) but not used, so production has no doubtful link. Switch
    `TOPIC_LINKS = True` in `chunk.py`, or improve them first (for example, have
    an LLM confirm each one).
-2. **184 vocabulary candidates** need a human: categorise or delete, set
-   `reviewed: true`, rebuild.
-3. **Chakrapani's *Ayurveda Dipika*** is not collected. It will be its own
+2. **Chakrapani's *Ayurveda Dipika*** is not collected. It will be its own
    `commentary_source`, in its own chunks, never merged with the modern
    commentary (commentary-plan.md §4a).
-4. **Translations are not expert-checked.** The text is complete and attached to
+3. **Translations are not expert-checked.** The text is complete and attached to
    the right verse; whether a translation is faithful needs an Ayurveda expert.
-5. **1 chunk has no topic tags** and 51 name no vocabulary term. They are
-   philosophical or ethical passages, and search still finds them.
-6. **Tags and links are metadata.** They may be regenerated after embedding; the
+4. **22 chunks name no vocabulary term** (philosophical or ethical passages).
+   Every chunk does have topic tags, and search finds them either way.
+5. **Tags and links are metadata.** They may be regenerated after embedding; the
    embedded text does not contain them.
 
 ---

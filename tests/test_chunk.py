@@ -131,3 +131,38 @@ def test_label_line_moves_on_with_its_content():
     parts = chunk.split_lines("\n".join(lines))
     assert parts[0].endswith("a199") and parts[1].startswith("Case 6:")
     assert not chunk.announces("Sneha | Unction therapy | -- | --")
+
+
+# --- closing lines and notes -------------------------------------------------
+
+def _chapter_with(lines, passages):
+    return {**CHAPTER, "passages": passages, "closing_lines": lines, "quarters": False}
+
+
+def _line(kind, label, english, sanskrit="", pada=None):
+    return {"kind": kind, "label": label, "english": english, "sanskrit": sanskrit,
+            "pada": pada, "source": "carakaonline"}
+
+
+def test_a_colophon_is_stored_but_never_chunked():
+    chapter = _chapter_with([_line("colophon", "1", "Thus ends the first chapter")], [passage(1, 200)])
+    rows = chunk.closing_lines([chapter])
+    assert [r["kind"] for r in rows] == ["colophon"]
+    assert rows[0]["citation"] == "Charaka Samhita, Sutrasthana 1 — closing line"
+    assert chunk.note_chunks([chapter], chunks_of([passage(1, 200)])) == []
+
+
+def test_a_note_becomes_a_chunk_instead_of_a_closing_line():
+    """A line that teaches something must be searchable, not merely stored."""
+    note = _line("note", "6", "Note: fruits are plucked in spring.", sanskrit="फलम्॥६॥")
+    chapter = _chapter_with([_line("colophon", "12", "Thus ends the chapter"), note], [passage(6, 200)])
+    assert [r["kind"] for r in chunk.closing_lines([chapter])] == ["colophon"]
+    notes = chunk.note_chunks([chapter], chunks_of([passage(6, 200)]))
+    assert len(notes) == 1
+    made = notes[0]
+    assert made["chunk_type"] == "note"
+    assert made["english_text"] == note["english"]
+    assert note["english"] in made["embedding_text"]          # it is embedded
+    assert made["citation"] == "Charaka Samhita, Sutrasthana 1.6 — note"
+    assert made["about_verses"] == ["x_ch01_v006-006"]         # points at the verse it follows
+    assert made["verse_start"] == made["verse_end"] == 6
