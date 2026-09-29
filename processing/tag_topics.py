@@ -254,6 +254,17 @@ def clean_tags(tags: list[str], known: set[str], mentioned: set[str],
     return ordered[:MAX_TAGS], new
 
 
+def digest_of(chunk: dict) -> str:
+    """The key of the answer for this chunk exactly as it stands now."""
+    return hashlib.sha256((MODEL + prompt_for(chunk)).encode()).hexdigest()
+
+
+def answered_for_this_version(chunk: dict, cache: dict) -> bool:
+    """False when the chunk's text or mentions changed after the model answered:
+    the kept tags then belong to an older version and must be asked again."""
+    return digest_of(chunk) in cache
+
+
 def add_topics(chunks: list[dict], vocab: dict, sample: int | None) -> dict:
     load_env()
     key = os.environ.get("OPENAI_API_KEY")
@@ -261,7 +272,7 @@ def add_topics(chunks: list[dict], vocab: dict, sample: int | None) -> dict:
         raise SystemExit("OPENAI_API_KEY not found (put it in .env)")
     known = {e["tag"] for e in vocab["entries"]}
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
-    todo = [c for c in chunks if not c.get("topic_tags")]
+    todo = [c for c in chunks if not c.get("topic_tags") or not answered_for_this_version(c, cache)]
     if sample:
         todo = todo[::max(1, len(todo) // sample)][:sample]
 
@@ -270,7 +281,7 @@ def add_topics(chunks: list[dict], vocab: dict, sample: int | None) -> dict:
 
     def one(chunk):
         prompt = prompt_for(chunk)
-        digest = hashlib.sha256((MODEL + prompt).encode()).hexdigest()
+        digest = digest_of(chunk)
         if digest in cache:
             stats["cached"] += 1
             return chunk, cache[digest], 0, 0

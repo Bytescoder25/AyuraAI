@@ -46,8 +46,19 @@ def clean_transliteration(text: str) -> str:
     return _tidy(normalise_markers(text))
 
 
+# Typos on the source pages themselves, each one seen and checked by hand. Kept
+# here rather than edited into data/raw/, so a re-scrape cannot undo the fix and
+# the correction stays visible. A stray "<" would also break naive HTML rendering.
+SOURCE_TYPOS = {
+    "for <he embryo": "for the embryo",  # wisdomlib, Sharirasthana 8.23
+}
+
+
 def clean_english(text: str) -> str:
-    return _tidy(text)
+    text = _tidy(text)
+    for wrong, right in SOURCE_TYPOS.items():
+        text = text.replace(wrong, right)
+    return text
 
 
 def transliterate(devanagari: str) -> str:

@@ -22,9 +22,9 @@ it **without reading the code**.
 | Chunks for search | **3,137** — 1,648 verse, 1,488 commentary, 1 note (`data/processed/chunks/all_chunks.json`, 26 MB) |
 | Closing lines (colophons) | **220** in `data/processed/chunks/closing_lines.json` — stored and shown when browsing, never embedded |
 | Commentary → verse links | **537**, all `explicit` (the commentary names the verse) |
-| Tags | `mentions` on 3,115 chunks (median 13), `topic_tags` on all 3,137 |
+| Tags | `mentions` on 3,112 chunks (median 13), `topic_tags` on all 3,137 |
 | Embedding size | about **1.69M tokens** (about $0.22 with text-embedding-3-large) |
-| Tests | **178 pass** |
+| Tests | **181 pass** |
 | Checks | every one passes: no text lost, no verse split, every link resolves |
 
 Everything here is rebuilt from `data/raw/` by three commands, in order:
@@ -227,18 +227,28 @@ Built from our own text: the translation glosses its Sanskrit as it goes ("jwara
 by their Latin names), 105 diseases, 105 concepts, 76 therapies, 51 diet terms, 42
 qualities, 37 body terms, and the classical categories (dosha 20, srotas 14, dhatu
 12, agni 11, season 9, taste 7, mala 5). **No `candidate` entries are left** — all
-184 were reviewed and either given a category or dropped; 163 entries carry
-`reviewed: true`.
+184 were reviewed and either given a category or dropped. **201 entries carry
+`reviewed: true`**: the 184 candidates, plus the 4 meanings found to be wrong and
+the 37 whose meaning does most of their matching (§4.2), all recorded in
+`processing/vocab_review.json`.
 
 ### 4.2 `mentions` — everything the chunk names
 
 Exact, free, repeatable: every vocabulary term found in the chunk's English, the
 alternative translation, the chapter title and the headings, grouped by
-category. Median **13** per chunk (90% ≤ 32, max 117; 49,245 in total). By
+category. Median **13** per chunk (90% ≤ 31, max 116; 48,668 in total). By
 category, the number of chunks: concept 2,567, disease 2,220, therapy 1,864,
 dosha 1,862, herb 1,325, quality 1,229, body 1,009, diet 973, dhatu 905, taste
-714, agni 535, mala 323, season 232, srotas 114. **22** chunks name no known term
-(philosophy, ethics).
+714, agni 535, mala 323, season 232, srotas 114. **25** chunks name no known term
+(philosophy, ethics, the chapters on debate).
+
+A term is matched by its own spellings **and by its English meaning**, because the
+translation often uses the English word ("skin" finds *twacha*). That makes a wrong
+meaning a tagging bug: *agnimandya* was glossed "power", which tagged 316 chunks
+that merely said "power". Every meaning that carries 3% of the chunks or more has
+now been read and recorded, and `verify_processed.py` fails if a new one appears
+unreviewed. Meanings matched in more than 15% of chunks are never used at all, so
+*shareera* ("body", 48%) is only ever found by its Sanskrit spellings.
 
 Use it for filters ("chunks naming haritaki"), for analytics, and as an audit trail.
 
@@ -246,17 +256,18 @@ Use it for filters ("chunks naming haritaki"), for analytics, and as an audit tr
 
 GPT-4o-mini picks 3 to 8 subjects from the terms the chunk mentions, and may add
 at most 2 of its own (5 where the chunk names no known term). **All 3,137**
-chunks are tagged (1 to 8 each, median 5), 1,747 distinct tags, most common vata
-731, dosha 615, kapha 529, pitta 450, agni 282, basti 277, jwara 258.
+chunks are tagged (1 to 8 each, median 5), 1,763 distinct tags, most common vata
+715, dosha 590, kapha 517, pitta 436, agni 282, basti 275, jwara 245.
 
-- **88.5%** of the 15,405 tags are terms the chunk itself mentions and **90.3%**
+- **89.3%** of the 15,941 tags are terms the chunk itself mentions and **90.9%**
   exist in the vocabulary; the rest are words the model added (anorexia, jivaniya,
   mental health).
 - English or diacritic forms are folded into our terms by `ALIASES`
   ("purgation" → virechana, "obesity" → sthaulya, "kuṣṭha" → kushtha). A new
   alias takes effect on a plain re-run, without asking the model again.
 - Generic words (disease, therapy, treatment, pain …) are rejected.
-- Total cost so far: **about $0.29** for 3,137 chunks.
+- Total cost so far: **about $0.66** for 3,137 chunks, including the re-tagging
+  that the vocabulary corrections of 2026-09-29 made necessary.
 
 ---
 
@@ -274,8 +285,10 @@ chunks are tagged (1 to 8 each, median 5), 1,747 distinct tags, most common vata
 
 Run again with the scripts' own checks (`chunk.py` fails loudly) and with
 `processing/verify_processed.py`, an independent pass that recomputes everything
-from `data/processed` and `data/raw` with its own code (19 checks, exit 1 on any
-failure) — re-run it after any change to the pipeline:
+from `data/processed` and `data/raw` with its own code (50 checks across data,
+chunk and tag level, exit 1 on any failure) — re-run it after any change to the
+pipeline. The whole pipeline is also **reproducible**: `merge.py`, `chunk.py` and
+`tag_topics.py` re-run to byte-identical files and no API spend.
 
 | Check | Result |
 |---|---|
@@ -292,6 +305,14 @@ failure) — re-run it after any change to the pipeline:
 | All 220 closing lines exported, and the 1 note line became a chunk instead | ✅ |
 | Closing-line text found verbatim in the raw pages; no raw colophon lost | ✅ |
 | Note letters conserved into its chunk; every chunk has topic tags | ✅ 453 letters |
+| **Data level:** per chapter and per source, every letter of every raw page is in a passage or a closing line | ✅ 120/120 chapters |
+| **Data level:** Devanagari conserved per chapter; Sanskrit NFC; no HTML, edit links or ASCII pipes left | ✅ |
+| **Data level:** passages in verse order, no range twice, no gap in 1..max, transliteration matches its Sanskrit | ✅ |
+| **Chunk level:** every verse number of every chapter is in a chunk; citations unique | ✅ |
+| **Tag level:** no spelling variant is another entry's headword or a form two entries claim | ✅ after the fix |
+| **Tag level:** no headword sits in a chunk's text without a `mentions` entry (false negatives) | ✅ |
+| **Tag level:** no term mentioned in more than 40% of chunks; tags answered for the current chunk | ✅ |
+| **Tag level:** every meaning that tags 3% of the chunks or more has been reviewed | ✅ 56 entries |
 
 ---
 
@@ -306,8 +327,8 @@ failure) — re-run it after any change to the pipeline:
    commentary (commentary-plan.md §4a).
 3. **Translations are not expert-checked.** The text is complete and attached to
    the right verse; whether a translation is faithful needs an Ayurveda expert.
-4. **22 chunks name no vocabulary term** (philosophical or ethical passages).
-   Every chunk does have topic tags, and search finds them either way.
+4. **25 chunks name no vocabulary term** (philosophy, ethics, the chapters on
+   debate). Every chunk does have topic tags, and search finds them either way.
 5. **Tags and links are metadata.** They may be regenerated after embedding; the
    embedded text does not contain them.
 
@@ -320,6 +341,24 @@ failure) — re-run it after any change to the pipeline:
 - **Re-running `chunk.py` keeps tags** for chunks whose text is unchanged; a
   changed chunk loses its tags and `tag_topics.py --llm` re-tags it (free if the
   text and vocabulary are unchanged, because of the cache).
+- **`tag_topics.py` also re-asks a chunk whose mentions changed**, even if it
+  still has tags: the answer is cached under a hash of the exact prompt, so a
+  vocabulary change makes the kept tags stale and they are replaced
+  (`answered_for_this_version`). `verify_processed.py` fails while any chunk still
+  holds tags answered for an older version of itself.
+- **A wrong English meaning is a tagging bug, not a cosmetic one**: meanings are
+  matched against the translation, so *agnimandya* glossed "power" tagged 316
+  chunks. `verify_processed.py` fails if any meaning carrying 3% of the chunks or
+  more is not marked `reviewed`. Record the fix in `vocab_review.json`, never by
+  editing `vocab.json` (it is rebuilt).
+- **A spelling variant may never be another entry's headword, nor a form two
+  entries both claim.** `vocab.py`'s ri/ru rule is right for brihati/bruhati but
+  also turns *purisha* (faeces) into *purusha* (the person); the guard in `build()`
+  drops such forms from both entries. It fixed 74 mis-tagged chunks.
+- **Typos on the source pages are corrected in `clean.py`'s `SOURCE_TYPOS`**
+  (one so far: wisdomlib's "for <he embryo" in Sharirasthana 8.23) rather than
+  edited into `data/raw/`, so a re-scrape cannot undo them and the change stays
+  visible in code review.
 - `source_version` on every chunk is the commit `data/raw/` was last changed in
   (`73e5655`); `+dirty` means it was built from uncommitted data.
 - **`.env` holds `OPENAI_API_KEY`** and is git-ignored. Only `tag_topics.py --llm` uses it.

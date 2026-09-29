@@ -54,13 +54,14 @@ closing line.
 
 | Measure | Result |
 |---|---|
-| Chunks with topic tags | **100%** — 3,137 of 3,137 |
-| Chunks with dictionary `mentions` | **99.3%** — median 13 terms each, 49,245 in total |
-| Vocabulary terms decided | **100%** — 1,210 entries, 0 candidates left, 163 reviewed by hand |
-| Topic tags that are terms the chunk really mentions | **88.5%** of 15,405 |
-| Topic tags that exist in the vocabulary | **90.3%** — the other 9.7% are words the model added (for example *hanugraha*, jaw stiffness) |
+| Chunks with topic tags | **100%** — 3,137 of 3,137, 1 to 8 each (median 5) |
+| Chunks with dictionary `mentions` | **99.2%** — median 13 terms each, 48,668 in total |
+| Vocabulary terms decided | **100%** — 1,210 entries, 0 candidates left, **201** meanings reviewed one by one |
+| Topic tags that are terms the chunk really mentions | **89.3%** of 15,941 |
+| Topic tags that exist in the vocabulary | **90.9%** — the other 9.1% are words the model added (for example *hanugraha*, jaw stiffness) |
 | `mentions` verified to really occur in the chunk text | **100%** |
 | Topic-tag accuracy measured formally | **not measured** — samples read well, but there is no number |
+| Meanings that drive 3% or more of the tagging, reviewed | **100%** — 56 of 56 (4 were wrong and were corrected) |
 
 ## 4. What is missing, and what it costs
 
@@ -70,8 +71,8 @@ closing line.
 | 2 | **81.5% of commentary is linked to its chapter only** | A verse does not always pull its commentary along; search still finds it | [TODO.md](TODO.md) item 1 |
 | 3 | **Translations not expert-checked** | Wording may be imperfect; the text and its place are correct | [TODO.md](TODO.md) item 3 |
 | 4 | **Chakrapani's commentary not collected** | The classical explanation is missing; the modern one is present | [TODO.md](TODO.md) item 2 |
-| 5 | **9.7% of topic tags are the model's own words** | Mostly right, occasionally loose ("mental health") | regenerate any time, no re-embedding |
-| 6 | **22 chunks name no vocabulary term** | Philosophy and ethics passages; every chunk has topic tags, and search still finds them | — |
+| 5 | **9.1% of topic tags are the model's own words** | Mostly right, occasionally loose ("mental health") | regenerate any time, no re-embedding |
+| 6 | **25 chunks name no vocabulary term** | Philosophy, ethics and debate passages; every chunk still has topic tags, and search finds them | — |
 
 ## 5. Feedback, plainly
 
@@ -96,5 +97,8 @@ improvements to make once real questions show what matters.
 - `processing/verify_processed.py` — the independent second opinion: it reads the
   *written* files and recomputes coverage, letter counts, Sanskrit, chunk
   boundaries, citations, links and tags from `data/raw/` and `data/processed/`
-  with its own code. **19 checks, all passing** (exit 1 on any failure).
-- Tests: **178 pass** (`.venv/bin/python -m pytest tests`).
+  with its own code, grouped into data, chunk and tag level. **50 checks, all
+  passing** (exit 1 on any failure).
+- Reproducibility: `merge.py`, `chunk.py` and `tag_topics.py` re-run to
+  byte-identical files with no API spend.
+- Tests: **181 pass** (`.venv/bin/python -m pytest tests`).

@@ -321,6 +321,15 @@ def build(chunks: list[dict], previous: dict) -> dict:
                 first["chunks"] = max(first["chunks"], entry["chunks"])
                 continue
         merged[key] = entry
+
+    # A spelling variant may never be another entry's headword, nor a form two
+    # entries both claim. The ri/ru rule is right for brihati/bruhati but also turns
+    # purisha (faeces) into purusha (the person); a form that could be either word
+    # is dropped from both, so a mention is never filed under the wrong meaning.
+    headwords = {entry["tag"] for entry in merged.values()}
+    claims = Counter(v for entry in merged.values() for v in set(entry["variants"]))
+    for entry in merged.values():
+        entry["variants"] = [v for v in entry["variants"] if v not in headwords and claims[v] == 1]
     ordered = sorted(merged.values(), key=lambda e: (e["category"], -e["chunks"], e["tag"]))
     return {"generated": str(date.today()), "min_chunks": MIN_CHUNKS,
             "categories": dict(Counter(e["category"] for e in ordered)),

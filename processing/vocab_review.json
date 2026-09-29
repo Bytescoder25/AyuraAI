@@ -8,7 +8,10 @@
   "adhyashana": "concept",
   "agantu": "delete",
   "agantuja": "concept",
-  "agnimandya": "disease",
+  "agnimandya": {
+   "category": "disease",
+   "english": "weak digestion, low digestive fire"
+  },
   "ahamkara": "concept",
   "alabu": "herb",
   "alaji": "disease",
@@ -73,7 +76,10 @@
   },
   "hemothermia": "delete",
   "hispida": "delete",
-  "hridya": "quality",
+  "hridya": {
+   "category": "quality",
+   "english": "cardiotonic, good for the heart"
+  },
   "jalodara": "disease",
   "jeevaniya": "delete",
   "kama": "concept",
@@ -221,12 +227,171 @@
   },
   "vikshepa": "concept",
   "virechaka": "delete",
-  "vishamashana": "concept",
+  "vishamashana": {
+   "category": "concept",
+   "english": "irregular or untimely eating"
+  },
   "vishesha": "concept",
   "visuchika": "disease",
   "vrishya": "quality",
   "vyapat": "concept",
   "vyayama": "concept",
-  "yavakshara": "diet"
- }
+  "yavakshara": "diet",
+  "bastimarma": {
+   "category": "body",
+   "english": "the vital point at the bladder"
+  },
+  "ajirna": {
+   "category": "agni",
+   "english": "indigestion"
+  },
+  "koshtha": {
+   "category": "body",
+   "english": "abdomen"
+  },
+  "mastishka": {
+   "category": "body",
+   "english": "brain"
+  },
+  "vikara": {
+   "category": "concept",
+   "english": "morbidity"
+  },
+  "samprapti": {
+   "category": "concept",
+   "english": "pathogenesis"
+  },
+  "asadhya": {
+   "category": "concept",
+   "english": "incurable"
+  },
+  "gati": {
+   "category": "concept",
+   "english": "movement"
+  },
+  "sadhya": {
+   "category": "concept",
+   "english": "curable"
+  },
+  "vikriti": {
+   "category": "concept",
+   "english": "morbidity"
+  },
+  "sanjna": {
+   "category": "concept",
+   "english": "consciousness"
+  },
+  "swara": {
+   "category": "concept",
+   "english": "voice"
+  },
+  "buddhi": {
+   "category": "concept",
+   "english": "intellect"
+  },
+  "chesta": {
+   "category": "concept",
+   "english": "activity"
+  },
+  "prakriti": {
+   "category": "concept",
+   "english": "constitution"
+  },
+  "varna": {
+   "category": "concept",
+   "english": "complexion"
+  },
+  "mamsarasa": {
+   "category": "diet",
+   "english": "meat soup"
+  },
+  "jwara": {
+   "category": "disease",
+   "english": "fever"
+  },
+  "kshaya": {
+   "category": "disease",
+   "english": "wasting"
+  },
+  "daha": {
+   "category": "disease",
+   "english": "burning sensation"
+  },
+  "anaha": {
+   "category": "disease",
+   "english": "obstruction"
+  },
+  "shosha": {
+   "category": "disease",
+   "english": "wasting"
+  },
+  "chhardi": {
+   "category": "disease",
+   "english": "vomiting"
+  },
+  "adhmana": {
+   "category": "disease",
+   "english": "distension"
+  },
+  "shopha": {
+   "category": "disease",
+   "english": "swelling"
+  },
+  "aruchi": {
+   "category": "disease",
+   "english": "anorexia"
+  },
+  "madhumeha": {
+   "category": "disease",
+   "english": "diabetes"
+  },
+  "murchha": {
+   "category": "disease",
+   "english": "fainting"
+  },
+  "karshya": {
+   "category": "disease",
+   "english": "emaciation"
+  },
+  "vataja": {
+   "category": "disease",
+   "english": "caused by vata"
+  },
+  "kasa": {
+   "category": "disease",
+   "english": "cough"
+  },
+  "virya": {
+   "category": "quality",
+   "english": "potency"
+  },
+  "kashaya": {
+   "category": "taste",
+   "english": "astringent"
+  },
+  "swedana": {
+   "category": "therapy",
+   "english": "sudation"
+  },
+  "snehana": {
+   "category": "therapy",
+   "english": "oleation"
+  },
+  "brimhana": {
+   "category": "therapy",
+   "english": "nourishing"
+  },
+  "kwatha": {
+   "category": "therapy",
+   "english": "decoction"
+  },
+  "upakrama": {
+   "category": "therapy",
+   "english": "line of treatment"
+  }
+ },
+ "notes": [
+  "2026-09-29: a wrong meaning is also a tagging bug, because the meaning is matched against the English text. 'agnimandya (power)' tagged 316 chunks that merely said 'power'; agnimandya, bastimarma, hridya and vishamashana were corrected here.",
+  "2026-09-29: the 37 entries whose meaning does most of their matching (>=3% of chunks) were then read one by one and confirmed unchanged — by Claude, not by an Ayurveda expert (kwatha=decoction, jwara=fever, madhumeha=diabetes and so on). They are recorded here so verify_processed.py can insist every high-impact meaning has been looked at."
+ ]
 }

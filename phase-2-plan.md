@@ -248,10 +248,10 @@ many chunks got tags, new tags the model proposed (for review), and the cost.
 
 | | Result |
 |---|---|
-| Vocabulary | **1,210 entries**, 1,203 found in the text: 716 herbs, 105 diseases (plus the ones the model showed were missing: sthaulya, gridhrasi, kshatakshina, pradara, karshya), 105 concepts, 76 therapies, 51 diet, 42 quality, 37 body, and doshas, tastes, dhatus, srotas, agni, seasons. **0 candidates left** — all 184 reviewed, 163 marked `reviewed` |
-| `mentions` | median **13** per chunk (90% ≤ 32, max 117; 49,245 in total). By category: concept 2,567 chunks, disease 2,220, therapy 1,864, dosha 1,862, herb 1,325, quality 1,229, body 1,009, diet 973, dhatu 905, taste 714, agni 535, mala 323, season 232, srotas 114. 22 chunks name no known term (philosophy, ethics) |
-| `topic_tags` | **all 3,137** chunks, 1 to 8 each (most have 5). 1,747 distinct tags. Most common: vata 731, dosha 615, kapha 529, pitta 450, agni 282, basti 277, jwara 258 |
-| Cost | **about $0.29** in total for 3,137 chunks with GPT-4o-mini |
+| Vocabulary | **1,210 entries**, 201 meanings reviewed one by one, 1,203 found in the text: 716 herbs, 105 diseases (plus the ones the model showed were missing: sthaulya, gridhrasi, kshatakshina, pradara, karshya), 105 concepts, 76 therapies, 51 diet, 42 quality, 37 body, and doshas, tastes, dhatus, srotas, agni, seasons. **0 candidates left** — all 184 reviewed, 163 marked `reviewed` |
+| `mentions` | median **13** per chunk (90% ≤ 31, max 116; 48,668 in total). By category: concept 2,567 chunks, disease 2,220, therapy 1,864, dosha 1,862, herb 1,325, quality 1,229, body 1,009, diet 973, dhatu 905, taste 714, agni 535, mala 323, season 232, srotas 114. 25 chunks name no known term (philosophy, ethics, debate) |
+| `topic_tags` | **all 3,137** chunks, 1 to 8 each (most have 5). 1,763 distinct tags. Most common: vata 715, dosha 590, kapha 517, pitta 436, agni 282, basti 275, jwara 245 |
+| Cost | **about $0.66** in total for 3,137 chunks with GPT-4o-mini, re-tagging included |
 | Where they live | `mentions` and `topic_tags` on each chunk, **not** in `embedding_text`: they can be regenerated at any time without re-embedding |
 
 Learned while running it:

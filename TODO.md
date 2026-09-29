@@ -37,6 +37,6 @@ reproduces it. Nothing left to do here.
 ## 5. Smaller things
 - `data/processed/reports/topic_tags_summary.json` lists the new tags the model
   proposed; the good ones can be added to the vocabulary.
-- 22 chunks name no vocabulary term (philosophy, ethics); every chunk has topic tags.
+- 25 chunks name no vocabulary term (philosophy, ethics, debate); every chunk has topic tags.
 - `processing/validate.py` from the plan was not needed: `chunk.py` and
   `verify_scrape.py` already fail loudly on any problem.

@@ -25,7 +25,7 @@ exists today; the code is the detail, these are the map.
 | Text | all **120 chapters**, 8 sthanas, **9,542 verses**, every one with English **and** Sanskrit |
 | Sources | wisdomlib.org (English), carakasamhitaonline.com (Sanskrit + IAST + English + modern commentary), NIIMH e-Caraka (verification, and 2 verses of Sanskrit) |
 | Ready for search | **3,137 chunks** (1,648 verse, 1,488 commentary, 1 note) with citations, 537 exact commentary → verse links, and tags; plus **220 closing lines** stored but not embedded |
-| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **178 tests pass** |
+| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **181 tests pass** |
 | Not done yet | Phase 3 onwards: embedding, database, API, frontend |
 
 ## Status
@@ -120,16 +120,19 @@ Plan and decisions: [phase-2-plan.md](phase-2-plan.md). What it produced:
 .venv/bin/python processing/chunk.py       # verse + commentary chunks, linked -> data/processed/chunks/
 .venv/bin/python processing/vocab.py       # Ayurveda vocabulary from the text -> processing/vocab.json
 .venv/bin/python processing/tag_topics.py --llm   # mentions (free) + main topics (GPT-4o-mini, ~$0.29 so far)
-.venv/bin/python processing/verify_processed.py   # independent recheck of everything above (19 checks)
+.venv/bin/python processing/verify_processed.py   # independent recheck: data, chunk and tag level (50 checks)
 ```
 
 Run them in that order; each reads what the one before wrote. `chunk.py` keeps
 the tags of unchanged chunks, and `tag_topics.py` caches every answer, so
 re-running costs nothing unless the text or the vocabulary changed.
 `--llm` needs `OPENAI_API_KEY` in `.env` (git-ignored).
-`verify_processed.py` re-derives the counts, coverage, citations, links and tags
-from the raw pages instead of trusting the pipeline's own checks; run it after
-any change here.
+`verify_processed.py` re-derives everything from the raw pages instead of
+trusting the pipeline's own checks, and reports per level — **data** (letters and
+Devanagari conserved per chapter and per source, verse order, no gaps,
+transliteration, no markup), **chunk** (coverage, conservation, citations, links)
+and **tag** (mentions exact both ways, no ambiguous vocabulary form, tags answered
+for the current version of the chunk). Run it after any change here.
 
 ## Where the data lives
 
@@ -149,11 +152,11 @@ data/processed/      Phase 2 — see processed-data.md
   reports/           merge, chunk and tag reports
 processing/          Phase 2 code and vocab.json
 scrapers/            Phase 1 code
-tests/               178 tests
+tests/               181 tests
 ```
 
 ## Tests
 
-`.venv/bin/python -m pytest tests` — 178 tests covering both phases: verse-number
+`.venv/bin/python -m pytest tests` — 181 tests covering both phases: verse-number
 parsing, the page layouts of both sites, commentary extraction, merging,
 chunking, links and tagging.

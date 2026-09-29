@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-28",
+ "generated": "2026-09-29",
  "min_chunks": 5,
  "categories": {
   "agni": 11,
@@ -1781,8 +1781,8 @@
     "ajirnas"
    ],
    "chunks": 6,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "kayagni",
@@ -2014,8 +2014,8 @@
     "kosthas"
    ],
    "chunks": 50,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "amashaya",
@@ -2691,8 +2691,8 @@
     "mastiskas"
    ],
    "chunks": 1,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "mukha",
@@ -2792,7 +2792,7 @@
   {
    "tag": "bastimarma",
    "category": "body",
-   "english": "bladder",
+   "english": "the vital point at the bladder",
    "variants": [
     "baashteemaarmaa",
     "baashteemaarmaas",
@@ -2811,8 +2811,8 @@
     "bastimarmas"
    ],
    "chunks": 0,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "danta",
@@ -3210,8 +3210,8 @@
     "wikaras"
    ],
    "chunks": 12,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "agantuja",
@@ -3286,8 +3286,8 @@
     "shampraptis"
    ],
    "chunks": 11,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "yukti",
@@ -3547,8 +3547,8 @@
     "ashadhyas"
    ],
    "chunks": 7,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "asatmya",
@@ -3614,8 +3614,8 @@
     "gatis"
    ],
    "chunks": 7,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "nidra",
@@ -4143,8 +4143,8 @@
     "shadhyas"
    ],
    "chunks": 5,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "vighata",
@@ -4231,7 +4231,7 @@
   {
    "tag": "vishamashana",
    "category": "concept",
-   "english": "meal",
+   "english": "irregular or untimely eating",
    "variants": [
     "veesaamaasaanaa",
     "veesaamaasaanaas",
@@ -4386,8 +4386,8 @@
     "wikrutis"
    ],
    "chunks": 4,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "sadvritta",
@@ -4596,8 +4596,8 @@
     "shanjnas"
    ],
    "chunks": 2,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "vyadhikshamatva",
@@ -4749,8 +4749,8 @@
     "swaras"
    ],
    "chunks": 1,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "tantrayukti",
@@ -4847,8 +4847,8 @@
     "buddhis"
    ],
    "chunks": 0,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "chesta",
@@ -4872,8 +4872,8 @@
     "chhestas"
    ],
    "chunks": 0,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "dravya",
@@ -5041,8 +5041,8 @@
     "prakrutis"
    ],
    "chunks": 0,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "prasava",
@@ -5085,30 +5085,7 @@
     "poorooshha",
     "poorooshhaa",
     "poorooshhaas",
-    "poorooshhas",
-    "purisa",
-    "purisaa",
-    "purisaas",
-    "purisas",
-    "purisha",
-    "purishaa",
-    "purishaas",
-    "purishas",
-    "purishha",
-    "purishhaa",
-    "purishhaas",
-    "purishhas",
-    "purusa",
-    "purusaa",
-    "purusaas",
-    "purusas",
-    "purushaa",
-    "purushaas",
-    "purushas",
-    "purushha",
-    "purushhaa",
-    "purushhaas",
-    "purushhas"
+    "poorooshhas"
    ],
    "chunks": 0,
    "from": "seed",
@@ -5257,8 +5234,8 @@
     "warnas"
    ],
    "chunks": 0,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "dhatu",
@@ -6017,8 +5994,8 @@
     "mamsharashas"
    ],
    "chunks": 7,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "mastu",
@@ -6675,8 +6652,8 @@
     "jwaras"
    ],
    "chunks": 64,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "pandu",
@@ -6802,8 +6779,8 @@
     "kshhayas"
    ],
    "chunks": 28,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "unmada",
@@ -6944,8 +6921,8 @@
     "dahas"
    ],
    "chunks": 22,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "udavarta",
@@ -6982,8 +6959,8 @@
     "anahas"
    ],
    "chunks": 21,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "prameha",
@@ -7016,8 +6993,8 @@
     "sosas"
    ],
    "chunks": 21,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "chhardi",
@@ -7049,8 +7026,8 @@
     "chhhardis"
    ],
    "chunks": 19,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "shotha",
@@ -7083,8 +7060,8 @@
     "adhmanas"
    ],
    "chunks": 17,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "krimi",
@@ -7323,8 +7300,8 @@
     "sophas"
    ],
    "chunks": 14,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "visha",
@@ -7596,8 +7573,8 @@
     "aruchis"
    ],
    "chunks": 10,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "granthi",
@@ -7951,7 +7928,7 @@
   {
    "tag": "agnimandya",
    "category": "disease",
-   "english": "power",
+   "english": "weak digestion, low digestive fire",
    "variants": [
     "aagneemaandyaa",
     "aagneemaandyaas",
@@ -8030,8 +8007,8 @@
     "madhumehas"
    ],
    "chunks": 7,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "paka",
@@ -8588,8 +8565,8 @@
     "murchhhas"
    ],
    "chunks": 4,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "pradara",
@@ -8676,8 +8653,8 @@
     "karsyas"
    ],
    "chunks": 3,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "shwitra",
@@ -8932,8 +8909,8 @@
     "watajas"
    ],
    "chunks": 1,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "atyagni",
@@ -8996,8 +8973,8 @@
     "kashas"
    ],
    "chunks": 0,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "trishna",
@@ -9949,14 +9926,7 @@
     "breehaatee",
     "breehaatees",
     "breehatee",
-    "breehatees",
-    "brihaati",
-    "brihaatis",
-    "brihatis",
-    "bruhaati",
-    "bruhaatis",
-    "bruhati",
-    "bruhatis"
+    "breehatees"
    ],
    "chunks": 20,
    "from": "latin gloss",
@@ -14167,30 +14137,7 @@
     "preesneepaarnee",
     "preesneepaarnees",
     "preesneeparnee",
-    "preesneeparnees",
-    "prishhnipaarni",
-    "prishhnipaarnis",
-    "prishhniparni",
-    "prishhniparnis",
-    "prishnipaarni",
-    "prishnipaarnis",
-    "prishniparnis",
-    "prisnipaarni",
-    "prisnipaarnis",
-    "prisniparni",
-    "prisniparnis",
-    "prushhnipaarni",
-    "prushhnipaarnis",
-    "prushhniparni",
-    "prushhniparnis",
-    "prushnipaarni",
-    "prushnipaarnis",
-    "prushniparni",
-    "prushniparnis",
-    "prusnipaarni",
-    "prusnipaarnis",
-    "prusniparni",
-    "prusniparnis"
+    "preesneeparnees"
    ],
    "chunks": 4,
    "from": "latin gloss",
@@ -20367,12 +20314,8 @@
    "variants": [
     "brihaatee",
     "brihaatees",
-    "brihaati",
-    "brihaatis",
     "brihatee",
     "brihatees",
-    "brihati",
-    "brihatis",
     "broohaatee",
     "broohaatees",
     "broohaati",
@@ -20383,11 +20326,8 @@
     "broohatis",
     "bruhaatee",
     "bruhaatees",
-    "bruhaati",
-    "bruhaatis",
     "bruhatee",
-    "bruhatees",
-    "bruhatis"
+    "bruhatees"
    ],
    "chunks": 1,
    "from": "latin gloss",
@@ -24682,26 +24622,14 @@
     "prishhneepaarnees",
     "prishhneeparnee",
     "prishhneeparnees",
-    "prishhnipaarni",
-    "prishhnipaarnis",
-    "prishhniparni",
-    "prishhniparnis",
     "prishneepaarnee",
     "prishneepaarnees",
     "prishneeparnee",
     "prishneeparnees",
-    "prishnipaarni",
-    "prishnipaarnis",
-    "prishniparni",
-    "prishniparnis",
     "prisneepaarnee",
     "prisneepaarnees",
     "prisneeparnee",
     "prisneeparnees",
-    "prisnipaarni",
-    "prisnipaarnis",
-    "prisniparni",
-    "prisniparnis",
     "prooshhneepaarnee",
     "prooshhneepaarnees",
     "prooshhneeparnee",
@@ -24730,25 +24658,14 @@
     "prushhneepaarnees",
     "prushhneeparnee",
     "prushhneeparnees",
-    "prushhnipaarni",
-    "prushhnipaarnis",
-    "prushhniparni",
-    "prushhniparnis",
     "prushneepaarnee",
     "prushneepaarnees",
     "prushneeparnee",
     "prushneeparnees",
-    "prushnipaarni",
-    "prushnipaarnis",
-    "prushniparnis",
     "prusneepaarnee",
     "prusneepaarnees",
     "prusneeparnee",
-    "prusneeparnees",
-    "prusnipaarni",
-    "prusnipaarnis",
-    "prusniparni",
-    "prusniparnis"
+    "prusneeparnees"
    ],
    "chunks": 1,
    "from": "latin gloss",
@@ -29667,30 +29584,7 @@
     "pureeshha",
     "pureeshhaa",
     "pureeshhaas",
-    "pureeshhas",
-    "purisa",
-    "purisaa",
-    "purisaas",
-    "purisas",
-    "purishaa",
-    "purishaas",
-    "purishas",
-    "purishha",
-    "purishhaa",
-    "purishhaas",
-    "purishhas",
-    "purusa",
-    "purusaa",
-    "purusaas",
-    "purusas",
-    "purusha",
-    "purushaa",
-    "purushaas",
-    "purushas",
-    "purushha",
-    "purushhaa",
-    "purushhaas",
-    "purushhas"
+    "pureeshhas"
    ],
    "chunks": 6,
    "from": "seed",
@@ -30461,7 +30355,7 @@
   {
    "tag": "hridya",
    "category": "quality",
-   "english": "heart",
+   "english": "cardiotonic, good for the heart",
    "variants": [
     "hreedya",
     "hreedyaa",
@@ -30514,8 +30408,8 @@
     "wiryas"
    ],
    "chunks": 6,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "gambhira",
@@ -31476,8 +31370,8 @@
     "kashhayas"
    ],
    "chunks": 33,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "katu",
@@ -31678,8 +31572,8 @@
     "swedanas"
    ],
    "chunks": 36,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "snehana",
@@ -31695,8 +31589,8 @@
     "snehanas"
    ],
    "chunks": 35,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "pachana",
@@ -31784,8 +31678,8 @@
     "brumhanas"
    ],
    "chunks": 23,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "kalka",
@@ -32018,8 +31912,8 @@
     "kwathas"
    ],
    "chunks": 12,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "parisheka",
@@ -33150,8 +33044,8 @@
     "upakramas"
    ],
    "chunks": 0,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "vati",
