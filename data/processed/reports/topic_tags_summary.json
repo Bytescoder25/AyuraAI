@@ -72,7 +72,6 @@
     "never_matched": [
       "apatya",
       "artavavaha",
-      "bastimarma",
       "bodhaka",
       "paricharaka",
       "shamanopaga",
@@ -88,7 +87,7 @@
       "kapha": 517,
       "pitta": 436,
       "agni": 282,
-      "basti": 275,
+      "basti": 276,
       "jwara": 245,
       "dhatu": 174,
       "gulma": 174,
@@ -126,12 +125,12 @@
     },
     "llm": {
       "model": "gpt-4o-mini",
-      "chunks_tagged": 0,
-      "asked": 0,
+      "chunks_tagged": 1,
+      "asked": 1,
       "from_cache": 0,
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "cost_usd": 0.0,
+      "input_tokens": 805,
+      "output_tokens": 23,
+      "cost_usd": 0.0001,
       "stopped_early": null,
       "new_tags_proposed": {}
     }

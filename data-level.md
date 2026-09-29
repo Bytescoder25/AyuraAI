@@ -62,6 +62,7 @@ closing line.
 | `mentions` verified to really occur in the chunk text | **100%** |
 | Topic-tag accuracy measured formally | **not measured** — samples read well, but there is no number |
 | Meanings that drive 3% or more of the tagging, reviewed | **100%** — 56 of 56 (4 were wrong and were corrected) |
+| Those meanings confirmed by the book's own glosses, not from memory | **94.6%** — 53 of 56; the other 3 the text never glosses |
 
 ## 4. What is missing, and what it costs
 
@@ -94,6 +95,9 @@ improvements to make once real questions show what matters.
 - `processing/chunk.py` — fails loudly if a passage is left out, text is lost, a
   chunk crosses a chapter or a link points nowhere; writes `reports/chunk_stats.json`.
 - `processing/tag_topics.py` — writes `reports/topic_tags_summary.json`.
+- Meanings were verified against the sources' own parenthetical glosses
+  ("hridya (cardiac tonic)"), which is evidence from the text rather than an
+  assistant's recollection; `processing/vocab_review.json` records each decision.
 - `processing/verify_processed.py` — the independent second opinion: it reads the
   *written* files and recomputes coverage, letter counts, Sanskrit, chunk
   boundaries, citations, links and tags from `data/raw/` and `data/processed/`

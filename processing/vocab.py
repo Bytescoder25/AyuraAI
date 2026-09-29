@@ -306,8 +306,12 @@ def build(chunks: list[dict], previous: dict) -> dict:
         if decision == "delete":
             entries.pop(tag, None)
         elif tag in entries:
-            fix = decision if isinstance(decision, dict) else {"category": decision}
-            entries[tag] = {**entries[tag], **fix, "from": "reviewed", "reviewed": True}
+            fix = dict(decision) if isinstance(decision, dict) else {"category": decision}
+            # "extra_variants": a spelling the rules cannot reach, such as the two-word
+            # "basti marma" the book actually prints. Added to the generated ones.
+            extra = fix.pop("extra_variants", [])
+            entries[tag] = {**entries[tag], **fix, "from": "reviewed", "reviewed": True,
+                            "variants": sorted(set(entries[tag]["variants"]) | set(extra))}
 
     # One entry per term, with its other spellings as variants.
     merged: dict[str, dict] = {}

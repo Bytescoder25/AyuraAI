@@ -78,7 +78,7 @@
   "hispida": "delete",
   "hridya": {
    "category": "quality",
-   "english": "cardiotonic, good for the heart"
+   "english": "cardiotonic, pleasing to the heart and liked by the mind"
   },
   "jalodara": "disease",
   "jeevaniya": "delete",
@@ -229,7 +229,7 @@
   "virechaka": "delete",
   "vishamashana": {
    "category": "concept",
-   "english": "irregular or untimely eating"
+   "english": "irregular eating — food in excess, too little, or at the wrong time"
   },
   "vishesha": "concept",
   "visuchika": "disease",
@@ -239,7 +239,10 @@
   "yavakshara": "diet",
   "bastimarma": {
    "category": "body",
-   "english": "the vital point at the bladder"
+   "english": "the vital point at the bladder, one of the three marma",
+   "extra_variants": [
+    "basti marma"
+   ]
   },
   "ajirna": {
    "category": "agni",
@@ -392,6 +395,7 @@
  },
  "notes": [
   "2026-09-29: a wrong meaning is also a tagging bug, because the meaning is matched against the English text. 'agnimandya (power)' tagged 316 chunks that merely said 'power'; agnimandya, bastimarma, hridya and vishamashana were corrected here.",
-  "2026-09-29: the 37 entries whose meaning does most of their matching (>=3% of chunks) were then read one by one and confirmed unchanged — by Claude, not by an Ayurveda expert (kwatha=decoction, jwara=fever, madhumeha=diabetes and so on). They are recorded here so verify_processed.py can insist every high-impact meaning has been looked at."
+  "2026-09-29: the 37 entries whose meaning does most of their matching (>=3% of chunks) were then read one by one and confirmed unchanged — by Claude, not by an Ayurveda expert (kwatha=decoction, jwara=fever, madhumeha=diabetes and so on). They are recorded here so verify_processed.py can insist every high-impact meaning has been looked at.",
+  "2026-09-29: the meanings above were then checked against the book's own parenthetical glosses, not from memory: 53 of the 56 high-impact meanings are confirmed by the text itself. hridya was widened to include 'liked by the mind' (the text's words), vishamashana took the text's sharper wording, and bastimarma gained the spelling the text actually prints, 'basti marma'."
  ]
 }

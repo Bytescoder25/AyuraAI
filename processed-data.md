@@ -247,7 +247,11 @@ translation often uses the English word ("skin" finds *twacha*). That makes a wr
 meaning a tagging bug: *agnimandya* was glossed "power", which tagged 316 chunks
 that merely said "power". Every meaning that carries 3% of the chunks or more has
 now been read and recorded, and `verify_processed.py` fails if a new one appears
-unreviewed. Meanings matched in more than 15% of chunks are never used at all, so
+unreviewed. They were checked **against the book's own parenthetical glosses**
+rather than from memory: of the 56, **53 are confirmed by the text itself**
+("hridya (cardiac tonic)", "vishamashana (irregular diet)"), and the other three
+(*chesta* activity, *upakrama* line of treatment, *vataja* caused by vata) the text
+never glosses. Meanings matched in more than 15% of chunks are never used at all, so
 *shareera* ("body", 48%) is only ever found by its Sanskrit spellings.
 
 Use it for filters ("chunks naming haritaki"), for analytics, and as an audit trail.
