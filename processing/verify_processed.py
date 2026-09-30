@@ -26,6 +26,7 @@ import tag_topics as tags  # noqa: E402
 RAW = ROOT / "data" / "raw"
 MERGED = ROOT / "data" / "processed" / "merged"
 CHUNKS = ROOT / "data" / "processed" / "chunks"
+REPORTS = ROOT / "data" / "processed" / "reports"
 VOCAB = Path(__file__).resolve().parent / "vocab.json"
 LETTERS = re.compile(r"[A-Za-z]")
 DEVANAGARI = re.compile(r"[\u0900-\u097F]")
@@ -296,6 +297,19 @@ def main() -> int:
             if {"chunk_id": c["chunk_id"], "link": link["link"]} not in target["commentary_links"]:
                 bad.append((c["chunk_id"], "missing back link"))
     check("bad commentary -> verse links", bad)
+    check("links of an unknown kind (only explicit and confirmed exist)",
+          [(c["chunk_id"], l["link"]) for c in commentary for l in c["explains"]
+           if l["link"] not in ("explicit", "confirmed")])
+    check("the same commentary linked to the same verse twice",
+          [c["chunk_id"] for c in commentary
+           if len({l["chunk_id"] for l in c["explains"]}) != len(c["explains"])])
+    confirmed = sum(1 for c in commentary for l in c["explains"] if l["link"] == "confirmed")
+    if confirmed:
+        report = REPORTS / "link_report.json"
+        scored = json.loads(report.read_text(encoding="utf-8")) if report.exists() else {}
+        check(f"{confirmed:,} confirmed links written without a measured precision above the floor",
+              [] if scored.get("measured", {}).get("precision", 0)
+              >= scored.get("precision_floor", 1) else ["no passing measurement on record"])
     bad = []
     for c in commentary:
         for cid in c["cites"]:

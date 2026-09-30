@@ -1,21 +1,21 @@
 {
- "generated": "2026-09-29",
+ "generated": "2026-09-30",
  "min_chunks": 5,
  "categories": {
   "agni": 11,
   "body": 37,
-  "concept": 105,
+  "concept": 117,
   "dhatu": 12,
   "diet": 51,
-  "disease": 105,
-  "dosha": 20,
+  "disease": 119,
+  "dosha": 21,
   "herb": 716,
   "mala": 5,
   "quality": 42,
   "season": 9,
-  "srotas": 14,
+  "srotas": 15,
   "taste": 7,
-  "therapy": 76
+  "therapy": 80
  },
  "skipped_english": [
   "abatement",
@@ -620,6 +620,7 @@
   "function",
   "furnishings",
   "gala",
+  "galli",
   "ganda",
   "gandharvas",
   "gara",
@@ -1352,6 +1353,7 @@
   "severity",
   "shade",
   "shadow",
+  "shaka",
   "shakha",
   "shakti",
   "shamelessness",
@@ -1583,6 +1585,7 @@
   "trombidium",
   "trotter",
   "truth",
+  "tula",
   "tulasi",
   "tumor",
   "tumors",
@@ -2759,7 +2762,7 @@
   {
    "tag": "shukla",
    "category": "body",
-   "english": "sclera",
+   "english": "white; the white of the eye",
    "variants": [
     "shhookla",
     "shhooklaa",
@@ -2786,8 +2789,8 @@
     "suklas"
    ],
    "chunks": 1,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "bastimarma",
@@ -3192,7 +3195,7 @@
   {
    "tag": "vikara",
    "category": "concept",
-   "english": "morbidity",
+   "english": "disorder, disease, a morbid change",
    "variants": [
     "veekaaraa",
     "veekaaraas",
@@ -3325,15 +3328,15 @@
   {
    "tag": "pramana",
    "category": "concept",
-   "english": "means of knowledge",
+   "english": "measure, quantity, proportion (dosage, body proportion)",
    "variants": [
     "praamaanaa",
     "praamaanaas",
     "pramanas"
    ],
    "chunks": 10,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "pravritti",
@@ -3680,7 +3683,7 @@
   {
    "tag": "upashaya",
    "category": "concept",
-   "english": "relief test",
+   "english": "relief from pacifying measures, a diagnostic trial",
    "variants": [
     "oopaasaayaa",
     "oopaasaayaas",
@@ -3707,8 +3710,8 @@
     "upashhayas"
    ],
    "chunks": 7,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "vaya",
@@ -4448,9 +4451,26 @@
    "reviewed": false
   },
   {
+   "tag": "achara",
+   "category": "concept",
+   "english": "conduct, observed practice",
+   "variants": [
+    "aachaaraa",
+    "aachaaraas",
+    "aachhaaraa",
+    "aachhaaraas",
+    "acharas",
+    "achhara",
+    "achharas"
+   ],
+   "chunks": 2,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "aushadhi",
    "category": "concept",
-   "english": "medicine",
+   "english": "medicinal herb, medicine",
    "variants": [
     "aaoosaadhee",
     "aaoosaadhees",
@@ -4501,8 +4521,8 @@
     "aushhadhis"
    ],
    "chunks": 2,
-   "from": "curated",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "bhishaja",
@@ -4560,6 +4580,51 @@
    ],
    "chunks": 2,
    "from": "seed",
+   "reviewed": false
+  },
+  {
+   "tag": "drishtanta",
+   "category": "concept",
+   "english": "an example both sides accept",
+   "variants": [
+    "dreeshhtaantaa",
+    "dreeshhtaantaas",
+    "dreeshhtanta",
+    "dreeshhtantas",
+    "dreeshtaantaa",
+    "dreeshtaantaas",
+    "dreeshtanta",
+    "dreeshtantas",
+    "dreestaantaa",
+    "dreestaantaas",
+    "dreestanta",
+    "dreestantas",
+    "drishhtaantaa",
+    "drishhtaantaas",
+    "drishhtanta",
+    "drishhtantas",
+    "drishtaantaa",
+    "drishtaantaas",
+    "drishtantas",
+    "dristaantaa",
+    "dristaantaas",
+    "dristanta",
+    "dristantas",
+    "drushhtaantaa",
+    "drushhtaantaas",
+    "drushhtanta",
+    "drushhtantas",
+    "drushtaantaa",
+    "drushtaantaas",
+    "drushtanta",
+    "drushtantas",
+    "drustaantaa",
+    "drustaantaas",
+    "drustanta",
+    "drustantas"
+   ],
+   "chunks": 2,
+   "from": "curated",
    "reviewed": false
   },
   {
@@ -4683,6 +4748,31 @@
    "reviewed": false
   },
   {
+   "tag": "panchamahabhuta",
+   "category": "concept",
+   "english": "the five great elements",
+   "variants": [
+    "paanchaamaahaabhootaa",
+    "paanchaamaahaabhootaas",
+    "paanchaamaahaabhutaa",
+    "paanchaamaahaabhutaas",
+    "paanchhaamaahaabhootaa",
+    "paanchhaamaahaabhootaas",
+    "paanchhaamaahaabhutaa",
+    "paanchhaamaahaabhutaas",
+    "panchamahabhoota",
+    "panchamahabhootas",
+    "panchamahabhutas",
+    "panchhamahabhoota",
+    "panchhamahabhootas",
+    "panchhamahabhuta",
+    "panchhamahabhutas"
+   ],
+   "chunks": 1,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "purvarupa",
    "category": "concept",
    "english": "premonitory sign",
@@ -4754,6 +4844,87 @@
    "reviewed": true
   },
   {
+   "tag": "swasthavritta",
+   "category": "concept",
+   "english": "the regimen for staying healthy",
+   "variants": [
+    "shvaashthaavreettaa",
+    "shvaashthaavreettaas",
+    "shvaashthaavrittaa",
+    "shvaashthaavrittaas",
+    "shvaashthaavruttaa",
+    "shvaashthaavruttaas",
+    "shvashthavreetta",
+    "shvashthavreettas",
+    "shvashthavritta",
+    "shvashthavrittas",
+    "shvashthavrutta",
+    "shvashthavruttas",
+    "shwaashthaavreettaa",
+    "shwaashthaavreettaas",
+    "shwaashthaavrittaa",
+    "shwaashthaavrittaas",
+    "shwaashthaavruttaa",
+    "shwaashthaavruttaas",
+    "shwaashthaawreettaa",
+    "shwaashthaawreettaas",
+    "shwaashthaawrittaa",
+    "shwaashthaawrittaas",
+    "shwaashthaawruttaa",
+    "shwaashthaawruttaas",
+    "shwashthavreetta",
+    "shwashthavreettas",
+    "shwashthavritta",
+    "shwashthavrittas",
+    "shwashthavrutta",
+    "shwashthavruttas",
+    "shwashthawreetta",
+    "shwashthawreettas",
+    "shwashthawritta",
+    "shwashthawrittas",
+    "shwashthawrutta",
+    "shwashthawruttas",
+    "svaasthaavreettaa",
+    "svaasthaavreettaas",
+    "svaasthaavrittaa",
+    "svaasthaavrittaas",
+    "svaasthaavruttaa",
+    "svaasthaavruttaas",
+    "svasthavreetta",
+    "svasthavreettas",
+    "svasthavritta",
+    "svasthavrittas",
+    "svasthavrutta",
+    "svasthavruttas",
+    "swaasthaavreettaa",
+    "swaasthaavreettaas",
+    "swaasthaavrittaa",
+    "swaasthaavrittaas",
+    "swaasthaavruttaa",
+    "swaasthaavruttaas",
+    "swaasthaawreettaa",
+    "swaasthaawreettaas",
+    "swaasthaawrittaa",
+    "swaasthaawrittaas",
+    "swaasthaawruttaa",
+    "swaasthaawruttaas",
+    "swasthavreetta",
+    "swasthavreettas",
+    "swasthavrittas",
+    "swasthavrutta",
+    "swasthavruttas",
+    "swasthawreetta",
+    "swasthawreettas",
+    "swasthawritta",
+    "swasthawrittas",
+    "swasthawrutta",
+    "swasthawruttas"
+   ],
+   "chunks": 1,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "tantrayukti",
    "category": "concept",
    "english": "principles of exposition",
@@ -4776,6 +4947,23 @@
    ],
    "chunks": 1,
    "from": "seed",
+   "reviewed": false
+  },
+  {
+   "tag": "vada",
+   "category": "concept",
+   "english": "debate, discussion of a thesis",
+   "variants": [
+    "vaadaa",
+    "vaadaas",
+    "vadas",
+    "waadaa",
+    "waadaas",
+    "wada",
+    "wadas"
+   ],
+   "chunks": 1,
+   "from": "curated",
    "reviewed": false
   },
   {
@@ -4854,7 +5042,7 @@
   {
    "tag": "chesta",
    "category": "concept",
-   "english": "activity",
+   "english": "movement, activity",
    "variants": [
     "cheshta",
     "cheshtaa",
@@ -4877,6 +5065,44 @@
    "reviewed": true
   },
   {
+   "tag": "daiva",
+   "category": "concept",
+   "english": "fate, what is carried over from past deeds",
+   "variants": [
+    "daaeevaa",
+    "daaeevaas",
+    "daaeewaa",
+    "daaeewaas",
+    "daaivaa",
+    "daaivaas",
+    "daaiwaa",
+    "daaiwaas",
+    "daeeva",
+    "daeevas",
+    "daeewa",
+    "daeewas",
+    "daivas",
+    "daiwa",
+    "daiwas"
+   ],
+   "chunks": 0,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
+   "tag": "dharma",
+   "category": "concept",
+   "english": "right conduct, duty",
+   "variants": [
+    "dhaarmaa",
+    "dhaarmaas",
+    "dharmas"
+   ],
+   "chunks": 0,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "dravya",
    "category": "concept",
    "english": "substance",
@@ -4888,6 +5114,19 @@
     "dravyas",
     "drawya",
     "drawyas"
+   ],
+   "chunks": 0,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
+   "tag": "jalpa",
+   "category": "concept",
+   "english": "wrangling debate, arguing to win",
+   "variants": [
+    "jaalpaa",
+    "jaalpaas",
+    "jalpas"
    ],
    "chunks": 0,
    "from": "curated",
@@ -4921,6 +5160,19 @@
    ],
    "chunks": 0,
    "from": "seed",
+   "reviewed": false
+  },
+  {
+   "tag": "loka",
+   "category": "concept",
+   "english": "the world",
+   "variants": [
+    "lokaa",
+    "lokaas",
+    "lokas"
+   ],
+   "chunks": 0,
+   "from": "curated",
    "reviewed": false
   },
   {
@@ -5110,6 +5362,23 @@
    "reviewed": false
   },
   {
+   "tag": "samskara",
+   "category": "concept",
+   "english": "processing that changes a substance's qualities",
+   "variants": [
+    "saamskaaraa",
+    "saamskaaraas",
+    "samskaras",
+    "shaamshkaaraa",
+    "shaamshkaaraas",
+    "shamshkara",
+    "shamshkaras"
+   ],
+   "chunks": 0,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "satva",
    "category": "concept",
    "english": "mind",
@@ -5132,6 +5401,31 @@
    ],
    "chunks": 0,
    "from": "seed",
+   "reviewed": false
+  },
+  {
+   "tag": "siddhanta",
+   "category": "concept",
+   "english": "an established conclusion",
+   "variants": [
+    "seeddhaantaa",
+    "seeddhaantaas",
+    "seeddhanta",
+    "seeddhantas",
+    "sheeddhaantaa",
+    "sheeddhaantaas",
+    "sheeddhanta",
+    "sheeddhantas",
+    "shiddhaantaa",
+    "shiddhaantaas",
+    "shiddhanta",
+    "shiddhantas",
+    "siddhaantaa",
+    "siddhaantaas",
+    "siddhantas"
+   ],
+   "chunks": 0,
+   "from": "curated",
    "reviewed": false
   },
   {
@@ -5237,6 +5531,31 @@
    "chunks": 0,
    "from": "reviewed",
    "reviewed": true
+  },
+  {
+   "tag": "vitanda",
+   "category": "concept",
+   "english": "destructive debate, contradicting without a thesis",
+   "variants": [
+    "veetaandaa",
+    "veetaandaas",
+    "veetanda",
+    "veetandas",
+    "vitaandaa",
+    "vitaandaas",
+    "vitandas",
+    "weetaandaa",
+    "weetaandaas",
+    "weetanda",
+    "weetandas",
+    "witaandaa",
+    "witaandaas",
+    "witanda",
+    "witandas"
+   ],
+   "chunks": 0,
+   "from": "curated",
+   "reviewed": false
   },
   {
    "tag": "dhatu",
@@ -7844,6 +8163,63 @@
    "reviewed": true
   },
   {
+   "tag": "shvayathu",
+   "category": "disease",
+   "english": "swelling",
+   "variants": [
+    "shhvaayaathoo",
+    "shhvaayaathoos",
+    "shhvaayaathu",
+    "shhvaayaathus",
+    "shhvayathoo",
+    "shhvayathoos",
+    "shhvayathu",
+    "shhvayathus",
+    "shhwaayaathoo",
+    "shhwaayaathoos",
+    "shhwaayaathu",
+    "shhwaayaathus",
+    "shhwayathoo",
+    "shhwayathoos",
+    "shhwayathu",
+    "shhwayathus",
+    "shvaayaathoo",
+    "shvaayaathoos",
+    "shvaayaathu",
+    "shvaayaathus",
+    "shvayathoo",
+    "shvayathoos",
+    "shvayathus",
+    "shwaayaathoo",
+    "shwaayaathoos",
+    "shwaayaathu",
+    "shwaayaathus",
+    "shwayathoo",
+    "shwayathoos",
+    "shwayathu",
+    "shwayathus",
+    "svaayaathoo",
+    "svaayaathoos",
+    "svaayaathu",
+    "svaayaathus",
+    "svayathoo",
+    "svayathoos",
+    "svayathu",
+    "svayathus",
+    "swaayaathoo",
+    "swaayaathoos",
+    "swaayaathu",
+    "swaayaathus",
+    "swayathoo",
+    "swayathoos",
+    "swayathu",
+    "swayathus"
+   ],
+   "chunks": 8,
+   "from": "reviewed",
+   "reviewed": true
+  },
+  {
    "tag": "utklesha",
    "category": "disease",
    "english": "precipitation",
@@ -8331,6 +8707,27 @@
    "reviewed": true
   },
   {
+   "tag": "kshayaja",
+   "category": "disease",
+   "english": "arising from wasting",
+   "variants": [
+    "ksaayaajaa",
+    "ksaayaajaas",
+    "ksayaja",
+    "ksayajas",
+    "kshaayaajaa",
+    "kshaayaajaas",
+    "kshayajas",
+    "kshhaayaajaa",
+    "kshhaayaajaas",
+    "kshhayaja",
+    "kshhayajas"
+   ],
+   "chunks": 5,
+   "from": "reviewed",
+   "reviewed": true
+  },
+  {
    "tag": "mahagada",
    "category": "disease",
    "english": "grave disease",
@@ -8570,6 +8967,23 @@
    "reviewed": true
   },
   {
+   "tag": "mutraghata",
+   "category": "disease",
+   "english": "obstruction of urine",
+   "variants": [
+    "mootraaghaataa",
+    "mootraaghaataas",
+    "mootraghata",
+    "mootraghatas",
+    "mutraaghaataa",
+    "mutraaghaataas",
+    "mutraghatas"
+   ],
+   "chunks": 4,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "pradara",
    "category": "disease",
    "english": "excessive menstrual bleeding",
@@ -8601,6 +9015,31 @@
    ],
    "chunks": 4,
    "from": "seed",
+   "reviewed": false
+  },
+  {
+   "tag": "svarabheda",
+   "category": "disease",
+   "english": "hoarseness of the voice",
+   "variants": [
+    "shvaaraabhedaa",
+    "shvaaraabhedaas",
+    "shvarabheda",
+    "shvarabhedas",
+    "shwaaraabhedaa",
+    "shwaaraabhedaas",
+    "shwarabheda",
+    "shwarabhedas",
+    "svaaraabhedaa",
+    "svaaraabhedaas",
+    "svarabhedas",
+    "swaaraabhedaa",
+    "swaaraabhedaas",
+    "swarabheda",
+    "swarabhedas"
+   ],
+   "chunks": 4,
+   "from": "curated",
    "reviewed": false
   },
   {
@@ -8658,6 +9097,31 @@
    "reviewed": true
   },
   {
+   "tag": "raktatisara",
+   "category": "disease",
+   "english": "diarrhoea with blood",
+   "variants": [
+    "raaktaateesaaraa",
+    "raaktaateesaaraas",
+    "raaktaateeshaaraa",
+    "raaktaateeshaaraas",
+    "raaktaatisaaraa",
+    "raaktaatisaaraas",
+    "raaktaatishaaraa",
+    "raaktaatishaaraas",
+    "raktateesara",
+    "raktateesaras",
+    "raktateeshara",
+    "raktateesharas",
+    "raktatisaras",
+    "raktatishara",
+    "raktatisharas"
+   ],
+   "chunks": 3,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "shwitra",
    "category": "disease",
    "english": "leucoderma",
@@ -8712,6 +9176,84 @@
    ],
    "chunks": 3,
    "from": "seed",
+   "reviewed": false
+  },
+  {
+   "tag": "atikrisha",
+   "category": "disease",
+   "english": "excessive emaciation",
+   "variants": [
+    "aateekreesaa",
+    "aateekreesaas",
+    "aateekreeshaa",
+    "aateekreeshaas",
+    "aateekreeshhaa",
+    "aateekreeshhaas",
+    "aatikrisaa",
+    "aatikrisaas",
+    "aatikrishaa",
+    "aatikrishaas",
+    "aatikrishhaa",
+    "aatikrishhaas",
+    "aatikrusaa",
+    "aatikrusaas",
+    "aatikrushaa",
+    "aatikrushaas",
+    "aatikrushhaa",
+    "aatikrushhaas",
+    "ateekreesa",
+    "ateekreesas",
+    "ateekreesha",
+    "ateekreeshas",
+    "ateekreeshha",
+    "ateekreeshhas",
+    "atikrisa",
+    "atikrisas",
+    "atikrishas",
+    "atikrishha",
+    "atikrishhas",
+    "atikrusa",
+    "atikrusas",
+    "atikrusha",
+    "atikrushas",
+    "atikrushha",
+    "atikrushhas"
+   ],
+   "chunks": 2,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
+   "tag": "chhidrodara",
+   "category": "disease",
+   "english": "abdominal disease from a perforated gut",
+   "variants": [
+    "cheedrodaaraa",
+    "cheedrodaaraas",
+    "cheedrodara",
+    "cheedrodaras",
+    "chheedrodaaraa",
+    "chheedrodaaraas",
+    "chheedrodara",
+    "chheedrodaras",
+    "chhheedrodaaraa",
+    "chhheedrodaaraas",
+    "chhheedrodara",
+    "chhheedrodaras",
+    "chhhidrodaaraa",
+    "chhhidrodaaraas",
+    "chhhidrodara",
+    "chhhidrodaras",
+    "chhidrodaaraa",
+    "chhidrodaaraas",
+    "chhidrodaras",
+    "chidrodaaraa",
+    "chidrodaaraas",
+    "chidrodara",
+    "chidrodaras"
+   ],
+   "chunks": 2,
+   "from": "curated",
    "reviewed": false
   },
   {
@@ -8897,6 +9439,56 @@
    "reviewed": false
   },
   {
+   "tag": "sannipatika",
+   "category": "disease",
+   "english": "caused by all three doshas together",
+   "variants": [
+    "saanneepaateekaa",
+    "saanneepaateekaas",
+    "saannipaatikaa",
+    "saannipaatikaas",
+    "sanneepateeka",
+    "sanneepateekas",
+    "sannipatikas",
+    "shaanneepaateekaa",
+    "shaanneepaateekaas",
+    "shaannipaatikaa",
+    "shaannipaatikaas",
+    "shanneepateeka",
+    "shanneepateekas",
+    "shannipatika",
+    "shannipatikas"
+   ],
+   "chunks": 1,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
+   "tag": "sannipatodara",
+   "category": "disease",
+   "english": "abdominal disease caused by all three doshas",
+   "variants": [
+    "saanneepaatodaaraa",
+    "saanneepaatodaaraas",
+    "saannipaatodaaraa",
+    "saannipaatodaaraas",
+    "sanneepatodara",
+    "sanneepatodaras",
+    "sannipatodaras",
+    "shaanneepaatodaaraa",
+    "shaanneepaatodaaraas",
+    "shaannipaatodaaraa",
+    "shaannipaatodaaraas",
+    "shanneepatodara",
+    "shanneepatodaras",
+    "shannipatodara",
+    "shannipatodaras"
+   ],
+   "chunks": 1,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "vataja",
    "category": "disease",
    "english": "caused by vata",
@@ -8912,6 +9504,44 @@
    "chunks": 1,
    "from": "reviewed",
    "reviewed": true
+  },
+  {
+   "tag": "vatodara",
+   "category": "disease",
+   "english": "abdominal disease caused by vata",
+   "variants": [
+    "vaatodaaraa",
+    "vaatodaaraas",
+    "vatodaras",
+    "waatodaaraa",
+    "waatodaaraas",
+    "watodara",
+    "watodaras"
+   ],
+   "chunks": 1,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
+   "tag": "yakritodara",
+   "category": "disease",
+   "english": "abdominal disease of the liver",
+   "variants": [
+    "yaakreetodaaraa",
+    "yaakreetodaaraas",
+    "yaakritodaaraa",
+    "yaakritodaaraas",
+    "yaakrutodaaraa",
+    "yaakrutodaaraas",
+    "yakreetodara",
+    "yakreetodaras",
+    "yakritodaras",
+    "yakrutodara",
+    "yakrutodaras"
+   ],
+   "chunks": 1,
+   "from": "curated",
+   "reviewed": false
   },
   {
    "tag": "atyagni",
@@ -8961,6 +9591,23 @@
    "reviewed": false
   },
   {
+   "tag": "kaphodara",
+   "category": "disease",
+   "english": "abdominal disease caused by kapha",
+   "variants": [
+    "kaafodaaraa",
+    "kaafodaaraas",
+    "kaaphodaaraa",
+    "kaaphodaaraas",
+    "kafodara",
+    "kafodaras",
+    "kaphodaras"
+   ],
+   "chunks": 0,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "kasa",
    "category": "disease",
    "english": "cough",
@@ -8976,6 +9623,48 @@
    "chunks": 0,
    "from": "reviewed",
    "reviewed": true
+  },
+  {
+   "tag": "pittodara",
+   "category": "disease",
+   "english": "abdominal disease caused by pitta",
+   "variants": [
+    "peettodaaraa",
+    "peettodaaraas",
+    "peettodara",
+    "peettodaras",
+    "pittodaaraa",
+    "pittodaaraas",
+    "pittodaras"
+   ],
+   "chunks": 0,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
+   "tag": "sannipataja",
+   "category": "disease",
+   "english": "caused by all three doshas together",
+   "variants": [
+    "saanneepaataajaa",
+    "saanneepaataajaas",
+    "saannipaataajaa",
+    "saannipaataajaas",
+    "sanneepataja",
+    "sanneepatajas",
+    "sannipatajas",
+    "shaanneepaataajaa",
+    "shaanneepaataajaas",
+    "shaannipaataajaa",
+    "shaannipaataajaas",
+    "shanneepataja",
+    "shanneepatajas",
+    "shannipataja",
+    "shannipatajas"
+   ],
+   "chunks": 0,
+   "from": "curated",
+   "reviewed": false
   },
   {
    "tag": "trishna",
@@ -9191,6 +9880,15 @@
    ],
    "chunks": 3,
    "from": "seed",
+   "reviewed": false
+  },
+  {
+   "tag": "samana",
+   "category": "dosha",
+   "english": "samana vata, the wind beside the digestive fire",
+   "variants": [],
+   "chunks": 2,
+   "from": "curated",
    "reviewed": false
   },
   {
@@ -14860,6 +15558,27 @@
    "reviewed": false
   },
   {
+   "tag": "daru",
+   "category": "herb",
+   "english": "Cedrus deodara",
+   "variants": [
+    "daari",
+    "daaris",
+    "daaroo",
+    "daaroos",
+    "daaru",
+    "daarus",
+    "dari",
+    "daris",
+    "daroo",
+    "daroos",
+    "darus"
+   ],
+   "chunks": 3,
+   "from": "latin gloss",
+   "reviewed": false
+  },
+  {
    "tag": "dermatoses",
    "category": "herb",
    "english": "Brythema group",
@@ -16323,27 +17042,6 @@
     "chirabilvas",
     "chirabilwa",
     "chirabilwas"
-   ],
-   "chunks": 2,
-   "from": "latin gloss",
-   "reviewed": false
-  },
-  {
-   "tag": "daru",
-   "category": "herb",
-   "english": "Cedrus deodara",
-   "variants": [
-    "daari",
-    "daaris",
-    "daaroo",
-    "daaroos",
-    "daaru",
-    "daarus",
-    "dari",
-    "daris",
-    "daroo",
-    "daroos",
-    "darus"
    ],
    "chunks": 2,
    "from": "latin gloss",
@@ -18431,6 +19129,63 @@
    ],
    "chunks": 2,
    "from": "latin gloss",
+   "reviewed": false
+  },
+  {
+   "tag": "shilajatu",
+   "category": "herb",
+   "english": "asphaltum, mineral pitch",
+   "variants": [
+    "seelaajaatoo",
+    "seelaajaatoos",
+    "seelaajaatu",
+    "seelaajaatus",
+    "seelajatoo",
+    "seelajatoos",
+    "seelajatu",
+    "seelajatus",
+    "sheelaajaatoo",
+    "sheelaajaatoos",
+    "sheelaajaatu",
+    "sheelaajaatus",
+    "sheelajatoo",
+    "sheelajatoos",
+    "sheelajatu",
+    "sheelajatus",
+    "shheelaajaatoo",
+    "shheelaajaatoos",
+    "shheelaajaatu",
+    "shheelaajaatus",
+    "shheelajatoo",
+    "shheelajatoos",
+    "shheelajatu",
+    "shheelajatus",
+    "shhilaajaatoo",
+    "shhilaajaatoos",
+    "shhilaajaatu",
+    "shhilaajaatus",
+    "shhilajatoo",
+    "shhilajatoos",
+    "shhilajatu",
+    "shhilajatus",
+    "shilaajaatoo",
+    "shilaajaatoos",
+    "shilaajaatu",
+    "shilaajaatus",
+    "shilajatoo",
+    "shilajatoos",
+    "shilajatus",
+    "silaajaatoo",
+    "silaajaatoos",
+    "silaajaatu",
+    "silaajaatus",
+    "silajatoo",
+    "silajatoos",
+    "silajatu",
+    "silajatus"
+   ],
+   "chunks": 2,
+   "from": "curated",
    "reviewed": false
   },
   {
@@ -25419,27 +26174,6 @@
    "reviewed": false
   },
   {
-   "tag": "shaka-",
-   "category": "herb",
-   "english": "Sesamum indicum Linn.",
-   "variants": [
-    "saakaa-",
-    "saakaa-s",
-    "saka-",
-    "saka-s",
-    "shaakaa-",
-    "shaakaa-s",
-    "shaka-s",
-    "shhaakaa-",
-    "shhaakaa-s",
-    "shhaka-",
-    "shhaka-s"
-   ],
-   "chunks": 1,
-   "from": "latin gloss",
-   "reviewed": false
-  },
-  {
    "tag": "shakhashraya",
    "category": "herb",
    "english": "Obstructive jaundice",
@@ -29392,33 +30126,33 @@
    "reviewed": false
   },
   {
-   "tag": "yavashakam-",
+   "tag": "yavashakam",
    "category": "herb",
    "english": "Chenopodium purpurascens",
    "variants": [
-    "yaavaasaakaam-",
-    "yaavaasaakaam-s",
-    "yaavaashaakaam-",
-    "yaavaashaakaam-s",
-    "yaavaashhaakaam-",
-    "yaavaashhaakaam-s",
-    "yaawaasaakaam-",
-    "yaawaasaakaam-s",
-    "yaawaashaakaam-",
-    "yaawaashaakaam-s",
-    "yaawaashhaakaam-",
-    "yaawaashhaakaam-s",
-    "yavasakam-",
-    "yavasakam-s",
-    "yavashakam-s",
-    "yavashhakam-",
-    "yavashhakam-s",
-    "yawasakam-",
-    "yawasakam-s",
-    "yawashakam-",
-    "yawashakam-s",
-    "yawashhakam-",
-    "yawashhakam-s"
+    "yaavaasaakaam",
+    "yaavaasaakaams",
+    "yaavaashaakaam",
+    "yaavaashaakaams",
+    "yaavaashhaakaam",
+    "yaavaashhaakaams",
+    "yaawaasaakaam",
+    "yaawaasaakaams",
+    "yaawaashaakaam",
+    "yaawaashaakaams",
+    "yaawaashhaakaam",
+    "yaawaashhaakaams",
+    "yavasakam",
+    "yavasakams",
+    "yavashakams",
+    "yavashhakam",
+    "yavashhakams",
+    "yawasakam",
+    "yawasakams",
+    "yawashakam",
+    "yawashakams",
+    "yawashhakam",
+    "yawashhakams"
    ],
    "chunks": 1,
    "from": "latin gloss",
@@ -30859,6 +31593,23 @@
    "reviewed": false
   },
   {
+   "tag": "manovaha",
+   "category": "srotas",
+   "english": "the channels of the mind",
+   "variants": [
+    "maanovaahaa",
+    "maanovaahaas",
+    "maanowaahaa",
+    "maanowaahaas",
+    "manovahas",
+    "manowaha",
+    "manowahas"
+   ],
+   "chunks": 1,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "pranavaha",
    "category": "srotas",
    "english": "channels of breath",
@@ -32174,7 +32925,7 @@
   {
    "tag": "stambhana",
    "category": "therapy",
-   "english": "astringing",
+   "english": "styptic, checking or stopping therapy",
    "variants": [
     "shtaambhaanaa",
     "shtaambhaanaas",
@@ -32185,8 +32936,8 @@
     "stambhanas"
    ],
    "chunks": 9,
-   "from": "seed",
-   "reviewed": false
+   "from": "reviewed",
+   "reviewed": true
   },
   {
    "tag": "anupana",
@@ -32252,13 +33003,6 @@
    "category": "therapy",
    "english": "pacifying",
    "variants": [
-    "saamaanaa",
-    "saamaanaas",
-    "samana",
-    "samanas",
-    "shaamaanaa",
-    "shaamaanaas",
-    "shamanas",
     "shhaamaanaa",
     "shhaamaanaas",
     "shhamana",
@@ -32721,6 +33465,19 @@
    "reviewed": false
   },
   {
+   "tag": "ropana",
+   "category": "therapy",
+   "english": "healing of a wound",
+   "variants": [
+    "ropaanaa",
+    "ropaanaas",
+    "ropanas"
+   ],
+   "chunks": 4,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "avaleha",
    "category": "therapy",
    "english": "linctus",
@@ -32910,6 +33667,56 @@
    "reviewed": false
   },
   {
+   "tag": "sattvavajaya",
+   "category": "therapy",
+   "english": "control of the mind, psychotherapy",
+   "variants": [
+    "saattvaavaajaayaa",
+    "saattvaavaajaayaas",
+    "saattwaawaajaayaa",
+    "saattwaawaajaayaas",
+    "sattvavajayas",
+    "sattwawajaya",
+    "sattwawajayas",
+    "shaattvaavaajaayaa",
+    "shaattvaavaajaayaas",
+    "shaattwaawaajaayaa",
+    "shaattwaawaajaayaas",
+    "shattvavajaya",
+    "shattvavajayas",
+    "shattwawajaya",
+    "shattwawajayas"
+   ],
+   "chunks": 1,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
+   "tag": "snehabasti",
+   "category": "therapy",
+   "english": "enema of oil or fat",
+   "variants": [
+    "shnehaabaashtee",
+    "shnehaabaashtees",
+    "shnehaabaashti",
+    "shnehaabaashtis",
+    "shnehabashtee",
+    "shnehabashtees",
+    "shnehabashti",
+    "shnehabashtis",
+    "snehaabaastee",
+    "snehaabaastees",
+    "snehaabaasti",
+    "snehaabaastis",
+    "snehabastee",
+    "snehabastees",
+    "snehabastis"
+   ],
+   "chunks": 1,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "ashchyotana",
    "category": "therapy",
    "english": "eye drops",
@@ -32957,6 +33764,19 @@
    ],
    "chunks": 0,
    "from": "seed",
+   "reviewed": false
+  },
+  {
+   "tag": "kizhi",
+   "category": "therapy",
+   "english": "fomentation with a heated bolus",
+   "variants": [
+    "keezhee",
+    "keezhees",
+    "kizhis"
+   ],
+   "chunks": 0,
+   "from": "curated",
    "reviewed": false
   },
   {

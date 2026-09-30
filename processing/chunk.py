@@ -602,21 +602,40 @@ def closing_lines(chapters: list[dict]) -> list[dict]:
     return rows
 
 
-def carry_over_tags(chunks: list[dict]) -> int:
-    """Keep the tags of chunks whose text has not changed, so re-running this step
-    never throws away the work of step 4 (processing/tag_topics.py)."""
+def carry_over_tags(chunks: list[dict]) -> tuple[int, int]:
+    """Keep the tags and the confirmed links of chunks whose text has not changed, so
+    re-running this step never throws away the work of the steps after it
+    (``tag_topics.py`` and ``link_commentary.py``).
+
+    Links this step makes itself (``explicit``) are rebuilt from the text every run.
+    A ``confirmed`` link was bought from the model, so it is carried over instead;
+    ``link_commentary.py`` can also restore them from its cache without asking again.
+    """
     path = OUT / "all_chunks.json"
     if not path.exists():
-        return 0
+        return 0, 0
     before = {c["chunk_id"]: c for c in json.loads(path.read_text(encoding="utf-8"))}
-    kept = 0
+    by_id = {c["chunk_id"]: c for c in chunks}
+    kept = links = 0
     for chunk in chunks:
         old = before.get(chunk["chunk_id"])
-        if old and old.get("english_text") == chunk["english_text"] and (old.get("topic_tags") or old.get("mentions")):
+        if not old or old.get("english_text") != chunk["english_text"]:
+            continue
+        if old.get("topic_tags") or old.get("mentions"):
             chunk["topic_tags"] = old.get("topic_tags", [])
             chunk["mentions"] = old.get("mentions", {})
             kept += 1
-    return kept
+        for link in old.get("explains", []):
+            target = by_id.get(link["chunk_id"])
+            if link["link"] != "confirmed" or not target:
+                continue
+            # Only if the verse chunk is unchanged too: a link points at a text.
+            if before.get(link["chunk_id"], {}).get("english_text") != target["english_text"]:
+                continue
+            chunk["explains"].append(dict(link))
+            target["commentary_links"].append({"chunk_id": chunk["chunk_id"], "link": "confirmed"})
+            links += 1
+    return kept, links
 
 
 def check(chunks: list[dict], chapters: list[dict], commentaries: list[dict]) -> list[str]:
@@ -702,7 +721,7 @@ def main() -> int:
         link_by_topic(scored, choice)
     link_back(chunks)
 
-    carried = carry_over_tags(chunks)
+    carried, carried_links = carry_over_tags(chunks)
     problems = check(chunks, chapters, commentaries)
 
     OUT.mkdir(parents=True, exist_ok=True)
@@ -755,7 +774,8 @@ def main() -> int:
     print(f"  topic-link thresholds {choice}")
     print(f"  verse chunks with commentary {stats['verse_chunks']['with_commentary']:,}; "
           f"embedding tokens ≈ {stats['embedding_tokens_total']:,}")
-    print(f"  tags carried over from the previous run: {carried:,}")
+    print(f"  tags carried over from the previous run: {carried:,}"
+          + (f"; confirmed commentary links kept: {carried_links:,}" if carried_links else ""))
     print("  problems:", problems[:10] if problems else "none")
     return 1 if problems else 0
 

@@ -51,7 +51,9 @@ MAX_NEW_TAGS = 2      # and NEW_TAGS_WITHOUT_MENTIONS where the chunk names no k
 NEW_TAGS_WITHOUT_MENTIONS = 5
 GENERIC_TAGS = {"disease", "diseases", "therapy", "therapies", "treatment", "diet", "medicine",
                 "health", "ayurveda", "classification", "description", "management", "general",
-                "pain", "symptoms", "signs", "properties", "qualities", "effects"}
+                "pain", "symptoms", "signs", "properties", "qualities", "effects",
+                # Sanskrit-looking words the model builds that the book never uses.
+                "avarna", "majjadhatu"}
 # What the model tends to propose -> the term this project uses. Its own suggestions
 # showed what was missing; the rest were added to the vocabulary instead.
 ALIASES = {
@@ -67,6 +69,20 @@ ALIASES = {
     "prognosis": "sadhyasadhyata", "knowledge": "jnana", "immunity": "vyadhikshamatva",
     "sharira": "shareera", "veerya": "virya", "santarpaniya": "santarpana",
     "santarpanajanya": "santarpana",
+    # Spellings the model reached for that we already hold under another one.
+    # "samana" (samana vata) is deliberately NOT folded into "shamana" (pacifying):
+    # the spelling key collapses sh/s, but they are two different words.
+    "shvasa": "shwasa", "sotha": "shotha", "aragwadha": "aragvadha", "dhumapana": "dhoomapana",
+    "marmas": "marma", "teekshna": "tikshna", "tvacha": "twacha", "shaithilya": "saithilya",
+    "amalaka": "aamalaka", "yonivyapat": "yonivyapad", "sattva": "satva", "vayu": "vata",
+    # English words the model used for a term we hold in Sanskrit.
+    "anorexia": "arochaka", "ghee": "ghrita", "soul": "atma", "diabetes": "madhumeha",
+    "mind": "manas", "constipation": "vibandha", "heart": "hridaya", "surgery": "shastra",
+    "hemorrhoids": "arsha", "haemorrhoids": "arsha", "diarrhea": "atisara", "diarrhoea": "atisara",
+    "impotency": "klaibya", "phthisis": "rajayakshma", "debate": "vada",
+    "ushira": "usheera", "atman": "atma", "consciousness": "sanjna", "diagnosis": "nidana",
+    "therapeutics": "chikitsa", "medicated ghee": "ghrita", "herbs": "aushadhi",
+    "bottle gourd": "alabu", "ropan": "ropana",
 }
 WORKERS = 4
 SAVE_EVERY = 100      # answers, so an interrupted run keeps what it paid for
@@ -85,6 +101,7 @@ TOO_GENERAL = {
     "bile", "phlegm", "blood", "bone", "fat", "muscle", "semen", "urine", "sweat", "hair", "skin",
     "eye", "ear", "nose", "mouth", "tooth", "tongue", "vein", "joint", "limb", "head", "heart",
     "navel", "stomach", "colon", "liver", "spleen", "rectum", "vagina", "uterus", "treatment",
+    "world", "swelling", "conduct", "example", "debate",
     "procedure", "powder", "pill", "paste", "formulation", "healthy", "patient", "physician",
     "person", "people", "knowledge", "progeny", "liberation", "prognosis", "attendant", "site",
 }
@@ -145,9 +162,15 @@ def matcher(vocab: dict, chunks: list[dict] | None = None):
     usable = [e for e in vocab["entries"] if e["category"] != "candidate"]
     texts = [searchable(c).lower() for c in (chunks or [])]
     limit = COMMON_SURFACE * len(texts)
+    # A meaning two entries both claim ("swelling" for shopha and for shvayathu)
+    # cannot say which one a chunk names, so it is used for neither. Same rule as
+    # for spelling variants in vocab.py.
+    shared = {form for form, n in Counter(
+        f for e in usable for f in surfaces(e) if f not in {e["tag"], *e["variants"]}).items() if n > 1}
 
     def wanted(entry):
-        forms = surfaces(entry)
+        forms = [f for f in surfaces(entry)
+                 if f not in shared or f in {entry["tag"], *entry["variants"]}]
         english = [f for f in forms if " " in f or f == (entry["english"] or "").lower().strip()]
         if texts:
             for form in english:

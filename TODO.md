@@ -3,13 +3,29 @@
 Nothing here blocks going live. These are improvements to make **once the agent
 is running and real users show what matters**.
 
-## 1. Topic links between commentary and verses
-**State:** built and measured, switched off (`TOPIC_LINKS = False` in `processing/chunk.py`).
-**Why off:** about 1 in 10 links would point to a loosely related verse. Production
-uses only the 537 exact links, where the commentary names the verse itself.
-**To do later:** improve them (for example, have an LLM confirm each proposed link),
-then switch on and re-run `chunk.py`. Every commentary chunk is already findable by
-search without a link.
+## 1. Linking commentary to the verse it explains
+**State:** two methods built and measured; **neither is used**. Production carries
+only the 537 links where the commentary names the verse itself
+(`TOPIC_LINKS = False` in `chunk.py`; `link_commentary.py` refuses to write below
+its precision floor).
+
+**What was measured** (2026-09-30, `reports/link_report.json`), against those 537
+links as the answer key:
+
+| Method | Precision | Recall |
+|---|---|---|
+| Text similarity alone | 90% | — |
+| Asking the model verse by verse | **70.9%** | 62.3% |
+| …only its top match, similarity ≥ 0.25 | 85.7% | 14.6% |
+
+Reading a sample by hand, the true precision is nearer 85%: a commentary often
+does explain a verse it never names, and those count against the method here. Even
+so, a citation shown to a reader may not be wrong one time in seven.
+
+**To do later**, cheapest first: judge the 326 proposed links by hand (an hour, and
+it would also give the true precision); or try a stronger model than gpt-4o-mini;
+or give the model the whole chapter at once and ask which verses a passage belongs
+to. The cache means a re-measurement costs nothing for pairs already asked.
 
 ## 2. Chakrapani's *Ayurveda Dipika*
 **State:** not collected. The classical Sanskrit commentary, verse by verse.
@@ -37,6 +53,6 @@ reproduces it. Nothing left to do here.
 ## 5. Smaller things
 - `data/processed/reports/topic_tags_summary.json` lists the new tags the model
   proposed; the good ones can be added to the vocabulary.
-- 25 chunks name no vocabulary term (philosophy, ethics, debate); every chunk has topic tags.
+- 26 chunks name no vocabulary term (philosophy, ethics, debate); every chunk has topic tags.
 - `processing/validate.py` from the plan was not needed: `chunk.py` and
   `verify_scrape.py` already fail loudly on any problem.

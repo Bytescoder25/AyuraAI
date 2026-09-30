@@ -1,0 +1,139 @@
+{
+ "sample_chunks": 100,
+ "seed": 20260930,
+ "judge": "gpt-4o-mini",
+ "tags_judged": 522,
+ "accuracy": {
+  "all": 0.969,
+  "dictionary": 0.966,
+  "model's own word": 1.0,
+  "named in the text": 0.967,
+  "inferred": 0.984
+ },
+ "counts": {
+  "all": 522,
+  "all_ok": 506,
+  "dictionary": 474,
+  "dictionary_ok": 458,
+  "named in the text": 461,
+  "named in the text_ok": 446,
+  "model's own word": 48,
+  "model's own word_ok": 48,
+  "inferred": 61,
+  "inferred_ok": 60
+ },
+ "wrong": [
+  {
+   "chunk_id": "sutrasthana_ch14_com_vidhi_vimarsha_011",
+   "citation": "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+   "tag": "nija",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "sutrasthana_ch29_com_introduction_004",
+   "citation": "CarakaSamhitaOnline commentary, Sutrasthana 29 — Introduction",
+   "tag": "loka",
+   "kind": "dictionary",
+   "source": "inferred"
+  },
+  {
+   "chunk_id": "sutrasthana_ch13_com_vidhi_vimarsha_015",
+   "citation": "CarakaSamhitaOnline commentary, Sutrasthana 13 — Vidhi Vimarsha, applied inferences: Do's and Don'ts after Sneha Consumption",
+   "tag": "grahani",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "sharirasthana_ch07_com_vidhi_vimarsha_023",
+   "citation": "CarakaSamhitaOnline commentary, Sharirasthana 7 — Vidhi Vimarsha, applied inferences: Indriya",
+   "tag": "prakrita",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "chikitsasthana_ch15_com_vidhi_vimarsha_016",
+   "citation": "CarakaSamhitaOnline commentary, Chikitsasthana 15 — Vidhi Vimarsha, applied inferences: Kedari-kulya nyaya (analogy of irrigation)",
+   "tag": "kshata",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "sutrasthana_ch17_v101-101",
+   "citation": "Charaka Samhita, Sutrasthana 17.101",
+   "tag": "hikka",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "siddhisthana_ch09_v016-020",
+   "citation": "Charaka Samhita, Siddhisthana 9.16-20",
+   "tag": "basti",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "chikitsasthana_ch02_com_vidhi_vimarsha_006",
+   "citation": "CarakaSamhitaOnline commentary, Chikitsasthana 2 — Vidhi Vimarsha, applied inferences",
+   "tag": "madhumeha",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "chikitsasthana_ch14_v144-152",
+   "citation": "Charaka Samhita, Chikitsasthana 14.144-152",
+   "tag": "jwara",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "chikitsasthana_ch23_v038-043",
+   "citation": "Charaka Samhita, Chikitsasthana 23.38-43",
+   "tag": "hridaya",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "sutrasthana_ch12_v009-011",
+   "citation": "Charaka Samhita, Sutrasthana 12.9-11",
+   "tag": "ajirna",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "sutrasthana_ch12_v009-011",
+   "citation": "Charaka Samhita, Sutrasthana 12.9-11",
+   "tag": "varna",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "indriyasthana_ch08_com_vidhi_vimarsha_006",
+   "citation": "CarakaSamhitaOnline commentary, Indriyasthana 8 — Vidhi Vimarsha, applied inferences: Contemporary views of prognostic features",
+   "tag": "indriya",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "indriyasthana_ch08_com_vidhi_vimarsha_006",
+   "citation": "CarakaSamhitaOnline commentary, Indriyasthana 8 — Vidhi Vimarsha, applied inferences: Contemporary views of prognostic features",
+   "tag": "mastishka",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "sutrasthana_ch07_com_vidhi_vimarsha_005",
+   "citation": "CarakaSamhitaOnline commentary, Sutrasthana 7 — Vidhi Vimarsha, applied inferences: Sequence to develop good habits and stop bad habits",
+   "tag": "asatmya",
+   "kind": "dictionary",
+   "source": "named in the text"
+  },
+  {
+   "chunk_id": "sutrasthana_ch07_com_vidhi_vimarsha_005",
+   "citation": "CarakaSamhitaOnline commentary, Sutrasthana 7 — Vidhi Vimarsha, applied inferences: Sequence to develop good habits and stop bad habits",
+   "tag": "prakrita",
+   "kind": "dictionary",
+   "source": "named in the text"
+  }
+ ]
+}

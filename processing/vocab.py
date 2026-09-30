@@ -174,6 +174,43 @@ SEED = {
 
 # Candidates seen often in the text, categorised by hand (2026-09-28).
 CURATED = {
+    # Added 2026-09-30 after the model kept reaching for them and the text confirmed
+    # each one (processing/check_meanings.py and the invented-tag review).
+    # samana is NOT shamana: the spelling key collapses sh/s, but samana vata is a
+    # wind and shamana is pacifying treatment. It needs its own entry.
+    "samana": ("dosha", "samana vata, the wind beside the digestive fire"),
+    "dharma": ("concept", "right conduct, duty"),
+    "ropana": ("therapy", "healing of a wound"),
+    "kizhi": ("therapy", "fomentation with a heated bolus"),
+    "sannipatika": ("disease", "caused by all three doshas together"),
+    "sannipataja": ("disease", "caused by all three doshas together"),
+    "kaphodara": ("disease", "abdominal disease caused by kapha"),
+    "vatodara": ("disease", "abdominal disease caused by vata"),
+    "pittodara": ("disease", "abdominal disease caused by pitta"),
+    "sannipatodara": ("disease", "abdominal disease caused by all three doshas"),
+    "chhidrodara": ("disease", "abdominal disease from a perforated gut"),
+    "yakritodara": ("disease", "abdominal disease of the liver"),
+    "raktatisara": ("disease", "diarrhoea with blood"),
+    "mutraghata": ("disease", "obstruction of urine"),
+    "svarabheda": ("disease", "hoarseness of the voice"),
+    "shvayathu": ("disease", "swelling"),
+    "atikrisha": ("disease", "excessive emaciation"),
+    "kshayaja": ("disease", "arising from wasting"),
+    "sattvavajaya": ("therapy", "control of the mind, psychotherapy"),
+    "snehabasti": ("therapy", "enema of oil or fat"),
+    "swasthavritta": ("concept", "the regimen for staying healthy"),
+    "samskara": ("concept", "processing that changes a substance's qualities"),
+    "panchamahabhuta": ("concept", "the five great elements"),
+    "loka": ("concept", "the world"),
+    "daiva": ("concept", "fate, what is carried over from past deeds"),
+    "achara": ("concept", "conduct, observed practice"),
+    "vada": ("concept", "debate, discussion of a thesis"),
+    "jalpa": ("concept", "wrangling debate, arguing to win"),
+    "vitanda": ("concept", "destructive debate, contradicting without a thesis"),
+    "drishtanta": ("concept", "an example both sides accept"),
+    "siddhanta": ("concept", "an established conclusion"),
+    "manovaha": ("srotas", "the channels of the mind"),
+    "shilajatu": ("herb", "asphaltum, mineral pitch"),
     "roga": ("disease", "disease"), "vyadhi": ("disease", "disease"), "kshaya": ("disease", "wasting"),
     "daha": ("disease", "burning sensation"), "udavarta": ("disease", "upward movement of vata"),
     "adhmana": ("disease", "distension"), "anaha": ("disease", "obstruction"), "shopha": ("disease", "swelling"),
@@ -198,6 +235,13 @@ CURATED = {
 # Spelling variants: the sources transliterate differently (jwara / jvara, shwasa / svasa).
 VARIANT_RULES = [("w", "v"), ("sh", "s"), ("ee", "i"), ("oo", "u"), ("aa", "a"), ("ksh", "ksh"),
                  ("chh", "ch"), ("ri", "ru"), ("ph", "f")]
+
+
+# Words the spelling rules would merge although they are different words. The
+# rules collapse sh/s and ri/ru, which is right for shleshma/sleshma and
+# brihati/bruhati, but samana (the wind beside the digestive fire) is not shamana
+# (pacifying), and purusha (the person) is not purisha (faeces).
+KEEP_APART = {"samana", "shamana", "purusha", "purisha"}
 
 
 def spelling_key(tag: str) -> str:
@@ -249,7 +293,11 @@ def harvest(chunks: list[dict], english: set[str]) -> tuple[dict, Counter, set]:
         text = " ".join(filter(None, [chunk.get("english_text"), chunk.get("english_alt_text")]))
         seen = set()
         for match in GLOSS_RE.finditer(text):
-            term, gloss = match.group(1).lower(), match.group(2).strip()
+            # The text lists drugs as "yavashakam- (Chenopodium purpurascens)"; the
+            # dash belongs to the list, not to the word.
+            term, gloss = match.group(1).lower().strip("-–—.,;:"), match.group(2).strip()
+            if not term:
+                continue
             if NOT_A_TERM_RE.search(gloss):
                 continue
             if term in NOT_SANSKRIT or _is_english(term, english):
@@ -263,6 +311,9 @@ def harvest(chunks: list[dict], english: set[str]) -> tuple[dict, Counter, set]:
         for term in seen:
             chunk_count[term] += 1
     return glosses, chunk_count, skipped
+
+
+SEED_TAGS = {tag for terms in SEED.values() for tag in terms}
 
 
 def build(chunks: list[dict], previous: dict) -> dict:
@@ -302,8 +353,12 @@ def build(chunks: list[dict], previous: dict) -> dict:
 
     # Decisions made on candidates (processing/vocab_review.json).
     decisions = json.loads(REVIEW.read_text(encoding="utf-8"))["terms"] if REVIEW.exists() else {}
+    curated = set(SEED_TAGS) | set(CURATED)
     for tag, decision in decisions.items():
         if decision == "delete":
+            if tag in curated:
+                # A stale decision would otherwise remove a term added on purpose.
+                print(f"  warning: vocab_review.json deletes {tag!r}, which is a curated term")
             entries.pop(tag, None)
         elif tag in entries:
             fix = dict(decision) if isinstance(decision, dict) else {"category": decision}
@@ -316,7 +371,7 @@ def build(chunks: list[dict], previous: dict) -> dict:
     # One entry per term, with its other spellings as variants.
     merged: dict[str, dict] = {}
     for entry in sorted(entries.values(), key=lambda e: (-e["chunks"], e["tag"])):
-        key = spelling_key(entry["tag"])
+        key = entry["tag"] if entry["tag"] in KEEP_APART else spelling_key(entry["tag"])
         if key in merged:
             first = merged[key]
             if first.get("reviewed") or not entry.get("reviewed"):

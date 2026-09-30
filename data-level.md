@@ -55,25 +55,43 @@ closing line.
 | Measure | Result |
 |---|---|
 | Chunks with topic tags | **100%** — 3,137 of 3,137, 1 to 8 each (median 5) |
-| Chunks with dictionary `mentions` | **99.2%** — median 13 terms each, 48,668 in total |
-| Vocabulary terms decided | **100%** — 1,210 entries, 0 candidates left, **201** meanings reviewed one by one |
-| Topic tags that are terms the chunk really mentions | **89.3%** of 15,941 |
-| Topic tags that exist in the vocabulary | **90.9%** — the other 9.1% are words the model added (for example *hanugraha*, jaw stiffness) |
+| Chunks with dictionary `mentions` | **99.2%** — median 12 terms each, 46,880 in total |
+| Vocabulary terms decided | **100%** — 1,242 entries, 0 candidates left, **208** meanings reviewed one by one |
+| Topic tags that are terms the chunk really mentions | **90.4%** of 15,928 |
+| Topic tags that exist in the vocabulary | **92.5%** — the other 7.5% are words the model added (for example *hanugraha*, jaw stiffness) |
 | `mentions` verified to really occur in the chunk text | **100%** |
-| Topic-tag accuracy measured formally | **not measured** — samples read well, but there is no number |
+| **Topic-tag accuracy, measured** | **96.9%** — 506 of 522 tags on 100 random chunks, judged in a second pass |
 | Meanings that drive 3% or more of the tagging, reviewed | **100%** — 56 of 56 (4 were wrong and were corrected) |
-| Those meanings confirmed by the book's own glosses, not from memory | **94.6%** — 53 of 56; the other 3 the text never glosses |
+| **All** meanings confirmed by the book's own glosses, not from memory | **90.7%** — 1,126 of 1,242 agree, 88 the book never glosses, 28 differ and were read one by one |
 
 ## 4. What is missing, and what it costs
 
 | # | Gap | Effect | Where |
 |---|---|---|---|
-| 1 | **Topic-tag quality has no measured number** | Browsing and filters may be slightly off; answers are unaffected | a 100-chunk human check would give one |
-| 2 | **81.5% of commentary is linked to its chapter only** | A verse does not always pull its commentary along; search still finds it | [TODO.md](TODO.md) item 1 |
+| 1 | **The accuracy number is machine-judged** | 96.9% comes from a second model pass, not an expert; the error is always a term named in passing promoted to a subject | `reports/tag_spot_check.md` is ready for a human |
+| 2 | **81.5% of commentary is linked to its chapter only** | A verse does not always pull its commentary along; search still finds it. Automatic linking was built and **measured at 70.9% precision**, below the 95% a citation needs, so nothing was written | [TODO.md](TODO.md) item 1 |
 | 3 | **Translations not expert-checked** | Wording may be imperfect; the text and its place are correct | [TODO.md](TODO.md) item 3 |
 | 4 | **Chakrapani's commentary not collected** | The classical explanation is missing; the modern one is present | [TODO.md](TODO.md) item 2 |
-| 5 | **9.1% of topic tags are the model's own words** | Mostly right, occasionally loose ("mental health") | regenerate any time, no re-embedding |
-| 6 | **25 chunks name no vocabulary term** | Philosophy, ethics and debate passages; every chunk still has topic tags, and search finds them | — |
+| 5 | **7.5% of topic tags are the model's own words** | Measured at **100% correct** on the sample — the most accurate tags there are | keep as they are |
+| 6 | **26 chunks name no vocabulary term** | Philosophy, ethics and debate passages; every chunk still has topic tags, and search finds them | — |
+
+## 4a. The 2026-09-30 audit, in numbers
+
+Six improvements were planned and carried out in order. What each produced:
+
+| # | Step | Result |
+|---|---|---|
+| 1 | Check every meaning against the book's own glosses | **1,126 of 1,242 agree**; 28 differ and were read one by one — **7 were wrong** and corrected (*pramana* had the general sense "means of knowledge" where Charaka means measure and dosage) |
+| 2 | Fix the terms that never match | 1 was a real defect (`yavashakam-` kept a trailing dash — fixed in the harvester); the other 6 are correct by design |
+| 3 | Make the unlabelled chunks findable | **29 terms added** (sattvavajaya, svarabheda, the debate terms vada/jalpa/vitanda …), each verified to occur in the text |
+| 4 | **Measure tag accuracy** | **96.9%** (506 of 522 tags, 100 random chunks) |
+| 5 | Promote the model's recurring words | **24 aliases** (atman → atma, diagnosis → nidana …) and 2 blocked coinages; invented tags fell from 1,452 to 1,188 |
+| 6 | Link commentary to verses | Built and **measured at 70.9% precision**, below the 95% a citation needs → **nothing was written**, links stay chapter-level |
+
+Three bugs were found by this audit and fixed: *samana* (a wind) was being merged
+with *shamana* (pacifying treatment) by the spelling rules, `loka` was tagging 131
+chunks through the ordinary words "the world", and *shopha*/*shvayathu* both
+claimed the meaning "swelling". All three now have general rules and tests.
 
 ## 5. Feedback, plainly
 
@@ -95,6 +113,9 @@ improvements to make once real questions show what matters.
 - `processing/chunk.py` — fails loudly if a passage is left out, text is lost, a
   chunk crosses a chapter or a link points nowhere; writes `reports/chunk_stats.json`.
 - `processing/tag_topics.py` — writes `reports/topic_tags_summary.json`.
+- `processing/check_meanings.py` — every meaning against the book's own glosses.
+- `processing/measure_tags.py` — the 96.9% accuracy, on a fixed random sample.
+- `processing/link_commentary.py` — scores commentary → verse linking before writing.
 - Meanings were verified against the sources' own parenthetical glosses
   ("hridya (cardiac tonic)"), which is evidence from the text rather than an
   assistant's recollection; `processing/vocab_review.json` records each decision.
@@ -105,4 +126,4 @@ improvements to make once real questions show what matters.
   passing** (exit 1 on any failure).
 - Reproducibility: `merge.py`, `chunk.py` and `tag_topics.py` re-run to
   byte-identical files with no API spend.
-- Tests: **181 pass** (`.venv/bin/python -m pytest tests`).
+- Tests: **198 pass** (`.venv/bin/python -m pytest tests`).

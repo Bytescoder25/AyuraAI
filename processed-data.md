@@ -22,9 +22,9 @@ it **without reading the code**.
 | Chunks for search | **3,137** — 1,648 verse, 1,488 commentary, 1 note (`data/processed/chunks/all_chunks.json`, 26 MB) |
 | Closing lines (colophons) | **220** in `data/processed/chunks/closing_lines.json` — stored and shown when browsing, never embedded |
 | Commentary → verse links | **537**, all `explicit` (the commentary names the verse) |
-| Tags | `mentions` on 3,112 chunks (median 13), `topic_tags` on all 3,137 |
+| Tags | `mentions` on 3,111 chunks (median 12), `topic_tags` on all 3,137, **96.9% accurate** when measured |
 | Embedding size | about **1.69M tokens** (about $0.22 with text-embedding-3-large) |
-| Tests | **181 pass** |
+| Tests | **198 pass** |
 | Checks | every one passes: no text lost, no verse split, every link resolves |
 
 Everything here is rebuilt from `data/raw/` by three commands, in order:
@@ -223,7 +223,7 @@ Built from our own text: the translation glosses its Sanskrit as it goes ("jwara
 | `from` | `seed`, `curated`, `latin gloss`, `glossed often` |
 | `reviewed` | a hand-edited entry; **a rebuild never overwrites it** |
 
-**1,210 entries**, 1,203 of them actually found in the text: 716 herbs (recognised
+**1,242 entries**, 1,236 of them actually found in the text: 716 herbs (recognised
 by their Latin names), 105 diseases, 105 concepts, 76 therapies, 51 diet terms, 42
 qualities, 37 body terms, and the classical categories (dosha 20, srotas 14, dhatu
 12, agni 11, season 9, taste 7, mala 5). **No `candidate` entries are left** — all
@@ -236,10 +236,10 @@ the 37 whose meaning does most of their matching (§4.2), all recorded in
 
 Exact, free, repeatable: every vocabulary term found in the chunk's English, the
 alternative translation, the chapter title and the headings, grouped by
-category. Median **13** per chunk (90% ≤ 31, max 116; 48,668 in total). By
+category. Median **12** per chunk (46,880 in total). By
 category, the number of chunks: concept 2,567, disease 2,220, therapy 1,864,
 dosha 1,862, herb 1,325, quality 1,229, body 1,009, diet 973, dhatu 905, taste
-714, agni 535, mala 323, season 232, srotas 114. **25** chunks name no known term
+714, agni 535, mala 323, season 232, srotas 114. **26** chunks name no known term
 (philosophy, ethics, the chapters on debate).
 
 A term is matched by its own spellings **and by its English meaning**, because the
@@ -254,6 +254,19 @@ rather than from memory: of the 56, **53 are confirmed by the text itself**
 never glosses. Meanings matched in more than 15% of chunks are never used at all, so
 *shareera* ("body", 48%) is only ever found by its Sanskrit spellings.
 
+Three rules keep a match from landing on the wrong word. Each was added after a
+real mistake, and `verify_processed.py` enforces all three:
+
+1. **A spelling variant may not be another entry's headword, nor a form two
+   entries both claim.** The ri/ru rule is right for *brihati*/*bruhati* but also
+   turns *purisha* (faeces) into *purusha* (the person) — 74 chunks were tagged
+   with the wrong word.
+2. **An English meaning two entries both claim is used for neither.** *shopha* and
+   *shvayathu* both mean swelling, and "swelling" cannot say which is meant.
+3. **A meaning found in more than 15% of chunks is never used**, and plain English
+   words (body, world, heart, swelling …) are blocked outright, so a term is then
+   found only by its Sanskrit spellings.
+
 Use it for filters ("chunks naming haritaki"), for analytics, and as an audit trail.
 
 ### 4.3 `topic_tags` — what the chunk is mainly about
@@ -263,15 +276,18 @@ at most 2 of its own (5 where the chunk names no known term). **All 3,137**
 chunks are tagged (1 to 8 each, median 5), 1,763 distinct tags, most common vata
 715, dosha 590, kapha 517, pitta 436, agni 282, basti 275, jwara 245.
 
-- **89.3%** of the 15,941 tags are terms the chunk itself mentions and **90.9%**
-  exist in the vocabulary; the rest are words the model added (anorexia, jivaniya,
-  mental health).
+- **90.4%** of the 15,928 tags are terms the chunk itself mentions and **92.5%**
+  exist in the vocabulary; the rest are words the model added (jivaniya, mental
+  health). Measured against a second pass, the model's own words were **100%**
+  correct and inferred tags **98.4%** — the softest-looking tags are the best ones
+  (`reports/tag_accuracy.json`).
 - English or diacritic forms are folded into our terms by `ALIASES`
   ("purgation" → virechana, "obesity" → sthaulya, "kuṣṭha" → kushtha). A new
   alias takes effect on a plain re-run, without asking the model again.
 - Generic words (disease, therapy, treatment, pain …) are rejected.
-- Total cost so far: **about $0.66** for 3,137 chunks, including the re-tagging
-  that the vocabulary corrections of 2026-09-29 made necessary.
+- Total cost so far: **about $1.10** for 3,137 chunks, including every re-tagging
+  the vocabulary corrections of 2026-09-29 and 2026-09-30 made necessary, the
+  accuracy measurement and the linking experiment.
 
 ---
 
@@ -322,10 +338,13 @@ pipeline. The whole pipeline is also **reproducible**: `merge.py`, `chunk.py` an
 
 ## 7. Known limits and pending tasks
 
-1. **Topic links are off.** Built and measured (90% precision at score ≥ 0.21,
-   lead ≥ 0.08) but not used, so production has no doubtful link. Switch
-   `TOPIC_LINKS = True` in `chunk.py`, or improve them first (for example, have
-   an LLM confirm each one).
+1. **Commentary is linked to its chapter, not its verse, in 1,212 of 1,488 cases.**
+   Two methods were built and measured against the 537 links the commentary states
+   outright: text similarity reached 90% precision, and asking the model verse by
+   verse (`link_commentary.py`) reached **70.9%** — 85% at best when the answers
+   are read by hand. A citation may not be wrong one time in seven, so **neither is
+   used**. The experiment is kept, cached and re-runnable; a stronger model or a
+   human pass over the 326 proposed links would settle it.
 2. **Chakrapani's *Ayurveda Dipika*** is not collected. It will be its own
    `commentary_source`, in its own chunks, never merged with the modern
    commentary (commentary-plan.md §4a).

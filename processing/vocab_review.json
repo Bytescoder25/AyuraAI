@@ -101,7 +101,10 @@
   "kloma": "body",
   "krishara": "diet",
   "kshata": "disease",
-  "kshayaja": "delete",
+  "kshayaja": {
+   "category": "disease",
+   "english": "arising from wasting"
+  },
   "kukshi": "body",
   "kumuda": "herb",
   "laja": "diet",
@@ -196,7 +199,10 @@
   "shonita": "dhatu",
   "shoshana": "therapy",
   "shukta": "diet",
-  "shvayathu": "delete",
+  "shvayathu": {
+   "category": "disease",
+   "english": "swelling"
+  },
   "sidhu": "diet",
   "siravyadha": "therapy",
   "snehapana": "therapy",
@@ -258,7 +264,7 @@
   },
   "vikara": {
    "category": "concept",
-   "english": "morbidity"
+   "english": "disorder, disease, a morbid change"
   },
   "samprapti": {
    "category": "concept",
@@ -294,7 +300,7 @@
   },
   "chesta": {
    "category": "concept",
-   "english": "activity"
+   "english": "movement, activity"
   },
   "prakriti": {
    "category": "concept",
@@ -391,11 +397,34 @@
   "upakrama": {
    "category": "therapy",
    "english": "line of treatment"
+  },
+  "pramana": {
+   "category": "concept",
+   "english": "measure, quantity, proportion (dosage, body proportion)"
+  },
+  "aushadhi": {
+   "category": "concept",
+   "english": "medicinal herb, medicine"
+  },
+  "shukla": {
+   "category": "body",
+   "english": "white; the white of the eye"
+  },
+  "upashaya": {
+   "category": "concept",
+   "english": "relief from pacifying measures, a diagnostic trial"
+  },
+  "stambhana": {
+   "category": "therapy",
+   "english": "styptic, checking or stopping therapy"
   }
  },
  "notes": [
   "2026-09-29: a wrong meaning is also a tagging bug, because the meaning is matched against the English text. 'agnimandya (power)' tagged 316 chunks that merely said 'power'; agnimandya, bastimarma, hridya and vishamashana were corrected here.",
   "2026-09-29: the 37 entries whose meaning does most of their matching (>=3% of chunks) were then read one by one and confirmed unchanged — by Claude, not by an Ayurveda expert (kwatha=decoction, jwara=fever, madhumeha=diabetes and so on). They are recorded here so verify_processed.py can insist every high-impact meaning has been looked at.",
-  "2026-09-29: the meanings above were then checked against the book's own parenthetical glosses, not from memory: 53 of the 56 high-impact meanings are confirmed by the text itself. hridya was widened to include 'liked by the mind' (the text's words), vishamashana took the text's sharper wording, and bastimarma gained the spelling the text actually prints, 'basti marma'."
+  "2026-09-29: the meanings above were then checked against the book's own parenthetical glosses, not from memory: 53 of the 56 high-impact meanings are confirmed by the text itself. hridya was widened to include 'liked by the mind' (the text's words), vishamashana took the text's sharper wording, and bastimarma gained the spelling the text actually prints, 'basti marma'.",
+  "2026-09-30: every one of the 1,210 meanings was compared with the book's own glosses (processing/check_meanings.py). 1,105 agree, 77 the book never glosses, 28 differ; of those 28, seven were wrong or too narrow and are corrected here. pramana is the clearest case: 'means of knowledge' is its general sense, but Charaka uses it for measure and dosage.",
+  "2026-09-30: 'shvayathu' and 'kshayaja' had been deleted in the candidate review; that was wrong — they occur 63 and 33 times and the model kept proposing them as tags. Both restored as diseases.",
+  "2026-09-30: upashaya reworded to share the book's own term ('pacifying factors'); 'samana' (samana vata) given its own entry and held apart from 'shamana' (pacifying) — the spelling rules would otherwise merge two different words."
  ]
 }
