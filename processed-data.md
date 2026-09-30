@@ -357,6 +357,21 @@ pipeline. The whole pipeline is also **reproducible**: `merge.py`, `chunk.py` an
 
 ---
 
+## 7a. Two small things found in the final audit (2026-09-30)
+
+- **110 passages (2.4%) carry their verse number twice**, once mid-line and once at
+  the end, because CarakaOnline prints the marker where the half-verse ends. The
+  English for such a half-line sometimes sits with the *previous* passage
+  (Kalpasthana 4.9 is the clearest case: its first half-line is translated inside
+  verses 7-8). Nothing is missing — the Sanskrit-to-English letter ratio of those
+  passages is exactly the corpus median, 0.54 — but a reader of one verse may see
+  a Sanskrit line whose translation is next door.
+- **NIIMH cross-check: 29 of 30 sampled shlokas match** the government edition
+  letter for letter. The one flagged (Kalpasthana 4.9) is this same half-verse
+  boundary, not a scraping fault.
+
+---
+
 ## 8. Gotchas for whoever continues
 
 - **Run the steps in order.** `merge.py` reads `data/raw/`, `chunk.py` reads the
