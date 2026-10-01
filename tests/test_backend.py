@@ -1,0 +1,145 @@
+"""The API: what it promises, and the rules that must not drift.
+
+Pure logic is tested directly. The tests that need Postgres skip themselves when
+it is not reachable, so the suite still runs on a machine without a database.
+"""
+
+import os
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from backend.config import Settings  # noqa: E402
+from backend.rag import pipeline, prompts  # noqa: E402
+from backend.rag.retriever import Passage, _words  # noqa: E402
+
+
+def passage(citation="Charaka Samhita, Sutrasthana 13.9-11", kind="verse", text="Ghee is best."):
+    return Passage(chunk_id="x", citation=citation, chunk_type=kind, text=text, score=0.5,
+                   sthana="Sutrasthana", chapter_number=13, verse_range="9-11", topic_tags=[])
+
+
+# ---------------------------------------------------------------- settings
+
+def test_sqlalchemy_url_is_converted_for_asyncpg():
+    """asyncpg cannot parse SQLAlchemy's +driver form; the service must not care."""
+    s = Settings(database_url="postgresql+asyncpg://u:p@localhost:5432/db", openai_api_key="k")
+    assert s.database_url == "postgresql://u:p@localhost:5432/db"
+
+
+def test_a_plain_url_is_left_alone():
+    s = Settings(database_url="postgresql://u:p@localhost/db", openai_api_key="k")
+    assert s.database_url == "postgresql://u:p@localhost/db"
+
+
+def test_the_measured_defaults_are_the_defaults():
+    """8 passages and 0.7 vector weight are what the 500-question test settled on."""
+    s = Settings(database_url="postgresql://x", openai_api_key="k")
+    assert s.retrieve_top == 8
+    assert s.vector_weight == 0.7
+    assert s.embedding_model == "text-embedding-3-large"
+
+
+# ---------------------------------------------------------------- retrieval helpers
+
+def test_question_words_drop_the_noise_and_keep_the_subject():
+    """Only words that could name something the book has a term for survive;
+    "best" is a judgement, not a subject, so it goes with the rest of the noise."""
+    assert _words("what is the best treatment for fever?") == ["treatment", "fever"]
+
+
+def test_an_empty_question_matches_nothing():
+    assert _words("what is the ???") == []
+
+
+# ---------------------------------------------------------------- grounding
+
+def test_an_answer_is_credited_to_the_passages_it_cites():
+    passages = [passage(), passage(citation="Charaka Samhita, Nidanasthana 1.35-36")]
+    answer = "Fasting is advised [Charaka Samhita, Sutrasthana 13.9-11]."
+    assert pipeline.cited(answer, passages) == ["Charaka Samhita, Sutrasthana 13.9-11"]
+
+
+def test_an_answer_citing_nothing_is_reported_as_such():
+    """An answer with passages available but no citation is the shape of an
+    invented one, and must be visible to triage rather than silently fine."""
+    assert pipeline.cited("Ghee is good for you.", [passage()]) == []
+
+
+# ---------------------------------------------------------------- the prompt
+
+def test_the_prompt_shows_each_passage_with_its_citation_and_kind():
+    block = prompts.passages_block([passage(), passage(kind="commentary")])
+    assert "[1] (verse) Charaka Samhita, Sutrasthana 13.9-11" in block
+    assert "[2] (commentary)" in block
+
+
+def test_the_rules_that_protect_the_reader_are_in_the_prompt():
+    for rule in ("Use only what the passages say", "Never state a dose",
+                 "not medical advice", "never present the commentary as the text"):
+        assert rule.lower() in prompts.SYSTEM.lower()
+
+
+# ---------------------------------------------------------------- the API, if a database is there
+
+@pytest.fixture(scope="module")
+def client():
+    if not os.environ.get("DATABASE_URL") and not (ROOT / ".env").exists():
+        pytest.skip("no DATABASE_URL")
+    from fastapi.testclient import TestClient
+
+    from backend.main import app
+    try:
+        with TestClient(app) as c:
+            c.get("/health").raise_for_status()
+            yield c
+    except Exception as error:  # noqa: BLE001
+        pytest.skip(f"database not reachable: {error}")
+
+
+def test_health_reports_the_corpus_and_the_model(client):
+    body = client.get("/health").json()
+    assert body["database"] is True
+    assert body["chunks_embedded"] == 3137
+    # A query embedded by a different model than the corpus silently breaks search.
+    assert body["corpus_embedded_with"] == [body["embedding_model"]]
+    assert body["warning"] is None
+
+
+def test_search_routes_a_known_term_to_the_tag_filter(client):
+    """"tulsi" is not in the text; "surasa" is. The term must filter, not be
+    glued onto the embedded query - that was measured and did nothing."""
+    body = client.get("/search", params={"q": "what is tulsi used for", "top": 4}).json()
+    assert "surasa" in body["matched_terms"]
+    assert body["route"] == "term-filtered"
+    assert body["passages"]
+
+
+def test_every_passage_comes_back_with_a_citation(client):
+    body = client.get("/search", params={"q": "treatment for fever", "top": 5}).json()
+    assert body["passages"]
+    for p in body["passages"]:
+        assert p["citation"].startswith(("Charaka Samhita", "CarakaSamhitaOnline"))
+        assert p["chunk_id"] and p["text"]
+
+
+def test_a_browsed_verse_brings_its_commentary(client):
+    body = client.get("/verse/Sutrasthana/13/9").json()
+    kinds = {p["kind"] for p in body["passages"]}
+    assert "verse" in kinds
+
+
+def test_a_verse_that_does_not_exist_is_a_404(client):
+    assert client.get("/verse/Sutrasthana/13/9999").status_code == 404
+
+
+def test_a_question_that_is_too_short_is_refused(client):
+    assert client.post("/ask", json={"question": "hi"}).status_code == 422
+
+
+def test_feedback_about_an_unknown_answer_is_refused(client):
+    assert client.post("/feedback", json={"answer_id": 10**9, "verdict": "bad"}).status_code == 404

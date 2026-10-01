@@ -25,6 +25,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "processing"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import tag_topics as T  # noqa: E402
@@ -37,10 +38,10 @@ CHUNK_COLUMNS = [
     "part_index", "part_of", "section", "sections", "headings", "citation",
     "commentary_source", "english_text", "english_alt_text", "sanskrit_text",
     "transliteration", "embedding_text", "embedding", "embedding_model", "topic_tags",
-    "mentions", "passage_ids", "english_sources", "sanskrit_sources", "source_urls",
+    "mentions", "mentions_flat", "passage_ids", "english_sources", "sanskrit_sources", "source_urls",
     "word_count", "embedding_tokens_est", "source_version",
 ]
-SCHEMA = ROOT / "db" / "schema.sql"
+SCHEMA = Path(__file__).resolve().parent / "db_setup.sql"
 QUESTIONS = ROOT / "data" / "questions" / "user_questions.json"
 BATCH = 200
 
@@ -92,6 +93,7 @@ async def load_chunks(conn) -> int:
             vector_literal(vectors[row["row"]]) if row is not None and vectors is not None else None,
             model if row is not None else None,
             c.get("topic_tags") or [], json.dumps(c.get("mentions") or {}),
+            sorted({term for terms in (c.get("mentions") or {}).values() for term in terms}),
             c.get("passage_ids") or [], c.get("english_sources") or [], c.get("sanskrit_sources") or [],
             c.get("source_urls") or [], c.get("word_count"), c.get("embedding_tokens_est"),
             c.get("source_version"),

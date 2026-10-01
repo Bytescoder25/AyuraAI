@@ -44,6 +44,10 @@ CREATE TABLE IF NOT EXISTS chunks (
     embedding_model     text,
     topic_tags          text[] NOT NULL DEFAULT '{}',
     mentions            jsonb  NOT NULL DEFAULT '{}',
+    -- Every term the chunk names, with the category flattened away. `mentions`
+    -- keeps the categories for display; this is what retrieval filters on, so
+    -- "which chunks name arsha" is one index lookup rather than a jsonb walk.
+    mentions_flat       text[] NOT NULL DEFAULT '{}',
     passage_ids         text[],
     english_sources     text[],
     sanskrit_sources    text[],
@@ -58,10 +62,16 @@ CREATE TABLE IF NOT EXISTS chunks (
                                 coalesce(chapter_title, ''))) STORED
 );
 
+-- Columns added after the first release. CREATE TABLE IF NOT EXISTS does nothing
+-- on an existing database, so every later column needs its own idempotent ALTER.
+-- Keep them here, in order, and this file stays the single description of the schema.
+ALTER TABLE chunks ADD COLUMN IF NOT EXISTS mentions_flat text[] NOT NULL DEFAULT '{}';
+
 CREATE INDEX IF NOT EXISTS chunks_place     ON chunks (sthana, chapter_number, verse_start);
 CREATE INDEX IF NOT EXISTS chunks_type      ON chunks (chunk_type);
 CREATE INDEX IF NOT EXISTS chunks_tags      ON chunks USING gin (topic_tags);
 CREATE INDEX IF NOT EXISTS chunks_mentions  ON chunks USING gin (mentions);
+CREATE INDEX IF NOT EXISTS chunks_mentioned ON chunks USING gin (mentions_flat);
 CREATE INDEX IF NOT EXISTS chunks_search    ON chunks USING gin (search);
 -- pgvector cannot index a 3072-dimension `vector` (limit 2000) but can index a
 -- halfvec up to 4000, so the index is built on a cast. Full precision is kept in

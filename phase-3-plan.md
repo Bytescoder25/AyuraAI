@@ -109,12 +109,16 @@ The five findings from the 500-question test, which Phase 4 must implement:
 
 | # | Step | Produces | Check |
 |---|---|---|---|
-| 1 | `db/schema.sql` | the tables above | applies twice without error |
-| 2 | `processing/embed.py` | 3,137 vectors, resumable | every chunk has one, 3,072 dims |
-| 3 | `processing/ingest.py` | all rows loaded, idempotent | counts match the JSON files exactly |
-| 4 | `processing/verify_db.py` | independent recheck | text in the database equals text in the files, letter for letter |
+| 1 | `embedding/db_setup.sql` | the tables above | applies twice without error |
+| 2 | `embedding/embed.py` | 3,137 vectors, resumable | every chunk has one, 3,072 dims |
+| 3 | `embedding/ingest.py` | all rows loaded, idempotent | counts match the JSON files exactly |
+| 4 | `embedding/verify_db.py` | independent recheck | text in the database equals text in the files, letter for letter |
 | 5 | re-run the 500 questions **against the database** | a comparable coverage number | compared with the 28% measured before |
-| 6 | `phase-4-feedback-plan.md` | the loop, written against a system that exists | — |
+| 6 | `phase-4-feedback-plan.md` | the loop, written against a system that exists | done |
+
+**Done 2026-10-01.** The files moved into `embedding/` to match project-plan.md §15,
+and `chunks` gained `mentions_flat` (every term a chunk names, category flattened)
+so retrieval can filter by term in one index lookup — the fix Phase 4 needed.
 
 **Idempotent means:** running ingest twice leaves the same rows, so a reload after a
 Phase 2 fix is safe and boring.

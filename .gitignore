@@ -222,3 +222,6 @@ __marimo__/
 # scrapers/httpcache/
 # data/raw/
 # data/processed/
+# Phase 3/4 artefacts that are rebuildable or secret
+data/processed/embeddings.npy
+data/processed/coverage_vectors.npy

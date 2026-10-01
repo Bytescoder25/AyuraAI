@@ -27,7 +27,7 @@ exists today; the code is the detail, these are the map.
 | Text | all **120 chapters**, 8 sthanas, **9,542 verses**, every one with English **and** Sanskrit |
 | Sources | wisdomlib.org (English), carakasamhitaonline.com (Sanskrit + IAST + English + modern commentary), NIIMH e-Caraka (verification, and 2 verses of Sanskrit) |
 | Ready for search | **3,137 chunks** (1,648 verse, 1,488 commentary, 1 note) with citations, 537 exact commentary → verse links, and tags measured **96.9% accurate**; plus **220 closing lines** stored but not embedded |
-| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **198 tests pass** |
+| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **214 tests pass** |
 | Not done yet | Phase 3 onwards: embedding, database, API, frontend |
 
 ## Status
@@ -37,7 +37,7 @@ exists today; the code is the detail, these are the map.
 | 1 | Data collection (scraping) | complete |
 | 2 | Processing & chunking | complete: merge, chunking, tags |
 | 3 | Embedding & database | complete: 3,137 vectors in Postgres, 22 checks pass |
-| 4 | RAG backend (FastAPI) | planned: phase-4-feedback-plan.md |
+| 4 | RAG backend (FastAPI) | **complete**: /ask, /search, /verse, /feedback, answers logged |
 | 5 | Multilingual support | not started |
 | 6 | Auth & user features | not started |
 | 7 | Frontend (Next.js) | not started |
@@ -158,11 +158,11 @@ Plan: [phase-3-plan.md](phase-3-plan.md). Needs `DATABASE_URL` in `.env` and a
 Postgres with **pgvector** (built against 18.6 / pgvector 0.8.6).
 
 ```bash
-.venv/bin/python processing/embed.py             # 3,137 vectors, text-embedding-3-large (~$0.22, resumable)
-.venv/bin/python processing/ingest.py --schema   # create the tables (safe to repeat)
-.venv/bin/python processing/ingest.py            # load everything, idempotent
-.venv/bin/python processing/verify_db.py         # 22 checks: the database vs the files
-.venv/bin/python processing/retest_questions.py  # the 500 questions through real search
+.venv/bin/python embedding/embed.py             # 3,137 vectors, text-embedding-3-large (~$0.22, resumable)
+.venv/bin/python embedding/ingest.py --schema   # create the tables (safe to repeat)
+.venv/bin/python embedding/ingest.py            # load everything, idempotent
+.venv/bin/python embedding/verify_db.py         # 22 checks: the database vs the files
+.venv/bin/python embedding/retest_questions.py  # the 500 questions through real search
 ```
 
 `embed.py` keys each vector to a hash of the text it was made from, so after a
@@ -180,6 +180,38 @@ resolving at both ends, and both indexes answering a query.
 `retest_questions.py` runs the 500 questions through hybrid search (vector +
 full text, query expanded through `synonyms`) and writes each verdict back to
 `golden_questions` — the regression test for every later change.
+
+## Phase 4 — The API
+
+Plan and the measured requirements: [phase-4-feedback-plan.md](phase-4-feedback-plan.md).
+
+```bash
+.venv/bin/uvicorn backend.main:app --reload      # http://localhost:8000/docs
+```
+
+| Endpoint | What it does |
+|---|---|
+| `POST /ask` | answers from the text, citing every claim, and logs the answer |
+| `GET /search` | the passages themselves, no model involved |
+| `GET /verse/{sthana}/{chapter}/{verse}` | one verse with any commentary linked to it |
+| `POST /feedback` | report an answer; it points at the logged row |
+| `GET /health` | database reachable, corpus embedded, **and the models agree** |
+| `GET /stats` | what is in the corpus, answers given, complaints |
+
+**Retrieval does three things, each because the 500-question test showed the
+others fail at it:** hybrid search (vector blended with full text), a **term
+filter** when the question names something the book has a word for, and a tag
+lookup for "what is X used for". Gluing synonyms onto the embedded query was
+measured and changed nothing — so a matched term now *filters* instead
+(`mentions_flat`), which is what turned "what is tulsi used for" from nothing
+into the 34 chunks that name *surasa*.
+
+**Every answer is logged** to `answers_log` with the passages it was given. That
+is what makes a complaint checkable rather than a matter of opinion.
+
+**Not built on LangChain**, deliberately: the retrieval is custom SQL that its
+PGVector wrapper does not express, and generation is one call with a strict
+prompt. A chain would have added a dependency without doing any of the work.
 
 ## Where the data lives
 
@@ -199,11 +231,11 @@ data/processed/      Phase 2 — see processed-data.md
   reports/           merge, chunk and tag reports
 processing/          Phase 2 code and vocab.json
 scrapers/            Phase 1 code
-tests/               198 tests
+tests/               214 tests
 ```
 
 ## Tests
 
-`.venv/bin/python -m pytest tests` — 198 tests covering both phases: verse-number
+`.venv/bin/python -m pytest tests` — 214 tests covering both phases: verse-number
 parsing, the page layouts of both sites, commentary extraction, merging,
 chunking, links and tagging.

@@ -33,6 +33,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "processing"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from tag_topics import load_env  # noqa: E402
