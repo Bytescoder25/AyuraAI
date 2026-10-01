@@ -3889,6 +3889,7 @@
   "topic_tags": [
    "apasmara",
    "pinasa",
+   "ardhavabhedaka",
    "krimi",
    "shirahshoola",
    "gourava"
@@ -3905,6 +3906,7 @@
   "mentions": {
    "disease": [
     "apasmara",
+    "ardhavabhedaka",
     "gaurava",
     "krimi",
     "murchha",
@@ -10001,6 +10003,7 @@
   "topic_tags": [
    "dinacharya",
    "shishira",
+   "darunaka",
    "pratishyaya",
    "sthaulya",
    "ruksha",
@@ -10022,6 +10025,7 @@
     "dinacharya"
    ],
    "disease": [
+    "darunaka",
     "pratishyaya",
     "sthaulya"
    ],
@@ -12020,6 +12024,7 @@
    ],
    "disease": [
     "amlapitta",
+    "ardhavabhedaka",
     "jwara",
     "pratishyaya",
     "shwasa"
@@ -12479,8 +12484,8 @@
   "commentary": null,
   "commentary_links": [],
   "topic_tags": [
-   "vata",
    "gulma",
+   "vata",
    "nidra",
    "shoka",
    "samvahana"
@@ -12508,6 +12513,7 @@
     "gaurava",
     "gulma",
     "pipasa",
+    "shiroroga",
     "tandra"
    ],
    "dosha": [
@@ -28105,7 +28111,7 @@
   "topic_tags": [
    "swedana",
    "rukshana",
-   "jwara",
+   "amavata",
    "vyayama",
    "dhanyamla dhara"
   ],
@@ -28124,6 +28130,7 @@
     "vyayama"
    ],
    "disease": [
+    "amavata",
     "bhrama",
     "chhardi",
     "daha",
@@ -29908,6 +29915,7 @@
     "vikriti"
    ],
    "disease": [
+    "anidra",
     "gaurava",
     "tandra",
     "utklesha"
@@ -30449,9 +30457,9 @@
    "shiroroga",
    "vata",
    "rakta",
-   "ardita",
+   "ardhavabhedaka",
    "pratishyaya",
-   "bhrama",
+   "ardita",
    "krimi"
   ],
   "source": "charaka_samhita",
@@ -30477,6 +30485,7 @@
     "rakta"
    ],
    "disease": [
+    "ardhavabhedaka",
     "ardita",
     "bhrama",
     "krimi",
@@ -32375,8 +32384,8 @@
    "indriya",
    "buddhi",
    "shiroroga",
-   "ardita",
-   "pratishyaya"
+   "pratishyaya",
+   "ardit"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -32401,6 +32410,7 @@
     "indriya"
    ],
    "disease": [
+    "ardhavabhedaka",
     "ardita",
     "bhrama",
     "kaphaja",
@@ -32461,11 +32471,10 @@
   "topic_tags": [
    "shiroroga",
    "hridroga",
-   "dosha",
-   "krimi",
    "vata",
-   "pitta",
-   "kapha"
+   "pittaja",
+   "kaphaja",
+   "krimi"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -32484,6 +32493,7 @@
     "indriya"
    ],
    "disease": [
+    "ardhavabhedaka",
     "bhrama",
     "daha",
     "gaurava",
@@ -38858,7 +38868,7 @@
    }
   ],
   "topic_tags": [
-   "nidra",
+   "anidra",
    "karshya",
    "sthaulya",
    "dosha",
@@ -38883,6 +38893,7 @@
     "vyayama"
    ],
    "disease": [
+    "anidra",
     "karshya",
     "sthaulya"
    ],
@@ -38939,6 +38950,7 @@
   "commentary_links": [],
   "topic_tags": [
    "nidra",
+   "anidra",
    "kapha",
    "purusha"
   ],
@@ -38956,6 +38968,9 @@
     "agantuja",
     "nidra",
     "purusha"
+   ],
+   "disease": [
+    "anidra"
    ],
    "dosha": [
     "kapha"
@@ -40191,10 +40206,10 @@
   ],
   "cites": [],
   "topic_tags": [
+   "anidra",
    "nidra",
-   "mastishka",
    "kapha",
-   "insomnia"
+   "mastishka"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -40210,6 +40225,9 @@
    ],
    "concept": [
     "nidra"
+   ],
+   "disease": [
+    "anidra"
    ],
    "dosha": [
     "kapha"
@@ -43808,9 +43826,9 @@
    "trishna",
    "daha",
    "hridroga",
+   "amavata",
    "vatarakta",
    "kshaya",
-   "vrana",
    "santarpana",
    "shoola"
   ],
@@ -43824,6 +43842,7 @@
   "language": "english",
   "mentions": {
    "disease": [
+    "amavata",
     "daha",
     "hridroga",
     "jwara",
@@ -49559,8 +49578,7 @@
    "danta",
    "kushtha",
    "vata",
-   "sanyasa",
-   "agni"
+   "amavata"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -49585,6 +49603,7 @@
     "mamsarasa"
    ],
    "disease": [
+    "amavata",
     "daha",
     "grahani",
     "kushtha",
@@ -58018,9 +58037,9 @@
   "topic_tags": [
    "dosha",
    "vata",
+   "anidra",
    "karshya",
    "murchcha",
-   "nidra",
    "langhana"
   ],
   "source": "charaka_samhita",
@@ -58039,6 +58058,7 @@
     "vyayama"
    ],
    "disease": [
+    "anidra",
     "atikrisha",
     "karshya",
     "mada",
@@ -61154,8 +61174,7 @@
    "agantuja",
    "nija",
    "santapa",
-   "pitta",
-   "vata"
+   "pitta"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -61180,6 +61199,7 @@
     "vyayama"
    ],
    "disease": [
+    "anidra",
     "bhrama",
     "gaurava",
     "jwara",
@@ -62348,8 +62368,8 @@
    "udavarta",
    "atisara",
    "chhardi",
-   "vataja",
-   "kaphaja"
+   "vatavyadhi",
+   "tandra"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -62376,6 +62396,7 @@
    "disease": [
     "atisara",
     "chhardi",
+    "dagdha",
     "jwara",
     "kaphaja",
     "madatyaya",
@@ -117716,7 +117737,6 @@
     "madhumeha",
     "pipasa",
     "plihodara",
-    "shiroroga",
     "shotha",
     "udavarta"
    ],
@@ -125115,6 +125135,7 @@
     "samyoga"
    ],
    "disease": [
+    "anidra",
     "bhrama",
     "chhardi",
     "daha",
@@ -125260,10 +125281,11 @@
   "commentary": null,
   "commentary_links": [],
   "topic_tags": [
-   "sannipataja",
    "jwara",
+   "sannipataja",
    "dosha",
-   "agni"
+   "agni",
+   "nidana"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -125291,6 +125313,7 @@
     "swara"
    ],
    "disease": [
+    "anidra",
     "bhrama",
     "daha",
     "gaurava",
@@ -126162,7 +126185,8 @@
    "parshva",
    "basti",
    "shira",
-   "anulomana",
+   "anidra",
+   "trishna",
    "shoola"
   ],
   "source": "charaka_samhita",
@@ -126190,6 +126214,7 @@
     "yusha"
    ],
    "disease": [
+    "anidra",
     "hikka",
     "jwara",
     "kasa",
@@ -141436,8 +141461,9 @@
   "commentary_links": [],
   "topic_tags": [
    "unmada",
-   "abhishapa",
-   "abhichara"
+   "ajirna",
+   "nidra",
+   "tandra"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -141458,6 +141484,7 @@
     "swara"
    ],
    "disease": [
+    "anidra",
     "tandra",
     "unmada"
    ]
@@ -145796,9 +145823,9 @@
   "topic_tags": [
    "kshata",
    "vata",
-   "madhuka",
-   "ghrita",
-   "tanduleeyaka"
+   "anidra",
+   "karshya",
+   "ghrita"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -145818,6 +145845,7 @@
     "sura"
    ],
    "disease": [
+    "anidra",
     "karshya",
     "kshata"
    ],
@@ -157486,8 +157514,8 @@
    "pandu",
    "gulma",
    "kaphaja",
-   "dosha",
-   "kushta"
+   "kasa",
+   "khalitya"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -157507,6 +157535,7 @@
     "jwara",
     "kaphaja",
     "kasa",
+    "khalitya",
     "pandu",
     "udara",
     "vibandha"
@@ -166285,8 +166314,9 @@
    "kamala",
    "gulma",
    "anaha",
+   "amavata",
    "raktapitta",
-   "kaphaja"
+   "sneha"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -166307,6 +166337,7 @@
     "ikshu"
    ],
    "disease": [
+    "amavata",
     "anaha",
     "daha",
     "gulma",
@@ -191876,9 +191907,8 @@
   "topic_tags": [
    "madya",
    "yukti",
-   "tridosha",
-   "nidra",
-   "shoka"
+   "anidra",
+   "tridosha"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -191901,6 +191931,7 @@
     "madya"
    ],
    "disease": [
+    "anidra",
     "mada",
     "madatyaya"
    ],
@@ -192050,6 +192081,7 @@
     "shoka"
    ],
    "disease": [
+    "anidra",
     "bhrama",
     "daha",
     "hikka",
@@ -192107,8 +192139,9 @@
    "madatyaya",
    "kapha",
    "tridosha",
-   "visha",
-   "jwara"
+   "jwara",
+   "arochaka",
+   "nausea"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -192128,6 +192161,7 @@
     "vyayama"
    ],
    "disease": [
+    "anidra",
     "bhrama",
     "chhardi",
     "gaurava",
@@ -198692,7 +198726,6 @@
     "pipasa",
     "roga",
     "sannipatika",
-    "shiroroga",
     "tandra"
    ],
    "dosha": [
@@ -199433,10 +199466,11 @@
   "commentary": null,
   "commentary_links": [],
   "topic_tags": [
-   "shiroroga",
    "pittaja",
+   "pitta",
    "jivaniya",
-   "nasya"
+   "nasya",
+   "head diseases"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -199456,8 +199490,7 @@
     "tandulodaka"
    ],
    "disease": [
-    "pittaja",
-    "shiroroga"
+    "pittaja"
    ],
    "dosha": [
     "pitta"
@@ -199524,12 +199557,12 @@
   "commentary": null,
   "commentary_links": [],
   "topic_tags": [
-   "shiroroga",
    "kaphaja",
    "vataja",
    "dhoomapana",
    "agnikarma",
-   "basti"
+   "basti",
+   "head disease"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -199550,7 +199583,6 @@
     "krimi",
     "kushtha",
     "sannipatika",
-    "shiroroga",
     "vataja"
    ],
    "dosha": [
@@ -200469,9 +200501,11 @@
   "commentary": null,
   "commentary_links": [],
   "topic_tags": [
-   "nasya",
    "khalitya",
-   "palitya"
+   "palitya",
+   "nasya",
+   "medicated oil",
+   "alopecia"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -200488,6 +200522,10 @@
    ],
    "diet": [
     "taila"
+   ],
+   "disease": [
+    "khalitya",
+    "palitya"
    ],
    "herb": [
     "brihati",
@@ -202233,9 +202271,8 @@
    "shira",
    "indriya",
    "prana",
-   "dosha",
-   "kasa",
-   "shwasa"
+   "khalitya",
+   "palitya"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -202258,7 +202295,9 @@
    "disease": [
     "ardita",
     "kasa",
+    "khalitya",
     "kshata",
+    "palitya",
     "shwasa",
     "udavarta"
    ],
@@ -203980,8 +204019,8 @@
    "vata",
    "vatavyadhi",
    "gulma",
-   "ajirna",
-   "nidra"
+   "nidra",
+   "ajirna"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -204008,6 +204047,7 @@
     "vyayama"
    ],
    "disease": [
+    "anidra",
     "atikrisha",
     "gulma",
     "karshya",
@@ -212137,9 +212177,9 @@
   "cites": [],
   "topic_tags": [
    "vatarakta",
+   "amavata",
    "dosha",
    "dushya",
-   "amavata",
    "sandhigata vata"
   ],
   "source": "charaka_samhita",
@@ -212163,6 +212203,7 @@
     "rakta"
    ],
    "disease": [
+    "amavata",
     "daha",
     "vatarakta",
     "visha"
@@ -212217,10 +212258,10 @@
   "cites": [],
   "topic_tags": [
    "vatarakta",
+   "amavata",
    "rakta",
-   "dhatvagni",
    "kandara",
-   "doshya",
+   "doshad imbalance",
    "sira"
   ],
   "source": "charaka_samhita",
@@ -212247,6 +212288,7 @@
     "rakta"
    ],
    "disease": [
+    "amavata",
     "vatarakta"
    ],
    "dosha": [
@@ -215023,9 +215065,12 @@
   "topic_tags": [
    "ajirna",
    "stanya",
+   "dushti",
    "dosha",
    "abhishyandi",
-   "vikriti"
+   "vata",
+   "pitta",
+   "kapha"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -215056,6 +215101,7 @@
     "payasa"
    ],
    "disease": [
+    "anidra",
     "gaurava",
     "karshya",
     "kshata"
@@ -233584,8 +233630,7 @@
    "shiroroga",
    "timira",
    "galaganda",
-   "karna",
-   "ardita",
+   "ardhavabhedaka",
    "peenasa"
   ],
   "source": "charaka_samhita",
@@ -233610,6 +233655,7 @@
    ],
    "disease": [
     "arbuda",
+    "ardhavabhedaka",
     "ardita",
     "galaganda",
     "pinasa",
@@ -246905,11 +246951,10 @@
    "rakta",
    "pitta",
    "vata",
-   "visarpa",
-   "adhyashana",
    "shirovirechana",
-   "pratishyaya",
-   "ardhavabhedaka"
+   "visarpa",
+   "ardhavabhedaka",
+   "pratishyaya"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -246936,6 +246981,7 @@
     "taila"
    ],
    "disease": [
+    "ardhavabhedaka",
     "pratishyaya",
     "visarpa",
     "visha"
@@ -249418,11 +249464,11 @@
   "topic_tags": [
    "basti",
    "vata",
+   "amavata",
    "raktapitta",
    "bala",
    "grishma",
-   "virechana",
-   "amavata"
+   "virechana"
   ],
   "source": "charaka_samhita",
   "source_version": "73e5655",
@@ -249442,6 +249488,7 @@
     "kshara"
    ],
    "disease": [
+    "amavata",
     "raktapitta"
    ],
    "dosha": [

@@ -12,6 +12,8 @@ exists today; the code is the detail, these are the map.
 | [data-scrape.md](data-scrape.md) | **Phase 1 data**: the three sources, every field of `data/raw/`, every website problem and how it was handled, the checks and the numbers |
 | [processed-data.md](processed-data.md) | **Phase 2 data**: `data/processed/` — merged chapters, the 3,137 chunks, the verse ↔ commentary links, the tags, the checks, what is still open |
 | [phase-2-plan.md](phase-2-plan.md) | Phase 2 plan, decisions and status, including the pending tasks |
+| [phase-3-plan.md](phase-3-plan.md) | **Phase 3**: what is in Postgres, the embedding, the schema, and the four tables that record what happens after launch |
+| [phase-4-feedback-plan.md](phase-4-feedback-plan.md) | **Phase 4**: what search must do (measured), the seven causes of a wrong answer, and how a complaint becomes a fix |
 | [commentary-plan.md](commentary-plan.md) | How the commentary is collected, and how Chakrapani will be added later as a separate voice |
 | [project-plan.md](project-plan.md) | The original ten-phase plan (Phases 3-9 are still as planned) |
 | [decisions.md](decisions.md) | The locked-in stack: OpenAI embeddings, pgvector, FastAPI, Next.js, Hetzner |
@@ -34,8 +36,8 @@ exists today; the code is the detail, these are the map.
 |-------|-------------------------------|-------------|
 | 1 | Data collection (scraping) | complete |
 | 2 | Processing & chunking | complete: merge, chunking, tags |
-| 3 | Embedding & database | not started |
-| 4 | RAG backend (FastAPI) | not started |
+| 3 | Embedding & database | complete: 3,137 vectors in Postgres, 22 checks pass |
+| 4 | RAG backend (FastAPI) | planned: phase-4-feedback-plan.md |
 | 5 | Multilingual support | not started |
 | 6 | Auth & user features | not started |
 | 7 | Frontend (Next.js) | not started |
@@ -149,6 +151,35 @@ Devanagari conserved per chapter and per source, verse order, no gaps,
 transliteration, no markup), **chunk** (coverage, conservation, citations, links)
 and **tag** (mentions exact both ways, no ambiguous vocabulary form, tags answered
 for the current version of the chunk). Run it after any change here.
+
+## Phase 3 — Embedding and the database
+
+Plan: [phase-3-plan.md](phase-3-plan.md). Needs `DATABASE_URL` in `.env` and a
+Postgres with **pgvector** (built against 18.6 / pgvector 0.8.6).
+
+```bash
+.venv/bin/python processing/embed.py             # 3,137 vectors, text-embedding-3-large (~$0.22, resumable)
+.venv/bin/python processing/ingest.py --schema   # create the tables (safe to repeat)
+.venv/bin/python processing/ingest.py            # load everything, idempotent
+.venv/bin/python processing/verify_db.py         # 22 checks: the database vs the files
+.venv/bin/python processing/retest_questions.py  # the 500 questions through real search
+```
+
+`embed.py` keys each vector to a hash of the text it was made from, so after a
+Phase 2 fix only the chunks whose text changed are paid for again. It saves after
+every batch: a rate limit must not cost the whole $0.22 twice.
+
+`ingest.py` writes by primary key, so running it twice leaves the same database.
+It also seeds **20,842 synonyms** from the vocabulary and aliases, which is what
+lets a search for "licorice" reach *yashtimadhu*.
+
+`verify_db.py` reads the database back and compares it with `data/processed/`:
+counts, text letter for letter, embeddings present and 3,072-dimensional, links
+resolving at both ends, and both indexes answering a query.
+
+`retest_questions.py` runs the 500 questions through hybrid search (vector +
+full text, query expanded through `synonyms`) and writes each verdict back to
+`golden_questions` — the regression test for every later change.
 
 ## Where the data lives
 

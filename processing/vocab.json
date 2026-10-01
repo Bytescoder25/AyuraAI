@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-30",
+ "generated": "2026-10-01",
  "min_chunks": 5,
  "categories": {
   "agni": 11,
@@ -7,7 +7,7 @@
   "concept": 117,
   "dhatu": 12,
   "diet": 51,
-  "disease": 119,
+  "disease": 126,
   "dosha": 21,
   "herb": 716,
   "mala": 5,
@@ -8462,7 +8462,7 @@
   {
    "tag": "shiroroga",
    "category": "disease",
-   "english": "head disease",
+   "english": "disease of the head",
    "variants": [
     "seeroroga",
     "seerorogaa",
@@ -8489,7 +8489,7 @@
     "sirorogas"
    ],
    "chunks": 7,
-   "from": "seed",
+   "from": "curated",
    "reviewed": false
   },
   {
@@ -9179,6 +9179,40 @@
    "reviewed": false
   },
   {
+   "tag": "amavata",
+   "category": "disease",
+   "english": "rheumatism arising from ama and vata",
+   "variants": [
+    "aamaavaataa",
+    "aamaavaataas",
+    "aamaawaataa",
+    "aamaawaataas",
+    "amavatas",
+    "amawata",
+    "amawatas"
+   ],
+   "chunks": 2,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
+   "tag": "ardhavabhedaka",
+   "category": "disease",
+   "english": "migraine, pain in half the head",
+   "variants": [
+    "aardhaavaabhedaakaa",
+    "aardhaavaabhedaakaas",
+    "aardhaawaabhedaakaa",
+    "aardhaawaabhedaakaas",
+    "ardhavabhedakas",
+    "ardhawabhedaka",
+    "ardhawabhedakas"
+   ],
+   "chunks": 2,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "atikrisha",
    "category": "disease",
    "english": "excessive emaciation",
@@ -9270,6 +9304,23 @@
    "reviewed": false
   },
   {
+   "tag": "khalitya",
+   "category": "disease",
+   "english": "hair fall, alopecia",
+   "variants": [
+    "khaaleetyaa",
+    "khaaleetyaas",
+    "khaalityaa",
+    "khaalityaas",
+    "khaleetya",
+    "khaleetyas",
+    "khalityas"
+   ],
+   "chunks": 2,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "kshatakshina",
    "category": "disease",
    "english": "wasting from injury",
@@ -9316,6 +9367,23 @@
    "reviewed": false
   },
   {
+   "tag": "palitya",
+   "category": "disease",
+   "english": "premature greying of the hair",
+   "variants": [
+    "paaleetyaa",
+    "paaleetyaas",
+    "paalityaa",
+    "paalityaas",
+    "paleetya",
+    "paleetyas",
+    "palityas"
+   ],
+   "chunks": 2,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
    "tag": "pittaja",
    "category": "disease",
    "english": "caused by pitta",
@@ -9355,6 +9423,36 @@
    ],
    "chunks": 2,
    "from": "seed",
+   "reviewed": false
+  },
+  {
+   "tag": "anidra",
+   "category": "disease",
+   "english": "sleeplessness",
+   "variants": [
+    "aaneedraa",
+    "aaneedraas",
+    "aanidraa",
+    "aanidraas",
+    "aneedra",
+    "aneedras",
+    "anidras"
+   ],
+   "chunks": 1,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
+   "tag": "dagdha",
+   "category": "disease",
+   "english": "a burn",
+   "variants": [
+    "daagdhaa",
+    "daagdhaas",
+    "dagdhas"
+   ],
+   "chunks": 1,
+   "from": "curated",
    "reviewed": false
   },
   {
@@ -9555,6 +9653,27 @@
     "atyagnee",
     "atyagnees",
     "atyagnis"
+   ],
+   "chunks": 0,
+   "from": "curated",
+   "reviewed": false
+  },
+  {
+   "tag": "darunaka",
+   "category": "disease",
+   "english": "dandruff, disease of the scalp",
+   "variants": [
+    "daarinaakaa",
+    "daarinaakaas",
+    "daaroonaakaa",
+    "daaroonaakaas",
+    "daarunaakaa",
+    "daarunaakaas",
+    "darinaka",
+    "darinakas",
+    "daroonaka",
+    "daroonakas",
+    "darunakas"
    ],
    "chunks": 0,
    "from": "curated",

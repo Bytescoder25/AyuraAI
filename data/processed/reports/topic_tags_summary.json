@@ -1,7 +1,7 @@
 {
   "vocabulary": {
-    "entries": 1242,
-    "used": 1242,
+    "entries": 1249,
+    "used": 1249,
     "candidates_to_review": 0
   },
   "mentions": {
@@ -13,7 +13,7 @@
     },
     "chunks_by_category": {
       "concept": 2491,
-      "disease": 2110,
+      "disease": 2113,
       "dosha": 1862,
       "therapy": 1856,
       "herb": 1326,
@@ -82,26 +82,26 @@
     "chunks_with_tags": 3137,
     "most_common": {
       "vata": 728,
-      "dosha": 588,
+      "dosha": 585,
       "kapha": 511,
-      "pitta": 433,
-      "agni": 277,
+      "pitta": 434,
+      "agni": 276,
       "basti": 275,
-      "jwara": 245,
+      "jwara": 244,
       "dhatu": 179,
       "gulma": 174,
       "virechana": 159,
       "rakta": 158,
       "kushtha": 157,
       "chikitsa": 142,
-      "vataja": 141,
+      "vataja": 140,
       "vamana": 135,
-      "kaphaja": 123,
+      "kaphaja": 122,
       "kasa": 114,
       "shodhana": 110,
       "rasayana": 102,
+      "pittaja": 101,
       "prameha": 100,
-      "pittaja": 100,
       "raktapitta": 97,
       "pandu": 96,
       "snehana": 93,
@@ -114,24 +114,41 @@
       "indriya": 85,
       "arsha": 85,
       "mamsa": 85,
-      "shwasa": 83,
+      "shwasa": 82,
       "shukra": 81,
       "atisara": 81,
       "swedana": 80,
       "koshtha": 79,
       "madhumeha": 78,
-      "visha": 77
+      "sneha": 77
     },
     "llm": {
       "model": "gpt-4o-mini",
-      "chunks_tagged": 0,
-      "asked": 0,
+      "chunks_tagged": 40,
+      "asked": 40,
       "from_cache": 0,
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "cost_usd": 0.0,
+      "input_tokens": 29771,
+      "output_tokens": 1432,
+      "cost_usd": 0.0053,
       "stopped_early": null,
-      "new_tags_proposed": {}
+      "new_tags_proposed": {
+        "shoola": 2,
+        "shirahshoola": 1,
+        "gourava": 1,
+        "dhanyamla dhara": 1,
+        "ardit": 1,
+        "nausea": 1,
+        "shiro-roga": 1,
+        "oral-roga": 1,
+        "head diseases": 1,
+        "head disease": 1,
+        "medicated oil": 1,
+        "alopecia": 1,
+        "sandhigata vata": 1,
+        "doshad imbalance": 1,
+        "sira": 1,
+        "peenasa": 1
+      }
     }
   }
 }

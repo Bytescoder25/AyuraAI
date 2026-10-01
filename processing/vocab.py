@@ -176,6 +176,16 @@ SEED = {
 CURATED = {
     # Added 2026-09-30 after the model kept reaching for them and the text confirmed
     # each one (processing/check_meanings.py and the invented-tag review).
+    # Added 2026-10-01 after the 500-question test: common things people search
+    # for that the text does name, each count verified in the corpus first.
+    "khalitya": ("disease", "hair fall, alopecia"),
+    "palitya": ("disease", "premature greying of the hair"),
+    "darunaka": ("disease", "dandruff, disease of the scalp"),
+    "anidra": ("disease", "sleeplessness"),
+    "amavata": ("disease", "rheumatism arising from ama and vata"),
+    "ardhavabhedaka": ("disease", "migraine, pain in half the head"),
+    "shiroroga": ("disease", "disease of the head"),
+    "dagdha": ("disease", "a burn"),
     # samana is NOT shamana: the spelling key collapses sh/s, but samana vata is a
     # wind and shamana is pacifying treatment. It needs its own entry.
     "samana": ("dosha", "samana vata, the wind beside the digestive fire"),

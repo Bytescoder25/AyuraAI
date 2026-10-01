@@ -195,6 +195,14 @@ async def seed_synonyms(conn) -> int:
         for variant in e.get("variants") or []:    # spellings the book does not use
             if variant not in rows and variant not in known:
                 rows[variant] = (e["tag"], "vocabulary")
+    # Hand-written bridges for what people actually type: "piles", "loose motions",
+    # "licorice". These win over the automatic ones, and a target that is not a real
+    # vocabulary term is refused rather than silently stored.
+    lay = json.loads((ROOT / "processing" / "lay_synonyms.json").read_text(encoding="utf-8"))["terms"]
+    unknown = sorted({tag for tag in lay.values() if tag not in known})
+    if unknown:
+        raise SystemExit(f"lay_synonyms.json points at terms that do not exist: {unknown}")
+    rows.update({phrase.lower(): (tag, "lay") for phrase, tag in lay.items()})
     await conn.executemany("""
         INSERT INTO synonyms (phrase, tag, source) VALUES ($1,$2,$3)
         ON CONFLICT (phrase) DO UPDATE SET tag = EXCLUDED.tag, source = EXCLUDED.source""",
