@@ -93,6 +93,49 @@ with *shamana* (pacifying treatment) by the spelling rules, `loka` was tagging 1
 chunks through the ordinary words "the world", and *shopha*/*shvayathu* both
 claimed the meaning "swelling". All three now have general rules and tests.
 
+## 4b. Coverage against 500 real questions (2026-10-01)
+
+Written **before** the search system exists, so demand is judged by what people
+ask rather than by what we happen to hold: 500 everyday-English searches in 25
+categories (`data/questions/user_questions.json`), retrieved with real embeddings
+and judged passage by passage (`processing/check_coverage.py`).
+
+| Retrieving | Fully answered | Partly | Not at all |
+|---|---|---|---|
+| top 3 passages | 19% | 78% | 14 of 500 |
+| **top 8 passages** | **28%** | **71%** | **8 of 500 (1.6%)** |
+
+**98% of real searches find relevant material.** Read "partly" correctly: it means
+several passages touch the question without one of them answering it alone — which
+is exactly the case an LLM answers by composing. It is the normal outcome for a
+classical text, not a defect.
+
+**What the failures taught us** — they were mostly *retrieval*, not missing text:
+
+- *"what are the seven tissues in ayurveda"* was marked unanswered at top 3, yet
+  the right passage sat at **rank 4**. Depth alone moved 6 questions.
+- *"ayurvedic treatment for anxiety"* failed although the corpus says "anxiety" 90
+  times and *unmada* 240 times; *"licorice"* failed although the text uses the
+  British **liquorice** 311 times, plus *yashtimadhu* and *madhuka*.
+- *"what is shatavari used for"* fails for a structural reason: shatavari is in
+  **77 chunks**, but always inside a recipe list, never as "shatavari treats X".
+  Herb lookups need the `mentions` index, not passage similarity.
+- Genuinely absent: **shirodhara** (a later Kerala therapy, not in Charaka) and
+  questions asking for durations or normal ranges, which the text does not state.
+
+**What this says for Phase 3 and 4**, in order of value:
+
+1. Retrieve **8-10 passages**, not 3 — measured, free.
+2. **Expand the query with our own vocabulary** before searching: 1,242 Sanskrit
+   terms with English meanings plus the alias table already map "purgation" to
+   *virechana*; the same table bridges "anxiety", "licorice", "loose motions".
+3. Answer **herb questions from `mentions`**, by gathering every chunk naming the
+   herb, rather than by similarity.
+4. Normalise British and American spellings in the query (liquorice/licorice,
+   anaemia/anemia, oedema/edema).
+5. Production should use text-embedding-3-large; this test used the cheaper
+   `text-embedding-3-small`.
+
 ## 5. Feedback, plainly
 
 - The **data layer is as good as these sources allow**: complete, faithful
