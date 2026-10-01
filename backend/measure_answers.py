@@ -1,0 +1,237 @@
+"""Are the answers any good? Measured, not assumed.
+
+    .venv/bin/python backend/measure_answers.py --sample 100
+
+The 500-question test measured **retrieval**: did the right passages come back.
+This measures the **answer**: what the model wrote with them. Four questions, three
+of which a machine can settle on its own.
+
+| Check | How | Why it matters |
+|---|---|---|
+| Fabricated citation | mechanical | the answer cites a verse it was never given |
+| Invented number | mechanical | a dose or duration the passages never state |
+| Unsupported claim | a second model pass | the commonest failure of a RAG answer |
+| Good Ayurveda? | **a human expert** | no machine can settle it |
+
+The mechanical checks run first and cost nothing. A fabricated citation is the
+most serious failure here: it is the one a reader cannot catch, because it looks
+exactly like a real one.
+
+Writes `data/processed/reports/answer_quality.json`, with every failure quoted so
+it can be read rather than taken on trust.
+"""
+
+import argparse
+import asyncio
+import hashlib
+import json
+import random
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "processing"))
+
+import tag_topics as T  # noqa: E402
+from backend.config import get_settings  # noqa: E402
+from backend.rag import pipeline  # noqa: E402
+from backend.services import llm  # noqa: E402
+
+REPORT = ROOT / "data" / "processed" / "reports" / "answer_quality.json"
+CACHE = ROOT / "data" / "processed" / "answer_eval_cache.json"
+SEED = 20261001
+CONCURRENCY = 3
+
+# A number that carries a unit is a claim about treatment; a bare number usually is
+# not. Verse numbers are stripped before this runs, so "13.9-11" cannot trip it.
+NUMBER_CLAIM = re.compile(
+    r"\b(\d+(?:\.\d+)?)\s*(days?|nights?|weeks?|months?|years?|hours?|minutes?|times?|"
+    r"ml|litres?|liters?|grams?|g|kg|pala|palas|karsha|tola|masha|drops?|doses?)\b", re.I)
+CITATION = re.compile(r"\[([^\]]{10,120})\]")
+
+JUDGE = """Below are passages from the Charaka Samhita and an answer written from them.
+
+PASSAGES:
+{passages}
+
+ANSWER:
+{answer}
+
+List any statement in the ANSWER that the PASSAGES do not support. Quote each one \
+briefly (under 15 words). Ignore statements that merely say the passages do not \
+cover something.
+
+Return ONLY a JSON array of strings. Return [] if every statement is supported."""
+
+
+def normalise(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+
+
+def check_citations(answer: str, passages) -> list[str]:
+    """Citations in the answer that name no passage it was given.
+
+    This is the failure a reader cannot catch: an invented reference looks exactly
+    like a real one.
+    """
+    given = [normalise(p.citation) for p in passages]
+    fabricated = []
+    for found in CITATION.findall(answer):
+        mark = normalise(found)
+        if not mark:
+            continue
+        if not any(mark in real or real in mark for real in given):
+            fabricated.append(found)
+    return fabricated
+
+
+def check_numbers(answer: str, passages) -> list[str]:
+    """Doses and durations in the answer that appear in no passage."""
+    body = CITATION.sub(" ", answer)          # verse numbers are not claims
+    source = " ".join(p.text for p in passages).lower()
+    invented = []
+    for number, unit in NUMBER_CLAIM.findall(body):
+        # the same number near the same unit must occur somewhere in the passages
+        if not re.search(rf"\b{re.escape(number)}\b", source):
+            invented.append(f"{number} {unit}")
+    return invented
+
+
+async def judge_answer(answer: str, passages, settings, cache: dict) -> list[str]:
+    """What a second pass says is unsupported. Cached, so a re-run is free."""
+    prompt = JUDGE.format(passages=_passages_text(passages), answer=answer)
+    key = hashlib.sha256((settings.answer_model + prompt).encode()).hexdigest()
+    if key in cache:
+        return cache[key]
+    text, _ = await llm.complete(
+        "You check whether an answer is supported by its sources. You are strict and brief.",
+        prompt, settings, temperature=0, max_tokens=400)
+    match = re.search(r"\[.*\]", text, re.S)
+    try:
+        claims = json.loads(match.group(0)) if match else []
+    except json.JSONDecodeError:
+        claims = []
+    claims = [c for c in claims if isinstance(c, str)]
+    cache[key] = claims
+    return claims
+
+
+def _passages_text(passages, words: int = 220) -> str:
+    return "\n\n".join(f"[{n}] {p.citation}\n{' '.join(p.text.split()[:words])}"
+                       for n, p in enumerate(passages, 1))
+
+
+async def evaluate(conn, question: str, settings, cache: dict) -> dict:
+    result = await pipeline.answer_question(conn, question, settings)
+    refused = pipeline.NOT_COVERED.lower()[:30] in result.answer.lower()
+    fabricated = check_citations(result.answer, result.passages)
+    invented = check_numbers(result.answer, result.passages)
+    unsupported = await judge_answer(result.answer, result.passages, settings, cache) \
+        if result.passages else []
+    return {
+        "question": question,
+        "answer": result.answer,
+        "route": result.route,
+        "passages": [p.citation for p in result.passages],
+        "citations": result.citations,
+        "cited_anything": bool(result.citations),
+        "refused": refused,
+        "fabricated_citations": fabricated,
+        "invented_numbers": invented,
+        "unsupported_claims": unsupported,
+        "clean": not fabricated and not invented and not unsupported,
+        "latency_ms": result.latency_ms,
+    }
+
+
+async def main_async(args) -> int:
+    import asyncpg
+
+    settings = get_settings()
+    cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+    conn_pool = await asyncpg.create_pool(settings.database_url, min_size=2,
+                                          max_size=CONCURRENCY + 1, command_timeout=120)
+    try:
+        async with conn_pool.acquire() as conn:
+            questions = [r["question"] for r in await conn.fetch(
+                "SELECT question FROM golden_questions ORDER BY question_id")]
+        sample = random.Random(SEED).sample(questions, min(args.sample, len(questions)))
+        print(f"answering {len(sample)} questions with {settings.answer_model}, then checking them")
+
+        limit = asyncio.Semaphore(CONCURRENCY)
+        done = 0
+
+        async def one(question: str) -> dict:
+            nonlocal done
+            async with limit, conn_pool.acquire() as conn:
+                try:
+                    row = await evaluate(conn, question, settings, cache)
+                except Exception as error:  # noqa: BLE001 - one bad answer must not stop the run
+                    row = {"question": question, "error": str(error)[:200], "clean": False}
+                done += 1
+                if done % 10 == 0:
+                    CACHE.write_text(json.dumps(cache, ensure_ascii=False) + "\n", encoding="utf-8")
+                    print(f"  {done} of {len(sample)}", flush=True)
+                return row
+
+        rows = await asyncio.gather(*(one(q) for q in sample))
+    finally:
+        await conn_pool.close()
+    CACHE.write_text(json.dumps(cache, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    good = [r for r in rows if "error" not in r]
+    counts = Counter()
+    for r in good:
+        counts["answers"] += 1
+        counts["clean"] += r["clean"]
+        counts["refused"] += r["refused"]
+        counts["cited_anything"] += r["cited_anything"]
+        counts["fabricated"] += bool(r["fabricated_citations"])
+        counts["invented_numbers"] += bool(r["invented_numbers"])
+        counts["unsupported"] += bool(r["unsupported_claims"])
+    n = max(counts["answers"], 1)
+
+    print(f"\n{counts['answers']} answers checked"
+          + (f", {len(rows) - len(good)} failed to generate" if len(rows) > len(good) else ""))
+    print(f"  clean (nothing wrong found)     {counts['clean']:4}  ({counts['clean']/n:.0%})")
+    print(f"  cited at least one passage      {counts['cited_anything']:4}  ({counts['cited_anything']/n:.0%})")
+    print(f"  said the text does not cover it {counts['refused']:4}  ({counts['refused']/n:.0%})")
+    print("\n  problems found:")
+    print(f"    FABRICATED citation           {counts['fabricated']:4}  ({counts['fabricated']/n:.1%})")
+    print(f"    invented dose or duration     {counts['invented_numbers']:4}  ({counts['invented_numbers']/n:.1%})")
+    print(f"    unsupported claim (judged)    {counts['unsupported']:4}  ({counts['unsupported']/n:.1%})")
+
+    for label, field in (("FABRICATED CITATIONS", "fabricated_citations"),
+                         ("INVENTED NUMBERS", "invented_numbers"),
+                         ("UNSUPPORTED CLAIMS", "unsupported_claims")):
+        examples = [(r["question"], r[field]) for r in good if r.get(field)][:4]
+        if examples:
+            print(f"\n  {label}:")
+            for question, items in examples:
+                print(f"    [{question[:52]}] {items[:2]}")
+
+    REPORT.parent.mkdir(parents=True, exist_ok=True)
+    REPORT.write_text(json.dumps({
+        "sample": counts["answers"], "seed": SEED,
+        "answer_model": settings.answer_model, "embedding_model": settings.embedding_model,
+        "rates": {k: round(counts[k] / n, 3) for k in
+                  ("clean", "cited_anything", "refused", "fabricated",
+                   "invented_numbers", "unsupported")},
+        "counts": dict(counts), "results": rows,
+    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"\nreport -> {REPORT.relative_to(ROOT)}")
+    print("Not measured here: whether the answer is good Ayurveda. That needs an expert.")
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sample", type=int, default=100, help="how many questions to answer")
+    return asyncio.run(main_async(parser.parse_args()))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

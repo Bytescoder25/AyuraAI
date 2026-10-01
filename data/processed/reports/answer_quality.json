@@ -1,0 +1,121 @@
+{
+ "sample": 3,
+ "seed": 20261001,
+ "answer_model": "gpt-4o-mini",
+ "embedding_model": "text-embedding-3-large",
+ "rates": {
+  "clean": 0.667,
+  "cited_anything": 0.667,
+  "refused": 0.333,
+  "fabricated": 0.333,
+  "invented_numbers": 0.0,
+  "unsupported": 0.0
+ },
+ "counts": {
+  "answers": 3,
+  "clean": 2,
+  "refused": 1,
+  "cited_anything": 2,
+  "fabricated": 1,
+  "invented_numbers": 0,
+  "unsupported": 0
+ },
+ "results": [
+  {
+   "question": "how to control blood sugar naturally",
+   "answer": "The passages I found do not cover this.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Nidanasthana 4.5-7",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Tattva Vimarsha, fundamental principles",
+    "Charaka Samhita, Chikitsasthana 6.54-57",
+    "Charaka Samhita, Chikitsasthana 14.209-213",
+    "Charaka Samhita, Chikitsasthana 19.69-76",
+    "Charaka Samhita, Chikitsasthana 26.73-76",
+    "Charaka Samhita, Chikitsasthana 24.164-188 (part 1 of 2)",
+    "Charaka Samhita, Chikitsasthana 14.60-64"
+   ],
+   "citations": [],
+   "cited_anything": false,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 63372
+  },
+  {
+   "question": "how to improve memory and concentration",
+   "answer": "To improve memory and concentration, the Charaka Samhita outlines several factors and practices:\n\n1. **Eight Factors for Good Memory**: The text identifies eight factors that contribute to good memory, which include:\n   - Knowledge of cause\n   - Knowledge of form\n   - Knowledge of similarity\n   - Knowledge of contrast\n   - Concentration of mind\n   - Practice\n   - Attainment of metaphysical knowledge\n   - Subsequent repeated visualization and hearing of a thing or event [Charaka Samhita, Sharirasthana 1.147-154].\n\n2. **Role of Intellect and Self-Control**: The faculties of dhi (intellect), dhriti (self-control), and smriti (memory) are crucial. Impairment of these faculties can lead to difficulties in memory and concentration. Maintaining self-control and proper functioning of the intellect is essential for effective memory [Charaka Samhita, Sharirasthana 1 — Vidhi Vimarsha].\n\n3. **Avoiding Excess Sensory Indulgence**: The commentary suggests that excessive indulgence in sensory activities can impair memory and concentration. Practicing a yogic lifestyle is recommended to counteract these impairments [Charaka Samhita, Nidanasthana 8 — Vidhi Vimarsha].\n\n4. **Dietary Considerations**: Consuming easily digestible and relishing foods is advised for those suffering from mental disturbances, which may indirectly support memory and concentration [Charaka Samhita, Chikitsasthana 10 — Vidhi Vimarsha].\n\n5. **Mind Control Techniques**: The text mentions that mind control therapy, which includes knowledge of spiritual scriptures, meditation, and contemplation, can help improve memory and concentration [Charaka Samhita, Chikitsasthana 9 — Vidhi Vimarsha].\n\nThese practices and considerations collectively contribute to enhancing memory and concentration according to the Charaka Samhita.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Sharirasthana 1.147-154",
+    "CarakaSamhitaOnline commentary, Sharirasthana 1 — Vidhi Vimarsha, applied inferences: Objects of Mind › Disturbance of intellectual functioning by Prajnaparadha",
+    "CarakaSamhitaOnline commentary, Nidanasthana 8 — Vidhi Vimarsha, applied inferences: Impairment of knowledge and coordination",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 10 — Research: Effect of Brahmi Ghrita; Related Chapter",
+    "CarakaSamhitaOnline commentary, Nidanasthana 7 — Vidhi Vimarsha, applied inferences",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 9 — Vidhi Vimarsha, applied inferences: Pathya Apathya (Dietary Indications and contraindications) › Pathya; Pathya Apathya (Dietary Indications and contraindications) › Satvavajaya",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 10 — Vidhi Vimarsha, applied inferences: Patho-physiology of atattvabhinivesha › Differential diagnosis",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 10 — Introduction"
+   ],
+   "citations": [
+    "Charaka Samhita, Sharirasthana 1.147-154"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [
+    "Charaka Samhita, Sharirasthana 1 — Vidhi Vimarsha",
+    "Charaka Samhita, Nidanasthana 8 — Vidhi Vimarsha",
+    "Charaka Samhita, Chikitsasthana 10 — Vidhi Vimarsha",
+    "Charaka Samhita, Chikitsasthana 9 — Vidhi Vimarsha"
+   ],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": false,
+   "latency_ms": 250090
+  },
+  {
+   "question": "what to eat during pregnancy according to ayurveda",
+   "error": "embedding service unreachable: <urlopen error timed out>",
+   "clean": false
+  },
+  {
+   "question": "what causes pain in the lower abdomen",
+   "answer": "Pain in the lower abdomen can be caused by several factors according to the Charaka Samhita:\n\n1. **Vata Disorders**: The abnormal upward course of vata can lead to pain in the lower abdomen. This condition, known as vatodara, is associated with symptoms such as splitting type of pain in the abdomen, heaviness in the lower abdomen, and abnormal movements of vata within the abdomen [Charaka Samhita, Chikitsasthana 13.23-25].\n\n2. **Gulma**: The formation of a palpable mass in the colon, gall-bladder, or stomach, termed gulma, can also cause pain in the lower abdomen. This condition may arise from excessive use of dry food, wrong body activities, or suppression of natural urges. Symptoms include pain in the hypogastric region (lower abdomen) and may vary with the dosha involved [Charaka Samhita, Chikitsasthana 5.7-11].\n\n3. **Chhidrodara**: This condition, resulting from perforation of the intestines due to contaminated food or excessive intake, can lead to fluid accumulation in the lower abdomen. Symptoms include distension of the abdomen below the umbilicus and various other symptoms like cough and debility, which may accompany abdominal pain [Charaka Samhita, Chikitsasthana 13.42-44].\n\n4. **Anal Pain**: Pain in the lower umbilical region can also be associated with conditions like proctitis, which may manifest as pricking type of pain in the lower abdomen [Charaka Samhita, Siddhisthana 7.54-62].\n\nThese passages indicate that pain in the lower abdomen can arise from various etiological factors, including vata disturbances, the presence of masses (gulma), intestinal perforations (chhidrodara), and anal conditions.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Chikitsasthana 13.23-25",
+    "Charaka Samhita, Chikitsasthana 5.7-11",
+    "Charaka Samhita, Siddhisthana 7.54-62",
+    "Charaka Samhita, Chikitsasthana 13.42-44",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 5 — Vidhi Vimarsha, applied inferences: Sites of gulma; Sites of gulma › Table1. Nine divisions of the abdomen, according to Ayurveda and allopathic medicine",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 13 — Vidhi Vimarsha, applied inferences: Chhidrodara",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 5 — Vidhi Vimarsha, applied inferences: Contemporary understanding of gulma",
+    "CarakaSamhitaOnline commentary, Nidanasthana 3 — Vidhi Vimarsha, applied inferences: Location of gulma; Vataja gulma"
+   ],
+   "citations": [
+    "Charaka Samhita, Chikitsasthana 13.23-25",
+    "Charaka Samhita, Chikitsasthana 5.7-11",
+    "Charaka Samhita, Siddhisthana 7.54-62",
+    "Charaka Samhita, Chikitsasthana 13.42-44"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 125698
+  },
+  {
+   "question": "is chyawanprash good for immunity",
+   "error": "embedding service unreachable: <urlopen error timed out>",
+   "clean": false
+  },
+  {
+   "question": "what is good conduct in ayurveda",
+   "error": "embedding service unreachable: <urlopen error timed out>",
+   "clean": false
+  }
+ ]
+}
