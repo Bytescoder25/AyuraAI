@@ -1,0 +1,353 @@
+{
+ "retrieval": "text-embedding-3-large + full text, blended 0.7/0.3",
+ "top": 8,
+ "expanded": true,
+ "summary": {
+  "partly": 5,
+  "yes": 1
+ },
+ "results": [
+  {
+   "question": "why do I feel bloated after eating",
+   "category": "digestion",
+   "expanded_with": [],
+   "passages": [
+    {
+     "chunk_id": "chikitsasthana_ch13_v016-022",
+     "citation": "Charaka Samhita, Chikitsasthana 13.16-22",
+     "score": 0.213,
+     "text": "Loss of appetite, delayed digestion of foods that are sweet, greasy and heavy for digestion, food consumed causing burning sensation, inability to appreciate the digestion and indigestion of the food, intolerance to over eating, slight edema in the feet, constant reduction in the physical strength, breathlessness even on slight exertion, abdominal distension due to accumulation of fecal matter resulting due to dryness or udavarta (abnormal upward course of vata), abdominal pain, fullness of the abdomen, distension of the abdomen or bursting type of abdominal pain at the site where bladder meets the surrounding, distension of the stomach even after small meals, appearance of distended veins and loss of normal skin folds are the premonitory symptoms of udara roga. Morbid dosha by obstructing the channels of sweda (sweat) and udaka (body"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_com_vidhi_vimarsha_024",
+     "citation": "CarakaSamhitaOnline commentary, Chikitsasthana 15 — Vidhi Vimarsha, applied inferences: Clinical features",
+     "score": 0.209,
+     "text": "Vairasyam (distaste) is probably because of taste projections to the hypothalamus and limbic system, there is a strong link between the taste and pleasant and unpleasant emotions. Parikartika (cutting pain) is due to shushka-mala pravritti (pellet stools) which causes pressure and rupture of anal-mucosal lining that may lead to cutting pain. Craving for all types of food ( griddhih sarvarasanam) is seen due to malabsorption of various elements, mineral and vitamins causing deficiency of the essential requirements of elements. The negative feedback system creates the craving for essential elements which is presented in the form of craving for all six rasa. Rasa should be understood for food which will fulfill the requirements. Mood disorders are observed due to depletion of essential vitamins, mineral and other elements. Electrolyte difference creates confusion"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch13_v029-033",
+     "citation": "Charaka Samhita, Chikitsasthana 13.29-33",
+     "score": 0.2,
+     "text": "Indulgence in the factors such as lack of physical exercise, day sleep, excessive consumption of sweet, greasy and slimy foods, curds, milk, liquids and meat of wet land animals causes kaphodara. The etiological factors lead to the morbidity of kapha which obstructs the body channels that include obliteration of the passage of vata. Thus obstructed vata expels the morbid kapha out of the intestines causing distension of the abdomen. The symptoms of kaphodara are heaviness of the body, lack of taste in the mouth, indigestion, body ache, numbness, edema of the hands, feet, scrotum and thighs, nausea due to morbid dosha located in the chest, sleepiness, cough, dyspnea, whitish discoloration of nails, conjunctiva, mouth, skin, urine and feces, abdominal wall covered with whitish stretch marks, whitish distended veins, subjective feeling"
+    },
+    {
+     "chunk_id": "vimanasthana_ch02_v007-007",
+     "citation": "Charaka Samhita, Vimanasthana 2.7",
+     "score": 0.198,
+     "text": "Inappropriate quantity is of two types - deficient or excessive in quantity - as briefly mentioned earlier. The food taken in deficient quantity is said to be the cause of reduction in strength, complexion and nourishment of body tissues, non-satisfaction, altered peristalsis and misplacement of vayu, impairments in life-functions, quality of body tissues (saara), sexual stamina (virility) and ojas (vitality), damage to the body, mind, intellect, and sense organs, inducing inauspiciousness and also making the person home to a variety of disorders of vata. One who eats solid foods in excess and also drinks beyond satiation will have all the three dosha- vata, pitta and kapha - in his stomach vitiated simultaneously due to their getting compressed by all the excess food. Thus, vitiated dosha in the undigested food mass"
+    },
+    {
+     "chunk_id": "nidanasthana_ch03_v008-009",
+     "citation": "Charaka Samhita, Nidanasthana 3.8-9",
+     "score": 0.195,
+     "text": "If a person, weakened by ailments or various etiological factors (as mentioned above in verse 6), uses sour, salty, pungent, and alkaline substances with hot and sharp potency, vinegar, improperly prepared or denatured alcoholic drinks, salads, sour fruits and acidic vegetables, grains, meat etc., takes food during indigestion, is administered emesis when amashaya is dry (or not properly oleated), suppresses natural urges for long, or is exposed excessively to the sun and wind, his pitta along with vata gets vitiated or aggravated. Aggravated vata, along with vitiated pitta, gets (completely or partially) collected in the amashaya and produces the same types of pain as mentioned for vata gulma. Due to aggravation of pitta in certain cases, the patient feels a burning sensation (with hyperacidity) in the belly, cardiac region, chest"
+    },
+    {
+     "chunk_id": "nidanasthana_ch03_v010-011",
+     "citation": "Charaka Samhita, Nidanasthana 3.10-11",
+     "score": 0.194,
+     "text": "If a person weakened by diseases or aforesaid factors (in verse 6) takes too much unctuous, heavy, sweet and cold things, habitually takes preparations of (rice) flour, sugarcane, milk, sesame, black gram and coarse, unrefined sugar (jaggery), uses excessively immature curd, alcoholic drinks, salads, eats meat of marshy, aquatic and domesticated animals in excessive quantities, suppresses natural urges, drinks too much water when hungry, or is subjected to excessive shaking of the body (caused by travelling on rough roads, etc.), his kapha along with vata gets vitiated or aggravated. Such aggravated vata along with vitiated kapha, when accumulated in the amashaya (upper part of abdomen) region or a part of it, causes the same types of painful symptoms as mentioned for vata gulma. Kapha causes fever accompanied with cold sensation,"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_com_vidhi_vimarsha_027",
+     "citation": "CarakaSamhitaOnline commentary, Chikitsasthana 15 — Vidhi Vimarsha, applied inferences: Clinical features",
+     "score": 0.194,
+     "text": "Diets rich in trans-fatty acids like deep fried fast food, cake mixes, chips and packed cookies, all have inclusion in guru, pishtanna, vishtambi (causing obstruction) ahara. People consuming snigdha ahara (fatty food) and have sedentary lifestyle with very little energy expenditure, and most fat is stored. The above two concepts explain why agnimandya and ajeerna have been mentioned after taking heavy food. Excessive heavy food ( guru ahara) slows down emptying of stomach ( samana vata karma is hampered) and enzymes are not secreted into lumen ( pitta action hampered) causing agnimandya. Substances of seeta veerya causes constriction reducing the secretion ( stambhana) of gastrointestinal juices thus hampering lipase activity therefore leading to steatorrhea. Further heavy meals increase the transit time causing functional stasis which may cause bacterial overgrowth syndrome."
+    },
+    {
+     "chunk_id": "chikitsasthana_ch13_v023-025",
+     "citation": "Charaka Samhita, Chikitsasthana 13.23-25",
+     "score": 0.193,
+     "text": "Among the etiological factors of udara roga is intake of dry food articles, consumption of inadequate amount of food, exertion, suppression of naturally manifesting urges, abnormal upward course of vata and weight reducing activities like walking or lifting weight causes vatodara. Due to the etiological factors [vata]] gets aggravated which assumes abnormal course and reaches the kukshi (lower abdomen), hridaya (chest), basti (pelvis) and gudamarga (rectum). Again the morbid vata further impairs the agni (digestive enzymes) and draws out the kapha. Thus morbid kapha in turn obstructs the morbid vata. Eventually the obstructed vata gets diverged in to the space between the skin and visceral tissues in the abdomen leading to distension of the abdomen and udara roga. The symptoms of vatodara include distension of abdomen, edema of the hands,"
+    }
+   ],
+   "verdict": "partly"
+  },
+  {
+   "question": "how to improve digestion naturally",
+   "category": "digestion",
+   "expanded_with": [
+    "agni"
+   ],
+   "passages": [
+    {
+     "chunk_id": "vimanasthana_ch02_com_vidhi_vimarsha_004",
+     "citation": "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Importance of Agni (digestion and metabolism) in health › Assessment of status of Agni",
+     "score": 0.404,
+     "text": "Depending on the predominance of afflicted dosha, four types of digestive patterns ( agni) are described: - Samagni (Normal state of digestion and metabolism) - Vishamagni (irregular state of digestion and metabolism) - Tikshagni (rapid or intense state of digestion and metabolism) - Mandagni (slow or weak state of digestion and metabolism). The first type of normal digestion (samagni) needs 12 hours (4 yama) for complete digestion of food, and 6 hours (2 yama) for proper digestion of medicine. [A.S. Sutra Sthana 11/53] The time taken for complete digestion suggests digestive pattern of that individual. Eswaran H. T. et. al. prepared an agni assessment scale comprising 64 questions to evaluate the four types of agni. The study has validated a scale for internal consistency. Singh A, Patwardhan K. et. al."
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_v212-216",
+     "citation": "Charaka Samhita, Chikitsasthana 15.212-216",
+     "score": 0.397,
+     "text": "Proper intake of sneha, followed by eating proper food preparations as well as appropriate use of various churna, arishtha, sura and asava along with proper medication as per condition, enhances the power of agni similar to the environmental fire which remains stable for long duration when good hard wood catches fire Intake of food mixed with sneha and as per dietetic rules and regulation stabilizes the digestive power. Eating wholesome diet in appropriate quantity after previously eaten food is digested helps in maintaining good health for long duration. A person should workout so that agni vriddhi takes place without disturbing the balance of dhatus. Such agni digests the food, maintains health and nourishment, promotes longevity and increases strength. The same dosha when vitiated causes mandagni, tikshnagni and vishamagni and such"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_v217-222",
+     "citation": "Charaka Samhita, Chikitsasthana 15.217-222",
+     "score": 0.371,
+     "text": "Person having diminished kapha, aggravated pitta and associated vata leads to increase in the ushma of agni resulting in enhancing the capacity and power of agni. In such patient if the body is already undernourished, vata increases which further strengths the agni wherein both, together with help of tikshna guna digests the food even if taken frequently. After digestion of food, the increased agni starts digesting rakta, etc dhatus also Consequently, the patient becomes weak and death may occur due to disease. The patient feels better on consuming the food but feels worn out along with blackouts when food is digested. Morbid thirst, dyspnea, burning sensation, fainting etc are observed in disease caused due to atyagni. Digestive power can be pacified by taking foods and drinks which are heavy to"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_v001-005",
+     "citation": "Charaka Samhita, Chikitsasthana 15.1-5",
+     "score": 0.368,
+     "text": "Now we shall expound the chapter \"Grahani Chikitsa\" (Management of diseases of digestion and metabolism). Thus said Lord Atreya. Dehagni (all the entities in the body that are responsible for digestion and metabolism) is the fundamental causative agent for longevity, normal complexion, normal strength, good health, motivation, normal growth, normal luster, normal ojas, normal body temperature and various other forms of agni. Even the existence of an individual is said to be because of dehagni. When the agni stops functioning, the individual dies; if the agni functions normally, the individual can lead a healthy and long life. Similarly, if the agni becomes abnormal, the individual suffers from various diseases; and hence, the agni is said to be the root cause of health and longevity The food one consumes becomes capable"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_v087-093",
+     "citation": "Charaka Samhita, Chikitsasthana 15.87-93",
+     "score": 0.368,
+     "text": "Prepare paste of trikatu and triphala in quantity of one bilva and add one pala (48g) of jaggery and do sneha siddhi by adding eight palas (384 gm) of ghee. This medicated ghrita is indicated in mandagni i.e. low digestive power Make paste of panchamoola (bilva, shyonaka, gambhari, patala and gambharika), abhaya, trikatu, pippalimoola, saindhava, rasna, two kshara (sarjika and yavakshara), ajaji, vidanga and sati and prepare medicated ghee with sukta, juice of matulunga and ardraka, suṣkamoolaka, kolambu, chukrika, pomengranate, butter milk, mastu (supplement liquid portion in the curd/yoghurt), suramanda (indigenous beer beverage prepared from fermented cereals) sauviraka (acidic fermented liquid obtained from wheat), tushodaka (fermented liquid using the coarse grains of barley) and kanji (fermented liquid). The medicated ghee helps in digestion and increase strength of agni and cures"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_com_vidhi_vimarsha_009",
+     "citation": "CarakaSamhitaOnline commentary, Chikitsasthana 15 — Vidhi Vimarsha, applied inferences: Importance of agni",
+     "score": 0.36,
+     "text": "The functions of gut are vital for maintenance and preservation of health. Grahani is the seat of jatharagni, which is the initiator of digestive process and strengthens the other 12 agnis. Jatharagni transforms food into biological substance ( ahara rasa) which is further trifurcated into madhura, amla and katu avastha paka which gets transformed into three biological energies kapha, pitta and vata respectively. From the physiological point of view, the jatharagni or the active form of pachaka pitta is responsible for the digestion of all kinds of foods in the gut. Therefore, this should include all amylolytic, proteolytic and lipolytic enzymes secreted by various kinds of exocrine glands in the gut, which actually cause digestion, i.e., breaking down of different macromolecules into their constituent units. There are five bhutagnis and"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_v204-211",
+     "citation": "Charaka Samhita, Chikitsasthana 15.204-211",
+     "score": 0.359,
+     "text": "If patient finds difficulty in evacuation of stools due to hardness in stools then salt mixed ghrita should be administered in between the food. (Note:Lavana rasa has vata anulomana action and also increases secretions, therefore hardness of stool is reduced and stools are easily evacuated) If agni is suppressed due to ruksha guna then either ghrita or taila fortified with deepaniya drugs should be administered If excessive intake of sneha is cause for agnimandya then powder preparation, arishta asava as mentioned earlier are beneficial; whereas if anal area gets adhered by unformed stools then taila, sura and asava preparation should be administered If udavarta (mis-peristalsis) is responsible for suppression of agni then niruha and sneha basti should be administered; whereas if dosha vriddhi is the cause for suppression of agni"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_v006-011",
+     "citation": "Charaka Samhita, Chikitsasthana 15.6-11",
+     "score": 0.358,
+     "text": "The ingested food is carried to koshtha by prana vata. The food disintegrates because of the liquids, and further it becomes soft because of the fatty substances. The samana vata, that has an inherent ability to intensify the agni, intensifies the digestive enzymes and properly digests the food that one consumes timely and in an appropriate quantity, thus leading to longevity. This process of digestion by agni in the gut which leads to the formation of rasa and mala is comparable to the process of cooking of the raw rice kept in an earthen vessel containing water on a fire As soon as the food that has all the six tastes is consumed, it undergoes the first stage of digestion known as madhura (sweet) state during which kapha is produced"
+    }
+   ],
+   "verdict": "partly"
+  },
+  {
+   "question": "ayurvedic remedy for acidity and heartburn",
+   "category": "digestion",
+   "expanded_with": [],
+   "passages": [
+    {
+     "chunk_id": "chikitsasthana_ch26_v101-103",
+     "citation": "Charaka Samhita, Chikitsasthana 26.101-103",
+     "score": 0.358,
+     "text": "If pain (in the cardiac region) aggravates on consumption of food, demises during digestion and relieved on empty stomach, the patient should be given (powder of) devadaru, kustha, tilvaka, two salts (saindhava, sauvarchala), vidanga and ativisha along with hot water. If pain aggravates on empty stomach (on digestion of food) unctuous purgative therapy should be administered. If pain aggravates during digestion then patient should be purgated with fruits. If the pain is intense and appears in all the periods (before, during and after digestion) then, the patient should be given strong (tiksna) purgation/drastic purgation therapy containing roots Often vata gets aggravated due to the obstruction in its movement in the amashaya (stomach including small intestine). Hence purgative measures should be adopted along with langhana (fasting therapy) and pachana (carminative therapy)."
+    },
+    {
+     "chunk_id": "chikitsasthana_ch26_v081-089",
+     "citation": "Charaka Samhita, Chikitsasthana 26.81-89",
+     "score": 0.348,
+     "text": "Oil, sauviraka, mastu (curd water/whey), buttermilk, along with salt to be consumed in lukewarm form. Medicated oil prepared out of cow's urine, water and salt cures flatulence, gulma (lump like feeling in abdomen), abdominal pain and heart disease. Decoction prepared out of punarnava, devadaru, panchamula (roots of bilva, syonaka, gambhari, patala, ganikarnika), rasna, barley grains, bilva (fruit), kulattha, kola. Medicated oil is prepared with above mentioned decoction and used for internally as well as externally (for massage) helps in vataja type of hridroga. Medicated ghee prepared with paste of haritaki, sunthi, puskaramula, vayastha (guduchi), kayastha (amalaki), salt and hingu is useful in gulma (lump like feeling in abdomen), chest pain and pain in flanks caused due to aggravated vata. Paste of puskaramula, sunthi, sati and haritaki mixed with alkali, water,"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_v171-176",
+     "citation": "Charaka Samhita, Chikitsasthana 15.171-176",
+     "score": 0.343,
+     "text": "Bida lavana, kalottha lavana, sarjikakshara, yavakshara, saptala, kanthakari and chitraka are burned together and later on mixed in water and filtered seven times. One adhaka (3.073 kg) of this kshara is added to one adhaka (3.073 kg) of ghrita and sneha siddhi is done. This ksharaghrita is indicated for increasing the digestive power Pippali, pippalimoola, patha, chavya, indrayava, nagara, chitraka, ativisha, hingu, svadamishthra (gokshura), katurohini and vacha are taken in one karsha (12 gm) quantity each. To this one pala (12 gm) of panchalavana is added along with two prastha of curds and two kudava (384 gm) of taila and ghrita. The combination is boiled till water is completely evaporated. It is again burned by antaradhooma method and the end product is powdered and mixed with ghee its dosage is"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch26_v096-100",
+     "citation": "Charaka Samhita, Chikitsasthana 26.96-100",
+     "score": 0.341,
+     "text": "Treatment should be done after the administration of fomentation/ sudation, therapeutic emesis and fasting therapies. Diet: Barley is to be taken as food along with the juice of kulattha and dhanyaka. Drinks with sharp (tikshna) attribute are wholesome. Formulas useful in kaphaja heart disease: Boil together katphala, sunthi, daruharidra, haritaki, ativisha and cow's urine. Powder of pippali, sati, puskaramula, rasna, vacha, haritaki, sunthi Decoction (three part) of udumbara, asvattha, vata, arjuna, palasa, rohitaka, khadira and powder of trivrita, trikatu(shunti,maricha, pippali) and made into a linctus (lehya).Taken with warm water cures kaphaja hridroga. An expert physician may also administer silajatu according to the method prescribed in rasayana section to get its rejuvenating effect. Chyavanaprasha, agastyaharitaki, brahma rasayana or amalaki rasayana may also be used for the patient suffering from kaphaja type"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch26_com_vidhi_vimarsha_015",
+     "citation": "CarakaSamhitaOnline commentary, Chikitsasthana 26 — Vidhi Vimarsha, applied inferences: Understanding concept of udavarta › Causes, prevalence, clinical features and management of diseases of heart › Treatment",
+     "score": 0.34,
+     "text": "Prevention of cardiac diseases can be done by following dietary regulations, lifestyle modifications, Panchakarma (body purification therapies), psychotherapies as per dosha dominance in prakriti. The management emphasizes upon prevention of any obstruction to flow of vata dosha. Facilitating the movement of vata in its proper direction is the key factor in management of heart diseases. The flow of vata with respect to cardiac functions is observed in respiration, digestive processes, nervous conduction, and blood circulation. If there is any obstruction in any of these functions, then cardiac function is affected. Hence the preventive and curative aspect focuses on proper unobstructed functioning of vata in body. Disease specific therapies: - Pacification of dosha - Snehana - Swedana Important medicines: - Mriga shringa bhasma - Suvarna bhasma - Arjuna - Aradraka Type"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch20_v034-039",
+     "citation": "Charaka Samhita, Chikitsasthana 20.34-39",
+     "score": 0.339,
+     "text": "Vamana (therapeutic emesis) is supposed to be the most suitable therapy in kaphaja type of chhardi (vomiting). In order to clean the seat of kapha and amashaya, the patient should be given the decoction of pippali, sarsapa (yellow sarson/Indian colza/Brassica campestris) and nimba (neem tree/Margosa/Indian lilac/Azadirachta indica) added with powder of pinditaka (madanaphala/emetic nut/bushy gardenia/Randia dumetorum) and saindhava (rock-salt). The patient should be given old wheat, rice and barley along with Vegetable soup of patola (Trichosanthes dioica), Amrita (Tinospora cordifolia) and Chitraka (Ceylon leadwort/ white leadwort/Plumbago zeylanica) or with the soup of trikatu (three spices) and neem prepared with butter milk, or Soup of sour fruits along with pungent drugs. The patient should also take the meat juices and roasted flesh of jangala creature (animals inhabiting arid zone), old honey,"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch20_v020-025",
+     "citation": "Charaka Samhita, Chikitsasthana 20.20-25",
+     "score": 0.339,
+     "text": "As all the types of vomiting are considered originating from the agitations of the dosha in the stomach, fasting therapy should first be prescribed or purificatory procedure curative of kapha and pitta should be administered except in cases of vata dominance. The patient shall take powder of abhaya (chebulic myrobalans) with honey or such other palatable purgatives skillfully combined with madya (alcohol) or dugdha (milk). These recipes cause downward movement of the aggravated doshas that are impelled to move upwards. Patient may also be given emetic therapy prepared of the drugs of the valliphala (group of cucurbitaceous fruits), etc. or if the patient is weak, then he should be treated with pacification therapy through delicious soups and light as well as dry food articles for diet along with various kinds"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch26_v022-025",
+     "citation": "Charaka Samhita, Chikitsasthana 26.22-25",
+     "score": 0.333,
+     "text": "Ingredients: 1 part- hingu- Ferula assa-foetida (L) 2 parts- ugragandhi/ ajamoda-Trachyspermum ammiLinn. Sprague 3 parts- bida lavana 4 parts- sunthi- Zingiber officinale (Roscoe) 5 parts- ajaji/ jiraka-Cuminum cyminum Linn. 6 parts- haritaki- Terminalia chebula Linn 7 parts - puskaramula- Inula Racemosa Hook. F. 8 parts- kustha- Saussurea lappa C.B Clarke Intake of this [powder] alleviates pleehodara (splenomegaly), indigestion and visuchika (diarrhea with pricking pain in abdomen). Ingredients: Decoction prepared out of two pala (80 grams) of each drugs of sthiradivarga (shalaparni-Desmodium gangeticum DC, Prishnaparni- Cyperus sp, brahati- Solanum indicum Linn./ anguivi Lam, kantakari- Garcinia morella Desr, gokshura- Tribulus terrestris Linn), punarnava- Boerhaavia diffusa Linn, champaka (aragvadha)-Cassia fistula Linn and putikarnja- Caesalpinia crista Linn cooked with one prasta (640 gms) of ghee. Intake of this medicated ghee cures pratiruddha vata (obstructed"
+    }
+   ],
+   "verdict": "partly"
+  },
+  {
+   "question": "what causes loss of appetite",
+   "category": "digestion",
+   "expanded_with": [],
+   "passages": [
+    {
+     "chunk_id": "chikitsasthana_ch08_v057-061",
+     "citation": "Charaka Samhita, Chikitsasthana 8.57-61",
+     "score": 0.267,
+     "text": "In the emaciated condition of rajayakshma patients' indulgence in irregular diet causes expectoration of blood. The kapha too, having been vitiated, is expectorated from the throat. Owing to obstruction in the circulation, the blood does not nourish the flesh tissues and other body elements. The blood staying in the stomach, getting agitated owing to incremented quantity, passes to the throat. Due to the obstruction of vata and kapha in the chest, there occurs dyspnea and the agni, being impaired by the morbid humors, causes the patient to pass loose and slimy stools. Anorexia or dislike for food is caused by morbidity of one or all the three doshas in the tongue or heart or by repugnant perceptions. By knowing the astringent, bitter or sweet taste in the mouth, anorexia is"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_com_vidhi_vimarsha_023",
+     "citation": "CarakaSamhitaOnline commentary, Chikitsasthana 15 — Vidhi Vimarsha, applied inferences: Clinical features",
+     "score": 0.257,
+     "text": "Caseins are highly digestible in intestine and high quality source of amino acids. Most of whey proteins are relatively less digestible in intestine, although all of them are digested to some degree. When substantial whey proteins are not digested fully, some of intact protein may stimulate a localized intestinal or systemic immune response this is due to beta lactoglobullin referred to milk protein allergy. Similarly, diarrhea observed following subtotal gastrectomy is often a result of lactose intolerance as gastric emptying is accelerated in patients with gastrojejunostomy, rapid small intestinal transit time develops symptoms of lactose intolerance. Kanthasya-shosah (dryness of mouth also known as xerostomia) occurs due to diminish salivary gland secretion. Primary cause being fluid loss through diarrhea secondarily it may be association of Sjogren's syndrome with autoimmune disease like"
+    },
+    {
+     "chunk_id": "vimanasthana_ch02_com_vidhi_vimarsha_011",
+     "citation": "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Proper quantity of food › Physiological mechanism of satiation and proper quantity of food (sauhitya matra) › 2. Gastric mechanism of satiation",
+     "score": 0.25,
+     "text": "Ghrelin potentially enhances appetite. It is the first hormone which shows stimulating effect on food intake. Ghrelin secreted mainly from the gastric mucosa, its level are at their peak just before a meal, and decreased slowly when food nutrients have travelled to intestine. It acts on hippocampal neurons involved in spatial learning and memory, thus empty stomach passes signal to brain for asking to engage in appetite behavior, feeling of hunger. Ghrelin as orexigenic factor promoted food intake and weight gain. Various cognitive components participate in the initiation of eating and in the selection of food. Schmid DA et al research findings suggest that along with stimulation of appetite, ghrelin affects cognitive functions. They have noted vivid visualization of preferred meal by study subjects after administration of ghrelin. Peptide YY"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch26_v124-128",
+     "citation": "Charaka Samhita, Chikitsasthana 26.124-128",
+     "score": 0.247,
+     "text": "General Cause of Anorexia: Vatadi dosha and grief, fear, over greed, anger, unpleasant food, smell and sights are in general causes. Signs of vataja anorexia: Patient teeth become sensitive and get astringent taste in mouth. Signs of pittaja anorexia: Mouth becomes pungent, sour, and hot, with abnormal taste, foul smell and saline taste. Signs of kaphaja anorexia: Mouth is affected with sweetness, sliminess, heaviness, coldness and stickiness Signs of anorexia caused by mental factors: Grief, fear, over-greed, anger etc. and unpleasant food and smell leads to loss of desire for food even though the condition of mouth is normal. Signs of tridoshaja/ sannipatika anorexia: Several types of tastes appear in mouth. Thus, ends description of diagnosis of arochaka (anorexia). Signs of vataja ear disease: Tinnitus, severe pain, dried ear wax,"
+    },
+    {
+     "chunk_id": "nidanasthana_ch06_v010-012",
+     "citation": "Charaka Samhita, Nidanasthana 6.10-12",
+     "score": 0.244,
+     "text": "This verse talks of irregular diet as a cause of shosha. When a person takes food - drinkable, eatable, chewable and lickable - irregularly in terms of nature, preparation, combination, quantity, place, time, and various dietary rules (do's and don'ts) appropriate for his constitution, his doshas get imbalanced. These imbalanced doshas spread in the body, obstructing the openings of various channels and the flow of dhatus. In such cases, the body survives on the support of malas. Hence mala should be protected, particularly in case where the patient has already been afflicted with phthisis and in cases where the individual is emaciated or very weak. The vitiated 'vata causes pain, body ache, irritation of throat, chest pain, pain in shoulders, hoarseness of voice and coryza. Vitiated pitta causes fever, diarrhea,"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_com_vidhi_vimarsha_031",
+     "citation": "CarakaSamhitaOnline commentary, Chikitsasthana 15 — Vidhi Vimarsha, applied inferences: Clinical features",
+     "score": 0.239,
+     "text": "Hypermetabolism is accompanied by a variety of internal and external symptoms most notably extreme weight loss. External symptoms of hypermetabolism may include anemia, fatigue, elevated heart rate, irregular heartbeat, insomnia, shortness of breath, dysautonomia, muscle weakness, excessive sweating while internal symptoms include peripheral insulin resistance, elevated catabolism of proteins, carbohydrates triglycerides and negative nitrogen in the body. In this context there is increased function due to excess secretion of thyroid hormones. Thyroid hormones act as catabolic hormones and promote calorigenesis and develops hypermetabolic state which may result in gluconeogenesis, lipolysis and glycogenolysis causing decreased muscle mass and weight loss. Metabolic rate is enhanced, because of vitiated pitta and associated vata. This is the condition where increased appetite with weight loss is seen due to insufficient supply of nutrients in relation"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch13_v016-022",
+     "citation": "Charaka Samhita, Chikitsasthana 13.16-22",
+     "score": 0.236,
+     "text": "Loss of appetite, delayed digestion of foods that are sweet, greasy and heavy for digestion, food consumed causing burning sensation, inability to appreciate the digestion and indigestion of the food, intolerance to over eating, slight edema in the feet, constant reduction in the physical strength, breathlessness even on slight exertion, abdominal distension due to accumulation of fecal matter resulting due to dryness or udavarta (abnormal upward course of vata), abdominal pain, fullness of the abdomen, distension of the abdomen or bursting type of abdominal pain at the site where bladder meets the surrounding, distension of the stomach even after small meals, appearance of distended veins and loss of normal skin folds are the premonitory symptoms of udara roga. Morbid dosha by obstructing the channels of sweda (sweat) and udaka (body"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_com_vidhi_vimarsha_028",
+     "citation": "CarakaSamhitaOnline commentary, Chikitsasthana 15 — Vidhi Vimarsha, applied inferences: Clinical features",
+     "score": 0.221,
+     "text": "Nausea and vomiting are both caused by stimulation at one of the four sites: the gastrointestinal tract, the vestibular system, the chemoreceptor trigger zone and the cerebral cortex. Nausea and vomiting occurs due to disturbed gastric motility caused by heavy meal and delayed gastric emptying. The same is the cause for heavy abdomen and eructation with foul smell and sweet taste. As the food stays for long time in gastrointestinal tract blood flow increases centrally and reduces the enthusiasm and decrease in libido. The sluggish activity of gastrointestinal tract causes symptoms such as absence of movement in the abdomen ( udaram stimitam guru). The heavy abdomen puts pressure on the diaphragm causing symptoms of heaviness in chest ( hridayam manyate styanam). Bacterial overgrowth due to undigested guru, klinna, snigdha and"
+    }
+   ],
+   "verdict": "yes"
+  },
+  {
+   "question": "how to cure constipation naturally",
+   "category": "digestion",
+   "expanded_with": [
+    "vibandha"
+   ],
+   "passages": [
+    {
+     "chunk_id": "chikitsasthana_ch26_v019-021",
+     "citation": "Charaka Samhita, Chikitsasthana 26.19-21",
+     "score": 0.373,
+     "text": "If the udavarta continues in spite of the above treatment, then the patient should be purgated with cow's urine, prasanna (clear top portion of alcohol), dadhimanda (upper liquid portion of curd/ curd-scum) and shukta (vinegar). If the patient is normalized but there is retention of flatus and stool due to ununctuousness, then patient should be given anuvasana type of medicated enema (unctuous enema). Ingredients: 1 part-hingu (Ferula asafoetida (L)) 2 parts- vacha (Acorus calamus Linn) 4 parts- chitraka (Plumbago zeylanica Linn) 8 parts-kushtha (Saussurea lappa) 16 parts-swarjikshara 32 parts- vidanga (Embelia ribes Burm.) Powder all the above together. This preparation of powder should be taken with warm water, it alleviates, visuchika (diarrhea with pricking pain in abdomen), heart disease, gulma (lump like feeling in the abdomen) and urdhvasamirana (abnormal upward"
+    },
+    {
+     "chunk_id": "sharirasthana_ch08_v029-029",
+     "citation": "Charaka Samhita, Sharirasthana 8.29",
+     "score": 0.372,
+     "text": "In case the pregnant woman develops constipation due to udavarta (misperistalsis) in the eighth month and if it cannot be treated with unctuous enema, then the physician should treat her with non-unctuous enema that may relieve her condition. If the disorder of misperistalsis is neglected, it may abruptly turn fatal for both the mother and the fetus or for the fetus alone. In such conditions, a decoction prepared with the roots of virana (Veriveriazizanoides Nash), shali (Oryzasativa Linn), sashtika (a variety of Oryza species), kusha (Desmostachya bipinnata Staf), kasha (Saccharum spontaneum Linn.), ikshuvalika (Asteracanthalongifolia Nees), vetasa (Salixcaprea Linn.), parivyadha (type of Vetasa, Salix species) bhutika (Trachyspermumammi Sprague), ananta (Hemidesmus indicusR. B.), kashmarya (Gmelinaarborea Linn.), parushaka (Grewiaasiatica Linn.), madhuka (Glycyrrhizaglabra Linn) and mridwika (Vitisvinifera Linn.), prepared with milk and mixed with"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch13_v167-169",
+     "citation": "Charaka Samhita, Chikitsasthana 13.167-169",
+     "score": 0.364,
+     "text": "The knowledgeable physician should give the patients the food prepared with adding leaves of shankhini (Clitoria terneata), snuhi (Euphorbia neriifolia), trivrita (Operculina turpethum), danti (Baliospermum montanum) and chirabilva (Holoptelea integrifolia). This will soften the fecal matter and helps in emptying the bowels. If some amount of dosha is left unexpeled, then the patient is allowed to drink milk added with cow's urine Patient of udara if develops parshvashula (pain in the sides), upastambha (paresis and paresthesia of lower limbs due to entrapment of vata), hridgraha (congestion in cardiac region) due to morbidity of vata, it should be treated by oral administration of taila (oil extracted from seeds of Sesamum indicum), added with bilva kshāra (alkali obtained from ash of Aegle marmelos)"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch19_v113-120",
+     "citation": "Charaka Samhita, Chikitsasthana 19.113-120",
+     "score": 0.355,
+     "text": "If the movement of vata (flatus) is obstructed resulting in colic pain and dysentery, then the patient should be given tender fruits of bilva, jaggery, oil, pippali and shunthi. Diet prepared with vata alleviating ingredients along with the vegetable soup, meat soup and khada (a type of sour drink) described under vataja atisara should be given. Sour medicated ghee like changeri ghrita or shatpala ghrita [Cha.Sa. Chikitsa Sthana 5/ 147-148] or (ten years) old ghee mixed with yavagu (thick gruel) and manda (thin gruel) should be given For the cure of kaphaja and vataja-predominant atisara, the following therapy and recipes should be administered: If vata and kapha are obstructed in the mahasrotas, if there is excessive evacuation of kapha (mucus) and if there is colic pain as well as dysentery,"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch14_v096-102",
+     "citation": "Charaka Samhita, Chikitsasthana 14.96-102",
+     "score": 0.351,
+     "text": "Now, recipes for the treatment of patients suffering from hemorrhoids and having excessive constipation are as follows: The patient should be given matsyandika (a preparation of sugar-cane juice) along with sunthi (Zingiber officinlis) and then prasanna (a type of alcoholic drink) mixed with saktu (roasted corn-flour) and salt. Drink of jaggery along with nagara/ dry ginger (Zingiber officinlis), patha (Cesalpinia pareira) and juice of sour fruit and jaggery mixed with ghee and yava ksara (alkali preparation of barley) should be given. Ajvayan (Apium graveolens), nagara (Zingiber officinlis), patha (Cesalpinia pareira), pomegranate juice and jaggery along with butter-milk and salt should be used which helps in the downward movement of flatus and stool. Paatha (Cesalpinia pareira), along with either duralabha (Fegonia critica) or bilva (Aegle marmelons) or yavani (Trachyspermum ammi) or"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch26_v011-015",
+     "citation": "Charaka Samhita, Chikitsasthana 26.11-15",
+     "score": 0.343,
+     "text": "The patient should be massaged with oil prepared with drugs alleviating sheeta jwara (fever with external cold touch) and then fomented so that the adhered dosha get detached. There after the patient should be managed with suppositories (varti), non-unctuous enema and unctuous purgatives and diet which regulates movement of vata in downward direction. Ingredients: equal parts of- shyamatrivrita (Operculina turpethum (L.)), magadhikam (Piper longum (L)), danti (Baliospermum.(Blume)), nilika (Vitex Negundo (Linn)) and 1/10 part of masha(Vigna mungo(L.)). Method of preparation: Triturate the above plants/ powders in cow's urine, then add 2 parts of salt and jaggery in sufficient quantity. Make a suppository of the size and shape of thumb. Ingredients: oil cake (pinyaka), sauvarchala (a type of salt), hingu (Ferula asafoetida (L)), mustard (Brassica nigra (L)), trikatu (shunthi-Zingiber officinale (Roscoe),"
+    },
+    {
+     "chunk_id": "siddhisthana_ch06_v085-089",
+     "citation": "Charaka Samhita, Siddhisthana 6.85-89",
+     "score": 0.342,
+     "text": "If there is rectal prolapse, it should be positioned by using kashaya dravya (astringent drugs) and pushed in its own location. If there is loss of consciousness, then he should be consoled and exposed to music therapy. If the virechana drug stops action after the elimination of the fecal matter and the emetic recipe stops action after the elimination of medicine, the excited doshas do not get properly eliminated leading to symptoms like itching etc. This spectrum is termed as vibhramsha. These should be managed as per their individual disease protocols. Unctuous medicine for virechana when given to a person with an oleated body, because of the mild nature of doshas, they are not let out and cause occlusion in its own site. Because of the obstructed vayu, there will"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_v079-086",
+     "citation": "Charaka Samhita, Chikitsasthana 15.79-86",
+     "score": 0.336,
+     "text": "After niruha, the strasta dosha (dosha ready to come out) should be cleaned with purgative drugs like eranda taila (castor oil) or tilvaka ghrita mixed with kshara (medicine with alkaline nature) After shodhana of intestine if rukshata and baddha (pellet-like) stools are seen then anuvasana basti with taila fortified with deepana drugs having sour and vata alleviating action may be administered After appropriate administration of niruha, virechana and anuvasana, light diet should be taken daily and ghee should be taken repeatedly Boil the svarasa of two panchamoola (brihat and laghu), sarala ((trivrita) Operculina turpethum), devadaru (Cedrus deodara), nagara (Zingiber officinale), pippali (Piper longum), pippalimoola, chitraka (Plumbago zeylanica), gajapippali (Piper retofractum), sanabeeja (seeds of Crotalaria juncea), barley, kola, kulatta and susavi (Woodfordia fruticosa) with aranala, dadhimanda or sauviraka. After one fourth"
+    }
+   ],
+   "verdict": "partly"
+  },
+  {
+   "question": "why do I get gas in the stomach",
+   "category": "digestion",
+   "expanded_with": [
+    "amashaya"
+   ],
+   "passages": [
+    {
+     "chunk_id": "vimanasthana_ch02_com_vidhi_vimarsha_006",
+     "citation": "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Amashaya - site of digestion; Proper quantity of food",
+     "score": 0.309,
+     "text": "Amashaya is a site of digestion of all types of food. After complete digestion, the digested essence of food reaches all the body organs through vessels. Amashaya is seat of pitta dosha and kapha dosha [Cha. Sa. Sutra Sthana 20/8] and the disorders originated from amashaya are specifically grouped as the disorders having a predominance of these two dosha. [Cha.Sa. Vimana Sthana 6/3] The pachaka pitta and kledaka kapha play vital role in digestion. Amashaya is situated between the umbilicus and the breast as per surface anatomy. Stomach is considered as upper segment of amashaya. Small intestine along with liver and pancreas is considered as the lower segment of amashaya. If a person has taken excellent quality food as per the eight specific dietary factors (ashta aahara vidhi vishesha ayatana)"
+    },
+    {
+     "chunk_id": "vimanasthana_ch02_v014-019",
+     "citation": "Charaka Samhita, Vimanasthana 2.14-19",
+     "score": 0.297,
+     "text": "The person should promote his wellbeing himself by properly examining the eight factors of dieting which determine the wholesomeness of the food. In addition, other measures which are conducive to health and wellbeing (that are described elsewhere) should also be adopted (per the recommendations of Ayurveda practitioners). Thus it is said- Where all the food that is eaten, masticated, drunk and licked up are digested, O perseverant? We ask this question to you, so please solve our query, O enlightened one! Thus having been questioned by the disciples led by Agnivesha, Lord Atreya described them the organ where food is digested. It is the part of the human body- the amashaya - situated between umbilicus and the breast line wherein all that is eaten, masticated, drunk and licked up is"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_com_vidhi_vimarsha_024",
+     "citation": "CarakaSamhitaOnline commentary, Chikitsasthana 15 — Vidhi Vimarsha, applied inferences: Clinical features",
+     "score": 0.281,
+     "text": "Vairasyam (distaste) is probably because of taste projections to the hypothalamus and limbic system, there is a strong link between the taste and pleasant and unpleasant emotions. Parikartika (cutting pain) is due to shushka-mala pravritti (pellet stools) which causes pressure and rupture of anal-mucosal lining that may lead to cutting pain. Craving for all types of food ( griddhih sarvarasanam) is seen due to malabsorption of various elements, mineral and vitamins causing deficiency of the essential requirements of elements. The negative feedback system creates the craving for essential elements which is presented in the form of craving for all six rasa. Rasa should be understood for food which will fulfill the requirements. Mood disorders are observed due to depletion of essential vitamins, mineral and other elements. Electrolyte difference creates confusion"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch05_v007-011",
+     "citation": "Charaka Samhita, Chikitsasthana 5.7-11",
+     "score": 0.279,
+     "text": "Formation of a palpable mass in colon, gall-bladder or stomach which may be independent or associated with other dosha is known as gulma. It is named according to the dosha involved. Five places of gulma are urinary bladder (hypogastric region), umbilical region (nabhi), cardiac region (hridi) and two flanks (parshva). Henceforth I will explain the causes, symptoms and the treatment of these five types of gulma Excessive use of dry articles of food and drinks, excessive or wrong body activities, suppression of natural urges, excessive grief, too-much diminution of feces, trauma and excessive fasting are the causes of vata-gulma Frequent change in the site, shape and pain of the lump along with obstruction of feces and flatus, dryness in throat and mouth, dusky-red color of body, fever with chills, pain"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch26_v026-031",
+     "citation": "Charaka Samhita, Chikitsasthana 26.26-31",
+     "score": 0.276,
+     "text": "Anaha (bloating in upper abdomen) as caused by ama (improperly digested food/product of improper digestion), associated with stiffness in cardiac region, diseases of head and heaviness, retention of belching, common cold should be treated with emesis therapy, langhana (fasting therapy) and pachana (carminatives). (If the vata is obstructed by fat, kapha, pitta or rakta (vitiated blood) in the disease like gulma (lump like feeling in abdomen), udara (abdominal diseases includes ascites), bradhna (inguinal swelling), piles, splenic enlargement, udavarta (abnormal upward movement of vata), yoni-roga (gynecological diseases), seminal disorders, disorders of fat by the vitiation of kapha, deep-seated vatarakta (gout), sciatica, hemiplegia etc and in such vatika disorders wherein purgation therapy is recommended for cure, Castor oil is an excellent remedy, which should be added with other such ingredients which pacifies"
+    },
+    {
+     "chunk_id": "siddhisthana_ch08_com_vidhi_vimarsha_007",
+     "citation": "CarakaSamhitaOnline commentary, Siddhisthana 8 — Vidhi Vimarsha, applied inferences",
+     "score": 0.268,
+     "text": "In such a condition it is to be corrected by eating mashayusha (soup of black beans) and kulmasha (half cooked grains); and by taking honey or sura. Kulmasha is also interpreted as a sour gruel (prepared by the spontaneous fermentation of fruit-juices or boiled rice). However, according to Chakrapani this is half cooked grain (barley etc.), which is popularly known as ghughuni.,. This is known as ghughari in Gujarat and western Madhya Pradesh. This is more suitable interpretation. This is considered to be well nourishing food article. (verse 18) Faulty application of bastis may cause a complication in the form of atisāra. Atisāra is a clinical condition of colon characterized by excessive and frequent defecation with altered consistency of stool. In short it may be interpreted as diarrhea. In next"
+    },
+    {
+     "chunk_id": "vimanasthana_ch02_v008-011",
+     "citation": "Charaka Samhita, Vimanasthana 2.8-11",
+     "score": 0.268,
+     "text": "The quantum of food is not the only cause of formation of [[ama] (undigested and non-metabolized food) in the body but also the use of diet and drinks which are heavy to digest, and with properties like dry, cold, dehydrated, disliked by the consumer, constipation-causing, causing a burning sensation, unclean, incompatible, and/or consumed untimely. Intake of food while the mind being afflicted with passion/desires, anger, greed, infatuation, envy, bashfulness, grief, conceit, excitement and fear are also the cause of formation of ama. Thus it can be said that any wholesome food, even if taken in the right quantity, does not get digested if the mental state of the person is riddled with anxiety, grief, fear, anger, or restless and irritable due to lack of sleep. Physicians describe two types of"
+    },
+    {
+     "chunk_id": "chikitsasthana_ch15_com_vidhi_vimarsha_012",
+     "citation": "CarakaSamhitaOnline commentary, Chikitsasthana 15 — Vidhi Vimarsha, applied inferences: Three stages of digestion",
+     "score": 0.266,
+     "text": "There are three stages of digestion in the gut. The first stage ( madhura) takes place in the upper gastro-intestinal tract, i.e., inside the esophagus and stomach; the second stage ( amla) takes place in the middle portion of the gut, i.e., in the small intestine; and the last stage ( katu) takes place in the colon. The froth-like kapha seems to be the thick mucus that covers the entire stomach, providing a protective coating that prevents the gastric mucosa being digested and damaged due to the acid-pepsin mixture. Accha pitta is 'liquid' in nature, released in the duodenum and can be correlated with bile. Pachaka pitta has the functional site between amashaya (stomach) and pakvashaya (colon), which is indicative of small intestine. It is composed of five mahabhutas but"
+    }
+   ],
+   "verdict": "partly"
+  }
+ ]
+}
