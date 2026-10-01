@@ -191,6 +191,10 @@ CREATE TABLE IF NOT EXISTS synonyms (
 
 -- Things the text genuinely does not contain. Answering "this text does not cover
 -- shirodhara" is correct; inventing a paragraph about it is not.
+-- People misspell. "diabetis", "hairfall", "chawanprash" must still reach the
+-- right term, so the phrase column is searched by trigram similarity too.
+CREATE INDEX IF NOT EXISTS synonyms_phrase_trgm ON synonyms USING gin (phrase gin_trgm_ops);
+
 CREATE TABLE IF NOT EXISTS known_gaps (
     phrase     text PRIMARY KEY,
     note       text NOT NULL,

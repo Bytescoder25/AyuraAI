@@ -298,3 +298,33 @@ def test_a_plural_term_is_not_reported_as_new():
 def test_the_book_itself_is_not_a_claim():
     from backend.check_claims import sanskrit_words
     assert sanskrit_words("Charaka Samhita, Sutrasthana — Vidhi Vimarsha", {"the"}) == set()
+
+
+# ---------------------------------------------------------------- misspelled questions
+
+@pytest.mark.parametrize("typed, expected", [
+    ("is chawanprash good for immunty", "chyavanaprasha"),   # two typos in one question
+    ("how to stop hairfall", "khalitya"),                    # two words run together
+    ("what causes diabetis", "madhumeha"),
+    ("treatment for piless", "arsha"),
+])
+def test_a_misspelled_question_still_reaches_the_right_term(client, typed, expected):
+    """People misspell. Without fuzzy matching the term routing collapsed and the
+    question fell back to plain similarity search."""
+    body = client.get("/search", params={"q": typed, "top": 4}).json()
+    assert expected in body["matched_terms"], body["matched_terms"]
+    assert body["route"] == "term-filtered"
+
+
+def test_a_near_miss_that_means_something_else_is_refused(client):
+    """"fevar" is 0.38 similar to "fear" and 0.33 to "fever". Below the floor, so
+    neither is used: a wrong term is worse than no term, and the embedding still
+    finds the passages."""
+    body = client.get("/search", params={"q": "fevar remedy", "top": 3}).json()
+    assert "bhaya" not in body["matched_terms"]      # bhaya = fear
+    assert body["passages"]                           # still answers, via similarity
+
+
+def test_an_exactly_matched_word_is_never_second_guessed(client):
+    body = client.get("/search", params={"q": "treatment for piles", "top": 3}).json()
+    assert "arsha" in body["matched_terms"]

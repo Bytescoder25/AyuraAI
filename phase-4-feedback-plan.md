@@ -130,6 +130,30 @@ being theory:
 That is the whole loop working on real output: **flag, sort, fix, verify** — with
 nothing re-embedded.
 
+### People misspell (2026-10-01)
+
+Real questions are typed in a hurry. Tested against the real service:
+
+| Typed | Before | After |
+|---|---|---|
+| "is cha**w**anprash good for immun**t**y" | no terms, plain search | **chyavanaprasha** |
+| "how to stop hair**fall**" (run together) | no terms | **khalitya** |
+| "what causes diabet**is**" | no terms | **madhumeha** |
+| "treatment for pile**ss**" | no terms | **arsha** |
+
+The embedding alone was tolerating typos — 1 to 2 of 3 passages still came back —
+but the **term routing collapsed entirely**, which is the part that was measured
+to matter. Matching now falls back to trigram similarity (`pg_trgm`, already in
+the database) for any word that matched nothing exactly.
+
+**The floor is 0.5, chosen from the data rather than picked:** "diabetis" reaches
+"diabetes" at 0.50, "hairfall" reaches "hair fall" at 0.58, "chawanprash" reaches
+"chyawanprash" at 0.67 — while "fevar" reaches "fear" at only 0.38 and is
+therefore refused. **A wrong term is worse than no term**, and the embedding still
+answers the question either way.
+
+A word that matched exactly is never second-guessed.
+
 ---
 
 ## 2. What Phase 4 must build

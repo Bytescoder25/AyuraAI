@@ -27,7 +27,7 @@ exists today; the code is the detail, these are the map.
 | Text | all **120 chapters**, 8 sthanas, **9,542 verses**, every one with English **and** Sanskrit |
 | Sources | wisdomlib.org (English), carakasamhitaonline.com (Sanskrit + IAST + English + modern commentary), NIIMH e-Caraka (verification, and 2 verses of Sanskrit) |
 | Ready for search | **3,137 chunks** (1,648 verse, 1,488 commentary, 1 note) with citations, 537 exact commentary → verse links, and tags measured **96.9% accurate**; plus **220 closing lines** stored but not embedded |
-| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **230 tests pass** |
+| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **236 tests pass** |
 | Not done yet | Phase 3 onwards: embedding, database, API, frontend |
 
 ## Status
@@ -211,6 +211,11 @@ questions): **100%** cite a real passage, **0%** invent a dose or duration, **0%
 write a verse number they were not given. Citations the model alters are repaired
 in code — asking it to be exact did not work, enforcing it did.
 
+**Misspelt questions still work**: a word that matches no term exactly is matched
+by trigram similarity, so "diabetis", "hairfall" and "chawanprash" reach
+*madhumeha*, *khalitya* and *chyavanaprasha*. The floor is set where "fevar" is
+refused rather than read as "fear".
+
 **What an answer adds is checked** (`backend/check_claims.py`): any term it names
 that the passages never used is flagged mechanically, then sorted into *in the text
 under another spelling* (add a synonym, free) or *not in the text at all* (record a
@@ -242,11 +247,11 @@ data/processed/      Phase 2 — see processed-data.md
   reports/           merge, chunk and tag reports
 processing/          Phase 2 code and vocab.json
 scrapers/            Phase 1 code
-tests/               230 tests
+tests/               236 tests
 ```
 
 ## Tests
 
-`.venv/bin/python -m pytest tests` — 230 tests covering both phases: verse-number
+`.venv/bin/python -m pytest tests` — 236 tests covering both phases: verse-number
 parsing, the page layouts of both sites, commentary extraction, merging,
 chunking, links and tagging.

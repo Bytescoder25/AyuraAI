@@ -132,6 +132,13 @@ def _words(question: str) -> list[str]:
     return [w for w in re.findall(r"[a-z]+", question.lower()) if w not in STOPWORDS]
 
 
+# Measured against real misspellings: "diabetis"->"diabetes" scores 0.50,
+# "hairfall"->"hair fall" 0.58, "chawanprash"->"chyawanprash" 0.67, while the
+# dangerous "fevar"->"fear" only reaches 0.38. 0.5 keeps the first three and
+# rejects the last; a wrong term is worse than no term.
+FUZZY_FLOOR = 0.5
+
+
 async def match_terms(conn: asyncpg.Connection, question: str) -> list[str]:
     """What the book calls the things the question names.
 
@@ -144,10 +151,28 @@ async def match_terms(conn: asyncpg.Connection, question: str) -> list[str]:
     if not phrases:
         return []
     rows = await conn.fetch(
-        "SELECT DISTINCT tag FROM synonyms WHERE phrase = ANY($1::text[])", list(phrases))
+        "SELECT DISTINCT phrase, tag FROM synonyms WHERE phrase = ANY($1::text[])", list(phrases))
     direct = await conn.fetch(
         "SELECT tag FROM vocabulary WHERE tag = ANY($1::text[])", list(phrases))
-    return sorted({r["tag"] for r in rows} | {r["tag"] for r in direct})
+    found = {r["tag"] for r in rows} | {r["tag"] for r in direct}
+
+    # Whatever matched nothing exactly is probably a typo, or a word run together
+    # ("hairfall"). Only these go to the fuzzy pass: an exactly matched word must
+    # never be second-guessed.
+    matched_exactly = {r["phrase"] for r in rows} | {w for w in phrases if w in
+                                                     {r["tag"] for r in direct}}
+    unmatched = [w for w in phrases if w not in matched_exactly and len(w) >= 5]
+    if unmatched:
+        near = await conn.fetch("""
+            SELECT DISTINCT ON (w.word) w.word, s.tag, similarity(s.phrase, w.word) AS sim
+            FROM unnest($1::text[]) AS w(word)
+            JOIN synonyms s ON s.phrase % w.word
+            WHERE similarity(s.phrase, w.word) >= $2
+            ORDER BY w.word, sim DESC""", unmatched, FUZZY_FLOOR)
+        for row in near:
+            log.info("read %r as %r (%.2f)", row["word"], row["tag"], row["sim"])
+            found.add(row["tag"])
+    return sorted(found)
 
 
 async def retrieve(conn: asyncpg.Connection, question: str, vector: list[float],
