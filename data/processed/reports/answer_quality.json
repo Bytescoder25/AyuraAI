@@ -1,24 +1,24 @@
 {
- "sample": 3,
+ "sample": 40,
  "seed": 20261001,
  "answer_model": "gpt-4o-mini",
  "embedding_model": "text-embedding-3-large",
  "rates": {
-  "clean": 0.667,
-  "cited_anything": 0.667,
-  "refused": 0.333,
-  "fabricated": 0.333,
+  "clean": 0.65,
+  "cited_anything": 0.85,
+  "refused": 0.525,
+  "fabricated": 0.0,
   "invented_numbers": 0.0,
-  "unsupported": 0.0
+  "unsupported": 0.35
  },
  "counts": {
-  "answers": 3,
-  "clean": 2,
-  "refused": 1,
-  "cited_anything": 2,
-  "fabricated": 1,
+  "answers": 40,
+  "clean": 26,
+  "refused": 21,
+  "cited_anything": 34,
+  "fabricated": 0,
   "invented_numbers": 0,
-  "unsupported": 0
+  "unsupported": 14
  },
  "results": [
   {
@@ -42,11 +42,11 @@
    "invented_numbers": [],
    "unsupported_claims": [],
    "clean": true,
-   "latency_ms": 63372
+   "latency_ms": 1576
   },
   {
    "question": "how to improve memory and concentration",
-   "answer": "To improve memory and concentration, the Charaka Samhita outlines several factors and practices:\n\n1. **Eight Factors for Good Memory**: The text identifies eight factors that contribute to good memory, which include:\n   - Knowledge of cause\n   - Knowledge of form\n   - Knowledge of similarity\n   - Knowledge of contrast\n   - Concentration of mind\n   - Practice\n   - Attainment of metaphysical knowledge\n   - Subsequent repeated visualization and hearing of a thing or event [Charaka Samhita, Sharirasthana 1.147-154].\n\n2. **Role of Intellect and Self-Control**: The faculties of dhi (intellect), dhriti (self-control), and smriti (memory) are crucial. Impairment of these faculties can lead to difficulties in memory and concentration. Maintaining self-control and proper functioning of the intellect is essential for effective memory [Charaka Samhita, Sharirasthana 1 — Vidhi Vimarsha].\n\n3. **Avoiding Excess Sensory Indulgence**: The commentary suggests that excessive indulgence in sensory activities can impair memory and concentration. Practicing a yogic lifestyle is recommended to counteract these impairments [Charaka Samhita, Nidanasthana 8 — Vidhi Vimarsha].\n\n4. **Dietary Considerations**: Consuming easily digestible and relishing foods is advised for those suffering from mental disturbances, which may indirectly support memory and concentration [Charaka Samhita, Chikitsasthana 10 — Vidhi Vimarsha].\n\n5. **Mind Control Techniques**: The text mentions that mind control therapy, which includes knowledge of spiritual scriptures, meditation, and contemplation, can help improve memory and concentration [Charaka Samhita, Chikitsasthana 9 — Vidhi Vimarsha].\n\nThese practices and considerations collectively contribute to enhancing memory and concentration according to the Charaka Samhita.",
+   "answer": "To improve memory and concentration, the Charaka Samhita outlines several factors and practices:\n\n1. **Eight Factors for Good Memory**: The text identifies eight factors that contribute to good memory, which include:\n   - Knowledge of cause\n   - Knowledge of form\n   - Knowledge of similarity\n   - Knowledge of contrast\n   - Concentration of mind\n   - Practice\n   - Attainment of metaphysical knowledge\n   - Subsequent repeated visualization and hearing of a thing or event [Charaka Samhita, Sharirasthana 1.147-154].\n\n2. **Role of Intellect and Self-Control**: The faculties of dhi (intellect), dhriti (self-control), and smriti (memory) are crucial. Impairment in these areas can lead to psychiatric disorders. Maintaining a clear intellect helps in proper discrimination between right and wrong, which is essential for memory and concentration [CarakaSamhitaOnline commentary, Sharirasthana 1 — Vidhi Vimarsha, applied inferences: Objects of Mind › Disturbance of intellectual functioning by Prajnaparadha].\n\n3. **Yogic Lifestyle**: Practicing a yogic lifestyle is recommended to negate factors that impair memory and concentration, such as excessive indulgence in sensory activities. This approach is believed to promote a healthy long life and prevent diseases [CarakaSamhitaOnline commentary, Sharirasthana 1 — Vidhi Vimarsha, applied inferences: Objects of Mind › Disturbance of intellectual functioning by Prajnaparadha].\n\n4. **Dietary Considerations**: Consuming easily digestible and relishing foods is advised for maintaining mental health. Specific foods like Brahmi are noted for their potential benefits in enhancing memory and learning [CarakaSamhitaOnline commentary, Chikitsasthana 10 — Research: Effect of Brahmi Ghrita; Related Chapter].\n\n5. **Mind Control Techniques**: Techniques for mind control, such as meditation, contemplation, and the study of spiritual scriptures, are emphasized as methods to improve mental faculties [CarakaSamhitaOnline commentary, Chikitsasthana 9 — Vidhi Vimarsha, applied inferences: Pathya Apathya (Dietary Indications and contraindications) › Pathya; Pathya Apathya (Dietary Indications and contraindications) › Satvavajaya].\n\nThese passages collectively suggest that improving memory and concentration involves a combination of knowledge, self-control, dietary choices, and mental practices.",
    "route": "term-filtered",
    "passages": [
     "Charaka Samhita, Sharirasthana 1.147-154",
@@ -59,29 +59,56 @@
     "CarakaSamhitaOnline commentary, Chikitsasthana 10 — Introduction"
    ],
    "citations": [
-    "Charaka Samhita, Sharirasthana 1.147-154"
+    "Charaka Samhita, Sharirasthana 1.147-154",
+    "CarakaSamhitaOnline commentary, Sharirasthana 1 — Vidhi Vimarsha, applied inferences: Objects of Mind › Disturbance of intellectual functioning by Prajnaparadha",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 10 — Research: Effect of Brahmi Ghrita; Related Chapter",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 9 — Vidhi Vimarsha, applied inferences: Pathya Apathya (Dietary Indications and contraindications) › Pathya; Pathya Apathya (Dietary Indications and contraindications) › Satvavajaya",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 10 — Vidhi Vimarsha, applied inferences: Patho-physiology of atattvabhinivesha › Differential diagnosis",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 10 — Introduction"
    ],
    "cited_anything": true,
    "refused": false,
-   "fabricated_citations": [
-    "Charaka Samhita, Sharirasthana 1 — Vidhi Vimarsha",
-    "Charaka Samhita, Nidanasthana 8 — Vidhi Vimarsha",
-    "Charaka Samhita, Chikitsasthana 10 — Vidhi Vimarsha",
-    "Charaka Samhita, Chikitsasthana 9 — Vidhi Vimarsha"
-   ],
+   "fabricated_citations": [],
    "invented_numbers": [],
-   "unsupported_claims": [],
+   "unsupported_claims": [
+    "Practicing a yogic lifestyle is recommended to negate factors that impair memory."
+   ],
    "clean": false,
-   "latency_ms": 250090
+   "latency_ms": 5784
   },
   {
    "question": "what to eat during pregnancy according to ayurveda",
-   "error": "embedding service unreachable: <urlopen error timed out>",
-   "clean": false
+   "answer": "According to the Charaka Samhita, the dietary regimen during pregnancy varies by month and includes specific foods and preparations:\n\n1. **First Month**: Cold and unmedicated milk should be taken in adequate quantity at regular intervals, along with nourishing food eaten twice a day [Charaka Samhita, Sharirasthana 8.32 (part 1 of 3)].\n\n2. **Second Month**: Milk processed with sweet-tasting drugs should be consumed as needed [Charaka Samhita, Sharirasthana 8.32 (part 1 of 3)].\n\n3. **Third Month**: Milk along with honey and ghee should be given to drink [Charaka Samhita, Sharirasthana 8.32 (part 1 of 3)].\n\n4. **Fourth Month**: Milk along with one aksha (10 - 12 g) of butter should be consumed [Charaka Samhita, Sharirasthana 8.32 (part 1 of 3)].\n\n5. **Fifth Month**: Milk along with ghee should be given [Charaka Samhita, Sharirasthana 8.32 (part 1 of 3)].\n\n6. **Sixth Month**: Milk with ghee processed with sweet-tasting drugs should be given to drink [Charaka Samhita, Sharirasthana 8.32 (part 1 of 3)].\n\n7. **Seventh Month**: The same regimen as prescribed in the sixth month should be followed, with an emphasis on sweet-tasting food that is vata alleviating in nature and light on oil, fat, and salt [Charaka Samhita, Sharirasthana 8.32 (part 2 of 3)].\n\n8. **Eighth Month**: Gruel prepared with milk and mixed with ghee should be taken in all meals [Charaka Samhita, Sharirasthana 8.32 (part 3 of 3)].\n\n9. **Ninth Month**: The regimen includes unctuous enema prepared with sweet-tasting drugs and lubricating the passage of the fetus with medicated oil [Charaka Samhita, Sharirasthana 8.32 (part 3 of 3)].\n\nAdditionally, it is advised that a pregnant woman should avoid unhealthy dietary and lifestyle activities, as these could negatively affect the offspring [Charaka Samhita, Sharirasthana 8.21-22]. The text emphasizes the importance of a soft, palatable, cooling, pleasant, and mild diet during pregnancy [Charaka Samhita, Sharirasthana 8.21-22]. \n\nThe passages I found do not cover any specific foods beyond those mentioned for each month.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Sharirasthana 8.32 (part 1 of 3)",
+    "Charaka Samhita, Sharirasthana 8.32 (part 2 of 3)",
+    "Charaka Samhita, Sharirasthana 8.32 (part 3 of 3)",
+    "Charaka Samhita, Sharirasthana 8.20",
+    "Charaka Samhita, Sharirasthana 8.21-22",
+    "Charaka Samhita, Sharirasthana 8.24 (part 2 of 2)",
+    "Charaka Samhita, Sharirasthana 4.16-19",
+    "CarakaSamhitaOnline commentary, Sharirasthana 8 — Vidhi Vimarsha, applied inferences: Regimens and factors affecting desired progeny"
+   ],
+   "citations": [
+    "Charaka Samhita, Sharirasthana 8.32 (part 1 of 3)",
+    "Charaka Samhita, Sharirasthana 8.32 (part 2 of 3)",
+    "Charaka Samhita, Sharirasthana 8.32 (part 3 of 3)",
+    "Charaka Samhita, Sharirasthana 8.21-22"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "with an emphasis on sweet-tasting food that is vata alleviating in nature and light on oil, fat, and salt"
+   ],
+   "clean": false,
+   "latency_ms": 6688
   },
   {
    "question": "what causes pain in the lower abdomen",
-   "answer": "Pain in the lower abdomen can be caused by several factors according to the Charaka Samhita:\n\n1. **Vata Disorders**: The abnormal upward course of vata can lead to pain in the lower abdomen. This condition, known as vatodara, is associated with symptoms such as splitting type of pain in the abdomen, heaviness in the lower abdomen, and abnormal movements of vata within the abdomen [Charaka Samhita, Chikitsasthana 13.23-25].\n\n2. **Gulma**: The formation of a palpable mass in the colon, gall-bladder, or stomach, termed gulma, can also cause pain in the lower abdomen. This condition may arise from excessive use of dry food, wrong body activities, or suppression of natural urges. Symptoms include pain in the hypogastric region (lower abdomen) and may vary with the dosha involved [Charaka Samhita, Chikitsasthana 5.7-11].\n\n3. **Chhidrodara**: This condition, resulting from perforation of the intestines due to contaminated food or excessive intake, can lead to fluid accumulation in the lower abdomen. Symptoms include distension of the abdomen below the umbilicus and various other symptoms like cough and debility, which may accompany abdominal pain [Charaka Samhita, Chikitsasthana 13.42-44].\n\n4. **Anal Pain**: Pain in the lower umbilical region can also be associated with conditions like proctitis, which may manifest as pricking type of pain in the lower abdomen [Charaka Samhita, Siddhisthana 7.54-62].\n\nThese passages indicate that pain in the lower abdomen can arise from various etiological factors, including vata disturbances, the presence of masses (gulma), intestinal perforations (chhidrodara), and anal conditions.",
+   "answer": "Pain in the lower abdomen can be caused by several factors as described in the passages:\n\n1. **Vata Disorders**: The abnormal upward course of vata can lead to pain in the lower abdomen, particularly in conditions like vatodara. Symptoms include splitting type of pain in the abdomen, abdominal pain, and heaviness in the lower abdomen [Charaka Samhita, Chikitsasthana 13.23-25].\n\n2. **Gulma**: Formation of a palpable mass in the colon, gall-bladder, or stomach, known as gulma, can also cause pain in the lower abdomen. The symptoms include pain in the umbilical, flanks, and shoulder regions, which may extend to the lower abdomen [Charaka Samhita, Chikitsasthana 5.7-11].\n\n3. **Chhidrodara**: This condition, characterized by perforation of the intestines due to contaminated food or excessive intake, leads to fluid accumulation in the lower abdomen. Symptoms include distension of the abdomen below the umbilicus and various other symptoms like hiccough, cough, and altered consciousness, which can be associated with pain [Charaka Samhita, Chikitsasthana 13.42-44].\n\n4. **Peritonitis**: Perforation in the gastrointestinal tract can lead to secondary peritonitis, which is marked by sudden abdominal pain that may be diffuse or localized. This pain can be severe and is often accompanied by other symptoms such as nausea and fever [Charaka Samhita, Siddhisthana 7.54-62].\n\nThese passages indicate that pain in the lower abdomen can arise from various pathological conditions, primarily involving vata disturbances, the formation of masses (gulma), and complications such as chhidrodara and peritonitis.",
    "route": "term-filtered",
    "passages": [
     "Charaka Samhita, Chikitsasthana 13.23-25",
@@ -105,17 +132,1031 @@
    "invented_numbers": [],
    "unsupported_claims": [],
    "clean": true,
-   "latency_ms": 125698
+   "latency_ms": 5324
   },
   {
    "question": "is chyawanprash good for immunity",
-   "error": "embedding service unreachable: <urlopen error timed out>",
-   "clean": false
+   "answer": "The passages I found do not cover whether chyawanprash is specifically good for immunity. However, they do discuss the concept of rasayana therapy, which includes substances like chyawanprash, as a means to enhance immunity.\n\nRasayana therapy is described as promoting ojas, which is associated with immune strength. It is noted that all rasayanas are ojovardhaka, meaning they promote ojas or immune strength in the body, imparting vyadhiksamatva, or immunity [CarakaSamhitaOnline commentary, Chikitsasthana 1 — Introduction]. Additionally, the text emphasizes that rasayanas can be beneficial for managing conditions associated with weakened immunity, such as chronic diseases [CarakaSamhitaOnline commentary, Nidanasthana 6 — Vidhi Vimarsha, applied inferences].\n\nThus, while the passages do not specifically mention chyawanprash, they indicate that rasayana therapies, which include it, are recognized for their potential to enhance immunity.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Vimanasthana 7 — Vidhi Vimarsha, applied inferences: Management of krimi roga › Enhancing yuktikrita bala or artificially-induced immunity",
+    "CarakaSamhitaOnline commentary, Nidanasthana 6 — Vidhi Vimarsha, applied inferences",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 15 — Vidhi Vimarsha, applied inferences: Causes of grahani disorder; Effect on immunity",
+    "CarakaSamhitaOnline commentary, Nidanasthana 6 — Vidhi Vimarsha, applied inferences",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 1 — Introduction",
+    "CarakaSamhitaOnline commentary, Vimanasthana 7 — Vidhi Vimarsha, applied inferences: Microbiology in Ayurveda; Research studies",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 8 — Introduction",
+    "CarakaSamhitaOnline commentary, Vimanasthana 8 — Vidhi Vimarsha, applied inferences: Examination of patient; Prakriti examination; Sara examination"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Nidanasthana 6 — Vidhi Vimarsha, applied inferences",
+    "CarakaSamhitaOnline commentary, Nidanasthana 6 — Vidhi Vimarsha, applied inferences",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 1 — Introduction"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "Rasayana therapy includes substances like chyawanprash."
+   ],
+   "clean": false,
+   "latency_ms": 3810
   },
   {
    "question": "what is good conduct in ayurveda",
-   "error": "embedding service unreachable: <urlopen error timed out>",
-   "clean": false
+   "answer": "Good conduct in Ayurveda, referred to as \"sadvritta,\" encompasses ethical and moral principles that promote health and well-being. It is divided into two main categories: personal hygiene with personality development, and social hygiene with healthy social interactions [CarakaSamhitaOnline commentary, Sutrasthana 8 — Vidhi Vimarsha, applied inferences: Guidelines for sattvavajaya chikitsa and avoidance of pragyaparadha].\n\nThe code of conduct includes practices such as worshiping God, honoring elders and teachers, maintaining cleanliness, and engaging in charitable acts. It emphasizes virtues like truthfulness, non-violence, compassion, and self-control [Charaka Samhita, Sutrasthana 8.18; Charaka Samhita, Sutrasthana 8.28-34]. Following these principles is said to lead to positive health, longevity, and a fulfilling life, as well as to earn respect and friendship from others [Charaka Samhita, Sutrasthana 8.28-34].\n\nMoreover, good conduct is linked to the mental and emotional state of an individual, suggesting that positive thoughts and behaviors can influence physical health [CarakaSamhitaOnline commentary, Sutrasthana 8 — Vidhi Vimarsha, applied inferences: Impact of thought/behaviour/ conduct with immunity and health; Guidelines for sattvavajaya chikitsa and avoidance of pragyaparadha]. The practice of sadvritta is essential for preventing diseases and promoting overall health, as it helps manage the relationship between the mind, senses, and body [CarakaSamhitaOnline commentary, Sutrasthana 8 — Introduction; CarakaSamhitaOnline commentary, Sutrasthana 8 — Vidhi Vimarsha, applied inferences: Impact of thought/behaviour/ conduct with immunity and health; Guidelines for sattvavajaya chikitsa and avoidance of pragyaparadha]. \n\nIn summary, good conduct in Ayurveda is a holistic approach that integrates ethical behavior, personal hygiene, and social responsibility, all of which contribute to the maintenance of health and well-being.",
+   "route": "hybrid",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 8 — Vidhi Vimarsha, applied inferences: Guidelines for sattvavajaya chikitsa and avoidance of pragyaparadha › Sadvritta (conduct, behavior and moral principles): Key to positive health",
+    "Charaka Samhita, Sutrasthana 8.28-34",
+    "Charaka Samhita, Sutrasthana 8.18",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 1 — Vidhi Vimarsha, applied inferences: Achara Rasayana (rasayana effects of good conduct); Vaidya",
+    "CarakaSamhitaOnline commentary, Sutrasthana 8 — Vidhi Vimarsha, applied inferences: Impact of thought/behaviour/ conduct with immunity and health; Guidelines for sattvavajaya chikitsa and avoidance of pragyaparadha",
+    "CarakaSamhitaOnline commentary, Sutrasthana 8 — Introduction",
+    "Charaka Samhita, Sutrasthana 25.42-47",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 1 — Tattva Vimarsha, fundamental principles"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 8 — Vidhi Vimarsha, applied inferences: Guidelines for sattvavajaya chikitsa and avoidance of pragyaparadha › Sadvritta (conduct, behavior and moral principles): Key to positive health",
+    "Charaka Samhita, Sutrasthana 8.28-34",
+    "Charaka Samhita, Sutrasthana 8.18",
+    "CarakaSamhitaOnline commentary, Sutrasthana 8 — Vidhi Vimarsha, applied inferences: Impact of thought/behaviour/ conduct with immunity and health; Guidelines for sattvavajaya chikitsa and avoidance of pragyaparadha",
+    "CarakaSamhitaOnline commentary, Sutrasthana 8 — Introduction"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 5455
+  },
+  {
+   "question": "what is swedana or steam therapy",
+   "answer": "Swedana, or steam therapy, is a therapeutic procedure in Ayurveda that involves inducing sweating to alleviate various conditions, particularly those related to vata and kapha doshas. It is typically administered after a process called snehana (oleation) and is effective in treating disorders characterized by stiffness, heaviness, and cold sensations in the body [CarakaSamhitaOnline commentary, Sutrasthana 14 — Tattva Vimarsha, fundamental principles].\n\nThe technique of swedana can be categorized into different types based on the nature of the heat applied, such as dry (ruksha) or moist (snigdha) swedana, depending on the patient's condition and the specific dosha involved [CarakaSamhitaOnline commentary, Sutrasthana 14 — Tattva Vimarsha, fundamental principles]. For instance, dry sudation is indicated for vata disorders, while moist sudation is preferred for kapha disorders [CarakaSamhitaOnline commentary, Sutrasthana 14 — Tattva Vimarsha, fundamental principles].\n\nThe process of swedana promotes vasodilation, which increases blood flow and aids in the transdermal absorption of medicated oils applied to the skin. This is beneficial for enhancing gastrointestinal motility and overall physical endurance [CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana; CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana].\n\nSwedana is contraindicated in certain conditions, such as bleeding, circulatory failure, dehydration, and in patients with generalized debility or comatose states [CarakaSamhitaOnline commentary, Sutrasthana 14 — Tattva Vimarsha, fundamental principles]. It is essential to monitor the environmental conditions and duration of the therapy to avoid adverse effects, such as hypothermia or excessive heat exposure [CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana]. \n\nIn summary, swedana is a versatile therapy used in Ayurveda to treat various disorders by inducing sweat and enhancing circulation, with careful consideration of the patient's condition and the nature of the dosha involved.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Tattva Vimarsha, fundamental principles",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Introduction",
+    "Charaka Samhita, Sutrasthana 14.41-43",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "Charaka Samhita, Sutrasthana 14.1-8"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Tattva Vimarsha, fundamental principles",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Introduction",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 5590
+  },
+  {
+   "question": "is curd good or bad for health",
+   "answer": "The passages I found provide mixed information about curd. \n\n1. Curd should not be consumed at night, and if it is consumed, it should be mixed with ghee, sugar, green gram soup, honey, or amalaka. Heating curd is also not recommended. If these guidelines are not followed, various health issues such as fever, bleeding disorders, skin diseases, anemia, giddiness, and jaundice may occur [Charaka Samhita, Sutrasthana 7.58-62].\n\n2. Curd is described as having certain qualities, such as being sweet (madhura) and heavy (guru), and it is said to increase the doshas of pitta and kapha while potentially causing digestive issues (agnimandyakara) [CarakaSamhitaOnline commentary, Sutrasthana 13 — Vidhi Vimarsha, applied inferences: Benefits of pravicharana in palatability and taste perception].\n\n3. Immature curd (mandaka dadhi) is specifically noted to obstruct channels of circulation and act as a viscidifying agent, which indicates it may have harmful effects [Charaka Samhita, Sutrasthana 25.40 (part 1 of 7)].\n\nIn summary, while curd can have some beneficial properties when consumed correctly, it also has potential drawbacks and should be consumed with caution, particularly regarding timing and preparation.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Sutrasthana 7.58-62",
+    "Charaka Samhita, Chikitsasthana 13.138-141",
+    "CarakaSamhitaOnline commentary, Sutrasthana 28 — Vidhi Vimarsha, applied inferences: Kshira Dadhi Nyaya (milk-curd transformation phenomena/ analogy)",
+    "Charaka Samhita, Sutrasthana 25.40 (part 1 of 7)",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 15 — Vidhi Vimarsha, applied inferences: The process of nourishment of dhatu; Ksheera-dadhi nyaya (milk curdling analogy)",
+    "CarakaSamhitaOnline commentary, Sutrasthana 1 — Vidhi Vimarsha, applied inferences: Classification of drugs › Dhatu pradushana (vitiating dhatu); Classification of drugs › Swasthavritta hita (maintaining health); Classification of drugs › Use of herbal medicines",
+    "Charaka Samhita, Chikitsasthana 13.111-115",
+    "CarakaSamhitaOnline commentary, Sutrasthana 13 — Vidhi Vimarsha, applied inferences: Benefits of pravicharana in palatability and taste perception"
+   ],
+   "citations": [
+    "Charaka Samhita, Sutrasthana 7.58-62",
+    "Charaka Samhita, Sutrasthana 25.40 (part 1 of 7)",
+    "CarakaSamhitaOnline commentary, Sutrasthana 1 — Vidhi Vimarsha, applied inferences: Classification of drugs › Dhatu pradushana (vitiating dhatu); Classification of drugs › Swasthavritta hita (maintaining health); Classification of drugs › Use of herbal medicines",
+    "CarakaSamhitaOnline commentary, Sutrasthana 13 — Vidhi Vimarsha, applied inferences: Benefits of pravicharana in palatability and taste perception"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "Curd is described as having certain qualities, such as being sweet (madhura) and heavy (guru).",
+    "It is said to increase the doshas of pitta and kapha."
+   ],
+   "clean": false,
+   "latency_ms": 3969
+  },
+  {
+   "question": "ayurvedic treatment for low sperm count",
+   "answer": "The passages I found do not cover specific Ayurvedic treatments for low sperm count. However, they do mention the importance of nutrition and certain dietary practices that may influence reproductive health.\n\n1. Nutrition is highlighted as a major cause of sub-fertility, and a properly planned diet can be used for the prevention and treatment of diseases related to reproductive health. It is stated that diet plays a crucial role in the production and maturation of sperm, and various dietary formulations can increase both the quantity and quality of sperm. The text emphasizes that shukra (semen) is formed from the evolution of dhatus starting from rasa dhatu, and thus diet is essential for its quality [CarakaSamhitaOnline commentary, Chikitsasthana 2 — Vidhi Vimarsha, applied inferences: Role of diet in Vajikarana].\n\n2. The commentary also mentions the use of specific herbs that are considered aphrodisiacs and may alleviate various doshas, which could potentially support reproductive health. For example, Desmodium gangetium (shalaparni) is noted for its aphrodisiac properties [CarakaSamhitaOnline commentary, Sutrasthana 25 — Vidhi Vimarsha, applied inferences: Agrya sangraha: A ready to use index in healthcare].\n\n3. Additionally, the concept of vajikarana (aphrodisiac treatment) is mentioned, which aims to produce healthy progeny and enhance libido, thereby improving the quality of shukra [CarakaSamhitaOnline commentary, Chikitsasthana 1 — Tattva Vimarsha, fundamental principles].\n\nWhile these passages provide insights into the role of diet and certain herbs in supporting reproductive health, they do not specify a direct treatment protocol for low sperm count.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Chikitsasthana 2 — Vidhi Vimarsha, applied inferences: Role of diet in Vajikarana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 25 — Vidhi Vimarsha, applied inferences: Agrya sangraha: A ready to use index in healthcare",
+    "CarakaSamhitaOnline commentary, Sharirasthana 2 — Vidhi Vimarsha, applied inferences: Pre-requisites for conception (Verse 3)",
+    "Charaka Samhita, Chikitsasthana 30.334-341",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 10 — Research: Therapeutic potential of ayurveda treatment ( panchakarma and herbal medicine) in epilepsy in children",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 1 — Tattva Vimarsha, fundamental principles",
+    "CarakaSamhitaOnline commentary, Sharirasthana 8 — Tattva Vimarsha, fundamental principles",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 1 — Vidhi Vimarsha, applied inferences: Acknowledgement; List of researches"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Chikitsasthana 2 — Vidhi Vimarsha, applied inferences: Role of diet in Vajikarana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 25 — Vidhi Vimarsha, applied inferences: Agrya sangraha: A ready to use index in healthcare",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 1 — Tattva Vimarsha, fundamental principles",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 1 — Vidhi Vimarsha, applied inferences: Acknowledgement; List of researches"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 4729
+  },
+  {
+   "question": "how does ama cause disease",
+   "answer": "Ama causes disease through several mechanisms related to improper digestion and metabolism. \n\nFirstly, ama is described as undigested and non-metabolized food that remains in the body, producing toxic effects. It forms due to improper quantity and quality of food, including heavy, dry, cold, or incompatible foods, as well as eating in a disturbed mental state. This leads to a clinical state of indigestion characterized by toxic symptoms, termed \"ama visha\" [Caraka Samhita, Vimanasthana 2.8-11; CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Causes of ama formation].\n\nSecondly, ama formation occurs at the cellular level due to impaired metabolism, which can be exacerbated by free radical activity. This impairment leads to the accumulation of toxic metabolic by-products, termed mala, which disrupts the balance of doshas and contributes to disease [CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Ama formation at micro channels and cellular level; Concept of ama › Ama and metabolic end products].\n\nAdditionally, the deterioration of digestive fire (agni) results in the formation of ama, as the body is unable to properly digest even light foods. This accumulation of ama can lead to various diseases, as it interacts with doshas and causes symptoms such as obstruction of body channels, loss of strength, heaviness, and indigestion [CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Nature of ama; Concept of ama › Symptoms produced due to ama].\n\nIn summary, ama causes disease through improper digestion, accumulation of toxic metabolic by-products, and the deterioration of digestive fire, leading to a range of pathological conditions.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Ama formation at micro channels and cellular level; Concept of ama › Ama and metabolic end products",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Ama formation in mouth; Concept of ama › Ama formation in gut",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Nature of ama; Concept of ama › Symptoms produced due to ama",
+    "Charaka Samhita, Vimanasthana 2.8-11",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 13 — Vidhi Vimarsha, applied inferences: Etiopathogenesis",
+    "Charaka Samhita, Vimanasthana 2.13",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Management principles of ama; Concept of ama › Management principles of ama › Contraindication of shodhana in ama associated state; Concept of ama › Management principles of ama › Primary treatment measures",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Causes of ama formation"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Ama formation at micro channels and cellular level; Concept of ama › Ama and metabolic end products",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Ama formation in mouth; Concept of ama › Ama formation in gut",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Nature of ama; Concept of ama › Symptoms produced due to ama",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Management principles of ama; Concept of ama › Management principles of ama › Contraindication of shodhana in ama associated state; Concept of ama › Management principles of ama › Primary treatment measures",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Causes of ama formation"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 5224
+  },
+  {
+   "question": "how to treat mouth ulcers naturally",
+   "answer": "The passages I found do not cover this.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Chikitsasthana 26.215-220",
+    "Charaka Samhita, Chikitsasthana 18.112-122",
+    "Charaka Samhita, Siddhisthana 7.32-39",
+    "Charaka Samhita, Chikitsasthana 3.197-209",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 4 — Vidhi Vimarsha, applied inferences: Identification of Bleeding Disorders/Symptoms",
+    "CarakaSamhitaOnline commentary, Sutrasthana 20 — Vidhi Vimarsha, applied inferences: Specific disorders of Pitta dosha",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 22 — Introduction",
+    "Charaka Samhita, Sutrasthana 20.17-18"
+   ],
+   "citations": [],
+   "cited_anything": false,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 1951
+  },
+  {
+   "question": "home remedy for fissure and pain while passing stool",
+   "answer": "The passages I found do not cover a specific home remedy for fissures and pain while passing stool. However, they do provide various treatments for hemorrhoids, which may be relevant since fissures can sometimes occur alongside hemorrhoidal issues.\n\n1. For hemorrhoids with pain, the passages suggest applying medicated oil and taking a sitz bath with decoctions made from various herbs, including radish leaves, triphala, and others. The oil should be applied before the sitz bath, which should be warm [Charaka Samhita, Chikitsasthana 14.45-51].\n\n2. Another treatment for hemorrhoids includes the use of ghee cooked with various herbs like pippali, nagara, and chitraka, which may help in relieving pain and promoting the movement of stool [Charaka Samhita, Chikitsasthana 14.103-109].\n\n3. Fomentation is recommended for dry, hard, inflamed, and painful hemorrhoids, using oil prepared with chitraka and bilva, along with warm pottalis made from various grains [Charaka Samhita, Chikitsasthana 14.39-44].\n\n4. Additionally, external applications such as ghee mixed with various herbs, including honey and bark of darvi, can be rubbed over the anus to relieve pain and burning sensations [Charaka Samhita, Chikitsasthana 14.218-224].\n\nWhile these treatments are specifically for hemorrhoids, they may provide some relief for associated symptoms like pain during bowel movements.",
+   "route": "hybrid",
+   "passages": [
+    "Charaka Samhita, Chikitsasthana 14.45-51",
+    "Charaka Samhita, Chikitsasthana 14.103-109",
+    "Charaka Samhita, Chikitsasthana 14.96-102",
+    "Charaka Samhita, Chikitsasthana 14.39-44",
+    "Charaka Samhita, Chikitsasthana 14.218-224",
+    "Charaka Samhita, Chikitsasthana 14.193-198",
+    "Charaka Samhita, Chikitsasthana 19.82-92",
+    "Charaka Samhita, Chikitsasthana 14.153-157"
+   ],
+   "citations": [
+    "Charaka Samhita, Chikitsasthana 14.45-51",
+    "Charaka Samhita, Chikitsasthana 14.103-109",
+    "Charaka Samhita, Chikitsasthana 14.39-44",
+    "Charaka Samhita, Chikitsasthana 14.218-224"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 4306
+  },
+  {
+   "question": "ayurvedic treatment for eczema",
+   "answer": "The passages provide various treatments for skin diseases categorized as kushtha, which can include conditions like eczema. \n\n1. For pittaja kushtha, which may relate to symptoms of eczema, the treatment involves eliminating kapha, pitta, and rakta, and using tikta (bitter) and kashaya (astringent) drugs. Ghee fortified with tikta drugs is recommended for both internal and external use. Additionally, dārvi or rasāñjana along with cow's urine is helpful, as well as haritaki combined with trikatu or gud and taila for a month [Charaka Samhita, Chikitsasthana 7.58-64].\n\n2. The commentary suggests using internal and external applications of medicated ghee or oil, purification therapies, and specific herbs like Nimba, Bakuchi, and Haridra for managing skin diseases [CarakaSamhitaOnline commentary, Chikitsasthana 7 — Vidhi Vimarsha, applied inferences: Current clinical management of skin diseases › Principal treatment modalities; Current clinical management of skin diseases › Principal drugs].\n\n3. For external applications, a combination of herbs such as khadira, nimba, and chandana is noted to be useful for bathing and internal use, particularly in pittaja kushtha [Charaka Samhita, Chikitsasthana 7.128-135]. \n\n4. The treatment for vataja kushtha includes administering ghritapana, while for kaphaja kushtha, vamana (emesis) should be performed, and for pittaja kushtha, virechana (purgation) along with raktamokshana (bloodletting) is advised [Charaka Samhita, Chikitsasthana 7.39-49; Charaka Samhita, Chikitsasthana 7.58-64].\n\n5. Specific preparations like khandiraghr̥ta, nimbaghr̥ta, and paṭōlaghr̥ta are recommended for rakta and pitta pradhana kushtha [Charaka Samhita, Chikitsasthana 7.135-143].\n\nIn summary, the treatment for conditions like eczema in Ayurveda involves a combination of dietary adjustments, herbal applications, and specific therapeutic procedures based on the dosha involved.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Chikitsasthana 7.58-64",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 7 — Vidhi Vimarsha, applied inferences: Current clinical management of skin diseases › Principal treatment modalities; Current clinical management of skin diseases › Principal drugs",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 7 — Tattva Vimarsha, fundamental principles",
+    "Charaka Samhita, Chikitsasthana 7.128-135",
+    "Charaka Samhita, Chikitsasthana 7.120-127",
+    "Charaka Samhita, Chikitsasthana 7.82-90",
+    "Charaka Samhita, Chikitsasthana 7.135-143",
+    "Charaka Samhita, Chikitsasthana 7.39-49"
+   ],
+   "citations": [
+    "Charaka Samhita, Chikitsasthana 7.58-64",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 7 — Vidhi Vimarsha, applied inferences: Current clinical management of skin diseases › Principal treatment modalities; Current clinical management of skin diseases › Principal drugs",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 7 — Tattva Vimarsha, fundamental principles",
+    "Charaka Samhita, Chikitsasthana 7.128-135",
+    "Charaka Samhita, Chikitsasthana 7.135-143",
+    "Charaka Samhita, Chikitsasthana 7.39-49"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 6193
+  },
+  {
+   "question": "how does season affect digestion",
+   "answer": "The passages indicate that seasonal changes significantly affect digestion and overall health. \n\n1. **Digestive Power Variation**: The agni (digestive power) of individuals is reported to be strong during winter (hemanta and shishira ritu) and weakest during summer (grishma) and rainy seasons (varsha) [CarakaSamhitaOnline commentary, Sutrasthana 6 — Vidhi Vimarsha, applied inferences: Effect of seasonal changes on health].\n\n2. **Seasonal Characteristics**: In the winter seasons (hemanta and shishira), the digestive power can become strong enough to handle heavy and excess food. However, if adequate food is not available, this increased agni may consume the body's intrinsic fluids [Charaka Samhita, Sutrasthana 6.9-13]. \n\n3. **Food Recommendations**: During hemanta, it is advised to consume unctuous, sour, and salty foods, as well as fatty meats, to support digestion [Charaka Samhita, Sutrasthana 6.9-13]. Conversely, in the spring (vasanta), one should avoid heavy, sour, unctuous, and sweet foods, as these can disturb digestive power [Charaka Samhita, Sutrasthana 6.19-26].\n\n4. **Physiological Changes**: The text notes that seasonal changes lead to variations in the dosha, bala (strength), and agni, which are influenced by atmospheric conditions [CarakaSamhitaOnline commentary, Sutrasthana 6 — Introduction]. \n\n5. **Seasonal Adaptation**: The concept of ritucharya (seasonal regimen) emphasizes the need to adjust diet and lifestyle according to seasonal changes to maintain health and prevent diseases [CarakaSamhitaOnline commentary, Sutrasthana 6 — Introduction].\n\nOverall, the passages highlight that digestion is strongest in winter and weakest in summer and rainy seasons, with specific dietary recommendations for each season to support digestive health.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 6 — Vidhi Vimarsha, applied inferences: Effect of seasonal changes on health",
+    "CarakaSamhitaOnline commentary, Sutrasthana 6 — Vidhi Vimarsha, applied inferences: Effect of seasonal changes on health",
+    "Charaka Samhita, Sutrasthana 6.6-8",
+    "CarakaSamhitaOnline commentary, Sutrasthana 6 — Introduction",
+    "CarakaSamhitaOnline commentary, Sutrasthana 6 — Tattva Vimarsha, fundamental principles",
+    "Charaka Samhita, Sutrasthana 6.9-13",
+    "CarakaSamhitaOnline commentary, Sutrasthana 6 — Vidhi Vimarsha, applied inferences: Common diseases due to non-observance of ritucharya",
+    "Charaka Samhita, Sutrasthana 6.19-26"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 6 — Vidhi Vimarsha, applied inferences: Effect of seasonal changes on health",
+    "CarakaSamhitaOnline commentary, Sutrasthana 6 — Vidhi Vimarsha, applied inferences: Effect of seasonal changes on health",
+    "CarakaSamhitaOnline commentary, Sutrasthana 6 — Introduction",
+    "CarakaSamhitaOnline commentary, Sutrasthana 6 — Tattva Vimarsha, fundamental principles",
+    "Charaka Samhita, Sutrasthana 6.9-13",
+    "CarakaSamhitaOnline commentary, Sutrasthana 6 — Vidhi Vimarsha, applied inferences: Common diseases due to non-observance of ritucharya",
+    "Charaka Samhita, Sutrasthana 6.19-26"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 4892
+  },
+  {
+   "question": "what causes excessive sweating",
+   "answer": "The passages I found do not cover the specific causes of excessive sweating. However, they do mention some conditions and factors that can lead to increased sweating:\n\n1. **Kleda Vitiation**: Increased sweating (swedavrddhi) can occur when kleda, a body component related to moisture, is vitiated. This disruption affects the balance of bodily fluids and can lead to symptoms such as excessive sweating, weakness, and polyuria [CarakaSamhitaOnline commentary, Nidanasthana 4 — Vidhi Vimarsha, applied inferences: Various dushyas involved in the pathogenesis › Kleda].\n\n2. **Diabetes Mellitus**: In patients with diabetes mellitus, increased levels of catecholamines can cause excessive sweating, which may lead to the loss of electrolytes through the skin [CarakaSamhitaOnline commentary, Nidanasthana 4 — Vidhi Vimarsha, applied inferences: Various dushyas involved in the pathogenesis › Kleda].\n\n3. **Heat Intolerance**: Individuals with exercise intolerance may experience abnormal sweating patterns due to autonomic dysfunction, which includes symptoms like heat intolerance and unusual sweating [CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana].\n\n4. **Environmental Factors**: Acclimatization to hot environments can lead to adaptations that increase sweating capacity, such as greater sweat gland activity and enhanced evaporative cooling [CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana].\n\nThese passages suggest that excessive sweating can be influenced by physiological imbalances, specific health conditions, and environmental adaptations.",
+   "route": "hybrid",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 22 — Vidhi Vimarsha, applied inferences: Etio-pathological factors in thirst › Psychogenic Polydipsia; Etio-pathological factors in thirst › Brain Disorders Resulting in Central Diabetes Insipidus; Etio-pathological factors in thirst › Impaired Kidney Function Resulting in Nephrogenic Diabetes Insipidus; Etio-pathological factors in thirst › Heart Disorders; Etio-pathological factors in thirst › Hormonal Disorders",
+    "CarakaSamhitaOnline commentary, Nidanasthana 4 — Vidhi Vimarsha, applied inferences: Various dushyas involved in the pathogenesis › Kleda",
+    "Charaka Samhita, Sutrasthana 14.14-24",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 22 — Vidhi Vimarsha, applied inferences: Etiopathogenesis of trishna; General pathogenesis; Etio-pathological factors in thirst; Etio-pathological factors in thirst › 1. Dehydration due to:; Etio-pathological factors in thirst › 2. Other causes of dry mouth",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Tattva Vimarsha, fundamental principles"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "CarakaSamhitaOnline commentary, Nidanasthana 4 — Vidhi Vimarsha, applied inferences: Various dushyas involved in the pathogenesis › Kleda",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Clinical administration of swedana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Tattva Vimarsha, fundamental principles"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "Increased levels of catecholamines can cause excessive sweating in diabetes mellitus."
+   ],
+   "clean": false,
+   "latency_ms": 4434
+  },
+  {
+   "question": "best time to apply oil on hair",
+   "answer": "The passages I found do not cover the specific best time to apply oil on hair. They discuss the administration of medicines and therapies in relation to dosha, time of day, season, and the condition of the patient, but do not provide explicit guidance on the timing for applying oil to hair. \n\nFor example, it is mentioned that the time of administration of medicine depends on various factors including the time of day and the condition of the patient [Charaka Samhita, Chikitsasthana 30.294-297]. However, there is no direct reference to hair oil application timing in the provided passages.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 13 — Vidhi Vimarsha, applied inferences: Proper season and time for sneha consumption; Anupana (after consumption)",
+    "Charaka Samhita, Chikitsasthana 30.294-297",
+    "Charaka Samhita, Chikitsasthana 3.258-259",
+    "Charaka Samhita, Chikitsasthana 30.308-312",
+    "CarakaSamhitaOnline commentary, Vimanasthana 8 — Tattva Vimarsha, fundamental principles",
+    "Charaka Samhita, Chikitsasthana 28.157-166",
+    "Charaka Samhita, Sharirasthana 1.110-115",
+    "Charaka Samhita, Vimanasthana 8.128-131"
+   ],
+   "citations": [
+    "Charaka Samhita, Chikitsasthana 30.294-297"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 2268
+  },
+  {
+   "question": "how to care for the elderly in ayurveda",
+   "answer": "The passages I found do not cover specific methods for caring for the elderly in Ayurveda. However, they do discuss concepts related to longevity, health, and the qualities of individuals who may benefit from Rasayana therapy, which can be relevant for the elderly.\n\n1. **Rasayana Therapy**: The text mentions that Rasayana therapy is beneficial for those who are wise, self-controlled, and disease-free. It emphasizes the importance of a proper regimen and the qualities of the individual undergoing treatment, such as being truthful, calm, and engaged in spiritual practices. This therapy is said to promote longevity and alleviate diseases, which could be beneficial for elderly individuals [Charaka Samhita, Chikitsasthana 1.4.27-35].\n\n2. **Dietary Recommendations**: Specific preparations, such as ghee cooked with various herbs and fruits, are mentioned as beneficial for promoting health and longevity. These preparations are said to enhance cognitive abilities, alleviate diseases, and promote overall well-being, which may be particularly relevant for elderly individuals [Charaka Samhita, Chikitsasthana 1.2.4-6; Charaka Samhita, Chikitsasthana 1.4.4-5].\n\n3. **Compassionate Care**: The role of the physician (vaidya) is highlighted, emphasizing compassion and a genuine connection with patients. This approach is crucial for all patients, including the elderly, as it can lead to better health outcomes [CarakaSamhitaOnline commentary, Sutrasthana 9 — Vidhi Vimarsha, applied inferences].\n\n4. **Holistic Approach**: The passages suggest that a holistic approach, including spiritual and ethical considerations, is essential in Ayurveda. This includes the physician treating patients with care and respect, which is important for the elderly who may require more attention and understanding [Charaka Samhita, Chikitsasthana 1.4.52-64].\n\nIn summary, while the passages do not provide explicit guidelines for caring for the elderly, they emphasize the importance of Rasayana therapy, dietary practices, compassionate care, and a holistic approach to health, all of which can be relevant in the context of elderly care.",
+   "route": "hybrid",
+   "passages": [
+    "Charaka Samhita, Chikitsasthana 1.4.27-35",
+    "CarakaSamhitaOnline commentary, Sutrasthana 9 — Vidhi Vimarsha, applied inferences: Good clinical practice",
+    "Charaka Samhita, Chikitsasthana 1.2.4-6",
+    "Charaka Samhita, Chikitsasthana 1.3.24-31",
+    "Charaka Samhita, Chikitsasthana 1.4.52-64",
+    "Charaka Samhita, Chikitsasthana 1.4.39-51",
+    "Charaka Samhita, Chikitsasthana 1.4.1-3",
+    "Charaka Samhita, Chikitsasthana 1.4.4-5"
+   ],
+   "citations": [
+    "Charaka Samhita, Chikitsasthana 1.4.27-35",
+    "CarakaSamhitaOnline commentary, Sutrasthana 9 — Vidhi Vimarsha, applied inferences: Good clinical practice",
+    "Charaka Samhita, Chikitsasthana 1.2.4-6",
+    "Charaka Samhita, Chikitsasthana 1.4.52-64",
+    "Charaka Samhita, Chikitsasthana 1.4.4-5"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "Rasayana therapy is beneficial for those who are wise, self-controlled, and disease-free.",
+    "These preparations are said to enhance cognitive abilities, alleviate diseases, and promote overall well-being.",
+    "This approach is crucial for all patients, including the elderly, as it can lead to better health outcomes.",
+    "This includes the physician treating patients with care and respect."
+   ],
+   "clean": false,
+   "latency_ms": 5126
+  },
+  {
+   "question": "what is shirodhara used for",
+   "answer": "Shirodhara is not explicitly mentioned in the provided passages, but shirovirechana, a related therapy, is described. Shirovirechana is indicated for various conditions affecting the head and neck, including stiffness of the head (shirostambha), stiffness of teeth (dantastambha), torticollis (manyaastambha), and several other disorders such as facial paralysis (ardita) and diseases of the eyes (akshi-roga) [Charaka Samhita, Siddhisthana 2.22].\n\nThe passages I found do not cover the specific uses of shirodhara.",
+   "route": "hybrid",
+   "passages": [
+    "Charaka Samhita, Siddhisthana 2.22",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Pizhicchil › Complications; Pizhicchil › Indications; Dhanyamla dhara; Dhanyamla dhara › Materials required; Dhanyamla dhara › Preparation of patient; Dhanyamla dhara › Procedure; Dhanyamla dhara › Indications; Dhanyamla dhara › Practical tips",
+    "Charaka Samhita, Chikitsasthana 3.254-257",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Shashtika pinda sweda (sudation using bolus made of shashtika rice) › Indications; Shashtika pinda sweda (sudation using bolus made of shashtika rice) › Special care; Ksheera dhuma (fomentation by steam of medicated milk)",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 26 — Vidhi Vimarsha, applied inferences: Understanding concept of udavarta › Causes, prevalence, clinical features and management of diseases of heart › Treatment",
+    "Charaka Samhita, Chikitsasthana 28.142-147",
+    "Charaka Samhita, Siddhisthana 9.70-78",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Ksheera dhuma (fomentation by steam of medicated milk) › Materials required; Ksheera dhuma (fomentation by steam of medicated milk) › Preparation of medicine; Ksheera dhuma (fomentation by steam of medicated milk) › Preparation of the patient"
+   ],
+   "citations": [
+    "Charaka Samhita, Siddhisthana 2.22"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 2638
+  },
+  {
+   "question": "diet after recovering from fever",
+   "answer": "After recovering from fever (jwara), a person should follow specific dietary guidelines and avoid certain activities to ensure proper recovery.\n\n1. **Dietary Restrictions**: The individual should avoid foods and drinks that are heavy (guru), cause burning sensation (vidahi), unwholesome (asatmya), and mutually contradictory (viruddha) [Charaka Samhita, Chikitsasthana 3.330-332]. \n\n2. **Light Diet**: Initially, after six days of fever, the patient should be given a light diet, which may include vegetable soups (yusha) and meat soups (rasa) from animals inhabiting arid regions. Amla (sour) things may be added to these soups, depending on the patient's condition [Charaka Samhita, Chikitsasthana 3.160-167].\n\n3. **Avoiding Certain Activities**: The person who has recovered from fever should avoid excessive exercise, sexual intercourse, baths, and brisk walking until they regain strength [Charaka Samhita, Chikitsasthana 3.330-332].\n\n4. **Gradual Reintroduction of Foods**: After the initial recovery phase, if there is less aggravation of kapha dosha and excess aggravation of vata and pitta dosha, ghee may be introduced as it is considered beneficial for the patient [Charaka Samhita, Chikitsasthana 3.160-167].\n\n5. **Importance of Proper Regimen**: If the individual does not adhere to these dietary and activity restrictions, there is a risk of the fever reappearing, especially if the doshas have not been properly eliminated [Charaka Samhita, Chikitsasthana 3.333-343].\n\nIn summary, after recovering from fever, it is crucial to follow a light diet, avoid heavy and irritating foods, and refrain from strenuous activities to promote complete recovery.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Chikitsasthana 3.330-332",
+    "Charaka Samhita, Chikitsasthana 3.160-167",
+    "Charaka Samhita, Chikitsasthana 3.112-142",
+    "Charaka Samhita, Chikitsasthana 3.333-343",
+    "Charaka Samhita, Chikitsasthana 3.172-196 (part 2 of 3)",
+    "Charaka Samhita, Chikitsasthana 3.273-309 (part 3 of 4)",
+    "Charaka Samhita, Chikitsasthana 3.324-329",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 3 — Tattva Vimarsha, fundamental principles"
+   ],
+   "citations": [
+    "Charaka Samhita, Chikitsasthana 3.330-332",
+    "Charaka Samhita, Chikitsasthana 3.160-167",
+    "Charaka Samhita, Chikitsasthana 3.333-343"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 4979
+  },
+  {
+   "question": "how to use ginger for health",
+   "answer": "The passages I found do not cover specific instructions on how to use ginger for health. However, they do mention several properties and uses of ginger (sunthi) in various contexts.\n\n1. Ginger is described as having katu rasa (pungent taste), madhura vipaka (sweet post-digestive effect), and ushna veerya (hot potency) [CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: Herbs used in management of santarpanajanya diseases].\n\n2. It is noted that ginger has antioxidant effects and may protect against oxidative stress [CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: Herbs used in management of santarpanajanya diseases].\n\n3. Ginger is included in various formulations for digestive issues, such as in the preparation of powders and decoctions that are said to alleviate conditions like indigestion and abdominal pain [Charaka Samhita, Chikitsasthana 11.85-90; Charaka Samhita, Chikitsasthana 26.22-25].\n\n4. It is also mentioned in the context of promoting strength and digestive power when combined with other ingredients [Charaka Samhita, Chikitsasthana 14.110-118].\n\n5. Additionally, ginger is used in medicated ghee preparations that are beneficial for various ailments, including digestive disorders and respiratory issues [Charaka Samhita, Chikitsasthana 18.123-129].\n\nOverall, while the passages highlight the beneficial properties and uses of ginger, they do not provide specific instructions on how to use it for health.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: Herbs used in management of santarpanajanya diseases",
+    "Charaka Samhita, Chikitsasthana 11.91-94",
+    "Charaka Samhita, Chikitsasthana 26.22-25",
+    "Charaka Samhita, Chikitsasthana 15.103-111",
+    "Charaka Samhita, Chikitsasthana 11.85-90",
+    "Charaka Samhita, Chikitsasthana 14.110-118",
+    "Charaka Samhita, Chikitsasthana 13.142-148",
+    "Charaka Samhita, Chikitsasthana 18.123-129"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: Herbs used in management of santarpanajanya diseases",
+    "Charaka Samhita, Chikitsasthana 26.22-25",
+    "Charaka Samhita, Chikitsasthana 11.85-90",
+    "Charaka Samhita, Chikitsasthana 14.110-118",
+    "Charaka Samhita, Chikitsasthana 18.123-129"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "Ginger is included in various formulations for digestive issues.",
+    "It is also mentioned in the context of promoting strength and digestive power."
+   ],
+   "clean": false,
+   "latency_ms": 4518
+  },
+  {
+   "question": "ayurvedic oil for dry skin",
+   "answer": "The passages I found do not cover this.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sharirasthana 7 — Vidhi Vimarsha, applied inferences: Special significance of skin in Ayurveda",
+    "CarakaSamhitaOnline commentary, Sharirasthana 7 — Vidhi Vimarsha, applied inferences: Special significance of skin in Ayurveda",
+    "CarakaSamhitaOnline commentary, Sharirasthana 7 — Vidhi Vimarsha, applied inferences: Special significance of skin in Ayurveda",
+    "Charaka Samhita, Chikitsasthana 7.1-10",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 7 — Introduction",
+    "CarakaSamhitaOnline commentary, Nidanasthana 5 — Vidhi Vimarsha, applied inferences: Research works on kushtha",
+    "CarakaSamhitaOnline commentary, Sutrasthana 20 — Vidhi Vimarsha, applied inferences: Specific disorders of Pitta dosha",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 13 — Vidhi Vimarsha, applied inferences: Etiopathogenesis"
+   ],
+   "citations": [],
+   "cited_anything": false,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 1588
+  },
+  {
+   "question": "how long should I wait between two meals",
+   "answer": "The passages I found do not cover this.",
+   "route": "hybrid",
+   "passages": [
+    "Charaka Samhita, Chikitsasthana 30.298-302",
+    "Charaka Samhita, Chikitsasthana 15.235-243",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Stimulation of digestion; Concept of ama › Treatment of abdominal pain due to ama; Concept of ama › Cauterization ( Agni karma); Concept of ama › Clinical assessment of complete digestion; Concept of ama › Prevention of ama formation",
+    "Charaka Samhita, Vimanasthana 2.6",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Proper quantity of food › Physiological mechanism of satiation and proper quantity of food (sauhitya matra) › 2. Gastric mechanism of satiation",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Effects of deficient or inadequate quantity of food",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Proper quantity of food › Physiological mechanism of satiation and proper quantity of food (sauhitya matra) › 2. Gastric mechanism of satiation",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Proper quantity of food › Physiological mechanism of satiation and proper quantity of food (sauhitya matra) › 3. Signaling pathways involved in the mechanism of satiation"
+   ],
+   "citations": [],
+   "cited_anything": false,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 1852
+  },
+  {
+   "question": "how to treat scalp infection naturally",
+   "answer": "To treat a scalp infection, the Charaka Samhita suggests several natural remedies and therapies:\n\n1. **Application of Oil and Fomentation**: The text recommends applying oil and fomentation on the head. This is followed by nasal evacuation therapy using seeds of apamarga and other methods to help manage the condition [Charaka Samhita, Vimanasthana 7.20-22].\n\n2. **Medicated Food Preparations**: It describes preparing medicated food, such as cakes made from the whole plant of mulakaparni mixed with red rice flour, and administering sour vinegar or diluted buttermilk mixed with a group of five drugs (pippalyadi) [Charaka Samhita, Vimanasthana 7.20-22].\n\n3. **Fomentation and Smoking**: Fomentation therapy, smoking, and insufflation of powders into the nostrils are also mentioned as treatments for head diseases, along with the use of kapha-alleviating pastes and diets [Charaka Samhita, Chikitsasthana 26.180-186].\n\n4. **Use of Specific Oils**: The preparation of medicated oils, such as prapaundarikadya taila, is suggested for treating diseases of the head. This oil is made from various herbs and is administered through nasal therapy [Charaka Samhita, Chikitsasthana 26.252-282].\n\n5. **Application of Pastes**: The application of pastes made from various herbs and oils is indicated for conditions like kuṣṭha, which may also relate to scalp infections. Ingredients such as nimba, khadira, and others are used in these preparations [Charaka Samhita, Chikitsasthana 7.120-127; 7.48-59; 8.111-119].\n\nThese passages provide a range of natural treatments for scalp infections, focusing on topical applications, dietary changes, and specific herbal preparations.",
+   "route": "hybrid",
+   "passages": [
+    "Charaka Samhita, Vimanasthana 7.20-22",
+    "Charaka Samhita, Chikitsasthana 26.180-186",
+    "Charaka Samhita, Chikitsasthana 7.120-127",
+    "Charaka Samhita, Chikitsasthana 7.58-64",
+    "Charaka Samhita, Chikitsasthana 7.152-161",
+    "Charaka Samhita, Chikitsasthana 7.48-59",
+    "Charaka Samhita, Chikitsasthana 26.252-282 (part 5 of 5)",
+    "Charaka Samhita, Chikitsasthana 7.111-119"
+   ],
+   "citations": [
+    "Charaka Samhita, Vimanasthana 7.20-22",
+    "Charaka Samhita, Chikitsasthana 26.180-186",
+    "Charaka Samhita, Chikitsasthana 7.120-127"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 4542
+  },
+  {
+   "question": "what causes water retention",
+   "answer": "The passages I found do not cover the specific causes of water retention.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Sutrasthana 27.204-216",
+    "Charaka Samhita, Sutrasthana 27.196-204",
+    "CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: Herbs used in management of santarpanajanya diseases",
+    "CarakaSamhitaOnline commentary, Sutrasthana 25 — Vidhi Vimarsha, applied inferences: Agrya sangraha: A ready to use index in healthcare; Classification of Agrya Dravya",
+    "CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: I. Properties of Santarpanakarak food articles",
+    "CarakaSamhitaOnline commentary, Siddhisthana 10 — Vidhi Vimarsha, applied inferences",
+    "Charaka Samhita, Sutrasthana 25.40 (part 4 of 7)",
+    "Charaka Samhita, Sutrasthana 17.81-86"
+   ],
+   "citations": [],
+   "cited_anything": false,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 1475
+  },
+  {
+   "question": "ayurvedic massage after childbirth",
+   "answer": "The passages I found do not cover specific details about Ayurvedic massage after childbirth. However, they do mention the importance of care and treatment for women in the postpartum phase. \n\nAccording to the commentary, during the postpartum phase, a physician should administer vatahara, deepana, and brimhana upakrama to help restore the woman's body tissues and digestive capacity. This is crucial as all dhatus of the mother are at a low ebb during labor, leading to vata prakopa and agnimandya. The measures prescribed are aimed at helping the woman transition smoothly from the effects of labor into a state of normalcy and good health, which includes easing fatigue and promoting uterine involution [CarakaSamhitaOnline commentary, Sharirasthana 8 — Vidhi Vimarsha, applied inferences: Prescribed post-partum measures for women].\n\nAdditionally, therapeutic massage (Abhyanga) is noted to provide benefits such as reduction of pain, increased relaxation, emotional well-being, and better sleep. It has been shown to improve pain scores and reduce the need for pain medication in various patient populations, including those in obstetrics [CarakaSamhitaOnline commentary, Sutrasthana 5 — Vidhi Vimarsha, applied inferences: Abhyanga (therapeutic massage)].\n\nWhile the passages do not provide explicit instructions for Ayurvedic massage specifically after childbirth, they highlight the significance of care and therapeutic practices during the postpartum period.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sharirasthana 8 — Vidhi Vimarsha, applied inferences: Prescribed post-partum measures for women",
+    "CarakaSamhitaOnline commentary, Sutrasthana 5 — Vidhi Vimarsha, applied inferences: Pratimarsha nasya (daily nasal errhine); Abhyanga (therapeutic massage)",
+    "CarakaSamhitaOnline commentary, Sutrasthana 5 — Vidhi Vimarsha, applied inferences: Abhyanga (therapeutic massage) › Foot massage; Abhyanga (therapeutic massage) › Powder massage (Udvartana)",
+    "CarakaSamhitaOnline commentary, Sharirasthana 8 — Vidhi Vimarsha, applied inferences: Precaution for the treatment of disorders in pregnant females",
+    "CarakaSamhitaOnline commentary, Sutrasthana 5 — Vidhi Vimarsha, applied inferences: Abhyanga (therapeutic massage) › Head massage",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Pizhicchil › Complications; Pizhicchil › Indications; Dhanyamla dhara; Dhanyamla dhara › Materials required; Dhanyamla dhara › Preparation of patient; Dhanyamla dhara › Procedure; Dhanyamla dhara › Indications; Dhanyamla dhara › Practical tips",
+    "CarakaSamhitaOnline commentary, Sharirasthana 8 — Vidhi Vimarsha, applied inferences: Naming Ceremony",
+    "Charaka Samhita, Chikitsasthana 13.149-161 (part 1 of 2)"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Sharirasthana 8 — Vidhi Vimarsha, applied inferences: Prescribed post-partum measures for women",
+    "CarakaSamhitaOnline commentary, Sutrasthana 5 — Vidhi Vimarsha, applied inferences: Pratimarsha nasya (daily nasal errhine); Abhyanga (therapeutic massage)",
+    "CarakaSamhitaOnline commentary, Sutrasthana 5 — Vidhi Vimarsha, applied inferences: Abhyanga (therapeutic massage) › Foot massage; Abhyanga (therapeutic massage) › Powder massage (Udvartana)",
+    "CarakaSamhitaOnline commentary, Sharirasthana 8 — Vidhi Vimarsha, applied inferences: Precaution for the treatment of disorders in pregnant females",
+    "CarakaSamhitaOnline commentary, Sutrasthana 5 — Vidhi Vimarsha, applied inferences: Abhyanga (therapeutic massage) › Head massage",
+    "CarakaSamhitaOnline commentary, Sharirasthana 8 — Vidhi Vimarsha, applied inferences: Naming Ceremony"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "They do mention the importance of care and treatment for women in the postpartum phase.",
+    "Therapeutic massage (Abhyanga) is noted to provide benefits such as reduction of pain."
+   ],
+   "clean": false,
+   "latency_ms": 3809
+  },
+  {
+   "question": "which dosha causes joint pain",
+   "answer": "Joint pain is primarily caused by the vitiation of vata dosha. When vitiated vata is located in the joints, it leads to symptoms such as a palpatory feeling of air in the joints (crepitus), swelling, and painful flexion and extension [Charaka Samhita, Chikitsasthana 28.37-42]. Additionally, pain in the joints can also result from the vitiation of majja dhatu, which is associated with joint pain, giddiness, and other symptoms [Charaka Samhita, Sutrasthana 28.16-21]. \n\nFurthermore, the condition known as sandhigata vata, or osteoarthritis, involves the depletion of periarticular and articular tissue due to vitiated vata, leading to crepitus and painful movements in the joints [CarakaSamhitaOnline commentary, Chikitsasthana 28 — Vidhi Vimarsha, applied inferences: Pathogenesis of various conditions]. \n\nIn summary, vata dosha is the primary cause of joint pain, with specific conditions like sandhigata vata further illustrating this relationship.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Chikitsasthana 28.25-30",
+    "Charaka Samhita, Sutrasthana 28.16-21",
+    "Charaka Samhita, Chikitsasthana 28.31-36",
+    "Charaka Samhita, Chikitsasthana 28.37-42",
+    "Charaka Samhita, Sutrasthana 20.5-8",
+    "Charaka Samhita, Chikitsasthana 28.12-24",
+    "Charaka Samhita, Chikitsasthana 28.228-235",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 28 — Vidhi Vimarsha, applied inferences: Pathogenesis of various conditions"
+   ],
+   "citations": [
+    "Charaka Samhita, Sutrasthana 28.16-21",
+    "Charaka Samhita, Chikitsasthana 28.37-42",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 28 — Vidhi Vimarsha, applied inferences: Pathogenesis of various conditions"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 3176
+  },
+  {
+   "question": "ayurvedic remedy for excessive thinking",
+   "answer": "The passages I found do not cover a specific Ayurvedic remedy for excessive thinking. However, they do provide insights into approaches that may help manage mental disturbances, which could be relevant.\n\n1. **Psychotherapy and Individualized Treatment**: The Charaka Samhita emphasizes the importance of individualized therapy for mental health issues, suggesting that treatment should consider a person's unique constitution and life circumstances. This includes techniques like reassurance, guidance, and changing thought processes [CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya].\n\n2. **Diet and Lifestyle**: The text mentions that improper dietary habits can lead to disturbances in the mind and intellect. It suggests that a balanced diet and specific foods that promote intellect, such as brahmi and shankhapushpi, may be beneficial [Charaka Samhita, Chikitsasthana 10.57-64].\n\n3. **Mind Control Techniques**: The concept of Sattvavajaya, or mind control therapy, is highlighted as a method to restrain the mind from unwholesome objects. Techniques such as meditation, knowledge acquisition, and self-realization are recommended to improve mental health [CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya].\n\n4. **Yoga Practices**: Practices such as pranayama, pratyahara, dharana, and dhyana are mentioned as beneficial for calming the mind and improving concentration [CarakaSamhitaOnline commentary, Sharirasthana 1 — Vidhi Vimarsha, applied inferences: Objects of Mind › Disturbance of intellectual functioning by Prajnaparadha].\n\nIn summary, while there is no direct remedy for excessive thinking, the passages suggest a combination of individualized psychotherapy, dietary adjustments, mind control techniques, and yoga practices as potential approaches to manage mental disturbances.",
+   "route": "hybrid",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya",
+    "Charaka Samhita, Chikitsasthana 10.57-64",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 9 — Vidhi Vimarsha, applied inferences: Pathya Apathya (Dietary Indications and contraindications) › Pathya; Pathya Apathya (Dietary Indications and contraindications) › Satvavajaya",
+    "CarakaSamhitaOnline commentary, Sharirasthana 1 — Vidhi Vimarsha, applied inferences: Objects of Mind › Disturbance of intellectual functioning by Prajnaparadha",
+    "CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya",
+    "CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya",
+    "CarakaSamhitaOnline commentary, Sutrasthana 8 — Vidhi Vimarsha, applied inferences: Impact of thought/behaviour/ conduct with immunity and health; Guidelines for sattvavajaya chikitsa and avoidance of pragyaparadha",
+    "CarakaSamhitaOnline commentary, Sharirasthana 1 — Vidhi Vimarsha, applied inferences: Objects of Mind › Disturbance of intellectual functioning by Prajnaparadha"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya",
+    "Charaka Samhita, Chikitsasthana 10.57-64",
+    "CarakaSamhitaOnline commentary, Sharirasthana 1 — Vidhi Vimarsha, applied inferences: Objects of Mind › Disturbance of intellectual functioning by Prajnaparadha",
+    "CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya",
+    "CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya",
+    "CarakaSamhitaOnline commentary, Sharirasthana 1 — Vidhi Vimarsha, applied inferences: Objects of Mind › Disturbance of intellectual functioning by Prajnaparadha"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "Diet and specific foods that promote intellect may be beneficial."
+   ],
+   "clean": false,
+   "latency_ms": 5665
+  },
+  {
+   "question": "what food is good for hair",
+   "answer": "The passages I found do not cover specific foods that are good for hair. They discuss the importance of a wholesome diet in general for health and nutrition but do not mention hair health specifically. \n\nFor example, food is described as a source of life and health, and a balanced diet is emphasized, consisting of various nutrients from different food categories, including cereals, pulses, clarified butter, fruits, and vegetables [CarakaSamhitaOnline commentary, Sutrasthana 27 — Introduction]. However, there are no direct references to foods that specifically benefit hair. \n\nAdditionally, the commentary mentions the importance of dietary guidelines and the effects of food on health but does not link these to hair health [CarakaSamhitaOnline commentary, Sutrasthana 27 — Vidhi Vimarsha, applied inferences: Six varieties of vegetables; Dietary guidelines; Common food]. \n\nThus, the passages do not provide specific information on food that is good for hair.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 27 — Introduction",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 2 — Vidhi Vimarsha, applied inferences: Role of diet in Vajikarana",
+    "CarakaSamhitaOnline commentary, Sutrasthana 27 — Vidhi Vimarsha, applied inferences: Six varieties of vegetables; Dietary guidelines; Common food",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 16 — Vidhi Vimarsha, applied inferences: Etiological factors observed in present era › Diet",
+    "CarakaSamhitaOnline commentary, Sutrasthana 5 — Vidhi Vimarsha, applied inferences: Bath ( snana); Important Cross references about diet and daily regimen ( Dinacharya)",
+    "CarakaSamhitaOnline commentary, Vimanasthana 1 — Tattva Vimarsha, fundamental principles: TABLE -2. Ahara Vidhi Vidhaana",
+    "Charaka Samhita, Sutrasthana 25.40 (part 5 of 7)",
+    "Charaka Samhita, Vimanasthana 1.23-24"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 27 — Introduction",
+    "CarakaSamhitaOnline commentary, Sutrasthana 27 — Vidhi Vimarsha, applied inferences: Six varieties of vegetables; Dietary guidelines; Common food"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "There are no direct references to foods that specifically benefit hair."
+   ],
+   "clean": false,
+   "latency_ms": 3659
+  },
+  {
+   "question": "how to maintain good habits for health",
+   "answer": "To maintain good habits for health, the Charaka Samhita provides several guidelines:\n\n1. **Gradual Transition from Unwholesome to Wholesome Practices**: An intelligent person should gradually wean themselves from unhealthy practices and adopt wholesome ones in a structured manner. This involves a step-by-step process over seven days, starting with giving up a quarter of the unwholesome practice and adopting a quarter of the wholesome practice, and continuing to increase the wholesome practices while decreasing the unwholesome ones until the transition is complete by the seventh day [Charaka Samhita, Sutrasthana 7.36-38].\n\n2. **Daily Regimen and Personal Care**: One should be vigilant in caring for their body, similar to how a competent administrator manages a city. This includes following a proper diet, maintaining personal hygiene, and engaging in daily practices such as oil application, bathing, and wearing clean clothes. These habits contribute to a happy and healthy life [Charaka Samhita, Sutrasthana 5.103-111].\n\n3. **Physical Exercise**: Engaging in physical exercise is important for maintaining health, as it promotes lightness, strength, and endurance. However, it should be done in moderation to avoid exhaustion and other negative effects. Signs of reaching the threshold of exercise should be monitored, and one should stop before feeling fatigued [Charaka Samhita, Sutrasthana 7.32-35].\n\n4. **Wholesome Diet and Timing**: Adopting a wholesome diet that aligns with one’s constitution and eating at appropriate times is crucial. This includes being content with food, avoiding heavy or irregular meals, and practicing self-restraint [Charaka Samhita, Sutrasthana 25.40].\n\n5. **Codes of Conduct**: Practicing good conduct, such as being respectful, maintaining cleanliness, and engaging in positive social interactions, also contributes to health. This includes worship, cleanliness, and being compassionate towards others [Charaka Samhita, Sutrasthana 8.18].\n\nThese practices collectively support the maintenance of good health habits as outlined in the Charaka Samhita.",
+   "route": "hybrid",
+   "passages": [
+    "Charaka Samhita, Sutrasthana 7.36-38",
+    "CarakaSamhitaOnline commentary, Sutrasthana 7 — Vidhi Vimarsha, applied inferences: Sequence to develop good habits and stop bad habits",
+    "Charaka Samhita, Sutrasthana 7.32-35",
+    "Charaka Samhita, Sutrasthana 5.103-111",
+    "CarakaSamhitaOnline commentary, Sutrasthana 5 — Vidhi Vimarsha, applied inferences: Diet and its quantity; Daily Regimen",
+    "Charaka Samhita, Sutrasthana 8.18",
+    "CarakaSamhitaOnline commentary, Sutrasthana 5 — Tattva Vimarsha, fundamental principles",
+    "Charaka Samhita, Sutrasthana 25.40 (part 5 of 7)"
+   ],
+   "citations": [
+    "Charaka Samhita, Sutrasthana 7.36-38",
+    "Charaka Samhita, Sutrasthana 7.32-35",
+    "Charaka Samhita, Sutrasthana 5.103-111",
+    "Charaka Samhita, Sutrasthana 8.18"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 7065
+  },
+  {
+   "question": "ayurvedic treatment for alcohol toxicity",
+   "answer": "The Charaka Samhita provides insights into the management of alcohol toxicity, referred to as \"madatyaya.\" \n\nOne approach to treat madatyaya involves creating a pleasant environment with beautiful gardens, good food and drinks, and engaging activities to pacify the mind and body. If these measures do not suffice, milk is recommended as a treatment. The text suggests that milk can help stabilize the individual after the withdrawal of liquor, especially when there is debility and a need to purify the metabolism of toxins. Once strength is regained, the use of milk should be discontinued, and liquor consumption can be gradually resumed in smaller quantities [Charaka Samhita, Chikitsasthana 24.189-198].\n\nAdditionally, the management of intoxication due to excess liquor consumption is detailed in the chapter \"Madatyaya chikitsa.\" It emphasizes the importance of understanding the effects of alcohol and the need for appropriate treatment methods [Charaka Samhita, Chikitsasthana 24.1-10]. \n\nThe commentary also notes that the state of moha (perplexity and delusion) can occur due to alcohol, similar to the effects of poison, and thus the treatment for madatyaya is placed alongside poison management [CarakaSamhitaOnline commentary, Chikitsasthana 24 — Introduction]. \n\nIn cases of severe intoxication, principles such as therapeutic purgation (virechana), fasting (upavasa), and bloodletting (rakta mokshana) may be applied to manage the condition effectively [CarakaSamhitaOnline commentary, Sutrasthana 24 — Vidhi Vimarsha, applied inferences: Principles of treatment; Intoxication (mada), Syncope (murchha) and Coma (sanyasa)].\n\nOverall, the treatment for alcohol toxicity in the Charaka Samhita emphasizes a combination of environmental factors, dietary adjustments, and specific therapeutic interventions.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Chikitsasthana 24.189-198",
+    "Charaka Samhita, Chikitsasthana 24.1-10",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 24 — Introduction",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 23 — Vidhi Vimarsha, applied inferences: Importance of protection of heart; Stage wise treatment of poisoning",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 20 — Vidhi Vimarsha, applied inferences: Current clinical practice for management of chhardi (referred from Chikitsa Pradeep page 25); Further researches",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 23 — Vidhi Vimarsha, applied inferences: Treatment modalities",
+    "CarakaSamhitaOnline commentary, Sutrasthana 13 — Vidhi Vimarsha, applied inferences: Indications of oleation › Sneha in chronic alcoholics; Indications of oleation › Sneha in excessive sex; Indications of oleation › Contraindications of Sneha",
+    "CarakaSamhitaOnline commentary, Sutrasthana 24 — Vidhi Vimarsha, applied inferences: Principles of treatment; Intoxication (mada), Syncope (murchha) and Coma (sanyasa)"
+   ],
+   "citations": [
+    "Charaka Samhita, Chikitsasthana 24.189-198",
+    "Charaka Samhita, Chikitsasthana 24.1-10",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 24 — Introduction",
+    "CarakaSamhitaOnline commentary, Sutrasthana 24 — Vidhi Vimarsha, applied inferences: Principles of treatment; Intoxication (mada), Syncope (murchha) and Coma (sanyasa)"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 6304
+  },
+  {
+   "question": "can diabetes be cured in ayurveda",
+   "answer": "The passages I found indicate that diabetes, particularly Type 1 diabetes, is considered incurable in Ayurveda due to its complex pathogenesis involving vitiation of all three doshas and depletion of dhatus. It is described as a syndrome that can lead to severe complications and requires lifelong insulin replacement [CarakaSamhitaOnline commentary, Sutrasthana 10 — Vidhi Vimarsha, applied inferences: Changes in prognosis with advanced medical care].\n\nHowever, there are mentions of herbs that may help manage diabetes by addressing certain prognostic factors. For instance, some herbs have shown effects on beta pancreatic cells to induce endogenous insulin production and can reduce blood glucose levels [CarakaSamhitaOnline commentary, Sutrasthana 10 — Vidhi Vimarsha, applied inferences: Changes in prognosis with advanced medical care]. Additionally, the management of prameha (a term often associated with diabetes) emphasizes dietary and lifestyle recommendations along with herbal preparations [CarakaSamhitaOnline commentary, Chikitsasthana 6 — Vidhi Vimarsha, applied inferences: Researches on effect of herbs on diabetes].\n\nThe text also notes that while Type 1 diabetes is difficult to treat, addressing prognostic factors early may prevent the disease from becoming incurable [CarakaSamhitaOnline commentary, Sutrasthana 10 — Vidhi Vimarsha, applied inferences: Changes in prognosis with advanced medical care]. Furthermore, the management of prameha can involve a combination of dietary changes, exercise, and specific Ayurvedic medicines, which may help control the condition to some extent [CarakaSamhitaOnline commentary, Chikitsasthana 6 — Vidhi Vimarsha, applied inferences: Contemporary management of prameha; Pacification Treatment].\n\nIn summary, while diabetes is generally viewed as incurable in Ayurveda, there are approaches to manage and potentially improve the condition through lifestyle changes and herbal treatments.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 10 — Vidhi Vimarsha, applied inferences: Changes in prognosis with advanced medical care",
+    "CarakaSamhitaOnline commentary, Sutrasthana 10 — Vidhi Vimarsha, applied inferences: Changes in prognosis with advanced medical care",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Vidhi Vimarsha, applied inferences: Researches on effect of herbs on diabetes › Enicostema littorale",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Vidhi Vimarsha, applied inferences: Researches on effect of herbs on diabetes; Researches on effect of herbs on diabetes › Curcuma neilgherrensis",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Vidhi Vimarsha, applied inferences: Researches on effect of herbs on diabetes › Gymnema Sylvester",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Vidhi Vimarsha, applied inferences: Contemporary management of prameha; Pacification Treatment",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Tattva Vimarsha, fundamental principles",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Vidhi Vimarsha, applied inferences: Researches on effect of herbs on diabetes › Enicostema littorale"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 10 — Vidhi Vimarsha, applied inferences: Changes in prognosis with advanced medical care",
+    "CarakaSamhitaOnline commentary, Sutrasthana 10 — Vidhi Vimarsha, applied inferences: Changes in prognosis with advanced medical care",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Vidhi Vimarsha, applied inferences: Researches on effect of herbs on diabetes › Enicostema littorale",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Vidhi Vimarsha, applied inferences: Researches on effect of herbs on diabetes; Researches on effect of herbs on diabetes › Curcuma neilgherrensis",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Vidhi Vimarsha, applied inferences: Researches on effect of herbs on diabetes › Gymnema Sylvester",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Vidhi Vimarsha, applied inferences: Contemporary management of prameha; Pacification Treatment",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Tattva Vimarsha, fundamental principles",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 6 — Vidhi Vimarsha, applied inferences: Researches on effect of herbs on diabetes › Enicostema littorale"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "Type 1 diabetes requires lifelong insulin replacement."
+   ],
+   "clean": false,
+   "latency_ms": 4553
+  },
+  {
+   "question": "how to reduce belly fat in ayurveda",
+   "answer": "To reduce belly fat in Ayurveda, the Charaka Samhita suggests a combination of dietary changes, herbal remedies, and lifestyle interventions.\n\n1. **Dietary Recommendations**: Foods and drinks that alleviate vata and reduce kapha and meda dhatu (fat) are recommended. A diet consisting of specific grains and legumes, such as prashatika, mudga, and kulattha, along with patola and amalaka, is considered effective for managing obesity [Charaka Samhita, Sutrasthana 21.21-28]. Additionally, honey water and alcoholic preparations may be taken as postprandial drinks to help reduce excessive fat and muscle tissues [Charaka Samhita, Sutrasthana 21.21-28].\n\n2. **Herbal Remedies**: Various herbs are suggested for weight loss, including guduchi, musta, triphala, and formulations containing vidanga, nagara, and devadaru. These herbs are noted for their properties that aid in fat reduction and metabolic health [Charaka Samhita, Sutrasthana 21.21-28; CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: Herbs used in management of santarpanajanya diseases].\n\n3. **Therapeutic Procedures**: The text mentions the use of therapeutic measures such as enema with sharp, ununctuous, and hot drugs, as well as therapeutic purgation (virechana) to help manage obesity [Charaka Samhita, Sutrasthana 21.21-28; Charaka Samhita, Chikitsasthana 13.142-148].\n\n4. **Lifestyle Changes**: Engaging in physical and mental exercises, as well as maintaining a vigilant lifestyle, is emphasized as beneficial for reducing obesity [Charaka Samhita, Sutrasthana 21.21-28]. The practice of yoga and regular physical activity is also highlighted as important for weight management and overall health [CarakaSamhitaOnline commentary, Sutrasthana 21 — Vidhi Vimarsha, applied inferences: Management of the Morbidly Obese].\n\nThese combined approaches—diet, herbs, therapeutic measures, and lifestyle changes—are integral to the Ayurvedic management of belly fat and obesity.",
+   "route": "hybrid",
+   "passages": [
+    "Charaka Samhita, Sutrasthana 21.21-28",
+    "CarakaSamhitaOnline commentary, Sutrasthana 21 — Vidhi Vimarsha, applied inferences: Management of the Morbidly Obese",
+    "CarakaSamhitaOnline commentary, Sutrasthana 21 — Introduction",
+    "CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: Herbs used in management of santarpanajanya diseases",
+    "CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: Herbs used in management of santarpanajanya diseases",
+    "Charaka Samhita, Chikitsasthana 13.142-148",
+    "CarakaSamhitaOnline commentary, Sutrasthana 21 — Vidhi Vimarsha, applied inferences: Management of the Morbidly Obese",
+    "CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: Herbs used in management of santarpanajanya diseases"
+   ],
+   "citations": [
+    "Charaka Samhita, Sutrasthana 21.21-28",
+    "CarakaSamhitaOnline commentary, Sutrasthana 21 — Vidhi Vimarsha, applied inferences: Management of the Morbidly Obese",
+    "CarakaSamhitaOnline commentary, Sutrasthana 21 — Introduction",
+    "CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: Herbs used in management of santarpanajanya diseases",
+    "CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: Herbs used in management of santarpanajanya diseases",
+    "Charaka Samhita, Chikitsasthana 13.142-148",
+    "CarakaSamhitaOnline commentary, Sutrasthana 21 — Vidhi Vimarsha, applied inferences: Management of the Morbidly Obese",
+    "CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: Herbs used in management of santarpanajanya diseases"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 5874
+  },
+  {
+   "question": "treatment for hair and scalp through nasya",
+   "answer": "The Charaka Samhita describes various treatments for hair and scalp through nasya (errhine therapy). \n\n1. **Medicated Oil for Nasya**: The text mentions a specific medicated oil made from a combination of herbs, including prapaundarikadya taila, which is beneficial for curing diseases of the head and is especially noted for its effectiveness against graying of hair. The administration involves pratimarsa nasya, where a minimum of two drops is put in each nostril [Charaka Samhita, Chikitsasthana 26.252-282].\n\n2. **Application of Pastes**: For tawny hair, a paste made from various ingredients, including milk and yastimadhu, is recommended. Additionally, a paste of sesame, amalaki, and other herbs is said to restore hair color and promote growth when applied to the head [Charaka Samhita, Chikitsasthana 26.252-282].\n\n3. **Types of Nasya**: The text categorizes nasya into five types, including unctuous errhines (navana) and expressed errhines (avapida). These therapies are tailored to the specific conditions of the patient, such as vataja head diseases, where tarpana (nourishing) nasya is particularly suitable [Charaka Samhita, Siddhisthana 9.89-97].\n\n4. **Preparation and Administration**: The preparation of anu taila for nasya involves boiling various herbs and mixing them with oil. The oil should be administered after oleation and sudation of the head, typically three times every alternate day for seven days [Charaka Samhita, Sutrasthana 5.41-77].\n\n5. **General Recommendations**: After nasya, it is advised to take measures that alleviate kapha, such as consuming wholesome food and residing in a warm environment [Charaka Samhita, Siddhisthana 9.98-110].\n\nThese passages collectively highlight the use of nasya as a therapeutic approach for hair and scalp health, emphasizing specific formulations and methods of administration.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Chikitsasthana 26.252-282 (part 5 of 5)",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 28 — Vidhi Vimarsha, applied inferences: Management of ardita (facial palsy)",
+    "Charaka Samhita, Siddhisthana 9.98-110",
+    "Charaka Samhita, Chikitsasthana 26.180-186",
+    "Charaka Samhita, Siddhisthana 9.89-97",
+    "Charaka Samhita, Sutrasthana 5.41-77 (part 3 of 4)",
+    "Charaka Samhita, Chikitsasthana 26.157-165",
+    "CarakaSamhitaOnline commentary, Siddhisthana 9 — Vidhi Vimarsha, applied inferences"
+   ],
+   "citations": [
+    "Charaka Samhita, Siddhisthana 9.98-110",
+    "Charaka Samhita, Siddhisthana 9.89-97"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 4842
+  },
+  {
+   "question": "how to treat a blocked nose",
+   "answer": "To treat a blocked nose, specifically in the context of conditions like dushtapratishyaya (persistent rhinitis) and pratinaha (nasal obstruction), the Charaka Samhita describes several factors and potential treatments.\n\n1. **Understanding the Condition**: A blocked nose can be associated with symptoms such as obstruction, injury, discharge, and dryness. It is often caused by the aggravation of vata and kapha doshas, which can lead to various forms of rhinitis and nasal obstruction [Charaka Samhita, Chikitsasthana 26.110-117].\n\n2. **Treatment Approaches**: \n   - **Nasya**: This is a treatment method mentioned for managing conditions like pratishyaya (rhinitis). It involves administering medicated oils or powders through the nasal passages [CarakaSamhitaOnline commentary, Chikitsasthana 26 — Vidhi Vimarsha, applied inferences].\n   - **Dhuma**: Medicated smoke is also indicated for alleviating symptoms associated with nasal obstruction and related cough [Charaka Samhita, Chikitsasthana 18.63-68].\n   - **Specific Medicines**: Various formulations are suggested, such as Samirapannaga rasa and Aarogya mishrana, which may be beneficial depending on the specific dosha involved [CarakaSamhitaOnline commentary, Chikitsasthana 4 — Vidhi Vimarsha, applied inferences].\n\n3. **Identifying Dosha Involvement**: The treatment may vary based on whether the condition is vata, pitta, or kapha dominant. For example, specific formulations are recommended for each type of dosha [CarakaSamhitaOnline commentary, Chikitsasthana 4 — Vidhi Vimarsha, applied inferences].\n\nIn summary, the treatment of a blocked nose involves understanding the underlying dosha imbalances and employing methods such as nasya and dhuma, along with specific herbal formulations tailored to the individual's condition.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Chikitsasthana 26.110-117",
+    "Charaka Samhita, Chikitsasthana 18.63-68",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 26 — Vidhi Vimarsha, applied inferences: Understanding concept of udavarta › Causes, prevalence, clinical features and management of diseases of heart › Treatment; Related Chapters",
+    "Charaka Samhita, Siddhisthana 12.29-34",
+    "Charaka Samhita, Siddhisthana 12.13-14 (part 1 of 3)",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 4 — Vidhi Vimarsha, applied inferences: Identification of Bleeding Disorders/Symptoms",
+    "CarakaSamhitaOnline commentary, Sutrasthana 17 — Vidhi Vimarsha, applied inferences: Indriya buddhi (centres of senses in the brain)",
+    "Charaka Samhita, Sutrasthana 20.11"
+   ],
+   "citations": [
+    "Charaka Samhita, Chikitsasthana 26.110-117",
+    "Charaka Samhita, Chikitsasthana 18.63-68",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 26 — Vidhi Vimarsha, applied inferences: Understanding concept of udavarta › Causes, prevalence, clinical features and management of diseases of heart › Treatment; Related Chapters",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 4 — Vidhi Vimarsha, applied inferences: Identification of Bleeding Disorders/Symptoms"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 5286
+  },
+  {
+   "question": "how to reduce kapha naturally",
+   "answer": "To reduce kapha naturally, the Charaka Samhita suggests several dietary and therapeutic approaches:\n\n1. **Dietary Choices**: Foods that are pungent, bitter, and astringent are recommended. A diet consisting of grains like barley, wheat, and legumes such as kulattha (Dolichos biflorus Linn) and mudga (Phaseolus mungo Linn) is beneficial. Additionally, honey and light, easily digestible foods should be included [Charaka Samhita, Sutrasthana 21.21-28; Charaka Samhita, Chikitsasthana 18.108-111; Charaka Samhita, Chikitsasthana 18.83-107].\n\n2. **Therapeutic Procedures**: Emesis (vomiting) is highlighted as an effective treatment for managing kapha. This can be achieved through various emetic preparations, including those mixed with milk or liquorice decoction [Charaka Samhita, Chikitsasthana 26.149-156; Charaka Samhita, Chikitsasthana 7.118-122]. \n\n3. **Physical Activity**: Engaging in physical exercises such as running, jumping, and swimming is advised to help alleviate kapha. Activities that promote sweating and increase metabolism are beneficial [Charaka Samhita, Sutrasthana 21.21-28; Charaka Samhita, Sutrasthana 18.51-56].\n\n4. **Use of Specific Herbs**: The use of herbs like garlic, trikatu (a combination of three pungent spices), and other pungent drugs is recommended to reduce kapha [Charaka Samhita, Chikitsasthana 26.149-156].\n\n5. **Avoidance of Kapha Aggravators**: It is important to avoid foods and activities that aggravate kapha, such as heavy, unctuous foods and excessive comfort [Charaka Samhita, Sutrasthana 21.21-28; Charaka Samhita, Sutrasthana 18.51-56].\n\nThese methods collectively aim to balance kapha dosha and promote overall health.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Sutrasthana 21.21-28",
+    "Charaka Samhita, Chikitsasthana 18.108-111",
+    "Charaka Samhita, Chikitsasthana 26.149-156",
+    "Charaka Samhita, Sutrasthana 18.51-56",
+    "Charaka Samhita, Vimanasthana 6.18-19",
+    "Charaka Samhita, Sutrasthana 20.19-25",
+    "Charaka Samhita, Chikitsasthana 8.118-122",
+    "Charaka Samhita, Chikitsasthana 18.83-107 (part 1 of 3)"
+   ],
+   "citations": [
+    "Charaka Samhita, Sutrasthana 21.21-28",
+    "Charaka Samhita, Chikitsasthana 18.108-111",
+    "Charaka Samhita, Chikitsasthana 26.149-156",
+    "Charaka Samhita, Sutrasthana 18.51-56"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 6370
+  },
+  {
+   "question": "when should solid food be started",
+   "answer": "The passages I found do not cover the specific timing for when solid food should be started for infants or children. They discuss dietary principles and the importance of digestion but do not provide explicit guidance on introducing solid food. \n\nFor example, the commentary mentions the importance of a mother's diet affecting breast milk and the need for balanced nutrition to avoid vitiating doshas, which can impact the newborn [CarakaSamhitaOnline commentary, Sharirasthana 8 — Vidhi Vimarsha, applied inferences: Examination of Newborn]. However, it does not specify when solid food should be introduced. \n\nThus, I cannot provide a direct answer to your question based on the provided passages.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Vimanasthana 1 — Tattva Vimarsha, fundamental principles: TABLE -2. Ahara Vidhi Vidhaana",
+    "Charaka Samhita, Chikitsasthana 15.235-243",
+    "CarakaSamhitaOnline commentary, Sharirasthana 8 — Vidhi Vimarsha, applied inferences: Examination of Newborn",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Concept of ama › Stimulation of digestion; Concept of ama › Treatment of abdominal pain due to ama; Concept of ama › Cauterization ( Agni karma); Concept of ama › Clinical assessment of complete digestion; Concept of ama › Prevention of ama formation",
+    "CarakaSamhitaOnline commentary, Vimanasthana 1 — Tattva Vimarsha, fundamental principles: TABLE -2. Ahara Vidhi Vidhaana",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 15 — Tattva Vimarsha, fundamental principles",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Proper quantity of food › Assessment of food ingestion capacity (ahara shakti); Proper quantity of food › Role of satiety and three parts of ingestion capacity",
+    "Charaka Samhita, Vimanasthana 1.23-24"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Sharirasthana 8 — Vidhi Vimarsha, applied inferences: Examination of Newborn"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 2752
+  },
+  {
+   "question": "ayurvedic oil massage for joint pain",
+   "answer": "The passages I found do not cover specific instructions for Ayurvedic oil massage for joint pain. However, they do provide some relevant information about the benefits of oil massage and specific oils that may be used.\n\n1. **Benefits of Oil Massage**: Regular oil massage (Abhyanga) is said to relieve vata disorders, enhance skin health, and improve overall strength and appearance. It is noted that a body accustomed to oil massage is less likely to suffer from injuries due to external trauma or physical exertion, and it promotes smoothness and plumpness of the body while slowing the aging process [Charaka Samhita, Sutrasthana 5.78-89].\n\n2. **Sesame Oil**: Sesame oil is highlighted as the best among oils due to its properties that pacify vata and kapha doshas. It is also beneficial for various conditions, including joint issues, as it provides strength and unctuousness to the body [CarakaSamhitaOnline commentary, Sutrasthana 13 — Vidhi Vimarsha, applied inferences: Sources of Sneha; Reasons for superiority of sesame oil].\n\n3. **Specific Conditions**: The text mentions that for conditions like vatarakta (a type of joint pain associated with vata), specific oils can be used for massage, along with other treatments like basti (enema) and nasya (nasal medication) [Charaka Samhita, Chikitsasthana 29.88-95]. \n\n4. **Joint Pain Symptoms**: The passages describe symptoms associated with joint pain, including severe pain, numbness, and discoloration, which are linked to the stagnation of vitiated blood and vata in the joints [Charaka Samhita, Chikitsasthana 29.12-18].\n\nIn summary, while the passages do not provide a direct method for oil massage specifically for joint pain, they emphasize the benefits of oil massage and the use of sesame oil, as well as the context of joint pain in Ayurvedic terms.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 5 — Vidhi Vimarsha, applied inferences: Pratimarsha nasya (daily nasal errhine); Abhyanga (therapeutic massage)",
+    "CarakaSamhitaOnline commentary, Sutrasthana 13 — Vidhi Vimarsha, applied inferences: Sources of Sneha; Reasons for superiority of sesame oil",
+    "Charaka Samhita, Sutrasthana 5.78-89",
+    "Charaka Samhita, Chikitsasthana 29.88-95",
+    "CarakaSamhitaOnline commentary, Sutrasthana 5 — Vidhi Vimarsha, applied inferences: Abhyanga (therapeutic massage) › Foot massage; Abhyanga (therapeutic massage) › Powder massage (Udvartana)",
+    "Charaka Samhita, Chikitsasthana 29.96-102",
+    "Charaka Samhita, Chikitsasthana 29.12-18",
+    "CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha, applied inferences: Pizhicchil › Complications; Pizhicchil › Indications; Dhanyamla dhara; Dhanyamla dhara › Materials required; Dhanyamla dhara › Preparation of patient; Dhanyamla dhara › Procedure; Dhanyamla dhara › Indications; Dhanyamla dhara › Practical tips"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 13 — Vidhi Vimarsha, applied inferences: Sources of Sneha; Reasons for superiority of sesame oil",
+    "Charaka Samhita, Sutrasthana 5.78-89",
+    "Charaka Samhita, Chikitsasthana 29.88-95",
+    "Charaka Samhita, Chikitsasthana 29.12-18"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "Regular oil massage is said to relieve vata disorders."
+   ],
+   "clean": false,
+   "latency_ms": 5038
+  },
+  {
+   "question": "ayurvedic treatment for anxiety",
+   "answer": "The passages I found do not cover specific Ayurvedic treatments for anxiety. However, they do discuss various therapeutic approaches for mental health issues, which may be relevant.\n\n1. **Individualized Treatment**: Each individual should be treated based on their unique constitution, life situations, and other factors. This emphasizes the need for personalized therapy in addressing psychological problems, including anxiety [CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya].\n\n2. **Psychological Techniques**: Several psychological supportive techniques are mentioned, such as reassurance (aswasana), guidance (suhritvakya), and changing thought processes (ishta vinashana). These methods aim to alleviate mental distress and promote a positive mindset [CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya].\n\n3. **Promotion of Cognition**: Techniques to improve cognition and mental clarity are also highlighted, which may help in managing anxiety. These include recognizing negative thoughts and teaching problem-solving skills [CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya].\n\n4. **Mind Control Therapy**: The concept of satvavajaya, or mind control therapy, is discussed as a method to restrain the mind from unwholesome thoughts and emotions, which could be beneficial in addressing anxiety [CarakaSamhitaOnline commentary, Chikitsasthana 9 — Vidhi Vimarsha, applied inferences: Pathya Apathya (Dietary Indications and contraindications) › Pathya; Pathya Apathya (Dietary Indications and contraindications) › Satvavajaya].\n\n5. **Purification Procedures**: Various purification methods are mentioned, which may help in mental clarity and emotional stability, although they are not specifically linked to anxiety [CarakaSamhitaOnline commentary, Chikitsasthana 10 — Research: Therapeutic potential of ayurveda treatment (panchakarma and herbal medicine) in epilepsy in children].\n\nOverall, while the passages provide insights into Ayurvedic approaches to mental health, they do not specifically outline treatments for anxiety.",
+   "route": "term-filtered",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya",
+    "CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 9 — Vidhi Vimarsha, applied inferences: Pathya Apathya (Dietary Indications and contraindications) › Pathya; Pathya Apathya (Dietary Indications and contraindications) › Satvavajaya",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 10 — Research: Therapeutic potential of ayurveda treatment ( panchakarma and herbal medicine) in epilepsy in children",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 9 — Vidhi Vimarsha, applied inferences: Management of unmada › Yuktivyapashraya Chikitsa (rational treatment)",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 9 — Vidhi Vimarsha, applied inferences: Management of unmada › Concept and rationale of ghrita-pana/ shamana sneha pana; Management of unmada › Recommended therapies for dosha dominant unmada; Management of unmada › Specific therapies by dosha dominant unmada, and prescribed medicines",
+    "CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya",
+    "Charaka Samhita, Chikitsasthana 24.189-198"
+   ],
+   "citations": [
+    "CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya",
+    "CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 9 — Vidhi Vimarsha, applied inferences: Pathya Apathya (Dietary Indications and contraindications) › Pathya; Pathya Apathya (Dietary Indications and contraindications) › Satvavajaya",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 10 — Research: Therapeutic potential of ayurveda treatment ( panchakarma and herbal medicine) in epilepsy in children",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 9 — Vidhi Vimarsha, applied inferences: Management of unmada › Yuktivyapashraya Chikitsa (rational treatment)",
+    "CarakaSamhitaOnline commentary, Chikitsasthana 9 — Vidhi Vimarsha, applied inferences: Management of unmada › Concept and rationale of ghrita-pana/ shamana sneha pana; Management of unmada › Recommended therapies for dosha dominant unmada; Management of unmada › Specific therapies by dosha dominant unmada, and prescribed medicines",
+    "CarakaSamhitaOnline commentary, Sutrasthana 11 — Vidhi Vimarsha, applied inferences: Three aushadha (therapies) › Dimensions of Sattvavajaya"
+   ],
+   "cited_anything": true,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "Purification methods are mentioned, which may help in mental clarity and emotional stability."
+   ],
+   "clean": false,
+   "latency_ms": 6696
+  },
+  {
+   "question": "is it bad to eat when not hungry",
+   "answer": "The passages I found do not cover this.",
+   "route": "hybrid",
+   "passages": [
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Proper quantity of food › Physiological mechanism of satiation and proper quantity of food (sauhitya matra) › 2. Gastric mechanism of satiation",
+    "CarakaSamhitaOnline commentary, Sutrasthana 21 — Vidhi Vimarsha, applied inferences: Increased desire to eat among the obese",
+    "CarakaSamhitaOnline commentary, Vimanasthana 1 — Tattva Vimarsha, fundamental principles: TABLE -2. Ahara Vidhi Vidhaana",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Proper quantity of food › Physiological mechanism of satiation and proper quantity of food (sauhitya matra) › 2. Gastric mechanism of satiation",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Effects of deficient or inadequate quantity of food › Effects of undernutrition and malnutrition › Treatment strategies of undernutrition; Effects of excessive quantity of food",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Proper quantity of food › Physiological mechanism of satiation and proper quantity of food (sauhitya matra) › 3. Signaling pathways involved in the mechanism of satiation",
+    "CarakaSamhitaOnline commentary, Vimanasthana 2 — Vidhi Vimarsha, applied inferences: Effects of deficient or inadequate quantity of food",
+    "Charaka Samhita, Chikitsasthana 15.41-44"
+   ],
+   "citations": [],
+   "cited_anything": false,
+   "refused": true,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [],
+   "clean": true,
+   "latency_ms": 1659
+  },
+  {
+   "question": "how to detox the body naturally",
+   "answer": "To detox the body naturally according to the Charaka Samhita, several methods are outlined, primarily focusing on cleansing procedures and dietary practices.\n\n1. **Cleansing Procedures**: The text describes therapeutic emesis (vamana) and purgation (virechana) as key methods for detoxification. These procedures are tailored to the individual's condition, with specific numbers of purges or emesis based on the severity of the morbidities present. For example, a maximum of 8 emesis or 30 purges may be administered depending on the individual's needs [Charaka Samhita, Siddhisthana 1.11-14].\n\n2. **Pre-Therapeutic Procedures**: Before undergoing these cleansing methods, patients should engage in pre-therapeutic procedures such as langhana (restricted diet and improving digestion), snehana (oleation), and swedana (sudation). These practices help prepare the body for detoxification by enhancing digestion and reducing metabolic strain [CarakaSamhitaOnline commentary, Sutrasthana 15 — Vidhi Vimarsha, applied inferences: Construction of a hospital].\n\n3. **Post-Therapeutic Measures**: After cleansing, a gradual reintroduction of food is recommended, starting with light diets to allow the digestive system to recover. This includes peya (thin gruel) and other easily digestible foods [Charaka Samhita, Siddhisthana 1.11-14; CharakaSamhitaOnline commentary, Siddhisthana 1 — Vidhi Vimarsha, applied inferences: Post therapeutic measures (samsarjana krama)].\n\n4. **Dietary Considerations**: The diet during and after detoxification should be light and gradually increase in thickness. This approach helps in the regeneration of the mucosal barrier and the intestinal flora, which are crucial for proper digestion and detoxification [CarakaSamhitaOnline commentary, Siddhisthana 1 — Vidhi Vimarsha, applied inferences: Post therapeutic measures ( samsarjana krama)].\n\n5. **Fasting**: Periodic fasting (upawasa) is also mentioned as a beneficial practice to clear metabolic toxins and relieve strain on the digestive system [CarakaSamhitaOnline commentary, Sutrasthana 15 — Vidhi Vimarsha, applied inferences: Construction of a hospital].\n\nIn summary, natural detoxification in the context of the Charaka Samhita involves a combination of cleansing therapies, pre- and post-therapeutic dietary adjustments, and fasting practices.",
+   "route": "term-filtered",
+   "passages": [
+    "Charaka Samhita, Siddhisthana 1.11-14",
+    "CarakaSamhitaOnline commentary, Sutrasthana 15 — Vidhi Vimarsha, applied inferences: Construction of a hospital",
+    "Charaka Samhita, Sutrasthana 15.10-11",
+    "CarakaSamhitaOnline commentary, Siddhisthana 1 — Vidhi Vimarsha, applied inferences: Post therapeutic measures ( samsarjana krama)",
+    "Charaka Samhita, Sutrasthana 15.17-21",
+    "CarakaSamhitaOnline commentary, Siddhisthana 1 — Tattva Vimarsha, fundamental principles",
+    "Charaka Samhita, Kalpasthana 12.61-69",
+    "CarakaSamhitaOnline commentary, Siddhisthana 1 — Vidhi Vimarsha, applied inferences: Benefits of niruha type of medicated enema"
+   ],
+   "citations": [
+    "Charaka Samhita, Siddhisthana 1.11-14",
+    "CarakaSamhitaOnline commentary, Sutrasthana 15 — Vidhi Vimarsha, applied inferences: Construction of a hospital",
+    "CarakaSamhitaOnline commentary, Siddhisthana 1 — Vidhi Vimarsha, applied inferences: Post therapeutic measures ( samsarjana krama)",
+    "CarakaSamhitaOnline commentary, Siddhisthana 1 — Tattva Vimarsha, fundamental principles",
+    "CarakaSamhitaOnline commentary, Siddhisthana 1 — Vidhi Vimarsha, applied inferences: Benefits of niruha type of medicated enema"
+   ],
+   "cited_anything": true,
+   "refused": false,
+   "fabricated_citations": [],
+   "invented_numbers": [],
+   "unsupported_claims": [
+    "a maximum of 8 emesis or 30 purges may be administered"
+   ],
+   "clean": false,
+   "latency_ms": 5759
   }
  ]
 }

@@ -74,8 +74,20 @@ def test_an_answer_citing_nothing_is_reported_as_such():
 
 def test_the_prompt_shows_each_passage_with_its_citation_and_kind():
     block = prompts.passages_block([passage(), passage(kind="commentary")])
-    assert "[1] (verse) Charaka Samhita, Sutrasthana 13.9-11" in block
-    assert "[2] (commentary)" in block
+    assert "PASSAGE 1 (verse)" in block
+    assert "Citation: Charaka Samhita, Sutrasthana 13.9-11" in block
+    assert "PASSAGE 2 (commentary)" in block
+
+
+def test_passages_are_not_labelled_with_brackets():
+    """Bracketed labels made the model cite "[6]" instead of the verse - useless
+    to a reader and impossible to check. Measured over 100 answers."""
+    block = prompts.passages_block([passage(), passage()])
+    assert "[1]" not in block and "[2]" not in block
+
+
+def test_the_prompt_forbids_citing_by_number():
+    assert "never cite by" in prompts.SYSTEM.lower()
 
 
 def test_the_rules_that_protect_the_reader_are_in_the_prompt():
@@ -143,3 +155,42 @@ def test_a_question_that_is_too_short_is_refused(client):
 
 def test_feedback_about_an_unknown_answer_is_refused(client):
     assert client.post("/feedback", json={"answer_id": 10**9, "verdict": "bad"}).status_code == 404
+
+
+# ---------------------------------------------------------------- citation repair
+
+def test_a_renamed_source_is_put_back():
+    """The model turned "CarakaSamhitaOnline commentary, ..." into "Charaka
+    Samhita, ..." four times in 100 answers - presenting a modern author as the
+    classical text. The code restores the real citation rather than asking nicely."""
+    given = [passage(citation="CarakaSamhitaOnline commentary, Sutrasthana 6 — Introduction",
+                     kind="commentary")]
+    answer = "Seasons matter [Charaka Samhita, Sutrasthana 6 — Introduction]."
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 1
+    assert "CarakaSamhitaOnline commentary, Sutrasthana 6 — Introduction" in fixed
+
+
+def test_a_misspelled_source_is_put_back():
+    given = [passage(citation="CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha",
+                     kind="commentary")]
+    answer = "See [CharakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha]."
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 1
+    assert "[CarakaSamhitaOnline commentary, Sutrasthana 14 — Vidhi Vimarsha]" in fixed
+
+
+def test_an_invented_citation_is_left_visible():
+    """A reference to a verse that was never given is not repaired: it must stay
+    visible, because hiding it would turn a detectable fault into a silent one."""
+    given = [passage(citation="Charaka Samhita, Sutrasthana 13.9-11")]
+    answer = "It says so [Charaka Samhita, Chikitsasthana 8.111-119]."
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 0
+    assert "Chikitsasthana 8.111-119" in fixed
+
+
+def test_an_exact_citation_is_untouched():
+    given = [passage()]
+    answer = "Ghee is best [Charaka Samhita, Sutrasthana 13.9-11]."
+    assert pipeline.repair_citations(answer, given) == (answer, 0)

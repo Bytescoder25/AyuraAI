@@ -114,7 +114,11 @@ async def judge_answer(answer: str, passages, settings, cache: dict) -> list[str
         claims = json.loads(match.group(0)) if match else []
     except json.JSONDecodeError:
         claims = []
-    claims = [c for c in claims if isinstance(c, str)]
+    # The judge keeps returning the answer's own "the passages do not say X" as
+    # unsupported. Saying something is absent is not a claim about the text.
+    absence = re.compile(r"\b(do(es)? not|don't|doesn't|no (specific|explicit|mention)|"
+                         r"not (explicitly|specifically|provide|mention|state|cover))\b", re.I)
+    claims = [c for c in claims if isinstance(c, str) and not absence.search(c)]
     cache[key] = claims
     return claims
 
