@@ -1,7 +1,7 @@
 {
   "vocabulary": {
-    "entries": 1249,
-    "used": 1249,
+    "entries": 1250,
+    "used": 1250,
     "candidates_to_review": 0
   },
   "mentions": {
@@ -124,31 +124,14 @@
     },
     "llm": {
       "model": "gpt-4o-mini",
-      "chunks_tagged": 40,
-      "asked": 40,
+      "chunks_tagged": 6,
+      "asked": 6,
       "from_cache": 0,
-      "input_tokens": 29771,
-      "output_tokens": 1432,
-      "cost_usd": 0.0053,
+      "input_tokens": 4767,
+      "output_tokens": 229,
+      "cost_usd": 0.0009,
       "stopped_early": null,
-      "new_tags_proposed": {
-        "shoola": 2,
-        "shirahshoola": 1,
-        "gourava": 1,
-        "dhanyamla dhara": 1,
-        "ardit": 1,
-        "nausea": 1,
-        "shiro-roga": 1,
-        "oral-roga": 1,
-        "head diseases": 1,
-        "head disease": 1,
-        "medicated oil": 1,
-        "alopecia": 1,
-        "sandhigata vata": 1,
-        "doshad imbalance": 1,
-        "sira": 1,
-        "peenasa": 1
-      }
+      "new_tags_proposed": {}
     }
   }
 }

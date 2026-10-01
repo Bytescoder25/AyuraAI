@@ -61,12 +61,17 @@ disagree, say that they disagree."""
 
 
 ANSWER = """Question: {question}
-
+{gap}
 Passages:
 
 {passages}
 
 Answer the question using only these passages, citing each claim."""
+
+GAP_NOTE = """
+Known about this text: {note} The nearest thing it does discuss is {related}.
+Say this plainly; do not describe the missing practice from general knowledge.
+"""
 
 
 def passages_block(passages, limit_words: int = 320) -> str:

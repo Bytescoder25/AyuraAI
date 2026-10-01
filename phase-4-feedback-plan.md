@@ -89,6 +89,47 @@ which passage was meant; leaving it visible keeps a detectable fault detectable.
 seven were the judge being wrong. Treat it as an upper bound. A real number needs
 an expert reading 50 answers — the same gap as the translations.
 
+### Checking what an answer adds (`backend/check_claims.py`)
+
+Asking a model "is this supported?" was measured and abandoned: it flagged 40% of
+answers, and reading them showed most flags were ordinary rewording. **Rewording is
+the job, not a fault.** The check was split in two, and narrowed:
+
+| Check | How | Result on 40 answers |
+|---|---|---|
+| Named something the passages never used | mechanical | **5%** |
+| Contradicted a passage, or dropped a condition | model, asked narrowly | **0%** |
+| | | **95% clean** |
+
+The second check now has to quote the passage it claims was contradicted, and that
+quote is verified against the passages — so the judge is checked the same way the
+answer is. Before that it simply listed ordinary statements as faults.
+
+**Every flagged name is sorted into the bucket that says what to do:**
+
+| Bucket | Meaning | Fix | Cost |
+|---|---|---|---|
+| in the text, same spelling | retrieval missed it | ranking or a synonym | free |
+| **in the text, spelled differently** | a search failure, not an invention | one line in `lay_synonyms.json` | free |
+| **not in the text at all** | a real gap | record it in `known_gaps.json` | free |
+
+**Both buckets were exercised on the first real run**, which is how this stopped
+being theory:
+
+* **chyawanprash** — the answer named it; the corpus never says it. But it says
+  *chyavanaprasha* **8 times**, as "the famous chyavanaprasha, an excellent
+  rasayana". A search failure. Fixed by adding the term and three lay spellings:
+  **$0.0009 of re-tagging, no re-embedding**, and the query now routes to
+  Chikitsasthana 1 and answers from the text.
+* **shirodhara** — genuinely absent (the corpus has *shirobasti* and
+  *shirovirechana*). Recorded in `known_gaps.json`, loaded into a `known_gaps`
+  table, and passed to the model, which now answers: *"The passages do not cover
+  shirodhara, as it is not mentioned in the Charaka Samhita. However, they do
+  describe shirovirechana..."*
+
+That is the whole loop working on real output: **flag, sort, fix, verify** — with
+nothing re-embedded.
+
 ---
 
 ## 2. What Phase 4 must build

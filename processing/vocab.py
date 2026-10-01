@@ -176,6 +176,10 @@ SEED = {
 CURATED = {
     # Added 2026-09-30 after the model kept reaching for them and the text confirmed
     # each one (processing/check_meanings.py and the invented-tag review).
+    # Found by backend/check_claims.py: an answer named "chyawanprash", which is
+    # nowhere in the corpus - but "chyavanaprasha" is, 8 times, as "the famous
+    # chyavanaprasha, an excellent rasayana". A search failure, not an invention.
+    "chyavanaprasha": ("therapy", "the chyavanaprasha rasayana formulation"),
     # Added 2026-10-01 after the 500-question test: common things people search
     # for that the text does name, each count verified in the corpus first.
     "khalitya": ("disease", "hair fall, alopecia"),

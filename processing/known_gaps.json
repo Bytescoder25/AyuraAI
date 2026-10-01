@@ -1,0 +1,10 @@
+{
+ "purpose": "Things people ask about that this text genuinely does not contain. Found by backend/check_claims.py, which separates 'the corpus has it under another spelling' from 'the corpus does not have it'. Recording a gap lets the system say so plainly instead of reaching for its own knowledge.",
+ "how_to_add": "Run backend/check_claims.py; anything in the 'not in the text at all' bucket belongs here, with the nearest thing the text DOES discuss.",
+ "gaps": {
+  "shirodhara": {
+   "note": "The Charaka Samhita does not describe shirodhara, the pouring of oil on the forehead; it is a later Kerala practice.",
+   "related": "shirobasti and shirovirechana, which it does describe"
+  }
+ }
+}

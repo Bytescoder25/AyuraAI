@@ -261,3 +261,40 @@ def test_a_citation_to_an_unrelated_chapter_is_still_left_visible():
     given = [passage(citation="Charaka Samhita, Sutrasthana 13.9-11")]
     fixed, repaired = pipeline.repair_citations("Wrong [Charaka Samhita, Kalpasthana 7.2].", given)
     assert repaired == 0 and "Kalpasthana 7.2" in fixed
+
+
+# ---------------------------------------------------------------- claim checking
+
+def test_english_inflections_are_not_mistaken_for_sanskrit():
+    """The system word list holds base forms only, so "recommended" and
+    "emphasizes" were being reported as added Sanskrit terms."""
+    import json as _json
+    import sys as _sys
+    _sys.path.insert(0, str(ROOT / "processing"))
+    import vocab as V
+
+    from backend.check_claims import looks_english
+    english = V.english_words(_json.loads((ROOT / "processing" / "vocab.json").read_text()))
+    for word in ("recommended", "emphasizes", "obstructing", "aggravated", "properties"):
+        assert looks_english(word, english), word
+    for word in ("chyawanprash", "virechana", "prameha"):
+        assert not looks_english(word, english), word
+
+
+def test_modern_english_is_not_treated_as_a_claim_but_every_term_is():
+    """"lifestyle" and "detox" are missing from a 1913 word list yet are not claims
+    about the text. Every real term must survive, including ones with no
+    Sanskrit-looking letters: a checker that misses is worse than a noisy one."""
+    from backend.check_claims import sanskrit_words
+    found = sanskrit_words("a lifestyle detox with chyawanprash and virechana", {"the", "of"})
+    assert found == {"chyawanprash", "virechana"}
+
+
+def test_a_plural_term_is_not_reported_as_new():
+    from backend.check_claims import term_key
+    assert term_key("doshas") == term_key("dosha") == "dosha"
+
+
+def test_the_book_itself_is_not_a_claim():
+    from backend.check_claims import sanskrit_words
+    assert sanskrit_words("Charaka Samhita, Sutrasthana — Vidhi Vimarsha", {"the"}) == set()

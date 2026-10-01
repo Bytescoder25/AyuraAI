@@ -212,6 +212,17 @@ async def seed_synonyms(conn) -> int:
     return len(rows)
 
 
+async def load_known_gaps(conn) -> int:
+    """What the text does not contain, so the service can say so."""
+    path = ROOT / "processing" / "known_gaps.json"
+    gaps = json.loads(path.read_text(encoding="utf-8"))["gaps"] if path.exists() else {}
+    await conn.executemany("""
+        INSERT INTO known_gaps (phrase, note, related) VALUES ($1,$2,$3)
+        ON CONFLICT (phrase) DO UPDATE SET note = EXCLUDED.note, related = EXCLUDED.related""",
+        [(phrase.lower(), g["note"], g.get("related")) for phrase, g in gaps.items()])
+    return len(gaps)
+
+
 async def load_questions(conn) -> int:
     sets = json.loads(QUESTIONS.read_text(encoding="utf-8"))["categories"]
     rows = [(q, category) for category, questions in sets.items() for q in questions]
@@ -223,7 +234,7 @@ async def load_questions(conn) -> int:
 
 async def counts(conn) -> None:
     for table in ("chunks", "passages", "closing_lines", "chunk_links", "vocabulary",
-                  "synonyms", "golden_questions", "answers_log", "feedback"):
+                  "synonyms", "golden_questions", "known_gaps", "answers_log", "feedback"):
         n = await conn.fetchval(f"SELECT count(*) FROM {table}")
         print(f"  {table:18} {n:>7,}")
     embedded = await conn.fetchval("SELECT count(*) FROM chunks WHERE embedding IS NOT NULL")
@@ -249,6 +260,7 @@ async def main_async(args) -> int:
             print(f"  vocabulary       {await load_vocabulary(conn):>7,}")
             print(f"  synonyms seeded  {await seed_synonyms(conn):>7,}")
             print(f"  questions        {await load_questions(conn):>7,}")
+            print(f"  known gaps       {await load_known_gaps(conn):>7,}")
         # Without statistics the planner guesses badly on a freshly loaded table.
         for table in ("chunks", "passages", "closing_lines", "chunk_links", "vocabulary"):
             await conn.execute(f"ANALYZE {table}")

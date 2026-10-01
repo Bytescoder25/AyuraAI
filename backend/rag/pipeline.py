@@ -139,6 +139,22 @@ def cited(answer: str, passages: list[Passage]) -> list[str]:
     return used
 
 
+async def known_gap(conn: asyncpg.Connection, question: str) -> str:
+    """A note about anything in the question the text is known not to contain.
+
+    Found by `backend/check_claims.py`: shirodhara is nowhere in the Charaka
+    Samhita. Telling the model so is what turns a confident invention into an
+    accurate "this text does not cover it, but it does describe shirobasti".
+    """
+    rows = await conn.fetch("SELECT phrase, note, related FROM known_gaps")
+    lowered = question.lower()
+    for row in rows:
+        if row["phrase"] in lowered:
+            return prompts.GAP_NOTE.format(note=row["note"],
+                                           related=row["related"] or "nothing closely related")
+    return ""
+
+
 async def answer_question(conn: asyncpg.Connection, question: str, settings: Settings,
                           user_ref: str | None = None, top: int | None = None) -> Answer:
     started = time.perf_counter()
@@ -152,7 +168,8 @@ async def answer_question(conn: asyncpg.Connection, question: str, settings: Set
         shown = found.passages[: settings.max_answer_passages]
         text, usage = await llm.complete(
             prompts.SYSTEM,
-            prompts.ANSWER.format(question=question, passages=prompts.passages_block(shown)),
+            prompts.ANSWER.format(question=question, gap=await known_gap(conn, question),
+                                  passages=prompts.passages_block(shown)),
             settings)
         text, repaired = repair_citations(text, shown)
         if repaired:

@@ -1,0 +1,57 @@
+{
+ "how": "Each of these is already in the corpus; the search did not reach it. Add the spelling a user would type to processing/lay_synonyms.json, then re-run embedding/ingest.py. No re-embedding is needed.",
+ "candidates": {
+  "chyawanprash": {
+   "bucket": "in_the_text_differently_spelled",
+   "example": "Charaka Samhita, Sutrasthana 1.8-17",
+   "answers": [
+    "is chyawanprash good for immunity"
+   ]
+  },
+  "mandyakara": {
+   "bucket": "in_the_text",
+   "example": "CarakaSamhitaOnline commentary, Sutrasthana 13 — Vidhi Vimarsha, applied inferences: Benefits of pravicharana in palatability and taste perception",
+   "answers": [
+    "is curd good or bad for health"
+   ]
+  },
+  "microchannels": {
+   "bucket": "in_the_text",
+   "example": "CarakaSamhitaOnline commentary, Siddhisthana 1 — Tattva Vimarsha, fundamental principles",
+   "answers": [
+    "what causes excessive sweating"
+   ]
+  },
+  "santarpanajanya": {
+   "bucket": "in_the_text",
+   "example": "CarakaSamhitaOnline commentary, Sutrasthana 23 — Vidhi Vimarsha, applied inferences: IV. Effect of lifestyle on anabolism",
+   "answers": [
+    "what causes water retention"
+   ]
+  },
+  "standalone": {
+   "bucket": "in_the_text_differently_spelled",
+   "example": "CarakaSamhitaOnline commentary, Sutrasthana 13 — Vidhi Vimarsha, applied inferences: Scope for further research; Related Chapters",
+   "answers": [
+    "how to use ginger for health"
+   ]
+  },
+  "using": {
+   "bucket": "in_the_text",
+   "example": "CarakaSamhitaOnline commentary, Siddhisthana 9 — Vidhi Vimarsha, applied inferences: Related Chapters",
+   "answers": [
+    "home remedy for fissure and pain while passing stool",
+    "ayurvedic treatment for eczema",
+    "how to treat scalp infection naturally",
+    "treatment for hair and scalp through nasya"
+   ]
+  },
+  "women": {
+   "bucket": "in_the_text",
+   "example": "Charaka Samhita, Nidanasthana 1.28-30",
+   "answers": [
+    "ayurvedic massage after childbirth"
+   ]
+  }
+ }
+}

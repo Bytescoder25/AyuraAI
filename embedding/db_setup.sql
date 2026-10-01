@@ -189,6 +189,15 @@ CREATE TABLE IF NOT EXISTS synonyms (
     added_at    timestamptz NOT NULL DEFAULT now()
 );
 
+-- Things the text genuinely does not contain. Answering "this text does not cover
+-- shirodhara" is correct; inventing a paragraph about it is not.
+CREATE TABLE IF NOT EXISTS known_gaps (
+    phrase     text PRIMARY KEY,
+    note       text NOT NULL,
+    related    text,
+    added_at   timestamptz NOT NULL DEFAULT now()
+);
+
 -- The 500 questions, and any chunk a correct answer must have retrieved.
 -- Regression test and pinned routes in one table.
 CREATE TABLE IF NOT EXISTS golden_questions (
