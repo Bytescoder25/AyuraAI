@@ -55,6 +55,15 @@ def _place(citation: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", without_source.lower()).strip()
 
 
+CHAPTER_IN_CITATION = re.compile(r"([A-Za-z]+sthana)\s+(\d+)", re.I)
+
+
+def _chapter(citation: str) -> tuple[str, str] | None:
+    """(sthana, chapter) — what a citation points at before the verse numbers."""
+    found = CHAPTER_IN_CITATION.search(citation or "")
+    return (found.group(1).lower(), found.group(2)) if found else None
+
+
 def repair_citations(answer: str, passages: list[Passage]) -> tuple[str, int]:
     """Put the exact citation back where the model altered it.
 
@@ -64,19 +73,56 @@ def repair_citations(answer: str, passages: list[Passage]) -> tuple[str, int]:
     that matches no passage at all is left alone - that is an invented reference,
     and hiding it would be worse than showing it.
     """
-    by_place = {_place(p.citation): p.citation for p in passages}
     exact = {p.citation for p in passages}
+    places = [(_place(p.citation), p.citation) for p in passages]
     repaired = 0
 
+    def best(found: str) -> str | None:
+        """The one passage this citation can only mean, or None if it is unclear.
+
+        The model shortens ("Chikitsasthana 26 - Vidhi Vimarsha" for a longer
+        heading) and renames the source. Both are repairable because the place
+        still identifies exactly one passage. A citation matching several, or
+        none, is left alone: guessing which verse was meant would be inventing.
+        """
+        mark = _place(found)
+        if not mark:
+            return None
+        matches = {real for place, real in places
+                   if place.startswith(mark) or mark.startswith(place)}
+        return matches.pop() if len(matches) == 1 else None
+
+    def chapter_only(citation: str) -> str:
+        """"Charaka Samhita, Chikitsasthana 4" — the chapter, without a verse we
+        cannot stand behind."""
+        source = citation.split(",", 1)[0]
+        sthana, number = _chapter(citation)
+        return f"{source}, {sthana.title()} {number}"
+
     def fix(match: re.Match) -> str:
+        nonlocal repaired
         found = match.group(1).strip()
         if found in exact:
             return match.group(0)
-        real = by_place.get(_place(found))
+        real = best(found)
         if real and real != found:
-            nonlocal repaired
             repaired += 1
             return f"[{real}]"
+        # Right chapter, a verse number the model constructed. Measured at 17.5%
+        # of answers: it reads as precise and is not.
+        here = _chapter(found)
+        if here:
+            from_chapter = {p.citation for p in passages if _chapter(p.citation) == here}
+            if len(from_chapter) == 1:
+                repaired += 1
+                return f"[{from_chapter.pop()}]"
+            if from_chapter:
+                # Several passages from that chapter: which one was meant is not
+                # knowable, so cite the chapter and claim no more than we know.
+                reduced = chapter_only(sorted(from_chapter)[0])
+                if reduced != found:
+                    repaired += 1
+                    return f"[{reduced}]"
         return match.group(0)
 
     return CITATION_IN_ANSWER.sub(fix, answer), repaired

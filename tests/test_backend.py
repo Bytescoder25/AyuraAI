@@ -91,9 +91,27 @@ def test_the_prompt_forbids_citing_by_number():
 
 
 def test_the_rules_that_protect_the_reader_are_in_the_prompt():
-    for rule in ("Use only what the passages say", "Never state a dose",
-                 "not medical advice", "never present the commentary as the text"):
-        assert rule.lower() in prompts.SYSTEM.lower()
+    """Each of these exists because of something measured. If one disappears,
+    the measurement that justified it is in backend/measure_answers.py."""
+    import re
+    for rule in ("use only what the passages say",          # no outside knowledge
+                 "never state a dose",                       # 0% invented doses, keep it
+                 "not medical advice",
+                 "never cite by passage number",             # it cited "[6]" 100/100 times
+                 "presents a modern author as the classical text",
+                 "never write a chapter or verse number that is not printed"):
+        assert rule in re.sub(r"\s+", " ", prompts.SYSTEM.lower())
+
+
+def test_the_prompt_tells_it_to_use_partial_material():
+    """15% of answers gave nothing while holding relevant chapters. The rule that
+    fixes that must stay: say what the passages DO cover."""
+    import re
+    # the prompt is wrapped for reading; a rule must not depend on where it wraps
+    lowered = re.sub(r"\s+", " ", prompts.SYSTEM.lower())
+    assert "use everything in them that bears on the question" in lowered
+    assert "only when nothing in them" in lowered
+    assert "name what is missing as well as what is there" in lowered
 
 
 # ---------------------------------------------------------------- the API, if a database is there
@@ -194,3 +212,52 @@ def test_an_exact_citation_is_untouched():
     given = [passage()]
     answer = "Ghee is best [Charaka Samhita, Sutrasthana 13.9-11]."
     assert pipeline.repair_citations(answer, given) == (answer, 0)
+
+
+def test_a_shortened_citation_is_expanded_to_the_real_one():
+    """The model writes "Chikitsasthana 26 — Vidhi Vimarsha" for a passage whose
+    heading continues. It means exactly one passage, so it can be repaired."""
+    given = [passage(citation="CarakaSamhitaOnline commentary, Chikitsasthana 26 — "
+                              "Vidhi Vimarsha, applied inferences: Hair care", kind="commentary")]
+    answer = "See [Charaka Samhita, Chikitsasthana 26 — Vidhi Vimarsha]."
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 1
+    assert "applied inferences: Hair care" in fixed
+
+
+def test_an_ambiguous_citation_is_not_guessed():
+    """Two passages from the same chapter: a bare chapter citation could mean
+    either, so it stays as it is - and counts as no repair, because nothing changed."""
+    given = [passage(citation="Charaka Samhita, Chikitsasthana 26.1-10"),
+             passage(citation="Charaka Samhita, Chikitsasthana 26.11-20")]
+    answer = "It says [Charaka Samhita, Chikitsasthana 26]."
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 0
+    assert "Chikitsasthana 26]" in fixed
+
+
+def test_a_constructed_verse_number_is_corrected_when_only_one_passage_fits():
+    """17.5% of answers cited a verse they were never given - "Sharirasthana 8.7"
+    for a passage cited as 8.32. One passage from that chapter means we know what
+    was meant."""
+    given = [passage(citation="Charaka Samhita, Sharirasthana 8.32 (part 1 of 3)")]
+    fixed, repaired = pipeline.repair_citations("It says [Charaka Samhita, Sharirasthana 8.7].", given)
+    assert repaired == 1
+    assert "Sharirasthana 8.32 (part 1 of 3)" in fixed
+
+
+def test_a_constructed_verse_number_falls_back_to_the_chapter():
+    """Several passages from that chapter: which verse was meant is not knowable,
+    so the citation claims only the chapter rather than guessing."""
+    given = [passage(citation="Charaka Samhita, Chikitsasthana 4.100-110"),
+             passage(citation="Charaka Samhita, Chikitsasthana 4.120-130")]
+    fixed, repaired = pipeline.repair_citations("See [Charaka Samhita, Chikitsasthana 4.197-209].", given)
+    assert repaired == 1
+    assert "[Charaka Samhita, Chikitsasthana 4]" in fixed
+    assert "4.197-209" not in fixed
+
+
+def test_a_citation_to_an_unrelated_chapter_is_still_left_visible():
+    given = [passage(citation="Charaka Samhita, Sutrasthana 13.9-11")]
+    fixed, repaired = pipeline.repair_citations("Wrong [Charaka Samhita, Kalpasthana 7.2].", given)
+    assert repaired == 0 and "Kalpasthana 7.2" in fixed

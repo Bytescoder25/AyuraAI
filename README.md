@@ -27,7 +27,7 @@ exists today; the code is the detail, these are the map.
 | Text | all **120 chapters**, 8 sthanas, **9,542 verses**, every one with English **and** Sanskrit |
 | Sources | wisdomlib.org (English), carakasamhitaonline.com (Sanskrit + IAST + English + modern commentary), NIIMH e-Caraka (verification, and 2 verses of Sanskrit) |
 | Ready for search | **3,137 chunks** (1,648 verse, 1,488 commentary, 1 note) with citations, 537 exact commentary → verse links, and tags measured **96.9% accurate**; plus **220 closing lines** stored but not embedded |
-| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **214 tests pass** |
+| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **226 tests pass** |
 | Not done yet | Phase 3 onwards: embedding, database, API, frontend |
 
 ## Status
@@ -206,6 +206,11 @@ measured and changed nothing — so a matched term now *filters* instead
 (`mentions_flat`), which is what turned "what is tulsi used for" from nothing
 into the 34 chunks that name *surasa*.
 
+**Answer quality is measured, not assumed** (`backend/measure_answers.py`, 100
+questions): **100%** cite a real passage, **0%** invent a dose or duration, **0%**
+write a verse number they were not given. Citations the model alters are repaired
+in code — asking it to be exact did not work, enforcing it did.
+
 **Every answer is logged** to `answers_log` with the passages it was given. That
 is what makes a complaint checkable rather than a matter of opinion.
 
@@ -231,11 +236,11 @@ data/processed/      Phase 2 — see processed-data.md
   reports/           merge, chunk and tag reports
 processing/          Phase 2 code and vocab.json
 scrapers/            Phase 1 code
-tests/               214 tests
+tests/               226 tests
 ```
 
 ## Tests
 
-`.venv/bin/python -m pytest tests` — 214 tests covering both phases: verse-number
+`.venv/bin/python -m pytest tests` — 226 tests covering both phases: verse-number
 parsing, the page layouts of both sites, commentary extraction, merging,
 chunking, links and tagging.

@@ -71,21 +71,40 @@ def normalise(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
 
 
-def check_citations(answer: str, passages) -> list[str]:
-    """Citations in the answer that name no passage it was given.
+def _place(citation: str) -> str:
+    """The citation without its source name: sthana, chapter, verses, heading."""
+    return normalise(re.sub(r"^[^,]+,\s*", "", citation))
 
-    This is the failure a reader cannot catch: an invented reference looks exactly
-    like a real one.
+
+def check_citations(answer: str, passages) -> dict:
+    """Citations the answer makes that do not exactly name a passage it was given.
+
+    Three different faults, which were being counted as one:
+
+    * **invented** - no passage resembles it. The serious one: a reader cannot
+      catch a reference that does not exist, and this is the number to watch.
+    * **wrong verse** - the right chapter, a verse number the model constructed.
+      Also serious: it looks precise and is not.
+    * **ambiguous** - names a real group of passages but not which one, usually
+      after renaming the source. `repair_citations` deliberately leaves these
+      rather than guessing which verse was meant.
     """
-    given = [normalise(p.citation) for p in passages]
-    fabricated = []
+    given = [(normalise(p.citation), _place(p.citation)) for p in passages]
+    faults = {"invented": [], "wrong_verse": [], "ambiguous": []}
     for found in CITATION.findall(answer):
-        mark = normalise(found)
-        if not mark:
+        mark, place = normalise(found), _place(found)
+        if not mark or any(mark in real or real in mark for real, _ in given):
             continue
-        if not any(mark in real or real in mark for real in given):
-            fabricated.append(found)
-    return fabricated
+        related = [p for _, p in given if p.startswith(place) or place.startswith(p)]
+        chapter = place.split()[:2]
+        same_chapter = [p for _, p in given if p.split()[:2] == chapter]
+        if related:
+            faults["ambiguous"].append(found)
+        elif same_chapter:
+            faults["wrong_verse"].append(found)
+        else:
+            faults["invented"].append(found)
+    return faults
 
 
 def check_numbers(answer: str, passages) -> list[str]:
@@ -131,7 +150,7 @@ def _passages_text(passages, words: int = 220) -> str:
 async def evaluate(conn, question: str, settings, cache: dict) -> dict:
     result = await pipeline.answer_question(conn, question, settings)
     refused = pipeline.NOT_COVERED.lower()[:30] in result.answer.lower()
-    fabricated = check_citations(result.answer, result.passages)
+    faults = check_citations(result.answer, result.passages)
     invented = check_numbers(result.answer, result.passages)
     unsupported = await judge_answer(result.answer, result.passages, settings, cache) \
         if result.passages else []
@@ -143,10 +162,12 @@ async def evaluate(conn, question: str, settings, cache: dict) -> dict:
         "citations": result.citations,
         "cited_anything": bool(result.citations),
         "refused": refused,
-        "fabricated_citations": fabricated,
+        "invented_citations": faults["invented"],
+        "wrong_verse_citations": faults["wrong_verse"],
+        "ambiguous_citations": faults["ambiguous"],
         "invented_numbers": invented,
         "unsupported_claims": unsupported,
-        "clean": not fabricated and not invented and not unsupported,
+        "clean": not any(faults.values()) and not invented and not unsupported,
         "latency_ms": result.latency_ms,
     }
 
@@ -193,7 +214,9 @@ async def main_async(args) -> int:
         counts["clean"] += r["clean"]
         counts["refused"] += r["refused"]
         counts["cited_anything"] += r["cited_anything"]
-        counts["fabricated"] += bool(r["fabricated_citations"])
+        counts["invented_citation"] += bool(r["invented_citations"])
+        counts["wrong_verse"] += bool(r["wrong_verse_citations"])
+        counts["ambiguous_citation"] += bool(r["ambiguous_citations"])
         counts["invented_numbers"] += bool(r["invented_numbers"])
         counts["unsupported"] += bool(r["unsupported_claims"])
     n = max(counts["answers"], 1)
@@ -204,7 +227,9 @@ async def main_async(args) -> int:
     print(f"  cited at least one passage      {counts['cited_anything']:4}  ({counts['cited_anything']/n:.0%})")
     print(f"  said the text does not cover it {counts['refused']:4}  ({counts['refused']/n:.0%})")
     print("\n  problems found:")
-    print(f"    FABRICATED citation           {counts['fabricated']:4}  ({counts['fabricated']/n:.1%})")
+    print(f"    INVENTED citation (serious)   {counts['invented_citation']:4}  ({counts['invented_citation']/n:.1%})")
+    print(f"    wrong verse number            {counts['wrong_verse']:4}  ({counts['wrong_verse']/n:.1%})")
+    print(f"    ambiguous, left unrepaired    {counts['ambiguous_citation']:4}  ({counts['ambiguous_citation']/n:.1%})")
     print(f"    invented dose or duration     {counts['invented_numbers']:4}  ({counts['invented_numbers']/n:.1%})")
     print(f"    unsupported claim (judged)    {counts['unsupported']:4}  ({counts['unsupported']/n:.1%})")
 
@@ -222,8 +247,8 @@ async def main_async(args) -> int:
         "sample": counts["answers"], "seed": SEED,
         "answer_model": settings.answer_model, "embedding_model": settings.embedding_model,
         "rates": {k: round(counts[k] / n, 3) for k in
-                  ("clean", "cited_anything", "refused", "fabricated",
-                   "invented_numbers", "unsupported")},
+                  ("clean", "cited_anything", "refused", "invented_citation",
+                   "wrong_verse", "ambiguous_citation", "invented_numbers", "unsupported")},
         "counts": dict(counts), "results": rows,
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"\nreport -> {REPORT.relative_to(ROOT)}")

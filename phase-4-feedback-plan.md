@@ -47,6 +47,48 @@ filter on `mentions`, or the keyword half weighted to win when an exact classica
 term is present. Phase 4 must route it that way — gluing it to the query was
 measured and does not work.
 
+### Answer quality, measured (2026-10-01)
+
+Retrieval was only ever half the question. `backend/measure_answers.py` answers 100
+questions through the real pipeline and checks what the model wrote: three checks
+mechanically, one by a second model pass, and one that no machine can settle.
+
+| | First prompt | After the fixes |
+|---|---|---|
+| Cited a real passage | 81% | **100%** |
+| Gave nothing while holding relevant passages | 15% | **2%** |
+| **Invented a dose or duration** | **0%** | **0%** |
+| Invented a citation | 5 cases | 4 cases (left visible on purpose) |
+| Wrong verse number | 17.5% | **0%** |
+| Renamed the commentary as the text | 4 cases | **0%** |
+
+**What the measurements changed, in order:**
+
+1. The model cited `[6]` instead of the verse in **every** one of the first 100
+   answers, because the passages were labelled `[1]`, `[2]`. Useless to a reader,
+   and it made two of the checks blind. Passages are now labelled
+   `PASSAGE 1 / Citation:` with no brackets to copy by accident.
+2. It renamed `CarakaSamhitaOnline commentary, ...` as `Charaka Samhita, ...` —
+   presenting a modern author as the classical text — even with the prompt
+   forbidding it. **Asking again does not make a model exact.**
+   `repair_citations()` now restores the exact citation in code.
+3. It refused 15% of the time while holding the right chapter ("how to control
+   blood sugar naturally", handed the *prameha* chapter). The prompt now says to
+   use everything that bears on the question and name what is missing.
+4. That made it cite more, and loosely: 17.5% wrote a verse number never given.
+   Same answer as (2) — enforce rather than ask. A constructed verse is corrected
+   when one passage fits, and reduced to the chapter when several do, so the
+   citation never claims more than is known.
+
+**What is deliberately not repaired:** a citation to a chapter that was never
+retrieved at all. Four answers in forty did this. Repairing it would mean guessing
+which passage was meant; leaving it visible keeps a detectable fault detectable.
+
+**Still unmeasured: whether the answer is good Ayurveda.** The judge flags about
+40% of answers as containing an unsupported claim, but checking ten by hand showed
+seven were the judge being wrong. Treat it as an upper bound. A real number needs
+an expert reading 50 answers — the same gap as the translations.
+
 ---
 
 ## 2. What Phase 4 must build
