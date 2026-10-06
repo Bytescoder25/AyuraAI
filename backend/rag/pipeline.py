@@ -206,3 +206,52 @@ async def record(conn: asyncpg.Connection, result: Answer, settings: Settings,
     except Exception:  # noqa: BLE001 - never fail an answer because logging failed
         log.exception("could not write to answers_log")
         return None
+
+
+async def stream_answer(conn: asyncpg.Connection, question: str, settings: Settings,
+                        user_ref: str | None = None, top: int | None = None):
+    """The same answer as `answer_question`, sent as it is written.
+
+    The passages go first, so the reader sees what the answer will be built from
+    before a word of it exists. The citation repair and the log happen at the end,
+    on the finished text, exactly as they do for a whole answer: streaming must not
+    mean weaker checking.
+    """
+    started = time.perf_counter()
+    vector = await embed_query(question, settings)
+    found = await retriever.retrieve(conn, question, vector, settings, top=top)
+    shown = found.passages[: settings.max_answer_passages]
+
+    yield {"event": "passages", "data": {
+        "matched_terms": found.matched_terms, "route": found.route,
+        "passages": [{"chunk_id": p.chunk_id, "citation": p.citation, "kind": p.chunk_type,
+                      "sthana": p.sthana, "chapter": p.chapter_number,
+                      "verse_range": p.verse_range, "text": p.text,
+                      "score": p.score, "tags": p.topic_tags} for p in shown]}}
+
+    if not shown:
+        yield {"event": "token", "data": {"text": NOT_COVERED}}
+        answer = NOT_COVERED
+    else:
+        parts: list[str] = []
+        async for piece in llm.stream(
+                prompts.SYSTEM,
+                prompts.ANSWER.format(question=question, gap=await known_gap(conn, question),
+                                      passages=prompts.passages_block(shown)),
+                settings):
+            parts.append(piece)
+            yield {"event": "token", "data": {"text": piece}}
+        answer = "".join(parts)
+
+    repaired, changed = repair_citations(answer, shown)
+    citations = cited(repaired, shown)
+    result = Answer(question=question, answer=repaired, passages=shown, citations=citations,
+                    matched_terms=found.matched_terms, route=found.route,
+                    grounded=bool(citations) or NOT_COVERED.lower()[:30] in repaired.lower(),
+                    latency_ms=int((time.perf_counter() - started) * 1000))
+    result.answer_id = await record(conn, result, settings, user_ref)
+    yield {"event": "done", "data": {
+        "answer_id": result.answer_id, "citations": citations,
+        # The repaired text, so a client that kept the pieces can correct itself.
+        "answer": repaired, "citations_repaired": changed,
+        "grounded": result.grounded, "latency_ms": result.latency_ms}}

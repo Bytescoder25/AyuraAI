@@ -15,9 +15,10 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, RedirectResponse
 
-from backend.api.routes import chat, feedback, health, search
+from backend.api.middleware.rate_limit import RateLimit
+from backend.api.routes import browse, chat, feedback, health, search
 from backend.config import get_settings
 from backend.db import database
 
@@ -51,6 +52,7 @@ app = FastAPI(
 )
 
 settings = get_settings()
+app.add_middleware(RateLimit, per_minute=settings.rate_limit_per_minute)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins,
@@ -80,12 +82,39 @@ async def unexpected(request: Request, error: Exception) -> JSONResponse:
                         content={"detail": "Something went wrong on our side.", "kind": "error"})
 
 
+# Everything that serves data is versioned: a URL is a promise, and changing it
+# after a client exists is painful. /health and /stats describe the service
+# rather than the text, so they stay where a load balancer expects them.
+API = "/api/v1"
 app.include_router(health.router)
-app.include_router(chat.router)
-app.include_router(search.router)
-app.include_router(feedback.router)
+app.include_router(chat.router, prefix=API)
+app.include_router(search.router, prefix=API)
+app.include_router(browse.router, prefix=API)
+app.include_router(feedback.router, prefix=API)
+
+
+# The unversioned paths this service started with. Kept as redirects so nothing
+# that already calls them breaks; they can go once nothing does.
+@app.post("/ask", include_in_schema=False)
+async def ask_moved() -> RedirectResponse:
+    return RedirectResponse(f"{API}/chat", status_code=308)
+
+
+@app.get("/search", include_in_schema=False)
+async def search_moved(request: Request) -> RedirectResponse:
+    return RedirectResponse(f"{API}/search?{request.url.query}", status_code=308)
+
+
+@app.get("/verse/{sthana}/{chapter}/{verse}", include_in_schema=False)
+async def verse_moved(sthana: str, chapter: int, verse: int) -> RedirectResponse:
+    return RedirectResponse(f"{API}/verse/{sthana}/{chapter}/{verse}", status_code=308)
+
+
+@app.post("/feedback", include_in_schema=False)
+async def feedback_moved() -> RedirectResponse:
+    return RedirectResponse(f"{API}/feedback", status_code=308)
 
 
 @app.get("/", include_in_schema=False)
 async def root() -> dict:
-    return {"service": settings.app_name, "docs": "/docs", "health": "/health"}
+    return {"service": settings.app_name, "api": API, "docs": "/docs", "health": "/health"}

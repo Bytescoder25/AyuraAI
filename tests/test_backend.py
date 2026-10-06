@@ -328,3 +328,80 @@ def test_a_near_miss_that_means_something_else_is_refused(client):
 def test_an_exactly_matched_word_is_never_second_guessed(client):
     body = client.get("/search", params={"q": "treatment for piles", "top": 3}).json()
     assert "arsha" in body["matched_terms"]
+
+
+# ---------------------------------------------------------------- the API surface
+
+def test_the_api_is_versioned(client):
+    """A URL is a promise. Everything that serves data lives under /api/v1 so it
+    can change later without breaking whatever is calling it."""
+    paths = client.get("/openapi.json").json()["paths"]
+    for path in ("/api/v1/chat", "/api/v1/chat/stream", "/api/v1/search",
+                 "/api/v1/browse", "/api/v1/feedback"):
+        assert path in paths, path
+    # health describes the service, not the text, so it stays where probes expect it
+    assert "/health" in paths
+
+
+def test_the_old_unversioned_paths_still_work(client):
+    moved = client.post("/ask", json={"question": "what is fever"}, follow_redirects=False)
+    assert moved.status_code == 308
+    assert moved.headers["location"] == "/api/v1/chat"
+
+
+def test_browse_returns_the_eight_sthanas(client):
+    body = client.get("/api/v1/browse").json()
+    assert len(body) == 8
+    assert [s["number"] for s in body] == list(range(1, 9))
+    assert sum(s["chapters"] for s in body) == 120
+    assert body[0]["sthana"] == "Sutrasthana"
+
+
+def test_browse_lists_chapters_with_real_counts(client):
+    body = client.get("/api/v1/browse/Sutrasthana").json()
+    assert len(body) == 30
+    first = body[0]
+    assert first["title"] == "Longevity"
+    # count(*) over the join once reported 1,539 "verses" for a 140-verse chapter
+    assert first["verses"] < 200
+    assert (first["first_verse"], first["last_verse"]) == (1, 140)
+
+
+def test_a_chapter_can_be_read_whole(client):
+    body = client.get("/api/v1/browse/Sutrasthana/13").json()
+    assert body["title"] == "Oleation therapies"
+    assert body["verses"] and body["commentary"]
+    verse = body["verses"][0]
+    assert verse["sanskrit"] and verse["english"]
+    assert body["closing_lines"]          # every chapter ends with its colophon
+
+
+def test_an_unknown_sthana_or_chapter_is_a_404(client):
+    assert client.get("/api/v1/browse/Nowhere").status_code == 404
+    assert client.get("/api/v1/browse/Sutrasthana/999").status_code == 404
+
+
+def test_costly_endpoints_are_rate_limited_but_reading_is_not():
+    """One loop against /chat is an embedding call plus an answer call every few
+    seconds. Browsing costs a query, so it stays free."""
+    from fastapi import FastAPI
+    from fastapi.testclient import TestClient as Client
+
+    from backend.api.middleware.rate_limit import RateLimit
+
+    app = FastAPI()
+    app.add_middleware(RateLimit, per_minute=3)
+
+    @app.get("/api/v1/search")
+    async def search() -> dict:
+        return {"ok": True}
+
+    @app.get("/api/v1/browse")
+    async def browse() -> dict:
+        return {"ok": True}
+
+    with Client(app) as c:
+        codes = [c.get("/api/v1/search").status_code for _ in range(5)]
+        assert codes == [200, 200, 200, 429, 429]
+        assert c.get("/api/v1/search").headers.get("Retry-After")
+        assert all(c.get("/api/v1/browse").status_code == 200 for _ in range(10))

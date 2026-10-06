@@ -40,7 +40,7 @@ exists today; the code is the detail, these are the map.
 | 4 | RAG backend (FastAPI) | **complete**: /ask, /search, /verse, /feedback, answers logged |
 | 5 | Multilingual support | not started |
 | 6 | Auth & user features | not started |
-| 7 | Frontend (Next.js) | not started |
+| 7 | Frontend (Next.js) | in progress: ask, explore, about, feedback |
 | 8 | Testing & QA | not started |
 | 9 | Deployment | not started |
 
@@ -228,6 +228,33 @@ is what makes a complaint checkable rather than a matter of opinion.
 **Not built on LangChain**, deliberately: the retrieval is custom SQL that its
 PGVector wrapper does not express, and generation is one call with a strict
 prompt. A chain would have added a dependency without doing any of the work.
+
+## Phase 7 — The interface
+
+Plan: [phase-7-ui-plan.md](phase-7-ui-plan.md). Next.js, TypeScript, Tailwind.
+
+```bash
+.venv/bin/uvicorn backend.main:app --port 8000     # the API first
+cd frontend && npm run dev                          # http://localhost:3000
+```
+
+| Page | What it does |
+|---|---|
+| `/` | Ask, and watch the answer being written. Citations are links to the passage |
+| `/explore` | The eight sthanas |
+| `/explore/[sthana]` | Its chapters, by title |
+| `/explore/[sthana]/[chapter]` | The chapter: Sanskrit, translation, second translation, transliteration, colophon |
+| `/about` | What was checked, **and what was not** |
+
+**The passages are not a footnote.** 69% of answers are composed from several
+passages that each only touch the question, so the interface shows them under
+every answer rather than behind a menu. Every `[citation]` in an answer is a link
+to the passage it names; a citation that names no retrieved passage is left
+visible rather than hidden, because a fault a reader can see is better than one
+they cannot.
+
+**Feedback sits beside the answer** and carries its `answer_id`, which is what
+makes a complaint reproducible against `answers_log`.
 
 ## Where the data lives
 

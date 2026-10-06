@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/*
+ * Warm off-white, deep saffron, forest green (project-plan.md §9.3).
+ * Serif for the text of the book, sans for the interface: a 2,000-year-old
+ * work should read like a book, not like a dashboard.
+ */
+@theme {
+  --color-cream: #faf7f0;
+  --color-parchment: #f3ece0;
+  --color-ink: #2a2520;
+  --color-ink-soft: #5c5349;
+  --color-saffron: #c2691a;
+  --color-saffron-soft: #f5e4d2;
+  --color-forest: #2f5d3f;
+  --color-forest-soft: #e4ede6;
+  --color-rule: #e0d7c8;
+
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-devanagari: "Noto Sans Devanagari", "Kohinoor Devanagari", serif;
+}
+
+html {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Devanagari needs more room between lines than Latin does. */
+.devanagari {
+  font-family: var(--font-devanagari);
+  line-height: 2;
+}
+
+.prose-text {
+  font-family: var(--font-serif);
+  line-height: 1.75;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

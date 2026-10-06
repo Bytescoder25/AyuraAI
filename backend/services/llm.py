@@ -27,6 +27,62 @@ class AnswerError(RuntimeError):
     """The model could not be reached or refused the request."""
 
 
+async def stream(system: str, user: str, settings: Settings,
+                 temperature: float = 0.2, max_tokens: int = 900):
+    """The answer as it is written, a piece at a time.
+
+    An answer takes about seven seconds. Sending it in one block means seven
+    seconds of blank screen, which reads as broken; sending it as it arrives means
+    words in under a second. The text is identical either way.
+    """
+    import asyncio
+    import queue
+
+    pieces: queue.Queue = queue.Queue()
+
+    def pump() -> None:
+        body = json.dumps({
+            "model": settings.answer_model, "temperature": temperature,
+            "max_tokens": max_tokens, "stream": True,
+            "messages": [{"role": "system", "content": system},
+                         {"role": "user", "content": user}],
+        }).encode()
+        request = urllib.request.Request(API, data=body, headers={
+            "Authorization": f"Bearer {settings.openai_api_key}",
+            "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(request, timeout=settings.request_timeout) as response:
+                for raw in response:
+                    line = raw.decode("utf-8").strip()
+                    if not line.startswith("data: "):
+                        continue
+                    payload = line[6:]
+                    if payload == "[DONE]":
+                        break
+                    try:
+                        delta = json.loads(payload)["choices"][0]["delta"].get("content")
+                    except (json.JSONDecodeError, KeyError, IndexError):
+                        continue
+                    if delta:
+                        pieces.put(delta)
+        except Exception as error:  # noqa: BLE001 - reported to the caller below
+            pieces.put(AnswerError(f"streaming failed: {error}"))
+        finally:
+            pieces.put(None)
+
+    task = asyncio.create_task(asyncio.to_thread(pump))
+    try:
+        while True:
+            piece = await asyncio.to_thread(pieces.get)
+            if piece is None:
+                break
+            if isinstance(piece, Exception):
+                raise piece
+            yield piece
+    finally:
+        task.cancel()
+
+
 async def complete(system: str, user: str, settings: Settings,
                    temperature: float = 0.2, max_tokens: int = 900) -> tuple[str, dict]:
     """The model's answer, plus what it cost. Retries a rate limit, raises otherwise."""
