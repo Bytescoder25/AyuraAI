@@ -214,3 +214,66 @@ CREATE TABLE IF NOT EXISTS golden_questions (
     last_verdict   text,                        -- yes | partly | no, from the last run
     last_checked   timestamptz
 );
+
+
+-- ===================================================== people, Phase 6
+-- A reader needs no account to read a classical text. These exist so that one
+-- who wants their history and their saved verses can have them.
+
+CREATE TABLE IF NOT EXISTS users (
+    user_id       bigserial PRIMARY KEY,
+    email         text UNIQUE NOT NULL,
+    -- scrypt, salted, from the standard library. The plain password is never
+    -- stored, never logged, and never returned by any route.
+    password_hash text NOT NULL,
+    display_name  text,
+    created_at    timestamptz NOT NULL DEFAULT now(),
+    last_seen_at  timestamptz,
+    is_active     boolean NOT NULL DEFAULT true
+);
+CREATE INDEX IF NOT EXISTS users_email ON users (lower(email));
+
+-- One conversation. Anonymous readers keep theirs in the browser; a signed-in
+-- reader keeps theirs here.
+CREATE TABLE IF NOT EXISTS chat_sessions (
+    session_id   bigserial PRIMARY KEY,
+    session_uuid uuid UNIQUE NOT NULL DEFAULT gen_random_uuid(),
+    user_id      bigint NOT NULL REFERENCES users (user_id) ON DELETE CASCADE,
+    title        text,                      -- taken from the first question asked
+    created_at   timestamptz NOT NULL DEFAULT now(),
+    updated_at   timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS sessions_of_user ON chat_sessions (user_id, updated_at DESC);
+
+CREATE TABLE IF NOT EXISTS chat_messages (
+    message_id   bigserial PRIMARY KEY,
+    session_id   bigint NOT NULL REFERENCES chat_sessions (session_id) ON DELETE CASCADE,
+    role         text NOT NULL CHECK (role IN ('user', 'assistant')),
+    content      text NOT NULL,
+    -- what the answer was built from, so an old conversation can still be checked
+    answer_id    bigint REFERENCES answers_log (answer_id) ON DELETE SET NULL,
+    citations    text[],
+    created_at   timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS messages_of_session ON chat_messages (session_id, created_at);
+
+-- Starred verses, passages and answers, with a note of one's own.
+CREATE TABLE IF NOT EXISTS favorites (
+    favorite_id  bigserial PRIMARY KEY,
+    user_id      bigint NOT NULL REFERENCES users (user_id) ON DELETE CASCADE,
+    kind         text NOT NULL CHECK (kind IN ('chunk', 'answer')),
+    chunk_id     text REFERENCES chunks (chunk_id) ON DELETE CASCADE,
+    answer_id    bigint REFERENCES answers_log (answer_id) ON DELETE CASCADE,
+    note         text,
+    created_at   timestamptz NOT NULL DEFAULT now(),
+    -- the same thing cannot be starred twice
+    UNIQUE (user_id, chunk_id, answer_id),
+    CHECK ((kind = 'chunk' AND chunk_id IS NOT NULL)
+        OR (kind = 'answer' AND answer_id IS NOT NULL))
+);
+CREATE INDEX IF NOT EXISTS favorites_of_user ON favorites (user_id, created_at DESC);
+
+-- answers_log was written before there were accounts; link a row to its reader
+-- when there is one, so "my history" and "what the system was asked" agree.
+ALTER TABLE answers_log ADD COLUMN IF NOT EXISTS user_id bigint
+    REFERENCES users (user_id) ON DELETE SET NULL;

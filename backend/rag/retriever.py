@@ -43,6 +43,8 @@ class Passage:
     citation: str
     chunk_type: str
     text: str
+    sanskrit: str | None
+    transliteration: str | None
     score: float
     sthana: str
     chapter_number: int
@@ -85,8 +87,8 @@ WITH near AS (
     FROM (SELECT * FROM near UNION ALL SELECT * FROM worded) candidates
     GROUP BY chunk_id
 )
-SELECT c.chunk_id, c.citation, c.chunk_type, c.english_text, c.sthana,
-       c.chapter_number, c.verse_range, c.topic_tags, b.score
+SELECT c.chunk_id, c.citation, c.chunk_type, c.english_text, c.sanskrit_text,
+       c.transliteration, c.sthana, c.chapter_number, c.verse_range, c.topic_tags, b.score
 FROM blended b JOIN chunks c USING (chunk_id)
 ORDER BY b.score DESC
 LIMIT $6
@@ -120,8 +122,8 @@ WITH named AS (
     FROM (SELECT * FROM near UNION ALL SELECT * FROM worded) candidates
     GROUP BY chunk_id
 )
-SELECT c.chunk_id, c.citation, c.chunk_type, c.english_text, c.sthana,
-       c.chapter_number, c.verse_range, c.topic_tags, b.score
+SELECT c.chunk_id, c.citation, c.chunk_type, c.english_text, c.sanskrit_text,
+       c.transliteration, c.sthana, c.chapter_number, c.verse_range, c.topic_tags, b.score
 FROM blended b JOIN chunks c USING (chunk_id)
 ORDER BY b.score DESC
 LIMIT $6
@@ -200,6 +202,7 @@ async def retrieve(conn: asyncpg.Connection, question: str, vector: list[float],
 
     passages = [Passage(chunk_id=r["chunk_id"], citation=r["citation"],
                         chunk_type=r["chunk_type"], text=r["english_text"],
+                        sanskrit=r["sanskrit_text"], transliteration=r["transliteration"],
                         score=round(float(r["score"]), 4), sthana=r["sthana"],
                         chapter_number=r["chapter_number"], verse_range=r["verse_range"],
                         topic_tags=list(r["topic_tags"] or []), route=route)
@@ -212,14 +215,16 @@ async def verse(conn: asyncpg.Connection, sthana: str, chapter: int,
                 verse_number: int) -> list[Passage]:
     """One verse and the commentary linked to it, for browsing rather than asking."""
     rows = await conn.fetch("""
-        SELECT c.chunk_id, c.citation, c.chunk_type, c.english_text, c.sthana,
-               c.chapter_number, c.verse_range, c.topic_tags, 1.0::real AS score
+        SELECT c.chunk_id, c.citation, c.chunk_type, c.english_text, c.sanskrit_text,
+               c.transliteration, c.sthana, c.chapter_number, c.verse_range,
+               c.topic_tags, 1.0::real AS score
         FROM chunks c
         WHERE lower(c.sthana) = lower($1) AND c.chapter_number = $2
           AND c.chunk_type = 'verse' AND $3 BETWEEN c.verse_start AND c.verse_end
         UNION ALL
-        SELECT k.chunk_id, k.citation, k.chunk_type, k.english_text, k.sthana,
-               k.chapter_number, k.verse_range, k.topic_tags, 0.9::real
+        SELECT k.chunk_id, k.citation, k.chunk_type, k.english_text, k.sanskrit_text,
+               k.transliteration, k.sthana, k.chapter_number, k.verse_range,
+               k.topic_tags, 0.9::real
         FROM chunks v
         JOIN chunk_links l ON l.to_chunk_id = v.chunk_id
         JOIN chunks k ON k.chunk_id = l.from_chunk_id
@@ -227,7 +232,9 @@ async def verse(conn: asyncpg.Connection, sthana: str, chapter: int,
           AND v.chunk_type = 'verse' AND $3 BETWEEN v.verse_start AND v.verse_end
         """, sthana, chapter, verse_number)
     return [Passage(chunk_id=r["chunk_id"], citation=r["citation"], chunk_type=r["chunk_type"],
-                    text=r["english_text"], score=float(r["score"]), sthana=r["sthana"],
+                    text=r["english_text"], sanskrit=r["sanskrit_text"],
+                    transliteration=r["transliteration"],
+                    score=float(r["score"]), sthana=r["sthana"],
                     chapter_number=r["chapter_number"], verse_range=r["verse_range"],
                     topic_tags=list(r["topic_tags"] or []), route="browse")
             for r in rows]

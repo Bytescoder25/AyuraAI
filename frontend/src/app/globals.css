@@ -42,3 +42,22 @@ html {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/*
+ * Dark mode follows the system. The same tokens are redefined rather than every
+ * component learning two palettes: parchment becomes a dark page, ink becomes
+ * light, and saffron lifts so it still reads against it.
+ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-cream: #17150f;
+    --color-parchment: #211d16;
+    --color-ink: #ece5d8;
+    --color-ink-soft: #a89f8f;
+    --color-saffron: #e08a37;
+    --color-saffron-soft: #3a2a17;
+    --color-forest: #74b58a;
+    --color-forest-soft: #1b2a20;
+    --color-rule: #332c22;
+  }
+}

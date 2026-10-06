@@ -7,6 +7,7 @@ from fastapi import APIRouter, HTTPException
 from fastapi.responses import StreamingResponse
 
 from backend.api.deps import Config, Conn
+from backend.api.deps_auth import MaybeUser
 from backend.api.schemas.chat import AskRequest, AskResponse
 from backend.api.schemas.common import PassageOut
 from backend.rag import pipeline
@@ -21,11 +22,14 @@ def as_out(passage) -> PassageOut:
     return PassageOut(chunk_id=passage.chunk_id, citation=passage.citation,
                       kind=passage.chunk_type, sthana=passage.sthana,
                       chapter=passage.chapter_number, verse_range=passage.verse_range,
-                      text=passage.text, score=passage.score, tags=passage.topic_tags)
+                      text=passage.text, sanskrit=passage.sanskrit,
+                      transliteration=passage.transliteration,
+                      score=passage.score, tags=passage.topic_tags)
 
 
 @router.post("/chat", response_model=AskResponse, summary="Ask the Charaka Samhita")
-async def ask(request: AskRequest, conn: Conn, settings: Config) -> AskResponse:
+async def ask(request: AskRequest, conn: Conn, settings: Config,
+              user: MaybeUser) -> AskResponse:
     """Answer from the text, citing it.
 
     The answer is always logged, with the passages it was given, so that a reader
@@ -35,6 +39,11 @@ async def ask(request: AskRequest, conn: Conn, settings: Config) -> AskResponse:
         result = await pipeline.answer_question(
             conn, request.question.strip(), settings,
             user_ref=request.user_ref, top=request.top)
+        # A signed-in reader keeps their conversation; everyone else is answered
+        # exactly the same way and nothing about them is stored.
+        session_uuid = await pipeline.remember(
+            conn, user["user_id"], request.session_uuid, request.question.strip(), result
+        ) if user else None
     except EmbeddingError as error:
         raise HTTPException(503, f"Could not understand the question right now: {error}") from error
     except AnswerError as error:
@@ -44,7 +53,8 @@ async def ask(request: AskRequest, conn: Conn, settings: Config) -> AskResponse:
         answer_id=result.answer_id, question=result.question, answer=result.answer,
         citations=result.citations, passages=[as_out(p) for p in result.passages],
         matched_terms=result.matched_terms, route=result.route,
-        grounded=result.grounded, latency_ms=result.latency_ms)
+        grounded=result.grounded, latency_ms=result.latency_ms,
+        session_uuid=session_uuid)
 
 
 @router.post("/chat/stream", summary="Ask, and read the answer as it is written")

@@ -12,6 +12,10 @@ class PassageOut(BaseModel):
     chapter: int
     verse_range: str | None = None
     text: str
+    # The Sanskrit of the verse, so a reader can see the original rather than only
+    # a translation of it. Commentary has none; it is modern English.
+    sanskrit: str | None = None
+    transliteration: str | None = None
     score: float
     tags: list[str] = []
 

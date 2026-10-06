@@ -21,7 +21,8 @@ from starlette.middleware.base import BaseHTTPMiddleware
 log = logging.getLogger(__name__)
 
 # Only the paths that cost money. Browsing and health are free.
-COSTLY = ("/api/v1/chat", "/api/v1/search")
+# /auth is here for a different reason: not cost, but guessing passwords.
+COSTLY = ("/api/v1/chat", "/api/v1/search", "/api/v1/auth")
 
 
 class RateLimit(BaseHTTPMiddleware):

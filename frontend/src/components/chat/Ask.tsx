@@ -25,6 +25,7 @@ export function Ask({ compact = false }: { compact?: boolean }) {
   const [passages, setPassages] = useState<Passage[]>([]);
   const [terms, setTerms] = useState<string[]>([]);
   const [answerId, setAnswerId] = useState<number | null>(null);
+  const [sessionUuid, setSessionUuid] = useState<string | null>(null);
   const [error, setError] = useState("");
   const answerRef = useRef<HTMLDivElement>(null);
 
@@ -42,7 +43,7 @@ export function Ask({ compact = false }: { compact?: boolean }) {
     setError("");
 
     try {
-      for await (const item of askStreaming(trimmed)) {
+      for await (const item of askStreaming(trimmed, sessionUuid)) {
         if (item.event === "passages") {
           setPassages(item.data.passages);
           setTerms(item.data.matched_terms);

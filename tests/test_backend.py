@@ -19,7 +19,8 @@ from backend.rag.retriever import Passage, _words  # noqa: E402
 
 
 def passage(citation="Charaka Samhita, Sutrasthana 13.9-11", kind="verse", text="Ghee is best."):
-    return Passage(chunk_id="x", citation=citation, chunk_type=kind, text=text, score=0.5,
+    return Passage(chunk_id="x", citation=citation, chunk_type=kind, text=text,
+                   sanskrit=None, transliteration=None, score=0.5,
                    sthana="Sutrasthana", chapter_number=13, verse_range="9-11", topic_tags=[])
 
 

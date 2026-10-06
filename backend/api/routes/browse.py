@@ -69,8 +69,8 @@ async def chapter(conn: Conn, sthana: str, chapter: int) -> ChapterReadOut:
         SELECT kind, label, sanskrit, english, citation FROM closing_lines
         WHERE lower(sthana) = lower($1) AND chapter_number = $2""", sthana, chapter)
     commentary = await conn.fetch("""
-        SELECT chunk_id, citation, chunk_type, english_text, sthana, chapter_number,
-               verse_range, topic_tags, 1.0::real AS score
+        SELECT chunk_id, citation, chunk_type, english_text, sanskrit_text, transliteration,
+               sthana, chapter_number, verse_range, topic_tags, 1.0::real AS score
         FROM chunks WHERE lower(sthana) = lower($1) AND chapter_number = $2
           AND chunk_type = 'commentary' ORDER BY chunk_id""", sthana, chapter)
 
@@ -83,6 +83,8 @@ async def chapter(conn: Conn, sthana: str, chapter: int) -> ChapterReadOut:
         closing_lines=[dict(c) for c in closing],
         commentary=[as_out(Passage(chunk_id=r["chunk_id"], citation=r["citation"],
                                    chunk_type=r["chunk_type"], text=r["english_text"],
+                                   sanskrit=r["sanskrit_text"],
+                                   transliteration=r["transliteration"],
                                    score=1.0, sthana=r["sthana"],
                                    chapter_number=r["chapter_number"],
                                    verse_range=r["verse_range"],

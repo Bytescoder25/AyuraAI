@@ -35,6 +35,13 @@ class Settings(BaseSettings):
     vector_weight: float = 0.7     # the rest goes to full text
     max_answer_passages: int = 8
 
+    # --- accounts
+    # A token is signed with this; change it and every session ends. There is no
+    # default on purpose: a shared default secret is the same as no secret.
+    jwt_secret: str = Field(..., description="a long random string, from .env")
+    session_days: int = 30
+    cookie_secure: bool = False      # true wherever the site is served over HTTPS
+
     # --- service
     app_name: str = "Ayura — Charaka Samhita RAG"
     environment: str = "local"

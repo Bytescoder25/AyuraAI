@@ -12,6 +12,8 @@ class AskRequest(BaseModel):
                             description="passages to retrieve; the measured default is 8")
     user_ref: str | None = Field(default=None, max_length=100,
                                  description="whatever identifies a session, for the log")
+    session_uuid: str | None = Field(default=None,
+                                     description="continue this conversation; signed-in readers only")
 
 
 class AskResponse(BaseModel):
@@ -24,3 +26,5 @@ class AskResponse(BaseModel):
     route: str = Field(description="hybrid, term-filtered or browse")
     grounded: bool = Field(description="false when the answer cited nothing it was given")
     latency_ms: int
+    session_uuid: str | None = Field(default=None,
+                                     description="the conversation this was kept in, if signed in")

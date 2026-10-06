@@ -18,7 +18,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, RedirectResponse
 
 from backend.api.middleware.rate_limit import RateLimit
-from backend.api.routes import browse, chat, feedback, health, search
+from backend.api.routes import account, auth, browse, chat, feedback, health, search
 from backend.config import get_settings
 from backend.db import database
 
@@ -91,6 +91,8 @@ app.include_router(chat.router, prefix=API)
 app.include_router(search.router, prefix=API)
 app.include_router(browse.router, prefix=API)
 app.include_router(feedback.router, prefix=API)
+app.include_router(auth.router, prefix=API)
+app.include_router(account.router, prefix=API)
 
 
 # The unversioned paths this service started with. Kept as redirects so nothing

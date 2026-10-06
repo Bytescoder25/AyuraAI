@@ -39,8 +39,8 @@ exists today; the code is the detail, these are the map.
 | 3 | Embedding & database | complete: 3,137 vectors in Postgres, 22 checks pass |
 | 4 | RAG backend (FastAPI) | **complete**: /ask, /search, /verse, /feedback, answers logged |
 | 5 | Multilingual support | not started |
-| 6 | Auth & user features | not started |
-| 7 | Frontend (Next.js) | in progress: ask, explore, about, feedback |
+| 6 | Auth & user features | **complete**: accounts, history, favourites |
+| 7 | Frontend (Next.js) | **complete**: 11 of 12 checklist items (language selector needs Phase 5) |
 | 8 | Testing & QA | not started |
 | 9 | Deployment | not started |
 
@@ -245,6 +245,9 @@ cd frontend && npm run dev                          # http://localhost:3000
 | `/explore/[sthana]` | Its chapters, by title |
 | `/explore/[sthana]/[chapter]` | The chapter: Sanskrit, translation, second translation, transliteration, colophon |
 | `/about` | What was checked, **and what was not** |
+| `/auth/login`, `/auth/register` | accounts |
+| `/history` | your conversations, expandable |
+| `/favorites` | starred passages, with their Sanskrit |
 
 **The passages are not a footnote.** 69% of answers are composed from several
 passages that each only touch the question, so the interface shows them under
@@ -255,6 +258,29 @@ they cannot.
 
 **Feedback sits beside the answer** and carries its `answer_id`, which is what
 makes a complaint reproducible against `answers_log`.
+
+## Phase 6 — Accounts
+
+No account is needed to read or ask. An account keeps your conversations and the
+passages you star.
+
+| Route | |
+|---|---|
+| `POST /api/v1/auth/register`, `/login`, `/logout` | the session is an **httpOnly cookie**, so a script on the page cannot read it |
+| `GET /api/v1/auth/me` | returns `null` rather than 401 — being signed out is ordinary |
+| `DELETE /api/v1/auth/me` | deletes everything of theirs, by cascade |
+| `GET /api/v1/history`, `/history/{uuid}` | conversations, titled from the first question |
+| `GET/POST/DELETE /api/v1/favorites` | starred passages and answers, with a note |
+
+**Passwords** are hashed with scrypt from the standard library — salted, slow, no
+dependency to fall behind on security fixes. Sign-in gives the **same answer**
+whether the email is unknown or the password is wrong, and checks a password
+either way so the timing does not differ. Sign-in is rate limited alongside the
+costly routes, for a different reason: guessing.
+
+**One reader cannot reach another's.** Every query is scoped by the signed-in
+reader, never by a parameter the caller supplies, so a guessed conversation id is
+simply not found — tested in both directions.
 
 ## Where the data lives
 
