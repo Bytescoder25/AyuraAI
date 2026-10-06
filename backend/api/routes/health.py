@@ -8,20 +8,30 @@ will use to embed questions. A mismatch there silently breaks every search.
 from fastapi import APIRouter
 
 from backend.api.deps import Config, Conn
-from backend.db import database
 
 router = APIRouter(tags=["service"])
 
 
 @router.get("/health", summary="Liveness and readiness")
 async def health(conn: Conn, settings: Config) -> dict:
+    """One connection, not two.
+
+    This used to take a pooled connection through the dependency and then call
+    `database.healthy()`, which took a second from the same pool. Past the pool
+    size, every request held one connection while waiting for another that could
+    not come: the service stopped answering entirely. A load balancer polling this
+    endpoint would have been enough to cause it. Found by backend/load_test.py.
+
+    The dependency's connection is proof enough: if this query runs, the database
+    is reachable.
+    """
     chunks = await conn.fetchval("SELECT count(*) FROM chunks WHERE embedding IS NOT NULL")
     models = [r["embedding_model"] for r in await conn.fetch(
         "SELECT DISTINCT embedding_model FROM chunks WHERE embedding_model IS NOT NULL")]
     mismatch = [m for m in models if m != settings.embedding_model]
     return {
         "status": "ok" if chunks and not mismatch else "degraded",
-        "database": await database.healthy(),
+        "database": True,
         "chunks_embedded": chunks,
         "embedding_model": settings.embedding_model,
         # A query embedded by a different model lands nowhere near the corpus.

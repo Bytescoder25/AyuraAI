@@ -1,0 +1,61 @@
+{
+ "base": "http://localhost:8000",
+ "runs": [
+  {
+   "name": "browse the sthanas",
+   "path": "/api/v1/browse",
+   "requests": 200,
+   "concurrency": 20,
+   "codes": {
+    "200": 200
+   },
+   "per_second": 2027.7,
+   "median_ms": 5,
+   "p95_ms": 27,
+   "p99_ms": 32,
+   "slowest_ms": 35
+  },
+  {
+   "name": "read a chapter",
+   "path": "/api/v1/browse/Sutrasthana/13",
+   "requests": 100,
+   "concurrency": 10,
+   "codes": {
+    "200": 100
+   },
+   "per_second": 1500.8,
+   "median_ms": 6,
+   "p95_ms": 9,
+   "p99_ms": 9,
+   "slowest_ms": 9
+  },
+  {
+   "name": "health",
+   "path": "/health",
+   "requests": 200,
+   "concurrency": 20,
+   "codes": {
+    "200": 200
+   },
+   "per_second": 2146.7,
+   "median_ms": 6,
+   "p95_ms": 15,
+   "p99_ms": 16,
+   "slowest_ms": 16
+  },
+  {
+   "name": "search",
+   "path": "/api/v1/search?q=treatment+for+fever&top=8",
+   "requests": 30,
+   "concurrency": 5,
+   "codes": {
+    "200": 30
+   },
+   "per_second": 3.1,
+   "median_ms": 823,
+   "p95_ms": 3436,
+   "p99_ms": 4630,
+   "slowest_ms": 4630
+  }
+ ]
+}

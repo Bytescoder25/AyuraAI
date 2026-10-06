@@ -20,9 +20,18 @@ from starlette.middleware.base import BaseHTTPMiddleware
 
 log = logging.getLogger(__name__)
 
-# Only the paths that cost money. Browsing and health are free.
-# /auth is here for a different reason: not cost, but guessing passwords.
-COSTLY = ("/api/v1/chat", "/api/v1/search", "/api/v1/auth")
+# Two reasons to limit a path: it costs money, or it can be guessed at.
+#
+# Note what is NOT here. /auth/me is asked on every page load - the session lives
+# in an httpOnly cookie, so the page cannot read it and must ask - and it is one
+# indexed SELECT. Limiting it alongside sign-in locked readers out of their own
+# accounts while browsing, which the end-to-end tests caught.
+COSTLY = (
+    "/api/v1/chat",            # an embedding call plus an answer call
+    "/api/v1/search",          # an embedding call
+    "/api/v1/auth/login",      # guessable
+    "/api/v1/auth/register",   # guessable, and creates rows
+)
 
 
 class RateLimit(BaseHTTPMiddleware):
@@ -33,7 +42,13 @@ class RateLimit(BaseHTTPMiddleware):
 
     def who(self, request: Request) -> str:
         """Behind a proxy the client address is the proxy, so trust the header it
-        sets when there is one."""
+        sets when there is one.
+
+        Known limit: everyone behind one NAT - an office, a university, a phone
+        network - shares a bucket. Acceptable while the limit is about cost and
+        password guessing; if it ever starts refusing real readers, the counter
+        should key on the account for signed-in requests.
+        """
         forwarded = request.headers.get("x-forwarded-for")
         if forwarded:
             return forwarded.split(",")[0].strip()

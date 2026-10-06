@@ -10,7 +10,11 @@
   --color-parchment: #f3ece0;
   --color-ink: #2a2520;
   --color-ink-soft: #5c5349;
-  --color-saffron: #c2691a;
+  /* #a85512, not the brighter #c2691a it started as: that scored 3.68 against
+     cream where WCAG AA asks 4.5, and white on it scored 3.94. This passes both
+     (4.94 and 5.29) and still reads as saffron. Measured by the axe audit in
+     e2e/accessibility.spec.ts, which would otherwise have let it ship. */
+  --color-saffron: #a85512;
   --color-saffron-soft: #f5e4d2;
   --color-forest: #2f5d3f;
   --color-forest-soft: #e4ede6;

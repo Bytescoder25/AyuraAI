@@ -401,8 +401,49 @@ def test_costly_endpoints_are_rate_limited_but_reading_is_not():
     async def browse() -> dict:
         return {"ok": True}
 
+    @app.get("/api/v1/auth/me")
+    async def me() -> dict:
+        return {"ok": True}
+
     with Client(app) as c:
         codes = [c.get("/api/v1/search").status_code for _ in range(5)]
         assert codes == [200, 200, 200, 429, 429]
         assert c.get("/api/v1/search").headers.get("Retry-After")
         assert all(c.get("/api/v1/browse").status_code == 200 for _ in range(10))
+        # /auth/me is asked on every page load and costs one indexed SELECT.
+        # Limiting it locked readers out of their own accounts while browsing.
+        assert all(c.get("/api/v1/auth/me").status_code == 200 for _ in range(10))
+
+
+def test_health_does_not_hold_two_connections_at_once(client):
+    """It once took a pooled connection through its dependency and then a second
+    through database.healthy(). Past the pool size every request held one while
+    waiting for another that could not come, and the service stopped answering —
+    a load balancer polling this endpoint was enough to cause it.
+
+    Twice the pool must still answer.
+    """
+    from backend.config import get_settings
+
+    pool_size = get_settings().db_pool_max
+    for _ in range(pool_size * 2):
+        assert client.get("/health").status_code == 200
+
+
+def test_no_route_acquires_a_second_connection_from_the_pool():
+    """The same mistake anywhere else would have the same effect, so look for it
+    in the source rather than waiting to meet it in production."""
+    import ast
+    from pathlib import Path
+
+    # Read the code, not the prose: health.py's docstring names the very call it
+    # must not make, and a text search flagged the explanation as the fault.
+    opens_a_connection = {"connection", "healthy", "acquire"}
+    routes = Path(__file__).resolve().parents[1] / "backend" / "api" / "routes"
+    for file in routes.glob("*.py"):
+        tree = ast.parse(file.read_text(encoding="utf-8"))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute):
+                assert node.func.attr not in opens_a_connection, (
+                    f"{file.name}:{node.lineno} opens a connection while a route "
+                    f"already holds one")

@@ -17,6 +17,7 @@ exists today; the code is the detail, these are the map.
 | [commentary-plan.md](commentary-plan.md) | How the commentary is collected, and how Chakrapani will be added later as a separate voice |
 | [project-plan.md](project-plan.md) | The original ten-phase plan (Phases 3-9 are still as planned) |
 | [decisions.md](decisions.md) | The locked-in stack: OpenAI embeddings, pgvector, FastAPI, Next.js, Hetzner |
+| [next-phase2.md](next-phase2.md) | **Everything still outstanding**, gathered from every other document into one list |
 | [TODO.md](TODO.md) | Improvements for after launch: topic links, Chakrapani's commentary, an expert check of the translations |
 | [processing/vocab_candidates.md](processing/vocab_candidates.md) | The 184 reviewed vocabulary terms — the decision taken on each, kept so a rebuild reproduces it |
 
@@ -38,10 +39,10 @@ exists today; the code is the detail, these are the map.
 | 2 | Processing & chunking | complete: merge, chunking, tags |
 | 3 | Embedding & database | complete: 3,137 vectors in Postgres, 22 checks pass |
 | 4 | RAG backend (FastAPI) | **complete**: /ask, /search, /verse, /feedback, answers logged |
-| 5 | Multilingual support | not started |
+| 5 | Multilingual support | deferred — see [next-phase2.md](next-phase2.md) |
 | 6 | Auth & user features | **complete**: accounts, history, favourites |
 | 7 | Frontend (Next.js) | **complete**: 11 of 12 checklist items (language selector needs Phase 5) |
-| 8 | Testing & QA | not started |
+| 8 | Testing & QA | **complete**: 262 backend, 22 component, 72 end-to-end, load + accessibility |
 | 9 | Deployment | not started |
 
 ## Phase 1 — Scraping
@@ -281,6 +282,30 @@ costly routes, for a different reason: guessing.
 **One reader cannot reach another's.** Every query is scoped by the signed-in
 reader, never by a parameter the caller supplies, so a guessed conversation id is
 simply not found — tested in both directions.
+
+## Phase 8 — Testing and QA
+
+```bash
+.venv/bin/python -m pytest tests -q          # 262 backend tests
+cd frontend && npm test                      # 22 component tests
+cd frontend && npx playwright test           # 72 end-to-end, 4 browsers
+.venv/bin/python backend/load_test.py        # how it holds up
+```
+
+| What | Covers |
+|---|---|
+| **Backend** (pytest) | the pipeline, the API, accounts, and the data itself |
+| **Components** (Vitest) | citation links, shloka toggles, the hand-written SSE parser, forms |
+| **End to end** (Playwright) | Chromium, Firefox, WebKit and a phone — reading, accounts, and **accessibility** (axe, WCAG 2 AA) |
+| **Load** | reading stays under **27ms at p95**; a search is ~800ms, nearly all of it the embedding call |
+
+The e2e suite needs the API running with `RATE_LIMIT_PER_MINUTE=300`: four browser
+projects share one IP, which the limiter correctly treats as one caller.
+
+**Three real faults these found**, none visible from the backend tests alone: a
+`/health` route that deadlocked the whole service past the pool size, a saffron
+that failed colour contrast (3.68 where AA asks 4.5), and a rate limiter that
+locked signed-in readers out while browsing. All three are fixed and guarded.
 
 ## Where the data lives
 
