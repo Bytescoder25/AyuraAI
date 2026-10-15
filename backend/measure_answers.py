@@ -10,8 +10,12 @@ of which a machine can settle on its own.
 |---|---|---|
 | Fabricated citation | mechanical | the answer cites a verse it was never given |
 | Invented number | mechanical | a dose or duration the passages never state |
-| Unsupported claim | a second model pass | the commonest failure of a RAG answer |
+| Unsupported claim | two model passes | the commonest failure of a RAG answer |
 | Good Ayurveda? | **a human expert** | no machine can settle it |
+
+The unsupported-claim check is deliberately two passes: one to propose, one to
+re-check each proposal on its own. A single free-form pass was measured against
+the passages it had been given and over-flagged more than half the time.
 
 The mechanical checks run first and cost nothing. A fabricated citation is the
 most serious failure here: it is the one a reader cannot catch, because it looks
@@ -61,10 +65,28 @@ ANSWER:
 {answer}
 
 List any statement in the ANSWER that the PASSAGES do not support. Quote each one \
-briefly (under 15 words). Ignore statements that merely say the passages do not \
-cover something.
+**verbatim from the ANSWER**, under 15 words. Ignore statements that merely say the \
+passages do not cover something, and ignore a restatement of the question itself.
 
 Return ONLY a JSON array of strings. Return [] if every statement is supported."""
+
+# The first pass over-flags badly. Measured on 50 answers: of 27 claims it raised,
+# 15 had every content word present in the passages shown and four were stated
+# there word for word - "excessive food triggers all three dosha vitiation" was
+# called unsupported while sitting verbatim in passage 3. A free-form "list what is
+# wrong" invites a model to find something, so this second pass asks the opposite
+# question about one claim at a time, which it can actually settle.
+VERIFY = """PASSAGES:
+{passages}
+
+CLAIM: {claim}
+
+Do the passages above support this claim, in substance? Paraphrase is fine; the \
+wording need not match. Answer SUPPORTED if the passages state it, plainly imply \
+it, or say it in other words. Answer NOT_SUPPORTED only if the passages genuinely \
+do not say it.
+
+Reply with one word: SUPPORTED or NOT_SUPPORTED."""
 
 
 def normalise(text: str) -> str:
@@ -133,13 +155,41 @@ async def judge_answer(answer: str, passages, settings, cache: dict) -> list[str
         claims = json.loads(match.group(0)) if match else []
     except json.JSONDecodeError:
         claims = []
-    # The judge keeps returning the answer's own "the passages do not say X" as
-    # unsupported. Saying something is absent is not a claim about the text.
-    absence = re.compile(r"\b(do(es)? not|don't|doesn't|no (specific|explicit|mention)|"
-                         r"not (explicitly|specifically|provide|mention|state|cover))\b", re.I)
-    claims = [c for c in claims if isinstance(c, str) and not absence.search(c)]
-    cache[key] = claims
-    return claims
+    claims = [c for c in claims if isinstance(c, str) and not ABSENCE.search(c)]
+
+    # Each survivor is put back to the model on its own, and only a claim that
+    # fails this second look is counted. Cached per claim, so the two passes
+    # together cost one extra call per flag, not per answer.
+    confirmed = []
+    for claim in claims:
+        if await unsupported_on_review(claim, passages, settings, cache):
+            confirmed.append(claim)
+    cache[key] = confirmed
+    return confirmed
+
+
+# "the passages do not say", "is not covered", "no specific mention" - the answer
+# reporting a gap honestly. Saying something is absent is not a claim about the
+# text, and the first pass returns these constantly.
+ABSENCE = re.compile(
+    r"\b(do(es)? not|don't|doesn't|did not|"
+    r"no (specific|explicit|direct|further|clear|mention|information|details?)|"
+    r"not (explicitly|specifically|directly|provide\w*|mention\w*|state\w*|cover\w*|"
+    r"detail\w*|address\w*|specify|specified|include\w*|discuss\w*|found)|"
+    r"lack\w* (specific|detail|explicit)|silent on|absent from)\b", re.I)
+
+
+async def unsupported_on_review(claim: str, passages, settings, cache: dict) -> bool:
+    """Does a focused second pass agree this one claim is unsupported?"""
+    prompt = VERIFY.format(passages=_passages_text(passages), claim=claim)
+    key = "v:" + hashlib.sha256((settings.answer_model + prompt).encode()).hexdigest()
+    if key not in cache:
+        text, _ = await llm.complete(
+            "You judge whether a claim is supported by source passages. "
+            "You give credit for paraphrase and for what the passages plainly imply.",
+            prompt, settings, temperature=0, max_tokens=10)
+        cache[key] = "NOT_SUPPORTED" in text.upper()
+    return bool(cache[key])
 
 
 def _passages_text(passages, words: int = 220) -> str:
@@ -159,6 +209,9 @@ async def evaluate(conn, question: str, settings, cache: dict) -> dict:
         "answer": result.answer,
         "route": result.route,
         "passages": [p.citation for p in result.passages],
+        # The chunks as shown. A citation is not unique - 163 are shared by
+        # more than one chunk - so only these can re-check a claim exactly.
+        "passage_ids": [p.chunk_id for p in result.passages],
         "citations": result.citations,
         "cited_anything": bool(result.citations),
         "refused": refused,

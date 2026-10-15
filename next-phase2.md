@@ -63,7 +63,7 @@ an Ayurveda scholar looked, and only a scholar can:
 |---|---|---|
 | Are the translations faithful? | They come from two published sources, are attached to the right verses, and the Sanskrit matches the NIIMH edition | Whether a given English sentence renders the Sanskrit well. **0% expert-checked** |
 | Are the tags right? | **96.9%** on 100 chunks, judged by a second model | Whether a scholar would agree. `reports/tag_spot_check.md` is ready for one |
-| Are the answers good Ayurveda? | They are grounded, cited, and invent no doses | Whether the advice they describe is correctly characterised |
+| Are the answers good Ayurveda? | **90% clean** on 50 answers (2026-10-15): 100% cite a real passage, 0% invent a dose or a verse number | Whether the advice they describe is correctly characterised |
 
 **This is the single highest-value thing left.** An afternoon of a scholar reading
 50 answers and 50 translations would tell you more than any further tuning.
@@ -110,9 +110,36 @@ would be exact — the problem of §4 would not arise.
 | 26 chunks name no vocabulary term — philosophy, ethics, debate. They still have topic tags and search finds them | data-level.md |
 | 7.5% of topic tags are the model's own words. Measured **100% correct** on the sample; keep them | data-level.md |
 | 110 passages (2.4%) mark their verse number twice, so a half-line's translation can sit with the previous passage. Nothing is missing | processed-data.md §7a |
-| About 1 answer in 10 still cites a chapter it was not given. Left visible on purpose: a fault a reader can see beats one they cannot | phase-4-feedback-plan.md |
+| Citing a chapter it was not given: **2% (1 of 50)** on 2026-10-15, down from 10%. Left visible on purpose: a fault a reader can see beats one they cannot. 50 answers is a wide error bar — treat it as "a few percent", not as 2% | phase-4-feedback-plan.md |
 | "Partly" is 69% of answers and may never move. It is the normal shape of a classical text answering a modern question | phase-4-feedback-plan.md |
 | `processing/validate.py` from the original plan was never needed — `chunk.py` and `verify_processed.py` fail loudly already | TODO.md |
+
+---
+
+## 6a. The claim judge over-flagged, and was fixed (2026-10-15)
+
+`measure_answers.py` reported 40% of answers as containing an unsupported claim.
+**Most of that was the judge, not the answers.** Of 27 claims it raised, 15 had
+every content word present in the passages shown, and several were there word for
+word: *"excessive food triggers all three dosha vitiation"* was called unsupported
+while sitting verbatim in the passage, as were *Shadbindu taila* and *Naga guti*,
+both printed in a treatment table the model had been handed.
+
+The cause: asking a model to *"list what is unsupported"* invites it to find
+something. The fix is **two passes** — one proposes, then each proposal goes back
+on its own as *"do these passages support this, paraphrase included?"*. The flag
+rate fell from **40% to 8%**, and on inspection about half of the remaining 8%
+still does not survive reading, so the real rate is a few percent.
+
+Two smaller fixes came with it: the absence filter now catches *"is not covered"*
+and *"no specific mention"*, which were being counted as claims, and the report
+records `passage_ids` as well as citations — **163 citations are shared by more
+than one chunk**, so a citation alone could not re-check a claim against what was
+actually shown.
+
+**The lesson is the one from the citations:** a measurement needs checking as much
+as the thing it measures. A number nobody has read the failures behind is not
+evidence.
 
 ---
 
