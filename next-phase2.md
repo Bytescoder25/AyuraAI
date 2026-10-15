@@ -116,6 +116,80 @@ would be exact — the problem of §4 would not arise.
 
 ---
 
+## 6b. The feedback loop is now closed (2026-10-15)
+
+`feedback` had held `cause`, `status` and `resolution` since Phase 3 and **nothing
+ever wrote to them** - every complaint sat at `new` forever, which looks like a
+feedback loop while being a drawer. [backend/triage.py](backend/triage.py) closes
+it:
+
+    python backend/triage.py                  # what is waiting
+    python backend/triage.py --id 4           # replay it, with evidence
+    python backend/triage.py --id 4 --cause retrieval_missed \
+        --add-synonym "acid reflux=amlapitta" --golden
+    python backend/triage.py --verify         # did the fixes actually work?
+
+It replays a complaint from `answers_log`, gathers the evidence for which of the
+seven causes it is, applies the cheap fixes itself (`synonyms`, `known_gaps`), and
+**proves them**: `--verify` re-asks the question and checks the claim. The proof
+depends on the cause - a missing synonym is proved by the terms now being reached,
+a gap in the text by the note firing.
+
+Three complaints were triaged and verified end to end:
+
+| Complaint | Cause | Fix | Result |
+|---|---|---|---|
+| "what is leech therapy used for" | retrieval_missed | `leech -> jalauka` | route became term-filtered, 5 of 8 passages replaced |
+| "home remedy for acid reflux" | retrieval_missed | `acid reflux -> amlapitta` | 8 of 8 replaced; the answer now names *amlapitta* and its causes from Nidanasthana 3 instead of answering from the vomiting chapters |
+| "what is shirodhara…" | not_in_corpus | gap note | the note fires and the answer declines honestly, offering *shirobasti* |
+
+**`jalauka` is glossed "Hirudinea medicinalis"**, so no English bridge to "leech"
+could ever have existed. `--find leech` finds no term by gloss, then reads the
+book's own text: 17 chunks use the word, and *jalauka* is tagged on 7 of them.
+That path is how a term with a Latin gloss gets found at all.
+
+---
+
+## 6c. The fuzzy matcher routes on generic words - **not yet fixed**
+
+Found while verifying the first fix, and the more serious of the two. Adding
+`"leech therapy" -> jalauka` sent **"smoking therapy in ayurveda for breathing"**
+to *jalauka* - leeches - because `match_terms` compares question words against
+synonym phrases by trigram similarity, and "therapy" scores **0.57** against
+"leech therapy", over the 0.5 typo floor. It is not a typo of the phrase; it is a
+generic word inside it.
+
+That row was removed (`leech -> jalauka` alone does the job) and
+`fragment_risk()` now refuses to add another like it. **But the same fault
+already exists in the seeded dictionary, and triage cannot fix it:**
+
+| | Measured over the 500-question set |
+|---|---|
+| Questions picking up a term from a generic word | **65 of 502** |
+| …where it **decides the whole search** | **16** |
+
+The damaging ones, each sending a question to an unrelated term:
+
+- "how to treat scalp infection naturally" -> *mutrakrichhra* (urinary infection)
+- "ayurvedic remedy for excessive thinking" -> *atikrisha* (excessive emaciation)
+- "what causes mental disorders in ayurveda" -> *meha* (urinary disorders)
+- "how to prevent frequent illness" -> *adhyashana* (frequent eating)
+- "what causes excessive sweating" -> *atikrisha*
+
+Not all 16 are wrong: "what is good conduct in ayurveda" -> *sadvritta* and "how
+does ayurveda treat sense organs" -> *indriya* are both right, so a blunt rule
+would lose real matches. **The fix is a measured one**: require a fuzzy match to
+clear the genericness test `fragment_risk()` already uses - a word in more than
+5% of chunks is ordinary English, and the gap there is two orders of magnitude
+("therapy" 13%, "treatment" 25%, "disease" 27%, against "reflux" 0.2%) - then
+re-run the 500 questions and keep the change only if retrieval improves.
+
+Two of the five examples above, "scalp infection" and "excessive thinking", are
+**also** among the answers the quality run flagged, which suggests this is costing
+real accuracy rather than being a curiosity.
+
+---
+
 ## 6a. The claim judge over-flagged, and was fixed (2026-10-15)
 
 `measure_answers.py` reported 40% of answers as containing an unsupported claim.
@@ -170,6 +244,8 @@ for keeping all three kinds.
 1. **Deploy** (yours), with the four settings in §1.
 2. **An expert reads 50 answers and 50 translations** (§3). Largest unknown,
    smallest effort.
-3. **Watch `feedback` and `answers_log`.** They were built for this and hold
-   nothing but test traffic so far.
-4. Then whichever of §4, §5 and §2 real questions say matters.
+3. **Fix the generic-word routing** (§6c). Measured, bounded, and it touches 65
+   of 502 questions.
+4. **Watch `feedback` and `answers_log`.** `backend/triage.py` reads them now
+   (§6b); they still hold nothing but test traffic.
+5. Then whichever of §4, §5 and §2 real questions say matters.

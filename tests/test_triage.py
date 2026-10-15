@@ -1,0 +1,144 @@
+"""The triage tool, and the two bugs it had on its first run.
+
+Both were found by using it rather than by reading it, which is the argument for
+these tests existing at all:
+
+1. It said *"every word in the question is already in the dictionary"* for
+   "home remedy for acid reflux", where the dictionary knew **no** word of it.
+   It only listed phrases that had a lookalike, then reported the absence of a
+   list as the absence of a problem.
+2. Adding `"leech therapy" -> jalauka` sent *"smoking therapy in ayurveda"* to
+   jalauka, because the fuzzy matcher scores "therapy" against "leech therapy" at
+   0.57, over the 0.5 typo floor. A fix that breaks other questions is not a fix.
+
+These need Postgres, because the thing under test is trigram similarity and the
+real vocabulary; a fake would be testing the fake.
+"""
+
+import asyncio
+import re
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from backend import triage  # noqa: E402
+from backend.config import get_settings  # noqa: E402
+
+
+def run(coro):
+    return asyncio.run(coro)
+
+
+async def _with_conn(work):
+    import asyncpg
+    conn = await asyncpg.connect(get_settings().database_url)
+    try:
+        return await work(conn)
+    finally:
+        await conn.close()
+
+
+def ask(work):
+    return run(_with_conn(work))
+
+
+try:
+    ask(lambda c: c.fetchval("SELECT 1"))
+except Exception as error:  # noqa: BLE001 - no database, no point running these
+    pytest.skip(f"triage tests need Postgres: {error}", allow_module_level=True)
+
+
+# --- the fragment guard -----------------------------------------------------
+
+def test_a_phrase_reached_by_its_own_generic_word_is_refused():
+    """'therapy' scores over the typo floor against 'leech therapy'."""
+    assert "therapy" in ask(lambda c: triage.fragment_risk(c, "leech therapy", "jalauka"))
+
+
+def test_a_single_word_phrase_has_no_fragment_risk():
+    """There is no fragment of a one-word phrase, so nothing to collide with."""
+    assert ask(lambda c: triage.fragment_risk(c, "leech", "jalauka")) == []
+    assert ask(lambda c: triage.fragment_risk(c, "acidity", "amlapitta")) == []
+
+
+def test_a_phrase_of_two_distinctive_words_is_allowed():
+    """The guard must not refuse every multi-word phrase, only ambiguous ones.
+
+    "reflux" resembles only "acid reflux", so it reaches exactly one term and
+    carries no risk. An earlier version of the guard refused this too, which would
+    have made it useless: almost every two-word phrase trips a length-based rule.
+    """
+    assert ask(lambda c: triage.fragment_risk(c, "acid reflux", "amlapitta")) == []
+
+
+def test_add_synonym_refuses_the_hijacking_phrase():
+    try:
+        with pytest.raises(SystemExit):
+            ask(lambda c: triage.add_synonym(c, "leech therapy=jalauka"))
+    finally:
+        # These tests run against the real database, so if the guard ever
+        # regresses this test must not leave the bad row behind for the next one.
+        ask(lambda c: c.execute("DELETE FROM synonyms WHERE phrase = 'leech therapy'"))
+
+
+def test_add_synonym_rejects_a_tag_that_is_not_a_real_term():
+    with pytest.raises(SystemExit):
+        ask(lambda c: triage.add_synonym(c, "whatever=not_a_real_tag"))
+
+
+def test_add_synonym_wants_a_phrase_and_a_tag():
+    with pytest.raises(SystemExit):
+        ask(lambda c: triage.add_synonym(c, "no equals sign here"))
+
+
+# --- the evidence it gathers ------------------------------------------------
+
+def test_plain_english_words_are_reported_as_unknown():
+    """The first bug: a question of ordinary words must not look fully understood.
+
+    Nothing in the dictionary knows "acid reflux" as English, so every phrase of
+    it is unknown and the tool has to say so.
+    """
+    seen = ask(lambda c: triage.dictionary_check(c, "home remedy for reflux"))
+    unknown = {u["phrase"] for u in seen["unknown"]}
+    assert "reflux" in unknown
+    assert "remedy" in unknown
+
+
+def test_a_known_phrase_is_reported_as_known():
+    seen = ask(lambda c: triage.dictionary_check(c, "is licorice good for cough"))
+    assert any(k["phrase"] == "licorice" and k["tag"] == "yashtimadhu"
+               for k in seen["known"])
+
+
+def test_the_terms_a_question_landed_on_are_reported():
+    """So an operator can see where the search drifted to."""
+    ids = ask(lambda c: c.fetch(
+        "SELECT chunk_id FROM chunks WHERE 'jalauka' = ANY(mentions_flat) LIMIT 3"))
+    landed = ask(lambda c: triage.terms_landed_on(c, [r["chunk_id"] for r in ids]))
+    assert "jalauka" in dict(landed)
+
+
+# --- the tool and the schema must not drift apart ---------------------------
+
+def test_the_seven_causes_match_the_schema():
+    """`CAUSES` and the CHECK constraint have to name the same seven things.
+
+    If someone adds a cause to one and not the other, triage writes a value the
+    database rejects - at the moment of recording a complaint, which is the worst
+    moment to discover it.
+    """
+    sql = (ROOT / "embedding" / "db_setup.sql").read_text(encoding="utf-8")
+    block = re.search(r"cause\s+text\s+CHECK\s*\(cause\s+IN\s*\((.*?)\)\)", sql, re.S)
+    assert block, "could not find the cause CHECK constraint in db_setup.sql"
+    assert set(re.findall(r"'([a-z_]+)'", block.group(1))) == set(triage.CAUSES)
+
+
+def test_every_cause_says_what_it_is_and_what_to_do():
+    for name, pair in triage.CAUSES.items():
+        what, fix = pair
+        assert what and fix, name
