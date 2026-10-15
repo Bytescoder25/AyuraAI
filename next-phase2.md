@@ -140,14 +140,33 @@ rainwater is "heavy and viscid" where the text calls it *"cold, pure, wholesome,
 palatable, clear, and light in digestion"* - the opposite. So the true clean rate
 is around 96%, and the judge earned its keep on that one.
 
-**One repairable citation fault remains**, and it is the same question both times.
-Asked for oil for dry skin, the model takes the *Sharirasthana 7* commentary on
+**That citation fault is now repaired too.** It was the same question both times:
+asked for oil for dry skin, the model takes the *Sharirasthana 7* commentary on
 skin and attributes it to "Charaka Samhita, **Sutrasthana** 7 — Vidhi Vimarsha,
-applied inferences: Special significance of skin in Ayurveda": the right heading,
-the wrong sthana and a renamed source. `repair_citations()` leaves it because it
-matches on the sthana and chapter first, and no passage came from Sutrasthana 7.
-The heading after the em-dash identifies **exactly one** passage, so matching on
-that when it is unambiguous would repair this class. Untried and unmeasured.
+applied inferences: Special significance of skin in Ayurveda" - the right heading,
+the wrong sthana, a renamed source. The place and chapter rules both declined,
+because no passage came from Sutrasthana 7, but the heading after the dash names
+**exactly one** passage that was given, so `_heading()` repairs it.
+
+Replayed against the answer stored in the report: 2 repairs, nothing left pointing
+at a passage that was never supplied. Re-measured on 50 answers:
+
+| | before §6c/§6d | after | after the heading repair |
+|---|---|---|---|
+| clean | 90% | 94% | **98%** |
+| invented citation | 2% | 2% | **0%** |
+| unsupported (judged) | 8% | 4% | **2%** |
+
+**Each step is one or two answers out of 50, so the percentages are not the
+evidence** - the replay is, and it is deterministic. The one remaining flag is a
+hedge the model reached for: "which could potentially relate to conditions
+involving excessive mental activity".
+
+The guard is what keeps this from hiding faults rather than fixing them. A heading
+is used only when it names exactly one passage given, so a generic one such as
+"Tattva Vimarsha, fundamental principles" - which many chapters carry - still
+repairs nothing, and a heading from no supplied passage stays visible as the
+invention it is. Three tests cover those refusals.
 
 ---
 

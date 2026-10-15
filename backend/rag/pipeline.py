@@ -57,6 +57,27 @@ def _place(citation: str) -> str:
 
 CHAPTER_IN_CITATION = re.compile(r"([A-Za-z]+sthana)\s+(\d+)", re.I)
 
+# "CarakaSamhitaOnline commentary, Sharirasthana 7 — Vidhi Vimarsha, applied
+# inferences: Special significance of skin in Ayurveda" splits here, leaving the
+# section's own title. A verse citation has no dash, so it has no heading.
+HEADING_SPLIT = re.compile(r"\s+[—–-]\s+")
+
+
+def _heading(citation: str) -> str:
+    """The section title after the dash, which is what a commentary chunk is named.
+
+    Measured twice on "ayurvedic oil for dry skin": the model reads the
+    Sharirasthana 7 commentary on skin correctly and then files it under
+    "Sutrasthana 7" with the source renamed. Neither the place nor the chapter
+    matches any passage, so the earlier repairs decline - but the heading,
+    "Special significance of skin in Ayurveda", names exactly one of the passages
+    it was given. A heading is only used when it is unambiguous among them, so a
+    generic one like "Tattva Vimarsha, fundamental principles", which several
+    chapters share, still repairs nothing.
+    """
+    parts = HEADING_SPLIT.split(citation or "", maxsplit=1)
+    return re.sub(r"[^a-z0-9]+", " ", parts[1].lower()).strip() if len(parts) > 1 else ""
+
 
 def _chapter(citation: str) -> tuple[str, str] | None:
     """(sthana, chapter) — what a citation points at before the verse numbers."""
@@ -75,6 +96,7 @@ def repair_citations(answer: str, passages: list[Passage]) -> tuple[str, int]:
     """
     exact = {p.citation for p in passages}
     places = [(_place(p.citation), p.citation) for p in passages]
+    headings = [(_heading(p.citation), p.citation) for p in passages]
     repaired = 0
 
     def best(found: str) -> str | None:
@@ -108,6 +130,17 @@ def repair_citations(answer: str, passages: list[Passage]) -> tuple[str, int]:
         if real and real != found:
             repaired += 1
             return f"[{real}]"
+        # Right section, wrong sthana - the model kept the heading and changed
+        # where it lives. Repairable because the heading names one passage only.
+        mark = _heading(found)
+        if mark:
+            titled = {real for heading, real in headings if heading == mark}
+            if len(titled) == 1:
+                only = titled.pop()
+                if only != found:
+                    repaired += 1
+                    return f"[{only}]"
+
         # Right chapter, a verse number the model constructed. Measured at 17.5%
         # of answers: it reads as precise and is not.
         here = _chapter(found)

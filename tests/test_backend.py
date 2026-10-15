@@ -226,6 +226,63 @@ def test_a_shortened_citation_is_expanded_to_the_real_one():
     assert "applied inferences: Hair care" in fixed
 
 
+def test_the_wrong_sthana_is_repaired_from_the_heading():
+    """The real case, caught twice by `measure_answers.py` on the same question.
+
+    Asked for oil for dry skin, the model reads the Sharirasthana 7 commentary on
+    skin correctly, then files it under "Sutrasthana 7" and renames the source.
+    Neither the place nor the chapter matches any passage given, so every earlier
+    repair declines - but the heading names exactly one of them.
+    """
+    given = [passage(citation="CarakaSamhitaOnline commentary, Sharirasthana 7 — Vidhi "
+                              "Vimarsha, applied inferences: Special significance of skin "
+                              "in Ayurveda", kind="commentary"),
+             passage(citation="Charaka Samhita, Chikitsasthana 7.1-10")]
+    answer = ("Skin has six layers [Charaka Samhita, Sutrasthana 7 — Vidhi Vimarsha, "
+              "applied inferences: Special significance of skin in Ayurveda].")
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 1
+    assert "CarakaSamhitaOnline commentary, Sharirasthana 7" in fixed
+    assert "Sutrasthana 7" not in fixed
+
+
+def test_a_heading_shared_by_two_passages_is_not_guessed():
+    """"Tattva Vimarsha, fundamental principles" is a heading many chapters carry.
+
+    When it names more than one passage given, which was meant is not knowable, so
+    the heading repair must decline exactly as the place repair does.
+    """
+    given = [passage(citation="CarakaSamhitaOnline commentary, Chikitsasthana 6 — "
+                              "Tattva Vimarsha, fundamental principles", kind="commentary"),
+             passage(citation="CarakaSamhitaOnline commentary, Nidanasthana 4 — "
+                              "Tattva Vimarsha, fundamental principles", kind="commentary")]
+    answer = "It explains [Charaka Samhita, Sutrasthana 9 — Tattva Vimarsha, " \
+             "fundamental principles]."
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 0
+    assert "Sutrasthana 9" in fixed
+
+
+def test_a_heading_matching_nothing_given_is_left_visible():
+    """A heading from no passage given is an invention, and stays readable."""
+    given = [passage(citation="CarakaSamhitaOnline commentary, Sharirasthana 7 — Vidhi "
+                              "Vimarsha, applied inferences: Special significance of skin "
+                              "in Ayurveda", kind="commentary")]
+    answer = "See [Charaka Samhita, Sutrasthana 7 — Vidhi Vimarsha, applied " \
+             "inferences: Researches on diabetes]."
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 0
+    assert "Researches on diabetes" in fixed
+
+
+def test_a_verse_citation_has_no_heading_to_match_on():
+    """A verse citation carries no dash, so the heading rule cannot fire on it and
+    an invented verse number is still handled by the chapter rule alone."""
+    assert pipeline._heading("Charaka Samhita, Sutrasthana 13.9-11") == ""
+    assert pipeline._heading("CarakaSamhitaOnline commentary, Sutrasthana 6 — Introduction") \
+        == "introduction"
+
+
 def test_an_ambiguous_citation_is_not_guessed():
     """Two passages from the same chapter: a bare chapter citation could mean
     either, so it stays as it is - and counts as no repair, because nothing changed."""
