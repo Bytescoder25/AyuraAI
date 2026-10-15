@@ -276,45 +276,40 @@ async def replay(conn: asyncpg.Connection, feedback_id: int, settings) -> dict |
 
 # A word this common in the book is ordinary English, not a term. Measured over
 # the 3,137 chunks: "therapy" appears in 411 (13%), "treatment" in 791 (25%),
-# "disease" in 848 (27%) - while "reflux" appears in 7 (0.2%), "acidity" in 3 and
-# "leech" in 9. The gap is two orders of magnitude, so the threshold is not
-# delicate; 5% sits in the empty middle of it.
+# "disease" in 848 (27%) - while "reflux" appears in 7 (0.2%) and "leech" in 9.
 GENERIC_SHARE = 0.05
 
 
 async def fragment_risk(conn: asyncpg.Connection, phrase: str, tag: str) -> list[str]:
-    """Words of a phrase that would route questions by accident.
+    """Words of a phrase that would reach it by fuzzy match and route by accident.
 
-    The fuzzy pass in `match_terms` compares a question's words against synonym
-    phrases by trigram similarity, to survive typos. A multi-word phrase can
-    therefore be reached by one of its own words: "therapy" scores 0.57 against
-    "leech therapy", over the 0.5 floor. So adding that phrase sent *"smoking
-    therapy in ayurveda"* to **jalauka** - leeches - which is how this guard came
-    to exist.
+    **Most of what this guarded is now handled in the retriever.** When it was
+    written, a single word could reach a phrase it is merely one of the words of -
+    "therapy" scores 0.57 against "leech therapy" - and adding that phrase sent
+    "smoking therapy in ayurveda" to *jalauka*. `match_terms` now rejects a probe
+    that **is** a word of the phrase (retriever.py, the `string_to_array`
+    condition), so that whole class is impossible and this must not re-flag it:
+    doing so refused `"gain weight" -> karshya`, which is correct and safe,
+    because its own word "weight" looked dangerous.
 
-    A word of the phrase is a risk when it can reach the phrase **and** either:
-
-    - it is ordinary English, by how much of the book uses it (`GENERIC_SHARE`);
-      "therapy" is in 13% of chunks and means nothing in particular, or
-    - it already reaches a different term, so which one wins is arbitrary - the
-      same test `processing/vocab.py` applies to variant forms, dropping those
-      two entries both claim.
-
-    "reflux" passes both: it is in 0.2% of chunks and reaches only *amlapitta*, so
-    it is simply a shorter way of saying "acid reflux" and is allowed.
-
-    Measured across the 500-question set before this existed: 65 questions picked
-    up a term this way, and for 16 it decided the whole search - sending "how to
-    treat scalp infection" to *mutrakrichhra* (urinary infection).
+    What is left is the near miss: a word that is *not* a word of the phrase but
+    still resembles it, such as "therapies" against "leech therapy". That one the
+    retriever will still use, so it is still worth refusing when the word is
+    ordinary English or already claimed by another term.
     """
-    if len(phrase.split()) < 2:
+    words = phrase.split()
+    if len(words) < 2:
         return []
+    own = set(words)
     total = await conn.fetchval("SELECT count(*) FROM chunks")
     risky = []
-    for word in (w for w in phrase.split() if len(w) >= 4):
-        reaches_phrase = await conn.fetchval(
-            "SELECT similarity($1, $2) >= $3", phrase, word, retriever.FUZZY_FLOOR)
-        if not reaches_phrase:
+    # Plural and -ing forms are the near misses that actually occur; a word of the
+    # phrase itself is skipped, because the retriever already refuses it.
+    for word in {w + "s" for w in words} | {w + "es" for w in words}:
+        if word in own or len(word) < 5:
+            continue
+        if not await conn.fetchval("SELECT similarity($1, $2) >= $3",
+                                   phrase, word, retriever.FUZZY_FLOOR):
             continue
         used_in = await conn.fetchval(
             r"SELECT count(*) FROM chunks WHERE english_text ~* ('\m' || $1 || '\M')", word)
@@ -322,10 +317,14 @@ async def fragment_risk(conn: asyncpg.Connection, phrase: str, tag: str) -> list
             SELECT DISTINCT s.tag FROM synonyms s
             WHERE s.phrase % $1 AND similarity(s.phrase, $1) >= $2""",
             word, retriever.FUZZY_FLOOR)
-        reaches = {r["tag"] for r in rows} | {tag}
-        if used_in / max(total, 1) > GENERIC_SHARE or len(reaches) >= 2:
+        if used_in / max(total, 1) > GENERIC_SHARE or len({r["tag"] for r in rows} | {tag}) >= 2:
             risky.append(word)
-    return risky
+    return sorted(risky)
+
+
+# A complaint names a condition, a therapy, a herb or a part of the body. When a
+# phrase is pointed at a *property* term instead, it is usually a false friend.
+PROPERTY_CATEGORIES = {"quality", "taste"}
 
 
 async def add_synonym(conn: asyncpg.Connection, pair: str, force: bool = False) -> tuple[str, str]:
@@ -333,9 +332,32 @@ async def add_synonym(conn: asyncpg.Connection, pair: str, force: bool = False) 
     phrase, _, tag = (p.strip().lower() for p in pair.partition("="))
     if not phrase or not tag:
         raise SystemExit(f"--add-synonym wants \"phrase=tag\", got {pair!r}")
-    known = await conn.fetchval("SELECT 1 FROM vocabulary WHERE tag = $1", tag)
-    if not known:
+    term = await conn.fetchrow(
+        "SELECT tag, english, category FROM vocabulary WHERE tag = $1", tag)
+    if term is None:
         raise SystemExit(f"{tag!r} is not a vocabulary term; a synonym must point at a real one")
+
+    # Say out loud what is being pointed at. A tag's meaning in *this* corpus is
+    # not always its meaning in classical Sanskrit, and a bridge built on the
+    # wrong sense is invisible afterwards.
+    sample = await conn.fetchval("""
+        SELECT left(english_text, 120) FROM chunks
+        WHERE $1 = ANY(mentions_flat) ORDER BY length(english_text) LIMIT 1""", tag)
+    print(f"  {tag!r} is a {term['category']} meaning \"{term['english']}\"")
+    print(f"     e.g. {' '.join((sample or '').split())[:96]}…")
+
+    # The measured near-miss: *vishada* reads like "dejection" and in this corpus
+    # is a `quality` glossed "non-slimy", used of blood texture. Pointing
+    # "anxiety" at it would have answered from bloodletting passages. A property
+    # word is almost never what a complaint means, so it has to be forced.
+    if term["category"] in PROPERTY_CATEGORIES and not force:
+        print(f"  REFUSED {phrase!r} -> {tag!r}")
+        print(f"    {tag!r} is a {term['category']}, not a condition or a therapy. In this corpus")
+        print(f"    it means \"{term['english']}\" - check that is really what {phrase!r} means.")
+        print(f"    Measured: 'anxiety' -> vishada looked obvious and vishada is a quality")
+        print(f"    glossed \"non-slimy\", so the answer would come from bloodletting passages.")
+        print(f"    Pass --force if the property really is the subject of the question.")
+        raise SystemExit(1)
     held = await conn.fetchval("SELECT count(*) FROM chunks WHERE $1 = ANY(mentions_flat)", tag)
     if not held:
         raise SystemExit(f"{tag!r} is a term but no chunk mentions it; the fix would do nothing")
@@ -474,6 +496,13 @@ async def main_async(args) -> int:
             return 0
         if args.verify:
             return await verify(conn, settings)
+        if args.id is None and (args.add_synonym or args.add_gap):
+            # Dictionary upkeep that is not answering a complaint. Same guards.
+            for pair in args.add_synonym or []:
+                await add_synonym(conn, pair, force=args.force)
+            for spec in args.add_gap or []:
+                await add_gap(conn, spec)
+            return 0
         if args.id is None:
             await waiting(conn, args.status)
             return 0

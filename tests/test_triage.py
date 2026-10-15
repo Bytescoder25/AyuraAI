@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from backend import triage  # noqa: E402
+from backend.rag import retriever  # noqa: E402
 from backend.config import get_settings  # noqa: E402
 
 
@@ -54,9 +55,30 @@ except Exception as error:  # noqa: BLE001 - no database, no point running these
 
 # --- the fragment guard -----------------------------------------------------
 
-def test_a_phrase_reached_by_its_own_generic_word_is_refused():
-    """'therapy' scores over the typo floor against 'leech therapy'."""
-    assert "therapy" in ask(lambda c: triage.fragment_risk(c, "leech therapy", "jalauka"))
+def test_a_word_of_the_phrase_is_no_longer_the_guard_s_business():
+    """The retriever fixed this class structurally, so the guard must not re-flag it.
+
+    "therapy" does score 0.57 against "leech therapy", and that once sent "smoking
+    therapy in ayurveda" to *jalauka*. `match_terms` now refuses a probe that **is**
+    a word of the phrase, so the hijack is impossible. While `fragment_risk` still
+    flagged it, it refused `"gain weight" -> karshya` as well - correct and safe,
+    blocked because its own word "weight" looked dangerous.
+    """
+    assert ask(lambda c: triage.fragment_risk(c, "leech therapy", "jalauka")) == []
+    assert ask(lambda c: triage.fragment_risk(c, "gain weight", "karshya")) == []
+
+
+def test_the_retriever_is_what_now_protects_that_case():
+    """The guard was dropped only because the real code refuses it. Prove that."""
+    try:
+        ask(lambda c: triage.add_synonym(c, "leech therapy=jalauka"))
+        # "therapy" alone must still reach nothing, with the phrase in the table.
+        assert ask(lambda c: retriever.match_terms(c, "smoking therapy in ayurveda")) == []
+        assert ask(lambda c: retriever.match_terms(c, "steam therapy benefits")) == []
+        # and the phrase itself still works
+        assert "jalauka" in ask(lambda c: retriever.match_terms(c, "what is leech therapy used for"))
+    finally:
+        ask(lambda c: c.execute("DELETE FROM synonyms WHERE phrase = 'leech therapy'"))
 
 
 def test_a_single_word_phrase_has_no_fragment_risk():
@@ -75,14 +97,22 @@ def test_a_phrase_of_two_distinctive_words_is_allowed():
     assert ask(lambda c: triage.fragment_risk(c, "acid reflux", "amlapitta")) == []
 
 
-def test_add_synonym_refuses_the_hijacking_phrase():
+def test_add_synonym_refuses_a_property_word():
+    """The measured near miss: *vishada* reads like "dejection" and in this corpus
+    is a `quality` glossed "non-slimy", used of blood texture. Pointing "anxiety"
+    at it would have answered from bloodletting passages."""
+    with pytest.raises(SystemExit):
+        ask(lambda c: triage.add_synonym(c, "anxiety=vishada"))
+
+
+def test_a_property_word_can_still_be_forced():
+    """Sometimes the property really is the subject, so the refusal is not absolute."""
     try:
-        with pytest.raises(SystemExit):
-            ask(lambda c: triage.add_synonym(c, "leech therapy=jalauka"))
+        ask(lambda c: triage.add_synonym(c, "non slimy=vishada", force=True))
+        assert ask(lambda c: c.fetchval(
+            "SELECT tag FROM synonyms WHERE phrase = 'non slimy'")) == "vishada"
     finally:
-        # These tests run against the real database, so if the guard ever
-        # regresses this test must not leave the bad row behind for the next one.
-        ask(lambda c: c.execute("DELETE FROM synonyms WHERE phrase = 'leech therapy'"))
+        ask(lambda c: c.execute("DELETE FROM synonyms WHERE phrase = 'non slimy'"))
 
 
 def test_add_synonym_rejects_a_tag_that_is_not_a_real_term():

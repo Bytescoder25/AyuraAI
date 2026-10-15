@@ -320,6 +320,108 @@ before after-generic`.
 
 ---
 
+## 6e. Tested against what people actually search (2026-10-15)
+
+92 questions built from Google's most-searched health queries - bronchitis,
+lupus, hydration, fatigue, hair loss, cholesterol, kidney stones, dandruff - plus
+common symptom searches. Run through the real `match_terms`:
+
+| | |
+|---|---|
+| dictionary found a term | 51 of 92 (55%) |
+| **found nothing, so the search ran on guesswork** | **41 of 92 (45%)** |
+
+**Three corrections came out of this, each one of mine.**
+
+**1. Eight of the 27 mappings I proposed would have made the system worse.** Only
+reading each term's gloss and a sample caught them:
+
+| proposed | what it means *in this corpus* | would have answered from |
+|---|---|---|
+| anxiety → **vishada** | a `quality`: "non-slimy" | **bloodletting passages** |
+| gallstones → **ashmari** | **urinary** calculus | urination, semen obstruction |
+| white discharge → **pradara** | excessive menstrual **bleeding** | the opposite symptom |
+| ovulation → **artava** | menstrual **blood** | menstruation |
+| eyesight → **timira** | **cataract** | one eye disease |
+| cancer → **arbuda** | tumour | *udara roga*, abdominal swelling |
+| cholesterol → **meda** | body fat | a modern concept |
+| bronchitis → **kasa** | cough | a modern diagnosis |
+
+*vishada* is the warning. It reads like "dejection" and classical Sanskrit allows
+that, but here it is a property word used of blood texture. `add_synonym` now
+prints the gloss and a sample for every addition and **refuses a `quality` or
+`taste` term** unless forced.
+
+**2. My "14 genuine gaps" were almost all wrong.** Only **2** are - covid and dark
+circles. The rest are in the corpus, in the modern commentary, and writing a gap
+note would have made the system state a falsehood:
+
+| | chunks | reality |
+|---|---|---|
+| cholesterol | 36 | retrieval already finds it |
+| vitamin D | 43 | works |
+| smoking | 39 | works |
+| anxiety | 61 | works - so the *vishada* row was needless as well as harmful |
+| **hormones** | **44** | **retrieval misses it** |
+| **bad breath** | **91** | misses |
+| **depression** | **79** | misses |
+| **gallstones** | **49** | misses |
+| lupus | 5 | misses |
+
+**3. `fragment_risk` had gone stale and refused a safe row.** It blocked
+`"gain weight" → karshya` because its own word "weight" looked dangerous - a risk
+the §6c retriever fix had already made impossible. The file also held **two
+definitions** of it, the stale one winning. Removed, and the two tests asserting
+the old behaviour were rewritten to assert the new truth, one of them proving the
+*retriever* refuses the hijack, since that is the only reason dropping the guard
+is safe.
+
+**What was applied:** 21 rows over 10 verified mappings (*bhrama*, *galaganda*,
+*karshya*, *shukra*, *vatarakta*, *pandu*, *visha*, *karna*, *artava*,
+*rasayana*), and 2 gap notes.
+
+| | before | after |
+|---|---|---|
+| real-world questions reaching a term | 51 of 92 (55%) | **62 of 92 (67%)** |
+| the 502-question set | 150 yes / 40 no | **151 yes / 40 no** |
+
+**On the old set: 0 better, 0 worse** - the harness says *"too close to call."*
+That is the honest reading. These rows target phrasings the 502-question set
+barely contains, so its verdict is silence, not approval. The coverage figure is
+what moved, and coverage is not yet accuracy.
+
+Opposite directions were checked, because this is where a wrong row does real
+harm: "gain weight" reaches *karshya* (emaciation) and "lose weight" reaches
+*sthaulya* (obesity). Mapping the bare word "weight" would have sent people
+wanting to gain to the chapter on reducing. It was deliberately not added.
+
+---
+
+## 6f. Rare words sink in the blend - **the biggest retrieval fault found so far**
+
+The §6e work exposed something larger than any dictionary gap. **The material is
+there and retrieval cannot reach it:**
+
+- *hormones* - **44 chunks**, 1 returned
+- *bad breath* - **91 chunks**, 1 returned
+- *depression* - **79 chunks**, 1 returned
+- *gallstones* - **49 chunks**, 1 returned
+- *lupus* - 5 chunks, **0** returned
+
+A rare word mentioned once inside a long passage earns a low `ts_rank`, and the
+vector half carries 70% of the blend, so the chunk that literally contains the
+word loses to eight that are vaguely on topic. No synonym fixes this: these are
+English words in the modern commentary, with no Sanskrit term to bridge to.
+
+**The shape of a fix:** guarantee a place in the candidate pool for chunks that
+contain a question word which is *rare* in the corpus - the same genericness
+measure `fragment_risk` already uses, read the other way round. Then re-run the
+502 and keep it only if it wins.
+
+This is now the first retrieval item, ahead of anything in §6e.
+
+---
+
 ## 7. What Phase 8 found, so it is not forgotten
 
 Three real faults, each found by a kind of test that did not exist before:
@@ -347,9 +449,11 @@ for keeping all three kinds.
 1. **Deploy** (yours), with the four settings in §1.
 2. **An expert reads 50 answers and 50 translations** (§3). Largest unknown,
    smallest effort.
-3. **Sort the remaining 40 "no" questions** into "retrieval missed it" and "the
+3. **Stop rare words sinking in the blend** (§6f). 44 chunks on hormones, 1
+   returned. Larger than any dictionary gap, and measurable with one command.
+4. **Sort the remaining 40 "no" questions** into "retrieval missed it" and "the
    text does not contain it" (§6d). The second kind is §3's expert gap, and only
    a reader can tell them apart.
-4. **Watch `feedback` and `answers_log`.** `backend/triage.py` reads them now
+5. **Watch `feedback` and `answers_log`.** `backend/triage.py` reads them now
    (§6b); they still hold nothing but test traffic.
-5. Then whichever of §4, §5 and §2 real questions say matters.
+6. Then whichever of §4, §5 and §2 real questions say matters.
