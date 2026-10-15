@@ -111,6 +111,18 @@ async def one(pool, question: str, category: str, settings,
             "top_score": round(found.passages[0].score, 4) if found.passages else 0.0}
 
 
+def diff_only(first: str, second: str) -> int:
+    """Compare two reports already on disk. No embeddings, no judging, no cost."""
+    paths = [REPORTS / f"retrieval_{label}.json" for label in (first, second)]
+    for path in paths:
+        if not path.exists():
+            print(f"missing: {path.relative_to(ROOT)}")
+            return 1
+    before, after = (json.loads(p.read_text(encoding="utf-8")) for p in paths)
+    compare(before, after)
+    return 0
+
+
 async def main_async(args) -> int:
     settings = get_settings()
     vectors, verdicts = load(VECTORS), load(VERDICTS)
@@ -209,10 +221,17 @@ def compare(before: dict, after: dict) -> None:
 
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--label", required=True, help="name this run, e.g. before / after")
+    p.add_argument("--label", help="name this run, e.g. before / after")
+    p.add_argument("--diff", nargs=2, metavar=("EARLIER", "LATER"),
+                   help="compare two reports already on disk, without running anything")
     p.add_argument("--compare", help="an earlier label to compare against")
     p.add_argument("--sample", type=int, help="only the first N questions")
-    return asyncio.run(main_async(p.parse_args()))
+    args = p.parse_args()
+    if args.diff:
+        return diff_only(*args.diff)
+    if not args.label:
+        p.error("--label is required unless --diff is given")
+    return asyncio.run(main_async(args))
 
 
 if __name__ == "__main__":

@@ -140,6 +140,34 @@ def _words(question: str) -> list[str]:
 # rejects the last; a wrong term is worse than no term.
 FUZZY_FLOOR = 0.5
 
+# Words that must never drive a fuzzy match. Not stopwords - they still count for
+# an *exact* match, so "cause of disease" still reaches *nidana*. The problem is
+# only the near miss: these are the scaffolding of a question rather than its
+# subject, and the term they land on is useless as a filter.
+#
+# Every one is here because it was measured over the 500 questions, with the count
+# of questions it damaged:
+#
+#   "causes"/"caused" -> hetu ("cause")        41 questions
+#   "naturally"       -> prakrita ("natural")  40
+#   "health"/"healthy"-> swastha ("healthy")   18
+#   "signs"           -> lakshana ("sign")      7
+#   "patients"        -> rogi ("patient")       3
+#   "chest"           -> chesta ("activity")    3   a false friend, not a meaning
+#   "rashes"          -> rashi ("quantity")     1   likewise
+#   "colds"           -> sheeta ("cold")        1   the quality, not the illness
+#
+# A category rule was tried first and the data refuted it: *hetu* and *prakrita*
+# are `concept` and `quality` terms, but so are *nidra* (sleep), *garbha*
+# (pregnancy), *viruddha* (incompatible food) and *panchamahabhuta* (the five
+# elements), which are exactly the matches worth keeping. The split is not in the
+# term's category, it is in whether the question word names a subject.
+NEVER_FUZZY = {
+    "cause", "causes", "caused", "causing",
+    "natural", "naturally", "health", "healthy", "healthily", "unhealthy",
+    "sign", "signs", "patient", "patients", "chest", "cold", "colds", "rash", "rashes",
+}
+
 
 async def match_terms(conn: asyncpg.Connection, question: str) -> list[str]:
     """What the book calls the things the question names.
@@ -163,7 +191,8 @@ async def match_terms(conn: asyncpg.Connection, question: str) -> list[str]:
     # never be second-guessed.
     matched_exactly = {r["phrase"] for r in rows} | {w for w in phrases if w in
                                                      {r["tag"] for r in direct}}
-    unmatched = [w for w in phrases if w not in matched_exactly and len(w) >= 5]
+    unmatched = [w for w in phrases if w not in matched_exactly and len(w) >= 5
+                 and not any(part in NEVER_FUZZY for part in w.split())]
     if unmatched:
         # The last condition kills a whole class of wrong match. A single word is
         # scored against multi-word phrases too, so it can reach a phrase it is

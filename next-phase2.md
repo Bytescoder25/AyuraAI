@@ -203,33 +203,66 @@ chunks came back*, so the second run bought only **27** judgements instead of 50
 
 ---
 
-## 6d. The fuzzy matcher still routes on abstract terms — **next, and larger**
+## 6d. The fuzzy matcher routed on question scaffolding — **fixed and measured**
 
-The same measurement exposed a bigger class than the one just fixed.
+The §6c measurement exposed a larger class than the one it fixed: **61 of 502
+questions were routed *only* by a fuzzy match**, often onto a term that is useless
+as a filter. "how to treat scalp infection naturally", "how to lose weight
+naturally" and "how to treat thyroid problems naturally" were all filtered to
+*prakrita* — which is to say, filtered by the word "naturally".
 
-**61 of 502 questions are routed *only* by a fuzzy match**, and many of those
-matches are real vocabulary terms that are useless — or wrong — as a filter:
+**The first hypothesis was wrong, and the data said so before any code was
+written.** The plan was to reuse the `GENERIC_TAGS` idea from
+`processing/tag_topics.py` by refusing the `concept` and `quality` categories as
+filters. Those categories do hold the offenders — *hetu* (cause), *prakrita*
+(natural), *swastha* (healthy) — but they also hold the matches most worth
+keeping:
 
-| Question word | reaches | why it is bad |
-|---|---|---|
-| "naturally" | *prakrita* ("natural") | in at least 6 questions; means nothing here |
-| "causes" | *hetu* ("cause") | a concept word, not a subject |
-| "patients" | *rogi* ("patient") | same |
-| "colds" | *sheeta* ("cold") | the quality, not the illness |
-| **"chest"** | **chesta ("activity")** | a false friend: a spelling coincidence, not a meaning |
+| | |
+|---|---|
+| `'sleeping'` → *nidra* | correct |
+| `'pregnant'` → *garbha* | correct |
+| `'incompatible foods'` → *viruddha* | correct |
+| `'five elements'` → *panchamahabhuta* | correct |
+| `'boost immunity'` → *vyadhikshamatva* | correct |
 
-"how to treat scalp infection naturally", "how to lose weight naturally" and "how
-to treat thyroid problems naturally" are all filtered to *prakrita* — which is to
-say, filtered by the word "naturally".
+**175 of 502** questions touch that path, so a category rule would have been a
+large and confident regression.
 
-**The mechanism already exists in the codebase.**
-`processing/tag_topics.py` has `GENERIC_TAGS` for exactly this: terms too general
-to be worth tagging. The fix is to refuse them as *retrieval filters* too, and to
-require a fuzzy match onto an abstract term to be exact. Then re-run:
+The real split is on the **question** side: does the word name the *subject* of
+the question, or its *scaffolding*? "naturally", "causes", "health", "patients"
+are scaffolding; "pregnancy", "sleep", "immunity", "incompatible" are subjects.
+So `NEVER_FUZZY` in [backend/rag/retriever.py](backend/rag/retriever.py) blocks
+those words from the **fuzzy pass only** — they still count for an exact match, so
+"cause of disease" still reaches *nidana*.
 
-    python backend/measure_retrieval.py --label after-generic --compare after
+**Measured over all 502 questions:**
 
-Cheap now — only the questions whose retrieval moves get judged again.
+| | baseline | §6c | §6d |
+|---|---|---|---|
+| yes | 142 (28.3%) | 144 (28.7%) | **150 (29.9%)** |
+| partly | 301 (60.0%) | 301 (60.0%) | **312 (62.2%)** |
+| **no** | 59 (11.8%) | 57 (11.4%) | **40 (8.0%)** |
+
+Cumulatively **24 questions better, 0 worse**, and outright failures fell by
+roughly a third. Far more than §6c, from a change that is no cleverer.
+
+**It is a measured list, not a principle**, and that is worth being honest about:
+a general rule was wanted and attempted, and the data refused it. Every entry
+carries the count of questions it damaged, so the list can be re-judged when the
+question mix changes.
+
+Two things it does not fix:
+
+- **False friends.** `'chest'` → *chesta* ("activity") and `'rashes'` → *rashi*
+  ("quantity") are spelling coincidences, not meanings. They are in the list by
+  name, which does not generalise to the next one.
+- **The remaining 40 "no" questions.** Some are genuinely absent from the text
+  (§3's expert gap), not retrieval faults, and telling the two apart needs a
+  reader rather than a judge model.
+
+Comparing saved runs costs nothing: `python backend/measure_retrieval.py --diff
+before after-generic`.
 
 ---
 
@@ -260,8 +293,9 @@ for keeping all three kinds.
 1. **Deploy** (yours), with the four settings in §1.
 2. **An expert reads 50 answers and 50 translations** (§3). Largest unknown,
    smallest effort.
-3. **Stop routing on abstract terms** (§6d). 61 of 502 questions, the mechanism
-   already exists, and the measurement is one command.
+3. **Sort the remaining 40 "no" questions** into "retrieval missed it" and "the
+   text does not contain it" (§6d). The second kind is §3's expert gap, and only
+   a reader can tell them apart.
 4. **Watch `feedback` and `answers_log`.** `backend/triage.py` reads them now
    (§6b); they still hold nothing but test traffic.
 5. Then whichever of §4, §5 and §2 real questions say matters.
