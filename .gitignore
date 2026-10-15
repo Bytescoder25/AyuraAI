@@ -225,3 +225,5 @@ __marimo__/
 # Phase 3/4 artefacts that are rebuildable or secret
 data/processed/embeddings.npy
 data/processed/coverage_vectors.npy
+# 30MB of question embeddings; rebuildable, and cheap because it is keyed by text
+data/processed/question_vectors.json

@@ -150,70 +150,86 @@ That path is how a term with a Latin gloss gets found at all.
 
 ---
 
-## 6c. The fuzzy matcher routes on generic words - **not yet fixed**
+## 6c. The fuzzy matcher routed on words that are part of a phrase — **fixed and measured**
 
-Found while verifying the first fix, and the more serious of the two. Adding
-`"leech therapy" -> jalauka` sent **"smoking therapy in ayurveda for breathing"**
-to *jalauka* - leeches - because `match_terms` compares question words against
-synonym phrases by trigram similarity, and "therapy" scores **0.57** against
-"leech therapy", over the 0.5 typo floor. It is not a typo of the phrase; it is a
-generic word inside it.
+Found while verifying the first triage fix. `match_terms` scores a question's
+words against synonym phrases by trigram similarity, to survive typos, so a
+single word could reach a phrase it is merely *one of the words of*: "therapy"
+scores **0.57** against "leech therapy", "infection" **0.56** against "urinary
+infection". That is not a typo of the phrase, and the term it reaches has nothing
+to do with the question — "how to treat scalp infection" went to *mutrakrichhra*,
+the urinary one.
 
-That row was removed (`leech -> jalauka` alone does the job) and
-`fragment_risk()` now refuses to add another like it. **But the same fault
-already exists in the seeded dictionary, and triage cannot fix it:**
+The fix is one condition in the fuzzy pass
+([backend/rag/retriever.py](backend/rag/retriever.py)):
 
-| | Measured over the 500-question set |
-|---|---|
-| Questions picking up a term from a generic word | **65 of 502** |
-| …where it **decides the whole search** | **16** |
+```sql
+AND NOT (w.word = ANY(string_to_array(s.phrase, ' ')))
+```
 
-The damaging ones, each sending a question to an unrelated term:
+A real typo is never a word of its own phrase, so "hairfall" still reaches *hair
+fall* and "diabetis" still reaches *madhumeha*.
 
-- "how to treat scalp infection naturally" -> *mutrakrichhra* (urinary infection)
-- "ayurvedic remedy for excessive thinking" -> *atikrisha* (excessive emaciation)
-- "what causes mental disorders in ayurveda" -> *meha* (urinary disorders)
-- "how to prevent frequent illness" -> *adhyashana* (frequent eating)
-- "what causes excessive sweating" -> *atikrisha*
+**Measured over all 502 questions, through the production retriever:**
 
-Not all 16 are wrong: "what is good conduct in ayurveda" -> *sadvritta* and "how
-does ayurveda treat sense organs" -> *indriya* are both right, so a blunt rule
-would lose real matches. **The fix is a measured one**: require a fuzzy match to
-clear the genericness test `fragment_risk()` already uses - a word in more than
-5% of chunks is ordinary English, and the gap there is two orders of magnitude
-("therapy" 13%, "treatment" 25%, "disease" 27%, against "reflux" 0.2%) - then
-re-run the 500 questions and keep the change only if retrieval improves.
+| | before | after |
+|---|---|---|
+| yes | 142 (28.3%) | **144 (28.7%)** |
+| partly | 301 (60.0%) | 301 (60.0%) |
+| no | 59 (11.8%) | **57 (11.4%)** |
 
-Two of the five examples above, "scalp infection" and "excessive thinking", are
-**also** among the answers the quality run flagged, which suggests this is costing
-real accuracy rather than being a curiosity.
+Retrieval changed for 27 questions: **4 better, 0 worse.** Small, and shipped on
+the strength of having no regressions rather than on the size of the gain.
+
+Two predictions it falsified, which is why it was measured rather than argued:
+
+1. **The losses did not materialise.** Dropping a *correct* fuzzy match — "good
+   conduct" to *sadvritta* — changed no verdict, because the hybrid fallback finds
+   that material anyway. The term filter matters less than assumed when the
+   fallback is sound. So the explicit rows planned to recover those matches were
+   **not added**: there is no measured benefit, and an unmeasured change is what
+   this file exists to prevent.
+2. **Removing the bad term was not enough to clean the question.** "how to treat
+   scalp infection naturally" stopped matching *mutrakrichhra* and immediately
+   matched *prakrita* instead. Which leads to the next item.
+
+The harness built for this is
+[backend/measure_retrieval.py](backend/measure_retrieval.py). It exists because
+`embedding/retest_questions.py` carries its **own stale copy** of the search — it
+appends synonym tags to the query text, the approach measured useless at 31% to
+30%, and has no fuzzy pass and no term filter at all — so it cannot measure a
+change to the code that actually serves questions. Verdicts are cached by *which
+chunks came back*, so the second run bought only **27** judgements instead of 502.
 
 ---
 
-## 6a. The claim judge over-flagged, and was fixed (2026-10-15)
+## 6d. The fuzzy matcher still routes on abstract terms — **next, and larger**
 
-`measure_answers.py` reported 40% of answers as containing an unsupported claim.
-**Most of that was the judge, not the answers.** Of 27 claims it raised, 15 had
-every content word present in the passages shown, and several were there word for
-word: *"excessive food triggers all three dosha vitiation"* was called unsupported
-while sitting verbatim in the passage, as were *Shadbindu taila* and *Naga guti*,
-both printed in a treatment table the model had been handed.
+The same measurement exposed a bigger class than the one just fixed.
 
-The cause: asking a model to *"list what is unsupported"* invites it to find
-something. The fix is **two passes** — one proposes, then each proposal goes back
-on its own as *"do these passages support this, paraphrase included?"*. The flag
-rate fell from **40% to 8%**, and on inspection about half of the remaining 8%
-still does not survive reading, so the real rate is a few percent.
+**61 of 502 questions are routed *only* by a fuzzy match**, and many of those
+matches are real vocabulary terms that are useless — or wrong — as a filter:
 
-Two smaller fixes came with it: the absence filter now catches *"is not covered"*
-and *"no specific mention"*, which were being counted as claims, and the report
-records `passage_ids` as well as citations — **163 citations are shared by more
-than one chunk**, so a citation alone could not re-check a claim against what was
-actually shown.
+| Question word | reaches | why it is bad |
+|---|---|---|
+| "naturally" | *prakrita* ("natural") | in at least 6 questions; means nothing here |
+| "causes" | *hetu* ("cause") | a concept word, not a subject |
+| "patients" | *rogi* ("patient") | same |
+| "colds" | *sheeta* ("cold") | the quality, not the illness |
+| **"chest"** | **chesta ("activity")** | a false friend: a spelling coincidence, not a meaning |
 
-**The lesson is the one from the citations:** a measurement needs checking as much
-as the thing it measures. A number nobody has read the failures behind is not
-evidence.
+"how to treat scalp infection naturally", "how to lose weight naturally" and "how
+to treat thyroid problems naturally" are all filtered to *prakrita* — which is to
+say, filtered by the word "naturally".
+
+**The mechanism already exists in the codebase.**
+`processing/tag_topics.py` has `GENERIC_TAGS` for exactly this: terms too general
+to be worth tagging. The fix is to refuse them as *retrieval filters* too, and to
+require a fuzzy match onto an abstract term to be exact. Then re-run:
+
+    python backend/measure_retrieval.py --label after-generic --compare after
+
+Cheap now — only the questions whose retrieval moves get judged again.
 
 ---
 
@@ -244,8 +260,8 @@ for keeping all three kinds.
 1. **Deploy** (yours), with the four settings in §1.
 2. **An expert reads 50 answers and 50 translations** (§3). Largest unknown,
    smallest effort.
-3. **Fix the generic-word routing** (§6c). Measured, bounded, and it touches 65
-   of 502 questions.
+3. **Stop routing on abstract terms** (§6d). 61 of 502 questions, the mechanism
+   already exists, and the measurement is one command.
 4. **Watch `feedback` and `answers_log`.** `backend/triage.py` reads them now
    (§6b); they still hold nothing but test traffic.
 5. Then whichever of §4, §5 and §2 real questions say matters.

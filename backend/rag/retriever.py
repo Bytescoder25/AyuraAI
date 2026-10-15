@@ -165,11 +165,25 @@ async def match_terms(conn: asyncpg.Connection, question: str) -> list[str]:
                                                      {r["tag"] for r in direct}}
     unmatched = [w for w in phrases if w not in matched_exactly and len(w) >= 5]
     if unmatched:
+        # The last condition kills a whole class of wrong match. A single word is
+        # scored against multi-word phrases too, so it can reach a phrase it is
+        # simply *one of the words of*: "therapy" scores 0.57 against "leech
+        # therapy", "infection" 0.56 against "urinary infection". That is not a
+        # typo of the phrase, and the term it reaches has nothing to do with the
+        # question - "how to treat scalp infection" went to *mutrakrichhra*, the
+        # urinary one. Measured over the 500 questions: 65 picked up a term this
+        # way and for 16 it decided the whole search.
+        #
+        # A real typo is never a word of its own phrase, so "hairfall" still
+        # reaches "hair fall" and "diabetis" still reaches "diabetes". Anything
+        # genuinely wanted - "reflux", "conduct" - belongs in `synonyms` as its
+        # own row, where it is exact and deliberate rather than a near miss.
         near = await conn.fetch("""
             SELECT DISTINCT ON (w.word) w.word, s.tag, similarity(s.phrase, w.word) AS sim
             FROM unnest($1::text[]) AS w(word)
             JOIN synonyms s ON s.phrase % w.word
             WHERE similarity(s.phrase, w.word) >= $2
+              AND NOT (w.word = ANY(string_to_array(s.phrase, ' ')))
             ORDER BY w.word, sim DESC""", unmatched, FUZZY_FLOOR)
         for row in near:
             log.info("read %r as %r (%.2f)", row["word"], row["tag"], row["sim"])
