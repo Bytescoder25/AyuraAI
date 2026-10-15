@@ -63,7 +63,7 @@ an Ayurveda scholar looked, and only a scholar can:
 |---|---|---|
 | Are the translations faithful? | They come from two published sources, are attached to the right verses, and the Sanskrit matches the NIIMH edition | Whether a given English sentence renders the Sanskrit well. **0% expert-checked** |
 | Are the tags right? | **96.9%** on 100 chunks, judged by a second model | Whether a scholar would agree. `reports/tag_spot_check.md` is ready for one |
-| Are the answers good Ayurveda? | **90% clean** on 50 answers (2026-10-15): 100% cite a real passage, 0% invent a dose or a verse number | Whether the advice they describe is correctly characterised |
+| Are the answers good Ayurveda? | **94% clean** on 50 answers, re-measured after the §6c/§6d retrieval fixes: 100% cite a real passage, 0% invent a dose or a verse number. On inspection one of the two remaining flags is a judge error, so the true figure is nearer 96% | Whether the advice they describe is correctly characterised |
 
 **This is the single highest-value thing left.** An afternoon of a scholar reading
 50 answers and 50 translations would tell you more than any further tuning.
@@ -113,6 +113,41 @@ would be exact — the problem of §4 would not arise.
 | Citing a chapter it was not given: **2% (1 of 50)** on 2026-10-15, down from 10%. Left visible on purpose: a fault a reader can see beats one they cannot. 50 answers is a wide error bar — treat it as "a few percent", not as 2% | phase-4-feedback-plan.md |
 | "Partly" is 69% of answers and may never move. It is the normal shape of a classical text answering a modern question | phase-4-feedback-plan.md |
 | `processing/validate.py` from the original plan was never needed — `chunk.py` and `verify_processed.py` fail loudly already | TODO.md |
+
+---
+
+## 6a-bis. Answer quality re-measured after the retrieval fixes
+
+Re-run on 50 answers once §6c and §6d were in:
+
+| | before | after |
+|---|---|---|
+| clean | 90% | **94%** |
+| cites a real passage | 100% | 100% |
+| unsupported claim (judged) | 8% | **4%** |
+| invented citation | 2% | 2% |
+| invented dose or verse number | 0% | 0% |
+
+**The difference is two answers, so it is not evidence on its own.** 50 answers
+cannot separate 90% from 94%; the retrieval numbers in §6d, where 24 questions
+improved and none got worse, are the real measurement. This run says the answer
+layer did not get worse, which is what it was for.
+
+Both remaining flags were read by hand. One is a judge error - the passage says
+*"is vata alleviating in nature and is light on oil, fat and salt"* word for word.
+**The other is a genuine catch**: asked about water retention, the answer said
+rainwater is "heavy and viscid" where the text calls it *"cold, pure, wholesome,
+palatable, clear, and light in digestion"* - the opposite. So the true clean rate
+is around 96%, and the judge earned its keep on that one.
+
+**One repairable citation fault remains**, and it is the same question both times.
+Asked for oil for dry skin, the model takes the *Sharirasthana 7* commentary on
+skin and attributes it to "Charaka Samhita, **Sutrasthana** 7 — Vidhi Vimarsha,
+applied inferences: Special significance of skin in Ayurveda": the right heading,
+the wrong sthana and a renamed source. `repair_citations()` leaves it because it
+matches on the sthana and chapter first, and no passage came from Sutrasthana 7.
+The heading after the em-dash identifies **exactly one** passage, so matching on
+that when it is unambiguous would repair this class. Untried and unmeasured.
 
 ---
 
