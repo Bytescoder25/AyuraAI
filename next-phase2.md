@@ -760,13 +760,15 @@ for keeping all three kinds.
 1. **Deploy** (yours), with the four settings in §1.
 2. **An expert reads 50 answers and 50 translations** (§3). Largest unknown,
    smallest effort.
-3. **Read the remaining rare-word cases before touching retrieval again**
-   (§6j). Hormones, cholesterol and insulin are real; bad breath and gallstones
-   were miscounts and lupus was a wolf. 44 chunks on hormones, 1
-   returned. Larger than any dictionary gap, and measurable with one command.
-4. **Sort the remaining 40 "no" questions** into "retrieval missed it" and "the
-   text does not contain it" (§6d). The second kind is §3's expert gap, and only
-   a reader can tell them apart.
+3. **Read the 53 "no" questions** and sort them into "retrieval missed it" and
+   "the text does not contain it". This replaces what used to be two separate
+   items, because §6j showed they are the same job: *lupus* looked like a
+   retrieval failure and was a wolf. Only reading settles it, and the second kind
+   belongs to §3's expert gap.
+4. **Then, and only then, the rare-word cases** (§6j). Hormones (22-44 chunks),
+   cholesterol (33), insulin (34) and depression (50) are genuine substance that
+   an English question does not reliably reach. Two fixes are already built,
+   measured and rejected, so the next one needs a reason, not another tweak.
 5. **Watch `feedback` and `answers_log`.** `backend/triage.py` reads them now
    (§6b); they still hold nothing but test traffic.
 6. Then whichever of §4, §5 and §2 real questions say matters.
