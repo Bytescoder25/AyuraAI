@@ -35,6 +35,13 @@ class Settings(BaseSettings):
     vector_weight: float = 0.7     # the rest goes to full text
     max_answer_passages: int = 8
 
+    # Caching the answer to a repeated question. Measured over 1,239 logged
+    # answers: one costs about $0.0009 and 6.6 seconds, nearly all of it the
+    # single model call, and a reference text gives the same answer every time.
+    # A hit is a database lookup instead.
+    cache_answers: bool = True
+    cache_days: int = 30           # after this an entry is re-earned, not served
+
     # --- accounts
     # A token is signed with this; change it and every session ends. There is no
     # default on purpose: a shared default secret is the same as no secret.

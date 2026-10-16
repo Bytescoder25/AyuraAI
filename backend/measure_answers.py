@@ -181,7 +181,10 @@ async def judge_answer(answer: str, passages, settings, cache: dict) -> list[str
 # reporting a gap honestly. Saying something is absent is not a claim about the
 # text, and the first pass returns these constantly.
 ABSENCE = re.compile(
-    r"\b(do(es)? not|don't|doesn't|did not|"
+    # "nor do they detail how long each procedure takes" leaked through, because
+    # the negation comes before the verb in a way `do(es)? not` cannot see.
+    r"\b(nor (do|does|did|is|are|was|were)\b|neither\b|"
+    r"do(es)? not|don't|doesn't|did not|"
     r"no (specific|explicit|direct|further|clear|mention|information|details?)|"
     r"not (explicitly|specifically|directly|provide\w*|mention\w*|state\w*|cover\w*|"
     r"detail\w*|address\w*|specify|specified|include\w*|discuss\w*|found)|"
@@ -251,7 +254,11 @@ async def evaluate(conn, question: str, settings, cache: dict) -> dict:
 async def main_async(args) -> int:
     import asyncpg
 
-    settings = get_settings()
+    # The answer cache must be off here. It would serve a stored answer instead
+    # of asking the model, so the run would measure the cache rather than the
+    # thing under test - and every number would stay frozen at whatever the
+    # first run happened to produce.
+    settings = get_settings().model_copy(update={"cache_answers": False})
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
     conn_pool = await asyncpg.create_pool(settings.database_url, min_size=2,
                                           max_size=CONCURRENCY + 1, command_timeout=120)

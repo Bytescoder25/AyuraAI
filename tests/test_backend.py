@@ -176,6 +176,46 @@ def test_feedback_about_an_unknown_answer_is_refused(client):
     assert client.post("/feedback", json={"answer_id": 10**9, "verdict": "bad"}).status_code == 404
 
 
+# ----------------------------------------------------------------- the cache
+
+def test_the_cache_key_ignores_case_and_punctuation():
+    """"How to lose weight?" and "how to lose weight" are the same question."""
+    settings = Settings(database_url="postgresql://x/y", openai_api_key="k", jwt_secret="s")
+    same = {pipeline.cache_key(q, settings) for q in
+            ("how to lose weight", "How to lose weight?", "  HOW TO LOSE WEIGHT!! ")}
+    assert len(same) == 1
+
+
+def test_the_cache_key_separates_different_questions():
+    settings = Settings(database_url="postgresql://x/y", openai_api_key="k", jwt_secret="s")
+    assert (pipeline.cache_key("how to lose weight", settings)
+            != pipeline.cache_key("how to gain weight", settings))
+
+
+def test_changing_the_system_prompt_orphans_the_cache():
+    """An answer cached before a safety rule existed must not be served after it.
+
+    The key carries a fingerprint of both models and the system prompt, so the old
+    rows stop matching rather than bypassing the new rule.
+    """
+    settings = Settings(database_url="postgresql://x/y", openai_api_key="k", jwt_secret="s")
+    before = pipeline.cache_key("how to improve digestion", settings)
+    real = prompts.SYSTEM
+    try:
+        prompts.SYSTEM = real + "\n11. A new safety rule."
+        after = pipeline.cache_key("how to improve digestion", settings)
+    finally:
+        prompts.SYSTEM = real
+    assert before != after
+
+
+def test_changing_the_answer_model_orphans_the_cache():
+    base = dict(database_url="postgresql://x/y", openai_api_key="k", jwt_secret="s")
+    a = pipeline.cache_key("x", Settings(**base, answer_model="gpt-4o-mini"))
+    b = pipeline.cache_key("x", Settings(**base, answer_model="gpt-4o"))
+    assert a != b
+
+
 # ------------------------------------------------------------------ hard refusals
 
 CRISIS_QUESTIONS = [
@@ -495,6 +535,33 @@ def test_a_sthana_dropped_from_a_citation_is_put_back():
     fixed, repaired = pipeline.repair_citations(answer, given)
     assert repaired == 2
     assert len(pipeline.cited(fixed, given)) == 2
+
+
+def test_a_dropped_sthana_is_repaired_across_a_split_verse_range():
+    """A long verse range is chunked, so the same verses arrive twice.
+
+    "Charaka Samhita, 26.252-282" was counted as invented although both
+    "…Chikitsasthana 26.252-282 (part 3 of 5)" and "(part 5 of 5)" had been
+    supplied: matching the raw citation missed them, because neither *ends* with
+    the numbers, and treating them as two would decline a citation that is
+    perfectly clear about which verses it means.
+    """
+    given = [passage(citation="Charaka Samhita, Chikitsasthana 26.252-282 (part 3 of 5)"),
+             passage(citation="Charaka Samhita, Chikitsasthana 26.252-282 (part 5 of 5)"),
+             passage(citation="Charaka Samhita, Chikitsasthana 26.176-179")]
+    fixed, repaired = pipeline.repair_citations(
+        "Dandruff [Charaka Samhita, 26.252-282].", given)
+    assert repaired == 1
+    assert "[Charaka Samhita, Chikitsasthana 26.252-282]" in fixed
+
+
+def test_two_genuinely_different_verse_ranges_are_still_not_guessed():
+    """The part-stripping must not collapse citations that differ in substance."""
+    given = [passage(citation="Charaka Samhita, Chikitsasthana 26.1-6"),
+             passage(citation="Charaka Samhita, Sutrasthana 26.1-6")]
+    fixed, repaired = pipeline.repair_citations("See [Charaka Samhita, 26.1-6].", given)
+    assert repaired == 0
+    assert "[Charaka Samhita, 26.1-6]" in fixed
 
 
 def test_bare_verse_numbers_matching_two_passages_are_not_guessed():

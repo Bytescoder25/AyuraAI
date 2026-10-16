@@ -377,6 +377,12 @@ async def add_synonym(conn: asyncpg.Connection, pair: str, force: bool = False) 
         ON CONFLICT (phrase) DO UPDATE SET tag = excluded.tag, source = 'feedback'""",
         phrase, tag)
     print(f"  dictionary: {phrase!r} -> {tag!r} ({held} chunks mention it)")
+    # A cached answer was written before this bridge existed, so serving it would
+    # hide the fix. The whole point of this loop is that the next question is
+    # better, so the cache goes.
+    gone = await pipeline.clear_cache(conn)
+    if gone:
+        print(f"  cleared {gone} cached answer(s), so the fix shows at once")
     return phrase, tag
 
 
@@ -392,6 +398,9 @@ async def add_gap(conn: asyncpg.Connection, spec: str) -> str:
         ON CONFLICT (phrase) DO UPDATE SET note = excluded.note, related = excluded.related""",
         phrase, note, related)
     print(f"  known gap: {phrase!r} - {note}")
+    gone = await pipeline.clear_cache(conn)
+    if gone:
+        print(f"  cleared {gone} cached answer(s), so the note shows at once")
     return phrase
 
 

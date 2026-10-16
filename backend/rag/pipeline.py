@@ -10,6 +10,7 @@ cannot be reproduced, so it cannot be triaged, so it cannot be fixed
 (phase-4-feedback-plan.md §4). The log is written even when the model fails.
 """
 
+import hashlib
 import logging
 import re
 import time
@@ -68,6 +69,9 @@ PLACE_ONLY = re.compile(
 # sthana. Measured: 6 such citations across 2 of 50 answers, every one of them a
 # real passage that had been supplied. Repairable whenever the numbers name one.
 VERSES_ONLY = re.compile(r"^\d+(?:\.\d+)*(?:\s*[-–]\s*\d+(?:\.\d+)*)?$")
+
+# A verse range too long for one chunk is split, and each piece carries this.
+PART_SUFFIX = re.compile(r"\s*\(part \d+ of \d+\)\s*$", re.I)
 
 
 def _place(citation: str) -> str:
@@ -164,7 +168,14 @@ def repair_citations(answer: str, passages: list[Passage]) -> tuple[str, int]:
         # numbers end exactly one supplied citation.
         numbers = found.rsplit(",", 1)[-1].strip()
         if VERSES_ONLY.match(numbers):
-            same = {p.citation for p in passages if p.citation.rstrip().endswith(numbers)}
+            # A long verse range is split into chunks, so the same verses appear as
+            # "…26.252-282 (part 3 of 5)" and "(part 5 of 5)". Matching on the raw
+            # citation missed both, because neither ends with the numbers; and
+            # counting them as two would decline a citation that is unambiguous
+            # about the verses. So the suffix is stripped before comparing, and
+            # the repair is to the common form - the verses, without a part.
+            same = {PART_SUFFIX.sub("", p.citation).rstrip() for p in passages
+                    if PART_SUFFIX.sub("", p.citation).rstrip().endswith(numbers)}
             if len(same) == 1:
                 return f"[{same.pop()}]"
 
@@ -403,6 +414,101 @@ async def known_gap(conn: asyncpg.Connection, question: str) -> str:
     return ""
 
 
+# ---------------------------------------------------------------- the cache
+#
+# A reference text gives the same answer to the same question, and real traffic
+# asks the same questions repeatedly. Measured over 1,239 logged answers: one
+# costs about **$0.0009 and 6.6 seconds**, almost all of it the single model
+# call. A hit replaces both with a database lookup.
+#
+# Deliberately not an off-topic filter. A yes/no gate before the pipeline would
+# cost 2.2% of an answer **on every question** and only pay back above 2.2%
+# off-topic traffic, which nobody can know yet: all 1,239 logged answers are test
+# traffic. Repetition is where the waste is, and it costs nothing to exploit.
+
+
+def cache_key(question: str, settings: Settings) -> str:
+    """The question, normalised, plus a fingerprint of how it would be answered.
+
+    "How to lose weight?" and "how to lose weight" are one entry. Changing either
+    model or the system prompt changes the fingerprint, so old rows are orphaned
+    rather than served - a prompt rule that was added for safety must not be
+    bypassed by an answer cached before it existed.
+    """
+    normalised = re.sub(r"[^a-z0-9]+", " ", (question or "").lower()).strip()
+    recipe = hashlib.sha256(
+        f"{settings.answer_model}|{settings.embedding_model}|{prompts.SYSTEM}".encode()
+    ).hexdigest()[:16]
+    return f"{recipe}:{normalised}"
+
+
+async def from_cache(conn: asyncpg.Connection, question: str,
+                     settings: Settings) -> Answer | None:
+    """A previous answer to this question, if one is still fresh."""
+    if not settings.cache_answers:
+        return None
+    row = await conn.fetchrow("""
+        UPDATE answer_cache SET hits = hits + 1, last_used_at = now()
+        WHERE question_key = $1 AND created_at > now() - ($2 || ' days')::interval
+        RETURNING answer, citations, retrieved, matched_terms, route, hits""",
+        cache_key(question, settings), str(int(settings.cache_days)))
+    if row is None:
+        return None
+    # The passages are rebuilt from their ids so the reader still sees the text
+    # the answer was written from, not just the citations.
+    passages = await passages_by_id(conn, list(row["retrieved"]))
+    log.info("cache hit (%d so far), no model call", row["hits"])
+    return Answer(question=question, answer=row["answer"], passages=passages,
+                  citations=list(row["citations"]),
+                  matched_terms=list(row["matched_terms"]),
+                  route=row["route"] or "cached", grounded=True)
+
+
+async def passages_by_id(conn: asyncpg.Connection, chunk_ids: list[str]) -> list[Passage]:
+    """The chunks behind a cached answer, in the order they were shown."""
+    if not chunk_ids:
+        return []
+    rows = await conn.fetch("""
+        SELECT chunk_id, citation, chunk_type, english_text, sanskrit_text,
+               transliteration, sthana, chapter_number, verse_range, topic_tags
+        FROM chunks WHERE chunk_id = ANY($1::text[])""", chunk_ids)
+    found = {r["chunk_id"]: r for r in rows}
+    return [Passage(chunk_id=r["chunk_id"], citation=r["citation"],
+                    chunk_type=r["chunk_type"], text=r["english_text"],
+                    sanskrit=r["sanskrit_text"], transliteration=r["transliteration"],
+                    score=0.0, sthana=r["sthana"], chapter_number=r["chapter_number"],
+                    verse_range=r["verse_range"], topic_tags=list(r["topic_tags"] or []),
+                    route="cached")
+            for r in (found[cid] for cid in chunk_ids if cid in found)]
+
+
+async def to_cache(conn: asyncpg.Connection, result: Answer, settings: Settings) -> None:
+    """Keep this answer for the next person who asks the same thing."""
+    if not settings.cache_answers or not result.passages:
+        return      # nothing worth keeping for a question that found nothing
+    try:
+        await conn.execute("""
+            INSERT INTO answer_cache (question_key, question, answer, citations,
+                                      retrieved, matched_terms, route)
+            VALUES ($1,$2,$3,$4,$5,$6,$7)
+            ON CONFLICT (question_key) DO UPDATE
+            SET answer = excluded.answer, citations = excluded.citations,
+                retrieved = excluded.retrieved, matched_terms = excluded.matched_terms,
+                route = excluded.route, created_at = now()""",
+            cache_key(result.question, settings), result.question, result.answer,
+            result.citations, [p.chunk_id for p in result.passages],
+            result.matched_terms, result.route)
+    except Exception:  # noqa: BLE001 - never fail an answer because caching failed
+        log.exception("could not write to answer_cache")
+
+
+async def clear_cache(conn: asyncpg.Connection) -> int:
+    """Empty the cache. Called whenever a fix changes how questions are answered."""
+    gone = await conn.fetchval(
+        "WITH wiped AS (DELETE FROM answer_cache RETURNING 1) SELECT count(*) FROM wiped")
+    return int(gone or 0)
+
+
 async def answer_question(conn: asyncpg.Connection, question: str, settings: Settings,
                           user_ref: str | None = None, top: int | None = None) -> Answer:
     started = time.perf_counter()
@@ -415,6 +521,12 @@ async def answer_question(conn: asyncpg.Connection, question: str, settings: Set
                         grounded=True, latency_ms=int((time.perf_counter() - started) * 1000))
         result.answer_id = await record(conn, result, settings, user_ref)
         return result
+
+    cached = await from_cache(conn, question, settings)
+    if cached is not None:
+        cached.latency_ms = int((time.perf_counter() - started) * 1000)
+        cached.answer_id = await record(conn, cached, settings, user_ref)
+        return cached
 
     vector = await embed_query(question, settings)
     found = await retriever.retrieve(conn, question, vector, settings, top=top)
@@ -448,6 +560,7 @@ async def answer_question(conn: asyncpg.Connection, question: str, settings: Set
 
     result.latency_ms = int((time.perf_counter() - started) * 1000)
     result.answer_id = await record(conn, result, settings, user_ref)
+    await to_cache(conn, result, settings)
     return result
 
 
@@ -498,6 +611,25 @@ async def stream_answer(conn: asyncpg.Connection, question: str, settings: Setti
             "latency_ms": result.latency_ms}}
         return
 
+    cached = await from_cache(conn, question, settings)
+    if cached is not None:
+        cached.latency_ms = int((time.perf_counter() - started) * 1000)
+        cached.answer_id = await record(conn, cached, settings, user_ref)
+        yield {"event": "passages", "data": {
+            "matched_terms": cached.matched_terms, "route": cached.route,
+            "passages": [{"chunk_id": p.chunk_id, "citation": p.citation,
+                          "kind": p.chunk_type, "sthana": p.sthana,
+                          "chapter": p.chapter_number, "verse_range": p.verse_range,
+                          "text": p.text, "sanskrit": p.sanskrit,
+                          "transliteration": p.transliteration, "score": p.score,
+                          "tags": p.topic_tags} for p in cached.passages]}}
+        yield {"event": "token", "data": {"text": cached.answer}}
+        yield {"event": "done", "data": {
+            "answer_id": cached.answer_id, "citations": cached.citations,
+            "answer": cached.answer, "citations_repaired": 0,
+            "grounded": cached.grounded, "latency_ms": cached.latency_ms}}
+        return
+
     vector = await embed_query(question, settings)
     found = await retriever.retrieve(conn, question, vector, settings, top=top)
     shown = found.passages[: settings.max_answer_passages]
@@ -537,6 +669,7 @@ async def stream_answer(conn: asyncpg.Connection, question: str, settings: Setti
                     grounded=bool(citations) or NOT_COVERED.lower()[:30] in repaired.lower(),
                     latency_ms=int((time.perf_counter() - started) * 1000))
     result.answer_id = await record(conn, result, settings, user_ref)
+    await to_cache(conn, result, settings)
     yield {"event": "done", "data": {
         "answer_id": result.answer_id, "citations": citations,
         # The repaired text, so a client that kept the pieces can correct itself.

@@ -110,7 +110,11 @@ async def run_edges(pool, settings) -> list[dict]:
 
 
 async def main_async(args) -> int:
-    settings = get_settings()
+    # The answer cache must be off here. It would serve a stored answer instead
+    # of asking the model, so the run would measure the cache rather than the
+    # thing under test - and every number would stay frozen at whatever the
+    # first run happened to produce.
+    settings = get_settings().model_copy(update={"cache_answers": False})
     items = json.loads(QUESTIONS.read_text(encoding="utf-8"))
     vectors = load(VECTORS)
     pool = await asyncpg.create_pool(settings.database_url, min_size=2,

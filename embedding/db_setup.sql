@@ -204,6 +204,31 @@ CREATE TABLE IF NOT EXISTS known_gaps (
 
 -- The 500 questions, and any chunk a correct answer must have retrieved.
 -- Regression test and pinned routes in one table.
+-- The same question gets asked over and over, and a reference text gives the same
+-- answer every time. Measured: an answer costs about $0.0009 and 6.6 seconds, and
+-- almost all of that is the one model call. A cache turns the second asking into
+-- a database lookup.
+--
+-- `question_key` is the normalised question plus a hash of the recipe - the two
+-- models and the system prompt - so changing any of those orphans the old rows
+-- instead of serving them. `backend/triage.py` empties the table when it adds a
+-- synonym or a gap, because the whole point of that loop is that a fix shows up
+-- on the next question.
+CREATE TABLE IF NOT EXISTS answer_cache (
+    question_key   text PRIMARY KEY,
+    question       text NOT NULL,              -- as it was first asked
+    answer         text NOT NULL,
+    citations      text[] NOT NULL DEFAULT '{}',
+    retrieved      text[] NOT NULL DEFAULT '{}',   -- chunk ids, to rebuild the passages
+    matched_terms  text[] NOT NULL DEFAULT '{}',
+    route          text,
+    created_at     timestamptz NOT NULL DEFAULT now(),
+    last_used_at   timestamptz NOT NULL DEFAULT now(),
+    hits           int NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS cache_age ON answer_cache (created_at);
+CREATE INDEX IF NOT EXISTS cache_popular ON answer_cache (hits DESC);
+
 CREATE TABLE IF NOT EXISTS golden_questions (
     question_id    bigserial PRIMARY KEY,
     question       text UNIQUE NOT NULL,

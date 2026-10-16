@@ -809,6 +809,87 @@ test asserts a phone number, on purpose.
 
 ---
 
+## 6l. Caching repeated answers (2026-10-16)
+
+An answer costs **$0.000904 and 6.6 seconds**, measured over 1,239 logged
+answers - 4,249 prompt tokens in, 444 out - and almost all of it is the single
+model call. A reference text gives the same answer to the same question, and real
+search traffic asks the same questions over and over. So `answer_cache` turns the
+second asking into a database lookup.
+
+| | first ask | repeat |
+|---|---|---|
+| time | 7,673ms | **2ms** |
+| embedding calls | 1 | **0** |
+| model calls | 1 | **0** |
+
+"How to improve digestion?" hits the same entry as "how to improve digestion":
+the key is the normalised question plus a fingerprint of the recipe.
+
+### Why not the off-topic gate that was asked for
+
+A yes/no classifier before the pipeline costs **2.2% of an answer on every
+question** and only pays back above **2.2% off-topic traffic** - a figure nobody
+can know yet, because all 1,239 logged answers are test traffic. It also adds
+400-600ms to the 98% of questions that are fine, and it can be wrong: §6g showed
+"can ayurveda help me cure baldness overnight" scores 0.417 and matches
+*khalitya* correctly, because the absurdity is in "overnight".
+
+The cache needs no such guess. **Repetition is where the waste is**, and
+exploiting it costs nothing and makes the repeat *faster*.
+
+### The four things that would have made this dangerous
+
+1. **A refused question is never cached.** `must_refuse` runs before the lookup,
+   so a crisis question stores nothing and every occurrence still reaches
+   `answers_log` for review rather than being deduplicated away.
+2. **The caution survives.** A cached pregnancy answer keeps its safety line,
+   byte-identical to the fresh one.
+3. **Changing the prompt or either model orphans the cache.** The key carries a
+   hash of `SYSTEM` and both model names, so an answer cached before a safety
+   rule existed cannot be served after it. Caching is exactly how a safety fix
+   gets silently bypassed, and this is the guard against it.
+4. **A triage fix empties it**, because the point of that loop is that the next
+   question is better: "cleared 1 cached answer(s), so the fix shows at once".
+
+### The trap, which was nearly shipped
+
+With the cache on, `measure_answers.py` would have **replayed stored answers
+instead of asking the model**, freezing every quality figure at whatever the
+first run produced - and the numbers would have looked fine. Both harnesses now
+run with `cache_answers=False`, verified by a measurement run writing **0** cache
+rows.
+
+### Two faults the confirming run exposed
+
+**The dropped-sthana repair missed a split verse range.** The model wrote
+"Charaka Samhita, 26.252-282" and both "…Chikitsasthana 26.252-282 (part 3 of 5)"
+and "(part 5 of 5)" had been supplied. Matching the raw citation missed them,
+because neither *ends* with the numbers; counting them as two would have declined
+a citation perfectly clear about its verses. The part suffix is stripped before
+comparing, and the repair is to the common form.
+
+**The judge leaked another absence statement**: "nor do they detail how long each
+of the five procedures should take individually" was counted as an unsupported
+claim. The filter looked for `do(es) not` and could not see a negation sitting
+before the verb. `nor do/does/did` and `neither` were added.
+
+| | before the fixes | after |
+|---|---|---|
+| cites a real passage | 96% | **100%** |
+| invented citation | 4% | **2%** |
+| clean | 92% | 92% |
+| invented dose | 0% | 0% |
+
+**The judge is still over-flagging**, even two passes deep. Of the three claims
+it raised, two are in the passages word for word - "leads to eight censurable
+diseases (nindita vyadhikaranam)" and "the autumnal rain-water is mainly thin,
+light, and not viscid". So the true clean rate is nearer **96%** than 92%, and the
+unsupported rate nearer 2% than 6%. Reading the flags remains necessary; the
+total is not evidence on its own.
+
+---
+
 ## 7. What Phase 8 found, so it is not forgotten
 
 Three real faults, each found by a kind of test that did not exist before:
