@@ -343,6 +343,112 @@ def test_a_verse_citation_has_no_heading_to_match_on():
         == "introduction"
 
 
+def test_a_round_bracketed_citation_is_rewritten_square():
+    """The real failure, from next-phase2.md §6h.
+
+    Asked how to increase immunity, the model wrote all six of its citations as
+    "(Charaka Samhita, Vimanasthana 7; Chikitsasthana 15)" and none in brackets.
+    Nothing downstream could see them: the repair found nothing to repair,
+    `cited()` recorded none of the eight passages, and the invented-citation check
+    passed an answer whose sources it had never inspected. The shape has to be
+    normalised before any of those can do their job.
+    """
+    given = [passage(citation="CarakaSamhitaOnline commentary, Vimanasthana 7 — Vidhi "
+                              "Vimarsha, applied inferences: Microbiology", kind="commentary")]
+    answer = "Immunity is promoted (Charaka Samhita, Vimanasthana 7)."
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 1
+    assert "[CarakaSamhitaOnline commentary, Vimanasthana 7 — Vidhi Vimarsha" in fixed
+    assert "(Charaka Samhita" not in fixed
+    assert pipeline.cited(fixed, given) == [given[0].citation]
+
+
+def test_two_places_in_one_citation_become_two():
+    """"A; B" is two citations, and B inherits the source name that A carried."""
+    given = [passage(citation="CarakaSamhitaOnline commentary, Vimanasthana 7 — Notes",
+                     kind="commentary"),
+             passage(citation="CarakaSamhitaOnline commentary, Chikitsasthana 15 — Notes",
+                     kind="commentary")]
+    answer = "Both matter (Charaka Samhita, Vimanasthana 7; Chikitsasthana 15)."
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired
+    assert "Vimanasthana 7 — Notes]" in fixed
+    assert "Chikitsasthana 15 — Notes]" in fixed
+    assert len(pipeline.cited(fixed, given)) == 2
+
+
+def test_a_heading_containing_a_semicolon_is_not_split():
+    """The bug the first version of the split caused.
+
+    **384 of the 3,137 citations - 12% - carry a semicolon inside their heading**,
+    as in "applied inferences: Researches; Thrust areas of research". Splitting on
+    every semicolon tore those in half and manufactured a citation out of half a
+    title, "CarakaSamhitaOnline commentary, Thrust areas of research", which the
+    invented-citation check then counted. It took the measured rate from 2% to
+    12%, and every one of the new flags was the repair's own doing.
+    """
+    real = ("CarakaSamhitaOnline commentary, Kalpasthana 2 — Vidhi Vimarsha, "
+            "applied inferences: Researches; Thrust areas of research")
+    given = [passage(citation=real, kind="commentary")]
+    answer = f"See [{real}]."
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 0
+    assert fixed == answer
+    assert fixed.count("[") == 1          # not torn into two
+
+
+def test_a_sthana_dropped_from_a_citation_is_put_back():
+    """"Charaka Samhita, 2.4.28-35" for "…Chikitsasthana 2.4.28-35".
+
+    Measured: six such citations across two of fifty answers, every one of them a
+    passage that had been supplied. The place repair cannot see it, because
+    "2 4 28 35" neither starts with nor is a prefix of "chikitsasthana 2 4 28 35",
+    and the chapter repair cannot either, because there is no sthana to read.
+    """
+    given = [passage(citation="Charaka Samhita, Chikitsasthana 2.4.28-35"),
+             passage(citation="Charaka Samhita, Chikitsasthana 2.1.24-32")]
+    answer = "Shatavari [Charaka Samhita, 2.4.28-35] and [Charaka Samhita, 2.1.24-32]."
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 2
+    assert len(pipeline.cited(fixed, given)) == 2
+
+
+def test_bare_verse_numbers_matching_two_passages_are_not_guessed():
+    """If the numbers end more than one supplied citation, which was meant is not
+    knowable, so the repair must decline as it does everywhere else."""
+    given = [passage(citation="Charaka Samhita, Chikitsasthana 2.4.28-35"),
+             passage(citation="CarakaSamhitaOnline commentary, Nidanasthana 2.4.28-35",
+                     kind="commentary")]
+    answer = "See [Charaka Samhita, 2.4.28-35]."
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 0
+    assert "[Charaka Samhita, 2.4.28-35]" in fixed
+
+
+def test_ordinary_parentheses_are_left_alone():
+    """A round group is only a citation if it names a sthana. Everything else -
+    a Sanskrit gloss, a unit conversion, a list - must survive untouched."""
+    given = [passage()]
+    for text in ("immunity (vyadhikshamatva) is the aim",
+                 "one prasrita (approx. 80 ml) daily",
+                 "three kinds (sahaja, kalaja, yuktikrita)",
+                 "guduchi (Tinospora cordifolia) is used"):
+        assert pipeline.repair_citations(text, given) == (text, 0), text
+
+
+def test_a_round_bracketed_invention_is_made_visible_not_hidden():
+    """Normalising the shape must not become a way of laundering an invention.
+
+    A citation naming no supplied passage still cannot be repaired - but it has to
+    become visible to the checks, which only read square brackets.
+    """
+    given = [passage(citation="Charaka Samhita, Sutrasthana 13.9-11")]
+    answer = "It says so (Charaka Samhita, Chikitsasthana 8.111-119)."
+    fixed, _ = pipeline.repair_citations(answer, given)
+    assert "[Charaka Samhita, Chikitsasthana 8.111-119]" in fixed
+    assert "Chikitsasthana 8.111-119" in fixed      # still readable, not removed
+
+
 def test_an_ambiguous_citation_is_not_guessed():
     """Two passages from the same chapter: a bare chapter citation could mean
     either, so it stays as it is - and counts as no repair, because nothing changed."""

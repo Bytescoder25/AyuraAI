@@ -637,6 +637,102 @@ remaining citation fault.
 
 ---
 
+## 6i. Citations in round brackets, and two bugs in the fix (2026-10-16)
+
+Rule 4 asks for square brackets. When the model uses round ones the whole net
+slides past: measured on "how to increase immunity naturally", all six citations
+were written as "(Charaka Samhita, Vimanasthana 7; Chikitsasthana 15)" and none
+in brackets, so `repair_citations` found nothing to repair, `cited()` recorded
+**0 of 8** passages, and the invented-citation check passed an answer whose
+sources it had never read.
+
+`repair_citations` now reads both shapes, splits two places into two citations,
+and rewrites round as square **whether or not the content can be repaired** - a
+citation the checks cannot see is worse than a wrong one. On that answer:
+**0 of 8 cited → 8 of 8**, and the renamed source was corrected too, since the
+model had presented *CarakaSamhitaOnline commentary* as "Charaka Samhita".
+
+### The fix had two bugs, and the measurement found them
+
+It sent the invented-citation rate from 2% to **12%**. Of the six flags, two were
+genuine and **four were the repair's own doing**:
+
+1. **It tore real citations in half.** **384 of the 3,137 citations - 12% - carry
+   a semicolon inside their heading**: "applied inferences: Researches; Thrust
+   areas of research". Splitting on every semicolon manufactured
+   "CarakaSamhitaOnline commentary, Thrust areas of research" out of half a title,
+   which the checker then counted as invented. A semicolon now separates citations
+   only when what follows is a **place** - a sthana, a number, or both.
+2. **A repairable case was missing.** Four flags read "Charaka Samhita,
+   2.4.28-35" where the supplied passage was "…**Chikitsasthana** 2.4.28-35": the
+   sthana dropped, the verses kept. Neither existing repair sees it - "2 4 28 35"
+   is not a prefix of "chikitsasthana 2 4 28 35", and there is no sthana for the
+   chapter rule to read. Repaired now when the numbers end exactly one supplied
+   citation, and declined when they end two.
+
+| | |
+|---|---|
+| clean | **98%** |
+| cites a real passage | 98% (the other is the correct "does not cover this") |
+| invented citation | **2%** (1 of 50, a genuine hybrid of two real ones) |
+| unsupported claim | **0%** |
+| invented dose | 0% |
+
+Three regression tests cover the refusals: a heading with a semicolon is not
+split, bare verse numbers matching two passages are not guessed, and ordinary
+parentheses - "(vyadhikshamatva)", "(approx. 80 ml)" - are left exactly alone.
+
+---
+
+## 6j. Rare words: §6f was mostly my own miscounting — **both fixes rejected**
+
+§6f claimed material was present and unreachable. **Two of its three headline
+numbers were wrong**, because they counted a substring instead of reading a page:
+
+| §6f claimed | truth |
+|---|---|
+| 91 chunks on "bad breath" | **1** - the search was for `breath`, which matched *breathing*, *breathlessness* |
+| 49 chunks on "gallstones" | **1**, and it is a *simile*: "the calculus is formed gradually like gallstone in cow", describing urinary calculus |
+| 5 chunks on "lupus" | 5, but one is **"Canis lupus" - the Latin name for wolf**, in a list of animals, and the rest are passing mentions in differential-diagnosis lists |
+
+So *"what is lupus"* → "The passages I found do not cover this" was **correct all
+along**, and a fix that surfaces those five pages pulls a wolf into the answer.
+
+What survives is narrower and real: the modern commentary does discuss
+**hormones** (22-44 chunks), **cholesterol** (33), **insulin** (34),
+**depression** (50) and **vitamins** (26) substantively, and an English question
+about them does not reliably reach them.
+
+**Two fixes were built and measured, and both were rejected:**
+
+| | result |
+|---|---|
+| reciprocal rank fusion (§6f) | 6 better, **15 worse** |
+| rescaling the text score so the 70/30 weight means what it says | 11 better, 8 worse |
+| the same, only when the dictionary matched nothing | 3 better, 1 worse |
+
+The harness said *"too close to call - not worth shipping on this evidence"* for
+the last two and rejected the first outright. All three were reverted, and the
+revert verified by a re-run buying **0 judgements** - byte-identical retrieval.
+
+The rank-fusion result is the one worth keeping: **positions discard the vector's
+confidence.** 1/(60+1) to 1/(60+40) spans 1.6x, while the cosine scores it
+replaced spanned far wider, and that spread was information. The accidental
+~89/11 weighting beats a principled 70/30 one.
+
+**The next step is not another retrieval tweak.** It is checking whether the
+remaining cases are substance or more wolves, by reading them, before spending
+another measurement.
+
+### Four times today the apparatus was the broken part
+
+The claim judge over-flagged 5x. The dose detector could not see `mg`. §6f
+counted `breath` and a wolf. The citation split fabricated the faults it then
+counted. Every one would have produced a confident number measuring this
+project's own code, and only reading the failures one at a time caught them.
+
+---
+
 ## 7. What Phase 8 found, so it is not forgotten
 
 Three real faults, each found by a kind of test that did not exist before:
@@ -664,7 +760,9 @@ for keeping all three kinds.
 1. **Deploy** (yours), with the four settings in §1.
 2. **An expert reads 50 answers and 50 translations** (§3). Largest unknown,
    smallest effort.
-3. **Stop rare words sinking in the blend** (§6f). 44 chunks on hormones, 1
+3. **Read the remaining rare-word cases before touching retrieval again**
+   (§6j). Hormones, cholesterol and insulin are real; bad breath and gallstones
+   were miscounts and lupus was a wolf. 44 chunks on hormones, 1
    returned. Larger than any dictionary gap, and measurable with one command.
 4. **Sort the remaining 40 "no" questions** into "retrieval missed it" and "the
    text does not contain it" (§6d). The second kind is §3's expert gap, and only

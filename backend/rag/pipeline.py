@@ -41,7 +41,33 @@ class Answer:
     latency_ms: int = 0
 
 
-CITATION_IN_ANSWER = re.compile(r"\[([^\]]{8,160})\]")
+# Square brackets are what rule 4 asks for, but round ones get used, and when
+# they are the whole safety net slides past: measured on "how to increase immunity
+# naturally", the model wrote six citations as "(Charaka Samhita, Vimanasthana 7;
+# Chikitsasthana 15)" and none in brackets. Four of those chapters were never
+# supplied. `repair_citations` saw nothing to repair, `cited()` recorded nothing,
+# and the invented-citation check found nothing - so the answer read as sourced
+# and was not. Both shapes are matched now, and a round one is rewritten square
+# whether or not its content can be repaired, so the checks downstream can see it.
+CITATION_IN_ANSWER = re.compile(r"[\[(]([^\])]{8,200})[\])]")
+
+# A round group is only a citation if it names a sthana. "(vyadhikshamatva)" and
+# "(approx. 80 ml)" are ordinary parentheses and must be left exactly alone.
+IS_A_CITATION = re.compile(r"\b\w*sthana\b", re.I)
+
+# What may follow a semicolon for it to be a second citation rather than more of
+# a heading. **384 of the 3,137 citations (12%) contain a semicolon inside their
+# heading** - "applied inferences: Researches; Thrust areas of research" - and an
+# earlier version of the split tore those in half, manufacturing citations like
+# "CarakaSamhitaOnline commentary, Thrust areas of research" and sending the
+# invented-citation rate from 2% to 12%. A place is a sthana, a number, or both.
+PLACE_ONLY = re.compile(
+    r"^(?:[A-Za-z]+sthana\s*)?\d+(?:\.\d+)*(?:\s*[-–]\s*\d+(?:\.\d+)*)?$", re.I)
+
+# "Charaka Samhita, 2.4.28-35" - the model kept the verse numbers and dropped the
+# sthana. Measured: 6 such citations across 2 of 50 answers, every one of them a
+# real passage that had been supplied. Repairable whenever the numbers name one.
+VERSES_ONLY = re.compile(r"^\d+(?:\.\d+)*(?:\s*[-–]\s*\d+(?:\.\d+)*)?$")
 
 
 def _place(citation: str) -> str:
@@ -121,42 +147,75 @@ def repair_citations(answer: str, passages: list[Passage]) -> tuple[str, int]:
         sthana, number = _chapter(citation)
         return f"{source}, {sthana.title()} {number}"
 
-    def fix(match: re.Match) -> str:
-        nonlocal repaired
-        found = match.group(1).strip()
+    def one_place(found: str) -> str:
+        """The square-bracketed form of one citation, repaired where possible.
+
+        It does not count anything: `fix` counts once per citation it rewrites,
+        so a round-bracketed citation whose content is also corrected is one
+        repair, not two.
+        """
         if found in exact:
-            return match.group(0)
+            return f"[{found}]"
         real = best(found)
         if real and real != found:
-            repaired += 1
             return f"[{real}]"
-        # Right section, wrong sthana - the model kept the heading and changed
-        # where it lives. Repairable because the heading names one passage only.
+        # The sthana was dropped but the verses kept: "Charaka Samhita, 2.4.28-35"
+        # for "Charaka Samhita, Chikitsasthana 2.4.28-35". Repairable when those
+        # numbers end exactly one supplied citation.
+        numbers = found.rsplit(",", 1)[-1].strip()
+        if VERSES_ONLY.match(numbers):
+            same = {p.citation for p in passages if p.citation.rstrip().endswith(numbers)}
+            if len(same) == 1:
+                return f"[{same.pop()}]"
+
+        here = _chapter(found)
+        if here:
+            from_chapter = {p.citation for p in passages if _chapter(p.citation) == here}
+            if len(from_chapter) == 1:
+                return f"[{from_chapter.pop()}]"
+            if from_chapter:
+                reduced = chapter_only(sorted(from_chapter)[0])
+                if reduced != found:
+                    return f"[{reduced}]"
         mark = _heading(found)
         if mark:
             titled = {real for heading, real in headings if heading == mark}
             if len(titled) == 1:
                 only = titled.pop()
                 if only != found:
-                    repaired += 1
                     return f"[{only}]"
+        return f"[{found}]"
 
-        # Right chapter, a verse number the model constructed. Measured at 17.5%
-        # of answers: it reads as precise and is not.
-        here = _chapter(found)
-        if here:
-            from_chapter = {p.citation for p in passages if _chapter(p.citation) == here}
-            if len(from_chapter) == 1:
-                repaired += 1
-                return f"[{from_chapter.pop()}]"
-            if from_chapter:
-                # Several passages from that chapter: which one was meant is not
-                # knowable, so cite the chapter and claim no more than we know.
-                reduced = chapter_only(sorted(from_chapter)[0])
-                if reduced != found:
-                    repaired += 1
-                    return f"[{reduced}]"
-        return match.group(0)
+    def split_places(found: str) -> list[str]:
+        """"Charaka Samhita, Vimanasthana 7; Chikitsasthana 15" is two citations.
+
+        The source name appears once, before the semicolon, so it is carried onto
+        every part that lacks one - otherwise the second half cites a chapter with
+        no text to belong to.
+        """
+        if ";" not in found:
+            return [found]
+        head, *rest = (part.strip() for part in found.split(";"))
+        # Only a semicolon followed by a *place* separates two citations. Anything
+        # else is a heading that happens to contain one, and splitting it invents
+        # a citation out of half a title.
+        if not rest or not all(PLACE_ONLY.match(part) for part in rest):
+            return [found]
+        source = head.split(",")[0].strip()
+        places = [head]
+        for part in rest:
+            places.append(part if "," in part else f"{source}, {part}")
+        return [p for p in places if p]
+
+    def fix(match: re.Match) -> str:
+        nonlocal repaired
+        found = match.group(1).strip()
+        if match.group(0)[0] == "(" and not IS_A_CITATION.search(found):
+            return match.group(0)      # ordinary parentheses, not a citation
+        rewritten = " ".join(one_place(place) for place in split_places(found))
+        if rewritten != match.group(0):
+            repaired += 1
+        return rewritten
 
     return CITATION_IN_ANSWER.sub(fix, answer), repaired
 
