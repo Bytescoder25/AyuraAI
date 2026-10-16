@@ -68,6 +68,52 @@ class Settings(BaseSettings):
     def is_local(self) -> bool:
         return self.environment == "local"
 
+    def production_problems(self) -> list[str]:
+        """Settings that are safe locally and wrong in production.
+
+        Every one of these fails **silently**, which is why the service refuses to
+        start rather than warning. Wrong CORS and the browser blocks every call
+        with no server-side error. `cookie_secure` left false and sessions go out
+        over HTTPS without the Secure flag, which nothing reports. A test rate
+        limit and the limiter is decoration. None of it raises, so none of it gets
+        noticed until it matters.
+        """
+        if self.is_local:
+            return []
+        problems = []
+
+        if not self.cookie_secure:
+            problems.append(
+                "COOKIE_SECURE is false. Session cookies would be sent without the "
+                "Secure flag, so any plain-HTTP request leaks them. Set it to true.")
+
+        local = [o for o in self.cors_origins if "localhost" in o or "127.0.0.1" in o]
+        if local:
+            problems.append(
+                f"CORS_ORIGINS still contains {local}. Set it to the real site's "
+                "origin, or the browser blocks every call and the server logs nothing.")
+        if "*" in self.cors_origins:
+            problems.append(
+                "CORS_ORIGINS contains '*', which cannot be combined with cookie "
+                "credentials: browsers reject the response. Name the real origin.")
+        if not self.cors_origins:
+            problems.append("CORS_ORIGINS is empty, so the browser will block every call.")
+
+        if len(self.jwt_secret) < 32:
+            problems.append(
+                f"JWT_SECRET is {len(self.jwt_secret)} characters. Use at least 32: "
+                "python -c \"import secrets; print(secrets.token_urlsafe(48))\"")
+        if self.jwt_secret.lower() in {"changeme", "secret", "password", "test", "dev"}:
+            problems.append("JWT_SECRET is a placeholder. Generate a real one.")
+
+        # 300 is what the end-to-end suite needs; 30 is what a reader needs.
+        if self.rate_limit_per_minute > 120:
+            problems.append(
+                f"RATE_LIMIT_PER_MINUTE is {self.rate_limit_per_minute}, which is the "
+                "test value. 30 is the measured setting for real readers.")
+
+        return problems
+
 
 @lru_cache
 def get_settings() -> Settings:

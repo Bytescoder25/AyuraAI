@@ -13,28 +13,53 @@ browsers, and a database checked against the files that produced it.
 
 ## 1. Deployment — you are doing this (Phase 9)
 
-Not started in the repo: no Dockerfile, no compose file, no nginx config, no CI,
-no HTTPS. Four things the code already expects, which are easy to miss:
+**[deploy.md](deploy.md) is the guide**: one Linux host, Postgres, two systemd
+services, nginx in front for HTTPS. No containers, by decision.
 
-| Setting | Why |
+**The four settings are now enforced, not listed.** `Settings.production_problems()`
+is checked at import, so the service exits with code 1 and names what is wrong
+rather than starting unsafely:
+
+```
+Refusing to start in 'production': 3 unsafe setting(s).
+  1. COOKIE_SECURE is false. Session cookies would be sent without the Secure flag…
+  2. CORS_ORIGINS still contains ['http://localhost:3000']. Set it to the real site's origin…
+  3. RATE_LIMIT_PER_MINUTE is 300, which is the test value…
+```
+
+Checked at import rather than in the lifespan for a reason: a `SystemExit` raised
+inside an async lifespan is swallowed by the event loop and surfaces as a bare
+`CancelledError` with no message - nearly as unhelpful as no check. Exit code
+**1**, so a process manager reports the failure.
+
+| setting | if you get it wrong |
 |---|---|
-| `COOKIE_SECURE=true` | the session cookie must be HTTPS-only in production; it defaults to false for local work |
-| `CORS_ORIGINS` | currently `["http://localhost:3000"]`; the real domain has to be added or the browser blocks every call |
-| `JWT_SECRET` | a fresh one, not the local one. Changing it signs everyone out |
-| `RATE_LIMIT_PER_MINUTE` | 30 is right for real readers; the end-to-end suite needs 300 |
+| `COOKIE_SECURE=true` | cookies leak over any plain-HTTP request |
+| `CORS_ORIGINS` | **the browser blocks every call and the server logs nothing** |
+| `JWT_SECRET` | guessable; changing it later signs everyone out |
+| `RATE_LIMIT_PER_MINUTE=30` | 300 is the test value and the limiter becomes decoration |
 
-**Two known limits of the current design**, neither urgent, both worth knowing
-before traffic arrives:
+**The interactive docs now close outside local.** `/docs`, `/redoc` and
+`/openapi.json` return 404 unless `ENVIRONMENT=local`. They were a free map of
+every endpoint and schema.
 
-- **The rate limiter is in-process.** Correct for one instance. With two, each
-  keeps its own count and the real limit doubles. Redis is where this goes.
-- **It counts by IP**, so everyone behind one NAT — an office, a university, a
-  mobile network — shares a bucket. If it ever refuses real readers, key it on
-  the account for signed-in requests.
+**A fifth trap, which was not on the old list:** `NEXT_PUBLIC_API_URL` is
+substituted into the frontend bundle **at build time**. Build with the wrong
+value and the site loads, looks right, and every question fails with nothing in
+any log. `deploy.md` §6 has the grep that proves the URL landed in the bundle.
 
-**Also not done:** `data/backups/` has one dump, taken by hand. Nothing schedules
-it. `answers_log` and `feedback` are the only tables that cannot be rebuilt from
-the files, so they are the only reason this matters.
+**Two known limits of the current design**, neither urgent:
+
+- **The rate limiter is in-process.** Correct for one worker. The guide uses two,
+  so the real limit is about 60/minute rather than 30 - the right order of
+  magnitude, and approximate. Redis is where this goes if it needs to be exact.
+- **It counts by IP**, so everyone behind one NAT shares a bucket. If real readers
+  are refused, key it on the account for signed-in requests.
+
+**Still yours:** scheduled backups. `deploy.md` §10 has the systemd timer, and
+the reason it matters is that **six** tables cannot be rebuilt from the files -
+`answers_log`, `feedback`, `users`, `chat_sessions`, `chat_messages`, `favorites`.
+The backup script listed two until 2026-10-16.
 
 ---
 

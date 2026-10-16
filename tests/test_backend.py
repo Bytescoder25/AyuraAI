@@ -176,6 +176,69 @@ def test_feedback_about_an_unknown_answer_is_refused(client):
     assert client.post("/feedback", json={"answer_id": 10**9, "verdict": "bad"}).status_code == 404
 
 
+# ------------------------------------------------------- production settings
+
+def _settings(**over):
+    base = dict(database_url="postgresql://x/y", openai_api_key="k",
+                jwt_secret="p" * 48)
+    return Settings(**{**base, **over})
+
+
+def test_local_settings_are_never_blocked():
+    """Everything here is fine on a laptop; the checks exist for a real host."""
+    assert _settings(environment="local", jwt_secret="short",
+                     cookie_secure=False).production_problems() == []
+
+
+def test_production_refuses_an_insecure_cookie():
+    problems = _settings(environment="production", cookie_secure=False).production_problems()
+    assert any("COOKIE_SECURE" in p for p in problems)
+
+
+def test_production_refuses_localhost_cors():
+    """The silent one: the browser blocks every call and the server logs nothing."""
+    problems = _settings(environment="production", cookie_secure=True,
+                         cors_origins=["http://localhost:3000"]).production_problems()
+    assert any("CORS_ORIGINS" in p for p in problems)
+
+
+def test_production_refuses_a_wildcard_origin():
+    """'*' cannot be combined with cookie credentials - browsers reject it."""
+    problems = _settings(environment="production", cookie_secure=True,
+                         cors_origins=["*"]).production_problems()
+    assert any("'*'" in p for p in problems)
+
+
+def test_production_refuses_a_short_or_placeholder_secret():
+    short = _settings(environment="production", cookie_secure=True,
+                      cors_origins=["https://x.com"], jwt_secret="abc")
+    assert any("JWT_SECRET" in p for p in short.production_problems())
+    placeholder = _settings(environment="production", cookie_secure=True,
+                            cors_origins=["https://x.com"], jwt_secret="changeme")
+    assert any("placeholder" in p for p in placeholder.production_problems())
+
+
+def test_production_refuses_the_test_rate_limit():
+    """300 is what the end-to-end suite needs; 30 is what a reader needs."""
+    problems = _settings(environment="production", cookie_secure=True,
+                         cors_origins=["https://x.com"],
+                         rate_limit_per_minute=300).production_problems()
+    assert any("RATE_LIMIT_PER_MINUTE" in p for p in problems)
+
+
+def test_correct_production_settings_pass():
+    assert _settings(environment="production", cookie_secure=True,
+                     cors_origins=["https://ayura.example.com"],
+                     rate_limit_per_minute=30).production_problems() == []
+
+
+def test_the_interactive_docs_close_outside_local():
+    """They are a free map of every endpoint to anyone who asks."""
+    assert _settings(environment="local").is_local is True
+    assert _settings(environment="production", cookie_secure=True,
+                     cors_origins=["https://x.com"]).is_local is False
+
+
 # ----------------------------------------------------------------- the cache
 
 def test_the_cache_key_ignores_case_and_punctuation():

@@ -40,6 +40,39 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
         await database.disconnect()
 
 
+settings = get_settings()
+
+
+def _refuse_unsafe_settings(settings) -> None:
+    """Stop the process before it serves anything, on settings wrong in production.
+
+    Checked at import rather than in the lifespan: a `SystemExit` raised inside
+    an async lifespan is swallowed by the event loop and surfaces as a bare
+    `CancelledError` with no message, which is nearly as unhelpful as no check at
+    all. Raised here, the message is the last thing on the operator's screen.
+
+    Every setting below fails *silently* in production. Wrong CORS and the browser
+    blocks every call while the server logs nothing. `cookie_secure` false and
+    sessions go out over HTTPS without the Secure flag. A test rate limit and the
+    limiter is decoration. None of them raises on its own.
+    """
+    problems = settings.production_problems()
+    if not problems:
+        return
+    lines = "\n".join(f"  {n}. {p}" for n, p in enumerate(problems, 1))
+    raise SystemExit(
+        f"\nRefusing to start in {settings.environment!r}: "
+        f"{len(problems)} unsafe setting(s).\n\n{lines}\n\n"
+        "Fix these in the environment, or set ENVIRONMENT=local to skip the checks.\n")
+
+
+_refuse_unsafe_settings(settings)
+
+# The interactive docs are useful while building and are a free map of every
+# endpoint and schema to anyone else. They stay open locally and close elsewhere.
+_docs = {"docs_url": "/docs", "redoc_url": "/redoc", "openapi_url": "/openapi.json"} \
+    if settings.is_local else {"docs_url": None, "redoc_url": None, "openapi_url": None}
+
 app = FastAPI(
     title="Ayura — Charaka Samhita",
     description=(
@@ -49,9 +82,8 @@ app = FastAPI(
         "**Not medical advice.** This describes what a classical text says."),
     version="0.4.0",
     lifespan=lifespan,
+    **_docs,
 )
-
-settings = get_settings()
 app.add_middleware(RateLimit, per_minute=settings.rate_limit_per_minute)
 app.add_middleware(
     CORSMiddleware,
@@ -119,4 +151,5 @@ async def feedback_moved() -> RedirectResponse:
 
 @app.get("/", include_in_schema=False)
 async def root() -> dict:
-    return {"service": settings.app_name, "api": API, "docs": "/docs", "health": "/health"}
+    return {"service": settings.app_name, "api": API,
+            "docs": "/docs" if settings.is_local else None, "health": "/health"}
