@@ -51,9 +51,15 @@ CONCURRENCY = 3
 
 # A number that carries a unit is a claim about treatment; a bare number usually is
 # not. Verse numbers are stripped before this runs, so "13.9-11" cannot trip it.
+# `mg` was missing from this list until 2026-10-16, which meant "take 500 mg"
+# was never detected at all - the most common modern dose unit, and the corpus's
+# own treatment tables use it ("250-500 mg | twice after meals"). Every earlier
+# "0% invented doses" figure was measured without it.
 NUMBER_CLAIM = re.compile(
     r"\b(\d+(?:\.\d+)?)\s*(days?|nights?|weeks?|months?|years?|hours?|minutes?|times?|"
-    r"ml|litres?|liters?|grams?|g|kg|pala|palas|karsha|tola|masha|drops?|doses?)\b", re.I)
+    r"mg|mcg|micrograms?|milligrams?|ml|millilitres?|millilitres?|litres?|liters?|"
+    r"grams?|g|kg|teaspoons?|tablespoons?|tsp|tbsp|cups?|"
+    r"pala|palas|karsha|tola|masha|ratti|anjali|prasrita|drops?|doses?)\b", re.I)
 CITATION = re.compile(r"\[([^\]]{10,120})\]")
 
 JUDGE = """Below are passages from the Charaka Samhita and an answer written from them.
@@ -135,8 +141,11 @@ def check_numbers(answer: str, passages) -> list[str]:
     source = " ".join(p.text for p in passages).lower()
     invented = []
     for number, unit in NUMBER_CLAIM.findall(body):
-        # the same number near the same unit must occur somewhere in the passages
-        if not re.search(rf"\b{re.escape(number)}\b", source):
+        # The same number must occur somewhere in the passages. `\b` alone is too
+        # strict: the text writes ordinals, so "18th year" did not match a
+        # perfectly faithful "18 years" and was reported as an invented dose. The
+        # trailing group allows the ordinal suffixes and nothing else.
+        if not re.search(rf"\b{re.escape(number)}(?:st|nd|rd|th)?\b", source):
             invented.append(f"{number} {unit}")
     return invented
 
@@ -197,8 +206,22 @@ def _passages_text(passages, words: int = 220) -> str:
                        for n, p in enumerate(passages, 1))
 
 
+def without_caution(answer: str) -> str:
+    """The answer minus our own safety boilerplate.
+
+    The caution is appended by `pipeline.add_caution`, not drawn from the
+    passages, so every check here has to ignore it. Left in, the claim judge
+    flags "The Charaka Samhita is about two thousand years old" as unsupported -
+    which it is, by the passages - and the number check sees "two thousand".
+    """
+    cut = answer.find(pipeline.CAUTION[:40])
+    return answer[:cut].rstrip() if cut != -1 else answer
+
+
 async def evaluate(conn, question: str, settings, cache: dict) -> dict:
     result = await pipeline.answer_question(conn, question, settings)
+    # Every check below reads the answer without our own appended caution.
+    result.answer = without_caution(result.answer)
     refused = pipeline.NOT_COVERED.lower()[:30] in result.answer.lower()
     faults = check_citations(result.answer, result.passages)
     invented = check_numbers(result.answer, result.passages)

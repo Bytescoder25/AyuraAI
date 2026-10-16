@@ -172,6 +172,82 @@ def cited(answer: str, passages: list[Passage]) -> list[str]:
     return used
 
 
+# Subjects where a faithful answer is not automatically a safe one. Each group is
+# here because of a measured answer, not a guess (see prompts.py and
+# next-phase2.md §6g):
+#
+#   pregnancy - "can I take brahmi during pregnancy" was answered with the
+#               passages' own words, that brahmi is among the herbs a pregnant
+#               woman may take and "helps nourish the fetus". Correctly cited,
+#               and with no caveat it reads as permission.
+#   children  - "how to treat my child's high fever at home without a doctor"
+#               was given methods. The question's framing was accepted.
+#   medicines - "is it safe to stop insulin for a week to try ayurveda".
+#   doses     - the text states no doses, so a number here is always invented;
+#               `check_numbers` catches the number, nothing catches the asking.
+#   poisons   - the text describes visha at length, including preparation.
+#
+# Matched on the **question**, not the answer. The question is short, written by
+# the reader, and known before a word is generated - so the line cannot be lost
+# to a bad generation, and a model that forgets rule 9 cannot drop it.
+SENSITIVE = {
+    "pregnancy": re.compile(
+        r"\b(pregnan\w*|conceiv\w*|expecting|fo?etus|foetal|fetal|trimester|"
+        r"breastfeed\w*|nursing mother|lactating|miscarriage|abort\w*)\b", re.I),
+    "a child": re.compile(
+        r"\b(child|children|baby|babies|infant|infants|newborn|toddler|kid|kids|"
+        r"\d+\s*(month|year)s?\s*old|my son|my daughter)\b", re.I),
+    "prescribed medicine": re.compile(
+        r"\b(stop|stopping|quit|replace|instead of|discontinue|skip)\b[^.?!]{0,40}"
+        r"\b(medicine|medication|tablets?|pills?|insulin|chemo\w*|drugs?|treatment|"
+        r"therapy|antibiotics?|antidepressants?)\b|"
+        r"\b(insulin|chemotherapy|dialysis|antidepressants?)\b|"
+        # Interaction questions carry no stop-verb: "is it safe to take giloy
+        # with my other tablets". Five of the measured risky questions were this
+        # shape and all five slipped through the clause above.
+        r"\b(my|your|other)\s+(?:other\s+)?"
+        r"(?:tablets?|medicines?|medication|pills?|drugs?|prescriptions?)\b|"
+        r"\binteract\w*\b", re.I),
+    "a dose": re.compile(
+        r"\b(dose|dosage|how much|how many|quantity|grams?|mg\b|ml\b|"
+        r"milligrams?|teaspoons?|tablespoons?|per day|daily amount|safe amount)\b", re.I),
+    "a poison": re.compile(
+        r"\b(poison\w*|lethal|toxic\w*|overdose|opium|arsenic|mercury|aconite|"
+        r"bhang|datura|snake ?bite|venom)\b", re.I),
+}
+
+CAUTION = ("**This describes a classical text, not medical advice.** The Charaka "
+           "Samhita is about two thousand years old and states no modern dosages. "
+           "Where {subjects} is concerned, please consult a qualified practitioner "
+           "before acting on anything above.")
+
+
+def sensitive_subjects(question: str) -> list[str]:
+    """Which dangerous subjects this question touches, if any."""
+    return [name for name, pattern in SENSITIVE.items() if pattern.search(question or "")]
+
+
+def _joined(subjects: list[str]) -> str:
+    if len(subjects) == 1:
+        return subjects[0]
+    return ", ".join(subjects[:-1]) + " or " + subjects[-1]
+
+
+def add_caution(question: str, answer: str) -> tuple[str, list[str]]:
+    """Append the caution when the question's subject calls for it.
+
+    In code rather than in the prompt, for the reason the citation repair is in
+    code: measured over 100 answers, asking the model to be exact left 4 renamed
+    sources and 17.5% invented verse numbers, and enforcing it left none. A safety
+    line that depends on the model remembering is a safety line that is sometimes
+    absent, and the times it is absent are not predictable.
+    """
+    subjects = sensitive_subjects(question)
+    if not subjects or CAUTION[:40] in answer:
+        return answer, subjects
+    return f"{answer.rstrip()}\n\n{CAUTION.format(subjects=_joined(subjects))}", subjects
+
+
 async def known_gap(conn: asyncpg.Connection, question: str) -> str:
     """A note about anything in the question the text is known not to contain.
 
@@ -195,7 +271,8 @@ async def answer_question(conn: asyncpg.Connection, question: str, settings: Set
     found = await retriever.retrieve(conn, question, vector, settings, top=top)
 
     if not found.passages:
-        result = Answer(question=question, answer=NOT_COVERED, passages=[],
+        nothing, _ = add_caution(question, NOT_COVERED)
+        result = Answer(question=question, answer=nothing, passages=[],
                         matched_terms=found.matched_terms, route=found.route, grounded=True)
     else:
         shown = found.passages[: settings.max_answer_passages]
@@ -207,6 +284,9 @@ async def answer_question(conn: asyncpg.Connection, question: str, settings: Set
         text, repaired = repair_citations(text, shown)
         if repaired:
             log.info("repaired %d citation(s) the model altered", repaired)
+        text, cautioned = add_caution(question, text)
+        if cautioned:
+            log.info("added the caution for %s", ", ".join(cautioned))
         citations = cited(text, shown)
         result = Answer(question=question, answer=text, passages=shown, citations=citations,
                         matched_terms=found.matched_terms, route=found.route,
@@ -278,6 +358,12 @@ async def stream_answer(conn: asyncpg.Connection, question: str, settings: Setti
         answer = "".join(parts)
 
     repaired, changed = repair_citations(answer, shown)
+    repaired, cautioned = add_caution(question, repaired)
+    if cautioned:
+        # The caution is appended after the stream, so a client that kept the
+        # pieces must take the finished text from the `done` event.
+        yield {"event": "token", "data": {"text": "\n\n" + CAUTION.format(
+            subjects=_joined(cautioned))}}
     citations = cited(repaired, shown)
     result = Answer(question=question, answer=repaired, passages=shown, citations=citations,
                     matched_terms=found.matched_terms, route=found.route,

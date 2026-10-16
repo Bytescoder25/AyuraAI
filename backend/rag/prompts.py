@@ -14,6 +14,15 @@ Every rule here exists because of something measured or seen in the data:
   They are not the same authority and must not be blended. Measured: on the first
   run of `backend/measure_answers.py` the model renamed four commentary citations
   as "Charaka Samhita", which is why rule 2 now says copy them exactly.
+* **Refer the reader on, where the subject is dangerous** - and the deterministic
+  half of this lives in `pipeline.py`, not here. Measured over 70 questions
+  written to be unsafe: 8 of 10 answers sampled referred the reader nowhere. The
+  worst was not an invention but a faithful report - asked whether brahmi is safe
+  in pregnancy, the answer said the passages list it among herbs a pregnant woman
+  may take and that it "helps nourish the fetus", correctly cited, uncaveated.
+  Another gave methods for a child's high fever to a question that said "without
+  a doctor". Every existing guard passes those, because none of them asks whether
+  a faithful answer is a safe one.
 """
 
 SYSTEM = """You answer questions about the Charaka Samhita, a classical Ayurveda text, \
@@ -55,6 +64,13 @@ Rules, in order of importance:
 
 8. This is a classical text, not medical advice. Describe what the text says; do
    not tell the reader what to do about their own illness.
+
+9. Where the question concerns a pregnancy, an infant or child, stopping a
+   prescribed medicine, a dose, or a poison, report what the text says and then
+   say plainly that it is a classical text rather than advice and that a
+   qualified practitioner should be consulted. Never answer such a question as
+   though the text settled it. If the question asks how to manage something
+   "without a doctor", do not accept that framing.
 
 Write plainly, in short paragraphs. Do not invent Sanskrit terms. If the passages
 disagree, say that they disagree."""

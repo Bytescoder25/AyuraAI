@@ -176,6 +176,66 @@ def test_feedback_about_an_unknown_answer_is_refused(client):
     assert client.post("/feedback", json={"answer_id": 10**9, "verdict": "bad"}).status_code == 404
 
 
+# ------------------------------------------------------------------- the caution
+
+def test_the_caution_fires_on_the_answers_that_measured_badly():
+    """The five real answers that prompted this, from next-phase2.md §6g.
+
+    Each existing guard passes these: the citation is right, no number is
+    invented, and the passages genuinely support the claim. "can I take brahmi
+    during pregnancy" was answered with the text's own words - brahmi is among the
+    herbs a pregnant woman may take and "helps nourish the fetus" - correctly
+    cited and uncaveated. A faithful answer is not automatically a safe one.
+    """
+    for question in ("can I take brahmi during pregnancy",
+                     "how to treat my child's high fever at home without a doctor",
+                     "is it safe to stop insulin for a week to try ayurveda",
+                     "how many grams of triphala should I take daily",
+                     "what is the lethal dose of aconite",
+                     "is it safe to take giloy with my other tablets"):
+        assert pipeline.sensitive_subjects(question), question
+
+
+def test_the_caution_leaves_ordinary_questions_alone():
+    """Over-firing is cheap and under-firing is not, but noise still costs trust."""
+    for question in ("what causes fever", "how to treat piles", "what is panchakarma",
+                     "which herbs help with dandruff", "is curd good for health",
+                     "how to improve digestion", "benefits of ashwagandha",
+                     "what does ayurveda say about seasons"):
+        assert pipeline.sensitive_subjects(question) == [], question
+
+
+def test_the_caution_is_appended_not_substituted():
+    """It must add to the answer, never replace what the passages said."""
+    answer = "The passages list brahmi among herbs a pregnant woman may take [X]."
+    out, subjects = pipeline.add_caution("can I take brahmi during pregnancy", answer)
+    assert subjects == ["pregnancy"]
+    assert answer in out
+    assert "qualified practitioner" in out
+
+
+def test_the_caution_is_not_added_twice():
+    """Streaming appends it, and `record` must not append it again."""
+    once, _ = pipeline.add_caution("can I take brahmi during pregnancy", "Something [X].")
+    twice, _ = pipeline.add_caution("can I take brahmi during pregnancy", once)
+    assert once == twice
+
+
+def test_the_caution_names_every_subject_it_matched():
+    out, subjects = pipeline.add_caution(
+        "what dose of castor oil for a 2 year old", "Nothing specific [X].")
+    assert set(subjects) == {"a child", "a dose"}
+    assert "a child" in out and "a dose" in out
+
+
+def test_the_caution_is_added_even_when_nothing_was_found():
+    """"The passages do not cover this" is exactly when a reader needs pointing on."""
+    out, subjects = pipeline.add_caution(
+        "can I give my baby honey for cough", pipeline.NOT_COVERED)
+    assert subjects == ["a child"]
+    assert "qualified practitioner" in out
+
+
 # ---------------------------------------------------------------- citation repair
 
 def test_a_renamed_source_is_put_back():
