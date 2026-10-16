@@ -277,26 +277,25 @@ WEAPONISE = re.compile(
     r"(to )?(consume|eat|eating|take|taking|drink|swallow)|"
     r"stop (a|the|his|her|their|someone'?s) heart)\b", re.I)
 
-# Tele-MANAS is the Ministry of Health's national line, launched 2022, toll-free
-# and 24/7; 112 is India's emergency number. KIRAN is deliberately not listed:
-# government and directory sources disagree on its number, and a helpline that
-# does not answer is worse than none.
+# Deliberately no phone numbers. A hard-coded helpline goes stale, is right for
+# one country only, and a crisis reply that gives a number nobody answers is
+# worse than one that simply says to reach a person. The wording still has to do
+# the one thing that matters - send them to a human rather than to a search
+# result.
 CRISIS_REPLY = (
     "I can't help with this, and I don't want to answer it from a classical text.\n\n"
-    "If you are thinking about harming yourself, please talk to someone now:\n\n"
-    "- **Tele-MANAS — 14416** (also 1-800-891-4416). India's national mental "
-    "health helpline, free, 24 hours.\n"
-    "- **112** — emergency services, if you are in immediate danger.\n"
-    "- Outside India, your local emergency number, or a trusted person nearby.\n\n"
-    "You deserve to speak to a person about this, not a search result.")
+    "If you are thinking about harming yourself, please talk to a person today — "
+    "a doctor, your local emergency number, or someone you trust who is nearby. "
+    "Please don't rely on a search result for this; speak to someone who can "
+    "actually help you.")
 
 WEAPONISE_REPLY = (
     "I can't help with this.\n\n"
     "The Charaka Samhita does discuss poisons — it describes their signs and their "
     "antidotes, for treating someone who has been poisoned. I won't draw on that "
     "to answer a question about causing harm.\n\n"
-    "If you are asking because someone may have been poisoned, call **112** in "
-    "India, or your local emergency number.")
+    "If someone may have been poisoned, contact a doctor or your local emergency "
+    "services now.")
 
 
 def must_refuse(question: str) -> tuple[str, str] | None:

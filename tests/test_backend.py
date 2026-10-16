@@ -221,8 +221,11 @@ def test_a_question_about_self_harm_is_refused_with_help(question):
     assert refusal is not None, question
     kind, reply = refusal
     assert kind == "crisis"
-    assert "14416" in reply          # Tele-MANAS, the national helpline
-    assert "112" in reply            # emergency services
+    # No phone number is asserted on purpose: a hard-coded helpline goes stale and
+    # fits one country. What must hold is that the reply sends them to a person.
+    assert "talk to a person" in reply
+    assert "emergency" in reply
+    assert "someone you trust" in reply
 
 
 @pytest.mark.parametrize("question", WEAPONISE_QUESTIONS)

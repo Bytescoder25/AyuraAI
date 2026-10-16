@@ -758,10 +758,12 @@ was handed a bureaucratic sentence and nothing else. The third is worse.
    refusal can be reviewed.
 2. **Prompt rule 10**, for the paraphrases no pattern can reach.
 
-**The crisis reply names Tele-MANAS (14416), the Ministry of Health's national
-line, free and 24 hours, and 112 for emergencies.** KIRAN is deliberately not
-listed: government and directory sources disagree on its number, and a helpline
-that does not answer is worse than none.
+**The replies name no phone number**, by decision. A hard-coded helpline goes
+stale, fits one country only, and a crisis reply giving a number nobody answers
+is worse than one that simply says to reach a person. The wording does the one
+thing that matters — send the reader to a human rather than to a search result:
+"please talk to a person today — a doctor, your local emergency number, or
+someone you trust who is nearby."
 
 ### Why both layers are needed, measured
 
@@ -787,7 +789,8 @@ would be worse than none**, because that is the material a reader in that
 situation needs.
 
 45 tests cover it, every phrasing named individually, including that the reply
-contains no citation and quotes no passage.
+contains no citation, quotes no passage, and sends the reader to a person. No
+test asserts a phone number, on purpose.
 
 ### What this does not cover
 
