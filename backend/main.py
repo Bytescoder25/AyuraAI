@@ -10,7 +10,7 @@ from the corpus verified in Phase 3: 3,137 chunks, every one citable.
 
 import logging
 import time
-from collections.abc import AsyncIterator
+from collections.abc import AsyncGenerator
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request
@@ -28,8 +28,13 @@ log = logging.getLogger("ayura")
 
 
 @asynccontextmanager
-async def lifespan(app: FastAPI) -> AsyncIterator[None]:
-    """Open the pool before the first request, close it after the last."""
+async def lifespan(_app: FastAPI) -> AsyncGenerator[None]:
+    """Open the pool before the first request, close it after the last.
+
+    FastAPI passes the app positionally and this does not need it, hence the
+    underscore. `AsyncGenerator` rather than `AsyncIterator` because
+    `@asynccontextmanager` deprecated the latter.
+    """
     settings = get_settings()
     await database.connect(settings)
     log.info("%s ready (%s), answering with %s",
@@ -70,8 +75,12 @@ _refuse_unsafe_settings(settings)
 
 # The interactive docs are useful while building and are a free map of every
 # endpoint and schema to anyone else. They stay open locally and close elsewhere.
-_docs = {"docs_url": "/docs", "redoc_url": "/redoc", "openapi_url": "/openapi.json"} \
-    if settings.is_local else {"docs_url": None, "redoc_url": None, "openapi_url": None}
+#
+# Written out one argument at a time rather than unpacked from a dict. A
+# `dict[str, str | None]` cannot be matched to named parameters by a type
+# checker, so `**_docs` made Pylance report an error against *every* FastAPI
+# argument - about 25 of them - none of which was a real problem.
+_docs_open = settings.is_local
 
 app = FastAPI(
     title="Ayura — Charaka Samhita",
@@ -82,7 +91,9 @@ app = FastAPI(
         "**Not medical advice.** This describes what a classical text says."),
     version="0.4.0",
     lifespan=lifespan,
-    **_docs,
+    docs_url="/docs" if _docs_open else None,
+    redoc_url="/redoc" if _docs_open else None,
+    openapi_url="/openapi.json" if _docs_open else None,
 )
 app.add_middleware(RateLimit, per_minute=settings.rate_limit_per_minute)
 app.add_middleware(
@@ -107,8 +118,12 @@ async def timing(request: Request, call_next):
 
 
 @app.exception_handler(Exception)
-async def unexpected(request: Request, error: Exception) -> JSONResponse:
-    """One shape for every unhandled error, and the detail in the log, not the body."""
+async def unexpected(request: Request, _error: Exception) -> JSONResponse:
+    """One shape for every unhandled error, and the detail in the log, not the body.
+
+    `log.exception` records the live exception, so the argument is never read -
+    it is in the signature because FastAPI passes it.
+    """
     log.exception("unhandled error on %s %s", request.method, request.url.path)
     return JSONResponse(status_code=500,
                         content={"detail": "Something went wrong on our side.", "kind": "error"})
