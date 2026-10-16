@@ -7,10 +7,15 @@ Most of this database is **rebuildable**: `ingest.py` recreates the chunks,
 passages, links and vocabulary from `data/processed/` in a minute, and the $0.22
 of embeddings are cached in `embeddings.npy`. Losing it would cost time, not data.
 
-Two tables are different. `answers_log` and `feedback` are what real people asked
-and what they said was wrong. **They exist nowhere else and cannot be rebuilt.**
-That is what this backup is really for, and why the summary below counts them
-separately rather than reporting one total.
+Six tables are different. `answers_log` and `feedback` are what real people asked
+and what they said was wrong; `users`, `chat_sessions`, `chat_messages` and
+`favorites` are their accounts, their history and what they saved. **None of it
+exists anywhere else and none of it can be rebuilt.** That is what this backup is
+really for, and why the summary below counts them separately rather than
+reporting one total.
+
+`answer_cache` is deliberately in neither list: it is rebuilt by being used, and
+restoring a stale one would serve answers written under an older prompt.
 
 Dumps are written to `data/backups/` with the date in the name, compressed, and
 the newest few kept.
@@ -39,7 +44,15 @@ LIKELY = ["pg_dump",
           "/opt/homebrew/bin/pg_dump",
           "/usr/local/bin/pg_dump",
           "/Applications/Postgres.app/Contents/Versions/latest/bin/pg_dump"]
-IRREPLACEABLE = ("answers_log", "feedback")
+# Everything a person put here. `answers_log` and `feedback` are what readers
+# asked and what they said was wrong; the account tables are their sign-ins,
+# their history and what they saved. None of it exists anywhere else.
+#
+# The account tables were missing from this list until 2026-10-16, so the summary
+# said two tables were at risk when it was six. They hold only test accounts
+# today, which is exactly why the omission was easy not to notice.
+IRREPLACEABLE = ("answers_log", "feedback", "users", "chat_sessions",
+                 "chat_messages", "favorites")
 REBUILDABLE = ("chunks", "passages", "closing_lines", "chunk_links", "vocabulary",
                "synonyms", "golden_questions", "known_gaps")
 
@@ -115,10 +128,20 @@ def main() -> int:
     print(f"  wrote {size / 1e6:.1f} MB")
     prune()
     kept = sorted(BACKUPS.glob("ayura-*.dump"))
+    # The printed command has to be one that actually runs. `pg_restore` is no
+    # more on PATH than `pg_dump` was, and the moment you need it is the moment
+    # you do not want to be hunting for the binary - so print the full path,
+    # taken from wherever pg_dump was found.
+    found = find_pg_dump()
+    restore = (str(Path(found).with_name("pg_restore"))
+               if found and found != "pg_dump" else "pg_restore")
     print(f"\n{len(kept)} backup(s) kept. To restore:")
-    print(f"  pg_restore --dbname \"$DATABASE_URL\" --clean {path.name}")
-    print(f"  pg_restore --dbname \"$DATABASE_URL\" --data-only --table answers_log {path.name}"
-          "   # just the irreplaceable part")
+    print(f"  {restore} --dbname \"$DATABASE_URL\" --clean {path.name}")
+    print(f"  {restore} --dbname \"$DATABASE_URL\" --data-only \\")
+    print(f"      --table answers_log --table feedback --table users \\")
+    print(f"      --table chat_sessions --table chat_messages --table favorites \\")
+    print(f"      {path.name}   # only the irreplaceable tables")
+    print(f"\n  {restore} --list {path.name} | grep 'TABLE DATA'   # check it before trusting it")
     return 0
 
 

@@ -106,8 +106,15 @@ async def main_async() -> int:
         check(f"the 537 verified commentary links are there ({explicit})", explicit == 537)
 
         # ---- the learning tables exist and are seeded
+        # Not an equality: the set grows. It started at 500 written by hand, and 92
+        # built from Google's most-searched health queries were added on
+        # 2026-10-16 because the original set could not see the lay-phrasing work
+        # - it scored "0 better, 0 worse" on rows that raised real-world coverage
+        # from 55% to 67%. Every confirmed complaint becomes another. So the check
+        # is that the regression set is loaded and has not *shrunk*.
         questions = await conn.fetchval("SELECT count(*) FROM golden_questions")
-        check(f"the 500 questions are loaded as a regression test ({questions})", questions == 500)
+        check(f"the question set is loaded as a regression test ({questions})",
+              questions >= 500)
         synonyms = await conn.fetchval("SELECT count(*) FROM synonyms")
         check(f"synonyms seeded for query expansion ({synonyms:,})", synonyms > 1000)
         for table in ("answers_log", "feedback"):
