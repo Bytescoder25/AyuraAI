@@ -1054,6 +1054,100 @@ names (`needs_list_not_passage`), and nothing has ever been triaged under it.
 
 ---
 
+## 6o. Prompt versioning, and answering in the shape the question asks (2026-10-19)
+
+"What is the best food for reducing weight?" was answered with 331 words in six
+paragraphs, the food names buried in the first and the admission that the text
+gives no ranked list left to the last. The question was a lookup; it got an essay.
+
+### Versioning first, because a prompt change changes every answer
+
+`prompts.VERSIONS` holds every prompt that has served traffic and
+`settings.prompt_version` chooses. **Reverting is a setting, not an edit:**
+
+```
+PROMPT_VERSION=v1
+```
+
+**v1 is kept verbatim**, not reconstructed — it is what every measurement up to
+2026-10-16 was taken against, and a revert that is a reconstruction is not a
+revert. `assert prompts.V1 in prompts.V2` holds: v2 is strictly additive.
+
+The answer cache keys on the prompt text, so switching versions **orphans** the
+old answers instead of serving them under the new name. Three tests cover that,
+including editing a version in place.
+
+### The two numbers are not a version's choice
+
+Citations at **100% real** and invented doses at **0%** are what make this
+trustworthy rather than fluent, so no prompt experiment may cost them.
+`REQUIRED_RULES` lists **10 clauses** that must appear verbatim in every version,
+`check_versions()` enforces it **at import**, and a test asserts it per version:
+
+```
+prompt version 'v-broken' is missing non-negotiable rule(s): never cite by passage number
+```
+
+A checklist rather than a prose block, deliberately: prepending a block would
+change v1's text, and v1 has to stay byte-identical.
+
+### What v2 adds
+
+Lead with what the text cannot give, **first** rather than last. Then answer in
+the shape asked for: a list question gets a list with names, a yes/no gets the
+verdict in the first sentence, a definition gets one plain sentence, a quantity
+question gets the absence of a modern dose stated immediately.
+
+| "what is best food for reduce weight ?" | v1 | v2 |
+|---|---|---|
+| words | 331 | **177** |
+| opens with | "various recommendations…" | **"The passages do not provide specific food quantities"** |
+| the foods | buried in paragraph 1 | **a named list: prashatika, shyamaka, mudga, kulattha, amalaka…** |
+
+### It regressed, and the fix was in code, not the prompt
+
+v2 measured **6% invented citations against v1's 2%**. Reading all three:
+
+- one **pre-existing** — the same question failed the same way under v1
+- one genuine near-miss, correctly left visible
+- one **v2's fault**: the list shaping made the model lay out a dose table and
+  bracket the cells, `[10-20 grams, frequently]`, `[250-500 mg, in between
+  meals]`. Five "invented citations" in one answer — and worse,
+  `repair_citations` would have tried to **rewrite a dose into a verse
+  reference**.
+
+A prompt rule forbidding it was added. **The model did it anyway.** That is the
+third time this project has learned the same thing:
+
+| | asking the model | enforcing in code |
+|---|---|---|
+| invented verse numbers | 17.5% | **0%** |
+| renamed commentary sources | 4 in 100 | **0%** |
+| bracketed dose tables | **still happening** | **ignored** |
+
+So `IS_A_CITATION` now applies to **both** bracket shapes: a bracketed string
+naming no sthana and no source is left exactly as written, not repaired and not
+counted. `measure_answers.check_citations` uses the same test.
+
+### Measured, with the code fix in
+
+| | v1 | v2 + fix |
+|---|---|---|
+| clean | 92% | **94%** |
+| cites a real passage | 100% | **100%** |
+| **invented citation** | 2% | **0%** |
+| **invented dose** | 0% | **0%** |
+| wrong verse number | 0% | **0%** |
+| unsupported (judged) | ~4% | 6% |
+
+**Better than v1 on every mechanical measure.** The unsupported figure is the
+judge over-flagging as usual — "the interval between two courses of any basti
+should be double the period required" is in the passage word for word.
+
+361 tests.
+
+---
+
 ## 7. What Phase 8 found, so it is not forgotten
 
 Three real faults, each found by a kind of test that did not exist before:

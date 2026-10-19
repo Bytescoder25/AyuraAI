@@ -176,6 +176,62 @@ def test_feedback_about_an_unknown_answer_is_refused(client):
     assert client.post("/feedback", json={"answer_id": 10**9, "verdict": "bad"}).status_code == 404
 
 
+# --------------------------------------------------- the prompt's non-negotiables
+
+@pytest.mark.parametrize("version", sorted(prompts.VERSIONS))
+def test_every_prompt_version_carries_every_non_negotiable_rule(version):
+    """The guarantee: no prompt experiment can cost the two numbers that matter.
+
+    Citations are 100% real and invented doses 0% across every 50-answer run.
+    Those hold because the rules producing them are in **every** version, not
+    because each version happened to keep them. `check_versions()` enforces this
+    at import; this asserts it per version so a failure names which rule went.
+    """
+    text = prompts.VERSIONS[version]
+    missing = [label for label, clause in prompts.REQUIRED_RULES if clause not in text]
+    assert not missing, f"{version} is missing: {missing}"
+
+
+def test_a_version_missing_a_rule_cannot_load():
+    """Proof the guard bites, rather than being a comment that says it does."""
+    real = dict(prompts.VERSIONS)
+    try:
+        prompts.VERSIONS["v-broken"] = prompts.V1.replace(
+            "Never cite by passage number", "")
+        with pytest.raises(SystemExit):
+            prompts.check_versions()
+    finally:
+        prompts.VERSIONS.clear()
+        prompts.VERSIONS.update(real)
+
+
+def test_v1_is_kept_verbatim_for_reverting():
+    """A revert has to be byte-identical, not a reconstruction.
+
+    v1 served every measurement up to 2026-10-16 - clean 92%, citations 100%
+    real, doses 0%. If its text drifts, those figures stop describing anything
+    that can be restored.
+    """
+    assert prompts.V1.startswith("You answer questions about the Charaka Samhita")
+    assert "Rules, in order of importance:" in prompts.V1
+    # v2 is strictly additive: everything in v1 is still there
+    assert prompts.V1 in prompts.V2
+
+
+def test_the_latest_version_is_the_default():
+    assert prompts.SYSTEM == prompts.VERSIONS[prompts.LATEST]
+    assert prompts.system_prompt() == prompts.VERSIONS[prompts.LATEST]
+
+
+def test_v2_adds_shaping_without_removing_anything():
+    """The shaping is additive, and the invariant outranks it."""
+    assert len(prompts.V2) > len(prompts.V1)
+    for want in ("A list question", "A yes or no question", "A definition",
+                 "A quantity question"):
+        assert want in prompts.V2, want
+    assert "Say what the text cannot give you FIRST" in prompts.V2
+
+
 # ------------------------------------------------------- production settings
 
 def _settings(**over):
@@ -255,21 +311,39 @@ def test_the_cache_key_separates_different_questions():
             != pipeline.cache_key("how to gain weight", settings))
 
 
-def test_changing_the_system_prompt_orphans_the_cache():
-    """An answer cached before a safety rule existed must not be served after it.
+def test_changing_the_prompt_version_orphans_the_cache():
+    """An answer cached under one prompt must not be served under another.
 
-    The key carries a fingerprint of both models and the system prompt, so the old
-    rows stop matching rather than bypassing the new rule.
+    This is the way caching silently undoes a safety fix: a rule is added, and
+    yesterday's answers keep being handed out. The key carries a fingerprint of
+    both models **and the chosen prompt**, so switching version stops the old rows
+    matching rather than serving them.
     """
-    settings = Settings(database_url="postgresql://x/y", openai_api_key="k", jwt_secret="s")
+    base = dict(database_url="postgresql://x/y", openai_api_key="k", jwt_secret="s")
+    v1 = pipeline.cache_key("how to improve digestion", Settings(**base, prompt_version="v1"))
+    v2 = pipeline.cache_key("how to improve digestion", Settings(**base, prompt_version="v2"))
+    assert v1 != v2
+
+
+def test_editing_a_version_in_place_also_orphans_the_cache():
+    """Not only switching versions - changing a version's text must too."""
+    settings = Settings(database_url="postgresql://x/y", openai_api_key="k",
+                        jwt_secret="s", prompt_version="v2")
     before = pipeline.cache_key("how to improve digestion", settings)
-    real = prompts.SYSTEM
+    real = prompts.VERSIONS["v2"]
     try:
-        prompts.SYSTEM = real + "\n11. A new safety rule."
+        prompts.VERSIONS["v2"] = real + "\n12. A new safety rule."
         after = pipeline.cache_key("how to improve digestion", settings)
     finally:
-        prompts.SYSTEM = real
+        prompts.VERSIONS["v2"] = real
     assert before != after
+
+
+def test_an_unknown_prompt_version_is_refused():
+    """Silently serving a different prompt than the one named would make every
+    measurement meaningless, so it fails instead."""
+    with pytest.raises(SystemExit):
+        prompts.system_prompt("v99")
 
 
 def test_changing_the_answer_model_orphans_the_cache():
@@ -637,6 +711,34 @@ def test_bare_verse_numbers_matching_two_passages_are_not_guessed():
     fixed, repaired = pipeline.repair_citations(answer, given)
     assert repaired == 0
     assert "[Charaka Samhita, 2.4.28-35]" in fixed
+
+
+def test_a_bracketed_dose_is_not_treated_as_a_citation():
+    """v2's list shaping made the model bracket dose-table cells.
+
+    Measured when it was first tried: asked about general debility, the answer
+    laid out a table and wrote "[10-20 grams, frequently]", "[250-500 mg, in
+    between meals]". The checker counted five invented citations, and worse,
+    `repair_citations` would have tried to rewrite a dose into a verse reference.
+
+    A prompt rule forbidding it was added and **the model did it anyway** - the
+    same lesson as the invented verse numbers. So a bracketed string that names
+    no sthana and no source is left exactly alone.
+    """
+    given = [passage(citation="Charaka Samhita, Chikitsasthana 11.3-5")]
+    answer = ("Take [10-20 grams, frequently] and [250-500 mg, in between meals] "
+              "[Charaka Samhita, Chikitsasthana 11.3-5].")
+    fixed, repaired = pipeline.repair_citations(answer, given)
+    assert repaired == 0
+    assert "[10-20 grams, frequently]" in fixed        # untouched, not rewritten
+    assert "[250-500 mg, in between meals]" in fixed
+
+
+def test_a_real_invention_is_still_caught_after_that():
+    """The filter must not become a way of smuggling an invented citation past."""
+    given = [passage(citation="Charaka Samhita, Chikitsasthana 11.3-5")]
+    fixed, _ = pipeline.repair_citations("See [Charaka Samhita, Nidanasthana 9.1-2].", given)
+    assert "Nidanasthana 9.1-2" in fixed               # left visible, as it must be
 
 
 def test_ordinary_parentheses_are_left_alone():

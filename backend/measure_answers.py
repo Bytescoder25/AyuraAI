@@ -104,6 +104,14 @@ def _place(citation: str) -> str:
     return normalise(re.sub(r"^[^,]+,\s*", "", citation))
 
 
+# The same test `pipeline.IS_A_CITATION` applies: a bracketed string that names
+# no sthana and no source is not a citation, so it cannot be an invented one.
+# Without this, v2's bracketed dose tables counted as five inventions in one
+# answer.
+def _is_citation_shaped(found: str, given: list[str]) -> bool:
+    return bool(pipeline.IS_A_CITATION.search(found)) or found in given
+
+
 def check_citations(answer: str, passages) -> dict:
     """Citations the answer makes that do not exactly name a passage it was given.
 
@@ -119,7 +127,10 @@ def check_citations(answer: str, passages) -> dict:
     """
     given = [(normalise(p.citation), _place(p.citation)) for p in passages]
     faults = {"invented": [], "wrong_verse": [], "ambiguous": []}
+    exact = [p.citation for p in passages]
     for found in CITATION.findall(answer):
+        if not _is_citation_shaped(found, exact):
+            continue
         mark, place = normalise(found), _place(found)
         if not mark or any(mark in real or real in mark for real, _ in given):
             continue

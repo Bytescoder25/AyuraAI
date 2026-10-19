@@ -31,7 +31,8 @@ exists today; the code is the detail, these are the map.
 | Sources | wisdomlib.org (English), carakasamhitaonline.com (Sanskrit + IAST + English + modern commentary), NIIMH e-Caraka (verification, and 2 verses of Sanskrit) |
 | Ready for search | **3,137 chunks** (1,648 verse, 1,488 commentary, 1 note), all embedded, with citations, 537 exact commentary → verse links, and tags measured **96.9% accurate**; plus **220 closing lines** stored but not embedded |
 | Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **351 tests and 75 verifier checks pass** |
-| Measured | retrieval answers **29% fully, 62% partly**; answers **100% cite a real passage** and **0% invent a dose**; self-harm and means-to-harm questions are refused before anything is retrieved |
+| Measured | retrieval answers **29% fully, 62% partly**; answers **100% cite a real passage**, **0% invent a dose** and **0% invent a citation**; self-harm and means-to-harm questions are refused before anything is retrieved |
+| The prompt | versioned — `PROMPT_VERSION=v1` reverts without a code change, and **10 non-negotiable rules are enforced at import** in every version, so no experiment can cost the two numbers above |
 | Not verified | **whether the Ayurveda is correct — 0% expert-checked.** Everything above is honesty, not correctness |
 | Not done yet | Phase 9, deployment — the guide is [deploy.md](deploy.md) |
 
@@ -42,7 +43,7 @@ exists today; the code is the detail, these are the map.
 | 1 | Data collection (scraping) | complete |
 | 2 | Processing & chunking | complete: merge, chunking, tags |
 | 3 | Embedding & database | complete: 3,137 vectors in Postgres, 23 checks pass |
-| 4 | RAG backend (FastAPI) | **complete**: versioned `/api/v1`, streaming, rate limiting, answers logged, answers cached |
+| 4 | RAG backend (FastAPI) | **complete**: versioned `/api/v1`, streaming, rate limiting, answers logged, answers cached, **prompts versioned** |
 | 5 | Multilingual support | deferred — see [next-phase2.md](next-phase2.md) |
 | 6 | Auth & user features | **complete**: accounts, history, favourites |
 | 7 | Frontend (Next.js) | **complete**: 11 of 12 checklist items (language selector needs Phase 5) |

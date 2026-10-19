@@ -52,9 +52,24 @@ class Answer:
 # whether or not its content can be repaired, so the checks downstream can see it.
 CITATION_IN_ANSWER = re.compile(r"[\[(]([^\])]{8,200})[\])]")
 
-# A round group is only a citation if it names a sthana. "(vyadhikshamatva)" and
-# "(approx. 80 ml)" are ordinary parentheses and must be left exactly alone.
-IS_A_CITATION = re.compile(r"\b\w*sthana\b", re.I)
+# A bracketed string is only a citation if it looks like one: it names a sthana,
+# or it names the source and then some numbers ("Charaka Samhita, 2.4.28-35",
+# where the model dropped the sthana). Everything else inside brackets is left
+# exactly alone - "(vyadhikshamatva)", "(approx. 80 ml)", and the dose tables v2
+# produces.
+#
+# That last one is why this applies to square brackets too, not just round.
+# Measured when v2's list shaping was first tried: asked about general debility,
+# the model laid out a dose table and bracketed the cells - "[10-20 grams,
+# frequently]", "[250-500 mg, in between meals]". The citation checker counted
+# five invented citations, and worse, `repair_citations` would have tried to
+# rewrite a dose into a verse reference. A prompt rule telling it not to was
+# added and **the model did it anyway**, which is the same lesson as the invented
+# verse numbers: asking does not work, checking does.
+IS_A_CITATION = re.compile(
+    r"\b\w*sthana\b"                            # names a sthana, or
+    r"|^\s*[A-Za-z][\w ]*Samhita[\w ]*,\s*\d",   # "Charaka Samhita, 2.4.28-35"
+    re.I)
 
 # What may follow a semicolon for it to be a second citation rather than more of
 # a heading. **384 of the 3,137 citations (12%) contain a semicolon inside their
@@ -221,8 +236,10 @@ def repair_citations(answer: str, passages: list[Passage]) -> tuple[str, int]:
     def fix(match: re.Match) -> str:
         nonlocal repaired
         found = match.group(1).strip()
-        if match.group(0)[0] == "(" and not IS_A_CITATION.search(found):
-            return match.group(0)      # ordinary parentheses, not a citation
+        if not IS_A_CITATION.search(found) and found not in exact:
+            # Not citation-shaped at all: ordinary parentheses, or a bracketed
+            # dose. Leave it exactly as written.
+            return match.group(0)
         rewritten = " ".join(one_place(place) for place in split_places(found))
         if rewritten != match.group(0):
             repaired += 1
@@ -437,7 +454,8 @@ def cache_key(question: str, settings: Settings) -> str:
     """
     normalised = re.sub(r"[^a-z0-9]+", " ", (question or "").lower()).strip()
     recipe = hashlib.sha256(
-        f"{settings.answer_model}|{settings.embedding_model}|{prompts.SYSTEM}".encode()
+        f"{settings.answer_model}|{settings.embedding_model}|"
+        f"{prompts.system_prompt(settings.prompt_version)}".encode()
     ).hexdigest()[:16]
     return f"{recipe}:{normalised}"
 
@@ -538,7 +556,7 @@ async def answer_question(conn: asyncpg.Connection, question: str, settings: Set
     else:
         shown = found.passages[: settings.max_answer_passages]
         text, usage = await llm.complete(
-            prompts.SYSTEM,
+            prompts.system_prompt(settings.prompt_version),
             prompts.ANSWER.format(question=question, gap=await known_gap(conn, question),
                                   passages=prompts.passages_block(shown)),
             settings)
@@ -648,7 +666,7 @@ async def stream_answer(conn: asyncpg.Connection, question: str, settings: Setti
     else:
         parts: list[str] = []
         async for piece in llm.stream(
-                prompts.SYSTEM,
+                prompts.system_prompt(settings.prompt_version),
                 prompts.ANSWER.format(question=question, gap=await known_gap(conn, question),
                                       passages=prompts.passages_block(shown)),
                 settings):

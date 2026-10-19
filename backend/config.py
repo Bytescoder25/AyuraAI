@@ -39,6 +39,12 @@ class Settings(BaseSettings):
     # answers: one costs about $0.0009 and 6.6 seconds, nearly all of it the
     # single model call, and a reference text gives the same answer every time.
     # A hit is a database lookup instead.
+    # Which prompt serves. `prompts.VERSIONS` holds every one that has ever
+    # served traffic, so a revert is this setting rather than an edit - and the
+    # answer cache keys on the prompt text, so switching orphans the old answers
+    # instead of serving them under the new name.
+    prompt_version: str = "v2"
+
     cache_answers: bool = True
     cache_days: int = 30           # after this an entry is re-earned, not served
 
