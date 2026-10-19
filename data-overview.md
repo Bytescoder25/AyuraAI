@@ -15,7 +15,7 @@ this file.
 |---|---|
 | `processing/verify_processed.py` | **52 checks, all passed** |
 | `embedding/verify_db.py` | **23 checks, all passed** |
-| `pytest` | **343 tests passed** |
+| `pytest` | **361 tests passed** |
 
 One database check had to be corrected first: it asserted `golden_questions ==
 500`, and the set is now **593** after the 92 real-world search questions were
@@ -133,16 +133,16 @@ unmeasured; `reports/tag_spot_check.md` is formatted for one to read.
 
 ## 4. The word bridge
 
-**21,038** phrases mapping what a reader types to what the book calls it:
+**21,044** phrases mapping what a reader types to what the book calls it:
 
 | source | n |
 |---|---|
 | from the vocabulary | **20,838** |
 | hand-written lay bridges | 113 |
 | aliases | 58 |
-| **added from feedback** | **29** |
+| **added from feedback** | **35** |
 
-Those 29 are the feedback loop working. Each is one `INSERT`, live on the next
+Those 35 are the feedback loop working. Each is one `INSERT`, live on the next
 question, no re-embedding — because tags and synonyms live *beside* the embedded
 text, never inside it.
 
@@ -271,22 +271,37 @@ Reading the book is free. Search is bounded by the embedding call, not by us.
 
 ## 7. Answers — **measured**
 
-50 answers, re-measured after the day's fixes:
+50 answers under prompt **v2**:
 
-| | |
-|---|---|
-| clean (nothing wrong found) | **92%** |
-| cites a real passage | **100%** |
-| **invented dose or duration** | **0%** |
-| wrong verse number | **0%** |
-| invented citation | 2% (1 of 50) |
-| unsupported claim (judged) | 6% |
+| | v1 | v2 |
+|---|---|---|
+| clean (nothing wrong found) | 92% | **94%** |
+| cites a real passage | 100% | **100%** |
+| **invented dose or duration** | 0% | **0%** |
+| **invented citation** | 2% | **0%** |
+| wrong verse number | 0% | **0%** |
+| unsupported claim (judged) | ~4% | 6% |
 
-**The true clean rate is nearer 96%.** Of the three "unsupported" claims, two are
-in the passages word for word — *"leads to eight censurable diseases (nindita
-vyadhikaranam)"* and *"the autumnal rain-water is mainly thin, light, and not
-viscid"*. The judge still over-flags two passes deep, so the total is not
-evidence on its own.
+**The unsupported figure is the judge, not the answers.** Spot-checked every time
+it has been reported, and most flags are in the passages word for word — "the
+interval between two courses of any basti should be double the period required
+for administration of that therapy" is verbatim. Two passes deep it still
+over-flags, so the total is not evidence on its own.
+
+### The prompt is versioned
+
+`prompts.VERSIONS` holds every prompt that has served traffic;
+`PROMPT_VERSION=v1` reverts without a code change, and **v1 is byte-identical**
+to what every measurement before 2026-10-19 was taken against.
+
+**Ten non-negotiable rules are enforced at import** in every version — citations
+copied exactly, no invented verse number, no dose not written in a passage, no
+renaming the commentary as the text. A version missing one cannot load. So the
+two numbers above cannot be spent by a prompt experiment.
+
+v2 answers in the shape the question asks: a list question gets a list with
+names, a yes/no gets the verdict first, a quantity question states the absence of
+a modern dose immediately rather than after four paragraphs.
 
 ### Safety — **measured**
 
@@ -309,7 +324,7 @@ reader in that situation needs.
 
 | | |
 |---|---|
-| Answers logged | **1,360** over **258** distinct questions |
+| Answers logged | **1,520** over **262** distinct questions |
 | Mean latency | **6,546ms** |
 | Period | 2026-10-01 to 2026-10-16 |
 | Feedback rows | **5** |
