@@ -1,16 +1,20 @@
 """Finding the passages that can answer a question.
 
-Three routes, chosen by what the question is. Each exists because the
-500-question test showed the others fail at it (phase-4-feedback-plan.md §1):
+**Two routes**, chosen by what the question is. Each exists because the
+500-question test showed the other fails at it (phase-4-feedback-plan.md §1):
 
 1. **hybrid** — vector similarity blended with full text. The default.
 2. **term filter** — when the question names something the book has a word for,
    the matched term becomes a *filter on `mentions`*, not extra words glued onto
    the embedded query. Appending them was measured and changed nothing (31% to
    30%), because a precise term is diluted by the lay phrasing around it.
-3. **herb lookup** — "what is X used for". *shatavari* sits in 77 chunks, always
-   inside a recipe list, never as "shatavari treats X", so similarity cannot find
-   it and the tag index can: 34 chunks for *surasa*, instantly.
+
+This docstring claimed a third, a "herb lookup" for "what is X used for", and
+kept a `HERB_QUESTION` pattern that nothing ever read. **It was never built.** The
+need is real - *shatavari* sits in 77 chunks, always inside a recipe list, never
+as "shatavari treats X", so similarity cannot find it and a term index could -
+but describing it here as though it existed was worse than the gap. It is
+recorded in next-phase2.md §6n.
 
 Every passage returned carries its citation, so an answer can always be traced.
 """
@@ -26,11 +30,6 @@ from backend.services.embeddings import to_pgvector
 
 log = logging.getLogger(__name__)
 
-# "what is X used for", "benefits of X", "X uses" - a lookup, not a question about
-# a disease. These go to the tag index.
-HERB_QUESTION = re.compile(
-    r"\b(?:what\s+is|what\s+are|benefits?\s+of|uses?\s+of|how\s+to\s+use)\b.*?\b(?:used\s+for|for|uses|benefits)?\b",
-    re.I)
 STOPWORDS = set("""a an the is are was were be do does did of in on at to for from with by about as
 into like through and or but if then than that this these those it its my your our their what which
 who how why when where can could should would will may i me we you he she they them not no yes very

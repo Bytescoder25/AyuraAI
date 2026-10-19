@@ -171,18 +171,30 @@ in a list of animals.
 
 ## 5. Commentary links
 
-| | |
-|---|---|
-| Links stored | **1,124** |
-| …stated outright by the commentary | **537** |
-| …inferred as "cites" | 587 |
-| Commentary chunks linked to a verse | **416 of 1,488 (28%)** |
+**Two different relations, which an earlier draft of this file wrongly merged.**
+It called the `cites` links "inferred" and reported one combined figure; they are
+not inferred, and the two answer different questions:
 
-The other 72% know their chapter but not their verse. **Two methods were built,
-measured and rejected**: text similarity reached 90%, asking the model pair by
-pair reached **70.9% precision** against the 537 links the commentary states
-outright. The agreed bar is 95% for a link shown as a citation. A citation that
-is wrong one time in seven is not shippable, so neither is used.
+| relation | links | commentary chunks | what it means |
+|---|---|---|---|
+| `explains` | **537** | **276 of 1,488 (18.5%)** | the commentary names the verse it is explaining |
+| `cites` | **587** | 190 of 1,488 (12.8%) | the commentary mentions a verse **elsewhere** — `ch02_com → ch15_v012-016` is a cross-reference, not an explanation |
+| either | 1,124 | 416 of 1,488 (28.0%) | |
+
+**18.5% is the number that matters** for "open a verse and see its commentary".
+The 28% figure counts cross-references as though they explained the verse.
+
+So **81.5% of commentary knows its chapter but not its verse.** Two methods were
+built, measured and rejected: text similarity reached 90%, asking the model pair
+by pair reached **70.9% precision** against the 537 stated links. The agreed bar
+is 95% for a link shown as a citation. A citation wrong one time in seven is not
+shippable, so neither is used — `TOPIC_LINKS = False` in `processing/chunk.py`.
+
+**A live consequence, not yet fixed:** `retriever.verse()` joins `chunk_links`
+without filtering on `kind`, so opening a verse returns both the commentary that
+explains it and commentary from other chapters that merely cite it — and the API
+does not return the kind, so nothing can label the difference. See
+`next-phase2.md` §6m.
 
 Sequence alignment — the commentary and the verses run in the same order, measured
 **90.7% monotonic** — is the untried plan.

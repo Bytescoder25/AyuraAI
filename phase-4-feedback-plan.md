@@ -255,6 +255,6 @@ the British "liquorice" 311 times plus *yashtimadhu* and *madhuka*.
 - **The judge is a model, not an expert.** Tag accuracy (96.9%) and these verdicts
   are second opinions. An Ayurveda expert reviewing 100 answers would be worth more
   than any further retrieval tuning.
-- **1,212 commentary pieces are still chapter-level** ([TODO.md](TODO.md) item 1).
+- **1,212 commentary pieces are still chapter-level** ([next-phase2.md](next-phase2.md) §4).
   Whether that hurts real answers is now measurable: log which answers would have
   pulled a commentary chunk and did not.

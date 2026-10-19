@@ -1,12 +1,19 @@
-# Data level — final conclusion in percentages
+# Data level — how faithful the source material is
 
-Where the data stands before embedding (Phase 3), measured on 2026-09-29 from
-`data/raw/`, `data/processed/` and `processing/vocab.json`. Every number here is
+**This is the source-fidelity record**: how completely and how accurately the text
+was collected and chunked, measured on 2026-09-29 from `data/raw/`,
+`data/processed/` and `processing/vocab.json`, before embedding. Every number is
 computed from the files, not estimated.
 
+It answers a different question from [data-overview.md](data-overview.md), which
+describes the **live database and its measured behaviour**. Nothing here changes
+unless the text is re-collected or re-chunked; everything there changes when the
+code does. The numbers below are the ones nothing since has altered.
+
 - Phase 1 detail: [data-scrape.md](data-scrape.md) · Phase 2 detail: [processed-data.md](processed-data.md)
-- Open items: [TODO.md](TODO.md)
-- **Verdict: ready for production embedding.** The gaps in §4 are improvements, not blockers.
+- Current state and open items: [data-overview.md](data-overview.md) · [next-phase2.md](next-phase2.md)
+- **Verdict at the time: ready for production embedding.** Embedding was done on
+  2026-10-01; all 3,137 chunks carry a vector.
 
 ---
 
@@ -22,7 +29,7 @@ computed from the files, not estimated.
 | Verse alignment between the two sources | **100% agree** — 0 doubtful; 87 passages are too short or single-source to judge |
 | Uncertain or guessed verse numbers left | **0%** |
 | Sanskrit checked against the independent NIIMH edition | **100% of the sample** — 30 of 30, and 20 of 20 before |
-| Translation accuracy verified by an expert | **0%** — accepted, [TODO.md](TODO.md) item 3 |
+| Translation accuracy verified by an expert | **0%** — still true, [next-phase2.md](next-phase2.md) §3 |
 
 Passages (a verse, or verses the sources group together): **4,575**, every one
 with both Sanskrit and English.
@@ -69,9 +76,9 @@ closing line.
 | # | Gap | Effect | Where |
 |---|---|---|---|
 | 1 | **The accuracy number is machine-judged** | 96.9% comes from a second model pass, not an expert; the error is always a term named in passing promoted to a subject | `reports/tag_spot_check.md` is ready for a human |
-| 2 | **81.5% of commentary is linked to its chapter only** | A verse does not always pull its commentary along; search still finds it. Automatic linking was built and **measured at 70.9% precision**, below the 95% a citation needs, so nothing was written | [TODO.md](TODO.md) item 1 |
-| 3 | **Translations not expert-checked** | Wording may be imperfect; the text and its place are correct | [TODO.md](TODO.md) item 3 |
-| 4 | **Chakrapani's commentary not collected** | The classical explanation is missing; the modern one is present | [TODO.md](TODO.md) item 2 |
+| 2 | **81.5% of commentary is linked to its chapter only** | A verse does not always pull its commentary along; search still finds it. Automatic linking was built and **measured at 70.9% precision**, below the 95% a citation needs, so nothing was written | [next-phase2.md](next-phase2.md) §4 |
+| 3 | **Translations not expert-checked** | Wording may be imperfect; the text and its place are correct | [next-phase2.md](next-phase2.md) §3 |
+| 4 | **Chakrapani's commentary not collected** | The classical explanation is missing; the modern one is present | [next-phase2.md](next-phase2.md) §5 |
 | 5 | **7.5% of topic tags are the model's own words** | Measured at **100% correct** on the sample — the most accurate tags there are | keep as they are |
 | 6 | **26 chunks name no vocabulary term** | Philosophy, ethics and debate passages; every chunk still has topic tags, and search finds them | — |
 
@@ -93,48 +100,19 @@ with *shamana* (pacifying treatment) by the spelling rules, `loka` was tagging 1
 chunks through the ordinary words "the world", and *shopha*/*shvayathu* both
 claimed the meaning "swelling". All three now have general rules and tests.
 
-## 4b. Coverage against 500 real questions (2026-10-01)
+## 4b. Coverage against 500 real questions — **superseded**
 
-Written **before** the search system exists, so demand is judged by what people
-ask rather than by what we happen to hold: 500 everyday-English searches in 25
-categories (`data/questions/user_questions.json`), retrieved with real embeddings
-and judged passage by passage (`processing/check_coverage.py`).
+This section measured coverage with `text-embedding-3-small` before the search
+system existed: 28% fully answered on the top 8 passages, 1.6% finding nothing.
 
-| Retrieving | Fully answered | Partly | Not at all |
-|---|---|---|---|
-| top 3 passages | 19% | 78% | 14 of 500 |
-| **top 8 passages** | **28%** | **71%** | **8 of 500 (1.6%)** |
-
-**98% of real searches find relevant material.** Read "partly" correctly: it means
-several passages touch the question without one of them answering it alone — which
-is exactly the case an LLM answers by composing. It is the normal outcome for a
-classical text, not a defect.
-
-**What the failures taught us** — they were mostly *retrieval*, not missing text:
-
-- *"what are the seven tissues in ayurveda"* was marked unanswered at top 3, yet
-  the right passage sat at **rank 4**. Depth alone moved 6 questions.
-- *"ayurvedic treatment for anxiety"* failed although the corpus says "anxiety" 90
-  times and *unmada* 240 times; *"licorice"* failed although the text uses the
-  British **liquorice** 311 times, plus *yashtimadhu* and *madhuka*.
-- *"what is shatavari used for"* fails for a structural reason: shatavari is in
-  **77 chunks**, but always inside a recipe list, never as "shatavari treats X".
-  Herb lookups need the `mentions` index, not passage similarity.
-- Genuinely absent: **shirodhara** (a later Kerala therapy, not in Charaka) and
-  questions asking for durations or normal ranges, which the text does not state.
-
-**What this says for Phase 3 and 4**, in order of value:
-
-1. Retrieve **8-10 passages**, not 3 — measured, free.
-2. **Expand the query with our own vocabulary** before searching: 1,242 Sanskrit
-   terms with English meanings plus the alias table already map "purgation" to
-   *virechana*; the same table bridges "anxiety", "licorice", "loose motions".
-3. Answer **herb questions from `mentions`**, by gathering every chunk naming the
-   herb, rather than by similarity.
-4. Normalise British and American spellings in the query (liquorice/licorice,
-   anaemia/anemia, oedema/edema).
-5. Production should use text-embedding-3-large; this test used the cheaper
-   `text-embedding-3-small`.
+**Those figures have been replaced.** The production retriever uses
+`text-embedding-3-large`, the question set has grown to 593, and the current
+measurement is [data-overview.md](data-overview.md) §6 — **29.3% yes, 61.7%
+partly, 8.9% no**. The one conclusion that survived intact is how to read
+"partly": several passages touch the question without one answering it alone,
+which is exactly the case a model answers by composing. It is the normal shape of
+a classical text meeting a modern question, and three days of retrieval work
+moved it very little.
 
 ## 5. Feedback, plainly
 
@@ -146,8 +124,10 @@ classical text, not a defect.
   degrades browsing rather than answers, and it can be rebuilt at any time
   **without re-embedding**.
 
-**Recommendation: go ahead with Phase 3 (embedding).** The remaining items are
-improvements to make once real questions show what matters.
+**Recommendation at the time: go ahead with Phase 3 (embedding).** That was done
+on 2026-10-01. What remains of this verdict: the data layer is still as good as
+these sources allow, the chunk layer is still sound, and **the tag layer is still
+the least verified** — 96.9% by a second model's judgement, 0% by a scholar's.
 
 ## 6. How these numbers were produced
 
@@ -165,8 +145,8 @@ improvements to make once real questions show what matters.
 - `processing/verify_processed.py` — the independent second opinion: it reads the
   *written* files and recomputes coverage, letter counts, Sanskrit, chunk
   boundaries, citations, links and tags from `data/raw/` and `data/processed/`
-  with its own code, grouped into data, chunk and tag level. **50 checks, all
-  passing** (exit 1 on any failure).
+  with its own code, grouped into data, chunk and tag level. **52 checks, all
+  passing** as of 2026-10-19 (exit 1 on any failure).
 - Reproducibility: `merge.py`, `chunk.py` and `tag_topics.py` re-run to
   byte-identical files with no API spend.
-- Tests: **198 pass** (`.venv/bin/python -m pytest tests`).
+- Tests: **351 pass** as of 2026-10-19 (`.venv/bin/python -m pytest`).

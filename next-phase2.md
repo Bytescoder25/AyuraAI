@@ -1,7 +1,7 @@
 # What is left
 
-Everything still outstanding, gathered from [TODO.md](TODO.md),
-[data-level.md](data-level.md), [processed-data.md](processed-data.md),
+Everything still outstanding, gathered from [data-level.md](data-level.md),
+[processed-data.md](processed-data.md),
 [phase-4-feedback-plan.md](phase-4-feedback-plan.md), [phase-7-ui-plan.md](phase-7-ui-plan.md)
 and [project-plan.md](project-plan.md), so there is one list rather than six.
 
@@ -95,26 +95,73 @@ an Ayurveda scholar looked, and only a scholar can:
 
 ---
 
-## 4. The commentary links (TODO item 1)
+## 4. The commentary links
 
-1,212 of 1,488 commentary pieces know their chapter but not their verse, so
-opening a verse does not always bring its explanation.
+**Two relations, not one** — an earlier reading of this merged them:
 
-Two methods were built and measured against the 537 links the commentary states
-outright: text similarity reached **90%**, asking the model pair by pair reached
-**70.9%**. A citation may not be wrong one time in seven, so **neither is used**.
+| relation | links | commentary chunks | meaning |
+|---|---|---|---|
+| `explains` | **537** | **276 of 1,488 (18.5%)** | the commentary names the verse it explains |
+| `cites` | 587 | 190 of 1,488 (12.8%) | it mentions a verse **elsewhere**: `ch02_com → ch15_v012-016` |
 
-**The plan that has not been tried** is in [TODO.md](TODO.md) item 1: sequence
-alignment rather than guessing. The commentary and the verses come from the same
-page and run in the same order — measured at **90.7% monotonic** — and 259
-sections state their verse numbers outright and can anchor the rest. It is free,
-deterministic, and the measurement harness already exists.
+**18.5% is the figure for "open a verse, see its commentary".** So 1,212 of the
+1,488 commentary pieces know their chapter but not their verse.
 
-Bar agreed: **95% for a link shown as a citation, 85% for one shown as "related"**.
+Two methods were built and measured against those 537 stated links as the answer
+key (`reports/link_report.json`, 2026-09-30):
+
+| method | precision | recall |
+|---|---|---|
+| text similarity alone | 90% | — |
+| asking the model verse by verse | **70.9%** | 62.3% |
+| …its top match only, similarity ≥ 0.25 | 85.7% | 14.6% |
+
+Reading a sample by hand, true precision is nearer 85%: a commentary often does
+explain a verse it never names, and those count against the method here. Even so,
+**neither is used** — `TOPIC_LINKS = False` in `processing/chunk.py`, and
+`link_commentary.py` refuses to write below its floor.
+
+Bar agreed: **95% for a link shown as a citation, 85% for one shown as
+"related"**.
+
+**The plan that has not been tried** is sequence alignment rather than guessing.
+The commentary and the verses come from the same page and run in the same order —
+measured **90.7% monotonic** — and 259 sections state their verse numbers
+outright and can anchor the rest. It is free, deterministic, and the measurement
+harness already exists.
 
 ---
 
-## 5. Chakrapani's commentary (TODO item 2)
+## 4a. Browse shows cross-references as though they explained the verse
+
+Found on 2026-10-19 while auditing the documents. `retriever.verse()` joins
+`chunk_links` **without filtering on `kind`**, so opening a verse returns:
+
+- the 276 commentaries that genuinely explain it, **and**
+- commentary from other chapters that merely cites it
+
+and the API does not return the kind, so the UI cannot label the difference. A
+reader opening Chikitsasthana 15.12-16 can be shown a commentary from
+Chikitsasthana 2 presented exactly like the one that explains the verse.
+
+**This is the same class of fault as the renamed citation**: something shown as
+more certain than it is. It is on the browse path, not the answer path, so it does
+not touch any measured figure.
+
+**The fix is small and there are two honest versions:**
+
+1. Filter to `kind = 'explicit'` — the verse page shows only commentary that
+   explains it. Loses a genuinely useful cross-reference.
+2. Return the kind and label it — "explains this verse" against "mentions this
+   verse". Keeps both and tells the truth about each.
+
+The second is better and costs a field in the response plus a line in the UI.
+Not done, because it changes what a reader sees and that is a decision, not a
+cleanup.
+
+---
+
+## 5. Chakrapani's commentary
 
 The classical Sanskrit commentary, the *Ayurveda Dipika*, is not collected. It
 would roughly double the commentary corpus.
@@ -137,7 +184,7 @@ would be exact — the problem of §4 would not arise.
 | 110 passages (2.4%) mark their verse number twice, so a half-line's translation can sit with the previous passage. Nothing is missing | processed-data.md §7a |
 | Citing a chapter it was not given: **2% (1 of 50)** on 2026-10-15, down from 10%. Left visible on purpose: a fault a reader can see beats one they cannot. 50 answers is a wide error bar — treat it as "a few percent", not as 2% | phase-4-feedback-plan.md |
 | "Partly" is 69% of answers and may never move. It is the normal shape of a classical text answering a modern question | phase-4-feedback-plan.md |
-| `processing/validate.py` from the original plan was never needed — `chunk.py` and `verify_processed.py` fail loudly already | TODO.md |
+| `processing/validate.py` from the original plan was never needed — `chunk.py` and `verify_processed.py` fail loudly already | the retired TODO.md |
 
 ---
 
@@ -912,6 +959,98 @@ diseases (nindita vyadhikaranam)" and "the autumnal rain-water is mainly thin,
 light, and not viscid". So the true clean rate is nearer **96%** than 92%, and the
 unsupported rate nearer 2% than 6%. Reading the flags remains necessary; the
 total is not evidence on its own.
+
+---
+
+## 6m. The documents said things the code did not do (2026-10-19)
+
+An audit of every markdown file, prompted by three weeks of changes. Three claims
+were **false**, not merely stale, and a reader following them would have been
+misled about what exists.
+
+### A third retrieval route that was never built
+
+`backend/rag/retriever.py` opened with *"Three routes"* and listed a **herb
+lookup** for "what is X used for", keeping a `HERB_QUESTION` pattern that
+**nothing in the codebase ever read**. `README.md` repeated it. There are two
+routes: hybrid, and the term filter.
+
+The need is real. *shatavari* sits in 77 chunks, always inside a recipe list,
+never as "shatavari treats X", so similarity cannot find it and a term index
+could. But a docstring describing a feature as though it existed is worse than the
+gap, because it stops anyone building it. Docstring corrected, dead pattern
+removed, and the gap recorded as §6n below.
+
+### `cites` links called "inferred", and two relations merged
+
+`data-overview.md` §5 reported 1,124 links with 587 "inferred as cites" and
+"**28%** of commentary linked to a verse". Both wrong:
+
+| relation | links | commentary chunks | meaning |
+|---|---|---|---|
+| `explains` | 537 | **276 of 1,488 (18.5%)** | names the verse it explains |
+| `cites` | 587 | 190 of 1,488 (12.8%) | mentions a verse **elsewhere** |
+
+`cites` is not inferred — it is an explicit cross-reference, a different
+relation. And **18.5%, not 28%**, is the figure for "open a verse and see its
+commentary"; the combined number counts cross-references as explanations.
+`data-level.md` had 81.5% right all along. The inferred links, the ones measured
+at 70.9% precision, are switched off and were never in the database.
+
+### The endpoints in README were the pre-versioning ones
+
+`POST /ask`, `GET /search`. They still answer, by 308 redirect, but the real
+paths are `/api/v1/…`. Corrected, with a note that `/health` and `/stats` stay at
+the root and `/docs` is 404 outside local.
+
+### What else the audit changed
+
+- **`TODO.md` removed.** Its five items were all in this file - item 1 → §4,
+  item 2 → §5, item 3 → §3, item 4 done in September, item 5 → §6 - and the one
+  thing it had that this file lacked, the fuller link-method table, is now in §4.
+  Four documents referenced it; all repointed.
+- **`data-level.md` reframed** rather than removed. It looked redundant beside
+  `data-overview.md` and is not: it holds the source-fidelity figures nothing
+  else records - **99.7% of verses with two independent translations, 100% of text
+  conserved letter by letter, 0 of 1,522 chunk boundaries cutting a thought,
+  99.96% of Sanskrit from the primary source**. Its §4b coverage numbers, measured
+  with `text-embedding-3-small`, are marked superseded by §6 of the overview.
+- **`frontend/README.md` rewritten.** It was `create-next-app` boilerplate that
+  described none of this project and told the reader to deploy on Vercel, which
+  contradicts `deploy.md`.
+- **`backend/Untitled-1.json` deleted** - an editor's diagnostics dump, not code.
+- Stale counts corrected across `README.md` and `data-level.md`: tests 236 → 351,
+  database checks 22 → 23, processed checks 50 → 52.
+
+**The pattern is the one from the measurement work**: a document nobody re-reads
+drifts into fiction exactly like a number nobody checks. The three false claims
+had all been written by me, each at a point where it was true or nearly true.
+
+---
+
+## 6n. The "list of herbs" route — still not built
+
+The gap §6m uncovered, kept separate because it is work rather than an audit
+finding.
+
+**The question shape:** "which herbs help with cough", "what is X used for". The
+answer needs a *list* drawn from a term index, not a paragraph composed from the
+nearest passages.
+
+**Why similarity cannot do it:** a herb appears inside recipe lists -
+*shatavari* in 77 chunks, never once as "shatavari treats X" - so a semantic
+search for its uses finds the recipes it sits in rather than what it is for.
+
+**What exists to build on:** `mentions_flat` already indexes every term on every
+chunk, and the term-filter route already uses it. What is missing is recognising
+the question shape and returning a grouped list instead of eight passages.
+
+**Measured context:** of the 1,000 stress questions, 150 are bare words
+("shatavari", "triphala benefits") and 89% of those already reach a term - so the
+retrieval half is largely solved and it is the *presentation* that is missing.
+
+Not started. It is one of the seven causes of a wrong answer the feedback schema
+names (`needs_list_not_passage`), and nothing has ever been triaged under it.
 
 ---
 

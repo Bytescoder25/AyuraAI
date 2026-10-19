@@ -8,17 +8,19 @@ exists today; the code is the detail, these are the map.
 
 | Read this | For |
 |---|---|
-| [data-level.md](data-level.md) | **The state of the data in percentages** — data, chunk and tag level, what is missing, and the verdict on going to production |
+| [data-overview.md](data-overview.md) | **Start here for numbers.** The live database and its measured behaviour, regenerated 2026-10-16, with measured and unmeasured kept apart |
+| [data-level.md](data-level.md) | **How faithful the source material is** — the Phase 1–2 record: 99.7% doubled translations, 100% text conserved letter by letter, 0 of 1,522 chunk boundaries cutting a thought |
 | [data-scrape.md](data-scrape.md) | **Phase 1 data**: the three sources, every field of `data/raw/`, every website problem and how it was handled, the checks and the numbers |
 | [processed-data.md](processed-data.md) | **Phase 2 data**: `data/processed/` — merged chapters, the 3,137 chunks, the verse ↔ commentary links, the tags, the checks, what is still open |
 | [phase-2-plan.md](phase-2-plan.md) | Phase 2 plan, decisions and status, including the pending tasks |
 | [phase-3-plan.md](phase-3-plan.md) | **Phase 3**: what is in Postgres, the embedding, the schema, and the four tables that record what happens after launch |
 | [phase-4-feedback-plan.md](phase-4-feedback-plan.md) | **Phase 4**: what search must do (measured), the seven causes of a wrong answer, and how a complaint becomes a fix |
 | [commentary-plan.md](commentary-plan.md) | How the commentary is collected, and how Chakrapani will be added later as a separate voice |
-| [project-plan.md](project-plan.md) | The original ten-phase plan (Phases 3-9 are still as planned) |
+| [phase-7-ui-plan.md](phase-7-ui-plan.md) | **Phase 7**: the UI plan and the twelve-point checklist it was built against |
+| [project-plan.md](project-plan.md) | The original ten-phase plan, kept as written. Phases 1–4 and 6–8 are done, 5 and 10 deferred, 9 is [deploy.md](deploy.md) |
 | [decisions.md](decisions.md) | The locked-in stack: OpenAI embeddings, pgvector, FastAPI, Next.js, Hetzner |
 | [next-phase2.md](next-phase2.md) | **Everything still outstanding**, gathered from every other document into one list |
-| [TODO.md](TODO.md) | Improvements for after launch: topic links, Chakrapani's commentary, an expert check of the translations |
+| [deploy.md](deploy.md) | **How to deploy it**: one Linux host, systemd, nginx, no containers — with the checks to run before telling anyone |
 | [processing/vocab_candidates.md](processing/vocab_candidates.md) | The 184 reviewed vocabulary terms — the decision taken on each, kept so a rebuild reproduces it |
 
 ## What exists today, in one table
@@ -27,9 +29,11 @@ exists today; the code is the detail, these are the map.
 |---|---|
 | Text | all **120 chapters**, 8 sthanas, **9,542 verses**, every one with English **and** Sanskrit |
 | Sources | wisdomlib.org (English), carakasamhitaonline.com (Sanskrit + IAST + English + modern commentary), NIIMH e-Caraka (verification, and 2 verses of Sanskrit) |
-| Ready for search | **3,137 chunks** (1,648 verse, 1,488 commentary, 1 note) with citations, 537 exact commentary → verse links, and tags measured **96.9% accurate**; plus **220 closing lines** stored but not embedded |
-| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **236 tests pass** |
-| Not done yet | Phase 3 onwards: embedding, database, API, frontend |
+| Ready for search | **3,137 chunks** (1,648 verse, 1,488 commentary, 1 note), all embedded, with citations, 537 exact commentary → verse links, and tags measured **96.9% accurate**; plus **220 closing lines** stored but not embedded |
+| Verified | every letter of every source page is accounted for; 30 of 30 Sanskrit samples match the independent NIIMH edition; **351 tests and 75 verifier checks pass** |
+| Measured | retrieval answers **29% fully, 62% partly**; answers **100% cite a real passage** and **0% invent a dose**; self-harm and means-to-harm questions are refused before anything is retrieved |
+| Not verified | **whether the Ayurveda is correct — 0% expert-checked.** Everything above is honesty, not correctness |
+| Not done yet | Phase 9, deployment — the guide is [deploy.md](deploy.md) |
 
 ## Status
 
@@ -37,13 +41,14 @@ exists today; the code is the detail, these are the map.
 |-------|-------------------------------|-------------|
 | 1 | Data collection (scraping) | complete |
 | 2 | Processing & chunking | complete: merge, chunking, tags |
-| 3 | Embedding & database | complete: 3,137 vectors in Postgres, 22 checks pass |
-| 4 | RAG backend (FastAPI) | **complete**: /ask, /search, /verse, /feedback, answers logged |
+| 3 | Embedding & database | complete: 3,137 vectors in Postgres, 23 checks pass |
+| 4 | RAG backend (FastAPI) | **complete**: versioned `/api/v1`, streaming, rate limiting, answers logged, answers cached |
 | 5 | Multilingual support | deferred — see [next-phase2.md](next-phase2.md) |
 | 6 | Auth & user features | **complete**: accounts, history, favourites |
 | 7 | Frontend (Next.js) | **complete**: 11 of 12 checklist items (language selector needs Phase 5) |
-| 8 | Testing & QA | **complete**: 262 backend, 22 component, 72 end-to-end, load + accessibility |
-| 9 | Deployment | not started |
+| 8 | Testing & QA | **complete**: 351 backend, 22 component, 72 end-to-end, load + accessibility |
+| 9 | Deployment | **not started** — [deploy.md](deploy.md) is the guide; the API refuses to start on unsafe production settings |
+| 10 | Later | deferred by decision |
 
 ## Phase 1 — Scraping
 
@@ -162,7 +167,7 @@ Postgres with **pgvector** (built against 18.6 / pgvector 0.8.6).
 .venv/bin/python embedding/embed.py             # 3,137 vectors, text-embedding-3-large (~$0.22, resumable)
 .venv/bin/python embedding/ingest.py --schema   # create the tables (safe to repeat)
 .venv/bin/python embedding/ingest.py            # load everything, idempotent
-.venv/bin/python embedding/verify_db.py         # 22 checks: the database vs the files
+.venv/bin/python embedding/verify_db.py         # 23 checks: the database vs the files
 .venv/bin/python embedding/retest_questions.py  # the 500 questions through real search
 ```
 
@@ -192,20 +197,29 @@ Plan and the measured requirements: [phase-4-feedback-plan.md](phase-4-feedback-
 
 | Endpoint | What it does |
 |---|---|
-| `POST /ask` | answers from the text, citing every claim, and logs the answer |
-| `GET /search` | the passages themselves, no model involved |
-| `GET /verse/{sthana}/{chapter}/{verse}` | one verse with any commentary linked to it |
-| `POST /feedback` | report an answer; it points at the logged row |
+| `POST /api/v1/chat` | answers from the text, citing every claim, and logs the answer |
+| `GET /api/v1/search` | the passages themselves, no model involved |
+| `GET /api/v1/verse/{sthana}/{chapter}/{verse}` | one verse with the commentary linked to it |
+| `GET /api/v1/browse…` | the book by sthana and chapter |
+| `POST /api/v1/feedback` | report an answer; it points at the logged row |
+| `/api/v1/auth/*`, `/api/v1/account/*` | sign in, history, favourites |
 | `GET /health` | database reachable, corpus embedded, **and the models agree** |
 | `GET /stats` | what is in the corpus, answers given, complaints |
 
-**Retrieval does three things, each because the 500-question test showed the
-others fail at it:** hybrid search (vector blended with full text), a **term
-filter** when the question names something the book has a word for, and a tag
-lookup for "what is X used for". Gluing synonyms onto the embedded query was
-measured and changed nothing — so a matched term now *filters* instead
-(`mentions_flat`), which is what turned "what is tulsi used for" from nothing
-into the 34 chunks that name *surasa*.
+`/health` and `/stats` sit at the root because they describe the service rather
+than the text, where a load balancer expects them. The old unversioned paths
+(`/ask`, `/search`, …) still answer with a 308 redirect, so nothing that already
+calls them breaks. `/docs` is open locally and **404 elsewhere**.
+
+**Retrieval does two things, each because the 500-question test showed the other
+fails at it:** hybrid search (vector blended with full text), and a **term
+filter** when the question names something the book has a word for. Gluing
+synonyms onto the embedded query was measured and changed nothing (31% to 30%) —
+so a matched term *filters* instead (`mentions_flat`).
+
+An earlier version of this file described a third route, a tag lookup for "what
+is X used for". **It was never built**, and saying otherwise was worse than the
+gap; see [next-phase2.md](next-phase2.md) §6n.
 
 **Answer quality is measured, not assumed** (`backend/measure_answers.py`, 100
 questions): **100%** cite a real passage, **0%** invent a dose or duration, **0%**
@@ -286,7 +300,7 @@ simply not found — tested in both directions.
 ## Phase 8 — Testing and QA
 
 ```bash
-.venv/bin/python -m pytest tests -q          # 262 backend tests
+.venv/bin/python -m pytest -q                # 351 tests
 cd frontend && npm test                      # 22 component tests
 cd frontend && npx playwright test           # 72 end-to-end, 4 browsers
 .venv/bin/python backend/load_test.py        # how it holds up
@@ -325,11 +339,11 @@ data/processed/      Phase 2 — see processed-data.md
   reports/           merge, chunk and tag reports
 processing/          Phase 2 code and vocab.json
 scrapers/            Phase 1 code
-tests/               236 tests
+tests/               351 tests
 ```
 
 ## Tests
 
-`.venv/bin/python -m pytest tests` — 236 tests covering both phases: verse-number
+`.venv/bin/python -m pytest` — 351 tests covering every phase: verse-number
 parsing, the page layouts of both sites, commentary extraction, merging,
 chunking, links and tagging.
